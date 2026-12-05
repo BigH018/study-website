@@ -944,5 +944,863 @@
       "Correct: Timely blood loss figures guide fluid and blood replacement and surgical decisions."
     ],
     "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss"
+  },
+  {
+    "id": "POS-Q-0044",
+    "category": "postop",
+    "subtopic": "I.C.6",
+    "difficulty": 2,
+    "stem": "At the end of a case, why is a patient returned slowly from a lateral or lithotomy position to supine?",
+    "options": [
+      "Slow movement gives the scrub time to finish the final count",
+      "Sudden changes can drop the blood pressure and strain joints",
+      "Moving slowly keeps the dressing from getting wet with blood",
+      "Slow movement lets the drapes dry before they are removed"
+    ],
+    "answer": 1,
+    "explanation": "Reposition slowly at the end of a case to avoid hypotension and injury.",
+    "optionRationales": [
+      "Incorrect: Counts are done before this point.",
+      "Correct: Rapid repositioning shifts blood volume (hypotension) and can injure joints and nerves.",
+      "Incorrect: The dressing is not the main reason.",
+      "Incorrect: Drapes are already off; drying is not the reason."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "POS-Q-0045",
+    "category": "postop",
+    "subtopic": "I.C.6",
+    "difficulty": 1,
+    "stem": "What should be checked when positioning devices such as arm boards, rolls and pads are removed?",
+    "options": [
+      "The serial numbers, for the equipment log only",
+      "The color of the devices, to match the next case",
+      "The weight of each device, for the inventory list",
+      "The skin underneath, for pressure injury"
+    ],
+    "answer": 3,
+    "explanation": "Inspect the skin under positioning devices as they are removed.",
+    "optionRationales": [
+      "Incorrect: Serial numbers are not the safety check.",
+      "Incorrect: Color is not relevant.",
+      "Incorrect: Weight is not relevant.",
+      "Correct: Removing devices is a chance to inspect the skin over pressure points."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, positioning"
+  },
+  {
+    "id": "POS-Q-0046",
+    "category": "postop",
+    "subtopic": "I.C.6",
+    "difficulty": 2,
+    "stem": "After a lateral position case, who helps remove the beanbag and axillary roll?",
+    "options": [
+      "Nobody; the devices are left for the recovery staff to remove",
+      "The scrub alone, while the rest of the team leaves the room",
+      "Enough team members to turn the patient safely",
+      "The patient, who is asked to roll over without any help"
+    ],
+    "answer": 2,
+    "explanation": "Use enough staff to turn the patient and remove positioning devices safely.",
+    "optionRationales": [
+      "Incorrect: Positioning devices stay with the OR table, not the patient.",
+      "Incorrect: One person cannot turn an anesthetized patient safely.",
+      "Correct: Removing lateral supports involves turning the patient, which needs enough staff to keep them safe and aligned.",
+      "Incorrect: The patient may still be sedated."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "POS-Q-0047",
+    "category": "postop",
+    "subtopic": "I.C.6",
+    "difficulty": 3,
+    "stem": "At the end of a total hip arthroplasty via a posterior approach, what device is often placed between the legs before transfer?",
+    "options": [
+      "An abduction pillow, to help prevent dislocation",
+      "An axillary roll, to support the upper body",
+      "A tourniquet, to stop bleeding from the incision",
+      "A sandbag, to press the knees together for comfort"
+    ],
+    "answer": 0,
+    "explanation": "After posterior hip arthroplasty, an abduction pillow helps prevent dislocation.",
+    "optionRationales": [
+      "Correct: An abduction pillow keeps the operated hip in abduction, reducing the risk of posterior dislocation.",
+      "Incorrect: Axillary rolls are for lateral positioning of the chest.",
+      "Incorrect: Tourniquets are not used for hip arthroplasty this way.",
+      "Incorrect: Pressing the knees together (adduction) increases dislocation risk."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery – hip arthroplasty"
+  },
+  {
+    "id": "POS-Q-0048",
+    "category": "postop",
+    "subtopic": "I.C.6",
+    "difficulty": 2,
+    "stem": "When should the safety strap be removed at the end of a case?",
+    "options": [
+      "Just before the patient is moved to the stretcher",
+      "Once the patient has been moved to the recovery room",
+      "Before the drapes are removed from the patient",
+      "As soon as the dressing has been applied to the wound"
+    ],
+    "answer": 0,
+    "explanation": "Keep the safety strap on until just before transfer.",
+    "optionRationales": [
+      "Correct: The strap protects the patient until the team is ready to move them.",
+      "Incorrect: The strap belongs to the OR table and is removed before transfer.",
+      "Incorrect: The strap stays on while drapes are removed.",
+      "Incorrect: Removing it early risks a fall while the patient is still on the narrow table."
+    ],
+    "reference": "Fuller – Surgical Technology, patient safety"
+  },
+  {
+    "id": "POS-Q-0049",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 2,
+    "stem": "Before moving the patient from the OR table to the stretcher, how should drains and lines be handled?",
+    "options": [
+      "Draped over the patient’s face where they are easy to see",
+      "Gathered and protected so nothing is pulled out during the move",
+      "Disconnected and left on the OR table for the circulator to collect",
+      "Pulled tight so they cannot catch on the stretcher rail"
+    ],
+    "answer": 1,
+    "explanation": "Secure and move all lines and drains with the patient.",
+    "optionRationales": [
+      "Incorrect: Lines are never placed over the face.",
+      "Correct: IV lines, drains and catheters are gathered and moved with the patient so they are not dislodged.",
+      "Incorrect: Disconnecting lines risks losing access and contamination.",
+      "Incorrect: Tight lines can be pulled out."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative transfer"
+  },
+  {
+    "id": "POS-Q-0050",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 1,
+    "stem": "Where should a urinary catheter drainage bag be placed during transfer?",
+    "options": [
+      "Inside the stretcher pillowcase",
+      "Below the level of the bladder",
+      "On the patient’s chest",
+      "Above the patient’s head"
+    ],
+    "answer": 1,
+    "explanation": "Keep the urine bag below bladder level to prevent backflow.",
+    "optionRationales": [
+      "Incorrect: Inside a pillow hides it and may cause backflow.",
+      "Correct: Keeping the bag below the bladder prevents backflow of urine and infection.",
+      "Incorrect: On the chest is above the bladder, causing backflow.",
+      "Incorrect: Above the head causes backflow."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative transfer"
+  },
+  {
+    "id": "POS-Q-0051",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 2,
+    "stem": "What should be done right after the patient is placed on the stretcher?",
+    "options": [
+      "Remove the patient’s IV so it cannot be pulled out in transport",
+      "Leave the patient to help clean the room before transport",
+      "Lower the stretcher fully and leave the rails down for access",
+      "Raise the side rails and cover the patient with warm blankets"
+    ],
+    "answer": 3,
+    "explanation": "Raise the rails and keep the patient warm and covered after transfer.",
+    "optionRationales": [
+      "Incorrect: IV access is kept.",
+      "Incorrect: Patients are never left unattended.",
+      "Incorrect: Rails down risks a fall.",
+      "Correct: Raised rails prevent falls, and blankets keep the patient warm."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative transfer"
+  },
+  {
+    "id": "POS-Q-0052",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 3,
+    "stem": "A patient had spine surgery in the prone position. How are they usually moved to the stretcher?",
+    "options": [
+      "Left prone on the OR table until they are fully awake and can turn themselves",
+      "Lifted by two people under the arms and knees, with the head left unsupported",
+      "Turned onto their side on the OR table first, then asked to slide across by themselves",
+      "Log-rolled supine onto the stretcher, keeping the spine aligned"
+    ],
+    "answer": 3,
+    "explanation": "Prone patients are log-rolled supine onto the stretcher with the spine aligned.",
+    "optionRationales": [
+      "Incorrect: The team turns the patient; they are not left prone to wake.",
+      "Incorrect: Two-person lifts without head support are unsafe.",
+      "Incorrect: Patients are not asked to move themselves after spine surgery.",
+      "Correct: The patient is log-rolled as a unit onto the stretcher, keeping the spine aligned, with anesthesia controlling the head and airway."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative transfer"
+  },
+  {
+    "id": "POS-Q-0053",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 2,
+    "stem": "Why is a patient never left alone on the stretcher after leaving the OR table?",
+    "options": [
+      "They need help to fill in their discharge paperwork",
+      "They may be drowsy and at risk of falls or airway problems",
+      "They might take the warm blankets back to the ward",
+      "They might leave the OR area before the surgeon sees them"
+    ],
+    "answer": 1,
+    "explanation": "Recently anesthetized patients need constant supervision.",
+    "optionRationales": [
+      "Incorrect: Paperwork is not the reason.",
+      "Correct: Recently anesthetized patients can fall, vomit or have airway problems and need constant observation.",
+      "Incorrect: Blankets are not the reason.",
+      "Incorrect: Supervision is about safety, not leaving."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative transfer"
+  },
+  {
+    "id": "POS-Q-0054",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 1,
+    "stem": "Before the move to the stretcher, what must be checked about the stretcher and OR table?",
+    "options": [
+      "Both have clean sheets of the same color",
+      "Both have their side rails fully down",
+      "Both are locked and at the same height",
+      "Both are facing the door of the room"
+    ],
+    "answer": 2,
+    "explanation": "Lock both surfaces and level them before transfer.",
+    "optionRationales": [
+      "Incorrect: Sheet color does not matter.",
+      "Incorrect: The far stretcher rail should be up to stop the patient rolling off.",
+      "Correct: Locked wheels and level surfaces stop a gap opening during transfer.",
+      "Incorrect: Direction is not a safety check."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative transfer"
+  },
+  {
+    "id": "POS-Q-0055",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 2,
+    "stem": "During transport to recovery, which equipment may the patient need?",
+    "options": [
+      "The ESU, in case more cautery is needed",
+      "The back table with the used instruments",
+      "Oxygen and monitoring, as anesthesia directs",
+      "The surgical lights from the operating room"
+    ],
+    "answer": 2,
+    "explanation": "Patients may need oxygen and monitoring during transport, per anesthesia.",
+    "optionRationales": [
+      "Incorrect: The ESU is not taken to recovery.",
+      "Incorrect: Used instruments go to decontamination.",
+      "Correct: Anesthesia decides whether oxygen and monitoring are needed during transport.",
+      "Incorrect: Lights stay in the OR."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative transfer"
+  },
+  {
+    "id": "POS-Q-0056",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 3,
+    "stem": "Who gives the handoff report to the recovery (PACU) nurse when the patient arrives?",
+    "options": [
+      "The anesthesia provider and the circulator",
+      "The scrub alone, after counting the instruments",
+      "The patient’s family, who wait in the corridor",
+      "The housekeeping staff who clean the OR"
+    ],
+    "answer": 0,
+    "explanation": "Anesthesia and the circulator give the PACU handoff report.",
+    "optionRationales": [
+      "Correct: Anesthesia and the circulator give a structured handoff about the procedure, anesthesia, fluids, lines and concerns.",
+      "Incorrect: The scrub may add information but does not give the main handoff.",
+      "Incorrect: Families do not give clinical handoffs.",
+      "Incorrect: Housekeeping staff do not give clinical reports."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, patient handoff"
+  },
+  {
+    "id": "POS-Q-0057",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 2,
+    "stem": "A patient with an external fixator on the leg is being moved to the stretcher. What is important?",
+    "options": [
+      "Let the leg hang off the table while the body is moved first",
+      "Support the limb and frame together",
+      "Lift the patient by holding the fixator frame like a handle",
+      "Remove the fixator so the patient can be moved more easily"
+    ],
+    "answer": 1,
+    "explanation": "Support limbs with fixators; never lift by the frame.",
+    "optionRationales": [
+      "Incorrect: An unsupported limb strains the fracture and pins.",
+      "Correct: The limb and frame are supported together; the frame is not used as a handle.",
+      "Incorrect: Lifting by the frame stresses the pins and fracture.",
+      "Incorrect: The fixator is part of the treatment and stays on."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "POS-Q-0058",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 2,
+    "stem": "What should the team watch for as the anesthetized patient is moved onto the stretcher?",
+    "options": [
+      "The clock, so the transfer takes exactly one minute",
+      "The color of the drapes going into the linen bag",
+      "The number of instruments left on the back table",
+      "The airway, breathing and vital signs"
+    ],
+    "answer": 3,
+    "explanation": "Watch the airway and vital signs during transfer.",
+    "optionRationales": [
+      "Incorrect: Speed is not the goal; safety is.",
+      "Incorrect: Drape color is irrelevant.",
+      "Incorrect: Instruments are not the focus during transfer.",
+      "Correct: Movement can disturb breathing and blood pressure, so the airway and vital signs are watched."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative transfer"
+  },
+  {
+    "id": "POS-Q-0059",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 1,
+    "stem": "What device reduces friction when sliding a patient from the OR table to the stretcher?",
+    "options": [
+      "An arm board fastened to the side of the OR table",
+      "A Mayo stand placed between the table and stretcher",
+      "A slider board or air-assisted mattress",
+      "A pneumatic tourniquet cuff and its pressure tubing"
+    ],
+    "answer": 2,
+    "explanation": "Use lateral transfer devices to reduce friction and injury.",
+    "optionRationales": [
+      "Incorrect: An arm board supports an arm.",
+      "Incorrect: A Mayo stand is not a transfer aid.",
+      "Correct: Slider boards and air-assisted mattresses reduce friction and injury.",
+      "Incorrect: A tourniquet is not a transfer device."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, safe patient handling"
+  },
+  {
+    "id": "POS-Q-0060",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "difficulty": 1,
+    "stem": "When should a sharps container be replaced?",
+    "options": [
+      "Only when it is completely full to the top",
+      "Once a week, however full it is",
+      "When it is overflowing onto the counter",
+      "At the fill line (about three-quarters full)"
+    ],
+    "answer": 3,
+    "explanation": "Replace sharps containers at the fill line (about three-quarters full).",
+    "optionRationales": [
+      "Incorrect: Filling to the top makes items stick out and causes injuries.",
+      "Incorrect: Fill level decides replacement, not time.",
+      "Incorrect: Overflowing is a serious hazard.",
+      "Correct: Containers are closed and replaced at the fill line (about ¾ full) to prevent injuries."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard, sharps disposal"
+  },
+  {
+    "id": "POS-Q-0061",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "difficulty": 2,
+    "stem": "How should used suture needles be handled at the end of a case?",
+    "options": [
+      "Counted, then put in a needle counter",
+      "Wrapped in a sponge and put in the linen bag",
+      "Placed back in the suture packet and thrown in the trash",
+      "Left loose on the Mayo stand for the cleaning staff"
+    ],
+    "answer": 0,
+    "explanation": "Contain used needles in a needle counter or sharps container.",
+    "optionRationales": [
+      "Correct: Needles are accounted for and contained in a counter or sharps container.",
+      "Incorrect: Linen bags are not for sharps.",
+      "Incorrect: Packets in regular trash can be punctured.",
+      "Incorrect: Loose needles injure staff."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard, sharps disposal"
+  },
+  {
+    "id": "POS-Q-0062",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "difficulty": 2,
+    "stem": "Which practice is NOT acceptable when disposing of sharps?",
+    "options": [
+      "Pushing sharps into a full container by hand",
+      "Keeping the container upright and close by",
+      "Using a one-handed technique to drop sharps in",
+      "Closing the container lid before it is moved"
+    ],
+    "answer": 0,
+    "explanation": "Never put hands into, or force items into, sharps containers.",
+    "optionRationales": [
+      "Correct: Reaching into or pressing down on sharps containers causes needlesticks.",
+      "Incorrect: Upright, nearby containers are correct.",
+      "Incorrect: One-handed disposal is safe.",
+      "Incorrect: Closing before moving is correct."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard, sharps disposal"
+  },
+  {
+    "id": "POS-Q-0063",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "difficulty": 3,
+    "stem": "A needlestick happens while the scrub is clearing the Mayo stand. What should be done first?",
+    "options": [
+      "Squeeze the wound hard and finish the cleanup before saying anything",
+      "Cover it with a bandage and report it at the end of the shift",
+      "Wash it with soap and water, then report it at once",
+      "Soak the finger in bleach to kill any virus present in the wound"
+    ],
+    "answer": 2,
+    "explanation": "After a sharps injury: wash with soap and water and report immediately.",
+    "optionRationales": [
+      "Incorrect: Squeezing is not recommended and delay is harmful.",
+      "Incorrect: Delaying reporting delays possible prophylaxis.",
+      "Correct: Immediate washing and prompt reporting allow evaluation and post-exposure treatment if needed.",
+      "Incorrect: Bleach damages tissue and is not recommended."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard, exposure incidents"
+  },
+  {
+    "id": "POS-Q-0064",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "difficulty": 1,
+    "stem": "Where do broken glass ampules from the field go?",
+    "options": [
+      "Into a paper recycling bin",
+      "Into a sharps container",
+      "Into the suction canister",
+      "Into the linen bag"
+    ],
+    "answer": 1,
+    "explanation": "Broken glass, including ampules, goes in a sharps container.",
+    "optionRationales": [
+      "Incorrect: Recycling bins are not for contaminated sharps.",
+      "Correct: Broken glass is a sharp and goes in a puncture-resistant sharps container.",
+      "Incorrect: Canisters are not for sharps.",
+      "Incorrect: Linen bags can be punctured."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard, sharps disposal"
+  },
+  {
+    "id": "POS-Q-0065",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "difficulty": 2,
+    "stem": "Why should the scrub never recap a used needle with two hands?",
+    "options": [
+      "Two-handed recapping often causes needlesticks",
+      "Recapping makes the needle impossible to count afterward",
+      "Recapping wastes the plastic caps the facility needs",
+      "Recapping blunts the needle so it cannot be used again"
+    ],
+    "answer": 0,
+    "explanation": "Never recap two-handed; use a one-handed scoop or a safety device.",
+    "optionRationales": [
+      "Correct: Guiding a cap with one hand toward a needle held in the other causes needlesticks.",
+      "Incorrect: Counting is not the reason.",
+      "Incorrect: Cost is not the reason.",
+      "Incorrect: Needles are not reused."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard, sharps safety"
+  },
+  {
+    "id": "POS-Q-0066",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "difficulty": 2,
+    "stem": "Before instruments are sent to decontamination, who removes disposable sharps from the trays?",
+    "options": [
+      "Nobody, because the washer removes the sharps on its own",
+      "The person who used them (the scrub) at the point of use",
+      "The circulator, after the trays reach sterile processing",
+      "The decontamination staff, who are trained to find them"
+    ],
+    "answer": 1,
+    "explanation": "The user removes disposable sharps at the point of use.",
+    "optionRationales": [
+      "Incorrect: Washers do not remove sharps.",
+      "Correct: The user removes disposable sharps before trays leave the OR.",
+      "Incorrect: Sharps are removed in the OR, not later.",
+      "Incorrect: Leaving sharps for decontamination staff causes injuries."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sharps safety"
+  },
+  {
+    "id": "POS-Q-0067",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "difficulty": 2,
+    "stem": "Which waste goes in a red biohazard (regulated medical waste) bag?",
+    "options": [
+      "Unopened supplies that are past their date",
+      "Items that would release blood if squeezed",
+      "Every item in the OR, however clean it is",
+      "All paper wrappers from the sterile supplies"
+    ],
+    "answer": 1,
+    "explanation": "Red bags are for items saturated with blood or OPIM, not all OR waste.",
+    "optionRationales": [
+      "Incorrect: Unopened expired supplies are not biohazardous.",
+      "Correct: Regulated medical waste includes items that would release blood or OPIM if compressed.",
+      "Incorrect: Putting everything in red bags is wasteful and costly.",
+      "Incorrect: Clean wrappers go in regular waste or recycling."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard, regulated waste"
+  },
+  {
+    "id": "POS-Q-0068",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "difficulty": 1,
+    "stem": "Where do clean paper wrappers from opened supplies go?",
+    "options": [
+      "The linen bag",
+      "The sharps container",
+      "Regular waste or recycling",
+      "The red biohazard bag"
+    ],
+    "answer": 2,
+    "explanation": "Clean wrappers go in regular waste or recycling.",
+    "optionRationales": [
+      "Incorrect: Linen bags are for reusable linen.",
+      "Incorrect: Sharps containers are for sharps.",
+      "Correct: Unsoiled wrappers are not biohazardous and go in regular waste or recycling.",
+      "Incorrect: Red bags are for blood-saturated items."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, waste management"
+  },
+  {
+    "id": "POS-Q-0069",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "difficulty": 2,
+    "stem": "How should used reusable linen be bagged after a case?",
+    "options": [
+      "Left on the OR table for the next case",
+      "Shaken out over the floor to check for instruments first",
+      "Rinsed in the scrub sink before being bagged",
+      "In a linen bag at the point of use, with little handling"
+    ],
+    "answer": 3,
+    "explanation": "Bag soiled linen at the point of use with minimal handling.",
+    "optionRationales": [
+      "Incorrect: Used linen is never reused for another patient.",
+      "Incorrect: Shaking spreads contamination (though linen is checked for instruments by feel per policy).",
+      "Incorrect: Rinsing in the OR spreads contamination.",
+      "Correct: Soiled linen is handled as little as possible and bagged where it is used."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard, contaminated laundry"
+  },
+  {
+    "id": "POS-Q-0070",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "difficulty": 3,
+    "stem": "Waste from a case using chemotherapy drugs (e.g., HIPEC) needs to be discarded. What is correct?",
+    "options": [
+      "Pour the remaining drug down the scrub sink drain",
+      "Put it in a red bag, the same as blood-soaked sponges",
+      "Put it in regular trash, because the drug was diluted",
+      "Use the designated hazardous drug waste containers"
+    ],
+    "answer": 3,
+    "explanation": "Chemotherapy waste goes in designated hazardous drug containers.",
+    "optionRationales": [
+      "Incorrect: Hazardous drugs are not poured down drains.",
+      "Incorrect: Chemo waste has its own stream, not regular red bags.",
+      "Incorrect: Diluted chemo is still hazardous.",
+      "Correct: Chemotherapy waste is hazardous drug waste and goes in designated (often yellow or black) containers per policy."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, hazardous drugs"
+  },
+  {
+    "id": "POS-Q-0071",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "difficulty": 2,
+    "stem": "How is fluid in suction canisters usually disposed of at the end of a case?",
+    "options": [
+      "By leaving it in the room for housekeeping to empty later",
+      "With a closed system or a solidifier, per policy",
+      "By pouring it into the scrub sink and rinsing the sink well",
+      "By pouring it into the linen bag so it soaks into the drapes"
+    ],
+    "answer": 1,
+    "explanation": "Dispose of suction fluid with a closed system or solidifier per policy.",
+    "optionRationales": [
+      "Incorrect: Waste is dealt with as part of turnover.",
+      "Correct: Closed suction systems or solidifiers reduce splash exposure and follow regulated waste rules.",
+      "Incorrect: Pouring fluid in a scrub sink risks splashes and is not standard.",
+      "Incorrect: Linen bags are not for fluids."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, waste management"
+  },
+  {
+    "id": "POS-Q-0072",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "difficulty": 1,
+    "stem": "Why should waste bags not be overfilled?",
+    "options": [
+      "Full bags make the room look too clean",
+      "Overfilled bags are cheaper to replace",
+      "Overfilled bags weigh too little to move",
+      "They can split or leak"
+    ],
+    "answer": 3,
+    "explanation": "Do not overfill waste bags; they can split and leak.",
+    "optionRationales": [
+      "Incorrect: Appearance is not the reason.",
+      "Incorrect: Cost is not the reason.",
+      "Incorrect: Weight is not the issue in that way.",
+      "Correct: Overfilled bags can tear and leak, exposing staff."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, waste management"
+  },
+  {
+    "id": "POS-Q-0073",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "difficulty": 2,
+    "stem": "Who is responsible for sorting OR waste into the right containers at the end of a case?",
+    "options": [
+      "The patient, before discharge",
+      "The surgeon, during the time out",
+      "Housekeeping, after the waste is mixed",
+      "The OR team, at the point of use"
+    ],
+    "answer": 3,
+    "explanation": "Sort waste at the point of use, by the people who generated it.",
+    "optionRationales": [
+      "Incorrect: Patients do not sort OR waste.",
+      "Incorrect: The time out is unrelated.",
+      "Incorrect: Sorting mixed waste later is unsafe.",
+      "Correct: Waste is separated correctly where it is generated, by the people who used it."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, waste management"
+  },
+  {
+    "id": "POS-Q-0074",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "difficulty": 2,
+    "stem": "A specimen container leaks onto the counter after a case. What should be done?",
+    "options": [
+      "Contain and clean the spill with PPE and a disinfectant, then report it",
+      "Leave it for housekeeping to clean during terminal cleaning",
+      "Wipe it with a paper towel without gloves, since it is only a small spill",
+      "Pour more formalin into the container to replace what leaked"
+    ],
+    "answer": 0,
+    "explanation": "Clean spills promptly with PPE and the right disinfectant, and report them.",
+    "optionRationales": [
+      "Correct: Spills of blood/OPIM or formalin are cleaned with PPE and the correct method, and reported per policy.",
+      "Incorrect: Spills are dealt with straight away.",
+      "Incorrect: Gloves and correct cleaning are always needed.",
+      "Incorrect: Adding fluid does not fix the leak or the spill."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard, spill cleanup"
+  },
+  {
+    "id": "POS-Q-0075",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "difficulty": 1,
+    "stem": "When does the surgical team debrief?",
+    "options": [
+      "Only after cases where a serious error happened",
+      "At the end of the procedure, before the patient leaves",
+      "The next day, at the weekly department meeting",
+      "At the start of the case, before the patient enters the room"
+    ],
+    "answer": 1,
+    "explanation": "Debrief at the end of every procedure, before the patient leaves.",
+    "optionRationales": [
+      "Incorrect: It is done after every case, not only after errors.",
+      "Correct: The debrief (sign-out) happens at the end of the procedure, while the team is still together.",
+      "Incorrect: Debrief happens at the end of each case.",
+      "Incorrect: Before the case is the briefing and time out."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, team communication"
+  },
+  {
+    "id": "POS-Q-0076",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "difficulty": 2,
+    "stem": "Which item is normally confirmed in the end-of-case sign-out?",
+    "options": [
+      "The patient’s home address and phone number",
+      "The surgeon’s plans for the weekend",
+      "The procedure, counts and specimen labels",
+      "The cost of every supply used during the case"
+    ],
+    "answer": 2,
+    "explanation": "Sign-out: procedure, counts, specimen labels, equipment problems, recovery concerns.",
+    "optionRationales": [
+      "Incorrect: Address details are not part of sign-out.",
+      "Incorrect: Personal plans are irrelevant.",
+      "Correct: Sign-out confirms the procedure performed, count status, specimen labeling and equipment issues.",
+      "Incorrect: Cost is not part of sign-out."
+    ],
+    "reference": "WHO Surgical Safety Checklist, sign-out"
+  },
+  {
+    "id": "POS-Q-0077",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "difficulty": 2,
+    "stem": "During the debrief, the scrub mentions that a retractor blade was bent. Why is this useful?",
+    "options": [
+      "So the patient can be charged for the damaged instrument",
+      "So the scrub does not have to count it at the next case",
+      "So the surgeon can be blamed for damaging it during the case",
+      "So the instrument is repaired and it does not happen again"
+    ],
+    "answer": 3,
+    "explanation": "Report equipment and instrument problems at the debrief so they are fixed.",
+    "optionRationales": [
+      "Incorrect: Patients are not charged for damaged instruments.",
+      "Incorrect: All instruments are still counted.",
+      "Incorrect: Debriefs are about improvement, not blame.",
+      "Correct: Reporting equipment problems at debrief gets them fixed and prevents repeat problems."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, team communication"
+  },
+  {
+    "id": "POS-Q-0078",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "difficulty": 2,
+    "stem": "The scrub noticed that the surgeon used a different suture from the one on the preference card. When is this best raised?",
+    "options": [
+      "At the debrief, so the preference card can be updated",
+      "Only if the surgeon asks the scrub about it directly",
+      "In the middle of closure, while the surgeon is suturing",
+      "Never, because preference cards cannot be changed"
+    ],
+    "answer": 0,
+    "explanation": "Use the debrief to update preference cards.",
+    "optionRationales": [
+      "Correct: The debrief is a good time to note preference card updates.",
+      "Incorrect: Staff should raise card updates without waiting to be asked.",
+      "Incorrect: Interrupting closure is a distraction.",
+      "Incorrect: Preference cards are updated when needs change."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "POS-Q-0079",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "difficulty": 3,
+    "stem": "Why is it important for every team member, including the scrub, to speak during the debrief?",
+    "options": [
+      "Speaking lets each person avoid blame for any mistakes",
+      "Only the scrub knows which instruments were used during the case",
+      "Each person may have seen problems or risks that others missed",
+      "It makes the debrief take longer, which shows it was done properly"
+    ],
+    "answer": 2,
+    "explanation": "Everyone contributes to the debrief to capture all safety issues.",
+    "optionRationales": [
+      "Incorrect: The aim is safety and learning, not avoiding blame.",
+      "Incorrect: Others also know which instruments were used.",
+      "Correct: Team-wide input captures safety issues and improvements that one person may not see.",
+      "Incorrect: Length is not the goal."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, team communication"
+  },
+  {
+    "id": "POS-Q-0080",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "difficulty": 2,
+    "stem": "At sign-out, the circulator reads the specimen label aloud. What should the team check?",
+    "options": [
+      "That the label color matches the surgeon’s preference card",
+      "That the specimen weighs exactly what was expected",
+      "That the patient name, specimen name and side are correct",
+      "That the label has been written in the surgeon’s handwriting"
+    ],
+    "answer": 2,
+    "explanation": "Confirm specimen labels aloud at sign-out.",
+    "optionRationales": [
+      "Incorrect: Label color is not the check.",
+      "Incorrect: Weight is not the check.",
+      "Correct: Reading labels aloud catches mislabeling, a major cause of errors.",
+      "Incorrect: Handwriting is not the check."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, specimen management"
+  },
+  {
+    "id": "POS-Q-0081",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "difficulty": 1,
+    "stem": "Which concern is often shared at the debrief for the recovery team?",
+    "options": [
+      "Key issues for the patient’s recovery",
+      "The price of the implants that were used",
+      "The surgeon’s schedule for the next day",
+      "Who will clean the room after the case"
+    ],
+    "answer": 0,
+    "explanation": "Share key recovery concerns at the debrief.",
+    "optionRationales": [
+      "Correct: Key concerns for recovery (e.g., airway, bleeding, positioning issues) are shared.",
+      "Incorrect: Price is unrelated to patient care.",
+      "Incorrect: The surgeon’s schedule is unrelated.",
+      "Incorrect: Room cleaning is not a recovery concern."
+    ],
+    "reference": "WHO Surgical Safety Checklist, sign-out"
+  },
+  {
+    "id": "POS-Q-0082",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "difficulty": 3,
+    "stem": "At the debrief, the circulator says the sponge count was corrected during the case. What should happen?",
+    "options": [
+      "The scrub counts again after the patient leaves",
+      "The team ignores it, since the count is now correct",
+      "The team confirms and documents the final count",
+      "The surgeon reopens the wound to check for sponges"
+    ],
+    "answer": 2,
+    "explanation": "Confirm and document final count status at sign-out.",
+    "optionRationales": [
+      "Incorrect: Counts are reconciled before the patient leaves.",
+      "Incorrect: Count events are documented, not ignored.",
+      "Correct: The team confirms and documents that the final count was reconciled.",
+      "Incorrect: Reopening is only if the count is unresolved and imaging suggests it."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, prevention of retained surgical items"
   }
 ]
