@@ -1538,5 +1538,841 @@
       "Incorrect: This is too fast for a resting adult."
     ],
     "reference": "Tortora – Principles of Anatomy and Physiology, respiratory physiology"
+  },
+  {
+    "id": "ANA-Q-0071",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "difficulty": 2,
+    "stem": "Which two ducts join to form the common bile duct?",
+    "options": [
+      "The pancreatic duct and the cystic duct",
+      "The common hepatic duct and the cystic duct",
+      "The cystic duct and the duodenal duct",
+      "The right and left hepatic ducts"
+    ],
+    "answer": 1,
+    "explanation": "Right + left hepatic ducts → common hepatic duct; + cystic duct → common bile duct.",
+    "optionRationales": [
+      "Incorrect: The pancreatic duct usually joins the CBD at the ampulla, not to form it.",
+      "Correct: The cystic duct from the gallbladder joins the common hepatic duct to form the common bile duct.",
+      "Incorrect: There is no \"duodenal duct\".",
+      "Incorrect: The right and left hepatic ducts join to form the common hepatic duct."
+    ],
+    "reference": "Fuller – Surgical Technology, general surgery – GI anatomy"
+  },
+  {
+    "id": "ANA-Q-0072",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "difficulty": 2,
+    "stem": "Where does the common bile duct empty into the GI tract?",
+    "options": [
+      "The terminal ileum, just before the ileocecal valve",
+      "The pyloric antrum of the stomach, just above the pylorus",
+      "The second part of the duodenum, at the ampulla of Vater",
+      "The first part of the jejunum, past the ligament of Treitz"
+    ],
+    "answer": 2,
+    "explanation": "Bile and pancreatic juice enter the 2nd part of the duodenum through the ampulla of Vater (sphincter of Oddi).",
+    "optionRationales": [
+      "Incorrect: The terminal ileum reabsorbs bile salts; bile does not enter there.",
+      "Incorrect: Bile does not enter the stomach normally.",
+      "Correct: The CBD and pancreatic duct open together at the ampulla of Vater (major duodenal papilla) in the second part of the duodenum.",
+      "Incorrect: The jejunum starts beyond the ligament of Treitz; bile enters earlier."
+    ],
+    "reference": "Fuller – Surgical Technology, general surgery – GI anatomy"
+  },
+  {
+    "id": "ANA-Q-0073",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "difficulty": 2,
+    "stem": "During an appendectomy, the surgeon follows the taeniae coli to find the appendix. Why does this work?",
+    "options": [
+      "The taeniae coli run along the mesentery that leads to the ileum",
+      "The taeniae coli end at the hepatic flexure next to the appendix",
+      "The taeniae coli surround the appendix tip like a band of muscle",
+      "The three taeniae coli meet at the base of the appendix on the cecum"
+    ],
+    "answer": 3,
+    "explanation": "The taeniae coli converge at the base of the appendix.",
+    "optionRationales": [
+      "Incorrect: They run on the colon wall, not along the small bowel mesentery.",
+      "Incorrect: They converge on the cecum, not the hepatic flexure.",
+      "Incorrect: They meet at the appendix base, not around its tip.",
+      "Correct: The three longitudinal muscle bands of the colon converge on the cecum at the base of the appendix."
+    ],
+    "reference": "Fuller – Surgical Technology, general surgery – GI anatomy"
+  },
+  {
+    "id": "ANA-Q-0074",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "difficulty": 1,
+    "stem": "Which part of the large intestine is joined to the ileum?",
+    "options": [
+      "The transverse colon",
+      "The cecum",
+      "The sigmoid colon",
+      "The rectum"
+    ],
+    "answer": 1,
+    "explanation": "The ileocecal valve joins the ileum to the cecum.",
+    "optionRationales": [
+      "Incorrect: The transverse colon lies between the hepatic and splenic flexures.",
+      "Correct: The ileum enters the cecum at the ileocecal valve.",
+      "Incorrect: The sigmoid joins the descending colon and rectum.",
+      "Incorrect: The rectum continues from the sigmoid."
+    ],
+    "reference": "Fuller – Surgical Technology, general surgery – GI anatomy"
+  },
+  {
+    "id": "ANA-Q-0075",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "difficulty": 3,
+    "stem": "During a liver resection with heavy bleeding, the surgeon places a clamp across the hepatoduodenal ligament (Pringle maneuver). Which structures are compressed?",
+    "options": [
+      "The hepatic veins and the inferior vena cava",
+      "The cystic artery, cystic duct and gallbladder neck",
+      "The hepatic artery, portal vein and common bile duct",
+      "The splenic artery, splenic vein and pancreatic duct"
+    ],
+    "answer": 2,
+    "explanation": "Pringle maneuver: clamping the portal triad in the hepatoduodenal ligament stops inflow to the liver.",
+    "optionRationales": [
+      "Incorrect: Hepatic veins drain into the IVC behind the liver, outside this ligament.",
+      "Incorrect: These are smaller gallbladder structures, not the ligament contents.",
+      "Correct: The hepatoduodenal ligament holds the portal triad: hepatic artery, portal vein and common bile duct, so clamping it cuts liver inflow.",
+      "Incorrect: Splenic vessels run near the pancreas, not in this ligament."
+    ],
+    "reference": "Fuller – Surgical Technology, hepatic surgery"
+  },
+  {
+    "id": "ANA-Q-0076",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "difficulty": 2,
+    "stem": "Which landmark marks the junction of the duodenum and the jejunum?",
+    "options": [
+      "The falciform ligament",
+      "The ileocecal valve",
+      "The pyloric sphincter",
+      "The ligament of Treitz"
+    ],
+    "answer": 3,
+    "explanation": "The ligament of Treitz marks the start of the jejunum.",
+    "optionRationales": [
+      "Incorrect: The falciform ligament attaches the liver to the anterior abdominal wall.",
+      "Incorrect: The ileocecal valve is between the ileum and cecum.",
+      "Incorrect: The pylorus is between the stomach and duodenum.",
+      "Correct: The suspensory ligament of the duodenum (Treitz) marks the duodenojejunal flexure."
+    ],
+    "reference": "Fuller – Surgical Technology, general surgery – GI anatomy"
+  },
+  {
+    "id": "ANA-Q-0077",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "difficulty": 1,
+    "stem": "What is the order of the parts of the small intestine, from stomach to colon?",
+    "options": [
+      "Duodenum, jejunum, ileum",
+      "Jejunum, duodenum, ileum",
+      "Ileum, jejunum, duodenum",
+      "Duodenum, ileum, jejunum"
+    ],
+    "answer": 0,
+    "explanation": "Small intestine: duodenum → jejunum → ileum.",
+    "optionRationales": [
+      "Correct: Food passes from the duodenum to the jejunum and then the ileum.",
+      "Incorrect: The duodenum comes first.",
+      "Incorrect: This is the reverse order.",
+      "Incorrect: The jejunum comes before the ileum."
+    ],
+    "reference": "Fuller – Surgical Technology, general surgery – GI anatomy"
+  },
+  {
+    "id": "ANA-Q-0078",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "difficulty": 2,
+    "stem": "In which quadrant of the abdomen is the spleen found?",
+    "options": [
+      "Right upper quadrant",
+      "Left lower quadrant",
+      "Right lower quadrant",
+      "Left upper quadrant"
+    ],
+    "answer": 3,
+    "explanation": "The spleen is in the LUQ under ribs 9–11; rib fractures there can injure it.",
+    "optionRationales": [
+      "Incorrect: The liver and gallbladder are in the right upper quadrant.",
+      "Incorrect: The sigmoid colon is in the left lower quadrant.",
+      "Incorrect: The appendix is in the right lower quadrant.",
+      "Correct: The spleen lies in the left upper quadrant, protected by the lower ribs (about ribs 9–11)."
+    ],
+    "reference": "Fuller – Surgical Technology, general surgery – GI anatomy"
+  },
+  {
+    "id": "ANA-Q-0079",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "difficulty": 3,
+    "stem": "During a Whipple procedure, the surgeon removes the head of the pancreas. Which structure wraps around it?",
+    "options": [
+      "The left lobe of the liver",
+      "The greater curvature of the stomach",
+      "The C-shaped loop of the duodenum",
+      "The splenic flexure of the colon"
+    ],
+    "answer": 2,
+    "explanation": "The head of the pancreas sits in the duodenal C-loop; the tail reaches toward the spleen.",
+    "optionRationales": [
+      "Incorrect: The liver lies above, not around the pancreatic head.",
+      "Incorrect: The stomach lies above and in front of the pancreas.",
+      "Correct: The pancreatic head sits in the curve of the duodenum, which is why a Whipple removes them together.",
+      "Incorrect: The splenic flexure is near the tail of the pancreas."
+    ],
+    "reference": "Fuller – Surgical Technology, pancreatic surgery"
+  },
+  {
+    "id": "ANA-Q-0080",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "difficulty": 2,
+    "stem": "Which artery supplies most of the small intestine?",
+    "options": [
+      "The superior mesenteric artery",
+      "The inferior mesenteric artery",
+      "The renal artery",
+      "The celiac trunk"
+    ],
+    "answer": 0,
+    "explanation": "Celiac = foregut; SMA = midgut; IMA = hindgut.",
+    "optionRationales": [
+      "Correct: The SMA supplies the midgut: most of the duodenum, the jejunum, ileum and colon up to about two-thirds of the transverse colon.",
+      "Incorrect: The IMA supplies the distal transverse, descending and sigmoid colon and upper rectum.",
+      "Incorrect: The renal artery supplies the kidney.",
+      "Incorrect: The celiac trunk supplies the stomach, liver, spleen and upper duodenum."
+    ],
+    "reference": "Fuller – Surgical Technology, general surgery – GI anatomy"
+  },
+  {
+    "id": "ANA-Q-0081",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "difficulty": 2,
+    "stem": "Where is McBurney’s point?",
+    "options": [
+      "One-third of the way from the right ASIS to the umbilicus",
+      "Two-thirds of the way from the umbilicus to the left ASIS",
+      "Halfway between the xiphoid process and the umbilicus",
+      "Just above the pubic bone, in the midline of the abdomen"
+    ],
+    "answer": 0,
+    "explanation": "McBurney’s point (right lower quadrant) guides the incision for open appendectomy.",
+    "optionRationales": [
+      "Correct: McBurney’s point lies one-third of the distance from the right anterior superior iliac spine toward the umbilicus, over the usual appendix base.",
+      "Incorrect: That is on the left side.",
+      "Incorrect: That point is in the epigastrium.",
+      "Incorrect: That is the suprapubic area."
+    ],
+    "reference": "Fuller – Surgical Technology, general surgery – GI anatomy"
+  },
+  {
+    "id": "ANA-Q-0082",
+    "category": "anatomy",
+    "subtopic": "III.A.3.c",
+    "difficulty": 2,
+    "stem": "What is the main function of bile?",
+    "options": [
+      "To emulsify fats so they can be digested",
+      "To break down proteins in the stomach",
+      "To neutralize acid in the large intestine",
+      "To absorb water from the digested food"
+    ],
+    "answer": 0,
+    "explanation": "Bile is made by the liver, stored in the gallbladder and emulsifies fats.",
+    "optionRationales": [
+      "Correct: Bile salts break fat into small droplets so lipase can digest it.",
+      "Incorrect: Proteins are broken down by pepsin and pancreatic enzymes.",
+      "Incorrect: Bicarbonate from the pancreas neutralizes acid in the duodenum.",
+      "Incorrect: Water is absorbed mainly in the intestines, not by bile."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, digestion"
+  },
+  {
+    "id": "ANA-Q-0083",
+    "category": "anatomy",
+    "subtopic": "III.A.3.c",
+    "difficulty": 2,
+    "stem": "Which hormone makes the gallbladder contract after a fatty meal?",
+    "options": [
+      "Gastrin",
+      "Glucagon",
+      "Cholecystokinin (CCK)",
+      "Insulin"
+    ],
+    "answer": 2,
+    "explanation": "CCK triggers gallbladder contraction, which is why fatty meals provoke biliary colic.",
+    "optionRationales": [
+      "Incorrect: Gastrin stimulates stomach acid.",
+      "Incorrect: Glucagon raises blood glucose.",
+      "Correct: CCK is released from the duodenum when fat arrives and makes the gallbladder contract.",
+      "Incorrect: Insulin lowers blood glucose."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, digestion"
+  },
+  {
+    "id": "ANA-Q-0084",
+    "category": "anatomy",
+    "subtopic": "III.A.3.c",
+    "difficulty": 3,
+    "stem": "After a resection of most of the terminal ileum, a patient will need lifelong vitamin B12 injections. Why?",
+    "options": [
+      "Vitamin B12 is made by the bacteria that live in the terminal ileum",
+      "The ileum makes intrinsic factor, which is needed to absorb vitamin B12",
+      "Vitamin B12 is absorbed in the terminal ileum, with intrinsic factor",
+      "Vitamin B12 is stored in the ileum and released into the blood as needed"
+    ],
+    "answer": 2,
+    "explanation": "B12 needs intrinsic factor (from the stomach) and is absorbed in the terminal ileum.",
+    "optionRationales": [
+      "Incorrect: B12 must be absorbed from the diet; gut bacteria do not supply it.",
+      "Incorrect: Intrinsic factor is made by parietal cells in the stomach.",
+      "Correct: Vitamin B12 bound to intrinsic factor is absorbed in the terminal ileum; removing it stops absorption.",
+      "Incorrect: B12 is stored mainly in the liver."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, absorption"
+  },
+  {
+    "id": "ANA-Q-0085",
+    "category": "anatomy",
+    "subtopic": "III.A.3.c",
+    "difficulty": 1,
+    "stem": "Where are most nutrients absorbed?",
+    "options": [
+      "The stomach",
+      "The small intestine",
+      "The esophagus",
+      "The large intestine"
+    ],
+    "answer": 1,
+    "explanation": "The small intestine absorbs most nutrients; the colon absorbs water.",
+    "optionRationales": [
+      "Incorrect: The stomach absorbs little (some alcohol and drugs).",
+      "Correct: The small intestine, with its villi, absorbs most nutrients.",
+      "Incorrect: The esophagus only transports food.",
+      "Incorrect: The large intestine absorbs mainly water and electrolytes."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, absorption"
+  },
+  {
+    "id": "ANA-Q-0086",
+    "category": "anatomy",
+    "subtopic": "III.A.3.c",
+    "difficulty": 2,
+    "stem": "Which cells in the pancreas produce insulin?",
+    "options": [
+      "Beta cells of the islets of Langerhans",
+      "Parietal cells of the pancreatic ducts",
+      "Alpha cells of the islets of Langerhans",
+      "Acinar cells of the exocrine pancreas"
+    ],
+    "answer": 0,
+    "explanation": "Islets: beta cells → insulin; alpha cells → glucagon. Acinar cells → digestive enzymes.",
+    "optionRationales": [
+      "Correct: Beta cells in the islets release insulin.",
+      "Incorrect: Parietal cells are in the stomach and make acid.",
+      "Incorrect: Alpha cells release glucagon.",
+      "Incorrect: Acinar cells make digestive enzymes."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, pancreas"
+  },
+  {
+    "id": "ANA-Q-0087",
+    "category": "anatomy",
+    "subtopic": "III.A.2.d",
+    "difficulty": 2,
+    "stem": "During an abdominal hysterectomy, why must the surgeon take care when clamping the uterine arteries?",
+    "options": [
+      "The bladder neck lies directly behind the uterine arteries",
+      "The ovaries are attached to the uterine arteries by a ligament",
+      "The ureters pass just beneath the uterine arteries near the cervix",
+      "The urethra runs beside the uterine arteries in the broad ligament"
+    ],
+    "answer": 2,
+    "explanation": "\"Water under the bridge\": the ureter runs under the uterine artery.",
+    "optionRationales": [
+      "Incorrect: The bladder lies in front of the uterus, not behind the arteries.",
+      "Incorrect: The ovarian ligament joins the ovary to the uterus, not the artery.",
+      "Correct: The ureter passes under the uterine artery (\"water under the bridge\"), so it can be clamped or tied by mistake.",
+      "Incorrect: The urethra is below the bladder, not in the broad ligament."
+    ],
+    "reference": "Fuller – Surgical Technology, gynecologic surgery – hysterectomy"
+  },
+  {
+    "id": "ANA-Q-0088",
+    "category": "anatomy",
+    "subtopic": "III.A.2.d",
+    "difficulty": 1,
+    "stem": "What is the functional unit of the kidney?",
+    "options": [
+      "The nephron",
+      "The neuron",
+      "The alveolus",
+      "The glomerulus alone"
+    ],
+    "answer": 0,
+    "explanation": "The nephron (glomerulus plus tubules) is the kidney’s functional unit.",
+    "optionRationales": [
+      "Correct: The nephron filters blood and forms urine.",
+      "Incorrect: The neuron is the functional unit of the nervous system.",
+      "Incorrect: The alveolus is in the lung.",
+      "Incorrect: The glomerulus is only the filtering part of the nephron."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, urinary system"
+  },
+  {
+    "id": "ANA-Q-0089",
+    "category": "anatomy",
+    "subtopic": "III.A.2.d",
+    "difficulty": 2,
+    "stem": "Where are the kidneys located?",
+    "options": [
+      "In the chest, just below the lungs and above the diaphragm",
+      "Inside the peritoneum, in front of the small intestine",
+      "Retroperitoneally, against the back wall at about T12–L3",
+      "In the pelvis, just above the bladder on both sides"
+    ],
+    "answer": 2,
+    "explanation": "The kidneys are retroperitoneal; the right sits slightly lower than the left.",
+    "optionRationales": [
+      "Incorrect: They are below the diaphragm.",
+      "Incorrect: They are retroperitoneal, not inside the peritoneum.",
+      "Correct: The kidneys lie behind the peritoneum, roughly from T12 to L3; the right is a little lower because of the liver.",
+      "Incorrect: They are high in the abdomen, not in the pelvis."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0090",
+    "category": "anatomy",
+    "subtopic": "III.A.2.d",
+    "difficulty": 2,
+    "stem": "What is the trigone of the bladder?",
+    "options": [
+      "The dome of the bladder that rises up as the bladder fills with urine",
+      "The muscle that forms the outer wall of the bladder around its body",
+      "The ligament that holds the bladder to the front of the pelvic wall",
+      "The triangle between the two ureteral openings and the urethral opening"
+    ],
+    "answer": 3,
+    "explanation": "The trigone is bounded by the two ureteral orifices and the urethral opening (seen at cystoscopy).",
+    "optionRationales": [
+      "Incorrect: The dome is the top of the bladder.",
+      "Incorrect: That is the detrusor muscle.",
+      "Incorrect: The bladder is attached by other ligaments; this is not the trigone.",
+      "Correct: The trigone is the smooth triangular area marked by the two ureteral orifices and the internal urethral orifice."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0091",
+    "category": "anatomy",
+    "subtopic": "III.A.2.d",
+    "difficulty": 3,
+    "stem": "During a TURP, the resectoscope passes through the urethra. Which part of the male urethra runs through the prostate?",
+    "options": [
+      "The spongy (penile) urethra",
+      "The membranous urethra",
+      "The bulbous urethra only",
+      "The prostatic urethra"
+    ],
+    "answer": 3,
+    "explanation": "Male urethra: prostatic → membranous → spongy (penile).",
+    "optionRationales": [
+      "Incorrect: The spongy urethra runs through the penis.",
+      "Incorrect: The membranous urethra passes through the pelvic floor below the prostate.",
+      "Incorrect: The bulbous urethra is part of the spongy urethra.",
+      "Correct: The prostatic urethra passes through the prostate just below the bladder neck; TURP removes tissue around it."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0092",
+    "category": "anatomy",
+    "subtopic": "III.A.2.d",
+    "difficulty": 2,
+    "stem": "Which glands sit on top of the kidneys?",
+    "options": [
+      "The thyroid glands",
+      "The adrenal glands",
+      "The parathyroid glands",
+      "The pituitary glands"
+    ],
+    "answer": 1,
+    "explanation": "The adrenal glands sit on the kidneys and make cortisol, aldosterone and epinephrine.",
+    "optionRationales": [
+      "Incorrect: The thyroid is in the neck.",
+      "Correct: The adrenal (suprarenal) glands sit on the upper pole of each kidney.",
+      "Incorrect: The parathyroids are behind the thyroid.",
+      "Incorrect: The pituitary is at the base of the brain."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0093",
+    "category": "anatomy",
+    "subtopic": "III.A.2.d",
+    "difficulty": 2,
+    "stem": "At the renal hilum, what is the usual front-to-back order of the main structures?",
+    "options": [
+      "Renal artery, renal vein, renal pelvis",
+      "Renal vein, renal artery, renal pelvis",
+      "Renal artery, renal pelvis, renal vein",
+      "Renal pelvis, renal artery, renal vein"
+    ],
+    "answer": 1,
+    "explanation": "Renal hilum front to back: Vein, Artery, Pelvis (VAP).",
+    "optionRationales": [
+      "Incorrect: The vein is the most anterior.",
+      "Correct: From front to back: vein, artery, pelvis (VAP).",
+      "Incorrect: The pelvis is the most posterior.",
+      "Incorrect: This is the reverse order."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0094",
+    "category": "anatomy",
+    "subtopic": "III.A.3.d",
+    "difficulty": 2,
+    "stem": "What is the minimum acceptable urine output for an adult during surgery?",
+    "options": [
+      "About 0.5 mL/kg per hour (roughly 30 mL per hour)",
+      "About 50 mL/kg per hour (roughly 3.5 L per hour)",
+      "About 0.05 mL/kg per hour (roughly 3 mL per hour)",
+      "About 5 mL/kg per hour (roughly 350 mL per hour)"
+    ],
+    "answer": 0,
+    "explanation": "Urine output ≥ 0.5 mL/kg/hr (about 30 mL/hr) indicates adequate renal perfusion.",
+    "optionRationales": [
+      "Correct: Output of about 0.5 mL/kg/hr (≈30 mL/hr in an adult) suggests adequate kidney perfusion.",
+      "Incorrect: This is impossibly high.",
+      "Incorrect: This would be dangerously low.",
+      "Incorrect: This is far higher than the minimum needed."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, renal physiology"
+  },
+  {
+    "id": "ANA-Q-0095",
+    "category": "anatomy",
+    "subtopic": "III.A.3.d",
+    "difficulty": 2,
+    "stem": "What does antidiuretic hormone (ADH) do?",
+    "options": [
+      "Makes the kidneys reabsorb more water, so less urine is made",
+      "Makes the kidneys release glucose into the urine",
+      "Makes the bladder contract so that it empties fully",
+      "Makes the kidneys excrete more water, so more urine is made"
+    ],
+    "answer": 0,
+    "explanation": "ADH conserves water; stress and surgery raise ADH and reduce urine output.",
+    "optionRationales": [
+      "Correct: ADH increases water reabsorption in the collecting ducts, concentrating the urine.",
+      "Incorrect: ADH does not cause glucose loss.",
+      "Incorrect: ADH does not control bladder contraction.",
+      "Incorrect: That is the opposite effect."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, renal physiology"
+  },
+  {
+    "id": "ANA-Q-0096",
+    "category": "anatomy",
+    "subtopic": "III.A.3.d",
+    "difficulty": 3,
+    "stem": "Why can a patient with low blood pressure during surgery produce very little urine?",
+    "options": [
+      "Anesthesia drugs block the ureters, so no urine reaches the bladder",
+      "Low pressure makes the bladder sphincter close tightly and hold urine",
+      "Low pressure makes the kidneys release more water into the urine",
+      "Reduced blood flow to the kidneys lowers glomerular filtration"
+    ],
+    "answer": 3,
+    "explanation": "Urine output reflects kidney perfusion, so it is watched as a sign of circulation.",
+    "optionRationales": [
+      "Incorrect: Anesthetics do not block the ureters.",
+      "Incorrect: The issue is production, not retention.",
+      "Incorrect: Low pressure decreases, not increases, urine formation.",
+      "Correct: Filtration depends on blood pressure in the glomeruli; hypotension reduces filtration and urine output."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, renal physiology"
+  },
+  {
+    "id": "ANA-Q-0097",
+    "category": "anatomy",
+    "subtopic": "III.A.3.d",
+    "difficulty": 1,
+    "stem": "Which organ filters the blood to form urine?",
+    "options": [
+      "The liver",
+      "The bladder",
+      "The kidney",
+      "The ureter"
+    ],
+    "answer": 2,
+    "explanation": "Kidneys filter; ureters carry; bladder stores; urethra empties.",
+    "optionRationales": [
+      "Incorrect: The liver processes toxins and makes bile.",
+      "Incorrect: The bladder stores urine.",
+      "Correct: The kidneys filter blood and form urine.",
+      "Incorrect: The ureters carry urine from the kidneys to the bladder."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, urinary system"
+  },
+  {
+    "id": "ANA-Q-0098",
+    "category": "anatomy",
+    "subtopic": "III.A.3.d",
+    "difficulty": 2,
+    "stem": "Which hormone system raises blood pressure when the kidneys sense low blood flow?",
+    "options": [
+      "The parathyroid hormone system",
+      "The renin–angiotensin–aldosterone system",
+      "The insulin–glucagon system",
+      "The thyroid hormone system"
+    ],
+    "answer": 1,
+    "explanation": "Renin–angiotensin–aldosterone raises blood pressure and volume.",
+    "optionRationales": [
+      "Incorrect: PTH regulates calcium.",
+      "Correct: Low renal perfusion releases renin, leading to angiotensin II (vasoconstriction) and aldosterone (salt and water retention).",
+      "Incorrect: Insulin and glucagon regulate glucose.",
+      "Incorrect: Thyroid hormones regulate metabolism."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, renal physiology"
+  },
+  {
+    "id": "ANA-Q-0099",
+    "category": "anatomy",
+    "subtopic": "III.A.2.m",
+    "difficulty": 2,
+    "stem": "Which part of the fallopian tube is the most common site of an ectopic pregnancy?",
+    "options": [
+      "The fundus",
+      "The ampulla",
+      "The cervix",
+      "The fimbriae"
+    ],
+    "answer": 1,
+    "explanation": "Fertilization and most ectopic pregnancies occur in the ampulla.",
+    "optionRationales": [
+      "Incorrect: The fundus is the top of the uterus.",
+      "Correct: Most tubal pregnancies implant in the ampulla, the widest part, where fertilization usually occurs.",
+      "Incorrect: The cervix is part of the uterus, not the tube.",
+      "Incorrect: The fimbriae are the finger-like ends near the ovary."
+    ],
+    "reference": "Fuller – Surgical Technology, obstetric and gynecologic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0100",
+    "category": "anatomy",
+    "subtopic": "III.A.2.m",
+    "difficulty": 2,
+    "stem": "Which ligament carries the ovarian artery and vein?",
+    "options": [
+      "The round ligament of the uterus",
+      "The infundibulopelvic (suspensory) ligament",
+      "The uterosacral ligament",
+      "The ovarian (utero-ovarian) ligament"
+    ],
+    "answer": 1,
+    "explanation": "The IP (suspensory) ligament carries the ovarian vessels and is clamped in an oophorectomy.",
+    "optionRationales": [
+      "Incorrect: The round ligament runs to the inguinal canal and has no major vessels.",
+      "Correct: The infundibulopelvic ligament runs from the ovary to the pelvic wall and carries the ovarian vessels.",
+      "Incorrect: The uterosacral ligaments support the cervix.",
+      "Incorrect: The ovarian ligament joins the ovary to the uterus."
+    ],
+    "reference": "Fuller – Surgical Technology, obstetric and gynecologic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0101",
+    "category": "anatomy",
+    "subtopic": "III.A.2.m",
+    "difficulty": 3,
+    "stem": "During a culdocentesis or a vaginal procedure, the surgeon refers to the \"pouch of Douglas\". Where is it?",
+    "options": [
+      "Between the rectum and the sacrum, outside the peritoneum",
+      "Between the bladder and the uterus, in front of the cervix",
+      "Between the ovary and the fallopian tube, inside the broad ligament",
+      "Between the uterus and the rectum, the lowest point of the peritoneal cavity"
+    ],
+    "answer": 3,
+    "explanation": "Fluid or blood in the pelvis collects in the pouch of Douglas (rectouterine pouch).",
+    "optionRationales": [
+      "Incorrect: The presacral space is outside the peritoneum.",
+      "Incorrect: That is the vesicouterine pouch.",
+      "Incorrect: This is within the broad ligament, not a peritoneal pouch.",
+      "Correct: The rectouterine pouch (pouch of Douglas) is the lowest part of the female peritoneal cavity, where fluid collects."
+    ],
+    "reference": "Fuller – Surgical Technology, obstetric and gynecologic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0102",
+    "category": "anatomy",
+    "subtopic": "III.A.2.m",
+    "difficulty": 1,
+    "stem": "What are the three main parts of the uterus?",
+    "options": [
+      "Fimbriae, ampulla and isthmus",
+      "Cortex, medulla and hilum",
+      "Fundus, body and cervix",
+      "Labia, vestibule and vagina"
+    ],
+    "answer": 2,
+    "explanation": "Uterus: fundus (top), body and cervix (neck opening into the vagina).",
+    "optionRationales": [
+      "Incorrect: These are parts of the fallopian tube.",
+      "Incorrect: These are parts of the kidney or ovary.",
+      "Correct: The uterus has a fundus (top), body and cervix (neck).",
+      "Incorrect: These are external genital and vaginal structures."
+    ],
+    "reference": "Fuller – Surgical Technology, obstetric and gynecologic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0103",
+    "category": "anatomy",
+    "subtopic": "III.A.2.m",
+    "difficulty": 2,
+    "stem": "Which structures run in the spermatic cord?",
+    "options": [
+      "The urethra, prostate and seminal vesicles",
+      "The vas deferens, testicular artery and pampiniform venous plexus",
+      "The epididymis, testis and tunica vaginalis",
+      "The ureter, inguinal ligament and iliac vein"
+    ],
+    "answer": 1,
+    "explanation": "Hernia repair takes care to protect the spermatic cord and its vas deferens and vessels.",
+    "optionRationales": [
+      "Incorrect: These lie inside the pelvis, not in the cord.",
+      "Correct: The spermatic cord holds the vas deferens, testicular artery, pampiniform plexus, nerves and lymphatics.",
+      "Incorrect: These are in the scrotum, not the cord.",
+      "Incorrect: These do not travel in the spermatic cord."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0104",
+    "category": "anatomy",
+    "subtopic": "III.A.2.m",
+    "difficulty": 2,
+    "stem": "Which structure is cut and tied in a vasectomy?",
+    "options": [
+      "The seminal vesicle",
+      "The urethra",
+      "The epididymis",
+      "The vas deferens"
+    ],
+    "answer": 3,
+    "explanation": "Vasectomy divides the vas deferens so sperm cannot reach the ejaculate.",
+    "optionRationales": [
+      "Incorrect: The seminal vesicles are inside the pelvis.",
+      "Incorrect: The urethra carries urine and semen and is not cut.",
+      "Incorrect: The epididymis is not the structure divided.",
+      "Correct: A vasectomy interrupts the vas deferens so sperm cannot reach the ejaculate."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0105",
+    "category": "anatomy",
+    "subtopic": "III.A.2.m",
+    "difficulty": 2,
+    "stem": "Through which structure does the round ligament of the uterus leave the abdomen?",
+    "options": [
+      "The obturator foramen",
+      "The sciatic notch",
+      "The femoral canal",
+      "The inguinal canal"
+    ],
+    "answer": 3,
+    "explanation": "In females, the inguinal canal contains the round ligament.",
+    "optionRationales": [
+      "Incorrect: The obturator foramen carries the obturator nerve and vessels.",
+      "Incorrect: The sciatic notch carries the sciatic nerve.",
+      "Incorrect: The femoral canal lies below the inguinal ligament.",
+      "Correct: The round ligament passes through the inguinal canal to the labium majus (like the spermatic cord in males)."
+    ],
+    "reference": "Fuller – Surgical Technology, obstetric and gynecologic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0106",
+    "category": "anatomy",
+    "subtopic": "III.A.3.m",
+    "difficulty": 2,
+    "stem": "Which hormone does a pregnancy test detect?",
+    "options": [
+      "Follicle-stimulating hormone (FSH)",
+      "Human chorionic gonadotropin (hCG)",
+      "Oxytocin",
+      "Testosterone"
+    ],
+    "answer": 1,
+    "explanation": "Pregnancy tests detect hCG, made by the developing placenta.",
+    "optionRationales": [
+      "Incorrect: FSH stimulates ovarian follicles.",
+      "Correct: hCG is made by the developing placenta and is the basis of pregnancy tests.",
+      "Incorrect: Oxytocin causes uterine contraction and milk let-down.",
+      "Incorrect: Testosterone is the main male sex hormone."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, pregnancy"
+  },
+  {
+    "id": "ANA-Q-0107",
+    "category": "anatomy",
+    "subtopic": "III.A.3.m",
+    "difficulty": 3,
+    "stem": "Why do undescended testes often have reduced sperm production if left untreated?",
+    "options": [
+      "Sperm production needs a temperature slightly below core body temperature",
+      "Sperm production needs the high pressure found only in the scrotum",
+      "Undescended testes cannot receive any blood supply in the abdomen",
+      "Testosterone is destroyed by the warmth inside the abdominal cavity"
+    ],
+    "answer": 0,
+    "explanation": "The scrotum keeps the testes cooler; orchiopexy is done early to protect fertility and allow cancer checks.",
+    "optionRationales": [
+      "Correct: Spermatogenesis works best a few degrees below body temperature, which the scrotum provides.",
+      "Incorrect: Pressure is not the factor.",
+      "Incorrect: They have a blood supply; temperature is the problem.",
+      "Incorrect: Testosterone is not destroyed by body temperature."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, male reproductive physiology"
+  },
+  {
+    "id": "ANA-Q-0108",
+    "category": "anatomy",
+    "subtopic": "III.A.3.m",
+    "difficulty": 2,
+    "stem": "Which hormone causes the uterus to contract during labor and after delivery?",
+    "options": [
+      "Oxytocin",
+      "Estrogen",
+      "Prolactin",
+      "Progesterone"
+    ],
+    "answer": 0,
+    "explanation": "Oxytocin contracts the uterus; it is a positive-feedback hormone in labor.",
+    "optionRationales": [
+      "Correct: Oxytocin from the posterior pituitary stimulates uterine contractions; it is given after delivery of the baby to reduce bleeding.",
+      "Incorrect: Estrogen prepares the uterus but is not the contraction trigger.",
+      "Incorrect: Prolactin drives milk production.",
+      "Incorrect: Progesterone relaxes the uterus during pregnancy."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, labor"
   }
 ]
