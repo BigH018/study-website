@@ -92,7 +92,7 @@ function MockSetup({ questions }: { questions: Question[] }) {
 
       {n < length && (
         <p className="mt-4 rounded-xl bg-amber-50 p-3 text-sm text-amber-900">
-          The question bank only has {questions.length} questions so far, so this mock will have {n}. Content is added in Stage 3.
+          {questions.length} questions are available so far, so this mock will have {n}. More categories are added as each one passes its accuracy check; see the “In bank” column above.
         </p>
       )}
       <ul className="mt-5 list-disc space-y-1 pl-5 text-sm text-slate-600">
