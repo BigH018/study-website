@@ -713,7 +713,7 @@ One ordered list. Work top to bottom: tick a step only when it is fully done, th
 #### Next (in order)
 
 1. [x] **Sign in with Google to sync progress** (built and tested 2026-12-05, session 3; design in §6.17). Firebase setup verified against the live project (API key valid, Google provider enabled, authorized domains include bigh018.github.io + localhost, Firestore refuses unauthenticated reads with 403). Config moved to `.env.local` (gitignored) and `firebase-config.txt` deleted. Unit tests 35/35, sync E2E 8/8 (twice), existing E2E 55 pass / 17 skipped, validate 0/0, lint and build clean. **Not yet active on the live site. Harry must do the 3 steps in §12 first** (add the repo secrets, try a real Google sign-in on the PC and the iPad, then redeploy).
-2. [ ] **Preoperative Care** (200 Q target), through the routine above.
+2. [ ] **Preoperative Care** (200 Q target), through the routine above. **Content written 2026-12-05 (session 3), routine step 1 done:** 200 Q (all 27 tasks; keys 50/50/50/50; difficulty 53/108/39; key-longest under 30%), 138 cards, 40 cloze, 5 sets, full notes (11 sections, quiz links for all 27 tasks). Generators: `scripts/authoring/preop-b1…b6.mjs`, `preop-cards.mjs`, `preop-cloze-match.mjs`. **Waiting for routine step 2 (Harry's quality review on the iPad: `npm run dev -- --host`)**, then the independent review (§7) and push.
 3. [ ] **Anatomy & Physiology** (200 Q).
 4. [ ] **Equipment, Sterilization & Maintenance** (180 Q).
 5. [ ] **Postoperative Procedures** (120 Q).
@@ -727,7 +727,7 @@ Running alongside the category steps: bring case walkthroughs up to about 10 in 
 
 | Category | Questions (current / target) | Flashcards (current / ~target) | Cloze (current / ~40) | Match sets | Notes | ECO leaf codes covered |
 |---|---|---|---|---|---|---|
-| preop | **200 / 200** (unreviewed) | 3 / 120 | 3 / 40 | 1 | stub | **27 / 27** |
+| preop | **200 / 200** (unreviewed) | 138 / 120 ✓ | 40 / 40 ✓ | 5 ✓ | ✓ full (11 sections), unreviewed | **27 / 27** |
 | intraop | **550 / 550** ✓ reviewed | 190 / 150 ✓ | 40 / 40 ✓ | 6 ✓ | ✓ full, reviewed | 29 / 29 |
 | postop | 3 / 120 | 3 / 80 | 3 / 40 | 1 | stub | 3 / 18 |
 | admin | 3 / 100 | 3 / 80 | 3 / 40 | 1 | stub | 3 / 13 |
@@ -735,7 +735,7 @@ Running alongside the category steps: bring case walkthroughs up to about 10 in 
 | anatomy | 3 / 200 | 3 / 150 | 3 / 40 | 1 | stub | 3 / 33 |
 | micro | **80 / 80** ✓ reviewed | 84 / 80 ✓ | 43 / 40 ✓ | 5 ✓ | ✓ full, reviewed | **6 / 6** |
 | pharm | 3 / 80 | 3 / 100 | 3 / 40 | 1 | stub | 3 / 5 |
-| **Total** | **845 / 1510** | **292 / ~1000** | **101 / 320** | **17** | **2 / 8 full** | **77 / 139** (question coverage) |
+| **Total** | **845 / 1510** | **427 / ~1000** | **138 / 320** | **21** | **3 / 8 full** | **77 / 139** (question coverage) |
 
 Case walkthroughs: 4 / ~10 (CASE-001 lap chole, CASE-002 C-section: 5 steps each, re-checked 2026-12-05, no changes; CASE-003 lap appendectomy, CASE-004 TKA: 9 steps each, from `scripts/authoring/intraop-cases.mjs`).
 The 24 Stage 1 sample questions (and the sample cards, cloze, match sets and cases) **are kept as real content** (Harry, 2026-12-05). They count toward targets, must pass the finished validator (delete any that fail), and go through Stage 4 review like everything else.
@@ -797,6 +797,6 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 3. **Deploy:** `git push origin main` (or re-run the workflow), `gh run watch`. Then on the live site sign in on the PC, then on the iPad (Safari) with the same account, and check that a question answered on one shows on the other (Settings → "Sync now" forces it). Then tell the friend: Settings → Sync across devices.
 - Optional hardening: restrict the API key to HTTP referrers `bigh018.github.io/*` and `localhost:*` in Google Cloud Console → APIs & Services → Credentials (the key is visible in the built site by design; the Firestore rules protect the data).
 
-**Exact next step for Claude:** roadmap §10 step 2, **Preoperative Care**, **in progress**: all **200 questions are merged** (b1–b6, `scripts/authoring/preop-b1…b6.mjs`; keys 50/50/50/50, difficulty 53/108/39, 27/27 tasks, validator clean; unreviewed). Still to write: flashcards (~117 more, target 120), cloze (~37 more, target 40), 4–5 match/sort sets, full notes (`src/notes/preop.md`, one `##` per task group with "Quiz me" links), then Harry's quality review → independent review (§7) → `apply-review` → push. Per-task question counts: `npm run validate -- --verbose`.
+**Exact next step for Claude:** Preop content is complete and waits for Harry's review (roadmap step 2, routine step 2). Meanwhile continue with roadmap step 3, **Anatomy & Physiology** (200 Q over 33 leaf codes: III.A.1, III.A.2.a–n, III.A.3.a–n, III.A.4.a–d; see docs/content-outline.md §6), same workflow: plan per-code targets weighted to surgical relevance, write `scripts/authoring/anatomy-b*.mjs` (keep `content-batches/anatomy-state.json`; existing ANA keys from `merge-batch --dry-run`), lengthen distractors until each batch ≤ 30% key-longest, merge, validate, commit per batch. After Harry approves Preop: spawn the independent reviewers (§7; e.g., 3 for questions by ID range + 1 for cards/cloze/sets/notes), `npm run apply-review`, push.
 
 Useful commands: `npm run validate -- --verbose` (questions per ECO task), `npm run merge-batch`, `npm run apply-review`, and `npm run dev -- --host` (Harry reviews on the iPad). The per-ECO-task targets used for Intraop are in git history (commit ed6d075, §12); plan each new category's targets the same way, weighting the high-yield tasks.
