@@ -38,5 +38,263 @@
         "right": "Removing large volumes of abdominal fluid"
       }
     ]
+  },
+  {
+    "id": "INT-M-002",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "match",
+    "title": "Sutures and their uses",
+    "instructions": "Match each suture to a typical use.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "Polypropylene (Prolene)",
+        "right": "Vascular anastomosis"
+      },
+      {
+        "id": "p2",
+        "left": "Polydioxanone (PDS)",
+        "right": "Fascia closure in a slow healer"
+      },
+      {
+        "id": "p3",
+        "left": "Poliglecaprone 25 (Monocryl)",
+        "right": "Subcuticular skin closure"
+      },
+      {
+        "id": "p4",
+        "left": "Nylon (Ethilon)",
+        "right": "Interrupted skin sutures to be removed"
+      },
+      {
+        "id": "p5",
+        "left": "Stainless steel wire",
+        "right": "Sternal closure"
+      },
+      {
+        "id": "p6",
+        "left": "Braided polyester (Ethibond)",
+        "right": "Pledgeted heart valve sutures"
+      }
+    ]
+  },
+  {
+    "id": "INT-M-003",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "kind": "sort",
+    "title": "Methods of hemostasis",
+    "instructions": "Sort each method into mechanical, thermal or chemical.",
+    "buckets": [
+      {
+        "id": "mech",
+        "label": "Mechanical"
+      },
+      {
+        "id": "therm",
+        "label": "Thermal"
+      },
+      {
+        "id": "chem",
+        "label": "Chemical"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "label": "Ligating clips",
+        "bucket": "mech"
+      },
+      {
+        "id": "i2",
+        "label": "Bone wax",
+        "bucket": "mech"
+      },
+      {
+        "id": "i3",
+        "label": "Suture ligature",
+        "bucket": "mech"
+      },
+      {
+        "id": "i4",
+        "label": "Bipolar electrosurgery",
+        "bucket": "therm"
+      },
+      {
+        "id": "i5",
+        "label": "Ultrasonic (harmonic) scalpel",
+        "bucket": "therm"
+      },
+      {
+        "id": "i6",
+        "label": "Argon beam coagulator",
+        "bucket": "therm"
+      },
+      {
+        "id": "i7",
+        "label": "Topical thrombin",
+        "bucket": "chem"
+      },
+      {
+        "id": "i8",
+        "label": "Epinephrine in local anesthetic",
+        "bucket": "chem"
+      }
+    ]
+  },
+  {
+    "id": "INT-M-004",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "kind": "match",
+    "title": "Incisions and procedures",
+    "instructions": "Match each incision to the procedure it is typically used for.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "McBurney",
+        "right": "Open appendectomy"
+      },
+      {
+        "id": "p2",
+        "left": "Pfannenstiel",
+        "right": "Cesarean section"
+      },
+      {
+        "id": "p3",
+        "left": "Right subcostal",
+        "right": "Open cholecystectomy"
+      },
+      {
+        "id": "p4",
+        "left": "Median sternotomy",
+        "right": "Coronary artery bypass"
+      },
+      {
+        "id": "p5",
+        "left": "Posterolateral thoracotomy",
+        "right": "Lobectomy"
+      },
+      {
+        "id": "p6",
+        "left": "Flank",
+        "right": "Nephrectomy"
+      },
+      {
+        "id": "p7",
+        "left": "Midline laparotomy",
+        "right": "Trauma exploration"
+      }
+    ]
+  },
+  {
+    "id": "INT-M-005",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "kind": "sort",
+    "title": "Passive or active drains",
+    "instructions": "Sort each drain or tube by how it works.",
+    "buckets": [
+      {
+        "id": "passive",
+        "label": "Passive (gravity/capillary)"
+      },
+      {
+        "id": "active",
+        "label": "Active (suction)"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "label": "Penrose drain",
+        "bucket": "passive"
+      },
+      {
+        "id": "i2",
+        "label": "Cigarette drain",
+        "bucket": "passive"
+      },
+      {
+        "id": "i3",
+        "label": "T-tube to gravity drainage",
+        "bucket": "passive"
+      },
+      {
+        "id": "i4",
+        "label": "Jackson-Pratt (bulb)",
+        "bucket": "active"
+      },
+      {
+        "id": "i5",
+        "label": "Hemovac (spring canister)",
+        "bucket": "active"
+      },
+      {
+        "id": "i6",
+        "label": "Wound vac (negative pressure)",
+        "bucket": "active"
+      }
+    ]
+  },
+  {
+    "id": "INT-M-006",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "kind": "sort",
+    "title": "How should this specimen be sent?",
+    "instructions": "Sort each specimen by how it is usually sent to the lab.",
+    "buckets": [
+      {
+        "id": "formalin",
+        "label": "In formalin"
+      },
+      {
+        "id": "fresh",
+        "label": "Fresh, no preservative"
+      },
+      {
+        "id": "dry",
+        "label": "Dry"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "label": "Routine gallbladder",
+        "bucket": "formalin"
+      },
+      {
+        "id": "i2",
+        "label": "Uterus after hysterectomy",
+        "bucket": "formalin"
+      },
+      {
+        "id": "i3",
+        "label": "Frozen section",
+        "bucket": "fresh"
+      },
+      {
+        "id": "i4",
+        "label": "Lymph node for suspected lymphoma",
+        "bucket": "fresh"
+      },
+      {
+        "id": "i5",
+        "label": "Peritoneal washings",
+        "bucket": "fresh"
+      },
+      {
+        "id": "i6",
+        "label": "Kidney stone",
+        "bucket": "dry"
+      },
+      {
+        "id": "i7",
+        "label": "Bullet (forensic evidence)",
+        "bucket": "dry"
+      }
+    ]
   }
 ]

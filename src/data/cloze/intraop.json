@@ -31,5 +31,404 @@
       "fresh"
     ],
     "explanation": "Formalin would fix the tissue so it could not be frozen."
+  },
+  {
+    "id": "INT-C-0004",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "text": "The ___ hemostat has transverse serrations along the whole length of its jaws.",
+    "answers": [
+      "Crile"
+    ],
+    "explanation": "The Kelly looks similar but is serrated only on the distal half."
+  },
+  {
+    "id": "INT-C-0005",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "text": "The ___ blade is the pointed stab blade used for drain sites and arteriotomies.",
+    "answers": [
+      "#11",
+      "11",
+      "number 11"
+    ],
+    "explanation": "The #10 is for long skin incisions; the #15 for small fine ones."
+  },
+  {
+    "id": "INT-C-0006",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "text": "The ___ clamp grasps tubular structures such as the appendix without crushing them.",
+    "answers": [
+      "Babcock"
+    ],
+    "explanation": "Its rounded, fenestrated jaws have no teeth."
+  },
+  {
+    "id": "INT-C-0007",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "text": "A ___ rongeur has a footplate and bites small, controlled pieces of lamina near the dura.",
+    "answers": [
+      "Kerrison"
+    ],
+    "explanation": "The Leksell is a heavier double-action rongeur."
+  },
+  {
+    "id": "INT-C-0008",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "text": "Cervical dilation before curettage is done with graduated ___ dilators.",
+    "answers": [
+      "Hegar",
+      "Pratt"
+    ],
+    "explanation": "Bakes dilators are for the bile duct; Van Buren sounds for the urethra."
+  },
+  {
+    "id": "INT-C-0009",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "text": "The ___ needle is used to insufflate CO₂ in closed laparoscopic entry.",
+    "answers": [
+      "Veress"
+    ],
+    "explanation": "Its blunt spring-loaded stylet protects bowel once the peritoneum is entered."
+  },
+  {
+    "id": "INT-C-0010",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "text": "The ___ suction tip has a thumb port so the surgeon can vary the suction on delicate tissue.",
+    "answers": [
+      "Frazier"
+    ],
+    "explanation": "It also comes with a stylet to clear clots."
+  },
+  {
+    "id": "INT-C-0011",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "text": "Before a screw is placed, the drilled hole is measured with a ___ gauge.",
+    "answers": [
+      "depth"
+    ],
+    "explanation": "Sequence: drill, measure, tap, insert."
+  },
+  {
+    "id": "INT-C-0012",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "text": "Suture sizes with more zeros are ___ in diameter.",
+    "answers": [
+      "smaller",
+      "finer",
+      "thinner"
+    ],
+    "explanation": "So 6-0 is finer than 2-0."
+  },
+  {
+    "id": "INT-C-0013",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "text": "Polyglactin 910 is better known by its brand name ___.",
+    "answers": [
+      "Vicryl"
+    ],
+    "explanation": "It is a braided synthetic absorbable suture."
+  },
+  {
+    "id": "INT-C-0014",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "text": "A ___ needle has its third cutting edge on the outer curve and is preferred for skin.",
+    "answers": [
+      "reverse cutting",
+      "reverse-cutting"
+    ],
+    "explanation": "Conventional cutting needles cut toward the wound edge on the inner curve."
+  },
+  {
+    "id": "INT-C-0015",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "text": "Bowel and blood vessels are usually sutured with a ___ (round-body) needle.",
+    "answers": [
+      "taper",
+      "tapered"
+    ],
+    "explanation": "It spreads tissue rather than cutting it."
+  },
+  {
+    "id": "INT-C-0016",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "text": "The tendency of a suture to wick fluid and bacteria along its length is called ___.",
+    "answers": [
+      "capillarity"
+    ],
+    "explanation": "Braided sutures have more capillarity than monofilaments."
+  },
+  {
+    "id": "INT-C-0017",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "text": "Vascular anastomoses are usually sewn with fine ___, an inert nonabsorbable monofilament.",
+    "answers": [
+      "polypropylene",
+      "Prolene"
+    ],
+    "explanation": "It slides smoothly through vessel walls."
+  },
+  {
+    "id": "INT-C-0018",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "text": "Adult sternotomies are usually closed with stainless steel ___.",
+    "answers": [
+      "wire",
+      "wires"
+    ],
+    "explanation": "Steel gives the strength needed while the sternum heals."
+  },
+  {
+    "id": "INT-C-0019",
+    "category": "intraop",
+    "subtopic": "I.B.15",
+    "text": "A curved needle is clamped about one-___ of the way from the swaged end.",
+    "answers": [
+      "third",
+      "3rd"
+    ],
+    "explanation": "Never at the swage, which is the weakest point."
+  },
+  {
+    "id": "INT-C-0020",
+    "category": "intraop",
+    "subtopic": "I.B.16",
+    "text": "After a circular stapler fires, the two rings of tissue, called ___, are checked to be complete.",
+    "answers": [
+      "donuts",
+      "doughnuts"
+    ],
+    "explanation": "Complete donuts support an intact anastomosis."
+  },
+  {
+    "id": "INT-C-0021",
+    "category": "intraop",
+    "subtopic": "I.B.16",
+    "text": "The ___ stapler places staple rows and cuts between them.",
+    "answers": [
+      "GIA",
+      "linear cutting"
+    ],
+    "explanation": "The TA places staples without cutting."
+  },
+  {
+    "id": "INT-C-0022",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "text": "Oxidized regenerated cellulose is applied ___, because its acidity inactivates thrombin.",
+    "answers": [
+      "dry"
+    ],
+    "explanation": "It is also bactericidal."
+  },
+  {
+    "id": "INT-C-0023",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "text": "Topical thrombin must never be ___.",
+    "answers": [
+      "injected",
+      "injected IV",
+      "given IV"
+    ],
+    "explanation": "Injection can cause fatal clotting; label it \"topical\"."
+  },
+  {
+    "id": "INT-C-0024",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "text": "Microfibrillar collagen is handled with ___ gloves and instruments because it sticks to wet surfaces.",
+    "answers": [
+      "dry"
+    ],
+    "explanation": "Avitene clings to anything moist."
+  },
+  {
+    "id": "INT-C-0025",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "text": "In bipolar electrosurgery, current passes only between the tips of the ___.",
+    "answers": [
+      "forceps"
+    ],
+    "explanation": "So no dispersive pad is needed."
+  },
+  {
+    "id": "INT-C-0026",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "text": "Before inflating a tourniquet, the limb is exsanguinated with an ___ bandage.",
+    "answers": [
+      "Esmarch"
+    ],
+    "explanation": "It is wrapped from distal to proximal."
+  },
+  {
+    "id": "INT-C-0027",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "text": "Normal saline is ___% sodium chloride and is isotonic.",
+    "answers": [
+      "0.9",
+      ".9"
+    ],
+    "explanation": "Sterile water is hypotonic and can cause hemolysis."
+  },
+  {
+    "id": "INT-C-0028",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "text": "An unlabeled medication found on the sterile field must be ___.",
+    "answers": [
+      "discarded",
+      "thrown away"
+    ],
+    "explanation": "Never guess its identity."
+  },
+  {
+    "id": "INT-C-0029",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "text": "Monopolar TURP needs a non-conductive irrigant such as ___.",
+    "answers": [
+      "glycine",
+      "sorbitol",
+      "mannitol"
+    ],
+    "explanation": "Saline would disperse the monopolar current."
+  },
+  {
+    "id": "INT-C-0030",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "text": "Laparoscopic insufflation uses ___ gas because it is non-flammable and absorbed quickly.",
+    "answers": [
+      "carbon dioxide",
+      "CO2",
+      "CO₂"
+    ],
+    "explanation": "Usual adult pressure is about 12–15 mmHg."
+  },
+  {
+    "id": "INT-C-0031",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "text": "Before insertion, the camera is ___ balanced by aiming it at a white sponge.",
+    "answers": [
+      "white"
+    ],
+    "explanation": "This makes colours accurate."
+  },
+  {
+    "id": "INT-C-0032",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "text": "When not firing, the laser is kept in ___ mode.",
+    "answers": [
+      "standby"
+    ],
+    "explanation": "This prevents accidental firing."
+  },
+  {
+    "id": "INT-C-0033",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "text": "The low transverse suprapubic incision used for most C-sections is the ___ incision.",
+    "answers": [
+      "Pfannenstiel"
+    ],
+    "explanation": "It is strong and cosmetic."
+  },
+  {
+    "id": "INT-C-0034",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "text": "An open appendectomy is usually done through a ___ incision in the right lower quadrant.",
+    "answers": [
+      "McBurney",
+      "McBurney’s",
+      "gridiron"
+    ],
+    "explanation": "It splits rather than cuts the muscles."
+  },
+  {
+    "id": "INT-C-0035",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "text": "Open-heart surgery is usually done through a median ___.",
+    "answers": [
+      "sternotomy"
+    ],
+    "explanation": "The sternum is split with a sternal saw."
+  },
+  {
+    "id": "INT-C-0036",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "text": "A Foley catheter balloon is inflated with sterile ___.",
+    "answers": [
+      "water"
+    ],
+    "explanation": "Saline can crystallize and block the inflation channel."
+  },
+  {
+    "id": "INT-C-0037",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "text": "A catheter’s French size describes its outer ___.",
+    "answers": [
+      "diameter"
+    ],
+    "explanation": "1 Fr ≈ 0.33 mm; bigger number, bigger tube."
+  },
+  {
+    "id": "INT-C-0038",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "text": "The earliest sign of malignant hyperthermia is a rise in end-tidal ___.",
+    "answers": [
+      "carbon dioxide",
+      "CO2",
+      "CO₂"
+    ],
+    "explanation": "High fever is a late sign."
+  },
+  {
+    "id": "INT-C-0039",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "text": "Malignant hyperthermia is treated with IV ___.",
+    "answers": [
+      "dantrolene",
+      "Dantrium",
+      "Ryanodex",
+      "Revonto"
+    ],
+    "explanation": "Each 20 mg vial is mixed with 60 mL of sterile water."
+  },
+  {
+    "id": "INT-C-0040",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "text": "When a count can’t be reconciled, an intraoperative ___ is taken before the patient leaves the OR.",
+    "answers": [
+      "x-ray",
+      "xray",
+      "radiograph"
+    ],
+    "explanation": "If the patient is stable; the result is read before they leave."
   }
 ]
