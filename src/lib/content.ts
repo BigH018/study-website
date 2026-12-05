@@ -93,7 +93,9 @@ export function loadNotes(cat: CategoryId): Promise<string | null> {
   if (!loader) return Promise.resolve(null);
   return cached(`notes/${cat}`, async () => {
     const md = await loader();
-    return SHOW_UNREVIEWED || notesReviewed(md) ? md : null;
+    if (!SHOW_UNREVIEWED && !notesReviewed(md)) return null;
+    // The review marker is an HTML comment; react-markdown would print it as text, so strip it.
+    return md.replace(NOTES_REVIEWED, '').replace(/^\s+/, '');
   });
 }
 

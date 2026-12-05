@@ -272,6 +272,9 @@ test.describe('review gate (production build)', () => {
       await expect(page.getByText('No questions match this selection yet.')).toBeVisible();
     }
     for (const cat of live) {
+      await page.goto(`${PROD}#/notes/${cat}`);
+      await expect(page.locator('main h1')).toBeVisible();
+      await expect(page.getByText(/reviewed:/)).toHaveCount(0); // marker comment must never show
       await page.goto(`${PROD}#/practice?cat=${cat}`);
       await expect(page.getByRole('button', { name: new RegExp(`^Start ${Math.min(10, reviewedCount(cat))} question`) })).toBeVisible();
     }
