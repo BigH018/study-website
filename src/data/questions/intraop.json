@@ -1472,5 +1472,1391 @@
       "Incorrect: Housekeeping doesn’t enter to remove counted items mid-case."
     ],
     "reference": "AORN Guideline for Prevention of Unintentionally Retained Surgical Items"
+  },
+  {
+    "id": "INT-Q-0068",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 2,
+    "stem": "The surgeon asks for absorbable gelatin sponge (Gelfoam) soaked in topical thrombin. How should the scrub prepare it?",
+    "options": [
+      "Microwave the sponge until warm so it can absorb the thrombin faster",
+      "Pass it dry and pour the thrombin straight onto the bleeding site afterwards",
+      "Cut it to size, then dip it in thrombin and squeeze out air bubbles before passing",
+      "Soak it in sterile water first so the thrombin can’t be absorbed into it too quickly"
+    ],
+    "answer": 2,
+    "explanation": "Gelatin sponge is cut to size and moistened with thrombin or saline, compressed to remove air, then passed on a forceps or in the hand.",
+    "optionRationales": [
+      "Incorrect: Gelatin sponges are not heated; heat has no role in preparing them.",
+      "Incorrect: The surgeon asked for a soaked sponge; pouring thrombin separately wastes it and is not the requested preparation.",
+      "Correct: Gelatin sponge is cut to the needed size and soaked in thrombin (or saline); squeezing removes air so the sponge fills with the agent and conforms to the site.",
+      "Incorrect: Pre-soaking in water dilutes or blocks the thrombin that the surgeon asked for."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostatic agents"
+  },
+  {
+    "id": "INT-Q-0069",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 2,
+    "stem": "Why should oxidized regenerated cellulose (Surgicel) NOT be soaked in thrombin?",
+    "options": [
+      "Thrombin turns it into a solid that can’t be shaped",
+      "Its low pH inactivates the thrombin",
+      "It dissolves completely once it touches thrombin",
+      "It is already pre-soaked in thrombin by the maker"
+    ],
+    "answer": 1,
+    "explanation": "Oxidized regenerated cellulose is applied dry; its acidity inactivates thrombin and other biologic agents.",
+    "optionRationales": [
+      "Incorrect: Thrombin does not harden it.",
+      "Correct: Oxidized cellulose is acidic, and that acidity inactivates topical thrombin, so it is applied dry.",
+      "Incorrect: It does not dissolve on contact with thrombin; the problem is chemical inactivation.",
+      "Incorrect: Surgicel contains no thrombin; it is plain oxidized cellulose."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostatic agents"
+  },
+  {
+    "id": "INT-Q-0070",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 2,
+    "stem": "The surgeon wants microfibrillar collagen (Avitene) applied to an oozing liver bed. What should the scrub keep in mind?",
+    "options": [
+      "Warm it in the solution warmer so that it molds to the liver bed",
+      "Wet it thoroughly with saline first so that it spreads more evenly",
+      "Mix it with thrombin until it becomes a liquid that can be injected",
+      "Handle it with dry gloves and dry instruments, because it sticks to anything wet"
+    ],
+    "answer": 3,
+    "explanation": "Microfibrillar collagen attracts platelets; it is handled dry because it adheres to wet surfaces.",
+    "optionRationales": [
+      "Incorrect: It is not heated before use.",
+      "Incorrect: Wetting it before use makes it clump and stick to gloves and instruments.",
+      "Incorrect: It is never made into an injectable liquid.",
+      "Correct: Microfibrillar collagen clings to wet gloves and instruments, so it is handled dry and applied with dry forceps."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostatic agents"
+  },
+  {
+    "id": "INT-Q-0071",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 1,
+    "stem": "How should topical thrombin be labeled on the sterile field?",
+    "options": [
+      "It needs no label once it is mixed with a sponge",
+      "With the patient’s name and medical record number",
+      "With the time it was opened by the circulator",
+      "With its name and strength, and marked \"topical\""
+    ],
+    "answer": 3,
+    "explanation": "Topical thrombin is never injected; it is labeled with name, strength and \"topical\" on the field.",
+    "optionRationales": [
+      "Incorrect: Every medication on the field is labeled, including those in cups used for soaking sponges.",
+      "Incorrect: Patient identifiers are not what makes a field medication safe; the drug name and strength are.",
+      "Incorrect: Opening time alone does not identify the drug or its route.",
+      "Correct: Topical thrombin can be fatal if injected, so its container is labeled with name and strength and clearly marked topical."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "INT-Q-0072",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 3,
+    "stem": "During a lumbar laminectomy, the surgeon packs gelatin sponge around the exposed dura to control oozing. What should the scrub be ready for once bleeding stops?",
+    "options": [
+      "Pouring sterile water on the sponge to dissolve it fast",
+      "The surgeon will usually remove excess sponge so swelling can’t compress the nerves",
+      "Leaving every piece in place, since the sponge cannot swell in a closed space",
+      "Covering the sponge with a layer of bone wax so that it can’t move"
+    ],
+    "answer": 1,
+    "explanation": "Absorbable hemostats swell; near neural structures in confined spaces the excess is removed after hemostasis.",
+    "optionRationales": [
+      "Incorrect: Water does not dissolve gelatin sponge.",
+      "Correct: Gelatin sponge swells as it absorbs fluid. Near the spinal cord, nerves or the optic nerve the excess is removed so it can’t compress neural tissue.",
+      "Incorrect: The sponge does swell, which is exactly the risk in a confined space.",
+      "Incorrect: Bone wax is for bone edges and does not hold sponge in place."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery – hemostasis"
+  },
+  {
+    "id": "INT-Q-0073",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 2,
+    "stem": "Bone wax is requested during a sternotomy. How is it prepared?",
+    "options": [
+      "Melted in the warmer until runny, then poured on the bone edges",
+      "Softened by kneading it in the gloved hands and passed in small pieces",
+      "Soaked in thrombin so that it hardens quickly once in the bone",
+      "Mixed with warm saline in a cup until it forms a smooth, soft paste"
+    ],
+    "answer": 1,
+    "explanation": "Bone wax mechanically seals bleeding bone; it is softened in the hands before use.",
+    "optionRationales": [
+      "Incorrect: It is not melted to a liquid; it is pressed in as a soft solid.",
+      "Correct: Bone wax is warmed and softened by kneading, then small pieces are passed (often on a finger or Penfield) for pressing into bleeding bone.",
+      "Incorrect: Thrombin is not added to bone wax.",
+      "Incorrect: It does not mix with saline."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostatic agents"
+  },
+  {
+    "id": "INT-Q-0074",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 2,
+    "stem": "A flowable gelatin-thrombin matrix (e.g., Floseal) is requested. Which statement is true?",
+    "options": [
+      "It can be given IV if bleeding continues after topical use",
+      "It works best on a site that is first rinsed and then dried completely with sponges",
+      "It needs blood at the site to work and must never be injected into vessels",
+      "It is mixed with alcohol so that it sets within a few seconds"
+    ],
+    "answer": 2,
+    "explanation": "Flowable hemostatic matrices are prepared just before use, kept topical, and need contact with blood.",
+    "optionRationales": [
+      "Incorrect: It is never given intravenously.",
+      "Incorrect: It needs contact with active bleeding; a dry site gives it nothing to work with.",
+      "Correct: The matrix works with the patient’s own blood to form a clot; it is topical only and must not enter vessels (risk of thrombosis or embolism).",
+      "Incorrect: It is prepared with thrombin, not alcohol."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostatic agents"
+  },
+  {
+    "id": "INT-Q-0075",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 1,
+    "stem": "Which hemostatic agent is a powder made from plant starch that is applied dry?",
+    "options": [
+      "Oxidized regenerated cellulose (Surgicel)",
+      "Absorbable gelatin sponge (Gelfoam)",
+      "Microfibrillar collagen hemostat flour (Avitene)",
+      "Microporous polysaccharide hemospheres (Arista)"
+    ],
+    "answer": 3,
+    "explanation": "Polysaccharide hemospheres are plant-based powders applied dry to oozing surfaces.",
+    "optionRationales": [
+      "Incorrect: Surgicel is oxidized cellulose fabric.",
+      "Incorrect: Gelfoam is made from purified gelatin, not starch.",
+      "Incorrect: Avitene is collagen from bovine sources.",
+      "Correct: Arista is a plant-derived polysaccharide powder that absorbs water from blood and concentrates clotting factors."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostatic agents"
+  },
+  {
+    "id": "INT-Q-0076",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 2,
+    "stem": "A fibrin sealant kit (e.g., Tisseel) is opened for a case. What is the key preparation step?",
+    "options": [
+      "Freeze the applicator so the sealant stays liquid until it is used",
+      "Dilute the sealant with irrigation so that it covers a larger area",
+      "Mix both components in a cup at the start of the case so they are ready",
+      "Prepare both components per the instructions and mix them only as they are applied"
+    ],
+    "answer": 3,
+    "explanation": "Two-component sealants are combined at the moment of application, not ahead of time.",
+    "optionRationales": [
+      "Incorrect: Freezing is how some kits are stored, not how they are used.",
+      "Incorrect: Diluting the sealant reduces its effect.",
+      "Incorrect: Mixed early, the components clot in the cup and become useless.",
+      "Correct: Fibrin sealants have two components (fibrinogen and thrombin) prepared per the maker’s directions, often thawed or warmed, and combined in the applicator as they are applied."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostatic agents"
+  },
+  {
+    "id": "INT-Q-0077",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 1,
+    "stem": "How does absorbable gelatin sponge help control bleeding?",
+    "options": [
+      "It contains a drug that constricts the bleeding vessels",
+      "It dissolves the clot so that blood drains out of the wound more easily",
+      "It forms a framework that holds platelets and lets a clot form",
+      "It seals bleeding by burning the tissue surface"
+    ],
+    "answer": 2,
+    "explanation": "Gelatin sponge is a physical scaffold for clot formation, and it is absorbed in a few weeks.",
+    "optionRationales": [
+      "Incorrect: It has no vasoconstrictor unless one is added.",
+      "Incorrect: It promotes clotting rather than dissolving clots.",
+      "Correct: Gelatin sponge acts physically: it absorbs blood and provides a framework (matrix) on which a clot forms.",
+      "Incorrect: It does not use heat."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostatic agents"
+  },
+  {
+    "id": "INT-Q-0078",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 3,
+    "stem": "The scrub has a cup of reconstituted thrombin and a cup of local anesthetic on the back table. What best prevents a wrong-drug injection?",
+    "options": [
+      "Label only the thrombin, since the local anesthetic is the expected drug",
+      "Keep the cups at opposite ends of the back table and remember which is which",
+      "Use cups of different colors so the team can tell them apart easily",
+      "Label both cups and keep thrombin out of syringes, or in one clearly marked"
+    ],
+    "answer": 3,
+    "explanation": "Label every container; topical-only drugs are kept separate from injectables.",
+    "optionRationales": [
+      "Incorrect: All medications on the field are labeled, not just one.",
+      "Incorrect: Memory and position are not safe ways to identify drugs.",
+      "Incorrect: Container color is not a label and can be misread.",
+      "Correct: Every medication is labeled. Thrombin is kept in a labeled cup, or only drawn into a clearly labeled syringe, so it can’t be mistaken for an injectable."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "INT-Q-0079",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 2,
+    "stem": "Which statement about bone wax is correct?",
+    "options": [
+      "It is a mechanical hemostat that can slow bone healing if overused",
+      "It works by activating the clotting cascade in the bone marrow",
+      "It is fully absorbed by the body within a few days of surgery",
+      "It is safe to use in large amounts because it is chemically inert"
+    ],
+    "answer": 0,
+    "explanation": "Bone wax plugs bleeding bone mechanically; it is not absorbed, so small amounts are used.",
+    "optionRationales": [
+      "Correct: Bone wax (beeswax-based) works by plugging bony channels. It is not absorbed and acts as a foreign body, so it is used sparingly because it can slow healing and raise infection risk.",
+      "Incorrect: It works mechanically, not chemically.",
+      "Incorrect: Bone wax is not absorbed; it stays in place.",
+      "Incorrect: Being a foreign body is exactly why large amounts are avoided."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostatic agents"
+  },
+  {
+    "id": "INT-Q-0080",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 2,
+    "stem": "Pieces of oxidized cellulose remain on the field after a thyroidectomy. How should the scrub manage them?",
+    "options": [
+      "Return them to the original package so they can be used for another case",
+      "Keep them in a dry spot and tell the circulator what was used for the record",
+      "Soak them in saline so they are ready if the surgeon needs more later",
+      "Discard them in the kick bucket without telling anyone on the team"
+    ],
+    "answer": 1,
+    "explanation": "Track hemostatic agents used and report them for documentation; keep unused oxidized cellulose dry.",
+    "optionRationales": [
+      "Incorrect: Opened items can’t be returned for use in another patient.",
+      "Correct: Unused pieces stay dry for possible later use in the same case, and the circulator records what was implanted for documentation.",
+      "Incorrect: Oxidized cellulose is applied dry; wetting ruins it.",
+      "Incorrect: Hemostatic agents left in the patient are documented, so the team needs to know."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostatic agents"
+  },
+  {
+    "id": "INT-Q-0081",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 1,
+    "stem": "Which hemostatic agent is described as bactericidal?",
+    "options": [
+      "Bone wax",
+      "Oxidized regenerated cellulose (Surgicel)",
+      "Topical thrombin (bovine, human or recombinant)",
+      "Absorbable gelatin sponge (Gelfoam)"
+    ],
+    "answer": 1,
+    "explanation": "Oxidized cellulose is acidic, which makes it bactericidal against many organisms.",
+    "optionRationales": [
+      "Incorrect: Bone wax is a foreign body that can raise infection risk.",
+      "Correct: The low pH of oxidized cellulose gives it bactericidal properties.",
+      "Incorrect: Thrombin acts on clotting, not on bacteria.",
+      "Incorrect: Gelatin sponge has no bactericidal action."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostatic agents"
+  },
+  {
+    "id": "INT-Q-0082",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 3,
+    "stem": "The scrub mixes powdered thrombin with its diluent but the surgeon then wants Surgicel instead. What is the best action?",
+    "options": [
+      "Pour the thrombin into the irrigation so that it isn’t wasted",
+      "Soak the Surgicel in the thrombin so that nothing is wasted",
+      "Discard the thrombin, because it can’t be kept once mixed",
+      "Keep the thrombin labeled for later and pass the Surgicel dry"
+    ],
+    "answer": 3,
+    "explanation": "Never combine oxidized cellulose with thrombin; keep each agent labeled.",
+    "optionRationales": [
+      "Incorrect: Adding thrombin to irrigation is dangerous and wasteful.",
+      "Incorrect: Soaking Surgicel in thrombin inactivates the thrombin.",
+      "Incorrect: Mixed thrombin may be kept for the case, labeled.",
+      "Correct: Surgicel is applied dry and its acidity would inactivate thrombin. The labeled thrombin stays on the field in case the surgeon wants it later."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostatic agents"
+  },
+  {
+    "id": "INT-Q-0083",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 1,
+    "stem": "Which method of hemostasis is mechanical?",
+    "options": [
+      "Argon beam coagulation",
+      "Ligating clips",
+      "Electrosurgery",
+      "Topical thrombin"
+    ],
+    "answer": 1,
+    "explanation": "Mechanical: clamps, ligatures, clips, bone wax, pressure. Thermal: ESU, laser, ultrasonic. Chemical: drugs and agents.",
+    "optionRationales": [
+      "Incorrect: Argon beam coagulation is a thermal method.",
+      "Correct: Clips, clamps, ligatures, bone wax and pressure stop bleeding physically, so they are mechanical methods.",
+      "Incorrect: Electrosurgery uses heat from electrical current, so it is thermal.",
+      "Incorrect: Thrombin acts on the clotting cascade, so it is chemical."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0084",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 1,
+    "stem": "Which method of hemostasis is thermal?",
+    "options": [
+      "Pneumatic tourniquet",
+      "Ultrasonic (harmonic) scalpel",
+      "Suture ligature",
+      "Topical epinephrine"
+    ],
+    "answer": 1,
+    "explanation": "Thermal hemostasis uses heat (or cold) to seal vessels: ESU, laser, ultrasonic, argon, cryo.",
+    "optionRationales": [
+      "Incorrect: A tourniquet compresses vessels, a mechanical method.",
+      "Correct: The harmonic scalpel coagulates by friction heat from ultrasonic vibration, a thermal method.",
+      "Incorrect: A suture ligature is mechanical.",
+      "Incorrect: Epinephrine causes vasoconstriction, a chemical method."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0085",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 1,
+    "stem": "Which method of hemostasis is chemical?",
+    "options": [
+      "Bone wax pressed into the cut edge of the bone",
+      "A free tie on a hemostat",
+      "Bipolar electrosurgery",
+      "Epinephrine added to local anesthetic"
+    ],
+    "answer": 3,
+    "explanation": "Chemical hemostasis uses agents that cause vasoconstriction or promote clotting.",
+    "optionRationales": [
+      "Incorrect: Bone wax is mechanical.",
+      "Incorrect: Ligatures are mechanical.",
+      "Incorrect: Bipolar uses electrical heat, a thermal method.",
+      "Correct: Epinephrine constricts vessels, which reduces bleeding, a chemical (pharmacologic) method."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0086",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "Why is bipolar electrosurgery chosen for work close to nerves, such as in neurosurgery?",
+    "options": [
+      "Current flows only between the forceps tips, limiting spread to nearby tissue",
+      "It uses a much higher power setting that cuts and seals at the same time",
+      "It needs a dispersive pad placed on the patient’s head close to the surgical site",
+      "It is the only method that can be used without the surgeon’s foot pedal"
+    ],
+    "answer": 0,
+    "explanation": "Bipolar: both electrodes in the forceps, no return pad, precise coagulation near delicate structures.",
+    "optionRationales": [
+      "Correct: In bipolar, current passes only through tissue grasped between the tips, so heat spread is small and no dispersive pad is needed.",
+      "Incorrect: Bipolar uses low power settings.",
+      "Incorrect: Bipolar needs no dispersive (return) electrode.",
+      "Incorrect: Bipolar is commonly foot-pedal activated."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "INT-Q-0087",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "Where should the dispersive (return) electrode be placed for monopolar electrosurgery?",
+    "options": [
+      "Over a bony prominence so that it stays flat during the procedure",
+      "On clean, dry skin over a large muscle mass close to the surgical site",
+      "On the side of the body farthest from the surgical site",
+      "Over a metal hip implant so that the current has a good metal path to follow"
+    ],
+    "answer": 1,
+    "explanation": "Return electrode: large muscle mass, close to the site, good contact, away from bone, scars, hair, metal and fluids.",
+    "optionRationales": [
+      "Incorrect: Bony prominences have poor contact and cause burns.",
+      "Correct: A large, well-vascularized muscle mass near the site gives a low-resistance path; the skin must be clean, dry and free of hair, scars and implants.",
+      "Incorrect: A far site makes the current travel through more tissue, including possibly the heart.",
+      "Incorrect: Metal implants concentrate current and can cause burns."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "INT-Q-0088",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "The surgeon grasps a bleeder with a DeBakey forceps and asks you to \"buzz\" it with the ESU pencil. What is correct?",
+    "options": [
+      "Activate the pencil first and then bring it toward the forceps tip",
+      "Touch the pencil tip to the forceps, away from other tissue, then activate",
+      "Touch the forceps with the side of the pencil while it rests on tissue",
+      "Ask the surgeon to let go of the forceps so you can buzz the vessel directly"
+    ],
+    "answer": 1,
+    "explanation": "Coaptation: touch the forceps first, then activate, keeping clear of other tissue.",
+    "optionRationales": [
+      "Incorrect: Activating before contact causes sparks (arcing) that can burn tissue or glove.",
+      "Correct: The active tip touches the forceps before activation, so current passes through the forceps to the grasped vessel without arcing or burning other tissue.",
+      "Incorrect: Contact with other tissue lets current go where it isn’t wanted.",
+      "Incorrect: The forceps must hold the vessel; that is how current reaches it."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "INT-Q-0089",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "Between uses during a laparotomy, where should the active monopolar pencil be kept?",
+    "options": [
+      "In a basin of saline on the back table",
+      "In an insulated safety holster on the field",
+      "Clipped to the Mayo stand cover with a towel clip",
+      "Lying on the drapes near the incision"
+    ],
+    "answer": 1,
+    "explanation": "The ESU active electrode is always kept in a holster when not in use.",
+    "optionRationales": [
+      "Incorrect: Saline conducts electricity and doesn’t make the pencil safe.",
+      "Correct: A holster prevents accidental activation burns and fires when the pencil is not in use.",
+      "Incorrect: Clipping it doesn’t stop accidental activation.",
+      "Incorrect: A pencil left on the drapes can be activated by accident and cause burns or a fire."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, electrosurgical safety"
+  },
+  {
+    "id": "INT-Q-0090",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "The ESU pencil tip has a heavy build-up of charred tissue (eschar). Why should it be cleaned?",
+    "options": [
+      "Eschar increases resistance, so more power is needed and sparking is likelier",
+      "Eschar is a source of infection that must be removed for sterility",
+      "Eschar makes the dispersive pad lose contact with the patient’s skin",
+      "Eschar blocks the smoke evacuator tubing and makes the room fill with surgical smoke"
+    ],
+    "answer": 0,
+    "explanation": "Keep the active tip clean so the ESU works at the lowest effective setting.",
+    "optionRationales": [
+      "Correct: Eschar raises impedance, which leads to higher settings, sparking and fire risk. Clean the tip with a scratch pad (or a wet sponge for coated tips).",
+      "Incorrect: Efficiency and safety, not sterility, are the reasons.",
+      "Incorrect: Eschar on the tip doesn’t affect the return pad.",
+      "Incorrect: Smoke evacuation is a separate issue."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "INT-Q-0091",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 1,
+    "stem": "What is a \"stick tie\" (suture ligature)?",
+    "options": [
+      "A free tie handed to the surgeon on its own in the palm",
+      "A clip placed on a vessel with a clip applier",
+      "A strand of suture loaded onto the tip of a long hemostat",
+      "A tie on a needle passed through the vessel before it is tied"
+    ],
+    "answer": 3,
+    "explanation": "Suture ligatures anchor ties on large vessels or pedicles so they can’t slip.",
+    "optionRationales": [
+      "Incorrect: A free tie has no needle and is just a strand.",
+      "Incorrect: A clip is not a suture.",
+      "Incorrect: That is a tie on a pass (instrument tie).",
+      "Correct: A suture ligature has the needle passed through the vessel or pedicle, which anchors it and stops it slipping off large vessels."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures – ligatures"
+  },
+  {
+    "id": "INT-Q-0092",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "Which technique is used to drain blood from a limb before inflating a pneumatic tourniquet?",
+    "options": [
+      "Applying warm packs to the limb to dilate the vessels",
+      "Lowering the limb below heart level for several minutes",
+      "Wrapping it with an Esmarch bandage from the distal end toward the cuff",
+      "Wrapping it from the tourniquet cuff down toward the fingers"
+    ],
+    "answer": 2,
+    "explanation": "Exsanguinate distal to proximal with an Esmarch (or elevation), then inflate the tourniquet.",
+    "optionRationales": [
+      "Incorrect: Warmth dilates vessels and adds blood to the limb.",
+      "Incorrect: Lowering the limb fills it with blood.",
+      "Correct: The Esmarch wrap pushes blood out of the limb toward the heart (exsanguination) before the cuff is inflated, giving a bloodless field.",
+      "Incorrect: Wrapping toward the fingers pushes blood the wrong way."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery – tourniquets"
+  },
+  {
+    "id": "INT-Q-0093",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 3,
+    "stem": "During a long knee procedure under a thigh tourniquet, what should the team do about tourniquet time?",
+    "options": [
+      "Let the patient decide when the cuff should be let down",
+      "Deflate and reinflate every few minutes to rest the limb",
+      "Track the time and tell the surgeon at set intervals per policy",
+      "Leave the cuff inflated until the end, since time does not matter"
+    ],
+    "answer": 2,
+    "explanation": "Record inflation and deflation times and report elapsed time to the surgeon at intervals.",
+    "optionRationales": [
+      "Incorrect: The patient is anesthetized; the surgeon and team decide.",
+      "Incorrect: Frequent deflation causes bleeding and isn’t standard practice.",
+      "Correct: Tourniquet time is tracked from inflation, and the surgeon is told at set intervals, because long ischemia can injure nerves and muscle.",
+      "Incorrect: Prolonged ischemia causes nerve and muscle damage, so time matters."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, pneumatic tourniquet safety"
+  },
+  {
+    "id": "INT-Q-0094",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "Which device seals vessels using bipolar energy and pressure, then cuts with a built-in blade?",
+    "options": [
+      "A vessel-sealing device (e.g., LigaSure)",
+      "An argon beam coagulator",
+      "A cryoprobe",
+      "A pneumatic tourniquet"
+    ],
+    "answer": 0,
+    "explanation": "Vessel sealers fuse vessel walls with bipolar energy and pressure.",
+    "optionRationales": [
+      "Correct: Vessel-sealing devices combine pressure and bipolar energy to fuse vessel walls, and many have a blade to divide the seal.",
+      "Incorrect: The argon beam is a non-contact monopolar coagulator for surface bleeding.",
+      "Incorrect: A cryoprobe freezes tissue.",
+      "Incorrect: A tourniquet compresses a limb."
+    ],
+    "reference": "Fuller – Surgical Technology, energy devices"
+  },
+  {
+    "id": "INT-Q-0095",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "Why is the argon beam coagulator useful on the cut surface of the liver?",
+    "options": [
+      "It coagulates a broad oozing surface without touching it",
+      "It works without any dispersive pad on the patient’s skin",
+      "It cools the tissue to stop bleeding with no heat",
+      "It ties off large vessels with an automatic suture loop"
+    ],
+    "answer": 0,
+    "explanation": "Argon beam: non-contact monopolar coagulation of large bleeding surfaces.",
+    "optionRationales": [
+      "Correct: The argon beam carries monopolar current through ionized argon gas to coagulate wide raw surfaces without contact.",
+      "Incorrect: It is monopolar and requires a dispersive pad.",
+      "Incorrect: It is a thermal method, not a cooling method.",
+      "Incorrect: It does not place sutures."
+    ],
+    "reference": "Fuller – Surgical Technology, energy devices"
+  },
+  {
+    "id": "INT-Q-0096",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 1,
+    "stem": "What is the simplest method of controlling bleeding?",
+    "options": [
+      "Applying topical thrombin",
+      "Ligating the vessel with suture",
+      "Direct pressure with a sponge",
+      "Coagulating with the ESU"
+    ],
+    "answer": 2,
+    "explanation": "Pressure is the simplest form of mechanical hemostasis.",
+    "optionRationales": [
+      "Incorrect: Thrombin is an added chemical agent.",
+      "Incorrect: Ligation takes time and instruments.",
+      "Correct: Direct pressure is the first, simplest mechanical method for most bleeding.",
+      "Incorrect: Electrosurgery requires equipment."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0097",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "The surgeon is about to divide a large vascular pedicle and asks for \"a tie on a pass.\" What is passed?",
+    "options": [
+      "A ligating clip on a clip applier",
+      "A suture with a needle on a needle holder",
+      "A free tie, laid flat across the palm of the surgeon’s hand",
+      "A tie clamped in the tip of a long hemostat"
+    ],
+    "answer": 3,
+    "explanation": "A tie on a pass is used to reach around deep structures.",
+    "optionRationales": [
+      "Incorrect: That is a clip.",
+      "Incorrect: That is a stick tie or suture ligature.",
+      "Incorrect: A free tie is passed in the hand without an instrument.",
+      "Correct: A tie on a pass is a strand clamped in the tip of an instrument (e.g., a long Kelly or tonsil) so it can be passed around a deep vessel."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures – ligatures"
+  },
+  {
+    "id": "INT-Q-0098",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 3,
+    "stem": "A patient has an implanted cardiac device and monopolar ESU is needed. Which precaution helps most?",
+    "options": [
+      "Switching off the smoke evacuator for the duration of the case",
+      "Turning the ESU setting to its maximum to keep activations short",
+      "Placing the return pad on the chest directly over the device",
+      "Placing the return pad so current doesn’t pass across the device"
+    ],
+    "answer": 3,
+    "explanation": "With pacemakers or ICDs: keep the current path away from the device, use bipolar where possible, and follow the device plan.",
+    "optionRationales": [
+      "Incorrect: Smoke evacuation is unrelated to the device risk.",
+      "Incorrect: High settings increase the risk of interference and burns.",
+      "Incorrect: A pad over the device sends current straight through it.",
+      "Correct: Current is kept away from the device by placing the return pad so the current path doesn’t cross it (and bipolar is used when possible). The device may also be reprogrammed."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, electrosurgical safety"
+  },
+  {
+    "id": "INT-Q-0099",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "A Teflon felt pledget is requested during a vascular repair. What is its purpose?",
+    "options": [
+      "To mark the vessel for later imaging studies",
+      "To absorb blood as a sponge inside the vessel lumen",
+      "To buttress the suture so it doesn’t tear through fragile tissue",
+      "To act as a chemical hemostat that releases thrombin"
+    ],
+    "answer": 2,
+    "explanation": "Pledgets reinforce sutures in fragile tissue (mechanical support).",
+    "optionRationales": [
+      "Incorrect: They are not markers.",
+      "Incorrect: Pledgets are not placed inside the lumen.",
+      "Correct: Pledgets are small felt pads threaded on sutures to spread tension and stop the suture cutting through fragile vessel walls.",
+      "Incorrect: Teflon felt has no thrombin."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiovascular surgery"
+  },
+  {
+    "id": "INT-Q-0100",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 3,
+    "stem": "The surgeon uses an ultrasonic scalpel to divide the short gastric vessels. Which statement about this device is true?",
+    "options": [
+      "It is safe to use as a retractor right after it is activated",
+      "It passes electrical current through the patient to a return pad",
+      "It produces no plume, so no smoke evacuation is ever needed",
+      "Its blade stays hot after use and can burn tissue it touches"
+    ],
+    "answer": 3,
+    "explanation": "Ultrasonic devices use vibration (no current through the patient), but the blade gets hot.",
+    "optionRationales": [
+      "Incorrect: A hot blade used as a retractor can burn tissue.",
+      "Incorrect: No current passes through the patient, so no return pad is needed.",
+      "Incorrect: It produces a vapor or plume, which is evacuated.",
+      "Correct: The ultrasonic blade vibrates to cut and coagulate; it gets hot and stays hot briefly, so it must not touch tissue right after use."
+    ],
+    "reference": "Fuller – Surgical Technology, energy devices"
+  },
+  {
+    "id": "INT-Q-0101",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 1,
+    "stem": "What is the name for small balls of cotton tape on a clamp, used to blunt-dissect and press on bleeding points?",
+    "options": [
+      "Peanut (Kittner) dissectors",
+      "Laparotomy sponges",
+      "Raytec sponges",
+      "Cottonoid patties"
+    ],
+    "answer": 0,
+    "explanation": "Peanuts (Kittners) are small sponges always used mounted on a clamp, and counted.",
+    "optionRationales": [
+      "Correct: Peanuts or Kittners are small rolled sponges held in a clamp for blunt dissection and spot pressure.",
+      "Incorrect: Laps are large abdominal sponges.",
+      "Incorrect: Raytecs are 4×4 x-ray detectable sponges.",
+      "Incorrect: Cottonoids are flat neuro patties."
+    ],
+    "reference": "Fuller – Surgical Technology, sponges"
+  },
+  {
+    "id": "INT-Q-0102",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 3,
+    "stem": "Cryosurgery is used on a lesion. How does it achieve hemostasis?",
+    "options": [
+      "It injects a drug that makes the vessels constrict",
+      "Freezing causes vessel thrombosis and tissue destruction",
+      "It passes electrical current between two small electrodes",
+      "It vibrates the tissue at high frequency to make heat"
+    ],
+    "answer": 1,
+    "explanation": "Cryosurgery is a thermal hemostasis method using cold rather than heat.",
+    "optionRationales": [
+      "Incorrect: That is a chemical method.",
+      "Correct: Extreme cold freezes cells and causes clotting in small vessels, so it is a thermal (cold) method.",
+      "Incorrect: That is bipolar electrosurgery.",
+      "Incorrect: That is ultrasonic energy."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0103",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 1,
+    "stem": "When the circulator delivers a medication to the sterile field, what must the scrub and circulator do?",
+    "options": [
+      "Check only the expiration date, since the surgeon ordered it",
+      "Have the circulator read the label while the scrub keeps working",
+      "Verify the drug silently to avoid distracting the surgeon",
+      "Verify aloud the drug name, strength, amount and expiration date"
+    ],
+    "answer": 3,
+    "explanation": "Medication transfer to the field is a two-person, read-back verification.",
+    "optionRationales": [
+      "Incorrect: An order does not prove the right drug was pulled.",
+      "Incorrect: Both people must take part in the check.",
+      "Incorrect: Silent checks can’t be confirmed by the second person.",
+      "Correct: Both verify the medication aloud (name, strength, dose, expiration) as it is transferred, so errors are caught at the point of transfer."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "INT-Q-0104",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 1,
+    "stem": "How should medications on the sterile field be labeled?",
+    "options": [
+      "Only at the end of the case, before handing them off",
+      "Only when more than one drug is on the field at a time",
+      "Only syringes, since cups and basins are easy to tell apart by sight",
+      "Every container and syringe, right away, with name and strength"
+    ],
+    "answer": 3,
+    "explanation": "Label every container immediately, even if there is only one medication.",
+    "optionRationales": [
+      "Incorrect: Labels go on immediately, not later.",
+      "Incorrect: Labeling is required even if only one drug is on the field.",
+      "Incorrect: Unlabeled cups and basins are a common source of errors.",
+      "Correct: All medications and solutions on and off the field are labeled as soon as they are received, including saline and water."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety; The Joint Commission National Patient Safety Goals"
+  },
+  {
+    "id": "INT-Q-0105",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "The scrub finds an unlabeled syringe of clear liquid on the back table and no one is sure what it is. What should be done?",
+    "options": [
+      "Discard it and obtain a new, properly labeled supply",
+      "Label it as saline now, since that matches its clear appearance",
+      "Ask the surgeon to smell it and decide what it most likely is",
+      "Use it as saline, because that is the likeliest clear liquid"
+    ],
+    "answer": 0,
+    "explanation": "If a medication’s identity is uncertain, it is discarded.",
+    "optionRationales": [
+      "Correct: An unidentified medication is discarded. Guessing risks giving the wrong drug.",
+      "Incorrect: Labeling an unknown drug is guessing.",
+      "Incorrect: Smell is not a way to identify drugs.",
+      "Incorrect: Many drugs are clear liquids; guessing is unsafe."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "INT-Q-0106",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "How should the circulator transfer a medication from a vial with a rubber stopper to the sterile field?",
+    "options": [
+      "Using a sterile transfer device or having the scrub draw it up",
+      "Using a regular needle and syringe and squirting it into the cup",
+      "Removing the stopper and pouring the drug into a cup",
+      "Pouring it from the vial over the edge of the back table"
+    ],
+    "answer": 0,
+    "explanation": "Medications are transferred with sterile devices; stoppers are not removed to pour.",
+    "optionRationales": [
+      "Correct: Sterile transfer devices (spikes) or a sterile syringe held by the scrub avoid contaminating the drug and the field.",
+      "Incorrect: Squirting from a distance splashes and is imprecise.",
+      "Incorrect: Removing stoppers to pour is discouraged because the vial lip isn’t sterile.",
+      "Incorrect: Pouring from a stoppered vial risks contamination and spills."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "INT-Q-0107",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "The surgeon asks for \"1% lidocaine with epinephrine.\" What should the label say?",
+    "options": [
+      "Local, because the surgeon knows what it is",
+      "Lidocaine, since epinephrine is just an additive",
+      "Lidocaine 1% with epinephrine, plus its strength",
+      "Epinephrine, since that is the more dangerous drug"
+    ],
+    "answer": 2,
+    "explanation": "Labels identify the drug, strength and all additives, such as epinephrine.",
+    "optionRationales": [
+      "Incorrect: Abbreviations or general terms can be confused with other drugs.",
+      "Incorrect: Omitting epinephrine hides a key part of the drug.",
+      "Correct: The label must identify every component, including the epinephrine, because epinephrine changes where the drug can safely be used.",
+      "Incorrect: Both drugs must be named."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "INT-Q-0108",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "Why do some surgeons avoid local anesthetic with epinephrine in fingers and toes?",
+    "options": [
+      "Epinephrine is absorbed too slowly from the digits",
+      "Vasoconstriction in end arteries can lead to ischemia",
+      "Epinephrine makes the anesthetic work for a shorter time",
+      "Epinephrine causes much more bleeding in small digits"
+    ],
+    "answer": 1,
+    "explanation": "Epinephrine prolongs local anesthesia and reduces bleeding; it is traditionally avoided in end-artery areas.",
+    "optionRationales": [
+      "Incorrect: Slower absorption is one of its benefits, not a problem.",
+      "Correct: Digits have end arteries; vasoconstriction there has traditionally been thought to risk ischemia, so many surgeons use plain local in these areas.",
+      "Incorrect: Epinephrine prolongs, not shortens, the anesthetic.",
+      "Incorrect: Epinephrine reduces bleeding."
+    ],
+    "reference": "Fuller – Surgical Technology, pharmacology – local anesthetics"
+  },
+  {
+    "id": "INT-Q-0109",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 1,
+    "stem": "How should irrigation fluid be prepared for use inside a body cavity?",
+    "options": [
+      "Chilled so that it slows any bleeding",
+      "Heated well above body temperature",
+      "Warmed to about body temperature",
+      "Used at room temperature straight from the shelf"
+    ],
+    "answer": 2,
+    "explanation": "Irrigation is warmed to about body temperature to prevent hypothermia.",
+    "optionRationales": [
+      "Incorrect: Cold irrigation in a body cavity causes heat loss.",
+      "Incorrect: Overheated fluid can burn tissue.",
+      "Correct: Warm irrigation (about 98.6–104 °F / 37–40 °C) helps prevent hypothermia.",
+      "Incorrect: Room-temperature fluid still cools the patient."
+    ],
+    "reference": "Fuller – Surgical Technology, irrigation solutions"
+  },
+  {
+    "id": "INT-Q-0110",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "What happens when a medication is passed to the surgeon from the field?",
+    "options": [
+      "The scrub states the drug name and strength while passing it",
+      "The surgeon asks the circulator to read the label aloud first",
+      "The scrub tells the anesthesia provider instead of the surgeon",
+      "The scrub passes it without speaking so the surgeon can focus"
+    ],
+    "answer": 0,
+    "explanation": "Name the medication and its strength each time it is passed.",
+    "optionRationales": [
+      "Correct: Stating the name and strength as the drug is handed over lets the surgeon confirm it is the right drug.",
+      "Incorrect: The circulator is not holding the medication at this point.",
+      "Incorrect: The surgeon is the one using the drug.",
+      "Incorrect: Silent passing skips the final check."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "INT-Q-0111",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "Why is sterile water NOT used to irrigate an open wound or body cavity in most cases?",
+    "options": [
+      "It is hypertonic and pulls water out of the cells, shrinking them",
+      "It is too expensive for use in large amounts",
+      "It contains salt that irritates the open tissue",
+      "It is hypotonic and can damage cells by making them swell"
+    ],
+    "answer": 3,
+    "explanation": "Normal saline is isotonic; sterile water is hypotonic and can cause hemolysis if absorbed.",
+    "optionRationales": [
+      "Incorrect: Sterile water is hypotonic, not hypertonic.",
+      "Incorrect: Cost isn’t the main reason.",
+      "Incorrect: Sterile water contains no salt.",
+      "Correct: Sterile water is hypotonic; absorbed water makes cells (including red blood cells) swell and burst. Normal saline (0.9%) is isotonic and is the usual irrigant."
+    ],
+    "reference": "Fuller – Surgical Technology, irrigation solutions"
+  },
+  {
+    "id": "INT-Q-0112",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "The circulator opens a medication but the scrub notices it expired last month. What should happen?",
+    "options": [
+      "Accept it, because drugs are still effective for a year",
+      "Ask the surgeon whether to use it or discard it",
+      "Do not accept it; obtain a medication that is in date",
+      "Use it, but write the expiration date on the label"
+    ],
+    "answer": 2,
+    "explanation": "Check expiration dates and never use expired drugs or solutions.",
+    "optionRationales": [
+      "Incorrect: Expired drugs may be less effective or unsafe.",
+      "Incorrect: Expired drugs are not used, whatever the preference.",
+      "Correct: Expired medications are not used; the drug is replaced with one that is in date.",
+      "Incorrect: Documenting it doesn’t make it safe to use."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "INT-Q-0113",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 3,
+    "stem": "A contrast agent and saline, both clear, are on the back table in identical syringes. How are errors best prevented?",
+    "options": [
+      "Keep the contrast syringe in your hand so you know which is which",
+      "Put the contrast syringe in a cup of saline to set it apart",
+      "Fill them both first and then label them once the case is underway",
+      "Label each syringe as soon as it is filled, not after"
+    ],
+    "answer": 3,
+    "explanation": "Draw up one drug and label it before drawing the next.",
+    "optionRationales": [
+      "Incorrect: Holding a syringe isn’t a reliable or safe identification method.",
+      "Incorrect: Placing a syringe in saline doesn’t identify it.",
+      "Incorrect: Filling several before labeling invites mix-ups.",
+      "Correct: Each syringe is labeled immediately after it is filled, before the next drug is drawn up."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "INT-Q-0114",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "The scrub draws up heparinized saline for a vascular case. What should the label include?",
+    "options": [
+      "The drug name and its concentration, such as units per mL",
+      "The patient’s weight and the dose ordered",
+      "The color of the cap on the syringe",
+      "Only the word \"heparin\" in large letters"
+    ],
+    "answer": 0,
+    "explanation": "High-alert drugs such as heparin are labeled with name and concentration.",
+    "optionRationales": [
+      "Correct: Heparin is a high-alert drug; the label shows its name and concentration so the correct amount is given.",
+      "Incorrect: Weight and order are in the record, not on the field label.",
+      "Incorrect: Cap color isn’t identification.",
+      "Incorrect: Without the concentration, the dose can’t be verified."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "INT-Q-0115",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 1,
+    "stem": "Which solution is isotonic and commonly used to irrigate the surgical wound?",
+    "options": [
+      "0.9% sodium chloride (normal saline)",
+      "Glycine 1.5%",
+      "Sterile water for irrigation",
+      "3% sodium chloride"
+    ],
+    "answer": 0,
+    "explanation": "Normal saline is isotonic, the routine irrigant.",
+    "optionRationales": [
+      "Correct: Normal saline (0.9%) matches body fluid tonicity and is the usual wound irrigant.",
+      "Incorrect: Glycine is a non-electrolyte used for some endoscopic procedures, not routine wound irrigation.",
+      "Incorrect: Sterile water is hypotonic.",
+      "Incorrect: 3% saline is hypertonic."
+    ],
+    "reference": "Fuller – Surgical Technology, irrigation solutions"
+  },
+  {
+    "id": "INT-Q-0116",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 3,
+    "stem": "For a monopolar TURP, why is a non-electrolyte irrigant such as glycine or sorbitol used instead of saline?",
+    "options": [
+      "Saline is too thick to flow through the resectoscope",
+      "Saline conducts current and would disperse the monopolar energy",
+      "Saline causes the bladder to contract during resection",
+      "Glycine and sorbitol stop bleeding much better than saline does"
+    ],
+    "answer": 1,
+    "explanation": "Monopolar resection needs non-conductive irrigant; bipolar systems can use saline.",
+    "optionRationales": [
+      "Incorrect: Viscosity isn’t the issue.",
+      "Correct: Saline conducts electricity, which spreads monopolar current and makes cutting ineffective. Bipolar resection systems can use saline.",
+      "Incorrect: Bladder contraction isn’t the reason.",
+      "Incorrect: These solutions are not hemostatic."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery"
+  },
+  {
+    "id": "INT-Q-0117",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "The circulator tells the scrub that a medication on the field is \"the same as the last case.\" What should the scrub do?",
+    "options": [
+      "Check it after the case when there is more time",
+      "Assume it is correct if the vial looks the same",
+      "Still verify name, strength and expiration with the circulator",
+      "Accept it without checking, since it was used before"
+    ],
+    "answer": 2,
+    "explanation": "Verify every medication at every transfer, without shortcuts.",
+    "optionRationales": [
+      "Incorrect: Checks happen at transfer, before use.",
+      "Incorrect: Similar packaging is a known cause of errors.",
+      "Correct: Every transfer is verified, because look-alike packages and changes in stock are common.",
+      "Incorrect: Previous use doesn’t confirm what is in this vial."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "INT-Q-0118",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "The scrub is being relieved for lunch partway through a case. What must be included in the handoff about medications?",
+    "options": [
+      "Only the drugs that are about to expire",
+      "Each drug on the field, its strength and where it is",
+      "Nothing, since medications are the circulator’s job",
+      "Only the drugs that the surgeon has already used in the case"
+    ],
+    "answer": 1,
+    "explanation": "Medication information is part of every intraoperative handoff.",
+    "optionRationales": [
+      "Incorrect: All drugs are included, not just those about to expire.",
+      "Correct: A handoff covers every medication on the field, its strength and location (and amounts used) so the incoming scrub knows exactly what is there.",
+      "Incorrect: The scrub manages the drugs on the field.",
+      "Incorrect: All drugs on the field are included, not just those used."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "INT-Q-0119",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 1,
+    "stem": "Before accepting a medication, what should the scrub check on the label?",
+    "options": [
+      "Only the color of the label",
+      "Drug name, strength and expiration date",
+      "Only the manufacturer’s name",
+      "Only the lot number"
+    ],
+    "answer": 1,
+    "explanation": "Check drug, strength and expiration date on every medication.",
+    "optionRationales": [
+      "Incorrect: Label color can be misleading.",
+      "Correct: These three identify the right drug at the right strength and in date.",
+      "Incorrect: The manufacturer doesn’t identify the drug or dose.",
+      "Incorrect: The lot number is for tracking, not for identifying the drug."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "INT-Q-0120",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 3,
+    "stem": "Methylene blue and isosulfan blue are both on the field during a breast case. Why must they be clearly labeled even though both are blue?",
+    "options": [
+      "Their labels are needed only for billing purposes",
+      "They can be used interchangeably, but the label is still good practice",
+      "They are different drugs with different uses and risks",
+      "One is a dye and one is an antibiotic, so they are different colors"
+    ],
+    "answer": 2,
+    "explanation": "Look-alike solutions must each be labeled so they can’t be confused.",
+    "optionRationales": [
+      "Incorrect: Labeling is for patient safety, not billing.",
+      "Incorrect: They are not interchangeable.",
+      "Correct: Look-alike drugs are a known source of error. Each has its own indication and risks (e.g., isosulfan blue can cause allergic reactions), so each is labeled.",
+      "Incorrect: Both are dyes, and both are blue."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "INT-Q-0121",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "A powdered antibiotic must be reconstituted for wound irrigation. Who is responsible for confirming the correct diluent and amount?",
+    "options": [
+      "Whoever is closest to the back table",
+      "Only the pharmacy, after the case is over",
+      "Only the surgeon, who orders the antibiotic",
+      "The circulator and scrub, following the label and the order"
+    ],
+    "answer": 3,
+    "explanation": "Mix drugs exactly as directed and verify before use.",
+    "optionRationales": [
+      "Incorrect: Responsibility follows roles, not location.",
+      "Incorrect: Verification is needed before use, not after.",
+      "Incorrect: The surgeon orders; the team prepares and verifies.",
+      "Correct: Reconstitution follows the manufacturer’s directions and the order, verified by the team members preparing and receiving it."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "INT-Q-0122",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 1,
+    "stem": "What is the purpose of a graduated pitcher on the back table?",
+    "options": [
+      "To measure the volume of irrigation used",
+      "To keep instruments wet during the case",
+      "To store sharps until the end of the case",
+      "To hold used sponges until they are counted"
+    ],
+    "answer": 0,
+    "explanation": "Measure irrigation so that blood loss and fluid use can be calculated accurately.",
+    "optionRationales": [
+      "Correct: Measuring irrigation lets the team subtract it from suction totals to estimate blood loss and track fluid use.",
+      "Incorrect: Instruments are kept moist in a basin with sterile water, not a pitcher.",
+      "Incorrect: Sharps go in a sharps container or needle counter.",
+      "Incorrect: Sponges go to counter bags."
+    ],
+    "reference": "Fuller – Surgical Technology, irrigation solutions"
+  },
+  {
+    "id": "INT-Q-0123",
+    "category": "intraop",
+    "subtopic": "I.B.19",
+    "difficulty": 2,
+    "stem": "During an excision under local, the surgeon has injected 30 mL of 1% lidocaine. Why should the scrub tell the circulator?",
+    "options": [
+      "The total dose must be tracked to avoid local anesthetic toxicity",
+      "The circulator needs to order more lidocaine from the pharmacy now",
+      "The amount is needed for the patient’s dressing orders",
+      "The surgeon must sign for every 10 mL that is used"
+    ],
+    "answer": 0,
+    "explanation": "Track and report the total local anesthetic given; the dose is limited by weight.",
+    "optionRationales": [
+      "Correct: There is a maximum safe dose based on weight; the team tracks the running total and reports it so toxicity can be avoided.",
+      "Incorrect: Restocking isn’t the purpose.",
+      "Incorrect: Dressing orders don’t depend on the dose.",
+      "Incorrect: There’s no rule requiring signatures in 10 mL steps."
+    ],
+    "reference": "Fuller – Surgical Technology, pharmacology – local anesthetics"
+  },
+  {
+    "id": "INT-Q-0124",
+    "category": "intraop",
+    "subtopic": "I.B.19",
+    "difficulty": 2,
+    "stem": "A patient receiving local anesthetic reports a metallic taste and ringing in the ears. What do these suggest?",
+    "options": [
+      "Early local anesthetic toxicity",
+      "An allergic reaction to the skin prep",
+      "A normal response to the injection",
+      "The anesthetic is wearing off"
+    ],
+    "answer": 0,
+    "explanation": "Early CNS signs of local anesthetic toxicity: metallic taste, tinnitus, circumoral numbness.",
+    "optionRationales": [
+      "Correct: Circumoral numbness, metallic taste, tinnitus and lightheadedness are early signs of systemic toxicity; they can progress to seizures and cardiac arrest.",
+      "Incorrect: Allergy causes rash, hives or bronchospasm.",
+      "Incorrect: These are not normal effects.",
+      "Incorrect: Wearing off causes pain, not these symptoms."
+    ],
+    "reference": "Fuller – Surgical Technology, pharmacology – local anesthetics"
+  },
+  {
+    "id": "INT-Q-0125",
+    "category": "intraop",
+    "subtopic": "I.B.19",
+    "difficulty": 3,
+    "stem": "During operative hysteroscopy, why is the difference between irrigant used and irrigant collected monitored closely?",
+    "options": [
+      "It tells the surgeon how much blood loss to replace after the case ends",
+      "The irrigant is expensive and must be accounted for at the end of the case",
+      "A large deficit means fluid absorption and risk of overload or hyponatremia",
+      "It shows whether the scope’s camera is working properly"
+    ],
+    "answer": 2,
+    "explanation": "Track distension fluid deficit in hysteroscopy and TURP to prevent fluid overload and hyponatremia.",
+    "optionRationales": [
+      "Incorrect: Blood loss is estimated separately.",
+      "Incorrect: Cost isn’t the reason.",
+      "Correct: The deficit (fluid in minus fluid out) estimates absorbed fluid, which can cause overload and, with hypotonic fluids, hyponatremia. Procedures stop at set deficit limits.",
+      "Incorrect: Fluid balance doesn’t reflect camera function."
+    ],
+    "reference": "Fuller – Surgical Technology, gynecologic surgery – hysteroscopy"
+  },
+  {
+    "id": "INT-Q-0126",
+    "category": "intraop",
+    "subtopic": "I.B.19",
+    "difficulty": 2,
+    "stem": "At the end of an abdominal case, the suction canisters hold 1,500 mL and 1,000 mL of irrigation was used. What is the estimated blood loss in the canisters?",
+    "options": [
+      "500 mL",
+      "1,500 mL",
+      "1,000 mL",
+      "2,500 mL"
+    ],
+    "answer": 0,
+    "explanation": "Blood loss in suction = canister total − irrigation used.",
+    "optionRationales": [
+      "Correct: Subtract irrigation used from total suction: 1,500 − 1,000 = 500 mL (plus blood in sponges, estimated separately).",
+      "Incorrect: That is the total canister volume, including irrigation.",
+      "Incorrect: That is the irrigation volume, not the blood.",
+      "Incorrect: Adding irrigation inflates the estimate."
+    ],
+    "reference": "Fuller – Surgical Technology, intraoperative blood loss"
+  },
+  {
+    "id": "INT-Q-0127",
+    "category": "intraop",
+    "subtopic": "I.B.19",
+    "difficulty": 1,
+    "stem": "Why does the scrub keep track of how much irrigation is used during a case?",
+    "options": [
+      "To estimate blood loss and fluid balance accurately",
+      "To decide when to change the suction tubing",
+      "To know when the surgeon will start closing",
+      "To calculate the cost of the case for billing"
+    ],
+    "answer": 0,
+    "explanation": "Report irrigation used to the circulator and anesthesia for accurate blood-loss estimates.",
+    "optionRationales": [
+      "Correct: Irrigation volume is subtracted from suction totals; it also tells anesthesia about fluid balance.",
+      "Incorrect: Tubing changes aren’t based on irrigation used.",
+      "Incorrect: It doesn’t predict closure.",
+      "Incorrect: Billing isn’t the purpose."
+    ],
+    "reference": "Fuller – Surgical Technology, intraoperative blood loss"
+  },
+  {
+    "id": "INT-Q-0128",
+    "category": "intraop",
+    "subtopic": "I.B.19",
+    "difficulty": 3,
+    "stem": "Late in a case, the surgeon asks for more local anesthetic. The total already given is close to the maximum dose. What should the scrub do?",
+    "options": [
+      "Dilute the drug with saline so that more can be given safely",
+      "Refuse to pass any more under any circumstances",
+      "Tell the surgeon and circulator the total given before passing more",
+      "Pass more without comment, since the surgeon knows the dose"
+    ],
+    "answer": 2,
+    "explanation": "Speak up with the running total when a dose limit is near.",
+    "optionRationales": [
+      "Incorrect: Diluting doesn’t change the total drug dose in milligrams.",
+      "Incorrect: The scrub informs; the surgeon and anesthesia decide.",
+      "Correct: The scrub reports the running total so the surgeon and anesthesia can decide safely; that is the scrub’s role in medication monitoring.",
+      "Incorrect: The surgeon may not have tracked the total; speaking up is the scrub’s job."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "INT-Q-0129",
+    "category": "intraop",
+    "subtopic": "I.B.19",
+    "difficulty": 2,
+    "stem": "Why does the scrub report the amount of heparinized saline used during a vascular case?",
+    "options": [
+      "It is needed to calculate the size of the vascular graft",
+      "It affects how long the surgeon must hold pressure on skin",
+      "Heparin is absorbed and affects clotting, so anesthesia needs to know",
+      "The saline in it must be counted as irrigation fluid only"
+    ],
+    "answer": 2,
+    "explanation": "Track and report heparin (and other drug-containing irrigation) used.",
+    "optionRationales": [
+      "Incorrect: Graft size isn’t related.",
+      "Incorrect: The concern is systemic clotting, not skin pressure.",
+      "Correct: Heparin from irrigation can be absorbed and add to systemic anticoagulation; the team tracks it.",
+      "Incorrect: It is also a drug, not just irrigation."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "INT-Q-0130",
+    "category": "intraop",
+    "subtopic": "I.B.19",
+    "difficulty": 2,
+    "stem": "At the end of a case, the circulator asks how much contrast was injected during a cholangiogram. Why is this recorded?",
+    "options": [
+      "It is needed to label the specimen for pathology",
+      "It decides which type of dressing the patient will receive",
+      "Contrast can affect the kidneys and must be documented",
+      "It shows how long the procedure took overall"
+    ],
+    "answer": 2,
+    "explanation": "Document medications and contrast given, including total amounts.",
+    "optionRationales": [
+      "Incorrect: It isn’t part of the specimen label.",
+      "Incorrect: It doesn’t affect the dressing.",
+      "Correct: Contrast volume is documented because contrast can harm the kidneys and cause reactions, so totals matter.",
+      "Incorrect: Contrast volume doesn’t measure time."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
   }
 ]
