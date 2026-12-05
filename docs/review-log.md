@@ -16,6 +16,7 @@ Format:
 
 | Item ID | Action | Severity | Problem found | Change made | Basis |
 |---|---|---|---|---|---|
+| notes#2 | edited (consistency) | — | Notes said heavy/sharp items are "handed directly" only; reviewer-fixed MIC-Q-0036 allows opening on a separate clean surface | Bullet now: "presented directly to the scrub (or opened on a separate clean, flat surface for the scrub to lift), never flipped" | AORN sterile technique (matches MIC-Q-0036 fix) |
 | MIC-Q-0002 | edited (length balance) | — | Key was the single longest option | `options[1]` "Streptococcus pyogenes" → "Streptococcus pyogenes (group A strep)" (same meaning; rationale unchanged) | Content rule §7.6: key-longest ≤ 30% |
 | MIC-Q-0049 | edited (length balance) | — | Key was the single longest option | `options[1]` "Maturation phase" → "Maturation (remodeling) phase" (same meaning; rationale unchanged) | Content rule §7.6: key-longest ≤ 30% |
 | MIC-Q-0003 | edited (length balance) | — | Key was the single longest option | `options[1]` "Second intention (granulation)" → "Second intention (granulation tissue fills the wound)" (same meaning; rationale unchanged) | Content rule §7.6: key-longest ≤ 30% |

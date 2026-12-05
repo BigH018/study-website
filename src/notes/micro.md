@@ -76,7 +76,7 @@ Crystal violet → iodine → alcohol decolorizer → **safranin** counterstain.
 - Hands stay **between waist and chest**. Hands below the field are contaminated.
 - Unscrubbed staff stay **≥ 12 in** from the field. Scrubbed staff pass **face to face or back to back**.
 - Open wrapped packs: **far flap first**, then the sides, then the near flap.
-- Heavy or sharp items are **handed directly** to the scrub, never flipped.
+- Heavy or sharp items are **presented directly** to the scrub (or opened on a separate clean, flat surface for the scrub to lift), never flipped.
 - An opened solution bottle is **never recapped** for sterile use.
 - A sterile field must be **watched continuously**. Unattended = contaminated.
 - **If in doubt, throw it out.**

@@ -76,7 +76,10 @@ Legend: ✅ exists · 🔜 planned (stage). **Keep this accurate as files are ad
 
 ```
 CLAUDE.md                         ✅ this file: project memory
-README.md                         ✅ short intro + commands; points here
+README.md                         ✅ public-facing overview (Harry, 2026-12-05): live link, deploy badge, coverage status, every study mode
+                                     with screenshots, scheduling, shortcuts, progress/privacy, accuracy process, dev commands. No AI mentions.
+                                     **Update the "What's covered" table whenever a category goes live.**
+docs/images/*.png                 ✅ README screenshots, taken from the LIVE site with Playwright (desktop 1440×900 Chromium, iPad WebKit)
 .gitignore                        ✅ node_modules, dist, .env, OS files, content-batches/
 .oxlintrc.json                    ✅ oxlint config (from the Vite template); `npm run lint`
 docs/
@@ -626,7 +629,7 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
   3. Run `npm run validate`.
   4. Commit and push (auto-deploys).
   5. Ask the user to mark the report resolved in Settings.
-- Commits: small and descriptive. Don't commit `dist/` or `content-batches/`.
+- Commits: small and descriptive. Don't commit `dist/` or `content-batches/`. **No "Co-Authored-By: Claude" trailer or any AI attribution** in commit messages (Harry, 2026-12-05). History was rewritten on 2026-12-05 to remove the earlier trailers; the old history is kept locally as tag `backup/before-trailer-strip` (not pushed).
 
 ## 10. Status / progress log
 
@@ -724,6 +727,7 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 - **2026-12-05 (session 1, cont.):** Stage 1 done and committed. Tooling note: headless Edge's `--window-size` can't go below ~500px wide, so phone checks use a DevTools-protocol script with `Emulation.setDeviceMetricsOverride` (390×844, mobile). It lives in the session scratchpad only, so recreate it if needed.
 - **2026-12-05 (session 1, cont.):** Harry added **Stage 4.5, GoodNotes PDF workbooks** (spec in §6.14, constraints in §11). The Printables placeholder page is routed. Stage order is unchanged: Stage 2 is next.
 - **2026-12-05 (session 1, cont.):** Stage 2 done and committed. The E2E script (DevTools protocol, scratchpad only) drives every mode. Gotcha: stopping a backgrounded `vite preview` shell can leave the Vite process alive on :4173, so kill it by PID. Not yet tried on a real phone by Harry.
+- **2026-12-05 (session 1, cont.):** Harry chose to **keep the repo public**. Commit history was rewritten locally to remove the "Co-Authored-By: Claude" trailers (backup tag `backup/before-trailer-strip`); **the force-push was blocked by the permission system, so Harry must run `git push --force-with-lease origin main`**. Added a comprehensive README with live-site screenshots. Micro notes now match the reviewed MIC-Q-0036 on handling heavy items (logged).
 - **2026-12-05 (session 1, cont.):** **Deployed** at https://bigh018.github.io/study-website/. A live check found the notes review marker (an HTML comment) rendered as visible text; it is now stripped in `loadNotes`, with an E2E guard. Harry asked about making the repo private while keeping the link working (options in §11).
 - **2026-12-05 (session 1, cont.):** Harry approved Micro as the template. New rules: key-longest ≤ 30% (validator warning), and Stage 4 reviews by independent subagents. **Micro reviewed and stamped**; `apply-review.ts` and the deploy workflow were added, and `base: './'` was verified under a sub-path. Fixed a bug where Practice didn't re-read `?cat=` when only the query changed (it now re-mounts on cat/sub change).
 - **2026-12-05 (session 1, cont.):** Step 1 done: desktop/iPad layouts, shortcuts, review gate, Playwright (51 pass), finished validator + merge-batch, **Microbiology complete** (80 Q / 84 cards / 43 cloze / 5 sets / notes). Self-check fixed one ambiguous distractor (MIC-Q-0046 "Lahey clamp" → "Single-tooth tenaculum"). Stopped for Harry's review.
@@ -737,7 +741,7 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
   - The Settings exam date overrides the config default.
   - `base: './'`, so the site works under any repo name.
 - **Stage 5:** `base: './'` verified on 2026-12-05. The production build was served under `/any-repo-name/` by a static server and checked in Chromium: home, `#/mock`, `#/notes/micro` and `#/practice?cat=micro` all load, deep links survive a reload, there were no 404s, and no requests went outside the base path.
-- **Privacy (asked 2026-12-05, undecided):** on GitHub Free, Pages needs a public repo, so making it private takes the site down. Options:
+- **Privacy (decided 2026-12-05: keep the repo public, with the `noindex` site).** Options considered: on GitHub Free, Pages needs a public repo, so making it private takes the site down. Options:
   - **GitHub Pro**: private repo, and the site stays public at the same URL.
   - **Cloudflare Pages / Netlify** (free): deploy from the private repo; the URL changes.
   - **Keep as is**: public repo, `noindex` site.
