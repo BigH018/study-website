@@ -37,21 +37,21 @@
       "id": "s2",
       "phase": "procedure",
       "title": "Delivery",
-      "narrative": "The uterus has been opened through a low transverse incision and the surgeon delivers the baby.",
+      "narrative": "The uterus has been opened through a low transverse incision. Because the baby is breech, the surgeon delivers the buttocks and body first and the head last.",
       "subtopic": "I.B.3",
       "question": {
-        "stem": "What should be ready to hand to the surgeon immediately after the baby is delivered?",
+        "stem": "As soon as the baby’s head is delivered, what should the scrub hand to the surgeon?",
         "options": [
           "A bladder blade",
-          "A Kocher clamp",
+          "A Deaver retractor",
           "A bulb syringe for the baby’s mouth and nose",
           "A laparotomy sponge"
         ],
         "answer": 2,
-        "explanation": "The bulb syringe clears secretions from the newborn’s mouth, then nose, right after delivery.",
+        "explanation": "As soon as the head is delivered, the surgeon uses the bulb syringe to clear secretions from the newborn’s mouth, then nose. The cord clamps follow.",
         "optionRationales": [
           "Incorrect: the bladder blade is used before the uterine incision to protect the bladder.",
-          "Incorrect: Kocher clamps are not used for the newborn’s airway.",
+          "Incorrect: a Deaver is a deep abdominal retractor; it plays no part in clearing the newborn’s airway.",
           "Correct: suctioning the mouth then the nose clears the airway as the baby takes its first breaths.",
           "Incorrect: sponges are used for the uterus and wound, not the newborn’s airway."
         ]
@@ -100,7 +100,7 @@
         "optionRationales": [
           "Correct: the uterus is a cavity in its own right, so it is counted before closure.",
           "Incorrect: the baseline count is done before incision, but that is not the extra count.",
-          "Incorrect: a count after skin closure is the final count, not the extra one.",
+          "Incorrect: the final count is done as skin closure begins, not after it, and it is a routine closing count rather than the extra one.",
           "Incorrect: counts are routine, not only done when an item is suspected missing."
         ]
       }
@@ -129,5 +129,6 @@
         ]
       }
     }
-  ]
+  ],
+  "reviewed": "2026-12-05"
 }

@@ -659,12 +659,11 @@ One ordered list. Work top to bottom: tick a step only when it is fully done, th
 - [x] **Microbiology: live** (2026-12-05). Content: 80 Q, 84 cards, 43 cloze, 5 sets, full notes. Independent review: 3 reviewers, 218 items, 201 passed, 15 fixed, 0 deleted; everything stamped `reviewed: 2026-12-05`.
 - [x] **Deploy to GitHub Pages** (2026-12-05): GitHub Actions workflow (validate → test → build → deploy), Pages source set to "GitHub Actions". **To redeploy: commit, `git push origin main`, then `gh run watch`.** Live at https://bigh018.github.io/study-website/.
 - [x] **Plain wording for the student**: build-stage jargon removed from the UI.
-- [x] **Intraop content written** (2026-12-05) and **approved by Harry** (2026-12-05): 550 Q over all 29 ECO tasks, 190 cards, 40 cloze, 6 sets, full notes, CASE-003 (lap appendectomy) and CASE-004 (TKA); CASE-001/002 re-checked.
+- [x] **Intraoperative Procedures: live** (2026-12-05). Content: 550 Q over all 29 ECO tasks, 190 cards, 40 cloze, 6 sets, full notes, CASE-003 (lap appendectomy) and CASE-004 (TKA); CASE-001/002 re-checked. Approved by Harry. Independent review: 8 parallel reviewers (Q by ID range ×6, cards/cloze/sets, notes + cases), 1,128 items (incl. 14 notes sections and 28 case steps): 64 fixed (1 major: CASE-002 step 2 timing), 0 deleted; 3 follow-up consistency edits. Everything stamped `reviewed: 2026-12-05`; README table updated.
 
 #### Next (in order)
 
-1. [ ] **Intraop: independent accuracy review → live.** About 8 reviewer subagents in parallel: questions by ID range ×6 (about 90 each), cards + cloze + sets ×1, notes + all 4 cases ×1 (they are all intraop-tagged). Then apply-review, push, and update the README table.
-2. [ ] **PDF workbooks** (spec §6.14, constraints §11), starting with Micro + Intraop:
+1. [ ] **PDF workbooks** (spec §6.14, constraints §11), starting with Micro + Intraop:
    - [x] Printables page placeholder (`/printables`)
    - [ ] `pdfkit`, `remark-parse`, embedded open-licence TTF; `npm run pdfs`
    - [ ] One question workbook per category: questions first (A–D bubbles), answer key with rationales at the end, question ↔ answer links, bookmarks, colour header band, page numbers, US Letter, 11–12 pt
@@ -672,22 +671,22 @@ One ordered list. Work top to bottom: tick a step only when it is fully done, th
    - [ ] One Study Notes PDF per category
    - [ ] Reviewed content only; `manifest.json`; `public/pdfs/` gitignored; `npm run pdfs` added to the deploy workflow before build
    - [ ] Printables page lists the PDFs from the manifest; test download → GoodNotes on the iPad
-3. [ ] **Preoperative Care** (200 Q target), through the routine above.
-4. [ ] **Anatomy & Physiology** (200 Q).
-5. [ ] **Equipment, Sterilization & Maintenance** (180 Q).
-6. [ ] **Postoperative Procedures** (120 Q).
-7. [ ] **Administrative & Personnel** (100 Q).
-8. [ ] **Surgical Pharmacology** (80 Q).
-9. [ ] **Website rebrand** (Harry, 2026-12-05): use Harry's images in `pictures/` (`ico.ico` → favicon, `miraikitsu-chibi-gojo.jpg` → branding imagery). Harry bought them from the artist and owns them, so they can be published. Agree the scope (name, colours, where the image appears) with Harry first; keep the category colours and AA contrast.
+2. [ ] **Preoperative Care** (200 Q target), through the routine above.
+3. [ ] **Anatomy & Physiology** (200 Q).
+4. [ ] **Equipment, Sterilization & Maintenance** (180 Q).
+5. [ ] **Postoperative Procedures** (120 Q).
+6. [ ] **Administrative & Personnel** (100 Q).
+7. [ ] **Surgical Pharmacology** (80 Q).
+8. [ ] **Website rebrand** (Harry, 2026-12-05): use Harry's images in `pictures/` (`ico.ico` → favicon, `miraikitsu-chibi-gojo.jpg` → branding imagery). Harry bought them from the artist and owns them, so they can be published. Agree the scope (name, colours, where the image appears) with Harry first; keep the category colours and AA contrast.
 
-Running alongside steps 3–8: bring case walkthroughs up to about 10 in total (4 done) and add original SVG diagrams (`public/svg/`), each with the category it belongs to.
+Running alongside steps 2–7: bring case walkthroughs up to about 10 in total (4 done) and add original SVG diagrams (`public/svg/`), each with the category it belongs to.
 
 ### Content counts (update after every batch)
 
 | Category | Questions (current / target) | Flashcards (current / ~target) | Cloze (current / ~40) | Match sets | Notes | ECO leaf codes covered |
 |---|---|---|---|---|---|---|
 | preop | 3 / 200 | 3 / 120 | 3 / 40 | 1 | stub | 3 / 27 |
-| intraop | 550 / 550 | 190 / 150 | 40 / 40 | 6 | ✓ full | 29 / 29 |
+| intraop | **550 / 550** ✓ reviewed | 190 / 150 ✓ | 40 / 40 ✓ | 6 ✓ | ✓ full, reviewed | 29 / 29 |
 | postop | 3 / 120 | 3 / 80 | 3 / 40 | 1 | stub | 3 / 18 |
 | admin | 3 / 100 | 3 / 80 | 3 / 40 | 1 | stub | 3 / 13 |
 | equipment | 3 / 180 | 3 / 120 | 3 / 40 | 1 | stub | 3 / 8 |
@@ -698,7 +697,7 @@ Running alongside steps 3–8: bring case walkthroughs up to about 10 in total (
 
 Case walkthroughs: 4 / ~10 (CASE-001 lap chole, CASE-002 C-section: 5 steps each, re-checked 2026-12-05, no changes; CASE-003 lap appendectomy, CASE-004 TKA: 9 steps each, from `scripts/authoring/intraop-cases.mjs`).
 The 24 Stage 1 sample questions (and the sample cards, cloze, match sets and cases) **are kept as real content** (Harry, 2026-12-05). They count toward targets, must pass the finished validator (delete any that fail), and go through Stage 4 review like everything else.
-Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` lists questions per ECO task). **Reviewed:** all of Microbiology (80 Q, 84 cards, 43 cloze, 5 sets, notes). Everything else is unreviewed and hidden on the live site (§6.15).
+Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` lists questions per ECO task). **Reviewed:** all of Microbiology (80 Q, 84 cards, 43 cloze, 5 sets, notes) and all of Intraop (550 Q, 190 cards, 40 cloze, 6 sets, notes, CASE-001…004). Everything else is unreviewed and hidden on the live site (§6.15).
 
 ### Session log
 - **2026-12-05 (session 1):** Stage 0 done. ECO fetched (note: the PDF footer says "Effective 1/1/2023" although the file is `2024_CST_ECO.pdf`). Exam facts verified. Harry approved the 4 decisions (see §11) and per-stage commits. Stage 0 committed.
@@ -710,6 +709,7 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 - **2026-12-05 (session 1, cont.):** **Deployed** at https://bigh018.github.io/study-website/. A live check found the notes review marker (an HTML comment) rendered as visible text; it is now stripped in `loadNotes`, with an E2E guard. Harry asked about making the repo private while keeping the link working (options in §11).
 - **2026-12-05 (session 1, cont.):** Harry approved Micro as the template. New rules: key-longest ≤ 30% (validator warning), and Stage 4 reviews by independent subagents. **Micro reviewed and stamped**; `apply-review.ts` and the deploy workflow were added, and `base: './'` was verified under a sub-path. Fixed a bug where Practice didn't re-read `?cat=` when only the query changed (it now re-mounts on cat/sub change).
 - **2026-12-05 (session 1, cont.):** Step 1 done: desktop/iPad layouts, shortcuts, review gate, Playwright (51 pass), finished validator + merge-batch, **Microbiology complete** (80 Q / 84 cards / 43 cloze / 5 sets / notes). Self-check fixed one ambiguous distractor (MIC-Q-0046 "Lahey clamp" → "Single-tooth tenaculum"). Stopped for Harry's review.
+- **2026-12-05 (session 2, cont.):** Harry approved Intraop, confirmed he owns the `pictures/` images (bought from the artist), and asked for a clearer roadmap: §10 is now one ordered list (Done / Next) and §12 just points to it. **Intraop reviewed and live:** 8 independent reviewers, findings applied with `apply-review` (case steps applied with `python scripts/authoring/apply-case-review.py <date> <findings.json>`, since `apply-review` doesn't handle cases; ids like `CASE-003:s2`; same log format; split a mixed findings file first), 3 consistency edits logged. Validate 0/0, 24 unit tests, lint, E2E 51 pass / 17 skipped.
 - **2026-12-05 (session 2):** **Intraop content complete, unreviewed.** Batch 1 fixed (key-longest 70% → 23%, +1 I.B.1, longer explanations), then batches 2–9 merged (550/550 Q; keys 137/138/137/138; difficulty 143/300/107 = 26/55/19%; key-longest 23.6%), 187 cards, 37 cloze, 5 sets, full notes, CASE-003 + CASE-004 (CASE-001/002 re-checked, no change). One commit per step. Lesson: drafts drift toward keys longer than distractors and toward short explanations; the helper now reports offenders (`SHOW_LONGEST=1`) and rejects explanations < 40 chars, and each batch needed a distractor-lengthening pass (facts unchanged). Weak or implausible distractors were replaced during those passes. Self-check fixes before review: MH cooling endpoint (stop at ~38 °C/100.4 °F) and oxytocin timing (given after the baby, not after the placenta). Validate 0/0, 24 unit tests, lint, build, E2E 51 pass / 17 skipped.
 - **2026-12-05 (session 1, cont.):** Harry approved all five Stage 2 decisions. **Scope change:** desktop + 13" iPad Pro only (no phones). **Order change:** Micro first → deploy → remaining categories by exam weight, each reviewed before going live. Samples kept as real content.
 
@@ -744,7 +744,7 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 
 ## 12. How to resume
 
-**Current state (2026-12-05, session 2):** the site is live at https://bigh018.github.io/study-website/. **Microbiology** is live (reviewed). **Intraop** is written and approved by Harry, and is going through the independent accuracy review; it stays hidden on the live site until its items are stamped `reviewed`. All app features are done except the PDF workbooks.
+**Current state (2026-12-05, session 2):** the site is live at https://bigh018.github.io/study-website/ with **Microbiology** and **Intraoperative Procedures** (both reviewed; 630 questions). The other 6 categories show as "Coming soon". All app features are done except the PDF workbooks.
 
 **Exact next step:** the first unticked item in the §10 roadmap ("Next (in order)", step 1). Read §7 (content rules and review process) and §9 (authoring workflow) before writing or reviewing content.
 

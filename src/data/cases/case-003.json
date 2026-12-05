@@ -13,7 +13,7 @@
       "id": "s1",
       "phase": "counts",
       "title": "Before the incision",
-      "narrative": "The back table and Mayo stand are set up. The patient is asleep and the time-out is about to start.",
+      "narrative": "The back table and Mayo stand are set up and the patient is about to be brought into the room.",
       "subtopic": "I.B.4",
       "question": {
         "stem": "When is the first (baseline) count of sponges, sharps and instruments done?",
@@ -138,15 +138,15 @@
       "question": {
         "stem": "How are endoscopic loop ligatures (endoloops) used?",
         "options": [
-          "The loop is slipped over the appendix, positioned at the base and cinched by snapping the pusher",
+          "The loop is slipped over the appendix to its base, then the knot is pushed down with the plastic pusher",
           "The loop is threaded through the appendix wall with a needle before tying",
           "The loop is placed by the scrub through the umbilical port without the camera",
           "The loop is clipped in place with the clip applier and left uncinched"
         ],
         "answer": 0,
-        "explanation": "Pre-tied loop ligatures are cinched down with their knot pusher; usually two are placed on the stay side of the base.",
+        "explanation": "Pre-tied loop ligatures are cinched by snapping the scored end off the pusher, then sliding the knot down while the tail is pulled; usually two are placed on the stump (patient) side of the base.",
         "optionRationales": [
-          "Correct: the pre-tied slip knot is pushed down the stem to tighten the loop around the base.",
+          "Correct: the pre-tied slip knot is pushed down with the plastic pusher while the suture tail is pulled, tightening the loop around the base.",
           "Incorrect: an endoloop is a pre-tied ligature, not a suture passed with a needle.",
           "Incorrect: every placement is done by the surgeon under vision.",
           "Incorrect: the loop must be cinched to ligate the base."
@@ -225,5 +225,6 @@
         ]
       }
     }
-  ]
+  ],
+  "reviewed": "2026-12-05"
 }

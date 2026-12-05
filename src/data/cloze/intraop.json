@@ -8,7 +8,8 @@
       "Poole",
       "Poole suction"
     ],
-    "explanation": "Compare with the Yankauer (tonsil) tip, used for the mouth and throat."
+    "explanation": "Compare with the Yankauer (tonsil) tip, used for the mouth and throat.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0002",
@@ -20,7 +21,8 @@
       "Ochsner",
       "Kocher-Ochsner"
     ],
-    "explanation": "The teeth give a secure grip on tough tissue."
+    "explanation": "The teeth give a secure grip on tough tissue.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0003",
@@ -30,7 +32,8 @@
     "answers": [
       "fresh"
     ],
-    "explanation": "Formalin would fix the tissue so it could not be frozen."
+    "explanation": "Formalin would fix the tissue so it could not be frozen.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0004",
@@ -40,7 +43,8 @@
     "answers": [
       "Crile"
     ],
-    "explanation": "The Kelly looks similar but is serrated only on the distal half."
+    "explanation": "The Kelly looks similar but is serrated only on the distal half.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0005",
@@ -52,7 +56,8 @@
       "11",
       "number 11"
     ],
-    "explanation": "The #10 is for long skin incisions; the #15 for small fine ones."
+    "explanation": "The #10 is for long skin incisions; the #15 for small fine ones.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0006",
@@ -62,7 +67,8 @@
     "answers": [
       "Babcock"
     ],
-    "explanation": "Its rounded, fenestrated jaws have no teeth."
+    "explanation": "Its rounded, fenestrated jaws have no teeth.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0007",
@@ -72,7 +78,8 @@
     "answers": [
       "Kerrison"
     ],
-    "explanation": "The Leksell is a heavier double-action rongeur."
+    "explanation": "The Leksell is a heavier double-action rongeur.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0008",
@@ -81,9 +88,11 @@
     "text": "Cervical dilation before curettage is done with graduated ___ dilators.",
     "answers": [
       "Hegar",
-      "Pratt"
+      "Pratt",
+      "Hank"
     ],
-    "explanation": "Bakes dilators are for the bile duct; Van Buren sounds for the urethra."
+    "explanation": "Bakes dilators are for the bile duct; Van Buren sounds for the urethra.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0009",
@@ -93,7 +102,8 @@
     "answers": [
       "Veress"
     ],
-    "explanation": "Its blunt spring-loaded stylet protects bowel once the peritoneum is entered."
+    "explanation": "Its blunt spring-loaded stylet protects bowel once the peritoneum is entered.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0010",
@@ -103,7 +113,8 @@
     "answers": [
       "Frazier"
     ],
-    "explanation": "It also comes with a stylet to clear clots."
+    "explanation": "It also comes with a stylet to clear clots.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0011",
@@ -113,7 +124,8 @@
     "answers": [
       "depth"
     ],
-    "explanation": "Sequence: drill, measure, tap, insert."
+    "explanation": "Sequence: drill, measure, tap, insert.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0012",
@@ -125,7 +137,8 @@
       "finer",
       "thinner"
     ],
-    "explanation": "So 6-0 is finer than 2-0."
+    "explanation": "So 6-0 is finer than 2-0.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0013",
@@ -135,7 +148,8 @@
     "answers": [
       "Vicryl"
     ],
-    "explanation": "It is a braided synthetic absorbable suture."
+    "explanation": "It is a braided synthetic absorbable suture.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0014",
@@ -146,7 +160,8 @@
       "reverse cutting",
       "reverse-cutting"
     ],
-    "explanation": "Conventional cutting needles cut toward the wound edge on the inner curve."
+    "explanation": "Conventional cutting needles cut toward the wound edge on the inner curve.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0015",
@@ -157,7 +172,8 @@
       "taper",
       "tapered"
     ],
-    "explanation": "It spreads tissue rather than cutting it."
+    "explanation": "It spreads tissue rather than cutting it.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0016",
@@ -167,7 +183,8 @@
     "answers": [
       "capillarity"
     ],
-    "explanation": "Braided sutures have more capillarity than monofilaments."
+    "explanation": "Braided sutures have more capillarity than monofilaments.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0017",
@@ -178,7 +195,8 @@
       "polypropylene",
       "Prolene"
     ],
-    "explanation": "It slides smoothly through vessel walls."
+    "explanation": "It slides smoothly through vessel walls.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0018",
@@ -189,7 +207,8 @@
       "wire",
       "wires"
     ],
-    "explanation": "Steel gives the strength needed while the sternum heals."
+    "explanation": "Steel gives the strength needed while the sternum heals.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0019",
@@ -200,7 +219,8 @@
       "third",
       "3rd"
     ],
-    "explanation": "Never at the swage, which is the weakest point."
+    "explanation": "Never at the swage, which is the weakest point.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0020",
@@ -211,7 +231,8 @@
       "donuts",
       "doughnuts"
     ],
-    "explanation": "Complete donuts support an intact anastomosis."
+    "explanation": "Complete donuts support an intact anastomosis.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0021",
@@ -220,19 +241,22 @@
     "text": "The ___ stapler places staple rows and cuts between them.",
     "answers": [
       "GIA",
-      "linear cutting"
+      "linear cutting",
+      "linear cutter"
     ],
-    "explanation": "The TA places staples without cutting."
+    "explanation": "The TA places staples without cutting.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0022",
     "category": "intraop",
     "subtopic": "I.B.5",
-    "text": "Oxidized regenerated cellulose is applied ___, because its acidity inactivates thrombin.",
+    "text": "Oxidized regenerated cellulose is applied ___ and is not soaked in thrombin, because its acidity inactivates thrombin.",
     "answers": [
       "dry"
     ],
-    "explanation": "It is also bactericidal."
+    "explanation": "It is also bactericidal.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0023",
@@ -244,7 +268,8 @@
       "injected IV",
       "given IV"
     ],
-    "explanation": "Injection can cause fatal clotting; label it \"topical\"."
+    "explanation": "Injection can cause fatal clotting; label it \"topical\".",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0024",
@@ -254,7 +279,8 @@
     "answers": [
       "dry"
     ],
-    "explanation": "Avitene clings to anything moist."
+    "explanation": "Avitene clings to anything moist.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0025",
@@ -264,7 +290,8 @@
     "answers": [
       "forceps"
     ],
-    "explanation": "So no dispersive pad is needed."
+    "explanation": "So no dispersive pad is needed.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0026",
@@ -272,9 +299,11 @@
     "subtopic": "I.B.17",
     "text": "Before inflating a tourniquet, the limb is exsanguinated with an ___ bandage.",
     "answers": [
-      "Esmarch"
+      "Esmarch",
+      "elastic"
     ],
-    "explanation": "It is wrapped from distal to proximal."
+    "explanation": "It is wrapped from distal to proximal.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0027",
@@ -285,7 +314,8 @@
       "0.9",
       ".9"
     ],
-    "explanation": "Sterile water is hypotonic and can cause hemolysis."
+    "explanation": "Sterile water is hypotonic and can cause hemolysis.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0028",
@@ -296,7 +326,8 @@
       "discarded",
       "thrown away"
     ],
-    "explanation": "Never guess its identity."
+    "explanation": "Never guess its identity.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0029",
@@ -308,7 +339,8 @@
       "sorbitol",
       "mannitol"
     ],
-    "explanation": "Saline would disperse the monopolar current."
+    "explanation": "Saline would disperse the monopolar current.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0030",
@@ -320,7 +352,8 @@
       "CO2",
       "CO₂"
     ],
-    "explanation": "Usual adult pressure is about 12–15 mmHg."
+    "explanation": "Usual adult pressure is about 12–15 mmHg.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0031",
@@ -330,7 +363,8 @@
     "answers": [
       "white"
     ],
-    "explanation": "This makes colours accurate."
+    "explanation": "This makes colours accurate.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0032",
@@ -340,7 +374,8 @@
     "answers": [
       "standby"
     ],
-    "explanation": "This prevents accidental firing."
+    "explanation": "This prevents accidental firing.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0033",
@@ -350,7 +385,8 @@
     "answers": [
       "Pfannenstiel"
     ],
-    "explanation": "It is strong and cosmetic."
+    "explanation": "It is strong and cosmetic.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0034",
@@ -362,7 +398,8 @@
       "McBurney’s",
       "gridiron"
     ],
-    "explanation": "It splits rather than cuts the muscles."
+    "explanation": "It splits rather than cuts the muscles.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0035",
@@ -372,7 +409,8 @@
     "answers": [
       "sternotomy"
     ],
-    "explanation": "The sternum is split with a sternal saw."
+    "explanation": "The sternum is split with a sternal saw.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0036",
@@ -382,7 +420,8 @@
     "answers": [
       "water"
     ],
-    "explanation": "Saline can crystallize and block the inflation channel."
+    "explanation": "Saline can crystallize and block the inflation channel.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0037",
@@ -392,7 +431,8 @@
     "answers": [
       "diameter"
     ],
-    "explanation": "1 Fr ≈ 0.33 mm; bigger number, bigger tube."
+    "explanation": "1 Fr ≈ 0.33 mm; bigger number, bigger tube.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0038",
@@ -404,7 +444,8 @@
       "CO2",
       "CO₂"
     ],
-    "explanation": "High fever is a late sign."
+    "explanation": "High fever is a late sign.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0039",
@@ -417,7 +458,8 @@
       "Ryanodex",
       "Revonto"
     ],
-    "explanation": "Each 20 mg vial is mixed with 60 mL of sterile water."
+    "explanation": "Dantrium/Revonto: each 20 mg vial is mixed with 60 mL of preservative-free sterile water (Ryanodex: 250 mg in 5 mL).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-C-0040",
@@ -429,6 +471,7 @@
       "xray",
       "radiograph"
     ],
-    "explanation": "If the patient is stable; the result is read before they leave."
+    "explanation": "If the patient is stable; the result is read before they leave.",
+    "reviewed": "2026-12-05"
   }
 ]

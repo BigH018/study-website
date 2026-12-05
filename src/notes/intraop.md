@@ -1,3 +1,4 @@
+<!-- reviewed: 2026-12-05 -->
 # Intraoperative Procedures
 
 > **On the exam:** about **68 of 150** scored questions (ECO I.B), the biggest category by far. Expect OR scenarios: what to do when sterility breaks, what the surgeon needs next, which instrument, suture or drain, and how to act in an emergency.
@@ -28,7 +29,7 @@
 | Internal chemical indicator **not changed** | Don’t use the tray; tell the surgeon; follow policy for anything already used |
 | Unmasked person enters | They mask or leave |
 
-- Small items can be **dropped** onto the field from the edge; heavy or sharp items are **handed** to the scrub. Package edges beyond the seal are unsterile.
+- The circulator **presents** sterile items to the scrub, or places them securely on the field from the edge, without reaching over; items are never tossed. Package edges beyond the seal are unsterile.
 
 ### Standard Precautions
 
@@ -180,7 +181,7 @@
 - **White balance** on a white sponge before insertion. Prevent **fogging** by warming the scope or anti-fog.
 - **Light cable** gets hot enough to burn drapes: **standby** when the scope is out.
 - **CO₂** insufflation, about **12–15 mmHg** in adults. High pressure + low flow = kinked tubing or closed stopcock.
-- **Angled scopes (30°):** turn the **light post** to look around; keep the camera head level.
+- **Angled scopes (30°):** the view points **away from the light post**, so turn the post down to look up; keep the camera head level.
 
 ### Microscope, power, laser, robot
 
@@ -342,7 +343,7 @@
 | **Hemovac** | **Active**: compress the spring canister, close the port |
 | **T-tube** | Common bile duct |
 | **Chest tube** | **Water seal**, below the chest, suction about **−20 cm H₂O** as ordered, no dependent loops |
-| **Salem sump** NG | Blue **pigtail = air vent**, kept open; low intermittent suction as ordered |
+| **Salem sump** NG | Blue **pigtail = air vent**, kept open so the tube can run on **low continuous** suction as ordered |
 | **Foley** | Balloon filled with **sterile water**; bag **below the bladder** |
 | **Three-way Foley** | Continuous bladder irrigation (TURP) |
 | **Coudé** | Curved tip for an enlarged prostate |

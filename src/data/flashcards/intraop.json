@@ -5,7 +5,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Kocher (Ochsner) clamp",
-    "back": "Heavy straight or curved clamp with 1×2 teeth at the tip. Grasps tough tissue such as fascia."
+    "back": "Heavy straight or curved clamp with 1×2 teeth at the tip. Grasps tough tissue such as fascia.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0002",
@@ -13,7 +14,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Metzenbaum scissors",
-    "back": "Long, fine dissecting scissors for delicate tissue. Never used to cut suture."
+    "back": "Long, fine dissecting scissors for delicate tissue. Never used to cut suture.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0003",
@@ -21,7 +23,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Poole suction tip",
-    "back": "Abdominal suction with a perforated outer sleeve, which stops bowel or omentum being sucked in. Used for large volumes of fluid."
+    "back": "Abdominal suction with a perforated outer sleeve, which stops bowel or omentum being sucked in. Used for large volumes of fluid.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0004",
@@ -30,7 +33,8 @@
     "kind": "instrument",
     "front": "#10 blade",
     "back": "Large curved blade on a #3 handle. Used for most skin incisions.",
-    "extra": "Blades 10, 11, 12 and 15 fit #3 and #7 handles."
+    "extra": "Blades 10, 11, 12 and 15 fit #3 and #7 handles.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0005",
@@ -38,7 +42,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "#11 blade",
-    "back": "Pointed stab blade. Used for stab incisions: drain sites, trocar sites, arteriotomy."
+    "back": "Pointed stab blade. Used for stab incisions: drain sites, trocar sites, arteriotomy.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0006",
@@ -46,7 +51,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "#15 blade",
-    "back": "Small curved blade for short, fine incisions (plastics, pediatrics, vascular)."
+    "back": "Small curved blade for short, fine incisions (plastics, pediatrics, vascular).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0007",
@@ -55,7 +61,8 @@
     "kind": "instrument",
     "front": "#20 blade",
     "back": "Large blade that fits the #4 handle. Used for big incisions and heavy tissue.",
-    "extra": "#4 handle takes blades 20–25."
+    "extra": "#4 handle takes blades 20–25.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0008",
@@ -63,7 +70,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "#12 blade",
-    "back": "Hooked, sickle-shaped blade, used for special tasks such as in the mouth and throat."
+    "back": "Hooked, sickle-shaped blade, used for special tasks such as in the mouth and throat.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0009",
@@ -71,7 +79,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Curved Mayo scissors",
-    "back": "Heavy scissors for cutting tough tissue such as fascia and muscle."
+    "back": "Heavy scissors for cutting tough tissue such as fascia and muscle.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0010",
@@ -79,7 +88,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Straight Mayo scissors",
-    "back": "Suture scissors. Kept for cutting suture so tissue scissors stay sharp."
+    "back": "Suture scissors. Kept for cutting suture so tissue scissors stay sharp.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0011",
@@ -87,7 +97,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Potts scissors",
-    "back": "Fine angled scissors used to extend an arteriotomy."
+    "back": "Fine angled scissors used to extend an arteriotomy.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0012",
@@ -95,7 +106,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Jorgenson scissors",
-    "back": "Heavy, sharply curved scissors used on the vaginal cuff during hysterectomy."
+    "back": "Heavy, sharply curved scissors used on the vaginal cuff during hysterectomy.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0013",
@@ -103,7 +115,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Iris scissors",
-    "back": "Small, fine scissors for delicate work (eye, plastics)."
+    "back": "Small, fine scissors for delicate work (eye, plastics).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0014",
@@ -111,7 +124,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Lister bandage scissors",
-    "back": "Blunt-tipped scissors for cutting dressings without injuring skin."
+    "back": "Blunt-tipped scissors for cutting dressings without injuring skin.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0015",
@@ -119,7 +133,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Stevens tenotomy scissors",
-    "back": "Fine, delicate scissors used for small dissection (eye, plastics, hand)."
+    "back": "Fine, delicate scissors used for small dissection (eye, plastics, hand).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0016",
@@ -128,7 +143,8 @@
     "kind": "instrument",
     "front": "Allis clamp",
     "back": "Grasps tissue edges with rows of short teeth. Slightly traumatic.",
-    "extra": "Allis = \"a little traumatic\"; Babcock = \"bowel-safe\"."
+    "extra": "Allis = \"a little traumatic\"; Babcock = \"bowel-safe\".",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0017",
@@ -136,7 +152,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Babcock clamp",
-    "back": "Atraumatic clamp with rounded, fenestrated jaws for tubular structures: bowel, appendix, fallopian tube."
+    "back": "Atraumatic clamp with rounded, fenestrated jaws for tubular structures: bowel, appendix, fallopian tube.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0018",
@@ -144,7 +161,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Adson forceps (with teeth)",
-    "back": "Small toothed tissue forceps used to hold skin edges."
+    "back": "Small toothed tissue forceps used to hold skin edges.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0019",
@@ -152,7 +170,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "DeBakey forceps",
-    "back": "Atraumatic tissue forceps with fine longitudinal grooves, for vessels and bowel."
+    "back": "Atraumatic tissue forceps with fine longitudinal grooves, for vessels and bowel.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0020",
@@ -160,7 +179,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Ferris Smith forceps",
-    "back": "Heavy toothed tissue forceps for fascia and tough tissue."
+    "back": "Heavy toothed tissue forceps for fascia and tough tissue.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0021",
@@ -168,7 +188,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Russian forceps",
-    "back": "Heavy forceps with broad, rounded tips for grasping bulky tissue."
+    "back": "Heavy forceps with broad, rounded tips for grasping bulky tissue.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0022",
@@ -176,7 +197,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Bayonet forceps",
-    "back": "Forceps with an offset handle so the hand stays out of view in narrow fields (neuro, nasal)."
+    "back": "Forceps with an offset handle so the hand stays out of view in narrow fields (neuro, nasal).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0023",
@@ -184,7 +206,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Sponge forceps (Foerster)",
-    "back": "Ring forceps that hold a folded sponge for prepping or as a \"sponge stick\" in deep areas."
+    "back": "Ring forceps that hold a folded sponge for prepping or as a \"sponge stick\" in deep areas.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0024",
@@ -192,7 +215,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Backhaus towel clip",
-    "back": "Penetrating towel clip with sharp points. Tips are contaminated once through a drape."
+    "back": "Penetrating towel clip with sharp points. Tips are contaminated once through a drape.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0025",
@@ -200,7 +224,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Mosquito (Halsted) hemostat",
-    "back": "Smallest hemostat, with fine jaws, for tiny superficial vessels."
+    "back": "Smallest hemostat, with fine jaws, for tiny superficial vessels.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0026",
@@ -209,7 +234,8 @@
     "kind": "instrument",
     "front": "Crile hemostat",
     "back": "Curved or straight hemostat with transverse serrations along the WHOLE jaw.",
-    "extra": "Crile = complete; Kelly = half."
+    "extra": "Crile = complete; Kelly = half.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0027",
@@ -217,7 +243,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Kelly hemostat",
-    "back": "Hemostat with transverse serrations on the DISTAL HALF of the jaw only."
+    "back": "Hemostat with transverse serrations on the DISTAL HALF of the jaw only.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0028",
@@ -225,7 +252,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Rochester-Pean clamp",
-    "back": "Large, heavy hemostat for big pedicles and heavy tissue."
+    "back": "Large, heavy hemostat for big pedicles and heavy tissue.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0029",
@@ -233,7 +261,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Mixter (right-angle) clamp",
-    "back": "Dissects behind structures and passes ties around vessels and ducts."
+    "back": "Dissects behind structures and passes ties around vessels and ducts.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0030",
@@ -241,7 +270,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Heaney clamp",
-    "back": "Heavy clamp with teeth at the tip for large gyn pedicles (hysterectomy)."
+    "back": "Heavy clamp with teeth at the tip for large gyn pedicles (hysterectomy).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0031",
@@ -249,7 +279,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Satinsky clamp",
-    "back": "Side-biting vascular clamp that partially occludes a large vessel (e.g., aorta) so flow continues."
+    "back": "Side-biting vascular clamp that partially occludes a large vessel (e.g., aorta) so flow continues.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0032",
@@ -257,7 +288,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Bulldog clamp",
-    "back": "Small spring-loaded atraumatic clamp for temporary occlusion of small vessels."
+    "back": "Small spring-loaded atraumatic clamp for temporary occlusion of small vessels.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0033",
@@ -265,7 +297,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Doyen intestinal clamp",
-    "back": "Non-crushing bowel clamp with long flexible jaws; goes on the bowel that stays."
+    "back": "Non-crushing bowel clamp with long flexible jaws; goes on the bowel that stays.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0034",
@@ -273,7 +306,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Payr clamp",
-    "back": "Crushing bowel clamp; goes on the segment being removed."
+    "back": "Crushing bowel clamp; goes on the segment being removed.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0035",
@@ -281,7 +315,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Duval lung clamp",
-    "back": "Atraumatic clamp with triangular jaws for holding lung tissue."
+    "back": "Atraumatic clamp with triangular jaws for holding lung tissue.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0036",
@@ -289,7 +324,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Mayo-Hegar needle holder",
-    "back": "Standard general-purpose needle holder."
+    "back": "Standard general-purpose needle holder.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0037",
@@ -297,7 +333,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Castroviejo needle holder",
-    "back": "Spring-handled micro needle holder for 8-0 to 10-0 sutures."
+    "back": "Spring-handled micro needle holder for 8-0 to 10-0 sutures.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0038",
@@ -305,7 +342,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Webster needle holder",
-    "back": "Small, fine needle holder for small sutures (plastics)."
+    "back": "Small, fine needle holder for small sutures (plastics).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0039",
@@ -313,7 +351,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Heaney needle holder",
-    "back": "Curved-jaw needle holder for deep pelvic sutures (gyn)."
+    "back": "Curved-jaw needle holder for deep pelvic sutures (gyn).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0040",
@@ -322,7 +361,8 @@
     "kind": "fact",
     "front": "Gold handles on scissors or needle holders",
     "back": "Tungsten carbide inserts: longer-lasting, better grip.",
-    "extra": "Black handles usually mean \"supercut\" scissors."
+    "extra": "Black handles usually mean \"supercut\" scissors.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0041",
@@ -330,7 +370,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Yankauer suction tip",
-    "back": "Rigid, large-bore tip for the mouth and throat and superficial wounds."
+    "back": "Rigid, large-bore tip for the mouth and throat and superficial wounds.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0042",
@@ -338,7 +379,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Frazier suction tip",
-    "back": "Fine angled tip with a thumb port to vary suction. Used in neuro and ENT; has a stylet to clear clots."
+    "back": "Fine angled tip with a thumb port to vary suction. Used in neuro and ENT; has a stylet to clear clots.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0043",
@@ -346,7 +388,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Senn retractor",
-    "back": "Small double-ended handheld retractor (rake one end, blade the other) for superficial tissue."
+    "back": "Small double-ended handheld retractor (rake one end, blade the other) for superficial tissue.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0044",
@@ -354,7 +397,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Army-Navy retractor",
-    "back": "Double-ended handheld retractor with right-angle blades for superficial layers."
+    "back": "Double-ended handheld retractor with right-angle blades for superficial layers.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0045",
@@ -362,7 +406,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Deaver retractor",
-    "back": "Large curved handheld retractor for deep abdominal or chest work (e.g., liver)."
+    "back": "Large curved handheld retractor for deep abdominal or chest work (e.g., liver).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0046",
@@ -370,7 +415,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Richardson retractor",
-    "back": "Handheld right-angle abdominal wall retractor."
+    "back": "Handheld right-angle abdominal wall retractor.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0047",
@@ -378,7 +424,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Weitlaner retractor",
-    "back": "Small self-retaining retractor with toothed blades and a ratchet."
+    "back": "Small self-retaining retractor with toothed blades and a ratchet.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0048",
@@ -386,7 +433,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Gelpi retractor",
-    "back": "Self-retaining retractor with single sharp points (spine, ortho)."
+    "back": "Self-retaining retractor with single sharp points (spine, ortho).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0049",
@@ -394,7 +442,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Balfour retractor",
-    "back": "Self-retaining abdominal retractor with side blades and a removable center (bladder) blade."
+    "back": "Self-retaining abdominal retractor with side blades and a removable center (bladder) blade.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0050",
@@ -402,7 +451,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Bookwalter retractor",
-    "back": "Table-mounted ring retractor: post on the table rail, ring and adjustable blades."
+    "back": "Table-mounted ring retractor: post on the table rail, ring and adjustable blades.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0051",
@@ -410,7 +460,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Finochietto retractor",
-    "back": "Self-retaining rib spreader for thoracotomy."
+    "back": "Self-retaining rib spreader for thoracotomy.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0052",
@@ -418,7 +469,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Bailey rib approximator",
-    "back": "Brings the ribs together at the end of a thoracotomy."
+    "back": "Brings the ribs together at the end of a thoracotomy.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0053",
@@ -426,7 +478,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Kerrison rongeur",
-    "back": "Punch rongeur with a footplate that bites small, controlled pieces of bone near the dura (spine)."
+    "back": "Punch rongeur with a footplate that bites small, controlled pieces of bone near the dura (spine).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0054",
@@ -434,7 +487,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Leksell rongeur",
-    "back": "Heavy double-action rongeur for biting larger pieces of bone (e.g., spinous processes)."
+    "back": "Heavy double-action rongeur for biting larger pieces of bone (e.g., spinous processes).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0055",
@@ -442,7 +496,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Pituitary rongeur",
-    "back": "Grasps and removes disc material during discectomy."
+    "back": "Grasps and removes disc material during discectomy.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0056",
@@ -450,7 +505,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Cobb elevator",
-    "back": "Broad periosteal elevator that strips paraspinal muscle from bone."
+    "back": "Broad periosteal elevator that strips paraspinal muscle from bone.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0057",
@@ -458,7 +514,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Freer elevator",
-    "back": "Small, thin double-ended elevator for fine dissection off bone."
+    "back": "Small, thin double-ended elevator for fine dissection off bone.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0058",
@@ -466,7 +523,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Penfield dissector",
-    "back": "Neuro dissector (#1–#5) for separating dura from bone and delicate dissection."
+    "back": "Neuro dissector (#1–#5) for separating dura from bone and delicate dissection.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0059",
@@ -474,7 +532,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Curette",
-    "back": "Spoon-shaped scraper used to remove tissue from bone or a cavity."
+    "back": "Spoon-shaped scraper used to remove tissue from bone or a cavity.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0060",
@@ -482,7 +541,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Osteotome vs chisel",
-    "back": "Osteotome: bevelled on both sides (cuts through bone). Chisel: bevelled on one side (shaves bone)."
+    "back": "Osteotome: bevelled on both sides (cuts through bone). Chisel: bevelled on one side (shaves bone).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0061",
@@ -490,7 +550,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Hohmann retractor",
-    "back": "Narrow retractor with a pointed tip that levers around bone (hip, knee)."
+    "back": "Narrow retractor with a pointed tip that levers around bone (hip, knee).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0062",
@@ -499,7 +560,8 @@
     "kind": "instrument",
     "front": "Depth gauge",
     "back": "Measures a drilled hole so the correct screw length is chosen.",
-    "extra": "Drill → measure → tap → screw."
+    "extra": "Drill → measure → tap → screw.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0063",
@@ -507,7 +569,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Hegar dilators",
-    "back": "Graduated dilators for the cervix."
+    "back": "Graduated dilators for the cervix.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0064",
@@ -515,7 +578,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Bakes dilators",
-    "back": "Malleable olive-tipped dilators for the common bile duct."
+    "back": "Malleable olive-tipped dilators for the common bile duct.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0065",
@@ -523,7 +587,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Uterine sound",
-    "back": "Graduated probe that measures uterine depth and direction before dilation."
+    "back": "Graduated probe that measures uterine depth and direction before dilation.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0066",
@@ -531,7 +596,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Single-tooth tenaculum",
-    "back": "Grasps and steadies the cervix."
+    "back": "Grasps and steadies the cervix.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0067",
@@ -539,7 +605,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Randall stone forceps",
-    "back": "Curved forceps for grasping kidney stones."
+    "back": "Curved forceps for grasping kidney stones.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0068",
@@ -547,7 +614,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Veress needle",
-    "back": "Spring-loaded needle with a blunt stylet, used to insufflate CO₂ in closed laparoscopic entry."
+    "back": "Spring-loaded needle with a blunt stylet, used to insufflate CO₂ in closed laparoscopic entry.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0069",
@@ -555,7 +623,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Hasson trocar",
-    "back": "Blunt trocar placed by open cut-down (open entry) under direct vision."
+    "back": "Blunt trocar placed by open cut-down (open entry) under direct vision.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0070",
@@ -563,7 +632,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Maryland dissector",
-    "back": "Fine curved laparoscopic dissector (e.g., Calot’s triangle)."
+    "back": "Fine curved laparoscopic dissector (e.g., Calot’s triangle).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0071",
@@ -571,7 +641,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Gigli saw",
-    "back": "Flexible wire saw passed between burr holes to cut the skull."
+    "back": "Flexible wire saw passed between burr holes to cut the skull.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0072",
@@ -579,7 +650,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Raney scalp clips",
-    "back": "Clips applied to scalp edges to control bleeding in craniotomy."
+    "back": "Clips applied to scalp edges to control bleeding in craniotomy.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0073",
@@ -587,7 +659,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Crowe-Davis mouth gag",
-    "back": "Holds the mouth open and the tongue down for tonsillectomy."
+    "back": "Holds the mouth open and the tongue down for tonsillectomy.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0074",
@@ -595,7 +668,8 @@
     "subtopic": "I.B.9",
     "kind": "instrument",
     "front": "Hill-Ferguson retractor",
-    "back": "Anal retractor for hemorrhoid and anorectal surgery."
+    "back": "Anal retractor for hemorrhoid and anorectal surgery.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0075",
@@ -603,7 +677,8 @@
     "subtopic": "I.B.14",
     "kind": "fact",
     "front": "USP suture sizes",
-    "back": "More zeros = finer suture (6-0 is finer than 2-0). Above 0, bigger numbers = heavier (#2 > #1)."
+    "back": "More zeros = finer suture (6-0 is finer than 2-0). Above 0, bigger numbers = heavier (#2 > #1).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0076",
@@ -611,7 +686,8 @@
     "subtopic": "I.B.14",
     "kind": "term",
     "front": "Plain gut",
-    "back": "Natural absorbable suture; loses strength in about 7–10 days; digested by enzymes, so quite reactive."
+    "back": "Natural absorbable suture; loses strength in about 7–10 days; digested by enzymes, so quite reactive.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0077",
@@ -619,7 +695,8 @@
     "subtopic": "I.B.14",
     "kind": "term",
     "front": "Chromic gut",
-    "back": "Gut treated with chromium salts: lasts a little longer and is less reactive than plain gut."
+    "back": "Gut treated with chromium salts: lasts a little longer and is less reactive than plain gut.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0078",
@@ -627,7 +704,8 @@
     "subtopic": "I.B.14",
     "kind": "term",
     "front": "Polyglactin 910 (Vicryl)",
-    "back": "Synthetic braided absorbable suture, absorbed by hydrolysis in about 2 months."
+    "back": "Synthetic braided absorbable suture, absorbed by hydrolysis in about 2 months.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0079",
@@ -635,7 +713,8 @@
     "subtopic": "I.B.14",
     "kind": "term",
     "front": "Poliglecaprone 25 (Monocryl)",
-    "back": "Synthetic absorbable monofilament; loses strength fast. Common for subcuticular skin closure."
+    "back": "Synthetic absorbable monofilament; loses strength fast. Common for subcuticular skin closure.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0080",
@@ -643,7 +722,8 @@
     "subtopic": "I.B.14",
     "kind": "term",
     "front": "Polydioxanone (PDS)",
-    "back": "Long-lasting absorbable monofilament; holds strength for weeks. Common for fascia."
+    "back": "Long-lasting absorbable monofilament; holds strength for weeks. Common for fascia.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0081",
@@ -651,7 +731,8 @@
     "subtopic": "I.B.14",
     "kind": "term",
     "front": "Silk",
-    "back": "Natural braided suture classed as nonabsorbable. Handles and ties very well, but reactive and degrades slowly."
+    "back": "Natural braided suture classed as nonabsorbable. Handles and ties very well, but reactive and degrades slowly.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0082",
@@ -659,7 +740,8 @@
     "subtopic": "I.B.14",
     "kind": "term",
     "front": "Nylon (Ethilon)",
-    "back": "Nonabsorbable monofilament with memory. Standard for removable skin sutures."
+    "back": "Nonabsorbable monofilament with memory. Standard for removable skin sutures.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0083",
@@ -667,7 +749,8 @@
     "subtopic": "I.B.14",
     "kind": "term",
     "front": "Polypropylene (Prolene)",
-    "back": "Nonabsorbable, inert monofilament. Standard for vascular anastomoses and mesh fixation."
+    "back": "Nonabsorbable, inert monofilament. Standard for vascular anastomoses and mesh fixation.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0084",
@@ -675,7 +758,8 @@
     "subtopic": "I.B.14",
     "kind": "term",
     "front": "Braided polyester (Ethibond)",
-    "back": "Strong permanent braided suture, used with pledgets for heart valves."
+    "back": "Strong permanent braided suture, used with pledgets for heart valves.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0085",
@@ -683,7 +767,8 @@
     "subtopic": "I.B.14",
     "kind": "term",
     "front": "Stainless steel wire",
-    "back": "Strongest suture; used for sternal closure."
+    "back": "Strongest suture; used for sternal closure.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0086",
@@ -691,7 +776,8 @@
     "subtopic": "I.B.14",
     "kind": "term",
     "front": "Capillarity",
-    "back": "Wicking of fluid (and bacteria) along a suture strand. High in braided sutures."
+    "back": "Wicking of fluid (and bacteria) along a suture strand. High in braided sutures.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0087",
@@ -699,7 +785,8 @@
     "subtopic": "I.B.14",
     "kind": "term",
     "front": "Suture memory",
-    "back": "A strand’s tendency to return to its packaged shape. High memory = more knot throws needed."
+    "back": "A strand’s tendency to return to its packaged shape. High memory = more knot throws needed.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0088",
@@ -707,7 +794,8 @@
     "subtopic": "I.B.14",
     "kind": "term",
     "front": "Taper (round-body) needle",
-    "back": "Pierces and spreads tissue without cutting. For bowel, vessels, peritoneum."
+    "back": "Pierces and spreads tissue without cutting. For bowel, vessels, peritoneum.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0089",
@@ -715,7 +803,8 @@
     "subtopic": "I.B.14",
     "kind": "term",
     "front": "Reverse cutting needle",
-    "back": "Third cutting edge on the OUTER curve, so the suture is less likely to tear out. For skin."
+    "back": "Third cutting edge on the OUTER curve, so the suture is less likely to tear out. For skin.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0090",
@@ -723,7 +812,8 @@
     "subtopic": "I.B.14",
     "kind": "term",
     "front": "Conventional cutting needle",
-    "back": "Third cutting edge on the INNER curve, toward the wound edge."
+    "back": "Third cutting edge on the INNER curve, toward the wound edge.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0091",
@@ -731,7 +821,8 @@
     "subtopic": "I.B.14",
     "kind": "term",
     "front": "Blunt needle",
-    "back": "Rounded point that separates friable tissue (liver, kidney); also reduces needlesticks."
+    "back": "Rounded point that separates friable tissue (liver, kidney); also reduces needlesticks.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0092",
@@ -739,7 +830,8 @@
     "subtopic": "I.B.14",
     "kind": "term",
     "front": "Spatula needle",
-    "back": "Flat needle with side cutting edges that splits the layers of the eye."
+    "back": "Flat needle with side cutting edges that splits the layers of the eye.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0093",
@@ -747,7 +839,8 @@
     "subtopic": "I.B.14",
     "kind": "term",
     "front": "Swaged needle",
-    "back": "Needle permanently attached to the suture; a single strand passes through tissue (less trauma)."
+    "back": "Needle permanently attached to the suture; a single strand passes through tissue (less trauma).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0094",
@@ -755,7 +848,8 @@
     "subtopic": "I.B.14",
     "kind": "term",
     "front": "Retention sutures",
-    "back": "Heavy nonabsorbable sutures through all layers, tied over bolsters, to support wounds at risk of dehiscence."
+    "back": "Heavy nonabsorbable sutures through all layers, tied over bolsters, to support wounds at risk of dehiscence.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0095",
@@ -763,7 +857,8 @@
     "subtopic": "I.B.14",
     "kind": "term",
     "front": "Pledget",
-    "back": "Small felt pad threaded on a suture to stop it cutting through fragile tissue."
+    "back": "Small felt pad threaded on a suture to stop it cutting through fragile tissue.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0096",
@@ -771,7 +866,8 @@
     "subtopic": "I.B.15",
     "kind": "procedure",
     "front": "Loading a curved needle",
-    "back": "Clamp the needle at the tip of the jaws, about one-third of the way from the swaged end."
+    "back": "Clamp the needle at the tip of the jaws, about one-third of the way from the swaged end.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0097",
@@ -779,7 +875,8 @@
     "subtopic": "I.B.15",
     "kind": "procedure",
     "front": "Cutting a knot",
-    "back": "Slide the scissors down to the knot, tilt (turn) the blades, cut with the tips in view."
+    "back": "Slide the scissors down to the knot, tilt (turn) the blades, cut with the tips in view.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0098",
@@ -787,7 +884,8 @@
     "subtopic": "I.B.15",
     "kind": "term",
     "front": "Tie on a pass",
-    "back": "A tie clamped in the tip of a long hemostat, passed around a deep vessel."
+    "back": "A tie clamped in the tip of a long hemostat, passed around a deep vessel.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0099",
@@ -795,7 +893,8 @@
     "subtopic": "I.B.15",
     "kind": "term",
     "front": "Stick tie (suture ligature)",
-    "back": "A tie on a needle passed through the vessel before tying, so it can’t slip off."
+    "back": "A tie on a needle passed through the vessel before tying, so it can’t slip off.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0100",
@@ -803,7 +902,8 @@
     "subtopic": "I.B.15",
     "kind": "term",
     "front": "Following a running suture",
-    "back": "Keeping light tension on the strand as the surgeon sews, so it stays snug and out of the way."
+    "back": "Keeping light tension on the strand as the surgeon sews, so it stays snug and out of the way.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0101",
@@ -811,7 +911,8 @@
     "subtopic": "I.B.16",
     "kind": "instrument",
     "front": "TA stapler",
-    "back": "Linear stapler: places staggered rows of staples, no knife."
+    "back": "Linear stapler: places staggered rows of staples, no knife.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0102",
@@ -819,7 +920,8 @@
     "subtopic": "I.B.16",
     "kind": "instrument",
     "front": "GIA stapler",
-    "back": "Linear cutting stapler: places rows of staples and cuts between them."
+    "back": "Linear cutting stapler: places rows of staples and cuts between them.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0103",
@@ -827,7 +929,8 @@
     "subtopic": "I.B.16",
     "kind": "instrument",
     "front": "EEA (circular) stapler",
-    "back": "Creates circular end-to-end or end-to-side anastomoses; check both tissue donuts are complete."
+    "back": "Creates circular end-to-end or end-to-side anastomoses; check both tissue donuts are complete.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0104",
@@ -835,7 +938,8 @@
     "subtopic": "I.B.16",
     "kind": "fact",
     "front": "Why staples close in a \"B\" shape",
-    "back": "Tissue is compressed without cutting off its blood supply, so the edges heal."
+    "back": "Tissue is compressed without cutting off its blood supply, so the edges heal.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0105",
@@ -843,7 +947,8 @@
     "subtopic": "I.B.5",
     "kind": "drug",
     "front": "Absorbable gelatin sponge (Gelfoam)",
-    "back": "Physical scaffold for clotting; can be soaked in thrombin or saline. Swells, so excess is removed near nerves."
+    "back": "Physical scaffold for clotting; can be soaked in thrombin or saline. Swells, so excess is removed near nerves.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0106",
@@ -851,7 +956,8 @@
     "subtopic": "I.B.5",
     "kind": "drug",
     "front": "Oxidized regenerated cellulose (Surgicel)",
-    "back": "Applied DRY. Acidic: inactivates thrombin and is bactericidal."
+    "back": "Applied DRY. Acidic: inactivates thrombin and is bactericidal.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0107",
@@ -859,7 +965,8 @@
     "subtopic": "I.B.5",
     "kind": "drug",
     "front": "Microfibrillar collagen (Avitene)",
-    "back": "Attracts platelets. Handle with DRY gloves and instruments; it sticks to anything wet."
+    "back": "Attracts platelets. Handle with DRY gloves and instruments; it sticks to anything wet.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0108",
@@ -867,7 +974,8 @@
     "subtopic": "I.B.5",
     "kind": "drug",
     "front": "Topical thrombin",
-    "back": "Converts fibrinogen to fibrin. TOPICAL ONLY: never injected. Label \"topical\"."
+    "back": "Converts fibrinogen to fibrin. TOPICAL ONLY: never injected. Label \"topical\".",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0109",
@@ -875,7 +983,8 @@
     "subtopic": "I.B.5",
     "kind": "drug",
     "front": "Gelatin-thrombin matrix (Floseal)",
-    "back": "Flowable hemostat that works with the patient’s blood. Topical only; never into vessels."
+    "back": "Flowable hemostat that works with the patient’s blood. Topical only; never into vessels.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0110",
@@ -883,7 +992,8 @@
     "subtopic": "I.B.5",
     "kind": "drug",
     "front": "Polysaccharide hemospheres (Arista)",
-    "back": "Plant-starch powder applied dry; concentrates clotting factors."
+    "back": "Plant-starch powder applied dry; concentrates clotting factors.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0111",
@@ -891,7 +1001,8 @@
     "subtopic": "I.B.5",
     "kind": "drug",
     "front": "Fibrin sealant (Tisseel)",
-    "back": "Two components (fibrinogen + thrombin) combined only as they are applied."
+    "back": "Two components (fibrinogen + thrombin) combined only as they are applied.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0112",
@@ -899,7 +1010,8 @@
     "subtopic": "I.B.5",
     "kind": "drug",
     "front": "Bone wax",
-    "back": "Beeswax-based mechanical seal for bleeding bone. Not absorbed; use sparingly."
+    "back": "Beeswax-based mechanical seal for bleeding bone. Not absorbed; use sparingly.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0113",
@@ -907,7 +1019,8 @@
     "subtopic": "I.B.17",
     "kind": "fact",
     "front": "Three methods of hemostasis",
-    "back": "Mechanical (clamps, ties, clips, pressure, bone wax), thermal (ESU, laser, ultrasonic, cryo), chemical (thrombin, epinephrine, hemostatic agents)."
+    "back": "Mechanical (clamps, ties, clips, pressure, bone wax), thermal (ESU, laser, ultrasonic, cryo), chemical (thrombin, epinephrine, hemostatic agents).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0114",
@@ -915,7 +1028,8 @@
     "subtopic": "I.B.17",
     "kind": "fact",
     "front": "Monopolar vs bipolar",
-    "back": "Monopolar: current through the patient to a dispersive pad. Bipolar: current only between the forceps tips, no pad."
+    "back": "Monopolar: current through the patient to a dispersive pad. Bipolar: current only between the forceps tips, no pad.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0115",
@@ -923,7 +1037,8 @@
     "subtopic": "I.B.17",
     "kind": "fact",
     "front": "Dispersive pad placement",
-    "back": "Clean, dry skin over a large muscle mass near the site; avoid bone, scars, hair, metal implants."
+    "back": "Clean, dry skin over a large muscle mass near the site; avoid bone, scars, hair, metal implants.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0116",
@@ -931,7 +1046,8 @@
     "subtopic": "I.B.17",
     "kind": "instrument",
     "front": "Vessel sealer (e.g., LigaSure)",
-    "back": "Bipolar energy plus pressure fuses vessel walls; many have a built-in blade."
+    "back": "Bipolar energy plus pressure fuses vessel walls; many have a built-in blade.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0117",
@@ -939,7 +1055,8 @@
     "subtopic": "I.B.17",
     "kind": "instrument",
     "front": "Harmonic (ultrasonic) scalpel",
-    "back": "Cuts and coagulates by ultrasonic vibration. No current through the patient, but the blade gets hot."
+    "back": "Cuts and coagulates by ultrasonic vibration. No current through the patient, but the blade gets hot.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0118",
@@ -947,7 +1064,8 @@
     "subtopic": "I.B.17",
     "kind": "instrument",
     "front": "Argon beam coagulator",
-    "back": "Non-contact monopolar coagulation through argon gas, for broad oozing surfaces such as liver."
+    "back": "Non-contact monopolar coagulation through argon gas, for broad oozing surfaces such as liver.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0119",
@@ -955,7 +1073,8 @@
     "subtopic": "I.B.17",
     "kind": "procedure",
     "front": "Esmarch exsanguination",
-    "back": "Wrap the limb from distal to proximal to push blood out, then inflate the tourniquet."
+    "back": "Wrap the limb from distal to proximal to push blood out, then inflate the tourniquet.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0120",
@@ -963,7 +1082,8 @@
     "subtopic": "I.B.17",
     "kind": "instrument",
     "front": "Peanut (Kittner) dissector",
-    "back": "Small rolled sponge on a clamp for blunt dissection and spot pressure. Counted."
+    "back": "Small rolled sponge on a clamp for blunt dissection and spot pressure. Counted.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0121",
@@ -971,7 +1091,8 @@
     "subtopic": "I.B.6",
     "kind": "fact",
     "front": "Medication transfer to the field",
-    "back": "Scrub and circulator verify aloud: drug name, strength, amount, expiration. Label every container at once."
+    "back": "Scrub and circulator verify aloud: drug name, strength, amount, expiration. Label every container at once.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0122",
@@ -979,7 +1100,8 @@
     "subtopic": "I.B.6",
     "kind": "fact",
     "front": "Unlabeled syringe on the field",
-    "back": "Discard it. Never guess what an unlabeled medication is."
+    "back": "Discard it. Never guess what an unlabeled medication is.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0123",
@@ -987,7 +1109,8 @@
     "subtopic": "I.B.6",
     "kind": "drug",
     "front": "Lidocaine (Xylocaine) with epinephrine",
-    "back": "Epinephrine causes vasoconstriction: longer anesthesia, less bleeding, slower absorption. Traditionally avoided in fingers and toes."
+    "back": "Epinephrine causes vasoconstriction: longer anesthesia, less bleeding, slower absorption. Traditionally avoided in fingers and toes.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0124",
@@ -995,7 +1118,8 @@
     "subtopic": "I.B.6",
     "kind": "drug",
     "front": "Normal saline 0.9%",
-    "back": "Isotonic; the routine wound and cavity irrigant."
+    "back": "Isotonic; the routine wound and cavity irrigant.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0125",
@@ -1003,7 +1127,8 @@
     "subtopic": "I.B.6",
     "kind": "drug",
     "front": "Sterile water for irrigation",
-    "back": "Hypotonic: can make cells swell and burst (hemolysis) if absorbed."
+    "back": "Hypotonic: can make cells swell and burst (hemolysis) if absorbed.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0126",
@@ -1011,7 +1136,8 @@
     "subtopic": "I.B.6",
     "kind": "drug",
     "front": "Glycine 1.5% / sorbitol",
-    "back": "Non-conductive irrigants for monopolar resection (e.g., TURP). Absorption can cause hyponatremia."
+    "back": "Non-conductive irrigants for monopolar resection (e.g., TURP). Absorption can cause hyponatremia.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0127",
@@ -1019,7 +1145,8 @@
     "subtopic": "I.B.6",
     "kind": "drug",
     "front": "Heparinized saline",
-    "back": "High-alert drug. Label with name and concentration (units/mL); report amounts used."
+    "back": "High-alert drug. Label with name and concentration (units/mL); report amounts used.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0128",
@@ -1027,7 +1154,8 @@
     "subtopic": "I.B.19",
     "kind": "fact",
     "front": "Early local anesthetic toxicity",
-    "back": "Metallic taste, tinnitus, circumoral numbness, lightheadedness. Can progress to seizures and arrest."
+    "back": "Metallic taste, tinnitus, circumoral numbness, lightheadedness. Can progress to seizures and arrest.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0129",
@@ -1035,7 +1163,8 @@
     "subtopic": "I.B.19",
     "kind": "fact",
     "front": "Blood loss in suction canisters",
-    "back": "Canister total minus irrigation used."
+    "back": "Canister total minus irrigation used.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0130",
@@ -1043,7 +1172,8 @@
     "subtopic": "I.B.19",
     "kind": "fact",
     "front": "Hysteroscopy fluid deficit",
-    "back": "Fluid in minus fluid out = absorbed fluid. Large deficits risk overload and hyponatremia."
+    "back": "Fluid in minus fluid out = absorbed fluid. Large deficits risk overload and hyponatremia.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0131",
@@ -1051,7 +1181,8 @@
     "subtopic": "I.B.10",
     "kind": "procedure",
     "front": "White balance",
-    "back": "Aim the scope at a white sponge with the light on and press the white-balance button, before insertion."
+    "back": "Aim the scope at a white sponge with the light on and press the white-balance button, before insertion.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0132",
@@ -1059,7 +1190,8 @@
     "subtopic": "I.B.10",
     "kind": "fact",
     "front": "Preventing scope fogging",
-    "back": "Warm the scope tip (warm saline or warmer) or use anti-fog solution."
+    "back": "Warm the scope tip (warm saline or warmer) or use anti-fog solution.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0133",
@@ -1067,7 +1199,8 @@
     "subtopic": "I.B.10",
     "kind": "fact",
     "front": "Light cable safety",
-    "back": "The cable tip gets hot enough to burn drapes. Put the light source on standby when the scope is out."
+    "back": "The cable tip gets hot enough to burn drapes. Put the light source on standby when the scope is out.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0134",
@@ -1075,7 +1208,8 @@
     "subtopic": "I.B.10",
     "kind": "fact",
     "front": "Laparoscopy insufflation",
-    "back": "CO₂ (non-flammable, absorbed quickly), usually about 12–15 mmHg in adults."
+    "back": "CO₂ (non-flammable, absorbed quickly), usually about 12–15 mmHg in adults.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0135",
@@ -1083,7 +1217,8 @@
     "subtopic": "I.B.10",
     "kind": "term",
     "front": "Scope angle (0°, 30°, 70°)",
-    "back": "The direction of view at the tip. Rotate the light post to look around; keep the camera head level."
+    "back": "The direction of view at the tip. Rotate the light post to look around; keep the camera head level.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0136",
@@ -1091,7 +1226,8 @@
     "subtopic": "I.B.10",
     "kind": "term",
     "front": "Microscope objective lens",
-    "back": "Its focal length sets the working distance (e.g., 200–400 mm)."
+    "back": "Its focal length sets the working distance (e.g., 200–400 mm).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0137",
@@ -1099,7 +1235,8 @@
     "subtopic": "I.B.10",
     "kind": "term",
     "front": "Phacoemulsification",
-    "back": "Ultrasonic handpiece that emulsifies the cataract while irrigating and aspirating."
+    "back": "Ultrasonic handpiece that emulsifies the cataract while irrigating and aspirating.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0138",
@@ -1107,7 +1244,8 @@
     "subtopic": "I.B.10",
     "kind": "fact",
     "front": "Power drill safety",
-    "back": "Test away from the field, pass with the safety ON, irrigate to prevent thermal bone necrosis."
+    "back": "Test away from the field, pass with the safety ON, irrigate to prevent thermal bone necrosis.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0139",
@@ -1115,7 +1253,8 @@
     "subtopic": "I.B.10",
     "kind": "fact",
     "front": "Laser safety",
-    "back": "Wavelength-specific eyewear for all, door sign, standby mode, wet sponges, low O₂, non-reflective instruments."
+    "back": "Wavelength-specific eyewear for all, door sign, standby mode, wet sponges, low O₂, non-reflective instruments.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0140",
@@ -1123,7 +1262,8 @@
     "subtopic": "I.B.10",
     "kind": "fact",
     "front": "Robotic surgery roles",
-    "back": "Console surgeon is UNSTERILE; bedside assistant and scrub are sterile. Know emergency undocking."
+    "back": "Console surgeon is UNSTERILE; bedside assistant and scrub are sterile. Know emergency undocking.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0141",
@@ -1131,7 +1271,8 @@
     "subtopic": "I.B.8",
     "kind": "term",
     "front": "Midline (vertical) laparotomy",
-    "back": "Through the linea alba. Fast, bloodless, extendable: the trauma incision."
+    "back": "Through the linea alba. Fast, bloodless, extendable: the trauma incision.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0142",
@@ -1139,7 +1280,8 @@
     "subtopic": "I.B.8",
     "kind": "term",
     "front": "McBurney incision",
-    "back": "Oblique muscle-splitting incision in the right lower quadrant for open appendectomy."
+    "back": "Oblique muscle-splitting incision in the right lower quadrant for open appendectomy.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0143",
@@ -1147,7 +1289,8 @@
     "subtopic": "I.B.8",
     "kind": "term",
     "front": "Pfannenstiel incision",
-    "back": "Low transverse suprapubic incision for C-section and gyn surgery. Strong and cosmetic."
+    "back": "Low transverse suprapubic incision for C-section and gyn surgery. Strong and cosmetic.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0144",
@@ -1156,7 +1299,8 @@
     "kind": "term",
     "front": "Right subcostal (Kocher) incision",
     "back": "Along the right costal margin: gallbladder and biliary tract.",
-    "extra": "Left subcostal: spleen."
+    "extra": "Left subcostal: spleen.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0145",
@@ -1164,7 +1308,8 @@
     "subtopic": "I.B.8",
     "kind": "term",
     "front": "Chevron (bilateral subcostal) incision",
-    "back": "Wide upper abdominal exposure: liver transplant, pancreas."
+    "back": "Wide upper abdominal exposure: liver transplant, pancreas.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0146",
@@ -1172,7 +1317,8 @@
     "subtopic": "I.B.8",
     "kind": "term",
     "front": "Median sternotomy",
-    "back": "Splits the sternum: heart and great vessels."
+    "back": "Splits the sternum: heart and great vessels.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0147",
@@ -1180,7 +1326,8 @@
     "subtopic": "I.B.8",
     "kind": "term",
     "front": "Posterolateral thoracotomy",
-    "back": "Lateral position, through the rib space: lung surgery."
+    "back": "Lateral position, through the rib space: lung surgery.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0148",
@@ -1188,7 +1335,8 @@
     "subtopic": "I.B.8",
     "kind": "term",
     "front": "Flank incision",
-    "back": "Lateral position, between the 12th rib and iliac crest: kidney."
+    "back": "Lateral position, between the 12th rib and iliac crest: kidney.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0149",
@@ -1196,7 +1344,8 @@
     "subtopic": "I.B.8",
     "kind": "term",
     "front": "Thoracoabdominal incision",
-    "back": "Opens chest and abdomen together (e.g., esophagogastrectomy)."
+    "back": "Opens chest and abdomen together (e.g., esophagogastrectomy).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0150",
@@ -1204,7 +1353,8 @@
     "subtopic": "I.B.8",
     "kind": "term",
     "front": "Paramedian incision",
-    "back": "Vertical incision a short distance lateral to the midline, through the rectus sheath."
+    "back": "Vertical incision a short distance lateral to the midline, through the rectus sheath.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0151",
@@ -1212,7 +1362,8 @@
     "subtopic": "I.B.22",
     "kind": "fact",
     "front": "Frozen section",
-    "back": "Send FRESH (no formalin) immediately; the pathologist freezes it in the lab."
+    "back": "Send FRESH (no formalin) immediately; the pathologist freezes it in the lab.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0152",
@@ -1220,7 +1371,8 @@
     "subtopic": "I.B.22",
     "kind": "fact",
     "front": "Specimens never put in formalin",
-    "back": "Cultures, frozen sections, stones (sent dry), lymph nodes for lymphoma (fresh), washings (cytology)."
+    "back": "Cultures, frozen sections, stones (sent dry), lymph nodes for lymphoma (fresh), washings (cytology).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0153",
@@ -1228,7 +1380,8 @@
     "subtopic": "I.B.22",
     "kind": "fact",
     "front": "Forensic evidence (e.g., bullet)",
-    "back": "Handle with padded instruments or gloved fingers, keep dry, document chain of custody."
+    "back": "Handle with padded instruments or gloved fingers, keep dry, document chain of custody.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0154",
@@ -1236,7 +1389,8 @@
     "subtopic": "I.B.22",
     "kind": "fact",
     "front": "Specimen label",
-    "back": "Two patient identifiers, specimen name, site and side. Label the container, not the lid."
+    "back": "Two patient identifiers, specimen name, site and side. Label the container, not the lid.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0155",
@@ -1244,7 +1398,8 @@
     "subtopic": "I.B.23",
     "kind": "instrument",
     "front": "Penrose drain",
-    "back": "Soft latex passive drain (gravity and capillary action). A safety pin stops it retracting."
+    "back": "Soft latex passive drain (gravity and capillary action). A safety pin stops it retracting.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0156",
@@ -1252,7 +1407,8 @@
     "subtopic": "I.B.23",
     "kind": "instrument",
     "front": "Jackson-Pratt (JP) drain",
-    "back": "Closed-suction drain with a squeezable bulb."
+    "back": "Closed-suction drain with a squeezable bulb.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0157",
@@ -1260,7 +1416,8 @@
     "subtopic": "I.B.23",
     "kind": "instrument",
     "front": "Hemovac drain",
-    "back": "Closed-suction drain with a spring-loaded canister."
+    "back": "Closed-suction drain with a spring-loaded canister.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0158",
@@ -1268,7 +1425,8 @@
     "subtopic": "I.B.23",
     "kind": "instrument",
     "front": "T-tube",
-    "back": "Placed in the common bile duct after exploration to drain bile."
+    "back": "Placed in the common bile duct after exploration to drain bile.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0159",
@@ -1276,7 +1434,8 @@
     "subtopic": "I.B.23",
     "kind": "fact",
     "front": "French (Fr) size",
-    "back": "Outer diameter: 1 Fr ≈ 0.33 mm. Bigger number = bigger tube (opposite of suture sizes)."
+    "back": "Outer diameter: 1 Fr ≈ 0.33 mm. Bigger number = bigger tube (opposite of suture sizes).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0160",
@@ -1284,7 +1443,8 @@
     "subtopic": "I.B.23",
     "kind": "instrument",
     "front": "Coudé catheter",
-    "back": "Urinary catheter with a curved tip to pass an enlarged prostate."
+    "back": "Urinary catheter with a curved tip to pass an enlarged prostate.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0161",
@@ -1292,7 +1452,8 @@
     "subtopic": "I.B.23",
     "kind": "instrument",
     "front": "Three-way Foley",
-    "back": "Ports for balloon, drainage and irrigation inflow (continuous bladder irrigation after TURP)."
+    "back": "Ports for balloon, drainage and irrigation inflow (continuous bladder irrigation after TURP).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0162",
@@ -1300,7 +1461,8 @@
     "subtopic": "I.B.23",
     "kind": "instrument",
     "front": "Pezzer and Malecot catheters",
-    "back": "Self-retaining catheters: Pezzer has a mushroom tip, Malecot has wings."
+    "back": "Self-retaining catheters: Pezzer has a mushroom tip, Malecot has wings.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0163",
@@ -1308,7 +1470,8 @@
     "subtopic": "I.B.23",
     "kind": "instrument",
     "front": "Fogarty catheter",
-    "back": "Balloon catheter passed beyond an arterial clot, inflated and withdrawn to remove it."
+    "back": "Balloon catheter passed beyond an arterial clot, inflated and withdrawn to remove it.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0164",
@@ -1316,7 +1479,8 @@
     "subtopic": "I.B.23",
     "kind": "fact",
     "front": "Foley balloon inflation",
-    "back": "Use sterile water (saline can crystallize in the channel)."
+    "back": "Use sterile water (saline can crystallize in the channel).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0165",
@@ -1324,7 +1488,8 @@
     "subtopic": "I.B.27",
     "kind": "fact",
     "front": "Chest tube drainage",
-    "back": "Water-seal system kept below the chest; suction usually about −20 cm H₂O as ordered; no dependent loops."
+    "back": "Water-seal system kept below the chest; suction usually about −20 cm H₂O as ordered; no dependent loops.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0166",
@@ -1332,7 +1497,8 @@
     "subtopic": "I.B.27",
     "kind": "fact",
     "front": "Salem sump blue pigtail",
-    "back": "Air vent that stops the tube sucking onto the stomach lining. Keep it open and above the stomach."
+    "back": "Air vent that stops the tube sucking onto the stomach lining. Keep it open and above the stomach.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0167",
@@ -1340,7 +1506,8 @@
     "subtopic": "I.B.28",
     "kind": "fact",
     "front": "Dressing layers",
-    "back": "Contact (nonadherent, e.g., Telfa, Xeroform) → intermediate (absorbent, e.g., 4×4, ABD) → outer (securing: tape, Kerlix)."
+    "back": "Contact (nonadherent, e.g., Telfa, Xeroform) → intermediate (absorbent, e.g., 4×4, ABD) → outer (securing: tape, Kerlix).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0168",
@@ -1348,7 +1515,8 @@
     "subtopic": "I.B.28",
     "kind": "term",
     "front": "Xeroform",
-    "back": "Petrolatum gauze with bismuth: nonadherent, mildly antibacterial contact layer."
+    "back": "Petrolatum gauze with bismuth: nonadherent, mildly antibacterial contact layer.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0169",
@@ -1356,7 +1524,8 @@
     "subtopic": "I.B.28",
     "kind": "term",
     "front": "Montgomery straps",
-    "back": "Tie-over straps for wounds that need frequent dressing changes (spares the skin from tape)."
+    "back": "Tie-over straps for wounds that need frequent dressing changes (spares the skin from tape).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0170",
@@ -1364,7 +1533,8 @@
     "subtopic": "I.B.28",
     "kind": "term",
     "front": "Bolster (tie-over) dressing",
-    "back": "Holds a skin graft firmly against its bed so it can take."
+    "back": "Holds a skin graft firmly against its bed so it can take.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0171",
@@ -1372,7 +1542,8 @@
     "subtopic": "I.B.28",
     "kind": "fact",
     "front": "Liquid skin adhesive (Dermabond)",
-    "back": "Thin layers on dry skin; no ointment on top; keep out of the eyes and wound."
+    "back": "Thin layers on dry skin; no ointment on top; keep out of the eyes and wound.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0172",
@@ -1380,7 +1551,8 @@
     "subtopic": "I.B.29",
     "kind": "fact",
     "front": "Plaster casts",
-    "back": "Lukewarm water; support with palms (not fingertips); check circulation, movement and sensation after."
+    "back": "Lukewarm water; support with palms (not fingertips); check circulation, movement and sensation after.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0173",
@@ -1388,7 +1560,8 @@
     "subtopic": "I.B.29",
     "kind": "fact",
     "front": "Splint vs cast after surgery",
-    "back": "Splints aren’t circumferential, so they allow for swelling."
+    "back": "Splints aren’t circumferential, so they allow for swelling.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0174",
@@ -1396,7 +1569,8 @@
     "subtopic": "I.B.1",
     "kind": "fact",
     "front": "Sterile zone of a gown",
-    "back": "Front from chest to the level of the sterile field, and sleeves from 2 in above the elbow to the cuff."
+    "back": "Front from chest to the level of the sterile field, and sleeves from 2 in above the elbow to the cuff.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0175",
@@ -1404,7 +1578,8 @@
     "subtopic": "I.B.1",
     "kind": "fact",
     "front": "Item falls below table level",
-    "back": "It is contaminated. Never pull it back onto the field."
+    "back": "It is contaminated. Never pull it back onto the field.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0176",
@@ -1412,7 +1587,8 @@
     "subtopic": "I.B.4",
     "kind": "fact",
     "front": "When counts are done",
-    "back": "Before incision (baseline), before closing a cavity, at wound closure, at skin closure, at permanent relief, and when items are added."
+    "back": "Before incision (baseline), before closing a cavity, at wound closure, at skin closure, at permanent relief, and when items are added.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0177",
@@ -1420,7 +1596,8 @@
     "subtopic": "I.B.4",
     "kind": "fact",
     "front": "Closing count order",
-    "back": "Surgical site → Mayo → back table → items off the field."
+    "back": "Surgical site → Mayo → back table → items off the field.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0178",
@@ -1428,7 +1605,8 @@
     "subtopic": "I.B.4",
     "kind": "fact",
     "front": "Unresolved count",
-    "back": "Search, recount, then x-ray read before the patient leaves the OR (if stable); document."
+    "back": "Search, recount, then x-ray read before the patient leaves the OR (if stable); document.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0179",
@@ -1436,7 +1614,8 @@
     "subtopic": "I.B.2",
     "kind": "fact",
     "front": "Sharps injury",
-    "back": "Wash with soap and water, report immediately, follow the exposure protocol (PEP works best early)."
+    "back": "Wash with soap and water, report immediately, follow the exposure protocol (PEP works best early).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0180",
@@ -1444,7 +1623,8 @@
     "subtopic": "I.B.21",
     "kind": "term",
     "front": "Graft types",
-    "back": "Autograft = self. Allograft = human donor. Xenograft = another species. Synthetic = man-made (PTFE, Dacron)."
+    "back": "Autograft = self. Allograft = human donor. Xenograft = another species. Synthetic = man-made (PTFE, Dacron).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0181",
@@ -1452,7 +1632,8 @@
     "subtopic": "I.B.21",
     "kind": "instrument",
     "front": "Dermatome and mesher",
-    "back": "Dermatome harvests a split-thickness skin graft; a mesher expands it and lets fluid drain."
+    "back": "Dermatome harvests a split-thickness skin graft; a mesher expands it and lets fluid drain.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0182",
@@ -1460,7 +1641,8 @@
     "subtopic": "I.B.25",
     "kind": "fact",
     "front": "Malignant hyperthermia",
-    "back": "Early sign: rising end-tidal CO₂. Triggers: volatile agents, succinylcholine. Treat: stop triggers, 100% O₂, dantrolene, cool."
+    "back": "Early sign: rising end-tidal CO₂. Triggers: volatile agents, succinylcholine. Treat: stop triggers, 100% O₂, dantrolene, cool.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0183",
@@ -1468,7 +1650,8 @@
     "subtopic": "I.B.25",
     "kind": "drug",
     "front": "Dantrolene",
-    "back": "MH treatment. Each 20 mg vial mixed with 60 mL preservative-free sterile water."
+    "back": "MH treatment. Each 20 mg vial mixed with 60 mL preservative-free sterile water.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0184",
@@ -1476,7 +1659,8 @@
     "subtopic": "I.B.25",
     "kind": "fact",
     "front": "Fire triangle",
-    "back": "Ignition source (ESU, laser, light cable) + fuel (drapes, alcohol prep) + oxidizer (O₂, N₂O)."
+    "back": "Ignition source (ESU, laser, light cable) + fuel (drapes, alcohol prep) + oxidizer (O₂, N₂O).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0185",
@@ -1484,7 +1668,8 @@
     "subtopic": "I.B.25",
     "kind": "fact",
     "front": "Airway fire",
-    "back": "Stop gas → remove ET tube → pour saline into airway → re-establish ventilation and assess."
+    "back": "Stop gas → remove ET tube → pour saline into airway → re-establish ventilation and assess.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0186",
@@ -1492,7 +1677,8 @@
     "subtopic": "I.B.25",
     "kind": "fact",
     "front": "RACE and PASS",
-    "back": "RACE: Rescue, Alarm, Confine, Extinguish. PASS: Pull, Aim at base, Squeeze, Sweep."
+    "back": "RACE: Rescue, Alarm, Confine, Extinguish. PASS: Pull, Aim at base, Squeeze, Sweep.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0187",
@@ -1500,7 +1686,8 @@
     "subtopic": "I.B.26",
     "kind": "fact",
     "front": "Arm position on armboards",
-    "back": "Keep abduction below 90° to protect the brachial plexus."
+    "back": "Keep abduction below 90° to protect the brachial plexus.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0188",
@@ -1508,7 +1695,8 @@
     "subtopic": "I.B.3",
     "kind": "procedure",
     "front": "Lap chole sequence",
-    "back": "Insufflate → ports → retract fundus → dissect Calot’s triangle → critical view → clip and cut duct and artery → remove from liver bed → bag and extract → close 10 mm+ fascia."
+    "back": "Insufflate → ports → retract fundus → dissect Calot’s triangle → critical view → clip and cut duct and artery → remove from liver bed → bag and extract → close 10 mm+ fascia.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0189",
@@ -1516,7 +1704,8 @@
     "subtopic": "I.B.3",
     "kind": "procedure",
     "front": "C-section sequence",
-    "back": "Pfannenstiel → fascia → peritoneum → bladder flap → low transverse uterine incision → baby (suction mouth, then nose) → cord (two clamps) → placenta → close."
+    "back": "Pfannenstiel → fascia → peritoneum → bladder flap → low transverse uterine incision → baby (suction mouth, then nose) → cord (two clamps) → placenta → close.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "INT-F-0190",
@@ -1524,6 +1713,7 @@
     "subtopic": "I.B.3",
     "kind": "procedure",
     "front": "Screw insertion (ORIF)",
-    "back": "Drill → depth gauge → tap → insert screw."
+    "back": "Drill → depth gauge → tap → insert screw.",
+    "reviewed": "2026-12-05"
   }
 ]

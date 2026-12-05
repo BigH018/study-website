@@ -205,10 +205,10 @@
       "id": "s9",
       "phase": "dressing",
       "title": "Dressing",
-      "narrative": "The skin is closed and a bulky dressing is applied. The patient will go to recovery.",
+      "narrative": "The skin is closed, a bulky dressing is applied and the knee immobilizer the surgeon ordered is fitted. The patient will go to recovery.",
       "subtopic": "I.B.29",
       "question": {
-        "stem": "What should be checked after the dressing is applied?",
+        "stem": "What should be checked after the dressing and knee immobilizer are applied?",
         "options": [
           "Only that the dressing looks neat",
           "Circulation, movement and sensation in the foot",
@@ -216,14 +216,15 @@
           "That the knee is fully flexed in the dressing"
         ],
         "answer": 1,
-        "explanation": "Always check the neurovascular status distal to a dressing, splint or cast.",
+        "explanation": "Always check the neurovascular status distal to a dressing, splint, brace or cast.",
         "optionRationales": [
           "Incorrect: appearance doesn’t show circulation.",
-          "Correct: a neurovascular check makes sure the dressing isn’t too tight.",
+          "Correct: a neurovascular check makes sure the dressing and immobilizer aren’t too tight.",
           "Incorrect: the tourniquet has been deflated and removed.",
           "Incorrect: the knee is usually kept extended or as the surgeon orders."
         ]
       }
     }
-  ]
+  ],
+  "reviewed": "2026-12-05"
 }

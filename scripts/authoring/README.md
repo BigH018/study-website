@@ -18,3 +18,4 @@ npm run merge-batch -- content-batches/intraop-b1.json --dry-run   # check, then
 ```
 
 The state file `content-batches/intraop-state.json` is gitignored. Delete it to restart key balancing from the current category totals, and pass the current A–D key counts as `initialKeys` (intraop currently 0/1/1/1 from INT-Q-0001..0003).
+- `apply-case-review.py`: applies reviewer findings for case steps (ids like `CASE-003:s2`, fields relative to the step), stamps `reviewed` on fully covered cases and logs to docs/review-log.md. `npm run apply-review` handles everything else.

@@ -53,7 +53,7 @@ The site follows the **8 content areas of the official outline**, weighted the w
 | Category | Status |
 |---|---|
 | Microbiology | **Live**: 80 questions, 84 flashcards, 43 fill-in-the-blank, 5 match/sort games, full study notes |
-| Intraoperative Procedures | In progress (next) |
+| Intraoperative Procedures | **Live**: 550 questions, 190 flashcards, 40 fill-in-the-blank, 6 match/sort games, full study notes, 4 case walkthroughs (lap chole, C-section, lap appendectomy, total knee) |
 | Preoperative · A&P · Sterilization · Postoperative · Administrative · Pharmacology | Coming soon, in that order (highest exam weight first) |
 
 Every live question covers a numbered task from the official outline, and every task in a live category is covered.
