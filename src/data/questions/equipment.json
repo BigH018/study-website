@@ -64,5 +64,577 @@
       "Incorrect: lubrication is part of reprocessing and is done with instrument milk, not oil. It does not test whether the ratchet holds."
     ],
     "reference": "Fuller – Surgical Technology, instrument inspection"
+  },
+  {
+    "id": "EQP-Q-0004",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "The ESU sounds a return-electrode (REM) alarm and will not activate. What should the surgical technologist do first?",
+    "options": [
+      "Turn up the power so that the unit can push the current through past the alarm",
+      "Check that the dispersive pad is in full contact and its cord is connected",
+      "Switch the unit to bipolar mode and continue with the same settings",
+      "Silence the alarm and ask the surgeon to keep using the pencil as before"
+    ],
+    "answer": 1,
+    "explanation": "A return-electrode alarm means checking pad contact and connections, never raising the power.",
+    "optionRationales": [
+      "Incorrect: Raising power does not fix a pad problem and risks burns.",
+      "Correct: A REM alarm means poor pad contact or a loose connection; fixing the pad is the safe first step.",
+      "Incorrect: Changing mode does not address the pad fault and may not suit the task.",
+      "Incorrect: The alarm protects the patient from burns; it is never ignored."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "EQP-Q-0005",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "The surgeon keeps asking for higher ESU settings because \"it isn’t cutting\". What is the safest response?",
+    "options": [
+      "Check the active tip for eschar and the pad and cords before raising power",
+      "Raise the power each time so the surgeon can keep on working without any delay",
+      "Change to a new dispersive pad on a different site without checking first",
+      "Switch off the alarm so that the unit can deliver its full maximum output"
+    ],
+    "answer": 0,
+    "explanation": "Needing more and more power suggests a circuit problem (dirty tip, pad, cords) that must be found first.",
+    "optionRationales": [
+      "Correct: Repeated requests for more power often mean a dirty tip or a poor circuit; these are checked first.",
+      "Incorrect: Raising power hides a fault and increases burn risk.",
+      "Incorrect: Moving the pad blindly may not be the problem and wastes time.",
+      "Incorrect: Alarms are not switched off."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "EQP-Q-0006",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 1,
+    "stem": "How should eschar be removed from a coated (non-stick) ESU blade during a case?",
+    "options": [
+      "Dip it in hydrogen peroxide, then burn the rest off",
+      "Rub it hard with the abrasive scratch pad",
+      "Wipe it with a moist sponge, as the maker recommends",
+      "Scrape it with a scalpel blade until it is shiny again"
+    ],
+    "answer": 2,
+    "explanation": "Coated ESU tips are cleaned with a moist sponge; scratch pads are only for uncoated tips.",
+    "optionRationales": [
+      "Incorrect: Burning off eschar is not a cleaning method.",
+      "Incorrect: Abrasive pads damage non-stick coatings.",
+      "Correct: Coated tips are wiped with a moist sponge; abrasives damage the coating.",
+      "Incorrect: Scraping with a blade damages the tip and is a sharps hazard."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "EQP-Q-0007",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 3,
+    "stem": "During a case, the ESU pencil activates on its own without the button being pressed. What should happen?",
+    "options": [
+      "Lower the power setting so that any spontaneous activation is weaker",
+      "Keep it in its holster and use it only for short bursts until the end",
+      "Remove it from the field, replace it and keep the faulty pencil for reporting",
+      "Wrap the pencil buttons with sterile tape so they cannot be pressed by accident again"
+    ],
+    "answer": 2,
+    "explanation": "Faulty electrosurgical devices are removed, replaced and reported.",
+    "optionRationales": [
+      "Incorrect: Lower power does not remove the hazard.",
+      "Incorrect: A faulty device is not kept in use.",
+      "Correct: A pencil that activates by itself can burn the patient or start a fire; it is replaced and reported as defective.",
+      "Incorrect: Tape does not fix an internal fault."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "EQP-Q-0008",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "A foot pedal for the ESU does not work when the surgeon presses it. What should be checked first?",
+    "options": [
+      "That the pedal is plugged into the correct port and set to that mode",
+      "That the patient’s blood pressure is high enough for the unit to work",
+      "That the ESU pencil is turned to its highest setting before using it",
+      "That the dispersive pad is placed on the opposite side of the body"
+    ],
+    "answer": 0,
+    "explanation": "Check connections and mode settings first when a device does not activate.",
+    "optionRationales": [
+      "Correct: Footswitch faults are usually connection or mode problems at the generator.",
+      "Incorrect: Blood pressure does not affect the ESU.",
+      "Incorrect: Pencil settings are not set on the pencil.",
+      "Incorrect: Pad position does not affect whether the pedal connects."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "EQP-Q-0009",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 1,
+    "stem": "Suction stops working during a case. What is a common cause to check first?",
+    "options": [
+      "A low battery in the suction tip on the field",
+      "A full canister, a kinked tube or a loose connection",
+      "A blocked line from too much irrigation fluid",
+      "The canister lid is labeled with the wrong date or time"
+    ],
+    "answer": 1,
+    "explanation": "When suction fails, check the canister, tubing, connections and regulator.",
+    "optionRationales": [
+      "Incorrect: Standard suction tips have no battery.",
+      "Correct: Full canisters (shut-off valve), kinks and loose connections are the most common causes.",
+      "Incorrect: Irrigation does not block suction unless the tip clogs with tissue.",
+      "Incorrect: Labels do not affect suction."
+    ],
+    "reference": "Fuller – Surgical Technology, suction"
+  },
+  {
+    "id": "EQP-Q-0010",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "The suction tip keeps clogging with clots during a craniotomy. What can the scrub do?",
+    "options": [
+      "Cut the end of the suction tubing to make its opening larger",
+      "Switch off the suction until the surgeon needs it again",
+      "Clear it with the tip stylet or by suctioning saline between uses",
+      "Use a much higher regulator setting so that the clots break apart"
+    ],
+    "answer": 2,
+    "explanation": "Clear clogged suction tips with the stylet or by flushing with saline.",
+    "optionRationales": [
+      "Incorrect: Cutting tubing does not clear the tip and may contaminate it.",
+      "Incorrect: Turning suction off leaves the field flooded when it is needed.",
+      "Correct: Frazier tips come with a stylet, and suctioning saline keeps the lumen clear.",
+      "Incorrect: Higher suction can damage brain tissue and does not clear a clot."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery – suction"
+  },
+  {
+    "id": "EQP-Q-0011",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "During laparoscopy the image becomes dark and yellow. Which check is most useful?",
+    "options": [
+      "Check the light cable connection and the light source setting",
+      "Check that the patient’s blood pressure is normal",
+      "Check the ESU return pad on the patient’s thigh for good contact",
+      "Check the insufflation pressure on the CO₂ unit"
+    ],
+    "answer": 0,
+    "explanation": "Dark or yellow images point to the light source or light cable.",
+    "optionRationales": [
+      "Correct: A dim, yellow picture usually comes from the light source or a poorly connected or damaged light cable.",
+      "Incorrect: Blood pressure does not change image color.",
+      "Incorrect: The ESU pad does not affect the image.",
+      "Incorrect: Insufflation affects the working space, not image brightness."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment"
+  },
+  {
+    "id": "EQP-Q-0012",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "How can a damaged fiberoptic light cable be detected?",
+    "options": [
+      "Hold one end to a light and look for dark spots at the other end",
+      "Weigh the cable against a new one from the same maker",
+      "Soak it in water and look for bubbles coming from it",
+      "Plug it into the ESU generator and check whether it alarms"
+    ],
+    "answer": 0,
+    "explanation": "Broken fibers in a light cable show as dark spots and reduce light delivery.",
+    "optionRationales": [
+      "Correct: Broken fibers show as black dots when light shines through the cable.",
+      "Incorrect: Weight does not reveal broken fibers.",
+      "Incorrect: Soaking can damage it and does not show fiber breaks.",
+      "Incorrect: Light cables do not plug into the ESU."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment"
+  },
+  {
+    "id": "EQP-Q-0013",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 1,
+    "stem": "The laparoscope lens fogs up as soon as it enters the abdomen. What helps?",
+    "options": [
+      "Turning off the insufflation for a few minutes",
+      "Warming the scope and using an anti-fog solution",
+      "Turning up the light source to its maximum output",
+      "Cooling the scope in iced saline before use"
+    ],
+    "answer": 1,
+    "explanation": "Warm the scope and use anti-fog solution to prevent fogging.",
+    "optionRationales": [
+      "Incorrect: Stopping insufflation loses the working space.",
+      "Correct: Fog forms when a cold lens meets warm, moist gas; warming and anti-fog solution prevent it.",
+      "Incorrect: More light does not clear fog.",
+      "Incorrect: Cooling makes fogging worse."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment"
+  },
+  {
+    "id": "EQP-Q-0014",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "The colors on the laparoscopic monitor look wrong at the start of the case. What should be done?",
+    "options": [
+      "Replace the CO₂ tank on the insufflator",
+      "Raise the insufflation flow rate",
+      "White-balance the camera on a white surface",
+      "Turn the video monitor off and back on again"
+    ],
+    "answer": 2,
+    "explanation": "White-balance the camera before insertion for accurate colors.",
+    "optionRationales": [
+      "Incorrect: The CO₂ supply has no effect on color.",
+      "Incorrect: Flow rate does not affect color.",
+      "Correct: White balancing calibrates the camera so colors display accurately.",
+      "Incorrect: Restarting the monitor does not calibrate the camera."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment"
+  },
+  {
+    "id": "EQP-Q-0015",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 3,
+    "stem": "The insufflator shows a high-pressure alarm and almost no flow right after the Veress needle is placed. What is the most likely problem?",
+    "options": [
+      "The patient’s blood pressure is too high for the insufflator to work",
+      "The needle tip is not free in the peritoneal cavity, or the tubing is kinked or closed",
+      "The laparoscope light source has been turned up far too high for the camera and the room",
+      "The CO₂ tank is empty and needs to be replaced before insufflation"
+    ],
+    "answer": 1,
+    "explanation": "High pressure with low flow at the start suggests the needle is not in the free peritoneal space, or a blocked line.",
+    "optionRationales": [
+      "Incorrect: Blood pressure does not cause insufflator alarms.",
+      "Correct: High pressure with low flow means gas cannot flow freely: preperitoneal or tissue placement, a closed stopcock or a kink.",
+      "Incorrect: Light settings do not affect insufflation.",
+      "Incorrect: An empty tank causes low or no pressure and a supply alarm, not high pressure."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment"
+  },
+  {
+    "id": "EQP-Q-0016",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "The pneumoperitoneum keeps going down during a laparoscopy, and the insufflator is flowing constantly. What should the team check?",
+    "options": [
+      "For an empty CO₂ tank, which makes the pressure reading rise",
+      "For the ESU pad, which can let the gas escape out through the patient’s skin",
+      "For the white balance, which controls the amount of gas used",
+      "For a gas leak at a port, an open stopcock or a loose tubing connection"
+    ],
+    "answer": 3,
+    "explanation": "Loss of pneumoperitoneum with high flow means a leak somewhere in the system.",
+    "optionRationales": [
+      "Incorrect: An empty tank stops flow; it does not cause continuous flow.",
+      "Incorrect: The ESU pad does not affect gas.",
+      "Incorrect: White balance concerns the camera.",
+      "Correct: Continuous flow with falling pressure points to a leak: ports, stopcocks, seals or connections."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment"
+  },
+  {
+    "id": "EQP-Q-0017",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 1,
+    "stem": "The insufflator shows a low gas-supply alarm during a laparoscopic case. What is needed?",
+    "options": [
+      "Reset the ESU generator unit",
+      "Change to a full CO₂ tank",
+      "Replace the camera head",
+      "Turn up the light source"
+    ],
+    "answer": 1,
+    "explanation": "Keep a full spare CO₂ cylinder ready during laparoscopy.",
+    "optionRationales": [
+      "Incorrect: The ESU is unrelated.",
+      "Correct: A low supply alarm means the CO₂ cylinder is nearly empty; a full spare should always be available.",
+      "Incorrect: The camera is unrelated.",
+      "Incorrect: Light does not supply gas."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment"
+  },
+  {
+    "id": "EQP-Q-0018",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "A battery-powered drill will not run when the surgeon presses the trigger. What should be checked first?",
+    "options": [
+      "That the sterile light handles are attached to both surgical lights",
+      "That the battery is charged and seated and the safety switch is off",
+      "That the dispersive pad is attached to the patient’s thigh",
+      "That the drill has been cooled in sterile water for one minute"
+    ],
+    "answer": 1,
+    "explanation": "For power tools, check the battery, connections and safety setting.",
+    "optionRationales": [
+      "Incorrect: Light handles are unrelated.",
+      "Correct: Most failures come from an uncharged or poorly seated battery or the safety lock being on.",
+      "Incorrect: Drills do not use a dispersive pad.",
+      "Incorrect: Cooling in water does not help and can damage the drill."
+    ],
+    "reference": "Fuller – Surgical Technology, power equipment"
+  },
+  {
+    "id": "EQP-Q-0019",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 3,
+    "stem": "During a knee arthroscopy, the tourniquet pressure keeps dropping and the alarm sounds. What should be done first?",
+    "options": [
+      "Raise the set pressure well above the usual value to make up the loss",
+      "Deflate the cuff fully and start again without telling the surgeon",
+      "Ignore the alarm because the arthroscopy pump will control the bleeding",
+      "Check the cuff, tubing and connections for leaks and tell the surgeon"
+    ],
+    "answer": 3,
+    "explanation": "Tourniquet pressure loss is investigated at once and reported to the surgeon.",
+    "optionRationales": [
+      "Incorrect: Raising the pressure does not fix a leak and can injure the limb.",
+      "Incorrect: Deflation is coordinated with the surgeon.",
+      "Incorrect: Tourniquet alarms are never ignored.",
+      "Correct: A falling pressure means a leak or connection problem; it is found and the surgeon is informed so they can decide."
+    ],
+    "reference": "Fuller – Surgical Technology, pneumatic tourniquet"
+  },
+  {
+    "id": "EQP-Q-0020",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "An electric OR table will not move when the controls are used. What should be checked?",
+    "options": [
+      "That it is plugged in or charged and that the brakes or locks are not engaged",
+      "That the patient’s safety strap has been loosened completely",
+      "That the ESU generator is switched on in the same room",
+      "That the surgical lights are pointed directly down at the center of the table top"
+    ],
+    "answer": 0,
+    "explanation": "Check the power and control settings first when equipment does not respond.",
+    "optionRationales": [
+      "Correct: Table movement depends on power and the control or lock settings.",
+      "Incorrect: The safety strap does not stop the table moving.",
+      "Incorrect: The ESU is unrelated to table controls.",
+      "Incorrect: Lights do not affect the table."
+    ],
+    "reference": "Fuller – Surgical Technology, OR equipment"
+  },
+  {
+    "id": "EQP-Q-0021",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "A defective piece of equipment caused a patient injury during surgery. Besides removing it from service, what must happen?",
+    "options": [
+      "It is returned to the shelf with a note attached for the next surgical team to read",
+      "It is repaired straight away by the scrub so it can be used again",
+      "It is thrown away so that no one else can use it by mistake",
+      "It is kept, reported through the facility and to the FDA or maker as required"
+    ],
+    "answer": 3,
+    "explanation": "Devices involved in serious injuries are sequestered and reported (Safe Medical Devices Act).",
+    "optionRationales": [
+      "Incorrect: A note is not enough; it must be removed and reported.",
+      "Incorrect: Staff do not repair devices; biomedical or the maker investigates.",
+      "Incorrect: Discarding it destroys evidence for the investigation.",
+      "Correct: Device-related serious injuries must be reported (Safe Medical Devices Act); the device is kept for investigation."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, equipment safety"
+  },
+  {
+    "id": "EQP-Q-0022",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 1,
+    "stem": "What is the first thing to do when a piece of OR equipment malfunctions and cannot be fixed quickly?",
+    "options": [
+      "Ask the patient to wait while it is fully repaired",
+      "Replace it with a working unit and tag the faulty one",
+      "Keep trying to use it until the case is finished",
+      "Leave it running and warn the next team about it"
+    ],
+    "answer": 1,
+    "explanation": "Swap faulty equipment for a working unit; tag and report the faulty one.",
+    "optionRationales": [
+      "Incorrect: Repairs are not done during a case.",
+      "Correct: The case continues with working equipment; the faulty item is tagged and sent for repair.",
+      "Incorrect: Using faulty equipment endangers the patient.",
+      "Incorrect: Faulty equipment is removed from service."
+    ],
+    "reference": "Fuller – Surgical Technology, equipment safety"
+  },
+  {
+    "id": "EQP-Q-0023",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 3,
+    "stem": "A fluid warmer’s display shows a temperature far higher than its set point during a case. What should the circulator do?",
+    "options": [
+      "Cover the display so it does not alarm the surgical team",
+      "Keep using it and give the fluid more slowly to the patient through the IV line",
+      "Turn down the room temperature to cool the fluid warmer",
+      "Stop using it, take fluids out of it and get a replacement"
+    ],
+    "answer": 3,
+    "explanation": "Warming devices that overheat are removed from use immediately.",
+    "optionRationales": [
+      "Incorrect: Hiding a fault is unsafe.",
+      "Incorrect: Slower infusion does not make overheated fluid safe.",
+      "Incorrect: Room temperature does not control the device.",
+      "Correct: An overheating warmer can deliver dangerously hot fluid; it is taken out of use."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, equipment safety"
+  },
+  {
+    "id": "EQP-Q-0024",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "The smoke evacuator is not clearing the plume during a laser case. What should be checked?",
+    "options": [
+      "That the room humidity is above 80% to trap the smoke particles",
+      "That the laser is set to continuous mode instead of standby mode",
+      "That the ESU pad has been placed close to the laser treatment site",
+      "That the filter is not saturated and the tubing is open and connected"
+    ],
+    "answer": 3,
+    "explanation": "Smoke evacuators need unsaturated filters and open, connected tubing.",
+    "optionRationales": [
+      "Incorrect: High humidity is not a smoke control method.",
+      "Incorrect: Laser mode does not fix the evacuator.",
+      "Incorrect: The ESU pad is unrelated to the evacuator.",
+      "Correct: Saturated filters and blocked or disconnected tubing are common causes of poor evacuation."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, surgical smoke safety"
+  },
+  {
+    "id": "EQP-Q-0025",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "A sterilizer cycle ends with a failed or aborted cycle message. What should be done with the load?",
+    "options": [
+      "Use it if the external indicator tape on each package has changed color",
+      "Use the items if they are needed urgently, since most of the cycle ran at full temperature",
+      "Consider it not sterile, do not use it, and reprocess after checking the sterilizer",
+      "Dry the packs with a towel and release them to storage as usual"
+    ],
+    "answer": 2,
+    "explanation": "Loads from failed or aborted cycles are not used and are reprocessed.",
+    "optionRationales": [
+      "Incorrect: Tape change shows exposure, not that conditions were met.",
+      "Incorrect: Partial cycles do not sterilize.",
+      "Correct: A failed cycle means sterilization cannot be assured; the load is reprocessed and the sterilizer checked.",
+      "Incorrect: Drying does not make the load sterile."
+    ],
+    "reference": "Fuller – Surgical Technology, sterilization"
+  },
+  {
+    "id": "EQP-Q-0026",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 1,
+    "stem": "Wet packs are found after a steam cycle. What should be done?",
+    "options": [
+      "Wipe them dry and send them to the OR",
+      "Let them dry on the shelf and then use them",
+      "Use them straight away before they cool down",
+      "Consider them contaminated and reprocess them"
+    ],
+    "answer": 3,
+    "explanation": "Wet packs are considered contaminated and are reprocessed; the cause is investigated.",
+    "optionRationales": [
+      "Incorrect: Wiping does not make them sterile.",
+      "Incorrect: Drying does not restore sterility.",
+      "Incorrect: Wet packs are not used.",
+      "Correct: Moisture can wick organisms through the wrap, so wet packs are not sterile."
+    ],
+    "reference": "Fuller – Surgical Technology, sterilization"
+  },
+  {
+    "id": "EQP-Q-0027",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 3,
+    "stem": "Wet packs keep appearing in the same steam sterilizer. Which cause is most likely and should be checked?",
+    "options": [
+      "Too much air removal at the start of the cycle by the vacuum pump",
+      "Packs that were wrapped too loosely for the wrapper to be sealed properly with indicator tape",
+      "Using a biological indicator in the first load of every day",
+      "Overloaded or tightly packed loads, or heavy metal sets without enough drying time"
+    ],
+    "answer": 3,
+    "explanation": "Wet packs usually come from loading, heavy sets, drying time or sterilizer faults.",
+    "optionRationales": [
+      "Incorrect: Good air removal does not cause wet packs.",
+      "Incorrect: Loose wrapping causes other problems, not typically wet packs.",
+      "Incorrect: Biological indicators do not cause wet packs.",
+      "Correct: Poor loading, dense metal mass and short or skipped drying commonly cause wet packs; the sterilizer may also need service."
+    ],
+    "reference": "Fuller – Surgical Technology, sterilization"
+  },
+  {
+    "id": "EQP-Q-0028",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "The operating microscope light suddenly fails during a procedure. What is the usual quick fix?",
+    "options": [
+      "Replace the sterile drape with a fresh one",
+      "Increase the zoom to make up for the lost light",
+      "Switch to the backup bulb built into the unit",
+      "Move the microscope farther from the patient"
+    ],
+    "answer": 2,
+    "explanation": "Know where backup lamps and spare bulbs are for lights and microscopes.",
+    "optionRationales": [
+      "Incorrect: The drape is not the cause.",
+      "Incorrect: Zoom makes the image darker, not brighter.",
+      "Correct: Many microscopes have a backup lamp that can be switched in quickly.",
+      "Incorrect: Distance does not fix a failed bulb."
+    ],
+    "reference": "Fuller – Surgical Technology, operating microscope"
+  },
+  {
+    "id": "EQP-Q-0029",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "A forced-air warmer blows cold air during a case. What should be done?",
+    "options": [
+      "Check the settings and connections, and replace the unit if it still fails",
+      "Ignore it, because the patient will warm up again quickly in recovery after the case",
+      "Turn the room temperature down so the unit works harder",
+      "Remove the blanket and blow the air straight onto the patient"
+    ],
+    "answer": 0,
+    "explanation": "Faulty warming units are checked, then replaced; never free-hose.",
+    "optionRationales": [
+      "Correct: The settings and connections are checked; a faulty unit is replaced and tagged.",
+      "Incorrect: Hypothermia during surgery causes complications.",
+      "Incorrect: A colder room makes hypothermia worse.",
+      "Incorrect: Free hosing causes burns."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, hypothermia prevention"
   }
 ]
