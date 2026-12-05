@@ -669,7 +669,8 @@ One ordered list. Work top to bottom: tick a step only when it is fully done, th
    - **Firebase** (free tier): Firebase Auth with Google sign-in + Firestore, one document per user (`users/{uid}`), security rules so users can only read/write their own data. Works with static GitHub Pages; the Firebase web config is public by design (the rules are what protect the data).
    - **Optional and additive:** localStorage stays the primary store (offline, no account needed). Signed in = automatic sync in the background; Export/Import stay as a backup.
    - **Merge, don't overwrite**, when two devices both changed: union of question attempts by timestamp, best-of for match scores, newest for SR state/settings, sessions by `startedAt`. Pure merge function in `lib/` with unit tests.
-   - Harry's part: create the Firebase project, enable Google sign-in, add the site domain (bigh018.github.io) to authorized domains, and paste the web config. Update §3 (non-goals currently say "no accounts, no server"), §6.13 and the README privacy section.
+   - **Harry's setup (asked for on 2026-12-05):** Firebase project created in the console, Google sign-in enabled, `bigh018.github.io` added to authorized domains, Firestore created in production mode with owner-only rules (`users/{uid}`: read/write only if `request.auth.uid == uid`), and the web app's `firebaseConfig` pasted into **`firebase-config.txt` in the repo root** (public by design; move it into `src/firebase.ts` and delete the txt). Check these are done before coding.
+   - Originally listed as Harry's part: create the Firebase project, enable Google sign-in, add the site domain (bigh018.github.io) to authorized domains, and paste the web config. Update §3 (non-goals currently say "no accounts, no server"), §6.13 and the README privacy section.
    - Size: about one session.
 2. [ ] **Preoperative Care** (200 Q target), through the routine above.
 3. [ ] **Anatomy & Physiology** (200 Q).
