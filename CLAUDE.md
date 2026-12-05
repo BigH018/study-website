@@ -729,13 +729,13 @@ Running alongside the category steps: bring case walkthroughs up to about 10 in 
 |---|---|---|---|---|---|---|
 | preop | **200 / 200** (unreviewed) | 138 / 120 ✓ | 40 / 40 ✓ | 5 ✓ | ✓ full (11 sections), unreviewed | **27 / 27** |
 | intraop | **550 / 550** ✓ reviewed | 190 / 150 ✓ | 40 / 40 ✓ | 6 ✓ | ✓ full, reviewed | 29 / 29 |
-| postop | **43 / 120** (in progress, unreviewed) | 3 / 80 | 3 / 40 | 1 | stub | see validate |
+| postop | **120 / 120** (unreviewed) | 3 / 80 | 3 / 40 | 1 | stub | **18 / 18** |
 | admin | 3 / 100 | 3 / 80 | 3 / 40 | 1 | stub | 3 / 13 |
 | equipment | **180 / 180** (unreviewed) | 120 / 120 ✓ | 40 / 40 ✓ | 5 ✓ | ✓ full (7 sections), unreviewed | **8 / 8** |
 | anatomy | **200 / 200** (unreviewed) | 172 / 150 ✓ | 40 / 40 ✓ | 5 ✓ | ✓ full (9 sections), unreviewed | **33 / 33** |
 | micro | **80 / 80** ✓ reviewed | 84 / 80 ✓ | 43 / 40 ✓ | 5 ✓ | ✓ full, reviewed | **6 / 6** |
 | pharm | 3 / 80 | 3 / 100 | 3 / 40 | 1 | stub | 3 / 5 |
-| **Total** | **1219 / 1510** | **713 / ~1000** | **212 / 320** | **29** | **5 / 8 full** | **112 / 139** (question coverage) |
+| **Total** | **1336 / 1510** | **713 / ~1000** | **212 / 320** | **29** | **5 / 8 full** | **127 / 139** (question coverage) |
 
 Case walkthroughs: 4 / ~10 (CASE-001 lap chole, CASE-002 C-section: 5 steps each, re-checked 2026-12-05, no changes; CASE-003 lap appendectomy, CASE-004 TKA: 9 steps each, from `scripts/authoring/intraop-cases.mjs`).
 The 24 Stage 1 sample questions (and the sample cards, cloze, match sets and cases) **are kept as real content** (Harry, 2026-12-05). They count toward targets, must pass the finished validator (delete any that fail), and go through Stage 4 review like everything else.
@@ -797,6 +797,6 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 3. **Deploy:** `git push origin main` (or re-run the workflow), `gh run watch`. Then on the live site sign in on the PC, then on the iPad (Safari) with the same account, and check that a question answered on one shows on the other (Settings → "Sync now" forces it). Then tell the friend: Settings → Sync across devices.
 - Optional hardening: restrict the API key to HTTP referrers `bigh018.github.io/*` and `localhost:*` in Google Cloud Console → APIs & Services → Credentials (the key is visible in the built site by design; the Firestore rules protect the data).
 
-**Exact next step for Claude:** **Preop and Anatomy content are complete** and wait for Harry's quality review (roadmap steps 2–3, routine step 2). **Preop, Anatomy and Equipment content are complete** (all waiting for Harry). Roadmap step 5, **Postoperative Procedures**, is **in progress**: b1 (I.C.1–I.C.5, 40) merged = 43/120. Remaining plan: b2 I.C.6 positioning devices 5, I.C.7 transfer 11, I.C.8 sharps 7, I.C.9 waste 8, I.C.10 debrief 8 (39); b3 I.C.11 room clean-up 6, I.C.12 suction docking 4, I.C.13 return supplies 4, I.C.14 wiping equipment 5, I.C.15 consoles 3, I.C.16 reset OR 5, I.C.17 sterile inventory 6, I.C.18 end-of-day restock 5 (38). Difficulty still needed: about d1 26 / d2 36 / d3 15. Then cards (~77), cloze (~37), 4 sets, notes; then 6 Admin (100 Q, 13 tasks), 7 Pharm (80 Q, 5 codes). After Harry approves a category: spawn the independent reviewers (§7), `npm run apply-review`, push.
+**Exact next step for Claude:** **Preop and Anatomy content are complete** and wait for Harry's quality review (roadmap steps 2–3, routine step 2). **Preop, Anatomy and Equipment content are complete** (all waiting for Harry). Roadmap step 5, **Postoperative Procedures**, is **in progress**: all **120 questions merged** (`scripts/authoring/postop-b1…b3.mjs`; 18/18 tasks; keys 30×4; difficulty 31/65/24). Still to write: ~77 cards (target 80), ~37 cloze, 4 sets, full notes. Then 6 Admin (100 Q, 13 tasks), 7 Pharm (80 Q, 5 codes). After Harry approves a category: spawn the independent reviewers (§7), `npm run apply-review`, push.
 
 Useful commands: `npm run validate -- --verbose` (questions per ECO task), `npm run merge-batch`, `npm run apply-review`, and `npm run dev -- --host` (Harry reviews on the iPad). The per-ECO-task targets used for Intraop are in git history (commit ed6d075, §12); plan each new category's targets the same way, weighting the high-yield tasks.

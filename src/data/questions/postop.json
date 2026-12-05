@@ -1802,5 +1802,841 @@
       "Incorrect: Reopening is only if the count is unresolved and imaging suggests it."
     ],
     "reference": "AORN Guidelines for Perioperative Practice, prevention of retained surgical items"
+  },
+  {
+    "id": "POS-Q-0083",
+    "category": "postop",
+    "subtopic": "I.C.11",
+    "difficulty": 1,
+    "stem": "When does room turnover cleaning start?",
+    "options": [
+      "During the final count of the case",
+      "While the patient is still asleep on the table",
+      "After the patient has left the room",
+      "Before the dressing has been applied"
+    ],
+    "answer": 2,
+    "explanation": "Turnover cleaning starts once the patient has left the room.",
+    "optionRationales": [
+      "Incorrect: Counts need full attention.",
+      "Incorrect: Cleaning around the patient risks contamination and distraction.",
+      "Correct: Cleaning begins after the patient leaves, so the patient is not exposed and the field is not disturbed.",
+      "Incorrect: The procedure is not finished."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+  },
+  {
+    "id": "POS-Q-0084",
+    "category": "postop",
+    "subtopic": "I.C.11",
+    "difficulty": 2,
+    "stem": "During turnover, which area of the floor is always cleaned?",
+    "options": [
+      "None; floors are cleaned only at the end of the day",
+      "Only the corners of the room, where dust builds up",
+      "Only the doorway, where the stretcher came in",
+      "Around the OR table and any soiled spots"
+    ],
+    "answer": 3,
+    "explanation": "Between cases, clean the floor around the table and any soiled areas.",
+    "optionRationales": [
+      "Incorrect: Soiled floors near the table are cleaned every turnover.",
+      "Incorrect: Corners are not the priority between cases.",
+      "Incorrect: The doorway alone is not enough.",
+      "Correct: The floor near the table (the most likely to be soiled) and any spills are cleaned between cases."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+  },
+  {
+    "id": "POS-Q-0085",
+    "category": "postop",
+    "subtopic": "I.C.11",
+    "difficulty": 2,
+    "stem": "How are kick buckets handled at turnover?",
+    "options": [
+      "Emptied into the scrub sink and reused as is",
+      "Left full for the next case to save time",
+      "Emptied, cleaned and given a new liner",
+      "Moved into the corridor to be emptied later"
+    ],
+    "answer": 2,
+    "explanation": "Empty, clean and reline kick buckets at turnover.",
+    "optionRationales": [
+      "Incorrect: Their contents are waste, not for the sink, and they need cleaning.",
+      "Incorrect: Full buckets spread contamination.",
+      "Correct: Kick buckets are emptied, disinfected and relined between cases.",
+      "Incorrect: Waste is not left in the corridor."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+  },
+  {
+    "id": "POS-Q-0086",
+    "category": "postop",
+    "subtopic": "I.C.11",
+    "difficulty": 3,
+    "stem": "The next case is waiting, and the surgeon wants the room turned over in five minutes. What should the team do?",
+    "options": [
+      "Spray disinfectant on the table and wipe it off straight away",
+      "Let the next patient in while housekeeping finishes cleaning",
+      "Skip wiping the surfaces near the table, since they look clean enough",
+      "Work quickly but complete every required step"
+    ],
+    "answer": 3,
+    "explanation": "Turnover speed never justifies skipping cleaning steps or contact times.",
+    "optionRationales": [
+      "Incorrect: Wiping off before the contact time ends defeats the disinfectant.",
+      "Incorrect: The next patient enters only after cleaning is complete.",
+      "Incorrect: Looking clean does not mean decontaminated.",
+      "Correct: Turnover can be fast, but required steps and contact times are not skipped."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+  },
+  {
+    "id": "POS-Q-0087",
+    "category": "postop",
+    "subtopic": "I.C.11",
+    "difficulty": 1,
+    "stem": "Who usually helps clean the OR between cases?",
+    "options": [
+      "The patient’s family members waiting outside",
+      "Nobody; the room cleans itself with the air system",
+      "The surgeon, while the scrub restocks the room",
+      "The OR team and environmental services"
+    ],
+    "answer": 3,
+    "explanation": "Room turnover is a team effort with environmental services.",
+    "optionRationales": [
+      "Incorrect: Families are not involved.",
+      "Incorrect: Air handling does not clean surfaces.",
+      "Incorrect: Surgeons are not usually responsible for cleaning.",
+      "Correct: Turnover is a team task shared by OR staff and environmental services."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+  },
+  {
+    "id": "POS-Q-0088",
+    "category": "postop",
+    "subtopic": "I.C.11",
+    "difficulty": 2,
+    "stem": "After cleaning, what is restocked in the room?",
+    "options": [
+      "Used supplies, back to the room’s par levels",
+      "Nothing until the end of the day, when everything is restocked",
+      "Only the items the next surgeon has asked for by phone",
+      "Every item in the stock room, so the room never runs out"
+    ],
+    "answer": 0,
+    "explanation": "Restock the room to par levels after the case.",
+    "optionRationales": [
+      "Correct: Rooms are restocked to standard par levels after each case.",
+      "Incorrect: Restocking during the day prevents shortages.",
+      "Incorrect: Rooms are kept to standard stock, not single requests.",
+      "Incorrect: Overstocking wastes space and money."
+    ],
+    "reference": "Fuller – Surgical Technology, OR supplies"
+  },
+  {
+    "id": "POS-Q-0089",
+    "category": "postop",
+    "subtopic": "I.C.12",
+    "difficulty": 2,
+    "stem": "A closed fluid-management suction system is used in the room. How is it emptied after the case?",
+    "options": [
+      "It is drained and rinsed at its docking station",
+      "Its canister is opened and poured into the scrub sink",
+      "It is unplugged and wiped, and the fluid is left inside",
+      "It is left full until it is completely full of fluid"
+    ],
+    "answer": 0,
+    "explanation": "Closed suction systems are emptied at their docking station.",
+    "optionRationales": [
+      "Correct: Closed systems are docked so the fluid is drained and the unit rinsed without exposing staff.",
+      "Incorrect: Opening and pouring exposes staff to splashes.",
+      "Incorrect: The fluid must be emptied.",
+      "Incorrect: It is emptied after each case, not left full."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, waste management"
+  },
+  {
+    "id": "POS-Q-0090",
+    "category": "postop",
+    "subtopic": "I.C.12",
+    "difficulty": 2,
+    "stem": "Why are closed suction systems preferred to open canisters that are poured out?",
+    "options": [
+      "They sterilize the fluid so it can go down any drain",
+      "They hold so much fluid that they never need emptying",
+      "They are cheaper to buy than any other system available",
+      "They reduce staff exposure to splashes"
+    ],
+    "answer": 3,
+    "explanation": "Closed fluid systems reduce exposure to blood and fluids.",
+    "optionRationales": [
+      "Incorrect: They do not sterilize the fluid.",
+      "Incorrect: They still need emptying.",
+      "Incorrect: Cost is not the safety reason.",
+      "Correct: Closed systems limit contact with blood and body fluids."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, waste management"
+  },
+  {
+    "id": "POS-Q-0091",
+    "category": "postop",
+    "subtopic": "I.C.12",
+    "difficulty": 1,
+    "stem": "What PPE is worn when handling suction canisters after a case?",
+    "options": [
+      "No PPE, because canisters are closed",
+      "A lead apron and thyroid shield",
+      "Gloves and eye or face protection",
+      "Sterile gown and sterile gloves"
+    ],
+    "answer": 2,
+    "explanation": "Wear gloves and eye protection when handling suction canisters.",
+    "optionRationales": [
+      "Incorrect: Canisters can still splash or leak.",
+      "Incorrect: Lead is for radiation.",
+      "Correct: Gloves and eye/face protection protect against splashes of blood and fluids.",
+      "Incorrect: Sterile attire is not needed for waste handling."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, standard precautions"
+  },
+  {
+    "id": "POS-Q-0092",
+    "category": "postop",
+    "subtopic": "I.C.12",
+    "difficulty": 3,
+    "stem": "After docking a suction unit, the docking station shows an error and fluid remains in the unit. What should be done?",
+    "options": [
+      "Pour the fluid out by hand into the scrub sink to finish the job quickly",
+      "Leave the fluid in the unit and use it for the next case anyway",
+      "Follow the maker’s troubleshooting steps and report the fault",
+      "Turn the docking station off and on several times until it drains"
+    ],
+    "answer": 2,
+    "explanation": "Handle docking errors by the IFU and report faults; don’t improvise.",
+    "optionRationales": [
+      "Incorrect: Pouring out exposes staff and bypasses the closed system.",
+      "Incorrect: The unit should not be used full of the last patient’s fluid.",
+      "Correct: Device errors are managed per the IFU and reported; staff are not exposed by improvising.",
+      "Incorrect: Repeated power cycling ignores the cause and may damage the equipment."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, equipment safety"
+  },
+  {
+    "id": "POS-Q-0093",
+    "category": "postop",
+    "subtopic": "I.C.13",
+    "difficulty": 1,
+    "stem": "What happens to an unopened, undamaged supply after a case?",
+    "options": [
+      "It is returned to storage",
+      "It is resterilized first",
+      "It is thrown away at once",
+      "It is given to the patient"
+    ],
+    "answer": 0,
+    "explanation": "Return unopened, intact supplies to storage after checking them.",
+    "optionRationales": [
+      "Correct: Unopened, intact supplies can be returned to stock (unless isolation policy says otherwise).",
+      "Incorrect: Intact packages do not need reprocessing.",
+      "Incorrect: Discarding intact supplies is wasteful.",
+      "Incorrect: Supplies are not given to patients."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, supply management"
+  },
+  {
+    "id": "POS-Q-0094",
+    "category": "postop",
+    "subtopic": "I.C.13",
+    "difficulty": 2,
+    "stem": "Before returning an unused sterile package to storage, what is checked?",
+    "options": [
+      "That it is dry, sealed and undamaged",
+      "That it has been opened and closed again",
+      "That the surgeon has signed the label",
+      "That it feels warm from the room air"
+    ],
+    "answer": 0,
+    "explanation": "Check integrity before returning a sterile package.",
+    "optionRationales": [
+      "Correct: Integrity is checked before any sterile item goes back on the shelf.",
+      "Incorrect: An opened package cannot be returned as sterile.",
+      "Incorrect: Surgeons do not sign packages.",
+      "Incorrect: Temperature is not a check."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sterile storage"
+  },
+  {
+    "id": "POS-Q-0095",
+    "category": "postop",
+    "subtopic": "I.C.13",
+    "difficulty": 2,
+    "stem": "An unopened suture packet fell on the floor during the case. Can it be returned to stock?",
+    "options": [
+      "Yes, as long as nobody stepped on the packet",
+      "Yes, always, because the inner packet is still sterile",
+      "Yes, after it is wiped with saline and dried",
+      "Follow policy; if in doubt, it is not returned"
+    ],
+    "answer": 3,
+    "explanation": "Dropped packages follow policy: if in doubt, do not return them as sterile.",
+    "optionRationales": [
+      "Incorrect: Not being stepped on does not prove integrity.",
+      "Incorrect: A drop can damage seals in ways not seen.",
+      "Incorrect: Saline does not restore sterility.",
+      "Correct: A dropped item is an event; policy decides, and any doubt means it is not returned as sterile."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, event-related sterility"
+  },
+  {
+    "id": "POS-Q-0096",
+    "category": "postop",
+    "subtopic": "I.C.13",
+    "difficulty": 3,
+    "stem": "Unopened supplies were in the room during a case with a patient on airborne precautions. What decides whether they go back to stock?",
+    "options": [
+      "The color of the outer packaging",
+      "The scrub’s own judgment on the day",
+      "The infection-control policy",
+      "Whether the supplies are expensive"
+    ],
+    "answer": 2,
+    "explanation": "Infection-control policy decides what happens to supplies from isolation cases.",
+    "optionRationales": [
+      "Incorrect: Package color is irrelevant.",
+      "Incorrect: Personal judgment is not the standard.",
+      "Correct: Infection-control policy sets the rules for items exposed in isolation cases.",
+      "Incorrect: Cost does not decide infection risk."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, transmission-based precautions"
+  },
+  {
+    "id": "POS-Q-0097",
+    "category": "postop",
+    "subtopic": "I.C.14",
+    "difficulty": 1,
+    "stem": "Which surfaces does the OR team usually wipe down because housekeeping may not touch them?",
+    "options": [
+      "The ceiling tiles and the ventilation grilles",
+      "The windows of the waiting room",
+      "The scrub sinks and the corridor floors",
+      "The ESU, warmers, monitors and keyboards"
+    ],
+    "answer": 3,
+    "explanation": "OR staff often clean clinical equipment that housekeeping does not handle.",
+    "optionRationales": [
+      "Incorrect: Ceilings and vents are part of scheduled facility cleaning.",
+      "Incorrect: Waiting room windows are not OR equipment.",
+      "Incorrect: Sinks and corridors are cleaned by environmental services.",
+      "Correct: Clinical equipment such as the ESU, warmers and keyboards is often cleaned by OR staff."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+  },
+  {
+    "id": "POS-Q-0098",
+    "category": "postop",
+    "subtopic": "I.C.14",
+    "difficulty": 2,
+    "stem": "How should a computer keyboard in the OR be cleaned?",
+    "options": [
+      "By spraying disinfectant straight onto the keys until wet",
+      "By soaking it in an enzymatic solution after every case",
+      "With an approved disinfectant wipe",
+      "It is never cleaned, because it does not touch patients"
+    ],
+    "answer": 2,
+    "explanation": "Wipe electronics with approved disinfectant wipes; do not spray liquid into them.",
+    "optionRationales": [
+      "Incorrect: Spraying liquid can damage electronics.",
+      "Incorrect: Keyboards are not soaked.",
+      "Correct: Approved wipes clean without damaging electronics; liquid sprays can short them.",
+      "Incorrect: Keyboards are high-touch and carry organisms."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+  },
+  {
+    "id": "POS-Q-0099",
+    "category": "postop",
+    "subtopic": "I.C.14",
+    "difficulty": 2,
+    "stem": "Why must the disinfectant on an ESU unit stay wet for its full contact time?",
+    "options": [
+      "It makes the ESU work better during the next case",
+      "It only kills the listed organisms if it stays wet",
+      "It removes the need to clean the ESU at the end of the day",
+      "It stops the ESU from overheating while it is in use"
+    ],
+    "answer": 1,
+    "explanation": "Keep disinfectant wet for the full label contact time.",
+    "optionRationales": [
+      "Incorrect: It does not change ESU performance.",
+      "Correct: Disinfectants are effective only when surfaces stay wet for the label contact time.",
+      "Incorrect: Terminal cleaning is still required.",
+      "Incorrect: It does not affect overheating."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+  },
+  {
+    "id": "POS-Q-0100",
+    "category": "postop",
+    "subtopic": "I.C.14",
+    "difficulty": 3,
+    "stem": "Who usually cleans the anesthesia machine between cases?",
+    "options": [
+      "Anesthesia staff or technicians, per policy",
+      "The patient’s nurse, after the patient leaves recovery",
+      "The scrub, with sterile water and a lint-free cloth",
+      "Nobody; anesthesia machines do not need cleaning"
+    ],
+    "answer": 0,
+    "explanation": "Anesthesia machines are cleaned between cases, usually by anesthesia staff, per policy.",
+    "optionRationales": [
+      "Correct: Anesthesia equipment is cleaned between cases, usually by anesthesia staff or technicians, per policy.",
+      "Incorrect: Recovery nurses do not clean OR equipment.",
+      "Incorrect: Sterile water does not disinfect.",
+      "Incorrect: Anesthesia machines are high-touch and must be cleaned."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+  },
+  {
+    "id": "POS-Q-0101",
+    "category": "postop",
+    "subtopic": "I.C.14",
+    "difficulty": 2,
+    "stem": "Which equipment cables and cords should be wiped at turnover?",
+    "options": [
+      "Those that were near the patient or on the floor",
+      "Only cables that look visibly bloody to the team",
+      "None, because cords cannot carry any organisms",
+      "Only the cords that are plugged into the wall"
+    ],
+    "answer": 0,
+    "explanation": "Wipe cords and cables that were near the patient or floor.",
+    "optionRationales": [
+      "Correct: Cords near the patient or on the floor can be contaminated and are wiped.",
+      "Incorrect: Contamination is not always visible.",
+      "Incorrect: Cords can carry organisms.",
+      "Incorrect: Plug location does not decide cleaning."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+  },
+  {
+    "id": "POS-Q-0102",
+    "category": "postop",
+    "subtopic": "I.C.15",
+    "difficulty": 2,
+    "stem": "How should the surgeon’s console of a surgical robot be cleaned?",
+    "options": [
+      "Per the maker’s instructions, with approved wipes",
+      "With an abrasive pad to remove fingerprints from the screen",
+      "Not at all, because the console is not in the sterile field",
+      "With alcohol poured over the controls and left to dry"
+    ],
+    "answer": 0,
+    "explanation": "Clean robotic consoles per IFU, focusing on high-touch areas.",
+    "optionRationales": [
+      "Correct: Consoles are cleaned per the IFU, paying attention to hand controls and eyepieces that are touched.",
+      "Incorrect: Abrasives damage screens.",
+      "Incorrect: High-touch surfaces need cleaning even outside the field.",
+      "Incorrect: Pouring liquid can damage electronics."
+    ],
+    "reference": "Fuller – Surgical Technology, robotic surgery"
+  },
+  {
+    "id": "POS-Q-0103",
+    "category": "postop",
+    "subtopic": "I.C.15",
+    "difficulty": 1,
+    "stem": "Why are video towers and consoles wiped down between cases?",
+    "options": [
+      "They look nicer for the next surgical team",
+      "The cleaning record says they were used",
+      "Wiping makes the camera image brighter",
+      "They are touched often and carry organisms"
+    ],
+    "answer": 3,
+    "explanation": "High-touch equipment is wiped down between cases.",
+    "optionRationales": [
+      "Incorrect: Appearance is not the reason.",
+      "Incorrect: The aim is infection prevention, not paperwork.",
+      "Incorrect: Wiping the housing does not change the image.",
+      "Correct: High-touch equipment can transfer organisms between patients and staff."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+  },
+  {
+    "id": "POS-Q-0104",
+    "category": "postop",
+    "subtopic": "I.C.15",
+    "difficulty": 3,
+    "stem": "A cleaning product is not on the list in the console maker’s instructions. What should the team do?",
+    "options": [
+      "Mix it with water to make it gentle enough for the console",
+      "Use only a product the maker approves",
+      "Use it only on the screen, and use water on the rest",
+      "Use it anyway, since all hospital disinfectants work the same way"
+    ],
+    "answer": 1,
+    "explanation": "Use only cleaning products approved in the equipment IFU.",
+    "optionRationales": [
+      "Incorrect: Diluting can make it ineffective.",
+      "Correct: Unapproved products can damage equipment or be ineffective; the IFU lists compatible products.",
+      "Incorrect: Mixing products and water is not a validated approach.",
+      "Incorrect: Disinfectants differ in compatibility."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning"
+  },
+  {
+    "id": "POS-Q-0105",
+    "category": "postop",
+    "subtopic": "I.C.16",
+    "difficulty": 1,
+    "stem": "What goes on the OR table when the room is reset for the next case?",
+    "options": [
+      "The used drapes from the last case",
+      "Clean linen and standard positioning items",
+      "Nothing until the patient arrives",
+      "The previous patient’s safety strap"
+    ],
+    "answer": 1,
+    "explanation": "Reset the table with clean linen and standard positioning items.",
+    "optionRationales": [
+      "Incorrect: Used drapes are never reused.",
+      "Correct: The table is made up with clean linen and standard items such as the safety strap and arm boards.",
+      "Incorrect: The table is prepared before the patient arrives.",
+      "Incorrect: Straps are cleaned before reuse, and the bed is made up fresh."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+  },
+  {
+    "id": "POS-Q-0106",
+    "category": "postop",
+    "subtopic": "I.C.16",
+    "difficulty": 2,
+    "stem": "What is checked on the suction setup when resetting the room?",
+    "options": [
+      "The old canister is still half full and connected",
+      "The suction is switched off and the tubing removed",
+      "New canisters and tubing, and working suction",
+      "The tubing from the last case is coiled for reuse"
+    ],
+    "answer": 2,
+    "explanation": "Set up new suction canisters and tubing and test suction.",
+    "optionRationales": [
+      "Incorrect: Old canisters are replaced.",
+      "Incorrect: Suction must be ready and working.",
+      "Correct: Fresh canisters and tubing are set up and suction is tested before the next patient.",
+      "Incorrect: Tubing is single-patient use."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+  },
+  {
+    "id": "POS-Q-0107",
+    "category": "postop",
+    "subtopic": "I.C.16",
+    "difficulty": 2,
+    "stem": "Why is the room set up in a standard layout at reset?",
+    "options": [
+      "So the room looks the same in photographs",
+      "So the next surgeon cannot change anything",
+      "So housekeeping knows where to stand",
+      "So staff find equipment quickly and work safely"
+    ],
+    "answer": 3,
+    "explanation": "A standard room layout supports efficiency and safety.",
+    "optionRationales": [
+      "Incorrect: Appearance is not the reason.",
+      "Incorrect: Surgeons can adjust the layout as needed.",
+      "Incorrect: It is about the clinical team, not housekeeping.",
+      "Correct: A consistent layout speeds work and helps in emergencies."
+    ],
+    "reference": "Fuller – Surgical Technology, OR preparation"
+  },
+  {
+    "id": "POS-Q-0108",
+    "category": "postop",
+    "subtopic": "I.C.16",
+    "difficulty": 3,
+    "stem": "The next case on the schedule is a lateral-position nephrectomy. What should the reset include?",
+    "options": [
+      "Only the standard arm boards, since positioning needs are decided later",
+      "Lateral positioning devices, such as a beanbag",
+      "Stirrups for lithotomy, because they are kept in every room by default",
+      "A prone headrest and chest rolls, which cover most kinds of positioning"
+    ],
+    "answer": 1,
+    "explanation": "Reset the room with the positioning equipment the next case needs.",
+    "optionRationales": [
+      "Incorrect: Preparing early prevents delays.",
+      "Correct: Resetting for the next case means preparing the positioning equipment it needs.",
+      "Incorrect: Stirrups are not used for a nephrectomy.",
+      "Incorrect: Prone equipment does not suit a lateral case."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "POS-Q-0109",
+    "category": "postop",
+    "subtopic": "I.C.16",
+    "difficulty": 2,
+    "stem": "Before the next patient enters a reset room, what should be confirmed?",
+    "options": [
+      "That cleaning is finished and surfaces are dry",
+      "That the lights are switched off to save energy",
+      "That the previous patient’s chart is still in the room",
+      "That the doors are left open to air the room"
+    ],
+    "answer": 0,
+    "explanation": "Confirm cleaning is complete and surfaces are dry before the next patient.",
+    "optionRationales": [
+      "Correct: Cleaning must be complete (contact time done, surfaces dry) before the next patient enters.",
+      "Incorrect: Lights are tested and ready, not off.",
+      "Incorrect: Previous charts must not stay in the room.",
+      "Incorrect: Doors are kept closed to maintain pressure."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+  },
+  {
+    "id": "POS-Q-0110",
+    "category": "postop",
+    "subtopic": "I.C.17",
+    "difficulty": 1,
+    "stem": "What should be done with a sterile item that has passed its expiration date?",
+    "options": [
+      "Cover the date with tape",
+      "Use it before the others",
+      "Move it to the back",
+      "Remove it from stock"
+    ],
+    "answer": 3,
+    "explanation": "Remove expired items from stock for reprocessing or disposal.",
+    "optionRationales": [
+      "Incorrect: Hiding the date is unsafe.",
+      "Incorrect: Expired items are not used.",
+      "Incorrect: Moving it does not make it usable.",
+      "Correct: Expired items are removed and reprocessed or discarded per policy."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sterile storage"
+  },
+  {
+    "id": "POS-Q-0111",
+    "category": "postop",
+    "subtopic": "I.C.17",
+    "difficulty": 2,
+    "stem": "How often should sterile inventory be checked for expiration dates and damage?",
+    "options": [
+      "Never, because sterile items do not expire",
+      "Regularly, during routine stock rotation",
+      "Once every few years during an inspection",
+      "Only when an item is needed for a case"
+    ],
+    "answer": 1,
+    "explanation": "Check sterile inventory routinely during stock rotation.",
+    "optionRationales": [
+      "Incorrect: Many items have expiration dates, and packages can be damaged.",
+      "Correct: Routine checks catch expired or damaged items before they reach a case.",
+      "Incorrect: This is far too infrequent.",
+      "Incorrect: Checking only at the point of need risks delays."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sterile storage"
+  },
+  {
+    "id": "POS-Q-0112",
+    "category": "postop",
+    "subtopic": "I.C.17",
+    "difficulty": 2,
+    "stem": "Some commercially sterile items have expiration dates. What do they usually relate to?",
+    "options": [
+      "The day the item must be used for a specific patient",
+      "Product stability and the maker’s testing",
+      "The date the hospital received the item from its supplier",
+      "The date the stock room was last cleaned by housekeeping"
+    ],
+    "answer": 1,
+    "explanation": "Manufacturer expiration dates reflect product stability and testing.",
+    "optionRationales": [
+      "Incorrect: Items are not dated for specific patients.",
+      "Correct: Manufacturer expiration dates reflect product stability (e.g., materials, drug content) and testing.",
+      "Incorrect: The receipt date is not the expiration date.",
+      "Incorrect: Cleaning dates are unrelated."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sterile storage"
+  },
+  {
+    "id": "POS-Q-0113",
+    "category": "postop",
+    "subtopic": "I.C.17",
+    "difficulty": 1,
+    "stem": "When stock is rotated, where are the newest items placed?",
+    "options": [
+      "In the dirty utility room",
+      "Behind the older items",
+      "In front of the older items",
+      "On the floor below the shelf"
+    ],
+    "answer": 1,
+    "explanation": "Place new stock behind older stock (first in, first out).",
+    "optionRationales": [
+      "Incorrect: The dirty utility room is not for sterile stock.",
+      "Correct: New stock goes behind older stock so older items are used first.",
+      "Incorrect: In front, the older items would expire.",
+      "Incorrect: Sterile items are never stored on the floor."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sterile storage"
+  },
+  {
+    "id": "POS-Q-0114",
+    "category": "postop",
+    "subtopic": "I.C.17",
+    "difficulty": 3,
+    "stem": "During an inventory check, several trays in sterile storage have torn wrappers. What should happen?",
+    "options": [
+      "Leave them, since the inner wrap is probably still intact",
+      "Send them for reprocessing and report the cause",
+      "Use them first, before the tears get any bigger",
+      "Tape the tears closed and leave the trays on the shelf for use"
+    ],
+    "answer": 1,
+    "explanation": "Torn packages are reprocessed and the cause investigated.",
+    "optionRationales": [
+      "Incorrect: Sterility cannot be assumed after a tear.",
+      "Correct: Torn wrappers mean the trays are not sterile; they are reprocessed, and the cause (handling or storage) is addressed.",
+      "Incorrect: Torn packages must not be used.",
+      "Incorrect: Tape does not restore sterility."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sterile storage"
+  },
+  {
+    "id": "POS-Q-0115",
+    "category": "postop",
+    "subtopic": "I.C.17",
+    "difficulty": 2,
+    "stem": "Why is it important to report low stock of an item during an inventory check?",
+    "options": [
+      "So the item can be removed from the catalog",
+      "So the surgeon can choose a different career",
+      "So it can be ordered before a case needs it",
+      "So staff can stop using that item at all"
+    ],
+    "answer": 2,
+    "explanation": "Report low stock early so supplies are reordered in time.",
+    "optionRationales": [
+      "Incorrect: Removing items from the catalog is not the aim.",
+      "Incorrect: This option is unrelated.",
+      "Correct: Reporting shortages early prevents case delays.",
+      "Incorrect: The goal is to keep the item available."
+    ],
+    "reference": "Fuller – Surgical Technology, supply management"
+  },
+  {
+    "id": "POS-Q-0116",
+    "category": "postop",
+    "subtopic": "I.C.18",
+    "difficulty": 1,
+    "stem": "What is done to each OR at the end of the day, after terminal cleaning?",
+    "options": [
+      "It is locked with all the used supplies left inside",
+      "It is restocked and organized for the next day",
+      "It is emptied of all equipment for the night",
+      "It is left untouched until the first case starts"
+    ],
+    "answer": 1,
+    "explanation": "Restock and organize each OR at the end of the day.",
+    "optionRationales": [
+      "Incorrect: Used supplies are removed at turnover and terminal cleaning.",
+      "Correct: Rooms are restocked and organized so the next day starts smoothly.",
+      "Incorrect: Standard equipment stays in the room.",
+      "Incorrect: Preparing in advance avoids delays."
+    ],
+    "reference": "Fuller – Surgical Technology, OR preparation"
+  },
+  {
+    "id": "POS-Q-0117",
+    "category": "postop",
+    "subtopic": "I.C.18",
+    "difficulty": 2,
+    "stem": "Why are rooms stocked to the same standard (par) levels every evening?",
+    "options": [
+      "So each case starts with the supplies it needs",
+      "So the hospital can charge each room the same price",
+      "So each surgeon gets exactly the same instruments",
+      "So the night staff have something to do during their shift"
+    ],
+    "answer": 0,
+    "explanation": "Standard par levels keep each room ready for the next day.",
+    "optionRationales": [
+      "Correct: Standard par levels keep rooms ready and reduce delays and waste.",
+      "Incorrect: Charging is not the reason.",
+      "Incorrect: Instruments are set per case, not per room par.",
+      "Incorrect: Workload is not the reason."
+    ],
+    "reference": "Fuller – Surgical Technology, supply management"
+  },
+  {
+    "id": "POS-Q-0118",
+    "category": "postop",
+    "subtopic": "I.C.18",
+    "difficulty": 2,
+    "stem": "While restocking at the end of the day, the scrub finds several suture boxes past their date. What should be done?",
+    "options": [
+      "Leave them, as sutures never lose their strength",
+      "Move them to the front so they are used next",
+      "Remove them and replace them with in-date stock",
+      "Tape over the date so the team will not worry"
+    ],
+    "answer": 2,
+    "explanation": "Remove expired items when restocking and replace them with in-date stock.",
+    "optionRationales": [
+      "Incorrect: Expired sutures are not used.",
+      "Incorrect: Expired items are not used first; they are removed.",
+      "Correct: Expired items are removed and replaced.",
+      "Incorrect: Hiding dates is unsafe."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sterile storage"
+  },
+  {
+    "id": "POS-Q-0119",
+    "category": "postop",
+    "subtopic": "I.C.18",
+    "difficulty": 3,
+    "stem": "At the end of the day, the scrub notices that a room is always short of one type of sponge by midday. What is the best action?",
+    "options": [
+      "Report it so the par level is reviewed",
+      "Take sponges from the room next door each day",
+      "Ask the surgeons to use fewer sponges in future",
+      "Hide extra sponges in a drawer for emergencies"
+    ],
+    "answer": 0,
+    "explanation": "Report repeated shortages so par levels are adjusted.",
+    "optionRationales": [
+      "Correct: Repeated shortages suggest the par level is too low and should be reviewed.",
+      "Incorrect: Taking from other rooms creates shortages there.",
+      "Incorrect: Clinical use should not be limited to fit stock levels.",
+      "Incorrect: Hidden stock is not tracked and causes waste."
+    ],
+    "reference": "Fuller – Surgical Technology, supply management"
+  },
+  {
+    "id": "POS-Q-0120",
+    "category": "postop",
+    "subtopic": "I.C.18",
+    "difficulty": 1,
+    "stem": "Where should heavy supplies be stored when restocking a room?",
+    "options": [
+      "On top of the cabinets",
+      "On the floor by the door",
+      "On the highest shelves",
+      "On lower shelves"
+    ],
+    "answer": 3,
+    "explanation": "Store heavy supplies on lower shelves to prevent lifting injuries.",
+    "optionRationales": [
+      "Incorrect: Items on top of cabinets can fall.",
+      "Incorrect: Supplies are not stored on the floor.",
+      "Incorrect: High shelves increase lifting risk.",
+      "Correct: Heavy items on lower shelves reduce lifting injuries and falling hazards."
+    ],
+    "reference": "Fuller – Surgical Technology, safe work practices"
   }
 ]
