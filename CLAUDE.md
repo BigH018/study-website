@@ -119,7 +119,7 @@ tests/e2e/app.spec.ts             ✅ E2E: layout/overflow, two-column switch, p
 scripts/
   validate.ts                     ✅ CLI: prints the report from lib/validateCore.ts; `--verbose` adds per-ECO-task counts
   lib/validateCore.ts             ✅ all checks (schema, ids, ECO codes, required rationales + "Correct/Incorrect" wording,
-                                     exact + near-duplicate stems (Jaccard ≥ 0.8), A–D balance ±5, key-longest ≤ 30%,
+                                     exact + near-duplicate stems (Jaccard ≥ 0.8), A–D balance ±5, key-longest ≤ 30%, key-shortest ≤ 30%,
                                      difficulty mix 30/50/20 ±15, `reviewed` date, leftover "sample" tags, notes HTML + quiz links,
                                      coverage gate: every ECO task needs questions once a category reaches its target)
   tests/logic.test.ts             ✅ node:test unit tests for lib logic + storage migration (`npm test`)
@@ -785,7 +785,7 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 - Possible later: PWA/offline caching; merge (rather than replace) on import.
 - E2E: one unexplained failure in about 480 runs (2026-12-05, not reproducible). `retries: 1` is set, and Playwright reports a retried pass as **flaky**. Investigate if it shows up again.
 - **Sync (2026-12-05):** the real Google popup sign-in has only been verified up to "provider enabled + domain authorized" (it can't be automated); Harry should do the manual check in §12 on the PC (Chrome/Edge) and the iPad (Safari) before telling the friend. If the popup fails on the iPad, check Safari → Settings → "Block Pop-ups" and the console's authorized domains. `npm audit` reports 4 "high" advisories in `@grpc/grpc-js`, pulled in by Firestore's **Node.js** build only (the browser bundle uses WebChannel/fetch), so they don't affect the site; revisit when Firebase updates the dependency.
-- **Answer-length bias, the other way (2026-12-05, session 3):** fixing key-longest by shortening keys and lengthening distractors sometimes overshoots, so in some new batches (e.g., admin-b2/b3, postop-b2/b3) the key is often the *shortest* option. The validator only checks key-longest. Ask the independent reviewers to flag "key is clearly the shortest" patterns and even out lengths (facts unchanged); consider adding a key-shortest check to the validator.
+- **Answer-length bias, the other way (fixed 2026-12-05, session 3):** fixing key-longest by shortening keys overshot in Postop (key-shortest 40%) and Admin (36%); 53 keys were lengthened again (facts unchanged) → 26% / 20%. The validator now also warns when the key is the single shortest option in > 30% of a category (`KEY_SHORTEST_MAX`). When fixing a batch, prefer lengthening distractors over shortening keys.
 - Reported questions: _none yet_ (they live in the friend's browser; ask for an export).
 
 ## 12. How to resume

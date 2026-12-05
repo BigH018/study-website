@@ -20,6 +20,7 @@ export interface CatReport {
   keys: number[];
   difficulty: number[];
   keyLongest: number;
+  keyShortest: number;
   covered: Set<string>; // leaf codes with ≥1 question
   coveredAny: Set<string>; // leaf codes with any content
   perLeaf: Map<string, number>; // questions per leaf
@@ -53,6 +54,8 @@ export function jaccard(a: Set<string>, b: Set<string>): number {
 export const NEAR_DUP = 0.8;
 /** Max % of a category's questions where the key is the single longest option (Harry, 2026-12-05). */
 export const KEY_LONGEST_MAX = 30;
+/** Same check the other way: over-correcting key-longest can make the key the giveaway shortest option. */
+export const KEY_SHORTEST_MAX = 30;
 
 export function validateAll(root: string, overrides: Overrides = {}): ValidationResult {
   const DATA = join(root, 'src', 'data');
@@ -129,12 +132,13 @@ export function validateAll(root: string, overrides: Overrides = {}): Validation
       });
     }
     if (lens) (q as Obj).__keyLongest = lens[a] === Math.max(...lens) && lens.filter((l) => l === lens![a]).length === 1;
+    if (lens) (q as Obj).__keyShortest = lens[a] === Math.min(...lens) && lens.filter((l) => l === lens![a]).length === 1;
     return a;
   }
 
   const report = Object.fromEntries(
     CATEGORIES.map((c) => [c.id, {
-      questions: 0, reviewedQuestions: 0, flashcards: 0, cloze: 0, match: 0, keys: [0, 0, 0, 0], difficulty: [0, 0, 0], keyLongest: 0,
+      questions: 0, reviewedQuestions: 0, flashcards: 0, cloze: 0, match: 0, keys: [0, 0, 0, 0], difficulty: [0, 0, 0], keyLongest: 0, keyShortest: 0,
       covered: new Set<string>(), coveredAny: new Set<string>(), perLeaf: new Map<string, number>(),
     }]),
   ) as Record<CategoryId, CatReport>;
@@ -170,7 +174,9 @@ export function validateAll(root: string, overrides: Overrides = {}): Validation
       const a = checkMcq(where, q);
       if (a != null) R.keys[a]++;
       if (q.__keyLongest) R.keyLongest++;
+      if (q.__keyShortest) R.keyShortest++;
       delete q.__keyLongest;
+      delete q.__keyShortest;
       R.questions++;
       if (q.reviewed) R.reviewedQuestions++;
       if (nonEmpty(q.subtopic)) {
@@ -264,6 +270,8 @@ export function validateAll(root: string, overrides: Overrides = {}): Validation
       });
       const lp = (R.keyLongest / n) * 100;
       if (lp > KEY_LONGEST_MAX) warn(`questions/${cat}`, `the key is the single longest option in ${lp.toFixed(0)}% of questions (max ${KEY_LONGEST_MAX}%); test-wise students will spot it`);
+      const sp = (R.keyShortest / n) * 100;
+      if (sp > KEY_SHORTEST_MAX) warn(`questions/${cat}`, `the key is the single shortest option in ${sp.toFixed(0)}% of questions (max ${KEY_SHORTEST_MAX}%); test-wise students will spot it`);
       const target = [30, 50, 20];
       R.difficulty.forEach((d, i) => {
         const pct = (d / n) * 100;
