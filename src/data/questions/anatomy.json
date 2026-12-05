@@ -64,5 +64,687 @@
       "Incorrect: repair is -plasty or -rrhaphy, fixation is -pexy, and the gallbladder root is cholecyst-, not choledoch-."
     ],
     "reference": "Fuller – Surgical Technology, medical terminology"
+  },
+  {
+    "id": "ANA-Q-0004",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "difficulty": 1,
+    "stem": "What does the suffix \"-ectomy\" mean?",
+    "options": [
+      "Surgical removal",
+      "Creating an opening",
+      "Cutting into",
+      "Surgical repair"
+    ],
+    "answer": 0,
+    "explanation": "-ectomy = removal; -otomy = cutting into; -ostomy = making an opening.",
+    "optionRationales": [
+      "Correct: -ectomy means excision or removal, as in appendectomy.",
+      "Incorrect: Creating a permanent opening is -ostomy.",
+      "Incorrect: Cutting into is -otomy.",
+      "Incorrect: Surgical repair is -plasty or -rrhaphy."
+    ],
+    "reference": "Fuller – Surgical Technology, medical terminology"
+  },
+  {
+    "id": "ANA-Q-0005",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "difficulty": 1,
+    "stem": "What does the suffix \"-ostomy\" mean?",
+    "options": [
+      "Surgical creation of an opening",
+      "Visual examination with a scope",
+      "Surgical removal of an organ",
+      "Surgical fixation of an organ"
+    ],
+    "answer": 0,
+    "explanation": "-ostomy means creating an opening, often to the outside of the body.",
+    "optionRationales": [
+      "Correct: -ostomy is the creation of an artificial opening (stoma), as in colostomy.",
+      "Incorrect: Visual examination is -scopy.",
+      "Incorrect: Removal is -ectomy.",
+      "Incorrect: Fixation is -pexy."
+    ],
+    "reference": "Fuller – Surgical Technology, medical terminology"
+  },
+  {
+    "id": "ANA-Q-0006",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "difficulty": 2,
+    "stem": "The surgeon is going to perform an \"orchiopexy\". What will be done?",
+    "options": [
+      "An ovary will be fixed to the pelvic wall",
+      "A testis will be fixed in the scrotum",
+      "A testis will be removed from the scrotum",
+      "The scrotum will be opened to drain fluid"
+    ],
+    "answer": 1,
+    "explanation": "Orchiopexy fixes an undescended testis in the scrotum.",
+    "optionRationales": [
+      "Incorrect: Oophor- refers to the ovary; this is not an ovary procedure.",
+      "Correct: Orchi- (testis) + -pexy (surgical fixation): the testis is brought down and fixed in the scrotum.",
+      "Incorrect: Removal of a testis is orchiectomy.",
+      "Incorrect: Drainage would be an incision (-otomy), not -pexy."
+    ],
+    "reference": "Fuller – Surgical Technology, medical terminology"
+  },
+  {
+    "id": "ANA-Q-0007",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "difficulty": 2,
+    "stem": "A patient is scheduled for a \"salpingo-oophorectomy\". Which structures are removed?",
+    "options": [
+      "The vagina and the cervix",
+      "An ovary and the uterus",
+      "The uterus and the cervix",
+      "A fallopian tube and an ovary"
+    ],
+    "answer": 3,
+    "explanation": "Salpingo-oophorectomy removes the fallopian tube and the ovary.",
+    "optionRationales": [
+      "Incorrect: Colpo- refers to the vagina.",
+      "Incorrect: Salping- refers to the tube, not the uterus.",
+      "Incorrect: Removal of the uterus is hysterectomy.",
+      "Correct: Salping- = fallopian tube; oophor- = ovary; -ectomy = removal."
+    ],
+    "reference": "Fuller – Surgical Technology, medical terminology"
+  },
+  {
+    "id": "ANA-Q-0008",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "difficulty": 1,
+    "stem": "What does the prefix \"chole-\" refer to?",
+    "options": [
+      "The colon (large bowel)",
+      "Cartilage",
+      "The bladder",
+      "Bile or gall"
+    ],
+    "answer": 3,
+    "explanation": "Chole- = bile; cholecystectomy is removal of the gallbladder.",
+    "optionRationales": [
+      "Incorrect: The colon is col- or colo-.",
+      "Incorrect: Cartilage is chondr-.",
+      "Incorrect: The urinary bladder is cyst- or vesic-.",
+      "Correct: Chole- means bile; cholecyst- is the gallbladder (bile bladder)."
+    ],
+    "reference": "Fuller – Surgical Technology, medical terminology"
+  },
+  {
+    "id": "ANA-Q-0009",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "difficulty": 2,
+    "stem": "What does the term \"herniorrhaphy\" describe?",
+    "options": [
+      "Surgical removal of a hernia sac only",
+      "An x-ray picture of a hernia sac",
+      "A cut made into the hernia sac to drain it",
+      "Surgical repair of a hernia by suturing"
+    ],
+    "answer": 3,
+    "explanation": "-rrhaphy = suture or repair; herniorrhaphy is suture repair of a hernia.",
+    "optionRationales": [
+      "Incorrect: Removing the sac alone is not what the suffix describes.",
+      "Incorrect: An x-ray picture would use -gram or -graphy.",
+      "Incorrect: Cutting into is -otomy.",
+      "Correct: -rrhaphy means suturing or surgical repair, so herniorrhaphy is hernia repair by suturing."
+    ],
+    "reference": "Fuller – Surgical Technology, medical terminology"
+  },
+  {
+    "id": "ANA-Q-0010",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "difficulty": 1,
+    "stem": "What does the suffix \"-centesis\" mean?",
+    "options": [
+      "Surgical removal of a stone",
+      "Surgical fusion of a joint",
+      "Surgical crushing of a structure",
+      "Surgical puncture to remove fluid"
+    ],
+    "answer": 3,
+    "explanation": "-centesis means puncture to aspirate fluid.",
+    "optionRationales": [
+      "Incorrect: Stone removal is -lithotomy.",
+      "Incorrect: Fusion of a joint is -desis.",
+      "Incorrect: Crushing is -tripsy.",
+      "Correct: -centesis is puncture and aspiration, as in amniocentesis or thoracentesis."
+    ],
+    "reference": "Fuller – Surgical Technology, medical terminology"
+  },
+  {
+    "id": "ANA-Q-0011",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "difficulty": 2,
+    "stem": "The surgeon asks for supplies for an \"arthrodesis\" of the ankle. What is planned?",
+    "options": [
+      "Replacement of the ankle joint",
+      "Release of a stiff joint capsule",
+      "Surgical fusion of the ankle joint",
+      "Examination inside the joint with a scope"
+    ],
+    "answer": 2,
+    "explanation": "Arthrodesis is surgical fusion of a joint.",
+    "optionRationales": [
+      "Incorrect: Joint replacement is arthroplasty.",
+      "Incorrect: Capsule release is a capsulotomy or arthrolysis.",
+      "Correct: Arthr- (joint) + -desis (binding or fusion): the joint is fused so it no longer moves.",
+      "Incorrect: Arthroscopy examines inside the joint."
+    ],
+    "reference": "Fuller – Surgical Technology, medical terminology"
+  },
+  {
+    "id": "ANA-Q-0012",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "difficulty": 1,
+    "stem": "What does \"ORIF\" stand for?",
+    "options": [
+      "Open reduction and internal fixation",
+      "Operative removal of internal fragments",
+      "Open resection of an infected fracture",
+      "Orthopedic repair with internal fusion"
+    ],
+    "answer": 0,
+    "explanation": "ORIF = open reduction and internal fixation.",
+    "optionRationales": [
+      "Correct: ORIF: the fracture is opened, realigned (reduced) and held with internal hardware such as plates and screws.",
+      "Incorrect: This is not what ORIF stands for.",
+      "Incorrect: This is not the standard meaning.",
+      "Incorrect: This is not the standard meaning."
+    ],
+    "reference": "Fuller – Surgical Technology, medical terminology"
+  },
+  {
+    "id": "ANA-Q-0013",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "difficulty": 1,
+    "stem": "What does the abbreviation \"TURP\" stand for?",
+    "options": [
+      "Total urinary reconstruction procedure",
+      "Transrectal ultrasound of the prostate",
+      "Total uterine removal procedure (TAH)",
+      "Transurethral resection of the prostate"
+    ],
+    "answer": 3,
+    "explanation": "TURP = transurethral resection of the prostate.",
+    "optionRationales": [
+      "Incorrect: This is not a standard procedure name.",
+      "Incorrect: Transrectal ultrasound is TRUS.",
+      "Incorrect: Uterine removal is hysterectomy.",
+      "Correct: TURP removes prostate tissue through the urethra with a resectoscope."
+    ],
+    "reference": "Fuller – Surgical Technology, medical terminology"
+  },
+  {
+    "id": "ANA-Q-0014",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "difficulty": 2,
+    "stem": "In an operative note, \"EBL 250 mL\" refers to what?",
+    "options": [
+      "Estimated blood loss during the procedure",
+      "The volume of urine collected during the case",
+      "Extra blood volume given in the transfusion",
+      "The volume of irrigation used during the case"
+    ],
+    "answer": 0,
+    "explanation": "EBL = estimated blood loss, from suction canisters and weighed sponges.",
+    "optionRationales": [
+      "Correct: EBL is the estimated blood loss, calculated from suction canisters and weighed sponges.",
+      "Incorrect: Urine output is recorded separately.",
+      "Incorrect: Transfusions are recorded separately.",
+      "Incorrect: Irrigation volume is tracked so it can be subtracted from suction, but it is not EBL."
+    ],
+    "reference": "Fuller – Surgical Technology, medical terminology"
+  },
+  {
+    "id": "ANA-Q-0015",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "difficulty": 2,
+    "stem": "A patient is booked for a \"CABG\". Which procedure is this?",
+    "options": [
+      "Cardiac aortic bypass graft",
+      "Coronary artery bypass graft",
+      "Coronary angioplasty with balloon",
+      "Carotid artery balloon grafting"
+    ],
+    "answer": 1,
+    "explanation": "CABG = coronary artery bypass graft; PCI/PTCA is balloon angioplasty.",
+    "optionRationales": [
+      "Incorrect: This is not what CABG stands for.",
+      "Correct: CABG uses vein or artery grafts to bypass blocked coronary arteries.",
+      "Incorrect: Angioplasty is PTCA or PCI, not CABG.",
+      "Incorrect: This is not what CABG stands for."
+    ],
+    "reference": "Fuller – Surgical Technology, medical terminology"
+  },
+  {
+    "id": "ANA-Q-0016",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "difficulty": 2,
+    "stem": "What does the prefix \"hemi-\" mean in \"hemicolectomy\"?",
+    "options": [
+      "Half",
+      "Blood",
+      "Both",
+      "Around"
+    ],
+    "answer": 0,
+    "explanation": "Hemi- = half; hem- and hemat- (a different root) = blood.",
+    "optionRationales": [
+      "Correct: Hemi- means half; a hemicolectomy removes about half (right or left side) of the colon.",
+      "Incorrect: Blood is hem- or hemat- (a different root).",
+      "Incorrect: Both is bi- or ambi-.",
+      "Incorrect: Around is peri- or circum-."
+    ],
+    "reference": "Fuller – Surgical Technology, medical terminology"
+  },
+  {
+    "id": "ANA-Q-0017",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "difficulty": 1,
+    "stem": "What does \"-lysis\" mean in \"adhesiolysis\"?",
+    "options": [
+      "Breaking down or freeing",
+      "Stitching together",
+      "Narrowing or tightening",
+      "Enlarging or widening a vessel"
+    ],
+    "answer": 0,
+    "explanation": "-lysis = loosening, freeing or breaking down (adhesiolysis frees adhesions).",
+    "optionRationales": [
+      "Correct: -lysis means loosening, freeing or breaking down; adhesiolysis frees adhesions.",
+      "Incorrect: Stitching is -rrhaphy.",
+      "Incorrect: Narrowing is -stenosis.",
+      "Incorrect: Enlarging is -megaly or -ectasis."
+    ],
+    "reference": "Fuller – Surgical Technology, medical terminology"
+  },
+  {
+    "id": "ANA-Q-0018",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "difficulty": 2,
+    "stem": "The schedule lists \"I&D, left axilla\". What is planned?",
+    "options": [
+      "Inspection and dressing of a wound on the left arm",
+      "Irrigation and debridement of the left elbow joint",
+      "Incision and drainage of an abscess in the left armpit",
+      "Insertion of a drain into the left side of the chest"
+    ],
+    "answer": 2,
+    "explanation": "I&D = incision and drainage; axilla = armpit.",
+    "optionRationales": [
+      "Incorrect: I&D is not \"inspection and dressing\".",
+      "Incorrect: The axilla is not the elbow; I&D means incision and drainage.",
+      "Correct: I&D is incision and drainage, usually of an abscess; the axilla is the armpit.",
+      "Incorrect: The axilla is the armpit, not the chest."
+    ],
+    "reference": "Fuller – Surgical Technology, medical terminology"
+  },
+  {
+    "id": "ANA-Q-0019",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "difficulty": 1,
+    "stem": "Which term means \"inflammation of the appendix\"?",
+    "options": [
+      "Appendicopathy",
+      "Appendicitis",
+      "Appendicostomy",
+      "Appendectomy"
+    ],
+    "answer": 1,
+    "explanation": "-itis = inflammation; -ectomy = removal; -ostomy = opening.",
+    "optionRationales": [
+      "Incorrect: -pathy means disease in general, not inflammation.",
+      "Correct: -itis means inflammation.",
+      "Incorrect: -ostomy means creating an opening.",
+      "Incorrect: -ectomy means removal."
+    ],
+    "reference": "Fuller – Surgical Technology, medical terminology"
+  },
+  {
+    "id": "ANA-Q-0020",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "difficulty": 2,
+    "stem": "What does \"laparoscopic\" mean in \"laparoscopic cholecystectomy\"?",
+    "options": [
+      "Operating through the mouth and down the esophagus",
+      "Viewing inside the abdomen through a scope",
+      "Opening the abdomen with a large incision",
+      "Viewing inside the chest through a scope"
+    ],
+    "answer": 1,
+    "explanation": "Laparoscopy = viewing the abdominal cavity through a scope.",
+    "optionRationales": [
+      "Incorrect: Through the mouth is transoral or endoscopic.",
+      "Correct: Lapar- (abdomen, flank) + -scopy (viewing with a scope).",
+      "Incorrect: A large abdominal incision is a laparotomy.",
+      "Incorrect: Viewing the chest is thoracoscopy."
+    ],
+    "reference": "Fuller – Surgical Technology, medical terminology"
+  },
+  {
+    "id": "ANA-Q-0021",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "difficulty": 1,
+    "stem": "What does the prefix \"nephr-\" refer to?",
+    "options": [
+      "The kidney",
+      "The neck",
+      "The liver",
+      "A nerve or nerve root"
+    ],
+    "answer": 0,
+    "explanation": "Nephr- and ren- = kidney; neur- = nerve; hepat- = liver.",
+    "optionRationales": [
+      "Correct: Nephr- refers to the kidney (also ren-).",
+      "Incorrect: Neck is cervic-.",
+      "Incorrect: Liver is hepat-.",
+      "Incorrect: Nerve is neur-."
+    ],
+    "reference": "Fuller – Surgical Technology, medical terminology"
+  },
+  {
+    "id": "ANA-Q-0022",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "difficulty": 2,
+    "stem": "What is a \"cholecystojejunostomy\"?",
+    "options": [
+      "An x-ray of the gallbladder and jejunum with contrast",
+      "A cut into the gallbladder to remove stones from it",
+      "A connection between the gallbladder and the jejunum",
+      "Removal of the gallbladder and part of the jejunum"
+    ],
+    "answer": 2,
+    "explanation": "Two organs + -ostomy = an anastomosis between them.",
+    "optionRationales": [
+      "Incorrect: An x-ray would be a -gram or -graphy.",
+      "Incorrect: A cut into the gallbladder is cholecystotomy.",
+      "Correct: Joining two organ names with -ostomy describes a surgical connection (anastomosis) between them.",
+      "Incorrect: Removal would use -ectomy."
+    ],
+    "reference": "Fuller – Surgical Technology, medical terminology"
+  },
+  {
+    "id": "ANA-Q-0023",
+    "category": "anatomy",
+    "subtopic": "III.A.2.a",
+    "difficulty": 1,
+    "stem": "Which plane divides the body into right and left halves?",
+    "options": [
+      "Oblique plane",
+      "Transverse (horizontal) plane",
+      "Frontal (coronal) plane",
+      "Sagittal (midsagittal) plane"
+    ],
+    "answer": 3,
+    "explanation": "Sagittal = right/left; frontal = front/back; transverse = top/bottom.",
+    "optionRationales": [
+      "Incorrect: An oblique plane is at an angle.",
+      "Incorrect: The transverse plane divides top from bottom.",
+      "Incorrect: The frontal plane divides front from back.",
+      "Correct: The midsagittal plane divides the body into equal right and left halves."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, body planes"
+  },
+  {
+    "id": "ANA-Q-0024",
+    "category": "anatomy",
+    "subtopic": "III.A.2.a",
+    "difficulty": 1,
+    "stem": "What does \"distal\" mean?",
+    "options": [
+      "Closer to the point of attachment or origin",
+      "Farther from the point of attachment or origin",
+      "Toward the midline of the body",
+      "Toward the front of the body"
+    ],
+    "answer": 1,
+    "explanation": "Distal = farther from the origin; proximal = closer.",
+    "optionRationales": [
+      "Incorrect: Closer to the origin is proximal.",
+      "Correct: Distal means farther from the trunk or point of origin (the wrist is distal to the elbow).",
+      "Incorrect: Toward the midline is medial.",
+      "Incorrect: Toward the front is anterior (ventral)."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, directional terms"
+  },
+  {
+    "id": "ANA-Q-0025",
+    "category": "anatomy",
+    "subtopic": "III.A.2.a",
+    "difficulty": 2,
+    "stem": "The surgeon describes a wound \"on the ventral surface of the forearm\". Where is it?",
+    "options": [
+      "On the little-finger side, along the ulna",
+      "On the back of the forearm, near the knuckles",
+      "On the front (palm side) of the forearm",
+      "On the thumb side, along the radius"
+    ],
+    "answer": 2,
+    "explanation": "Ventral = anterior (front); dorsal = posterior (back).",
+    "optionRationales": [
+      "Incorrect: The little-finger side is medial (ulnar).",
+      "Incorrect: The back is dorsal.",
+      "Correct: Ventral means anterior; in anatomical position the palm faces forward, so ventral forearm is the palm side.",
+      "Incorrect: The thumb side is lateral (radial)."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, directional terms"
+  },
+  {
+    "id": "ANA-Q-0026",
+    "category": "anatomy",
+    "subtopic": "III.A.2.a",
+    "difficulty": 2,
+    "stem": "Which organ lies in the right upper quadrant of the abdomen?",
+    "options": [
+      "The spleen",
+      "The liver",
+      "The appendix",
+      "The sigmoid colon"
+    ],
+    "answer": 1,
+    "explanation": "RUQ: liver, gallbladder; LUQ: spleen, stomach; RLQ: appendix; LLQ: sigmoid colon.",
+    "optionRationales": [
+      "Incorrect: The spleen is in the left upper quadrant.",
+      "Correct: Most of the liver and the gallbladder lie in the right upper quadrant.",
+      "Incorrect: The appendix is in the right lower quadrant.",
+      "Incorrect: The sigmoid colon is in the left lower quadrant."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, abdominopelvic regions"
+  },
+  {
+    "id": "ANA-Q-0027",
+    "category": "anatomy",
+    "subtopic": "III.A.2.a",
+    "difficulty": 2,
+    "stem": "Which cavity contains the heart?",
+    "options": [
+      "The abdominal cavity, under the diaphragm",
+      "The pelvic cavity, behind the bladder",
+      "The pleural cavity, beside the lungs",
+      "The mediastinum, within the thoracic cavity"
+    ],
+    "answer": 3,
+    "explanation": "The mediastinum holds the heart, great vessels, trachea and esophagus.",
+    "optionRationales": [
+      "Incorrect: The heart is above the diaphragm.",
+      "Incorrect: The pelvic cavity holds the bladder and reproductive organs.",
+      "Incorrect: Each pleural cavity surrounds a lung, not the heart.",
+      "Correct: The heart sits in the pericardial cavity within the mediastinum, between the two pleural cavities."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, body cavities"
+  },
+  {
+    "id": "ANA-Q-0028",
+    "category": "anatomy",
+    "subtopic": "III.A.2.a",
+    "difficulty": 3,
+    "stem": "During a laparotomy through the midline, which layers does the surgeon cut through, from outside in?",
+    "options": [
+      "Skin, rectus muscle, fascia, peritoneum, subcutaneous fat",
+      "Skin, peritoneum, fascia, subcutaneous fat, muscle",
+      "Skin, subcutaneous fat, linea alba (fascia), peritoneum",
+      "Skin, subcutaneous fat, peritoneum, linea alba (fascia)"
+    ],
+    "answer": 2,
+    "explanation": "Midline laparotomy layers: skin → subcutaneous tissue → linea alba → (preperitoneal fat) → peritoneum.",
+    "optionRationales": [
+      "Incorrect: The midline avoids cutting the rectus muscle; fat lies just under the skin, not deep.",
+      "Incorrect: The peritoneum is the deepest layer, not the second.",
+      "Correct: A midline incision passes through skin, subcutaneous tissue, the linea alba (where the fascia of both sides meet) and then the peritoneum.",
+      "Incorrect: The linea alba lies superficial to the peritoneum."
+    ],
+    "reference": "Fuller – Surgical Technology, abdominal wall anatomy"
+  },
+  {
+    "id": "ANA-Q-0029",
+    "category": "anatomy",
+    "subtopic": "III.A.2.a",
+    "difficulty": 2,
+    "stem": "What is the serous membrane that lines the abdominal wall called?",
+    "options": [
+      "Visceral pericardium",
+      "Parietal peritoneum",
+      "Visceral peritoneum",
+      "Parietal pleura"
+    ],
+    "answer": 1,
+    "explanation": "Parietal = lining the wall; visceral = covering organs.",
+    "optionRationales": [
+      "Incorrect: Pericardium surrounds the heart.",
+      "Correct: The parietal layer lines the cavity wall; the visceral layer covers the organs.",
+      "Incorrect: Visceral peritoneum covers the organs.",
+      "Incorrect: Pleura lines the chest, not the abdomen."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, serous membranes"
+  },
+  {
+    "id": "ANA-Q-0030",
+    "category": "anatomy",
+    "subtopic": "III.A.2.a",
+    "difficulty": 1,
+    "stem": "Which term describes a structure that lies behind the peritoneum, such as the kidneys?",
+    "options": [
+      "Intrathoracic",
+      "Intraperitoneal",
+      "Subcutaneous",
+      "Retroperitoneal"
+    ],
+    "answer": 3,
+    "explanation": "Retroperitoneal organs include the kidneys, ureters, pancreas, aorta and IVC.",
+    "optionRationales": [
+      "Incorrect: Intrathoracic means inside the chest.",
+      "Incorrect: Intraperitoneal organs are wrapped in peritoneum.",
+      "Incorrect: Subcutaneous means under the skin.",
+      "Correct: Retroperitoneal organs lie behind the peritoneum (kidneys, ureters, most of the duodenum, pancreas, aorta)."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, abdominal cavity"
+  },
+  {
+    "id": "ANA-Q-0031",
+    "category": "anatomy",
+    "subtopic": "III.A.3.a",
+    "difficulty": 1,
+    "stem": "What is homeostasis?",
+    "options": [
+      "Growth of new cells after an injury",
+      "Breaking down tissues for energy use",
+      "Keeping the internal environment stable",
+      "Clotting of blood at a wound site"
+    ],
+    "answer": 2,
+    "explanation": "Homeostasis is maintenance of a stable internal environment, mostly by negative feedback.",
+    "optionRationales": [
+      "Incorrect: Cell growth after injury is regeneration or repair.",
+      "Incorrect: Tissue breakdown is catabolism.",
+      "Correct: Homeostasis is the body’s maintenance of stable internal conditions (temperature, pH, fluids).",
+      "Incorrect: Clotting is hemostasis."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, homeostasis"
+  },
+  {
+    "id": "ANA-Q-0032",
+    "category": "anatomy",
+    "subtopic": "III.A.3.a",
+    "difficulty": 2,
+    "stem": "Body temperature rises, and the body responds by sweating to bring it back down. What kind of mechanism is this?",
+    "options": [
+      "Positive feedback",
+      "Hemostasis",
+      "Negative feedback",
+      "Anaerobic metabolism"
+    ],
+    "answer": 2,
+    "explanation": "Most homeostatic control uses negative feedback.",
+    "optionRationales": [
+      "Incorrect: Positive feedback amplifies a change (e.g., labor contractions).",
+      "Incorrect: Hemostasis stops bleeding.",
+      "Correct: Negative feedback reverses a change and returns a variable toward its set point.",
+      "Incorrect: Anaerobic metabolism produces energy without oxygen."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, homeostasis"
+  },
+  {
+    "id": "ANA-Q-0033",
+    "category": "anatomy",
+    "subtopic": "III.A.3.a",
+    "difficulty": 2,
+    "stem": "Which tissue type covers body surfaces and lines hollow organs?",
+    "options": [
+      "Epithelial tissue",
+      "Connective tissue",
+      "Muscle tissue",
+      "Nervous tissue"
+    ],
+    "answer": 0,
+    "explanation": "The four tissue types: epithelial, connective, muscle and nervous.",
+    "optionRationales": [
+      "Correct: Epithelium covers surfaces and lines cavities, ducts and hollow organs.",
+      "Incorrect: Connective tissue supports and binds (bone, cartilage, fat, blood).",
+      "Incorrect: Muscle tissue contracts.",
+      "Incorrect: Nervous tissue conducts impulses."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, tissues"
+  },
+  {
+    "id": "ANA-Q-0034",
+    "category": "anatomy",
+    "subtopic": "III.A.3.a",
+    "difficulty": 3,
+    "stem": "An anesthetized patient’s core temperature falls during a long open abdominal case. Which mechanism explains most of the heat loss from the open wound?",
+    "options": [
+      "Conduction of heat into the warm blankets on the patient",
+      "Radiation of heat into the patient from the surgical lights",
+      "Evaporation and convection from exposed moist surfaces",
+      "Increased heat production from the patient’s muscles"
+    ],
+    "answer": 2,
+    "explanation": "Open body cavities lose heat by evaporation and convection; anesthesia also impairs thermoregulation.",
+    "optionRationales": [
+      "Incorrect: Warm blankets add heat rather than taking it away.",
+      "Incorrect: Lights add a little heat; they do not cause the loss.",
+      "Correct: Exposed moist viscera lose heat by evaporation, and air movement over them adds convective loss.",
+      "Incorrect: Anesthesia reduces muscle heat production and blocks shivering."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, thermoregulation"
   }
 ]
