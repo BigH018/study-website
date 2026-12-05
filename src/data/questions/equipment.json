@@ -636,5 +636,709 @@
       "Incorrect: Free hosing causes burns."
     ],
     "reference": "AORN Guidelines for Perioperative Practice, hypothermia prevention"
+  },
+  {
+    "id": "EQP-Q-0030",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 1,
+    "stem": "In the Spaulding classification, what is a semicritical item?",
+    "options": [
+      "An item that touches only intact skin, such as a BP cuff",
+      "An item that enters sterile tissue or the vascular system",
+      "An item that never touches the patient during the case",
+      "An item that contacts mucous membranes or non-intact skin"
+    ],
+    "answer": 3,
+    "explanation": "Spaulding: critical → sterilize; semicritical → at least high-level disinfection; noncritical → low/intermediate disinfection.",
+    "optionRationales": [
+      "Incorrect: That defines a noncritical item.",
+      "Incorrect: That defines a critical item, which must be sterile.",
+      "Incorrect: Items that never touch the patient are environmental surfaces.",
+      "Correct: Semicritical items (e.g., flexible endoscopes, laryngoscope blades) contact mucous membranes and need at least high-level disinfection."
+    ],
+    "reference": "Fuller – Surgical Technology, Spaulding classification"
+  },
+  {
+    "id": "EQP-Q-0031",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "Which level of processing is the minimum for a flexible bronchoscope?",
+    "options": [
+      "Intermediate-level disinfection",
+      "High-level disinfection",
+      "Sanitization with soap",
+      "Low-level disinfection"
+    ],
+    "answer": 1,
+    "explanation": "Semicritical items such as bronchoscopes need high-level disinfection at minimum.",
+    "optionRationales": [
+      "Incorrect: Intermediate level does not reliably kill all the organisms that HLD does.",
+      "Correct: A bronchoscope contacts mucous membranes (semicritical), so it needs at least high-level disinfection.",
+      "Incorrect: Soap cleaning alone is not enough.",
+      "Incorrect: Low-level disinfection is for noncritical items."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection"
+  },
+  {
+    "id": "EQP-Q-0032",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "A laparoscope will enter the sterile peritoneal cavity. How must it be processed?",
+    "options": [
+      "Low-level disinfection is enough",
+      "It must be sterilized",
+      "Intermediate-level disinfection is enough",
+      "Rinsing in sterile water is enough"
+    ],
+    "answer": 1,
+    "explanation": "Critical items, such as laparoscopes, must be sterilized.",
+    "optionRationales": [
+      "Incorrect: Low-level disinfection is for intact skin only.",
+      "Correct: Items entering sterile tissue are critical and must be sterile.",
+      "Incorrect: Disinfection does not meet the standard for critical items.",
+      "Incorrect: Rinsing does not disinfect or sterilize."
+    ],
+    "reference": "Fuller – Surgical Technology, Spaulding classification"
+  },
+  {
+    "id": "EQP-Q-0033",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 1,
+    "stem": "What does high-level disinfection kill?",
+    "options": [
+      "Only the viruses, but not the bacteria or fungi on the item",
+      "All microorganisms except high numbers of bacterial spores",
+      "All microorganisms, including high numbers of spores",
+      "Only vegetative bacteria, but not viruses or fungi"
+    ],
+    "answer": 1,
+    "explanation": "HLD kills everything except high numbers of spores; sterilization kills all, including spores.",
+    "optionRationales": [
+      "Incorrect: HLD kills bacteria and fungi too.",
+      "Correct: HLD destroys all vegetative organisms, mycobacteria, viruses and fungi, but not large numbers of spores.",
+      "Incorrect: Killing all spores is sterilization.",
+      "Incorrect: That describes low-level disinfection."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection"
+  },
+  {
+    "id": "EQP-Q-0034",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "What does \"tuberculocidal\" on a disinfectant label mean?",
+    "options": [
+      "It kills viruses but not any type of bacteria on the treated surface",
+      "It kills Mycobacterium tuberculosis, which makes it at least intermediate-level",
+      "It kills bacterial spores, which makes it a sterilant for instruments",
+      "It only works when patients with tuberculosis have used the room on the same day before"
+    ],
+    "answer": 1,
+    "explanation": "Tuberculocidal = intermediate-level disinfectant (kills mycobacteria).",
+    "optionRationales": [
+      "Incorrect: It kills bacteria including mycobacteria.",
+      "Correct: Killing M. tuberculosis is the benchmark for intermediate-level disinfection.",
+      "Incorrect: Spore killing is a property of sterilants, not tuberculocidal agents.",
+      "Incorrect: The label describes what it kills, not when to use it."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning"
+  },
+  {
+    "id": "EQP-Q-0035",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 3,
+    "stem": "After a flexible endoscope is high-level disinfected in glutaraldehyde, why is it rinsed thoroughly?",
+    "options": [
+      "Residual chemical can injure tissue, such as causing colitis or burns",
+      "Glutaraldehyde must be diluted so that the scope can be sterilized next",
+      "The rinse water lubricates the channels for the next procedure",
+      "Rinsing completes the disinfection by killing any remaining spores"
+    ],
+    "answer": 0,
+    "explanation": "Chemical residue after HLD can injure patients; rinse thoroughly as directed.",
+    "optionRationales": [
+      "Correct: Disinfectant residue can cause chemical injury to patients, so scopes are rinsed thoroughly per the instructions.",
+      "Incorrect: The scope is not sterilized after HLD as a routine step.",
+      "Incorrect: Rinsing is for removing chemical, not lubrication.",
+      "Incorrect: Rinsing does not kill spores."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection"
+  },
+  {
+    "id": "EQP-Q-0036",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "Before each use of a reusable high-level disinfectant solution, what must be checked?",
+    "options": [
+      "Its minimum effective concentration, with the test strip made for it",
+      "Its color, which turns dark when the solution needs replacing",
+      "Its temperature, which should be as hot as possible for safety",
+      "Its smell, which gets stronger while the solution is still active enough"
+    ],
+    "answer": 0,
+    "explanation": "Test reusable HLD solutions for MEC before each use and log the result.",
+    "optionRationales": [
+      "Correct: Reusable HLD solutions are tested for minimum effective concentration (MEC) before each use, and discarded when they fail or expire.",
+      "Incorrect: Color is not a reliable indicator.",
+      "Incorrect: Temperature must follow the label, not \"as hot as possible\".",
+      "Incorrect: Smell does not show effectiveness."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection"
+  },
+  {
+    "id": "EQP-Q-0037",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "Which high-level disinfectant can stain skin and protein a gray-blue color?",
+    "options": [
+      "Ortho-phthalaldehyde (OPA)",
+      "Glutaraldehyde",
+      "Hydrogen peroxide",
+      "Isopropyl alcohol (70%) wipes"
+    ],
+    "answer": 0,
+    "explanation": "OPA is an HLD that stains skin and needs good rinsing and PPE.",
+    "optionRationales": [
+      "Correct: OPA stains proteins, including skin, gray; PPE prevents contact.",
+      "Incorrect: Glutaraldehyde is irritating and has strong fumes but does not stain this way.",
+      "Incorrect: Hydrogen peroxide does not stain.",
+      "Incorrect: Alcohol is a low/intermediate disinfectant and does not stain."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection"
+  },
+  {
+    "id": "EQP-Q-0038",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 3,
+    "stem": "Staff using glutaraldehyde complain of headaches and eye irritation. What is the most important control?",
+    "options": [
+      "Leaving the soaking container open so fumes do not build up inside",
+      "Adding more glutaraldehyde so that the scopes need less soaking time",
+      "Proper ventilation or fume control and correct PPE when handling it",
+      "Using hotter solution so it evaporates and clears away faster"
+    ],
+    "answer": 2,
+    "explanation": "Glutaraldehyde needs covered containers, ventilation and PPE.",
+    "optionRationales": [
+      "Incorrect: Open containers release more fumes.",
+      "Incorrect: Changing the concentration does not reduce exposure and breaks the instructions.",
+      "Correct: Glutaraldehyde vapors irritate eyes and airways; covered containers, ventilation and PPE limit exposure.",
+      "Incorrect: Heating increases vapor."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection"
+  },
+  {
+    "id": "EQP-Q-0039",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "During a case, how should the scrub keep instruments free of blood and debris?",
+    "options": [
+      "Wipe them with a sponge moistened with sterile water",
+      "Leave them until the end so the count is not disturbed",
+      "Rinse them in povidone-iodine prep solution",
+      "Wipe them with a sponge soaked in normal saline"
+    ],
+    "answer": 0,
+    "explanation": "Point-of-use care: wipe with sterile water, not saline; flush lumens.",
+    "optionRationales": [
+      "Correct: Prompt wiping with sterile water prevents blood drying on the instruments.",
+      "Incorrect: Dried blood is hard to remove and protects organisms.",
+      "Incorrect: Prep solutions are not for instrument care and can damage them.",
+      "Incorrect: Saline causes corrosion and pitting of stainless steel."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+  },
+  {
+    "id": "EQP-Q-0040",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "How should cannulated (lumened) instruments such as suction tips be cared for during a case?",
+    "options": [
+      "Fill them with saline at the end so that they stay moist for transport",
+      "Plug both ends with bone wax to keep the debris safely inside",
+      "Leave them dry and clean them only after the case is over",
+      "Flush them with sterile water often so debris cannot dry inside"
+    ],
+    "answer": 3,
+    "explanation": "Flush lumens with sterile water during the case.",
+    "optionRationales": [
+      "Incorrect: Saline corrodes instruments.",
+      "Incorrect: Plugging lumens would trap debris and block cleaning.",
+      "Incorrect: Dried debris in lumens is very hard to remove.",
+      "Correct: Flushing during the case keeps blood and tissue from drying in the lumen."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+  },
+  {
+    "id": "EQP-Q-0041",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 1,
+    "stem": "Why should blood not be allowed to dry on instruments?",
+    "options": [
+      "Dried blood makes the instruments magnetic so that they stick together",
+      "Dried blood changes the color of the instruments permanently",
+      "Dried soil is hard to remove and can shield organisms from sterilization",
+      "Dried blood makes the instruments far too heavy for the sterilizer racks"
+    ],
+    "answer": 2,
+    "explanation": "Keeping instruments moist and clean at point of use makes later cleaning effective.",
+    "optionRationales": [
+      "Incorrect: Blood does not magnetize instruments.",
+      "Incorrect: Color change is not the main concern.",
+      "Correct: Bioburden that dries is difficult to remove, and any left behind can protect organisms.",
+      "Incorrect: Weight is not the issue."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+  },
+  {
+    "id": "EQP-Q-0042",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "At the end of a case, what should the scrub do with hinged instruments before they leave the room?",
+    "options": [
+      "Put them all in a sharps container together with the used blades",
+      "Open them, take apart those that come apart, and keep them moist",
+      "Soak them in the leftover saline from the back table basins",
+      "Close and ratchet them tightly so they do not get damaged"
+    ],
+    "answer": 1,
+    "explanation": "Open box locks, disassemble and keep instruments moist for transport.",
+    "optionRationales": [
+      "Incorrect: Instruments go to decontamination, not into sharps containers.",
+      "Correct: Opened and disassembled instruments can be cleaned on all surfaces; keeping them moist stops soil drying.",
+      "Incorrect: Saline corrodes instruments.",
+      "Incorrect: Closed box locks trap soil."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+  },
+  {
+    "id": "EQP-Q-0043",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "At the end of a case, which items must be removed from the instrument trays before they go to decontamination?",
+    "options": [
+      "All of the ring-handled instruments",
+      "All of the retractors and the clamps",
+      "The tray liner, the filter and the count sheet",
+      "Disposable sharps such as blades and needles"
+    ],
+    "answer": 3,
+    "explanation": "Sharps are removed by the user at point of use, never left in trays.",
+    "optionRationales": [
+      "Incorrect: Reusable instruments go to decontamination.",
+      "Incorrect: Reusable instruments go to decontamination.",
+      "Incorrect: These are handled by processing staff.",
+      "Correct: The scrub removes disposable sharps into a sharps container so decontamination staff are not injured."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sharps safety"
+  },
+  {
+    "id": "EQP-Q-0044",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "What PPE is worn when manually cleaning instruments in decontamination?",
+    "options": [
+      "Sterile gloves and a sterile gown, as worn in the operating room",
+      "Fluid-resistant gown, heavy-duty gloves and face and eye protection",
+      "No PPE, because the cleaning solution kills all organisms present",
+      "A surgical mask only, because the instruments were already wiped in the OR"
+    ],
+    "answer": 1,
+    "explanation": "Decontamination requires full PPE: fluid-resistant gown, heavy gloves, face and eye protection.",
+    "optionRationales": [
+      "Incorrect: Sterile attire is not the purpose here; protection from contaminated fluid is.",
+      "Correct: Splashes and sharp edges require fluid-resistant attire, puncture-resistant gloves and face/eye protection.",
+      "Incorrect: Cleaning solutions do not make soiled instruments safe.",
+      "Incorrect: Masks alone do not protect against splashes."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+  },
+  {
+    "id": "EQP-Q-0045",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "How should the decontamination area be ventilated compared with the clean areas?",
+    "options": [
+      "Open windows, so that the fumes leave the area quickly",
+      "Positive pressure, so clean air flows into the room",
+      "The same pressure, because airflow does not matter there",
+      "Negative pressure, so contaminated air does not flow out"
+    ],
+    "answer": 3,
+    "explanation": "Decontamination areas are negative pressure; clean areas positive.",
+    "optionRationales": [
+      "Incorrect: Open windows do not control airflow or contamination.",
+      "Incorrect: Positive pressure would push contaminated air out.",
+      "Incorrect: Airflow direction matters for infection control.",
+      "Correct: Decontamination is kept at negative pressure so airborne contamination stays in the room."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sterile processing environment"
+  },
+  {
+    "id": "EQP-Q-0046",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "Why are instruments brushed below the surface of the water during manual cleaning?",
+    "options": [
+      "To make the instruments sterile while they are being brushed",
+      "To cool the instruments down before they go in the washer",
+      "To make the detergent foam more and remove the soil better",
+      "To stop splashing and aerosols that could expose the worker"
+    ],
+    "answer": 3,
+    "explanation": "Brush instruments below the water surface to prevent aerosols.",
+    "optionRationales": [
+      "Incorrect: Manual cleaning does not sterilize.",
+      "Incorrect: Cooling is not the purpose.",
+      "Incorrect: Foaming is not the aim.",
+      "Correct: Brushing under the water line prevents contaminated aerosols and splashes."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+  },
+  {
+    "id": "EQP-Q-0047",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 1,
+    "stem": "Which tool should NOT be used to clean surgical instruments?",
+    "options": [
+      "Steel wool or wire brushes",
+      "Lumen brushes of the right size",
+      "Lint-free cloths",
+      "Soft nylon brushes"
+    ],
+    "answer": 0,
+    "explanation": "Avoid abrasives such as steel wool; they damage instrument surfaces.",
+    "optionRationales": [
+      "Correct: Abrasives scratch the protective surface and lead to corrosion.",
+      "Incorrect: Correctly sized lumen brushes are appropriate.",
+      "Incorrect: Lint-free cloths are appropriate.",
+      "Incorrect: Soft brushes are appropriate."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+  },
+  {
+    "id": "EQP-Q-0048",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "How does an ultrasonic cleaner remove debris from instruments?",
+    "options": [
+      "Strong chemicals dissolve all of the metal oxide on the instrument surface layer",
+      "High-pressure steam blasts the debris out of the hinges and lumens",
+      "Sound waves create tiny bubbles that implode and dislodge soil (cavitation)",
+      "High heat bakes the soil until it falls off the instrument surface"
+    ],
+    "answer": 2,
+    "explanation": "Ultrasonic cleaners use cavitation to clean hard-to-reach areas.",
+    "optionRationales": [
+      "Incorrect: They do not dissolve the metal surface.",
+      "Incorrect: Steam is used in sterilizers, not ultrasonic cleaners.",
+      "Correct: Cavitation dislodges fine debris from serrations, box locks and crevices.",
+      "Incorrect: Ultrasonic cleaners do not work by heat."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+  },
+  {
+    "id": "EQP-Q-0049",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 3,
+    "stem": "Which statement about using an ultrasonic cleaner is correct?",
+    "options": [
+      "The lid is left open so the operator can watch the cavitation working on the soil",
+      "Powered handpieces and lensed scopes should always go in it",
+      "Gross soil is removed first, and dissimilar metals are not processed together",
+      "It sterilizes instruments, so they can go straight back to the OR"
+    ],
+    "answer": 2,
+    "explanation": "Ultrasonic cleaning is a step after gross cleaning; follow the instructions for which items can go in.",
+    "optionRationales": [
+      "Incorrect: The lid is closed to contain aerosols.",
+      "Incorrect: Many delicate or powered items are not ultrasonic-safe.",
+      "Correct: Ultrasonic cleaning follows gross cleaning; mixing metals can cause electrolytic transfer (etching).",
+      "Incorrect: It cleans but does not sterilize."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+  },
+  {
+    "id": "EQP-Q-0050",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "What is a washer-disinfector used for?",
+    "options": [
+      "Testing the insulation of the laparoscopic instruments for breaks",
+      "Sterilizing heat-sensitive endoscopes at a low temperature",
+      "Drying wet packs that came out of the steam sterilizer",
+      "Automated cleaning, rinsing and thermal disinfection of instruments"
+    ],
+    "answer": 3,
+    "explanation": "Washer-disinfectors automate cleaning and disinfection; they do not sterilize.",
+    "optionRationales": [
+      "Incorrect: Insulation testing uses a dedicated tester.",
+      "Incorrect: Low-temperature sterilization uses other equipment.",
+      "Incorrect: Wet packs are reprocessed, not dried in a washer.",
+      "Correct: Washer-disinfectors clean and then disinfect instruments, making them safe to handle for inspection and packaging."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+  },
+  {
+    "id": "EQP-Q-0051",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "Why is the work flow in sterile processing kept one-way, from dirty to clean?",
+    "options": [
+      "To stop contaminated items or air from reaching clean and sterile areas",
+      "To make sure each instrument is sterilized more than once each time",
+      "To keep heavy carts from blocking the doors of the sterilizers",
+      "To make the department faster by keeping staff from talking to each other"
+    ],
+    "answer": 0,
+    "explanation": "Sterile processing flows one way: dirty → clean → sterile.",
+    "optionRationales": [
+      "Correct: A one-way flow (decontamination → prep and pack → sterilization → storage) prevents cross-contamination.",
+      "Incorrect: Instruments are sterilized once per cycle.",
+      "Incorrect: Cart traffic is not the reason.",
+      "Incorrect: Speed and talking are not the reasons."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sterile processing"
+  },
+  {
+    "id": "EQP-Q-0052",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "After cleaning, why are hinged instruments treated with a water-soluble instrument lubricant (\"instrument milk\")?",
+    "options": [
+      "To seal the hinges so steam cannot reach the inside of the box lock",
+      "To sterilize the instruments without the need for a steam cycle",
+      "To polish the instruments so that they reflect less light under the OR lights",
+      "To keep joints moving freely while still letting steam reach all surfaces"
+    ],
+    "answer": 3,
+    "explanation": "Use water-soluble instrument lubricant, never oil or silicone, before steam sterilization.",
+    "optionRationales": [
+      "Incorrect: Lubricant must not seal surfaces from steam.",
+      "Incorrect: Lubricant does not sterilize.",
+      "Incorrect: It is not a polish.",
+      "Correct: A water-soluble lubricant keeps hinges working without blocking the sterilant; oils and silicone are not used because they block steam."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+  },
+  {
+    "id": "EQP-Q-0053",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 3,
+    "stem": "A battery-powered drill handpiece needs cleaning after a case. What is correct?",
+    "options": [
+      "Follow the maker’s instructions; most handpieces must not be immersed",
+      "Put it through the washer-disinfector together with the instrument trays",
+      "Immerse it fully in the ultrasonic cleaner to reach all the gears",
+      "Soak it in glutaraldehyde for an hour and then rinse with tap water"
+    ],
+    "answer": 0,
+    "explanation": "Clean powered equipment per the manufacturer’s instructions for use (IFU).",
+    "optionRationales": [
+      "Correct: Powered equipment is cleaned exactly as the maker directs; immersion can damage motors.",
+      "Incorrect: Many handpieces are not washer-safe.",
+      "Incorrect: Ultrasonic cleaning can damage powered handpieces.",
+      "Incorrect: HLD soaking is not the standard method and can damage the device."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+  },
+  {
+    "id": "EQP-Q-0054",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "Why must flexible endoscopes have a leak test before they are immersed for cleaning?",
+    "options": [
+      "A leak test sterilizes the internal channels before cleaning",
+      "A leak lets fluid into the scope, damaging it and harboring organisms",
+      "A leak test checks that the light source and the camera still work properly",
+      "A leak test removes the debris that is left inside the channels"
+    ],
+    "answer": 1,
+    "explanation": "Flexible endoscopes are leak-tested before immersion.",
+    "optionRationales": [
+      "Incorrect: Leak tests do not sterilize.",
+      "Correct: Leaks allow fluid into internal parts, causing damage and areas that cannot be disinfected.",
+      "Incorrect: Light function is checked separately.",
+      "Incorrect: Leak tests do not clean."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection"
+  },
+  {
+    "id": "EQP-Q-0055",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 3,
+    "stem": "Instruments were used on a patient with suspected Creutzfeldt–Jakob disease (CJD). What is correct?",
+    "options": [
+      "They can be processed with the routine steam cycle like other instruments",
+      "They are disinfected with alcohol wipes, which destroy prions easily",
+      "They need special prion processing per policy, which standard cycles do not provide",
+      "They are high-level disinfected, which is enough for complete prion removal from the steel"
+    ],
+    "answer": 2,
+    "explanation": "Prions resist standard processing; follow the facility’s CJD protocol.",
+    "optionRationales": [
+      "Incorrect: Routine cycles do not reliably inactivate prions.",
+      "Incorrect: Alcohol does not inactivate prions and can fix them to surfaces.",
+      "Correct: Prions resist routine sterilization; facilities use special protocols (often disposable items or extended cycles with chemical treatment).",
+      "Incorrect: HLD does not inactivate prions."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, prion disease"
+  },
+  {
+    "id": "EQP-Q-0056",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "How should the OR be cleaned between cases?",
+    "options": [
+      "Mop the floor of the whole room and leave the furniture until the end of the day",
+      "Spray the room with alcohol and then leave the room without wiping any of the surfaces",
+      "Clean and disinfect surfaces near the patient and spills with an EPA-registered disinfectant",
+      "Only clean it if the previous patient had a known and documented infectious disease"
+    ],
+    "answer": 2,
+    "explanation": "Between cases: disinfect surfaces in the patient zone and any soiled area; every room is treated the same.",
+    "optionRationales": [
+      "Incorrect: Furniture near the patient is cleaned between cases.",
+      "Incorrect: Spraying without wiping and contact time is not effective cleaning.",
+      "Correct: Between cases, high-touch and patient-zone surfaces and any soiled areas are cleaned with a registered disinfectant.",
+      "Incorrect: Every patient is treated as potentially infectious (standard precautions)."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning"
+  },
+  {
+    "id": "EQP-Q-0057",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "Why must a disinfectant stay wet on a surface for the time on its label?",
+    "options": [
+      "It needs that contact time to kill the organisms listed on the label",
+      "The surface needs to stay wet so that dust does not settle on it",
+      "The label time is how long until the room may be used again",
+      "Wet surfaces are easier to see, so that the staff do not touch them by mistake"
+    ],
+    "answer": 0,
+    "explanation": "Disinfectants must stay wet for their label contact (dwell) time.",
+    "optionRationales": [
+      "Correct: Disinfectants work only if they stay in contact for the label contact time.",
+      "Incorrect: Dust control is not the reason.",
+      "Incorrect: Contact time is about killing organisms, not room booking.",
+      "Incorrect: Visibility is not the reason."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning"
+  },
+  {
+    "id": "EQP-Q-0058",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "A patient with C. difficile had surgery in the room. What does the room cleaning need?",
+    "options": [
+      "An alcohol-based disinfectant, applied twice",
+      "Only soap and water on the floor around the table",
+      "A sporicidal disinfectant, such as a bleach-based product",
+      "No change, because routine disinfectants kill all spores"
+    ],
+    "answer": 2,
+    "explanation": "C. difficile spores need a sporicidal disinfectant.",
+    "optionRationales": [
+      "Incorrect: Alcohol does not kill spores.",
+      "Incorrect: Soap and water alone does not disinfect surfaces.",
+      "Correct: C. difficile spores resist many disinfectants; a sporicidal product (often bleach) is used.",
+      "Incorrect: Routine quaternary disinfectants do not reliably kill spores."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning"
+  },
+  {
+    "id": "EQP-Q-0059",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 1,
+    "stem": "When is terminal cleaning of an OR done?",
+    "options": [
+      "Before the first case of every day",
+      "Once a month, by the maintenance staff",
+      "At the end of each day the room is used",
+      "Only after cases with known infections"
+    ],
+    "answer": 2,
+    "explanation": "Terminal cleaning: at the end of each day the room is used.",
+    "optionRationales": [
+      "Incorrect: Damp dusting happens before the first case; terminal cleaning is at the end of the day.",
+      "Incorrect: Monthly cleaning is not enough.",
+      "Correct: Terminal cleaning is done at the end of each day of use (every 24 hours when in use).",
+      "Incorrect: All rooms used that day are terminally cleaned."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning"
+  },
+  {
+    "id": "EQP-Q-0060",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "Where should linen saturated with blood go after a case?",
+    "options": [
+      "The sharps container with the used blades",
+      "The kick bucket until the next case has been set up in the room",
+      "The regular trash bag beside the back table",
+      "A leak-proof bag labeled or colored for biohazardous linen"
+    ],
+    "answer": 3,
+    "explanation": "Blood-saturated items go in leak-proof biohazard bags.",
+    "optionRationales": [
+      "Incorrect: Sharps containers are only for sharps.",
+      "Incorrect: Kick buckets are emptied after each case.",
+      "Incorrect: Regular trash is not for blood-saturated items.",
+      "Correct: Blood-soaked linen goes in leak-proof, labeled bags per OSHA and facility policy."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, standard precautions"
+  },
+  {
+    "id": "EQP-Q-0061",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 3,
+    "stem": "Why is every OR cleaned the same way between cases, regardless of the patient’s diagnosis?",
+    "options": [
+      "Infectious cases are always booked last, so they need no special care",
+      "Disinfectants only work when used the same way on every surface",
+      "Cleaning rules apply only when the surgeon requests it on the card",
+      "Any patient may carry an undiagnosed infection (standard precautions)"
+    ],
+    "answer": 3,
+    "explanation": "Standard precautions mean every room gets the same thorough cleaning; extra steps only for specific organisms (e.g., C. difficile).",
+    "optionRationales": [
+      "Incorrect: Scheduling is not the reason, and cleaning is still needed.",
+      "Incorrect: Consistency is about risk, not how disinfectants work.",
+      "Incorrect: Cleaning is a standard practice, not a surgeon preference.",
+      "Correct: Under standard precautions, all patients are treated as potentially infectious, so cleaning is consistent."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning"
   }
 ]
