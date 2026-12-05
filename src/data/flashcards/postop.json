@@ -1,0 +1,26 @@
+[
+  {
+    "id": "POS-F-0001",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "kind": "term",
+    "front": "Quantitative blood loss (QBL)",
+    "back": "Measured blood loss: weigh sponges (1 g ≈ 1 mL after subtracting dry weight), plus suction volume minus irrigation (and amniotic fluid in OB)."
+  },
+  {
+    "id": "POS-F-0002",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "kind": "procedure",
+    "front": "Removing drapes",
+    "back": "Roll the soiled side inward and away from the incision while the dressing is held in place."
+  },
+  {
+    "id": "POS-F-0003",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "kind": "fact",
+    "front": "Where do used blades and needles go?",
+    "back": "Into a puncture-resistant, labelled sharps container at point of use. Never into red bags or regular trash."
+  }
+]

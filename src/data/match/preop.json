@@ -1,0 +1,52 @@
+[
+  {
+    "id": "PRE-M-001",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "kind": "sort",
+    "title": "Sterile or not?",
+    "instructions": "Sort each area of a gowned and gloved scrub, or the draped table, as sterile or unsterile.",
+    "buckets": [
+      {
+        "id": "s",
+        "label": "Sterile"
+      },
+      {
+        "id": "u",
+        "label": "Unsterile"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "label": "Gown front, chest to table level",
+        "bucket": "s"
+      },
+      {
+        "id": "i2",
+        "label": "Back of the gown",
+        "bucket": "u"
+      },
+      {
+        "id": "i3",
+        "label": "Gown sleeves, 2 in above the elbow to the cuff",
+        "bucket": "s"
+      },
+      {
+        "id": "i4",
+        "label": "Gown below table level",
+        "bucket": "u"
+      },
+      {
+        "id": "i5",
+        "label": "Top of the draped back table",
+        "bucket": "s"
+      },
+      {
+        "id": "i6",
+        "label": "Table drape hanging below the table edge",
+        "bucket": "u"
+      }
+    ]
+  }
+]

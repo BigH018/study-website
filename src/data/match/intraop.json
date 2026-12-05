@@ -1,0 +1,42 @@
+[
+  {
+    "id": "INT-M-001",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "match",
+    "title": "Instruments and their uses",
+    "instructions": "Match each instrument to its main use.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "Kocher (Ochsner) clamp",
+        "right": "Grasping tough tissue such as fascia"
+      },
+      {
+        "id": "p2",
+        "left": "Metzenbaum scissors",
+        "right": "Dissecting delicate tissue"
+      },
+      {
+        "id": "p3",
+        "left": "Straight Mayo scissors",
+        "right": "Cutting suture"
+      },
+      {
+        "id": "p4",
+        "left": "Babcock clamp",
+        "right": "Atraumatic grasping of bowel or fallopian tube"
+      },
+      {
+        "id": "p5",
+        "left": "DeBakey forceps",
+        "right": "Atraumatic grasping of vessels"
+      },
+      {
+        "id": "p6",
+        "left": "Poole suction",
+        "right": "Removing large volumes of abdominal fluid"
+      }
+    ]
+  }
+]

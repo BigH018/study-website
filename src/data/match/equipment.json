@@ -1,0 +1,56 @@
+[
+  {
+    "id": "EQP-M-001",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "sort",
+    "title": "Spaulding classification",
+    "instructions": "Sort each item by the level of processing it needs.",
+    "buckets": [
+      {
+        "id": "c",
+        "label": "Critical – sterilize"
+      },
+      {
+        "id": "s",
+        "label": "Semi-critical – high-level disinfection"
+      },
+      {
+        "id": "n",
+        "label": "Non-critical – low-level disinfection"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "label": "Surgical instruments",
+        "bucket": "c"
+      },
+      {
+        "id": "i2",
+        "label": "Orthopedic implants",
+        "bucket": "c"
+      },
+      {
+        "id": "i3",
+        "label": "Laryngoscope blade",
+        "bucket": "s"
+      },
+      {
+        "id": "i4",
+        "label": "Flexible GI endoscope",
+        "bucket": "s"
+      },
+      {
+        "id": "i5",
+        "label": "Blood pressure cuff",
+        "bucket": "n"
+      },
+      {
+        "id": "i6",
+        "label": "OR bed surface",
+        "bucket": "n"
+      }
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "ANA-C-0001",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "text": "The ___ nerve passes behind the hip joint and is at risk in a posterior hip approach.",
+    "answers": [
+      "sciatic"
+    ],
+    "explanation": "It exits the pelvis below the piriformis."
+  },
+  {
+    "id": "ANA-C-0002",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "text": "The cystic duct joins the common hepatic duct to form the common ___ duct.",
+    "answers": [
+      "bile"
+    ],
+    "explanation": "The common bile duct drains into the duodenum at the ampulla of Vater."
+  },
+  {
+    "id": "ANA-C-0003",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "text": "The suffix ___ means surgical removal.",
+    "answers": [
+      "-ectomy",
+      "ectomy"
+    ],
+    "explanation": "e.g. appendectomy, cholecystectomy."
+  }
+]

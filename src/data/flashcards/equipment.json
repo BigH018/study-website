@@ -1,0 +1,26 @@
+[
+  {
+    "id": "EQP-F-0001",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "term",
+    "front": "Bowie-Dick test",
+    "back": "Daily air-removal test run in an empty pre-vacuum steam sterilizer before the first load."
+  },
+  {
+    "id": "EQP-F-0002",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "term",
+    "front": "Geobacillus stearothermophilus",
+    "back": "Spore used in biological indicators for steam and hydrogen peroxide gas plasma sterilization."
+  },
+  {
+    "id": "EQP-F-0003",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "term",
+    "front": "Spaulding: critical item",
+    "back": "Enters sterile tissue or the vascular system, so it must be sterile (e.g. surgical instruments, implants)."
+  }
+]

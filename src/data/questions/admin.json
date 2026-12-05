@@ -1,0 +1,77 @@
+[
+  {
+    "id": "ADM-Q-0001",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "difficulty": 2,
+    "stem": "During a tracheostomy, a small fire flares up on the drapes near the operative site. What is the scrubbed surgical technologist’s most appropriate immediate action?",
+    "options": [
+      "Leave the room right away to pull the fire alarm",
+      "Remove the burning drapes from the patient and put out the flames with saline",
+      "Raise the oxygen flow so the patient stays well oxygenated",
+      "Wait for the circulator to bring the fire extinguisher before doing anything"
+    ],
+    "answer": 1,
+    "explanation": "For a small fire on the patient, the first step is to remove the burning material and put it out (saline or water). Anesthesia stops the oxygen flow and the circulator raises the alarm.",
+    "optionRationales": [
+      "Incorrect: the patient comes first (Rescue in RACE). The scrub removes the burning material while others raise the alarm.",
+      "Correct: getting the burning material off the patient and smothering it with saline limits the patient’s burns.",
+      "Incorrect: oxygen feeds the fire. During an airway fire the oxygen is stopped, not increased.",
+      "Incorrect: a small fire can be put out with fluid on the field straight away. Waiting lets it spread and burn the patient."
+    ],
+    "reference": "AORN Guideline for a safe environment of care – fire safety; Fuller – Surgical Technology, fire",
+    "tags": [
+      "sample"
+    ]
+  },
+  {
+    "id": "ADM-Q-0002",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "After surgery, an x-ray shows a sponge left in the patient. In the lawsuit, the patient’s lawyer argues that this injury could not have happened unless the people controlling the patient’s care were negligent. Which legal doctrine is this?",
+    "options": [
+      "Respondeat superior",
+      "Captain of the ship",
+      "Primum non nocere",
+      "Res ipsa loquitur"
+    ],
+    "answer": 3,
+    "explanation": "\"The thing speaks for itself\": the injury could only have happened through negligence while the patient was in the defendants’ control.",
+    "optionRationales": [
+      "Incorrect: respondeat superior (\"let the master answer\") makes an employer liable for an employee’s acts. It is about who pays, not proof of negligence.",
+      "Incorrect: captain of the ship is an older doctrine that held the surgeon responsible for everyone in the OR. It does not presume negligence from the injury itself.",
+      "Incorrect: primum non nocere (\"first, do no harm\") is an ethical principle, not a legal doctrine for proving negligence.",
+      "Correct: res ipsa loquitur lets negligence be inferred from an injury like a retained sponge, which does not happen without negligence."
+    ],
+    "reference": "Fuller – Surgical Technology, legal concepts and the surgical technologist",
+    "tags": [
+      "sample"
+    ]
+  },
+  {
+    "id": "ADM-Q-0003",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "difficulty": 2,
+    "stem": "The surgeon chooses bipolar electrosurgery to coagulate small vessels in a finger. Why is bipolar the better choice here?",
+    "options": [
+      "Current passes only between the two tips of the forceps, so no dispersive pad is needed and spread to nearby tissue is minimal",
+      "It uses a higher voltage, so it cuts faster with less charring",
+      "The current returns through the dispersive pad, which protects the digit",
+      "It heats the tips with a battery, so no current passes through the patient"
+    ],
+    "answer": 0,
+    "explanation": "With bipolar, the active and return electrodes are the two tines of the forceps, so current stays within the tissue between them.",
+    "optionRationales": [
+      "Correct: confining current to the tissue between the tips makes bipolar safe for small structures, such as digits, where current must not travel along narrow tissue.",
+      "Incorrect: bipolar uses low voltage and is used mainly for coagulation, not faster cutting.",
+      "Incorrect: this describes monopolar electrosurgery. Bipolar needs no dispersive pad.",
+      "Incorrect: this describes a battery-powered thermal cautery. Bipolar electrosurgery does pass current through the grasped tissue."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery – monopolar vs bipolar",
+    "tags": [
+      "sample"
+    ]
+  }
+]

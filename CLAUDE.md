@@ -69,63 +69,84 @@ Legend: ✅ exists · 🔜 planned (stage). **Keep this accurate as files are ad
 
 ```
 CLAUDE.md                         ✅ this file: project memory
-README.md                         ✅ (placeholder from old template; rewrite in Stage 1)
-index.html, script.js, style.css  ✅ OLD static template. Delete in Stage 1 (Vite's index.html replaces index.html)
+README.md                         ✅ short intro + commands; points here
+.gitignore                        ✅ node_modules, dist, .env, OS files, content-batches/
+.oxlintrc.json                    ✅ oxlint config (from the Vite template); `npm run lint`
 docs/
   content-outline.md              ✅ ECO syllabus summary, subtopic codes, exam facts
   review-log.md                   ✅ accuracy-review and fix log (Stage 4+)
-package.json, vite.config.ts,
-tsconfig*.json                    🔜 S1 Vite project config (vite base set in S5)
-index.html                        🔜 S1 Vite entry (noindex meta, viewport, theme-color)
+package.json                      ✅ scripts: dev, build, preview, validate, lint, deploy
+vite.config.ts                    ✅ base './' (any repo name), react + tailwind plugins
+tsconfig.json                     ✅ project references → app / node / scripts
+tsconfig.app.json                 ✅ src/ (bundler resolution, strict-ish linting flags)
+tsconfig.node.json                ✅ vite.config.ts
+tsconfig.scripts.json             ✅ scripts/*.ts (node types, bundler resolution; imports src/config + eco)
+index.html                        ✅ Vite entry (noindex, viewport-fit, theme-color, favicon)
+public/
+  favicon.svg                     ✅ original app icon (teal tick)
+  svg/                            🔜 S3 original diagrams (instruments, sterilization flow, etc.)
 .github/workflows/deploy.yml      🔜 S5 validate, build and deploy to Pages
 scripts/
-  validate.ts                     🔜 S3 content validation (`npm run validate`)
+  validate.ts                     ✅ S1 basic version: schema, IDs, ECO codes, required optionRationales,
+                                     duplicate stems, counts vs targets, A–D balance, difficulty mix.
+                                     S3 adds near-duplicate stems + stricter coverage gates
   merge-batch.ts                  🔜 S3 validates a batch file and appends it to a category JSON
 src/
-  main.tsx                        🔜 S1 entry, HashRouter
-  App.tsx                         🔜 S1 routes and layout (bottom nav on mobile, side nav on desktop)
-  index.css                       🔜 S1 Tailwind import and theme tokens
-  config.ts                       🔜 S1 EXAM_DATE, PASS_MARK, categories table, Leitner intervals, plan constants
-  types.ts                        🔜 S1 all TS types (see §5)
-  data/
-    questions/<cat>.json          🔜 S1 sample → S3 real (Question[])
-    flashcards/<cat>.json         🔜 S1/S3 (Flashcard[])
-    cloze/<cat>.json              🔜 S1/S3 (ClozeItem[])
-    match/<cat>.json              🔜 S1/S3 (MatchSet[])
-    cases/<case-id>.json          🔜 S1/S3 (CaseWalkthrough, one per file)
-  notes/<cat>.md                  🔜 S1 sample → S3 real study notes
+  main.tsx                        ✅ entry: StrictMode → HashRouter → ProgressProvider → App
+  App.tsx                         ✅ routes; every page React.lazy-loaded (own chunk)
+  index.css                       ✅ Tailwind import, brand colour tokens, .notes markdown styles
+  config.ts                       ✅ EXAM_DATE, PASS_MARK, CATEGORIES (+ CATEGORY_BY_ID), MOCK_TIMER_MINUTES,
+                                     LEITNER_INTERVALS, PLAN constants, effectiveExamDate(), effectiveMockTimer()
+  types.ts                        ✅ all TS types (§5)
+  eco.ts                          ✅ ECO leaf codes + short labels per category; ecoLabel(), ecoCategory()
+  modes.ts                        ✅ study-mode registry (path, title, method, blurb, icon): drives Home grid + nav
+  data/                           ✅ S1 sample content, tagged "sample" (see §10 counts)
+    questions/<cat>.json             Question[]  (3 per category)
+    flashcards/<cat>.json            Flashcard[] (3 per category)
+    cloze/<cat>.json                 ClozeItem[] (3 per category)
+    match/<cat>.json                 MatchSet[]  (1 per category)
+    cases/case-00N.json              CaseWalkthrough, one per file (lap chole, C-section)
+  notes/<cat>.md                  ✅ S1 stubs (micro has 2 real sections) → S3 full notes
   lib/
-    content.ts                    🔜 S1 lazy loaders and in-memory cache: loadQuestions(cat), loadAllQuestions() ...
-    shuffle.ts                    🔜 S1 seeded/unseeded Fisher–Yates; option shuffling
-    dates.ts                      🔜 S1 local-date helpers (YYYY-MM-DD in local time, daysBetween)
+    content.ts                    ✅ lazy loaders via import.meta.glob + in-memory cache:
+                                     loadQuestions(cat)/loadAllQuestions(), flashcards, cloze, match, cases, notes
+    shuffle.ts                    ✅ Fisher–Yates shuffle, seededRng (mulberry32), permutation, sample, hashString
+    dates.ts                      ✅ local-date helpers: todayISO, daysBetween, addDays, parseISODate, isValidISODate
+    storage.ts                    ✅ S1: STORAGE_KEY, emptyProgress, migrate (skeleton), load/save. S2: export/import
     leitner.ts                    🔜 S2 box transitions and due logic (§6.2)
     dailyPlan.ts                  🔜 S2 Daily Plan generator (§6.11)
     scoring.ts                    🔜 S2 mock scoring, readiness estimate, category stats
     blueprint.ts                  🔜 S2 exam-proportion sampling and interleaving (Mixed + Mock)
     answerMatch.ts                🔜 S2 forgiving cloze matching
-    storage.ts                    🔜 S2 load/save/migrate/export/import of Progress
   hooks/
-    useProgress.ts                🔜 S1 stub → S2 full: progress state with localStorage persistence
+    useProgress.ts                ✅ S1: ProgressProvider context { progress, update, updateSettings, examDate, saveError },
+                                     saves on every change, syncs across tabs. S2 adds recordAnswer, rateFlashcard, sessions...
+    useAsync.ts                   ✅ tiny loader hook for lazy content (deps must be primitives)
     useStudyTimer.ts              🔜 S2 active-time tracking
-  components/                     🔜 S1+ QuestionCard, OptionButton, ConfidencePicker, CategoryCard,
-                                     ProgressBar, Timer, Flashcard, ReportButton, FlagButton,
-                                     Countdown, ReadinessMeter, ScoreChart, MatchBoard, SortBoard,
-                                     ClozeInput, SessionHeader, Layout/Nav, EmptyState
-  pages/                          🔜 S1 stubs → S2 full:
-    Home.tsx                         dashboard
-    Practice.tsx                     Practice + Mixed mode (setup → session)
-    SmartReview.tsx                  Leitner due queue
-    Flashcards.tsx
-    ExplainIt.tsx
-    Cases.tsx                        list + walkthrough player
-    Cloze.tsx
-    MatchSort.tsx
-    MockExam.tsx                     setup / in-progress / submit
-    Results.tsx                      mock results + review wrong answers
-    Notes.tsx                        notes index + per-category page
-    Settings.tsx                     exam date, export/import/reset, reports export
-public/
-  svg/                            🔜 S3 original diagrams (instruments, sterilization flow, etc.)
+  components/
+    Layout.tsx                    ✅ top bar (countdown pill), phone bottom tabs (Home/Practice/Review/Mock/Notes), desktop sidebar
+    Icon.tsx                      ✅ original 24px stroke icon set (IconName union)
+    QuestionCard.tsx              ✅ stem + options (display-order mapping), reveal with per-option rationales, showKey mode
+    Flashcard.tsx                 ✅ tap-to-flip 3D card (swipe added in S2)
+    CategoryCard.tsx              ✅ dashboard category tile (answered %, correct %, mastered, bank vs target)
+    CategoryPicker.tsx            ✅ Mixed + 8 category buttons with counts (mixedLabel prop)
+    CategoryChip.tsx, ProgressBar.tsx, Countdown.tsx, PageHeader.tsx,
+    Loading.tsx, EmptyState.tsx, ComingSoon.tsx   ✅ small presentational pieces
+                                  🔜 S2: ConfidencePicker, Timer, ReportButton, FlagButton, ReadinessMeter,
+                                     ScoreChart, MatchBoard, SortBoard, SessionHeader
+  pages/                          ✅ all routed. Status per page:
+    Home.tsx                         ✅ countdown, category cards (live stats), modes grid; plan card placeholder
+    Practice.tsx                     ✅ S1 working quiz (category/subtopic via ?cat=&sub=, count) — no saving yet
+    SmartReview.tsx                  placeholder (Leitner table)
+    Flashcards.tsx                   ✅ S1 browse + flip per category — no rating yet
+    ExplainIt.tsx                    placeholder
+    Cases.tsx                        ✅ S1 list + step player (/cases/:id) — no saving yet
+    Cloze.tsx                        ✅ S1 simple check (exact, case-insensitive) — forgiving match in S2
+    MatchSort.tsx                    placeholder listing sets
+    MockExam.tsx                     placeholder (blueprint table, timer setting)
+    Results.tsx                      placeholder (/results, /results/:id)
+    Notes.tsx                        ✅ index + markdown render; "#/..." links become router buttons; tables scroll
+    Settings.tsx                     ✅ exam-date override + mock timer; export/import/reset placeholder
 ```
 
 ## 5. Data schemas
@@ -440,6 +461,8 @@ else:
 | Command | What it does |
 |---|---|
 | `npm run dev` | Vite dev server with HMR (http://localhost:5173/#/) |
+| `npm run dev -- --host` | Same, but reachable from a phone on the same Wi-Fi (use the "Network:" URL it prints) |
+| `npm run lint` | oxlint over the project |
 | `npm run build` | `tsc -b` type-check, then a production build to `dist/` |
 | `npm run preview` | Serves the built `dist/` locally to check the production build |
 | `npm run validate` | `tsx scripts/validate.ts`: checks all content against schemas and rules (§9) and prints counts vs targets. Exits non-zero on errors (warnings don't fail) |
@@ -485,13 +508,14 @@ else:
   - [x] Fetched the NBSTSA ECO PDF; summary and subtopic codes in docs/content-outline.md
   - [x] Verified exam facts (175/150, 4 h, 98/150) against nbstsa.org
   - [x] CLAUDE.md written (this file); docs/review-log.md created
-- [ ] **Stage 1: Project setup**
-  - [ ] Scaffold Vite react-ts; remove old static template files
-  - [ ] Tailwind v4, react-router-dom (HashRouter), react-markdown + remark-gfm, tsx
-  - [ ] `config.ts`, `types.ts`, `lib/content.ts` lazy loaders, `lib/shuffle.ts`, `lib/dates.ts`
-  - [ ] Layout and responsive nav; all 12 pages stubbed with routes
-  - [ ] Sample data, 3–5 items per type per category (questions, flashcards, cloze, match) + 2 cases + 8 note stubs
-  - [ ] `npm run build` passes; check mobile layout
+- [x] **Stage 1: Project setup** (2026-12-05)
+  - [x] Scaffold Vite react-ts (Vite 8, React 19, TS 7); removed old static template files
+  - [x] Tailwind v4, react-router-dom 7 (HashRouter), react-markdown + remark-gfm, @dnd-kit/core, tsx
+  - [x] `config.ts`, `types.ts`, `eco.ts`, `modes.ts`, `lib/content.ts` lazy loaders, `lib/shuffle.ts`, `lib/dates.ts`, `lib/storage.ts` (basic)
+  - [x] Layout and responsive nav; all 12 pages routed (several already usable on sample data, see §4)
+  - [x] Sample data: 3 questions / 3 flashcards / 3 cloze / 1 match set per category, 2 cases, 8 note files
+  - [x] Basic `npm run validate` (0 errors); `npm run build` and `npm run lint` clean
+  - [x] Checked in headless Edge with phone emulation (390×844): every page fits with no horizontal overflow, no console errors; quiz, case step, flashcard flip and exam-date override all work
 - [ ] **Stage 2: Progress saving and study modes**
   - [ ] storage.ts (versioned, migrate, export/import), useProgress, useStudyTimer
   - [ ] Dashboard (countdown, streak, today, category cards, readiness, plan card, chart, continue cards)
@@ -519,20 +543,23 @@ else:
 
 | Category | Questions (current / target) | Flashcards (current / ~target) | Cloze (current / ~40) | Match sets | Notes | ECO leaf codes covered |
 |---|---|---|---|---|---|---|
-| preop | 0 / 200 | 0 / 120 | 0 / 40 | 0 | ✗ | 0 / 27 |
-| intraop | 0 / 550 | 0 / 150 | 0 / 40 | 0 | ✗ | 0 / 29 |
-| postop | 0 / 120 | 0 / 80 | 0 / 40 | 0 | ✗ | 0 / 18 |
-| admin | 0 / 100 | 0 / 80 | 0 / 40 | 0 | ✗ | 0 / 13 |
-| equipment | 0 / 180 | 0 / 120 | 0 / 40 | 0 | ✗ | 0 / 8 |
-| anatomy | 0 / 200 | 0 / 150 | 0 / 40 | 0 | ✗ | 0 / 33 |
-| micro | 0 / 80 | 0 / 80 | 0 / 40 | 0 | ✗ | 0 / 6 |
-| pharm | 0 / 80 | 0 / 100 | 0 / 40 | 0 | ✗ | 0 / 5 |
-| **Total** | **0 / 1510** | **0 / ~1000** | **0 / 320** | **0** | **0 / 8** | **0 / 139** |
+| preop | 3 / 200 | 3 / 120 | 3 / 40 | 1 | stub | 5 / 27 |
+| intraop | 3 / 550 | 3 / 150 | 3 / 40 | 1 | stub | 4 / 29 |
+| postop | 3 / 120 | 3 / 80 | 3 / 40 | 1 | stub | 4 / 18 |
+| admin | 3 / 100 | 3 / 80 | 3 / 40 | 1 | stub | 3 / 13 |
+| equipment | 3 / 180 | 3 / 120 | 3 / 40 | 1 | stub | 3 / 8 |
+| anatomy | 3 / 200 | 3 / 150 | 3 / 40 | 1 | stub | 3 / 33 |
+| micro | 3 / 80 | 3 / 80 | 3 / 40 | 1 | 2 sections | 4 / 6 |
+| pharm | 3 / 80 | 3 / 100 | 3 / 40 | 1 | stub | 4 / 5 |
+| **Total** | **24 / 1510** | **24 / ~1000** | **24 / 320** | **8** | **0 / 8 full** | **30 / 139** |
 
-Case walkthroughs: 0 / ~10.
+Case walkthroughs: 2 / ~10 (CASE-001 lap chole, CASE-002 C-section; 5 steps each).
+All current items are Stage 1 **samples** (tag `"sample"` on questions). They were written to the real content rules, with keys balanced 6/6/6/6 across A–D. In Stage 3, decide per item: keep as real content (remove the tag) or delete. IDs are permanent either way.
+Counts come from `npm run validate`, which prints this table.
 
 ### Session log
 - **2026-12-05 (session 1):** Stage 0 done. ECO fetched (note: the PDF footer says "Effective 1/1/2023" although the file is `2024_CST_ECO.pdf`). Exam facts verified. Harry approved the 4 decisions (see §11) and per-stage commits. Stage 0 committed.
+- **2026-12-05 (session 1, cont.):** Stage 1 done and committed. Tooling note: headless Edge's `--window-size` can't go below ~500px wide, so phone checks use a DevTools-protocol script with `Emulation.setDeviceMetricsOverride` (390×844, mobile). It lives in the session scratchpad only, so recreate it if needed.
 
 ## 11. Known issues / reported questions / TODO
 
@@ -549,10 +576,12 @@ Case walkthroughs: 0 / ~10.
 
 ## 12. How to resume
 
-**Current state:** Stage 0 complete. No app code yet. The old static template (index.html, script.js, style.css, README.md) is still in the root.
+**Current state:** Stage 1 complete. The app runs (`npm run dev -- --host`), every page is routed, and the sample content validates.
 
-**Next step: Stage 1 (project setup)**, once Harry approves Stage 0:
-1. Scaffold Vite `react-ts` into the existing repo root (scaffold in a temp dir and copy in; delete the old `script.js`/`style.css`; replace `index.html`; rewrite README.md).
-2. `npm i react-router-dom react-markdown remark-gfm @dnd-kit/core` and `npm i -D tailwindcss @tailwindcss/vite tsx`.
-3. Create `config.ts`/`types.ts` exactly per §2 and §5, plus the lazy loaders, layout, nav, page stubs and sample data.
-4. Run `npm run build`, update §4 and §10 here, commit, then **stop and check in**.
+**Next step: Stage 2 (progress saving + study modes)**, once Harry approves Stage 1. Suggested order:
+1. `lib/storage.ts` export/import, `useProgress` actions (recordAnswer, rateFlashcard, saveSession/clearSession, addReport, toggleFlag), `useStudyTimer`.
+2. `lib/leitner.ts`, `lib/blueprint.ts`, `lib/scoring.ts`, then Practice with ConfidencePicker + saving + resume, then Smart Review.
+3. Flashcards (rating + swipe), Explain It, Cloze (`answerMatch.ts`), Match & Sort (dnd-kit + tap), Cases (saving + resume).
+4. Mock Exam + Results (timer from `effectiveMockTimer`, survives refresh).
+5. Dashboard (readiness, plan card via `dailyPlan.ts`, score chart, continue cards, streak), Report button, Settings export/import/reset/reports.
+6. Update §4/§10 here, commit, **stop and check in**.

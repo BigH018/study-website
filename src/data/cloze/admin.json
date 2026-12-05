@@ -1,0 +1,33 @@
+[
+  {
+    "id": "ADM-C-0001",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "text": "The fire triangle needs oxygen, fuel and an ___ source.",
+    "answers": [
+      "ignition",
+      "heat"
+    ],
+    "explanation": "In the OR: oxidizers (O₂, N₂O), fuels (drapes, alcohol preps), ignition (ESU, laser, fiberoptic light)."
+  },
+  {
+    "id": "ADM-C-0002",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "text": "The doctrine that makes an employer liable for an employee’s actions is respondeat ___.",
+    "answers": [
+      "superior"
+    ],
+    "explanation": "\"Let the master answer.\""
+  },
+  {
+    "id": "ADM-C-0003",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "text": "In the RACE fire response, R stands for ___.",
+    "answers": [
+      "rescue"
+    ],
+    "explanation": "Rescue, Alarm, Contain, Extinguish/Evacuate."
+  }
+]

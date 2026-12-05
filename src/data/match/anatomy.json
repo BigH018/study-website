@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ANA-M-001",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "match",
+    "title": "Surgical suffixes",
+    "instructions": "Match each suffix to its meaning.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "-ectomy",
+        "right": "Surgical removal"
+      },
+      {
+        "id": "p2",
+        "left": "-otomy",
+        "right": "Incision into"
+      },
+      {
+        "id": "p3",
+        "left": "-ostomy",
+        "right": "Creating an opening or connection"
+      },
+      {
+        "id": "p4",
+        "left": "-plasty",
+        "right": "Surgical repair or reshaping"
+      },
+      {
+        "id": "p5",
+        "left": "-pexy",
+        "right": "Surgical fixation"
+      },
+      {
+        "id": "p6",
+        "left": "-rrhaphy",
+        "right": "Suturing"
+      }
+    ]
+  }
+]

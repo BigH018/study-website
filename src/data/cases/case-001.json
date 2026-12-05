@@ -1,0 +1,133 @@
+{
+  "id": "CASE-001",
+  "title": "Laparoscopic cholecystectomy",
+  "specialty": "General surgery",
+  "summary": "A 46-year-old woman with symptomatic gallstones (biliary colic) is scheduled for an elective laparoscopic cholecystectomy.",
+  "categories": [
+    "intraop",
+    "equipment",
+    "anatomy"
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "phase": "setup",
+      "title": "Video tower setup",
+      "narrative": "You have connected the camera head and light cord to the laparoscope and powered on the video tower. The surgeon is about to insert the scope.",
+      "subtopic": "I.B.10",
+      "question": {
+        "stem": "Before the laparoscope enters the abdomen, the camera is white-balanced. Why?",
+        "options": [
+          "So that tissue colours are shown accurately on the monitor",
+          "To stop the lens fogging inside the warm abdomen",
+          "To set the insufflation pressure limit",
+          "To check that the camera head is sterile"
+        ],
+        "answer": 0,
+        "explanation": "White balancing calibrates the camera to true white so colours (e.g. bile, blood, ischemic tissue) appear accurately.",
+        "optionRationales": [
+          "Correct: calibrating to a white object makes the camera show tissue colours accurately.",
+          "Incorrect: fogging is prevented by warming the scope or using anti-fog solution, not by white balancing.",
+          "Incorrect: insufflation pressure is set on the insufflator, not the camera.",
+          "Incorrect: white balance has nothing to do with sterility. The camera is draped or sterilized beforehand."
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "phase": "procedure",
+      "title": "Pneumoperitoneum",
+      "narrative": "The surgeon places the umbilical port and connects the insufflation tubing.",
+      "subtopic": "I.B.10",
+      "question": {
+        "stem": "Which gas is used to create the pneumoperitoneum, and why?",
+        "options": [
+          "Oxygen, because it keeps the abdominal organs well oxygenated",
+          "Nitrogen, because it is inert and not absorbed",
+          "Carbon dioxide, because it does not support combustion and is quickly absorbed",
+          "Room air, because it is readily available and cheap"
+        ],
+        "answer": 2,
+        "explanation": "CO₂ does not support combustion (important with electrosurgery) and is highly soluble, so it is rapidly absorbed and breathed out, lowering the risk of gas embolism.",
+        "optionRationales": [
+          "Incorrect: oxygen supports combustion and would be dangerous with electrosurgery.",
+          "Incorrect: nitrogen is poorly soluble in blood, which raises the risk of a dangerous gas embolism.",
+          "Correct: CO₂ does not burn and is rapidly absorbed and exhaled.",
+          "Incorrect: room air contains oxygen and nitrogen, so it has both of those problems."
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "phase": "instrument-passing",
+      "title": "Cystic duct and artery",
+      "narrative": "The surgeon has dissected the hepatocystic triangle and has the critical view of safety: only two structures enter the gallbladder.",
+      "subtopic": "I.B.3",
+      "question": {
+        "stem": "What will the surgeon most likely ask for next?",
+        "options": [
+          "Endoscopic clip applier",
+          "Specimen retrieval bag",
+          "Fascial closure device",
+          "Veress needle"
+        ],
+        "answer": 0,
+        "explanation": "With the critical view of safety confirmed, the cystic duct and artery are clipped before they are divided.",
+        "optionRationales": [
+          "Correct: clips are applied to the cystic duct and artery before they are cut.",
+          "Incorrect: the retrieval bag is used after the gallbladder has been removed from the liver bed.",
+          "Incorrect: port-site fascial closure happens at the end of the case.",
+          "Incorrect: the Veress needle is used at the start to insufflate, not in the middle of the dissection."
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "phase": "specimen",
+      "title": "Gallbladder removal",
+      "narrative": "The gallbladder has been removed from the liver bed, placed in a retrieval bag and brought out through the umbilical port.",
+      "subtopic": "I.B.22",
+      "question": {
+        "stem": "What must be on the specimen label?",
+        "options": [
+          "Only the surgeon’s name and the room number",
+          "Only the procedure code and the time",
+          "The scrub’s name and the case number",
+          "The patient’s identifiers and the specimen name and site"
+        ],
+        "answer": 3,
+        "explanation": "Specimens are labelled with at least two patient identifiers plus the specimen type and site, following facility policy, and checked with the circulator.",
+        "optionRationales": [
+          "Incorrect: without patient identifiers the specimen could be matched to the wrong patient.",
+          "Incorrect: a code and time do not identify the patient or the tissue.",
+          "Incorrect: staff details are not a substitute for patient identifiers and the specimen description.",
+          "Correct: patient identifiers plus the specimen name and site are required for safe pathology results."
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "phase": "closing",
+      "title": "Closing",
+      "narrative": "The ports are removed under direct vision and the surgeon is ready to close the umbilical fascia.",
+      "subtopic": "I.B.4",
+      "question": {
+        "stem": "What must happen before the fascia is closed?",
+        "options": [
+          "Remove the dispersive (grounding) pad from the patient",
+          "Count sponges, sharps and instruments with the circulator",
+          "Apply the dressings to the port sites",
+          "Break down the back table"
+        ],
+        "answer": 1,
+        "explanation": "A closing count is done before a cavity or fascial layer is closed, because laparoscopic cases still use sponges and sharps.",
+        "optionRationales": [
+          "Incorrect: the dispersive pad is removed at the end of the case, after the skin is closed.",
+          "Correct: counts are done before closing a cavity so a missing item can be found before the layer is closed.",
+          "Incorrect: dressings go on after skin closure.",
+          "Incorrect: the sterile field stays intact until the patient has left the room."
+        ]
+      }
+    }
+  ]
+}

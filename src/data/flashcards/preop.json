@@ -1,0 +1,27 @@
+[
+  {
+    "id": "PRE-F-0001",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "kind": "term",
+    "front": "Closed gloving",
+    "back": "Gloving method in which the hands stay inside the gown sleeves until the gloves are on. The scrub uses it for their own first gloving."
+  },
+  {
+    "id": "PRE-F-0002",
+    "category": "preop",
+    "subtopic": "I.A.11",
+    "kind": "term",
+    "front": "Event-related sterility",
+    "back": "A sterile package stays sterile until an event (tear, moisture, dropping, a broken seal) compromises it, not until a fixed date."
+  },
+  {
+    "id": "PRE-F-0003",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "kind": "procedure",
+    "front": "Lithotomy position",
+    "back": "Supine with legs raised and abducted in stirrups. Used for perineal, vaginal and rectal procedures.",
+    "extra": "Raise and lower both legs slowly and together. Pad the lateral knee (peroneal nerve)."
+  }
+]

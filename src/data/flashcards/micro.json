@@ -1,0 +1,28 @@
+[
+  {
+    "id": "MIC-F-0001",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "kind": "term",
+    "front": "Obligate anaerobe",
+    "back": "Organism that cannot survive in the presence of oxygen (e.g. Clostridium species).",
+    "extra": "Clostridium: gas gangrene, tetanus, C. diff"
+  },
+  {
+    "id": "MIC-F-0002",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "kind": "term",
+    "front": "Gram-positive",
+    "back": "Bacteria with a thick peptidoglycan cell wall that keeps the crystal violet dye, so they stain purple.",
+    "extra": "Gram-negative: thin wall plus outer membrane, stain pink/red"
+  },
+  {
+    "id": "MIC-F-0003",
+    "category": "micro",
+    "subtopic": "III.B.1.e",
+    "kind": "term",
+    "front": "Class II wound",
+    "back": "Clean-contaminated: the respiratory, alimentary, genital or urinary tract is entered under controlled conditions."
+  }
+]

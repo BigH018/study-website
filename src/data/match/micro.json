@@ -1,0 +1,52 @@
+[
+  {
+    "id": "MIC-M-001",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "kind": "sort",
+    "title": "Gram stain",
+    "instructions": "Sort each organism by its Gram reaction.",
+    "buckets": [
+      {
+        "id": "pos",
+        "label": "Gram-positive (purple)"
+      },
+      {
+        "id": "neg",
+        "label": "Gram-negative (pink)"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "label": "Staphylococcus aureus",
+        "bucket": "pos"
+      },
+      {
+        "id": "i2",
+        "label": "Streptococcus pyogenes",
+        "bucket": "pos"
+      },
+      {
+        "id": "i3",
+        "label": "Clostridium perfringens",
+        "bucket": "pos"
+      },
+      {
+        "id": "i4",
+        "label": "Escherichia coli",
+        "bucket": "neg"
+      },
+      {
+        "id": "i5",
+        "label": "Pseudomonas aeruginosa",
+        "bucket": "neg"
+      },
+      {
+        "id": "i6",
+        "label": "Klebsiella pneumoniae",
+        "bucket": "neg"
+      }
+    ]
+  }
+]

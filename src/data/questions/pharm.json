@@ -1,0 +1,77 @@
+[
+  {
+    "id": "PHA-Q-0001",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "Shortly after induction with sevoflurane and succinylcholine, the patient develops masseter (jaw) rigidity, rising end-tidal CO₂ and tachycardia. Which drug should the team prepare immediately?",
+    "options": [
+      "Dantrolene sodium",
+      "Protamine sulfate",
+      "Naloxone",
+      "Neostigmine"
+    ],
+    "answer": 0,
+    "explanation": "These are early signs of malignant hyperthermia. Dantrolene is the specific treatment because it reduces calcium release in skeletal muscle.",
+    "optionRationales": [
+      "Correct: dantrolene treats malignant hyperthermia, which is triggered by volatile anesthetics and succinylcholine.",
+      "Incorrect: protamine reverses heparin and has no role in malignant hyperthermia.",
+      "Incorrect: naloxone reverses opioids, which are not the trigger here.",
+      "Incorrect: neostigmine reverses non-depolarizing neuromuscular blockers. It does not treat a hypermetabolic crisis."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia complications – malignant hyperthermia",
+    "tags": [
+      "sample"
+    ]
+  },
+  {
+    "id": "PHA-Q-0002",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "difficulty": 2,
+    "stem": "Why can a larger total dose of lidocaine be given when it is combined with epinephrine?",
+    "options": [
+      "Epinephrine breaks down lidocaine in the liver so it becomes less toxic",
+      "Epinephrine dilutes the lidocaine to a weaker concentration",
+      "Epinephrine makes the kidneys excrete lidocaine faster",
+      "Epinephrine constricts blood vessels, slowing lidocaine’s absorption into the bloodstream"
+    ],
+    "answer": 3,
+    "explanation": "Vasoconstriction keeps the local anesthetic at the site longer and lowers peak blood levels, which raises the maximum safe dose and lengthens its effect.",
+    "optionRationales": [
+      "Incorrect: epinephrine does not make the liver break down lidocaine.",
+      "Incorrect: premixed epinephrine does not meaningfully dilute the lidocaine; the concentration is stated on the label.",
+      "Incorrect: epinephrine does not speed up excretion of lidocaine by the kidneys.",
+      "Correct: slower absorption keeps blood levels lower, so more drug can be used safely."
+    ],
+    "reference": "Fuller – Surgical Technology, local anesthetics",
+    "tags": [
+      "sample"
+    ]
+  },
+  {
+    "id": "PHA-Q-0003",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 2,
+    "stem": "The surgeon asks for 30 mL of 1% lidocaine. How many milligrams of lidocaine is this?",
+    "options": [
+      "3 mg",
+      "30 mg",
+      "300 mg",
+      "3,000 mg"
+    ],
+    "answer": 2,
+    "explanation": "A 1% solution is 1 g per 100 mL = 10 mg/mL. So 30 mL × 10 mg/mL = 300 mg.",
+    "optionRationales": [
+      "Incorrect: this is out by a factor of 100.",
+      "Incorrect: this treats 1% as 1 mg/mL instead of 10 mg/mL.",
+      "Correct: 1% = 10 mg/mL, and 30 × 10 = 300 mg.",
+      "Incorrect: this treats 1% as 100 mg/mL."
+    ],
+    "reference": "Fuller – Surgical Technology, pharmacology – drug calculations",
+    "tags": [
+      "sample"
+    ]
+  }
+]

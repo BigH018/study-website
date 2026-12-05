@@ -1,0 +1,77 @@
+[
+  {
+    "id": "MIC-Q-0001",
+    "category": "micro",
+    "subtopic": "III.B.1.e",
+    "difficulty": 2,
+    "stem": "A patient has an elective cholecystectomy. The biliary tract is entered under controlled conditions with no unusual contamination. How is this wound classified?",
+    "options": [
+      "Class I – Clean",
+      "Class II – Clean-contaminated",
+      "Class III – Contaminated",
+      "Class IV – Dirty/infected"
+    ],
+    "answer": 1,
+    "explanation": "Entering the respiratory, alimentary, genital or urinary tract under controlled conditions, with no unusual contamination, makes a wound Class II (clean-contaminated).",
+    "optionRationales": [
+      "Incorrect: Class I wounds do not enter the respiratory, alimentary, genital or urinary tracts.",
+      "Correct: the biliary tract is part of the alimentary tract and was entered under controlled conditions.",
+      "Incorrect: Class III needs gross spillage from the GI tract, a major break in sterile technique, or an open fresh traumatic wound.",
+      "Incorrect: Class IV involves existing infection, a perforated viscus or an old traumatic wound with dead (devitalised) tissue."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical wound classification",
+    "tags": [
+      "sample"
+    ]
+  },
+  {
+    "id": "MIC-Q-0002",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "difficulty": 2,
+    "stem": "A farm worker with a deep crush injury to the leg, contaminated with soil, develops crepitus (a crackling feel under the skin) and foul-smelling, brownish drainage. Which organism is most likely responsible?",
+    "options": [
+      "Staphylococcus aureus",
+      "Streptococcus pyogenes",
+      "Escherichia coli",
+      "Clostridium perfringens"
+    ],
+    "answer": 3,
+    "explanation": "Gas gangrene is caused by Clostridium perfringens, a spore-forming anaerobe from soil that thrives in deep, poorly oxygenated wounds and produces gas in tissue.",
+    "optionRationales": [
+      "Incorrect: S. aureus causes pus-forming wound infections and abscesses, but it does not typically produce gas in tissue.",
+      "Incorrect: S. pyogenes can cause rapidly spreading necrotizing infection, but it does not form spores, does not come from soil and does not usually produce tissue gas.",
+      "Incorrect: E. coli is a gut organism linked to GI and urinary sources, not to soil-contaminated crush wounds with crepitus.",
+      "Correct: anaerobic, spore-forming, found in soil, and gas-producing: the classic cause of gas gangrene."
+    ],
+    "reference": "Fuller – Surgical Technology, microbiology – pathogenic bacteria",
+    "tags": [
+      "sample"
+    ]
+  },
+  {
+    "id": "MIC-Q-0003",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "difficulty": 2,
+    "stem": "A heavily contaminated traumatic wound is left open and packed for several days. Once there is no sign of infection, the surgeon closes it. What is this type of healing called?",
+    "options": [
+      "First intention (primary union)",
+      "Second intention (granulation)",
+      "Third intention (delayed primary closure)",
+      "First intention with retention sutures"
+    ],
+    "answer": 2,
+    "explanation": "Leaving a contaminated wound open, then closing it once infection is ruled out, is healing by third intention (delayed primary closure).",
+    "optionRationales": [
+      "Incorrect: first intention means the wound edges are brought together at the time of surgery, which did not happen here.",
+      "Incorrect: second intention means the wound is left to fill with granulation tissue and is never sutured closed.",
+      "Correct: the wound is closed after a delay, once the risk of infection has dropped.",
+      "Incorrect: retention sutures add support to a primary closure. They do not describe a planned delay before closing."
+    ],
+    "reference": "Fuller – Surgical Technology, wound healing",
+    "tags": [
+      "sample"
+    ]
+  }
+]

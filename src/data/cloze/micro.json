@@ -1,0 +1,35 @@
+[
+  {
+    "id": "MIC-C-0001",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "text": "Bacteria that stain purple with the Gram stain are called Gram-___.",
+    "answers": [
+      "positive"
+    ],
+    "explanation": "Their thick peptidoglycan wall keeps the crystal violet dye."
+  },
+  {
+    "id": "MIC-C-0002",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "text": "A wound left open to fill in with granulation tissue heals by ___ intention.",
+    "answers": [
+      "second",
+      "secondary",
+      "2nd"
+    ],
+    "explanation": "First = edges brought together; third = delayed primary closure."
+  },
+  {
+    "id": "MIC-C-0003",
+    "category": "micro",
+    "subtopic": "III.B.1.c",
+    "text": "Halsted’s principles include gentle tissue handling, strict asepsis and careful ___ (control of bleeding).",
+    "answers": [
+      "hemostasis",
+      "haemostasis"
+    ],
+    "explanation": "Also: preserving blood supply, removing dead tissue, eliminating dead space and avoiding tension."
+  }
+]

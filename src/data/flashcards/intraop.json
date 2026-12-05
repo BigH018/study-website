@@ -1,0 +1,26 @@
+[
+  {
+    "id": "INT-F-0001",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Kocher (Ochsner) clamp",
+    "back": "Heavy straight or curved clamp with 1×2 teeth at the tip. Grasps tough tissue such as fascia."
+  },
+  {
+    "id": "INT-F-0002",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Metzenbaum scissors",
+    "back": "Long, fine dissecting scissors for delicate tissue. Never used to cut suture."
+  },
+  {
+    "id": "INT-F-0003",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Poole suction tip",
+    "back": "Abdominal suction with a perforated outer sleeve, which stops bowel or omentum being sucked in. Used for large volumes of fluid."
+  }
+]

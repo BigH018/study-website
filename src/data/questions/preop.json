@@ -1,0 +1,77 @@
+[
+  {
+    "id": "PRE-Q-0001",
+    "category": "preop",
+    "subtopic": "I.A.11",
+    "difficulty": 2,
+    "stem": "While opening supplies for a total knee arthroplasty, you notice a small puncture in the outer wrapper of a peel pack. Its internal chemical indicator has changed colour correctly. What should you do?",
+    "options": [
+      "Open it onto the field, because the internal indicator confirms the item is sterile",
+      "Cover the puncture with sterile tape and present the item to the scrub",
+      "Consider the item contaminated, set it aside and obtain a replacement",
+      "Open it only after the surgeon has been told and agrees to use it"
+    ],
+    "answer": 2,
+    "explanation": "Sterility is event-related: any breach in package integrity means the contents are considered contaminated, whatever the indicator shows.",
+    "optionRationales": [
+      "Incorrect: a chemical indicator only shows the package was exposed to sterilizing conditions. It cannot show that sterility was kept after the package was damaged.",
+      "Incorrect: taping over a breach does not restore the barrier; microorganisms may already have entered the package.",
+      "Correct: a puncture is an event that compromises sterility, so the item is removed from use and replaced.",
+      "Incorrect: a surgeon cannot make a compromised item sterile. Package integrity is a standard of aseptic technique, not a preference."
+    ],
+    "reference": "Fuller – Surgical Technology, sterile packaging and event-related sterility",
+    "tags": [
+      "sample"
+    ]
+  },
+  {
+    "id": "PRE-Q-0002",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "A patient is being placed in the lithotomy position for a vaginal hysterectomy. Which action best protects the patient from hip and nerve injury?",
+    "options": [
+      "Raise and lower both legs slowly and at the same time, using two team members",
+      "Raise one leg fully into its stirrup before starting the other leg",
+      "Rest the outer side of each knee firmly against the stirrup post",
+      "Lower the legs quickly at the end of the case to restore circulation"
+    ],
+    "answer": 0,
+    "explanation": "Moving both legs slowly and together avoids strain on the hips and lumbosacral area, and slow lowering prevents a sudden drop in blood pressure.",
+    "optionRationales": [
+      "Correct: synchronised, slow movement by two people prevents hip dislocation, muscle strain and sudden blood-pressure changes.",
+      "Incorrect: lifting one leg at a time twists the pelvis and strains the lumbosacral joint and hip.",
+      "Incorrect: pressure on the lateral knee compresses the common peroneal (fibular) nerve, which can cause foot drop.",
+      "Incorrect: lowering the legs quickly lets blood pool in them suddenly, which can cause severe hypotension."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning – lithotomy",
+    "tags": [
+      "sample"
+    ]
+  },
+  {
+    "id": "PRE-Q-0003",
+    "category": "preop",
+    "subtopic": "I.A.27",
+    "difficulty": 1,
+    "stem": "During the time out before a right inguinal hernia repair, the scrubbed surgical technologist notices that the signed consent says \"left inguinal hernia repair\". What should the surgical technologist do?",
+    "options": [
+      "Say nothing, because checking the consent is the circulator’s job",
+      "Let the incision go ahead and mention the problem after the case",
+      "Mark the right groin with a sterile marker so the case can continue",
+      "Speak up at once so the procedure stops until the mismatch is resolved"
+    ],
+    "answer": 3,
+    "explanation": "Under the Universal Protocol every team member is responsible for raising a discrepancy, and the procedure does not start until it is resolved.",
+    "optionRationales": [
+      "Incorrect: the time out is a shared team check; any member who sees a problem must speak up.",
+      "Incorrect: the whole purpose of the time out is to catch errors before incision. Raising it afterwards is too late.",
+      "Incorrect: the scrub does not resolve a consent problem by marking the site. The surgeon and team must confirm the correct procedure and consent.",
+      "Correct: anyone on the team can and should stop the process until the side and consent match."
+    ],
+    "reference": "The Joint Commission Universal Protocol; Fuller – Surgical Technology, patient safety",
+    "tags": [
+      "sample"
+    ]
+  }
+]

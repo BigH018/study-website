@@ -1,0 +1,37 @@
+[
+  {
+    "id": "POS-C-0001",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "text": "For quantitative blood loss, 1 gram of weight is counted as 1 ___ of blood.",
+    "answers": [
+      "mL",
+      "milliliter",
+      "millilitre",
+      "cc"
+    ],
+    "explanation": "Subtract the dry sponge weight first."
+  },
+  {
+    "id": "POS-C-0002",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "text": "Used needles and blades go into a puncture-resistant ___ container.",
+    "answers": [
+      "sharps"
+    ],
+    "explanation": "Close it when it is about ¾ full."
+  },
+  {
+    "id": "POS-C-0003",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "text": "Drapes are removed by rolling the soiled side ___ and away from the incision.",
+    "answers": [
+      "inward",
+      "in",
+      "inwards"
+    ],
+    "explanation": "This contains contamination and protects the dressing."
+  }
+]

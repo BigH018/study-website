@@ -1,0 +1,37 @@
+[
+  {
+    "id": "ADM-M-001",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "kind": "match",
+    "title": "Legal terms",
+    "instructions": "Match each legal term to its meaning.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "Res ipsa loquitur",
+        "right": "The injury itself shows negligence occurred"
+      },
+      {
+        "id": "p2",
+        "left": "Respondeat superior",
+        "right": "The employer is liable for an employee’s acts"
+      },
+      {
+        "id": "p3",
+        "left": "Battery",
+        "right": "Touching a patient without consent"
+      },
+      {
+        "id": "p4",
+        "left": "Negligence",
+        "right": "Failing to act as a reasonably prudent person would"
+      },
+      {
+        "id": "p5",
+        "left": "Sentinel event",
+        "right": "Unexpected occurrence causing death or serious harm"
+      }
+    ]
+  }
+]

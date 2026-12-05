@@ -1,0 +1,133 @@
+{
+  "id": "CASE-002",
+  "title": "Cesarean section",
+  "specialty": "Obstetrics",
+  "summary": "A 31-year-old at 39 weeks with a breech presentation is scheduled for a planned (elective) cesarean section under spinal anesthesia.",
+  "categories": [
+    "preop",
+    "intraop",
+    "postop"
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "phase": "positioning-prep",
+      "title": "Positioning",
+      "narrative": "After the spinal anesthetic is placed, the patient is positioned supine and a wedge is placed under her right hip.",
+      "subtopic": "I.A.21",
+      "question": {
+        "stem": "What is the purpose of the wedge under the right hip?",
+        "options": [
+          "It gives the surgeon a better view of the bladder",
+          "It prevents a pressure injury over the sacrum",
+          "It tilts the uterus to the left, off the inferior vena cava",
+          "It makes the urinary catheter easier to insert"
+        ],
+        "answer": 2,
+        "explanation": "Left uterine displacement takes the weight of the pregnant uterus off the inferior vena cava and aorta, preventing supine hypotensive syndrome.",
+        "optionRationales": [
+          "Incorrect: the wedge is not placed for surgical exposure.",
+          "Incorrect: sacral padding protects pressure points; the wedge is for blood flow.",
+          "Correct: lifting the uterus off the IVC keeps venous return, and so maternal blood pressure and placental blood flow, normal.",
+          "Incorrect: catheterization is not the reason for the wedge."
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "phase": "procedure",
+      "title": "Delivery",
+      "narrative": "The uterus has been opened through a low transverse incision and the surgeon delivers the baby.",
+      "subtopic": "I.B.3",
+      "question": {
+        "stem": "What should be ready to hand to the surgeon immediately after the baby is delivered?",
+        "options": [
+          "A bladder blade",
+          "A Kocher clamp",
+          "A bulb syringe for the baby’s mouth and nose",
+          "A laparotomy sponge"
+        ],
+        "answer": 2,
+        "explanation": "The bulb syringe clears secretions from the newborn’s mouth, then nose, right after delivery.",
+        "optionRationales": [
+          "Incorrect: the bladder blade is used before the uterine incision to protect the bladder.",
+          "Incorrect: Kocher clamps are not used for the newborn’s airway.",
+          "Correct: suctioning the mouth then the nose clears the airway as the baby takes its first breaths.",
+          "Incorrect: sponges are used for the uterus and wound, not the newborn’s airway."
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "phase": "procedure",
+      "title": "The umbilical cord",
+      "narrative": "The baby is delivered and the surgeon is ready to clamp the cord.",
+      "subtopic": "I.B.13",
+      "question": {
+        "stem": "How many clamps are placed on the umbilical cord before it is cut?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "answer": 1,
+        "explanation": "Two clamps are placed and the cord is cut between them, so neither the baby’s end nor the placental end bleeds.",
+        "optionRationales": [
+          "Incorrect: with one clamp, the end that isn’t clamped would bleed.",
+          "Correct: the cord is cut between two clamps.",
+          "Incorrect: a third clamp is sometimes added for cord blood sampling, but the standard is two.",
+          "Incorrect: four clamps are not standard."
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "phase": "counts",
+      "title": "Counts",
+      "narrative": "The placenta has been delivered and the surgeon is preparing to close the uterus.",
+      "subtopic": "I.B.4",
+      "question": {
+        "stem": "When is the extra count done during a cesarean section?",
+        "options": [
+          "Before the uterus is closed",
+          "Before the skin incision is made",
+          "After the skin is closed",
+          "Only if a sponge is suspected missing"
+        ],
+        "answer": 0,
+        "explanation": "In a cesarean section a count is done before closing the uterus (a cavity inside a cavity), as well as the usual closing counts.",
+        "optionRationales": [
+          "Correct: the uterus is a cavity in its own right, so it is counted before closure.",
+          "Incorrect: the baseline count is done before incision, but that is not the extra count.",
+          "Incorrect: a count after skin closure is the final count, not the extra one.",
+          "Incorrect: counts are routine, not only done when an item is suspected missing."
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "phase": "postop",
+      "title": "Blood loss",
+      "narrative": "The skin is closed and the team is calculating blood loss before transfer to recovery.",
+      "subtopic": "I.C.5",
+      "question": {
+        "stem": "Which method gives the most accurate (quantitative) blood loss?",
+        "options": [
+          "A visual estimate of the sponges and the suction canister",
+          "Counting the number of soiled sponges",
+          "Weighing the sponges and measuring the canister, then subtracting amniotic fluid and irrigation",
+          "Measuring only the suction canister volume"
+        ],
+        "answer": 2,
+        "explanation": "QBL uses weighing (1 g ≈ 1 mL) and measured volumes, and subtracts non-blood fluids such as amniotic fluid and irrigation.",
+        "optionRationales": [
+          "Incorrect: visual estimates often underestimate blood loss.",
+          "Incorrect: the number of sponges says nothing about how much blood each one holds.",
+          "Correct: measuring and subtracting non-blood fluids gives the most accurate figure.",
+          "Incorrect: the canister misses the blood in sponges and includes amniotic fluid."
+        ]
+      }
+    }
+  ]
+}

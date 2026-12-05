@@ -1,0 +1,36 @@
+[
+  {
+    "id": "PHA-C-0001",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "text": "The drug of choice for malignant hyperthermia is ___.",
+    "answers": [
+      "dantrolene",
+      "dantrolene sodium",
+      "Dantrium",
+      "Ryanodex"
+    ],
+    "explanation": "It reduces calcium release from the sarcoplasmic reticulum."
+  },
+  {
+    "id": "PHA-C-0002",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "text": "Heparin is reversed with ___ sulfate.",
+    "answers": [
+      "protamine"
+    ],
+    "explanation": "The anesthesia provider gives it slowly IV."
+  },
+  {
+    "id": "PHA-C-0003",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "text": "A 1% solution contains ___ mg of drug per mL.",
+    "answers": [
+      "10",
+      "ten"
+    ],
+    "explanation": "1 g / 100 mL = 1000 mg / 100 mL = 10 mg/mL."
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "ANA-F-0001",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "kind": "term",
+    "front": "Hepatocystic (Calot’s) triangle",
+    "back": "Bordered by the cystic duct, common hepatic duct and inferior surface of the liver. Contains the cystic artery."
+  },
+  {
+    "id": "ANA-F-0002",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "-ostomy",
+    "back": "Surgical creation of an opening or connection (anastomosis), e.g. colostomy, choledochojejunostomy.",
+    "extra": "-ectomy = removal · -otomy = incision into"
+  },
+  {
+    "id": "ANA-F-0003",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "kind": "fact",
+    "front": "Nerve at risk in a posterior hip approach",
+    "back": "Sciatic nerve. It passes behind the hip joint, below the piriformis."
+  }
+]

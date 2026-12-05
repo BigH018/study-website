@@ -1,0 +1,34 @@
+[
+  {
+    "id": "EQP-C-0001",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "text": "The biological indicator organism for steam sterilization is Geobacillus ___.",
+    "answers": [
+      "stearothermophilus"
+    ],
+    "explanation": "Its heat-resistant spores make it the challenge organism for steam."
+  },
+  {
+    "id": "EQP-C-0002",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "text": "The daily air-removal test for a pre-vacuum steam sterilizer is the ___ test.",
+    "answers": [
+      "Bowie-Dick",
+      "Bowie Dick",
+      "BowieDick"
+    ],
+    "explanation": "It is run in an empty chamber before the first load of the day."
+  },
+  {
+    "id": "EQP-C-0003",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "text": "Instruments are wiped during a case with sterile ___, not saline, to prevent pitting and corrosion.",
+    "answers": [
+      "water"
+    ],
+    "explanation": "Saline’s salt corrodes stainless steel."
+  }
+]

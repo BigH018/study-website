@@ -1,0 +1,77 @@
+[
+  {
+    "id": "INT-Q-0001",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 2,
+    "stem": "During the closing count for an open laparotomy, you and the circulator find that one laparotomy sponge is missing. The peritoneum is still open. What is the most appropriate first action?",
+    "options": [
+      "Let closure continue and ask for an x-ray once the patient reaches PACU",
+      "Tell the surgeon right away so the wound can be searched before closure continues",
+      "Recount just the sponges on the back table, without saying anything to the team",
+      "Finish the case and then fill out an incident report about the discrepancy"
+    ],
+    "answer": 1,
+    "explanation": "A count discrepancy is reported to the surgeon immediately so the wound and field can be searched before the cavity is closed.",
+    "optionRationales": [
+      "Incorrect: waiting until PACU means the patient might need to return to surgery. An x-ray is used only if a thorough search fails.",
+      "Correct: the surgeon is told at once so the wound can be explored while it is still open, along with a search of the field, floor and waste.",
+      "Incorrect: a quiet recount alone delays the wound search, and the surgeon must be told about any discrepancy.",
+      "Incorrect: documentation is required, but it never replaces actively searching for the missing item before closure."
+    ],
+    "reference": "AORN Guideline for prevention of retained surgical items; Fuller – Surgical Technology, counts",
+    "tags": [
+      "sample"
+    ]
+  },
+  {
+    "id": "INT-Q-0002",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "The surgeon is ready to close the fascia of a midline laparotomy and wants a suture that will hold its strength for several weeks. Which suture is most appropriate?",
+    "options": [
+      "3-0 plain gut",
+      "4-0 poliglecaprone 25 (Monocryl)",
+      "1 polydioxanone (PDS)",
+      "2-0 chromic gut"
+    ],
+    "answer": 2,
+    "explanation": "Fascia needs long-lasting support. Size 1 polydioxanone is a slowly absorbed monofilament that keeps useful strength for about 6 weeks.",
+    "optionRationales": [
+      "Incorrect: plain gut is absorbed quickly and loses its strength in about a week. It is used for superficial vessels or mucosa, not fascia.",
+      "Incorrect: poliglecaprone is a fine, short-term absorbable suture used mainly for subcuticular skin closure, and it loses most of its strength within 2–3 weeks.",
+      "Correct: PDS is a heavy, slowly absorbable monofilament that keeps its strength long enough for fascia to heal.",
+      "Incorrect: chromic gut lasts only slightly longer than plain gut (about 2–3 weeks) and is too weak and short-lived for abdominal fascia."
+    ],
+    "reference": "Fuller – Surgical Technology, suture materials and wound closure",
+    "tags": [
+      "sample"
+    ]
+  },
+  {
+    "id": "INT-Q-0003",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 2,
+    "stem": "During a breast procedure, the surgeon removes a sentinel lymph node and asks for a frozen section. How should you prepare the specimen?",
+    "options": [
+      "Place it in 10% formalin so the tissue is preserved for pathology",
+      "Place it in sterile water in a sealed, labelled container",
+      "Keep it on the back table and send it with the other specimens at the end",
+      "Send it fresh, with no preservative, to pathology right away"
+    ],
+    "answer": 3,
+    "explanation": "A frozen section is done on fresh tissue during the operation, so it is sent immediately without formalin.",
+    "optionRationales": [
+      "Incorrect: formalin fixes the tissue, so the pathologist can no longer freeze and cut it for a quick diagnosis.",
+      "Incorrect: water is hypotonic and makes cells swell and burst (lyse), which ruins the sample.",
+      "Incorrect: the surgeon is waiting for the result to decide the next steps, so the specimen must go at once.",
+      "Correct: fresh tissue goes straight to pathology so it can be frozen and read while the patient is still under anesthesia."
+    ],
+    "reference": "Fuller – Surgical Technology, specimen handling",
+    "tags": [
+      "sample"
+    ]
+  }
+]

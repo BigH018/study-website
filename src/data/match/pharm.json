@@ -1,0 +1,42 @@
+[
+  {
+    "id": "PHA-M-001",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "kind": "match",
+    "title": "Drugs and their actions",
+    "instructions": "Match each drug to what it does.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "Dantrolene",
+        "right": "Treats malignant hyperthermia"
+      },
+      {
+        "id": "p2",
+        "left": "Protamine sulfate",
+        "right": "Reverses heparin"
+      },
+      {
+        "id": "p3",
+        "left": "Naloxone (Narcan)",
+        "right": "Reverses opioids"
+      },
+      {
+        "id": "p4",
+        "left": "Neostigmine",
+        "right": "Reverses non-depolarizing muscle relaxants"
+      },
+      {
+        "id": "p5",
+        "left": "Succinylcholine",
+        "right": "Depolarizing neuromuscular blocker"
+      },
+      {
+        "id": "p6",
+        "left": "Bupivacaine (Marcaine)",
+        "right": "Long-acting local anesthetic"
+      }
+    ]
+  }
+]

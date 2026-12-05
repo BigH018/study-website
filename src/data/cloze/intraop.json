@@ -1,0 +1,35 @@
+[
+  {
+    "id": "INT-C-0001",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "text": "A ___ suction tip has a perforated outer sleeve, so it can remove large volumes of fluid in the abdomen without sucking in tissue.",
+    "answers": [
+      "Poole",
+      "Poole suction"
+    ],
+    "explanation": "Compare with the Yankauer (tonsil) tip, used for the mouth and throat."
+  },
+  {
+    "id": "INT-C-0002",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "text": "Fascia is grasped with a ___ clamp, which has 1×2 teeth at its tip.",
+    "answers": [
+      "Kocher",
+      "Ochsner",
+      "Kocher-Ochsner"
+    ],
+    "explanation": "The teeth give a secure grip on tough tissue."
+  },
+  {
+    "id": "INT-C-0003",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "text": "A specimen for frozen section is sent to pathology ___, with no preservative.",
+    "answers": [
+      "fresh"
+    ],
+    "explanation": "Formalin would fix the tissue so it could not be frozen."
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "PRE-C-0001",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "text": "If hair at the operative site must be removed, it is removed with ___ rather than a razor.",
+    "answers": [
+      "clippers",
+      "clipper",
+      "electric clippers"
+    ],
+    "explanation": "Razors cause micro-cuts that raise the risk of surgical site infection."
+  },
+  {
+    "id": "PRE-C-0002",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "text": "The back of a surgical gown is considered ___, even if it is a wraparound gown.",
+    "answers": [
+      "unsterile",
+      "nonsterile",
+      "non-sterile",
+      "not sterile"
+    ],
+    "explanation": "Only the front, from chest to sterile-field level, and the sleeves are considered sterile."
+  },
+  {
+    "id": "PRE-C-0003",
+    "category": "preop",
+    "subtopic": "I.A.27",
+    "text": "The final pause before incision, when the whole team confirms patient, procedure and site, is called the ___.",
+    "answers": [
+      "time out",
+      "timeout",
+      "time-out"
+    ],
+    "explanation": "It is part of the Universal Protocol."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ADM-F-0001",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "kind": "term",
+    "front": "Res ipsa loquitur",
+    "back": "\"The thing speaks for itself.\" Negligence is inferred because the injury could not happen without it (e.g. a retained sponge)."
+  },
+  {
+    "id": "ADM-F-0002",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "kind": "fact",
+    "front": "RACE",
+    "back": "Fire response: Rescue, Alarm, Contain (confine), Extinguish/Evacuate."
+  },
+  {
+    "id": "ADM-F-0003",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "kind": "fact",
+    "front": "PASS",
+    "back": "Using an extinguisher: Pull the pin, Aim at the base, Squeeze the handle, Sweep side to side."
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "POS-M-001",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "kind": "sort",
+    "title": "Where does it go?",
+    "instructions": "Sort each item from a finished case into the correct disposal route.",
+    "buckets": [
+      {
+        "id": "sh",
+        "label": "Sharps container"
+      },
+      {
+        "id": "bio",
+        "label": "Biohazard (red) bag"
+      },
+      {
+        "id": "reg",
+        "label": "Regular trash"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "label": "Used suture needles",
+        "bucket": "sh"
+      },
+      {
+        "id": "i2",
+        "label": "Scalpel blades",
+        "bucket": "sh"
+      },
+      {
+        "id": "i3",
+        "label": "Blood-saturated lap sponges",
+        "bucket": "bio"
+      },
+      {
+        "id": "i4",
+        "label": "Drapes soaked with blood",
+        "bucket": "bio"
+      },
+      {
+        "id": "i5",
+        "label": "Clean outer packaging wrappers",
+        "bucket": "reg"
+      },
+      {
+        "id": "i6",
+        "label": "Paper glove wrappers",
+        "bucket": "reg"
+      }
+    ]
+  }
+]

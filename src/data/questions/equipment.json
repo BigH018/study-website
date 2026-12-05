@@ -1,0 +1,77 @@
+[
+  {
+    "id": "EQP-Q-0001",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "You place a biological indicator in the first steam sterilizer load of the day. Which organism’s spores does it contain?",
+    "options": [
+      "Bacillus atrophaeus",
+      "Staphylococcus aureus",
+      "Geobacillus stearothermophilus",
+      "Clostridium tetani"
+    ],
+    "answer": 2,
+    "explanation": "Geobacillus stearothermophilus spores are very resistant to moist heat, so they are the challenge organism for steam sterilization.",
+    "optionRationales": [
+      "Incorrect: Bacillus atrophaeus is the indicator organism for ethylene oxide and dry heat, not steam.",
+      "Incorrect: S. aureus does not form spores and is easily killed, so it would not prove the cycle worked.",
+      "Correct: G. stearothermophilus is the standard biological indicator for steam (and hydrogen peroxide gas plasma).",
+      "Incorrect: C. tetani forms spores, but it is a pathogen and is not used in commercial biological indicators."
+    ],
+    "reference": "Fuller – Surgical Technology, sterilization monitoring – biological indicators",
+    "tags": [
+      "sample"
+    ]
+  },
+  {
+    "id": "EQP-Q-0002",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "During a long orthopedic case, instruments on the Mayo stand are covered in blood. What should you use to wipe them on the field?",
+    "options": [
+      "Normal saline",
+      "Sterile water",
+      "Hydrogen peroxide",
+      "Povidone-iodine"
+    ],
+    "answer": 1,
+    "explanation": "Wiping instruments with sterile water during the case stops blood drying on them without damaging the steel.",
+    "optionRationales": [
+      "Incorrect: saline’s salt causes pitting and corrosion of stainless-steel instruments.",
+      "Correct: sterile water removes blood and debris without corroding the instruments.",
+      "Incorrect: hydrogen peroxide is not the standard point-of-use solution and can damage instrument finishes.",
+      "Incorrect: povidone-iodine is a skin antiseptic. It stains and corrodes instruments."
+    ],
+    "reference": "Fuller – Surgical Technology, care and handling of instruments",
+    "tags": [
+      "sample"
+    ]
+  },
+  {
+    "id": "EQP-Q-0003",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "While assembling a tray, you check the ratchet of a Kelly hemostat. Which test correctly checks the ratchet?",
+    "options": [
+      "Close it to the first ratchet tooth, hold it by the box lock and tap the tips gently on a hard surface; it should stay closed",
+      "Close it fully and check that the tips of the jaws meet evenly",
+      "Hold the closed jaws up to the light to look for gaps between the serrations",
+      "Oil the ratchet, then open and close it several times to feel for stiffness"
+    ],
+    "answer": 0,
+    "explanation": "A sound ratchet stays locked when the clamp is closed to the first tooth and tapped; if it springs open, the clamp goes for repair.",
+    "optionRationales": [
+      "Correct: this is the ratchet test. If the clamp springs open, the ratchet is worn and the instrument must be removed from service.",
+      "Incorrect: this checks jaw alignment, not whether the ratchet holds.",
+      "Incorrect: this checks that the jaws meet (approximation), not ratchet security.",
+      "Incorrect: lubrication is part of reprocessing and is done with instrument milk, not oil. It does not test whether the ratchet holds."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection",
+    "tags": [
+      "sample"
+    ]
+  }
+]

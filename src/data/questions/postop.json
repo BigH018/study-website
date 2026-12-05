@@ -1,0 +1,77 @@
+[
+  {
+    "id": "POS-Q-0001",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "difficulty": 1,
+    "stem": "The dressing has been applied at the end of an abdominal procedure. How should the drapes be removed?",
+    "options": [
+      "Pull them quickly toward the incision so the patient can be moved sooner",
+      "Peel them away from the incision, rolling the soiled side inward, while the dressing is held in place",
+      "Leave them on the patient until they arrive in the PACU",
+      "Take them off before the dressing goes on, so the skin can be cleaned"
+    ],
+    "answer": 1,
+    "explanation": "Drapes are removed gently away from the incision, with the soiled side rolled in, so the dressing is not disturbed and staff are not exposed to contamination.",
+    "optionRationales": [
+      "Incorrect: pulling toward the incision can lift the dressing and drag contaminated drape across the wound.",
+      "Correct: rolling the drapes inward and away from the incision protects the dressing and contains blood and body fluids.",
+      "Incorrect: drapes are removed in the OR. Soiled drapes are not transferred with the patient.",
+      "Incorrect: the dressing is applied while the field is still sterile, before the drapes come off."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative care – drape removal",
+    "tags": [
+      "sample"
+    ]
+  },
+  {
+    "id": "POS-Q-0002",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "difficulty": 2,
+    "stem": "Ten used laparotomy sponges weigh 850 g together. Their combined dry weight is 350 g. No irrigation was used. About how much blood do the sponges contain?",
+    "options": [
+      "350 mL",
+      "850 mL",
+      "500 mL",
+      "1,200 mL"
+    ],
+    "answer": 2,
+    "explanation": "For quantitative blood loss, 1 g of weight equals about 1 mL of blood: 850 g − 350 g = 500 g, so about 500 mL.",
+    "optionRationales": [
+      "Incorrect: 350 g is the dry weight of the sponges, not the blood they hold.",
+      "Incorrect: 850 g is the total wet weight, which includes the sponges themselves.",
+      "Correct: wet weight minus dry weight gives the blood weight, and 1 g ≈ 1 mL.",
+      "Incorrect: this adds the dry weight to the wet weight instead of subtracting it."
+    ],
+    "reference": "AWHONN/ACOG quantitative blood loss guidance; Fuller – Surgical Technology, blood loss measurement",
+    "tags": [
+      "sample"
+    ]
+  },
+  {
+    "id": "POS-Q-0003",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "difficulty": 1,
+    "stem": "At the end of a case, a used scalpel blade is still on its knife handle. How should the surgical technologist deal with it?",
+    "options": [
+      "Remove it with a needle holder or blade remover, pointing it away from people, then place it in the sharps container",
+      "Slide it off with gloved fingers and drop it into the red biohazard bag",
+      "Leave it on the handle and send it to decontamination with the instruments",
+      "Put it back into its foil wrapper before throwing it in the regular trash"
+    ],
+    "answer": 0,
+    "explanation": "Blades are removed with an instrument or a single-handed blade remover, never with fingers, and go straight into a puncture-resistant sharps container.",
+    "optionRationales": [
+      "Correct: using an instrument or device keeps fingers away from the edge, and the sharps container is puncture-resistant.",
+      "Incorrect: fingers should never touch a used blade, and biohazard bags are not puncture-resistant.",
+      "Incorrect: an attached blade can injure decontamination staff. Sharps are removed at point of use.",
+      "Incorrect: re-wrapping a blade risks injury, and contaminated sharps never go in regular trash."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard; Fuller – Surgical Technology, sharps safety",
+    "tags": [
+      "sample"
+    ]
+  }
+]
