@@ -9,7 +9,9 @@ export function normalize(s: string): string {
     .replace(/[“”]/g, '"')
     .replace(/[‐-―−]/g, '-')
     .replace(/°/g, '')
-    .replace(/[^a-z0-9\s]/g, ' ') // strip punctuation incl. - ' " .
+    .replace(/(\d),(?=\d{3})/g, '$1') // thousands separators: 1,000 → 1000
+    .replace(/[^a-z0-9\s.]/g, ' ') // strip punctuation incl. - ' "
+    .replace(/\.(?!\d)/g, ' ') // keep decimal points (4.5, .5) so 45 never matches 4.5
     .replace(/\b(a|an|the)\b/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();

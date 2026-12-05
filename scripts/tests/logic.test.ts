@@ -66,6 +66,14 @@ describe('blueprint', () => {
 });
 
 describe('cloze matching', () => {
+  it('decimals are kept: 45 does not match 4.5, 1000 matches 1,000', () => {
+    assert.equal(isClozeMatch('45', ['4.5']), false);
+    assert.equal(isClozeMatch('4.5', ['4.5']), true);
+    assert.equal(isClozeMatch('5', ['0.5', '.5']), false);
+    assert.equal(isClozeMatch('0.5', ['0.5', '.5']), true);
+    assert.equal(isClozeMatch('1000', ['1,000']), true);
+    assert.equal(isClozeMatch('e.g. stapler', ['eg stapler']), true);
+  });
   it('normalises case, punctuation, articles', () => {
     assert.equal(normalize('  The Bowie-Dick  '), 'bowie dick');
     assert.ok(isClozeMatch('bowie dick', ['Bowie-Dick']));
