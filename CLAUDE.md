@@ -1,0 +1,558 @@
+# CLAUDE.md — CST Exam Study Site
+
+> **Resuming?** Read §12 "How to resume" first, then §10 for status.
+> **Rule:** at the end of every stage, and before ending any session, update this file: tick tasks (§10), update the file map (§4), content counts (§10), known issues (§11) and the next step (§12). Never let it go stale.
+> **Working agreement:** build in stages and **stop to check in with Harry after each stage**. Don't start the next stage without the go-ahead. **At the end of every stage:** update this file, then **git commit** (Harry approved per-stage commits on 2026-12-05).
+
+---
+
+## 1. Project overview
+
+- **What:** a free, mobile-first study website for one person (Harry's friend) preparing for the **NBSTSA Certified Surgical Technologist (CST)** exam.
+- **Exam date:** `src/config.ts` `EXAM_DATE` (default **2026-12-23**) is the default. If the friend picks a date in Settings (`progress.settings.examDate`), that **overrides** it. The **effective exam date** (`getExamDate(progress)` = override ?? default) is what the countdown, Daily Plan and readiness all use. Never read `EXAM_DATE` directly in UI code. The project started on 2026-12-05, leaving about 18 days of study.
+- **Goal:** pass the CST, i.e. **≥ 98 correct of 150 scored questions**. Every feature serves that goal: maximise retention of exam-weighted content in 18 days.
+- **Hosting:** GitHub Pages, a public but unlisted link (no SEO and not linked anywhere; add `<meta name="robots" content="noindex">`). URL: _TBD in Stage 5_.
+- **No backend.** All progress lives in the browser's `localStorage`. Export/import JSON moves it between devices.
+- **Primary device:** a phone. Desktop must work well too.
+
+## 2. Exam facts
+
+Source: [docs/content-outline.md](docs/content-outline.md), which summarises the NBSTSA ECO PDF plus the nbstsa.org pages.
+
+| Fact | Value |
+|---|---|
+| Questions | 175 (150 scored + 25 unscored pretest, randomly placed) |
+| Time | 4 hours |
+| Pass mark | 98 / 150 scored (effective 1/1/2024; previously 102) |
+| Format | Computer-based, single-best-answer multiple choice, 4 options (A–D) |
+
+### Categories
+
+The 8 categories map to the ECO sub-areas. Category `id`s are used in file names, IDs and code.
+
+| # | Category | id | ECO | Exam items | Bank target | Colour | ID prefix |
+|---|---|---|---|---|---|---|---|
+| 1 | Preoperative Care | `preop` | I.A | 19 | 200 | yellow `#EAB308` | `PRE` |
+| 2 | Intraoperative Procedures | `intraop` | I.B | 68 | 550 | red `#DC2626` | `INT` |
+| 3 | Postoperative Procedures | `postop` | I.C | 10 | 120 | orange `#EA580C` | `POS` |
+| 4 | Administrative & Personnel | `admin` | II.A | 7 | 100 | grey `#6B7280` | `ADM` |
+| 5 | Equipment, Sterilization & Maintenance | `equipment` | II.B | 16 | 180 | green `#16A34A` | `EQP` |
+| 6 | Anatomy & Physiology | `anatomy` | III.A | 18 | 200 | blue `#2563EB` | `ANA` |
+| 7 | Microbiology | `micro` | III.B | 6 | 80 | pink `#DB2777` | `MIC` |
+| 8 | Surgical Pharmacology | `pharm` | III.C | 6 | 80 | purple `#9333EA` | `PHA` |
+| | **Total** | | | **150** | **1510** | | |
+
+Yellow is light, so it needs dark text when used as a background. All category colours are used as accents (left border, chip, bar) with neutral text, so contrast stays AA.
+
+## 3. Tech stack and decisions
+
+| Choice | Why |
+|---|---|
+| **React + Vite + TypeScript** (`react-ts` template) | Fast dev server, tiny static build, and types guard the content schemas. |
+| **Tailwind CSS** (v4 via `@tailwindcss/vite`) | Quick mobile-first styling with consistent spacing and no CSS files to manage. |
+| **react-router-dom with `HashRouter`** | GitHub Pages has no SPA fallback. Hash URLs (`/#/practice`) survive refreshes and deep links. |
+| **`base: './'` in vite.config.ts** | Relative asset paths work under any repo name (`user.github.io/<anything>/`) because HashRouter never changes the real path. No repo name is hard-coded. Verify in Stage 5 with `npm run build && npm run preview`. |
+| **localStorage** via the `useProgress` hook | No backend or accounts, works offline once loaded. Wrapped in try/catch (private mode, quota). Schema is versioned with `migrate()`. |
+| **Lazy-loaded content** (`import.meta.glob(..., { import: 'default' })` → dynamic `import()`) | Each category's JSON is its own chunk, so the first paint stays small even with about 1500 questions. |
+| **react-markdown + remark-gfm** | Renders `src/notes/*.md`, including comparison tables. |
+| **Charts are hand-rolled SVG** | One small line chart (mock scores) doesn't justify a charting library. |
+| **Drag-and-drop:** `@dnd-kit/core` (touch, mouse and keyboard sensors) plus a **tap-to-select, tap-to-place** fallback | Drag is fiddly on phones, and tapping is always available. |
+| **Flashcard swipe:** own pointer-event handler | No gesture library needed for left/right swipe. |
+| **`tsx`** runs `scripts/*.ts` | The validation script imports the same `src/types.ts` and `src/config.ts`. |
+| **GitHub Actions → Pages** | Each push to `main` runs validate and build, then deploys. |
+
+Non-goals: accounts, a server, analytics, or service-worker/PWA (maybe later, see §11).
+
+## 4. File map
+
+Legend: ✅ exists · 🔜 planned (stage). **Keep this accurate as files are added.**
+
+```
+CLAUDE.md                         ✅ this file: project memory
+README.md                         ✅ (placeholder from old template; rewrite in Stage 1)
+index.html, script.js, style.css  ✅ OLD static template. Delete in Stage 1 (Vite's index.html replaces index.html)
+docs/
+  content-outline.md              ✅ ECO syllabus summary, subtopic codes, exam facts
+  review-log.md                   ✅ accuracy-review and fix log (Stage 4+)
+package.json, vite.config.ts,
+tsconfig*.json                    🔜 S1 Vite project config (vite base set in S5)
+index.html                        🔜 S1 Vite entry (noindex meta, viewport, theme-color)
+.github/workflows/deploy.yml      🔜 S5 validate, build and deploy to Pages
+scripts/
+  validate.ts                     🔜 S3 content validation (`npm run validate`)
+  merge-batch.ts                  🔜 S3 validates a batch file and appends it to a category JSON
+src/
+  main.tsx                        🔜 S1 entry, HashRouter
+  App.tsx                         🔜 S1 routes and layout (bottom nav on mobile, side nav on desktop)
+  index.css                       🔜 S1 Tailwind import and theme tokens
+  config.ts                       🔜 S1 EXAM_DATE, PASS_MARK, categories table, Leitner intervals, plan constants
+  types.ts                        🔜 S1 all TS types (see §5)
+  data/
+    questions/<cat>.json          🔜 S1 sample → S3 real (Question[])
+    flashcards/<cat>.json         🔜 S1/S3 (Flashcard[])
+    cloze/<cat>.json              🔜 S1/S3 (ClozeItem[])
+    match/<cat>.json              🔜 S1/S3 (MatchSet[])
+    cases/<case-id>.json          🔜 S1/S3 (CaseWalkthrough, one per file)
+  notes/<cat>.md                  🔜 S1 sample → S3 real study notes
+  lib/
+    content.ts                    🔜 S1 lazy loaders and in-memory cache: loadQuestions(cat), loadAllQuestions() ...
+    shuffle.ts                    🔜 S1 seeded/unseeded Fisher–Yates; option shuffling
+    dates.ts                      🔜 S1 local-date helpers (YYYY-MM-DD in local time, daysBetween)
+    leitner.ts                    🔜 S2 box transitions and due logic (§6.2)
+    dailyPlan.ts                  🔜 S2 Daily Plan generator (§6.11)
+    scoring.ts                    🔜 S2 mock scoring, readiness estimate, category stats
+    blueprint.ts                  🔜 S2 exam-proportion sampling and interleaving (Mixed + Mock)
+    answerMatch.ts                🔜 S2 forgiving cloze matching
+    storage.ts                    🔜 S2 load/save/migrate/export/import of Progress
+  hooks/
+    useProgress.ts                🔜 S1 stub → S2 full: progress state with localStorage persistence
+    useStudyTimer.ts              🔜 S2 active-time tracking
+  components/                     🔜 S1+ QuestionCard, OptionButton, ConfidencePicker, CategoryCard,
+                                     ProgressBar, Timer, Flashcard, ReportButton, FlagButton,
+                                     Countdown, ReadinessMeter, ScoreChart, MatchBoard, SortBoard,
+                                     ClozeInput, SessionHeader, Layout/Nav, EmptyState
+  pages/                          🔜 S1 stubs → S2 full:
+    Home.tsx                         dashboard
+    Practice.tsx                     Practice + Mixed mode (setup → session)
+    SmartReview.tsx                  Leitner due queue
+    Flashcards.tsx
+    ExplainIt.tsx
+    Cases.tsx                        list + walkthrough player
+    Cloze.tsx
+    MatchSort.tsx
+    MockExam.tsx                     setup / in-progress / submit
+    Results.tsx                      mock results + review wrong answers
+    Notes.tsx                        notes index + per-category page
+    Settings.tsx                     exam date, export/import/reset, reports export
+public/
+  svg/                            🔜 S3 original diagrams (instruments, sterilization flow, etc.)
+```
+
+## 5. Data schemas
+
+All live in `src/types.ts`. Content JSON is **arrays** of these objects (except cases: one object per file). Subtopic codes are ECO leaf codes, e.g. `"III.B.1.e"` (see docs/content-outline.md).
+
+```ts
+export type CategoryId = 'preop' | 'intraop' | 'postop' | 'admin'
+  | 'equipment' | 'anatomy' | 'micro' | 'pharm';
+export type OptionIndex = 0 | 1 | 2 | 3;           // 0 = A ... 3 = D
+export type Confidence = 'sure' | 'unsure' | 'guess';
+export type ISODate = string;                       // 'YYYY-MM-DD' in LOCAL time
+export type ISODateTime = string;                   // new Date().toISOString()
+
+export interface Question {
+  id: string;                    // '<PREFIX>-Q-0001'
+  category: CategoryId;
+  subtopic: string;              // ECO leaf code
+  difficulty: 1 | 2 | 3;         // 1 recall, 2 application, 3 analysis/scenario judgement
+  stem: string;
+  options: [string, string, string, string];
+  answer: OptionIndex;
+  explanation: string;           // why the key is right (the teaching point)
+  optionRationales: [string, string, string, string]; // REQUIRED, per option, index-aligned: why each is right/wrong
+  reference: string;             // 'Fuller – Surgical Technology, <topic>' (topic only; no copied text)
+  tags?: string[];               // e.g. ['lap-chole','instruments']
+}
+```
+Example:
+```json
+{
+  "id": "MIC-Q-0001",
+  "category": "micro",
+  "subtopic": "III.B.1.e",
+  "difficulty": 2,
+  "stem": "A patient undergoes an elective cholecystectomy in which the biliary tract is entered under controlled conditions with no unusual contamination. How is this wound classified?",
+  "options": ["Class I – Clean", "Class II – Clean-contaminated", "Class III – Contaminated", "Class IV – Dirty/infected"],
+  "answer": 1,
+  "explanation": "Entering the respiratory, alimentary, genital or urinary tract under controlled conditions without unusual contamination makes a wound Class II (clean-contaminated).",
+  "optionRationales": [
+    "Incorrect: Class I wounds do not enter the respiratory, GI, genital or urinary tracts.",
+    "Correct: the biliary tract is part of the alimentary tract and was entered under controlled conditions.",
+    "Incorrect: Class III requires gross spillage from the GI tract, a major break in technique, or an open fresh traumatic wound.",
+    "Incorrect: Class IV involves existing infection, perforated viscera or old traumatic wounds with devitalised tissue."
+  ],
+  "reference": "Fuller – Surgical Technology, surgical wound classification",
+  "tags": ["wound-class"]
+}
+```
+> **Approved by Harry (2026-12-05):** `explanation` is the short summary, and `optionRationales` is **required**: exactly 4 non-empty strings, index-aligned with `options`. `npm run validate` **fails** any question (and any case-step question) missing a rationale for any option. The UI shows each rationale under its option after answering.
+
+```ts
+export interface Flashcard {
+  id: string;                    // '<PREFIX>-F-0001'
+  category: CategoryId;
+  subtopic: string;
+  kind: 'term' | 'instrument' | 'drug' | 'fact' | 'procedure';
+  front: string;                 // prompt side
+  back: string;                  // answer side
+  extra?: string;                // mnemonic / note shown under the back
+}
+// { "id":"MIC-F-0001","category":"micro","subtopic":"III.B.1.a","kind":"term",
+//   "front":"Obligate anaerobe","back":"Organism that cannot survive in the presence of oxygen (e.g. Clostridium spp.)",
+//   "extra":"Clostridium → gas gangrene, tetanus, C. diff" }
+
+export interface ClozeItem {
+  id: string;                    // '<PREFIX>-C-0001'
+  category: CategoryId;
+  subtopic: string;
+  text: string;                  // exactly one '___' marks the blank
+  answers: string[];             // [canonical, ...accepted alternatives]
+  explanation?: string;
+}
+// { "id":"EQP-C-0001","category":"equipment","subtopic":"II.B.7",
+//   "text":"The biological indicator organism for steam sterilization is Geobacillus ___.",
+//   "answers":["stearothermophilus"],
+//   "explanation":"Its heat-resistant spores make it the challenge organism for steam (and H2O2 plasma)." }
+
+export type MatchSet = MatchPairsSet | SortSet;
+interface MatchBase { id: string; category: CategoryId; subtopic: string; title: string; instructions: string; image?: string /* public/svg/... */ }
+export interface MatchPairsSet extends MatchBase {
+  kind: 'match';
+  pairs: { id: string; left: string; right: string }[];          // 4–8 pairs
+}
+export interface SortSet extends MatchBase {
+  kind: 'sort';
+  buckets: { id: string; label: string }[];                      // 2–4 buckets
+  items: { id: string; label: string; bucket: string }[];        // 6–12 items
+}
+// { "id":"MIC-M-001","category":"micro","subtopic":"III.B.1.a","kind":"sort",
+//   "title":"Gram stain","instructions":"Sort each organism by Gram reaction.",
+//   "buckets":[{"id":"pos","label":"Gram-positive"},{"id":"neg","label":"Gram-negative"}],
+//   "items":[{"id":"i1","label":"Staphylococcus aureus","bucket":"pos"},
+//            {"id":"i2","label":"Escherichia coli","bucket":"neg"}] }
+
+export type CasePhase = 'setup' | 'counts' | 'positioning-prep' | 'procedure'
+  | 'instrument-passing' | 'specimen' | 'closing' | 'dressing' | 'postop';
+export interface CaseStep {
+  id: string;                    // 's1'...
+  phase: CasePhase;
+  title: string;
+  narrative: string;             // what is happening at this moment in the case
+  question: Pick<Question, 'stem' | 'options' | 'answer' | 'explanation' | 'optionRationales'>;
+  subtopic: string;              // ECO code this step tests
+}
+export interface CaseWalkthrough {
+  id: string;                    // 'CASE-001'
+  title: string;                 // 'Laparoscopic cholecystectomy'
+  specialty: string;             // 'General'
+  summary: string;               // patient + indication
+  categories: CategoryId[];
+  steps: CaseStep[];             // ~8–12, ordered setup → postop
+}
+
+// ---------- Progress (localStorage) ----------
+export type Box = 1 | 2 | 3 | 4 | 5;               // 5 = mastered
+export interface SRState { box: Box; due: ISODate | null }   // null when box 5
+export type AttemptMode = 'practice' | 'review' | 'mock' | 'plan';
+export interface Attempt { at: ISODateTime; chosen: OptionIndex; correct: boolean; confidence: Confidence | null; mode: AttemptMode }
+export interface QuestionProgress { attempts: Attempt[]; seen: number; sr?: SRState; flagged?: boolean; lastExplain?: 'got' | 'partly' | 'missed' }
+export interface MockResult {
+  id: string; startedAt: ISODateTime; finishedAt: ISODateTime;
+  total: number; correct: number; passMark: number;            // passMark scaled if total ≠ 150
+  byCategory: Record<CategoryId, { correct: number; total: number }>;
+  answers: { qid: string; chosen: OptionIndex | null; correct: boolean; flagged: boolean }[];
+  timeUsedSec: number;
+}
+export interface ActiveSession {                 // resumable session (one per mode key)
+  key: 'practice' | 'review' | 'flashcards' | 'explain' | 'cloze' | 'plan' | `case:${string}` | 'mock';
+  itemIds: string[]; index: number; startedAt: ISODateTime;
+  answers: Record<string, { chosen?: OptionIndex; confidence?: Confidence; flagged?: boolean; text?: string }>;
+  config?: Record<string, unknown>;
+  mock?: { endsAt: number | null; remainingMs: number; paused: boolean };   // mock timer (epoch ms)
+}
+export interface Report { itemId: string; itemType: 'question' | 'flashcard' | 'cloze' | 'match' | 'case'; note: string; at: ISODateTime; resolved?: boolean }
+
+export interface Progress {
+  version: number;                               // STORAGE_VERSION; migrate() upgrades older shapes
+  questions: Record<string, QuestionProgress>;
+  flashcards: Record<string, SRState & { lastRating?: 'again' | 'hard' | 'good' | 'easy' }>;
+  cloze: Record<string, { attempts: number; correct: number; lastAt: ISODateTime }>;
+  match: Record<string, { bestScore: number; bestTimeSec: number; plays: number }>;
+  cases: Record<string, { completedAt?: ISODateTime; stepCorrect: Record<string, boolean> }>;
+  mocks: MockResult[];
+  sessions: Partial<Record<string, ActiveSession>>;
+  studyLog: Record<ISODate, { seconds: number; answered: number }>;  // streak + time come from this
+  reports: Report[];
+  settings: { examDate?: ISODate; dailyNewCap?: number; mockTimer?: MockTimerMode };
+}
+export type MockTimerMode = 'real' | 'full' | 'untimed';  // 206 / 240 / no limit (config MOCK_TIMER_MINUTES)
+```
+Example Progress (abbreviated):
+```json
+{ "version": 1,
+  "questions": { "MIC-Q-0001": { "seen": 2, "sr": { "box": 2, "due": "2026-12-07" },
+      "attempts": [ { "at": "2026-12-05T14:02:11.000Z", "chosen": 2, "correct": false, "confidence": "unsure", "mode": "practice" },
+                    { "at": "2026-12-06T09:15:40.000Z", "chosen": 1, "correct": true, "confidence": "sure", "mode": "review" } ] } },
+  "flashcards": { "MIC-F-0001": { "box": 3, "due": "2026-12-09", "lastRating": "good" } },
+  "cloze": {}, "match": {}, "cases": {}, "mocks": [], "sessions": {},
+  "studyLog": { "2026-12-05": { "seconds": 2710, "answered": 48 } },
+  "reports": [ { "itemId": "MIC-Q-0007", "itemType": "question", "note": "Option C also defensible?", "at": "2026-12-05T15:00:00.000Z" } ],
+  "settings": {} }
+```
+Storage key: `cst-study-progress`. `migrate(raw)` upgrades step by step (v1→v2→…), fills missing fields with defaults, and never discards unknown data.
+
+## 6. Study modes and algorithms
+
+### 6.1 Practice Questions (retrieval practice): `pages/Practice.tsx`
+- Setup: category (default **Mixed**), optional subtopic (ECO code), count (10 / 25 / 50 / custom), pool (All / Unseen / Got wrong / Flagged).
+- Per question: tap an option, then tap the confidence (**Sure / Unsure / Guess**), which submits. Instant feedback shows correct/incorrect, the rationale under every option, the explanation, the reference, a **Flag** button and a **Report** button.
+- Saves an `Attempt` and updates SR (§6.2) after **every** answer. The session is stored in `sessions.practice` so it can be resumed.
+- **Options are shuffled at display time.** Stored `answer`/`chosen` always refer to the original JSON index; the UI maps display order back.
+- "Quiz me on this subtopic" links from Notes open Practice with `?cat=&sub=` preset.
+
+### 6.2 Smart Review (spaced repetition, Leitner): `pages/SmartReview.tsx`, `lib/leitner.ts`
+Intervals (`config.ts` `LEITNER_INTERVALS`), compressed for an 18-day window:
+
+| Box | Next due after landing here |
+|---|---|
+| 1 | same day (due today) |
+| 2 | +1 day |
+| 3 | +3 days |
+| 4 | +6 days |
+| 5 | **mastered** (`due: null`, not scheduled) |
+
+**Questions:** an item enters the system on its first attempt in any mode.
+- Wrong → box 1 (from any box, including 5).
+- Correct + **Sure** → box + 1 (can reach 5).
+- Correct + **Unsure** → box + 1 but **capped at 4**, so it can't become mastered without a Sure.
+- Correct + **Guess** → **no promotion** (stays in its box, box 1 if new); due is recomputed for that box. *Correct-but-guessed is never mastered.*
+- Mock answers have no confidence and are treated as **Unsure** when correct.
+
+**Flashcards:** Again → box 1 · Hard → same box (min 1), due at least tomorrow · Good → box + 1 · Easy → box + 2 (cap 5).
+
+**Due queue:** all questions and flashcards with `due <= today`, sorted by box ascending then due ascending, then **interleaved** (alternate questions and cards; spread categories). An item answered wrong in-session is re-appended once at the end of the queue. Items in box 5 are only revisited in the final-days review (§6.11) or if answered wrong elsewhere.
+
+**Mastered** (dashboard) = questions currently in box 5.
+
+### 6.3 Mixed Mode (interleaving): default for Practice; `lib/blueprint.ts`
+- `blueprintCounts(n)`: splits n questions across categories in exam proportions (examItems/150) using the largest-remainder method.
+- Draw within each category with priority: unseen → wrong last time → least recently seen.
+- `interleave()`: order so no two consecutive questions share a category where possible (greedy pick from the largest remaining category that differs from the previous one). Never blocked by topic.
+
+### 6.4 Flashcards: `pages/Flashcards.tsx`, `components/Flashcard.tsx`
+- Pick a category (or All, or Due only) and a kind filter. Tap to flip. Rate **Again / Hard / Good / Easy** (buttons). On mobile, swipe left = Again and swipe right = Good. Ratings feed the Leitner box (§6.2).
+- Card kinds: term ↔ definition, instrument ↔ use, drug ↔ class/action, fact, procedure.
+
+### 6.5 Explain It (elaboration): `pages/ExplainIt.tsx`
+- Shows a question **with the correct answer highlighted**. The user types *why* it's right (min ~15 chars; text kept in the session only), then reveals the model explanation and option rationales, then self-marks **Got it / Partly / Missed it**.
+- Effect: stores `lastExplain`. **Missed it** → SR box 1. **Got it / Partly** → no SR change. Explain-It does **not** count toward % correct (the answer was shown).
+- Prefers questions previously answered wrong or guessed.
+
+### 6.6 Case Walkthroughs (concrete examples): `pages/Cases.tsx`, `data/cases/*.json`
+- About 10 cases across specialties (lap chole, TKA, C-section, appendectomy, ...). Each case has ordered steps (setup → counts → positioning/prep → procedure → instrument passing → specimen → closing → dressing → postop), and each step is a narrative plus one question with feedback.
+- Results go in `progress.cases[caseId]`. These are separate from the question bank stats. Resumable via `sessions['case:<id>']`.
+
+### 6.7 Fill-in-the-Blank (cloze): `pages/Cloze.tsx`, `lib/answerMatch.ts`
+- Shows `text` with the blank, a typed answer, Check.
+- `normalize()`: lowercase, trim, collapse whitespace, strip punctuation and `°`, unify unicode dashes and quotes, drop leading articles (a/an/the).
+- Match if the normalized answer equals any normalized `answers[]` entry, **or** Levenshtein distance ≤ 1 for answers ≥ 5 chars (≤ 2 for ≥ 10 chars). Pure numbers must match exactly (so 250 ≠ 270).
+- Shows the canonical answer and explanation. Records `progress.cloze`.
+
+### 6.8 Match & Sort (dual coding): `pages/MatchSort.tsx`, `components/MatchBoard.tsx`, `SortBoard.tsx`
+- `match`: two columns (left items fixed, right shuffled). Drag a right card onto a left slot, **or** tap left then tap right.
+- `sort`: colour-coded bucket zones; drag or tap an item then tap a bucket.
+- Check shows ✓/✗ per item and re-sorts wrong ones. Records best score and time. Optional original SVG (`image`) is shown above the board. Category colour accents throughout.
+
+### 6.9 Mock Exam: `pages/MockExam.tsx`, `pages/Results.tsx`, `lib/scoring.ts`
+- **150 questions** split exactly by blueprint (19/68/10/7/16/18/6/6), drawn preferring questions not used in a previous mock, then least recently seen. Interleaved.
+- **Timer** (`settings.mockTimer`), chosen in Settings and at mock setup:
+  - **Real pace: 206 min (default)**, i.e. the real exam's 240 min / 175 Qs scaled to 150 (240 × 150/175 ≈ 206).
+  - **Full 4 hours: 240 min**.
+  - **Untimed**: the clock counts up, with no limit.
+  - The minutes come from `MOCK_TIMER_MINUTES` in `config.ts`; a shorter custom mock scales them proportionally.
+- The timer stores `endsAt` (epoch ms) in the session, so it **survives refresh and close**: remaining = `endsAt - Date.now()`. Optional pause (stores `remainingMs`, clears `endsAt`); the real exam has no pause, and the UI says so. Auto-submits at 0.
+- Question navigator grid (answered / flagged / current), flag for review, change answers freely, **no feedback until submit**. Submit confirms and warns about unanswered or flagged questions.
+- Results: score vs pass mark (`ceil(98/150 × total)`), PASS/NOT YET, per-category bars, time used, **Review my wrong answers** (with rationales), and "Practice my wrong answers" (starts a Practice session with them). Each mock answer is logged as an `Attempt` (mode `mock`) and updates SR.
+
+### 6.10 Study Notes: `pages/Notes.tsx`, `src/notes/<cat>.md`
+- High-yield summaries per category: headings per ECO task group, mnemonics, comparison tables (GFM).
+- Each `##` section ends with a "Quiz me on this subtopic" link. Notes use a markdown link of the form `[Quiz me](#/practice?cat=micro&sub=III.B.1.e)`, rendered as a button.
+
+### 6.11 Dashboard and Daily Plan: `pages/Home.tsx`, `lib/dailyPlan.ts`, `lib/scoring.ts`
+**Dashboard:**
+- Countdown (days to exam).
+- Streak: consecutive days with ≥ 1 answered item, ending today or yesterday.
+- Questions done today.
+- 8 category cards: % of bank answered, % correct (latest attempt per question), mastered count.
+- Readiness meter.
+- Today's Plan card with one tap to start.
+- "Continue" cards for unfinished sessions.
+- Mock score line chart with a 98 reference line.
+
+**Readiness estimate** (`scoring.ts`):
+- For each category, `acc = (correct + 1) / (n + 2)` over the **latest attempt** of each attempted question (Laplace smoothing, so with no data the estimate starts at 50%).
+- `estimate = Σ examItems_cat × acc_cat`, out of 150.
+- If a mock was completed in the last 7 days, the result is `0.5 × estimate + 0.5 × latestMockScaledTo150`.
+- Display it vs 98 with a band (red < 90, amber 90–104, green ≥ 105).
+
+**Daily Plan** (`dailyPlan.ts`, constants in `config.ts`):
+```
+D = daysBetween(today, examDate)                // exam day = 0
+FINAL_REVIEW_DAYS = 2;  MOCK_DAYS_BEFORE_EXAM = [13, 7, 3]   // = days 6, 12, 16 of an 18-day plan
+DUE_CAP = 80;  WEAK_PER_CAT = 10;  NEW_MIN = 20;  NEW_CAP = settings.dailyNewCap ?? 60
+
+if D < 0:  "Exam done" screen.   if D == 0: "Exam day" (light notes only, no new items).
+if D <= FINAL_REVIEW_DAYS:  review-only plan:
+    questions whose latest attempt was wrong → flagged → correct-but-guessed → due SR items. No new items, no mock.
+else:
+  if D in MOCK_DAYS_BEFORE_EXAM and no mock finished today:
+      headline block = "Full mock exam (4 h)"; then due items only (cap 40). Done.
+  1. Due block:  due questions + flashcards (§6.2 order), cap DUE_CAP (the rest roll to tomorrow).
+  2. Weak block: 2 weakest categories by smoothed accuracy (need ≥ 5 attempts; untried categories
+                 are skipped here because they get covered by New), WEAK_PER_CAT each: wrong-latest first, then unseen.
+  3. New block:  studyDaysLeft = D − FINAL_REVIEW_DAYS − (mock days remaining, excluding today)
+                 newTarget = clamp(ceil(unseenCount / max(1, studyDaysLeft)), NEW_MIN, NEW_CAP)
+                 drawn from unseen questions with blueprintCounts + interleave.
+```
+"Start today's plan" runs the blocks in sequence as one resumable session (`sessions.plan`). The card shows the block sizes and estimated minutes (about 1 min per question, 15 s per flashcard).
+
+### 6.12 Report button: `components/ReportButton.tsx`
+- On every question, flashcard, cloze item, match set and case step. Opens a small dialog with an optional note and saves `{itemId, itemType, note, at}` to `progress.reports`.
+- Settings → Reports lists them, with **Export** (JSON download and copy-as-text) and mark resolved.
+
+### 6.13 Progress saving and Settings: `hooks/useProgress.ts`, `lib/storage.ts`, `pages/Settings.tsx`
+- `useProgress()` is a React context provider holding `Progress`. Every mutation saves synchronously to localStorage (try/catch; on failure it shows a banner suggesting export). It also listens for `storage` events so multiple tabs stay in sync.
+- Study time: `useStudyTimer` adds seconds to `studyLog[today].seconds` while a study page is visible **and** there was input in the last 2 min. It flushes every 15 s and on `visibilitychange`.
+- Settings:
+  - Exam date override.
+  - Daily new-question cap.
+  - Mock timer: "Real pace (206 min)" / "Full 4 hours (240 min)" / "Untimed".
+  - **Export progress** (downloads `cst-progress-YYYY-MM-DD.json` = `{app:'cst-study', exportedAt, progress}`).
+  - **Import** (validates, migrates, shows a summary, confirms, then replaces).
+  - **Reset** (type RESET to confirm).
+  - Reports export.
+
+## 7. Content rules (non-negotiable)
+
+1. **Original content only.** Never copy, paraphrase closely or "reword" items from commercial banks or prep products (Pocket Prep, BoardVitals, Mometrix, AST/Lange/Kaplan practice books, NBSTSA practice tests, Quizlet sets, etc.), including the 5 sample questions in the ECO PDF. Write from knowledge of standard surgical technology practice.
+2. **Syllabus = NBSTSA ECO** ([docs/content-outline.md](docs/content-outline.md)). Every item has an ECO leaf `subtopic`. All 139 leaf codes must be covered. Weight coverage within a category toward the high-yield tasks.
+3. **Scenario-based style:** most questions put the candidate in the OR ("During a laparoscopic cholecystectomy the surgeon asks for…", "While setting up for a TKA you notice…"). Pure recall is allowed for difficulty-1 items but should be ≤ 30% of a category.
+4. **Difficulty mix per category:** about 30% difficulty 1, 50% difficulty 2, 20% difficulty 3.
+5. **Explanations:** `explanation` gives the principle. `optionRationales` explains every option, and each distractor's rationale says *why it's wrong* (not just "incorrect").
+6. **Answer balance:** keyed positions A–D about 25% each per category (validator tolerance ±5 points). Options must be plausible, parallel in form and similar in length (the key must not be the longest). Avoid "all/none of the above" and avoid "EXCEPT/NOT" stems unless the negative is capitalised (use sparingly).
+7. **One defensible answer only.** If practice varies by facility, the stem must say "according to AORN/AST standards" or similar, or the item is rewritten.
+8. **No copied images.** Diagrams are simple original SVGs in `public/svg/`.
+9. **References:** cite textbook topic areas (e.g. "Fuller – Surgical Technology, steam sterilization"; "Alexander's Care of the Patient in Surgery, positioning"; "AORN Guidelines, sterile technique"). Topic only, never quoted text.
+10. Use US conventions (°F with °C, US drug names, e.g. "lidocaine (Xylocaine)").
+
+## 8. Commands
+
+| Command | What it does |
+|---|---|
+| `npm run dev` | Vite dev server with HMR (http://localhost:5173/#/) |
+| `npm run build` | `tsc -b` type-check, then a production build to `dist/` |
+| `npm run preview` | Serves the built `dist/` locally to check the production build |
+| `npm run validate` | `tsx scripts/validate.ts`: checks all content against schemas and rules (§9) and prints counts vs targets. Exits non-zero on errors (warnings don't fail) |
+| `npm run merge-batch -- <file>` | Validates a batch JSON array and appends it to the right `src/data/<type>/<cat>.json` (S3) |
+| `npm run deploy` | `validate && build && git push`. The push to `main` triggers the GitHub Actions deploy (S5); this is just a pre-flight check |
+
+## 9. Conventions
+
+- **Naming:**
+  - Components are `PascalCase.tsx` with one component per file and a default export.
+  - Hooks are `useX.ts`. Lib modules are `camelCase.ts` with named exports and pure functions (no React) so they're easy to test.
+  - Content files are named by category id.
+  - IDs: `<PREFIX>-Q-0001` (questions), `-F-` (flashcards), `-C-` (cloze), `-M-001` (match sets), `CASE-001`. **IDs are permanent:** never renumber or reuse an ID, because progress is keyed by ID. To delete an item, remove it and log it in review-log.md.
+- **Component style:**
+  - Function components with typed props interfaces and Tailwind classes inline.
+  - Tap targets are ≥ 44px (`min-h-11`), base text 16px+, max content width `max-w-2xl` on desktop.
+  - Category colours come from `config.ts` (never hard-code).
+  - Keep state in pages and use components for presentation.
+- **Dates:** always use `lib/dates.ts` local-date helpers (`todayISO()`), never `toISOString().slice(0,10)` (UTC bug).
+- **Adding a question batch:**
+  1. Write about 25 items as a JSON array to `content-batches/<cat>-<sub>-<n>.json`. Continue IDs from the highest existing ID in that category.
+  2. Run `npm run merge-batch -- content-batches/<file>`, which validates the batch and appends it.
+  3. Run `npm run validate`.
+  4. Update the counts in §10.
+  5. Delete the batch file (or keep it, since `content-batches/` is gitignored).
+- **Adding a study mode:**
+  1. Add the page in `src/pages/` and its route in `App.tsx`, plus a nav/Home entry.
+  2. Put pure logic in `src/lib/`.
+  3. Add any new progress fields to `Progress` and bump `STORAGE_VERSION` with a `migrate` step.
+  4. Add it to §6 and §4 here.
+- **Fixing a reported question:**
+  1. Find it by ID in the category JSON and fix it.
+  2. Log the fix in docs/review-log.md.
+  3. Run `npm run validate`.
+  4. Commit and push (auto-deploys).
+  5. Ask the user to mark the report resolved in Settings.
+- Commits: small and descriptive. Don't commit `dist/` or `content-batches/`.
+
+## 10. Status / progress log
+
+### Stages
+- [x] **Stage 0: CLAUDE.md and syllabus** (2026-12-05)
+  - [x] Fetched the NBSTSA ECO PDF; summary and subtopic codes in docs/content-outline.md
+  - [x] Verified exam facts (175/150, 4 h, 98/150) against nbstsa.org
+  - [x] CLAUDE.md written (this file); docs/review-log.md created
+- [ ] **Stage 1: Project setup**
+  - [ ] Scaffold Vite react-ts; remove old static template files
+  - [ ] Tailwind v4, react-router-dom (HashRouter), react-markdown + remark-gfm, tsx
+  - [ ] `config.ts`, `types.ts`, `lib/content.ts` lazy loaders, `lib/shuffle.ts`, `lib/dates.ts`
+  - [ ] Layout and responsive nav; all 12 pages stubbed with routes
+  - [ ] Sample data, 3–5 items per type per category (questions, flashcards, cloze, match) + 2 cases + 8 note stubs
+  - [ ] `npm run build` passes; check mobile layout
+- [ ] **Stage 2: Progress saving and study modes**
+  - [ ] storage.ts (versioned, migrate, export/import), useProgress, useStudyTimer
+  - [ ] Dashboard (countdown, streak, today, category cards, readiness, plan card, chart, continue cards)
+  - [ ] Practice + Mixed mode with confidence
+  - [ ] Smart Review (leitner.ts)
+  - [ ] Flashcards (flip, rate, swipe)
+  - [ ] Explain It
+  - [ ] Case Walkthroughs
+  - [ ] Cloze (answerMatch.ts)
+  - [ ] Match & Sort (dnd-kit + tap fallback)
+  - [ ] Mock Exam + Results (timer survives refresh, navigator, flags, review wrong)
+  - [ ] Notes (markdown, quiz-me links)
+  - [ ] Daily Plan (dailyPlan.ts)
+  - [ ] Report button + Settings (export/import/reset, reports)
+- [ ] **Stage 3: Content generation**
+  - [ ] scripts/validate.ts + merge-batch.ts
+  - [ ] **Microbiology end-to-end** (questions, flashcards, cloze, match, notes), then **STOP for quality review**
+  - [ ] Remaining 7 categories
+  - [ ] ~10 case walkthroughs
+  - [ ] Original SVG diagrams
+- [ ] **Stage 4: Accuracy review** (every item; log in docs/review-log.md)
+- [ ] **Stage 5: Deploy to GitHub Pages** (vite base, workflow, user steps, final URL here)
+
+### Content counts (update after every batch)
+
+| Category | Questions (current / target) | Flashcards (current / ~target) | Cloze (current / ~40) | Match sets | Notes | ECO leaf codes covered |
+|---|---|---|---|---|---|---|
+| preop | 0 / 200 | 0 / 120 | 0 / 40 | 0 | ✗ | 0 / 27 |
+| intraop | 0 / 550 | 0 / 150 | 0 / 40 | 0 | ✗ | 0 / 29 |
+| postop | 0 / 120 | 0 / 80 | 0 / 40 | 0 | ✗ | 0 / 18 |
+| admin | 0 / 100 | 0 / 80 | 0 / 40 | 0 | ✗ | 0 / 13 |
+| equipment | 0 / 180 | 0 / 120 | 0 / 40 | 0 | ✗ | 0 / 8 |
+| anatomy | 0 / 200 | 0 / 150 | 0 / 40 | 0 | ✗ | 0 / 33 |
+| micro | 0 / 80 | 0 / 80 | 0 / 40 | 0 | ✗ | 0 / 6 |
+| pharm | 0 / 80 | 0 / 100 | 0 / 40 | 0 | ✗ | 0 / 5 |
+| **Total** | **0 / 1510** | **0 / ~1000** | **0 / 320** | **0** | **0 / 8** | **0 / 139** |
+
+Case walkthroughs: 0 / ~10.
+
+### Session log
+- **2026-12-05 (session 1):** Stage 0 done. ECO fetched (note: the PDF footer says "Effective 1/1/2023" although the file is `2024_CST_ECO.pdf`). Exam facts verified. Harry approved the 4 decisions (see §11) and per-stage commits. Stage 0 committed.
+
+## 11. Known issues / reported questions / TODO
+
+- **Decided 2026-12-05:**
+  - `optionRationales` is required and validator-enforced.
+  - Mock timer defaults to real pace (206 min), with 240 min and untimed options.
+  - The Settings exam date overrides the config default.
+  - `base: './'`, so the site works under any repo name.
+- **Stage 5:** confirm `base: './'` works (`npm run build && npm run preview`, check assets load and deep links like `/#/mock` survive refresh).
+- Pass mark and time come from nbstsa.org, not the ECO. Re-check close to the exam date.
+- Bundle size: intraop questions (~550) could be about 800 KB of raw JSON (≈200 KB gzipped). That's acceptable when lazy-loaded; split per subtopic if it becomes a problem.
+- Possible later: PWA/offline caching; merge (rather than replace) on import.
+- Reported questions: _none yet_ (they live in the friend's browser; ask for an export).
+
+## 12. How to resume
+
+**Current state:** Stage 0 complete. No app code yet. The old static template (index.html, script.js, style.css, README.md) is still in the root.
+
+**Next step: Stage 1 (project setup)**, once Harry approves Stage 0:
+1. Scaffold Vite `react-ts` into the existing repo root (scaffold in a temp dir and copy in; delete the old `script.js`/`style.css`; replace `index.html`; rewrite README.md).
+2. `npm i react-router-dom react-markdown remark-gfm @dnd-kit/core` and `npm i -D tailwindcss @tailwindcss/vite tsx`.
+3. Create `config.ts`/`types.ts` exactly per §2 and §5, plus the lazy loaders, layout, nav, page stubs and sample data.
+4. Run `npm run build`, update §4 and §10 here, commit, then **stop and check in**.
