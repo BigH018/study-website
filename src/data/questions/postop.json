@@ -64,5 +64,885 @@
       "Incorrect: re-wrapping a blade risks injury, and contaminated sharps never go in regular trash."
     ],
     "reference": "OSHA Bloodborne Pathogens Standard; Fuller – Surgical Technology, sharps safety"
+  },
+  {
+    "id": "POS-Q-0004",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "difficulty": 2,
+    "stem": "When should the drapes be removed at the end of a procedure?",
+    "options": [
+      "After the patient is moved onto the stretcher in the corridor",
+      "Before the skin is closed, so the surgeon can see the whole wound",
+      "As soon as the specimen is passed off, before the counts are done",
+      "After the dressing is applied and the final count is complete"
+    ],
+    "answer": 3,
+    "explanation": "Remove drapes only after the dressing is on and the counts are correct.",
+    "optionRationales": [
+      "Incorrect: Drapes come off in the OR, before transfer.",
+      "Incorrect: The field must stay draped during closure.",
+      "Incorrect: Counts are completed before drapes are removed, so nothing is lost in them.",
+      "Correct: Drapes stay until the wound is closed, dressed and counts are reconciled, so the field stays protected."
+    ],
+    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+  },
+  {
+    "id": "POS-Q-0005",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "difficulty": 2,
+    "stem": "How should the scrub protect the dressing while removing the drapes?",
+    "options": [
+      "Hold the dressing in place while peeling the drapes away",
+      "Leave the drapes on until the patient is in the recovery room",
+      "Cut the drapes away with scissors directly over the dressing",
+      "Pull the drapes off quickly toward the incision so they come off in one piece"
+    ],
+    "answer": 0,
+    "explanation": "Support the dressing and peel drapes away from the incision.",
+    "optionRationales": [
+      "Correct: Supporting the dressing while drapes are peeled away from it stops it being pulled off.",
+      "Incorrect: Drapes are removed in the OR.",
+      "Incorrect: Cutting over the dressing risks injuring the patient or cutting the dressing.",
+      "Incorrect: Pulling toward the incision can dislodge the dressing and contaminate the wound."
+    ],
+    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+  },
+  {
+    "id": "POS-Q-0006",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "difficulty": 3,
+    "stem": "Why does the scrub keep the sterile setup intact until the patient has left the OR?",
+    "options": [
+      "Because the instruments must cool on the field before they are moved",
+      "In case the patient must be reopened in an emergency",
+      "Because the counts cannot be finished until the room has been cleaned",
+      "So the next case can use the same setup without opening new supplies"
+    ],
+    "answer": 1,
+    "explanation": "The sterile field is kept until the patient leaves the room, in case of emergency re-entry.",
+    "optionRationales": [
+      "Incorrect: Instruments do not need to cool on the field.",
+      "Correct: Keeping the field sterile allows quick re-entry if the patient deteriorates before leaving.",
+      "Incorrect: Counts are completed before the drapes come off.",
+      "Incorrect: Each case gets a new sterile setup."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sterile technique"
+  },
+  {
+    "id": "POS-Q-0007",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "difficulty": 2,
+    "stem": "An adhesive incise drape is stuck firmly to the patient’s skin. How should it be removed?",
+    "options": [
+      "Slowly and low to the skin, supporting the skin",
+      "Quickly in one pull, to reduce the patient’s discomfort",
+      "By soaking it with alcohol prep and pulling it off upward",
+      "With a scalpel blade lifting the edge all the way around"
+    ],
+    "answer": 0,
+    "explanation": "Remove adhesive drapes slowly, low and with the skin supported.",
+    "optionRationales": [
+      "Correct: Slow, low removal with skin support prevents skin tears, especially in fragile skin.",
+      "Incorrect: Fast pulling can tear or strip skin.",
+      "Incorrect: Alcohol is flammable, and pulling upward tears skin.",
+      "Incorrect: Using a blade near skin is a cutting hazard."
+    ],
+    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+  },
+  {
+    "id": "POS-Q-0008",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "difficulty": 1,
+    "stem": "What should be removed from the field before the drapes are taken off?",
+    "options": [
+      "The patient’s safety strap and arm boards",
+      "Sharps and devices attached to the drapes",
+      "The dressing that has just been applied",
+      "The indwelling urinary catheter bag"
+    ],
+    "answer": 1,
+    "explanation": "Clear sharps and attached devices before removing drapes.",
+    "optionRationales": [
+      "Incorrect: The safety strap stays on until transfer.",
+      "Correct: Sharps and attached devices are removed first, so they are not lost in the drapes or cause injury.",
+      "Incorrect: The dressing stays on.",
+      "Incorrect: The catheter stays in place."
+    ],
+    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+  },
+  {
+    "id": "POS-Q-0009",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "difficulty": 2,
+    "stem": "Where should used drapes be placed as they are removed?",
+    "options": [
+      "Thrown onto the floor so they can be gathered up after the patient leaves",
+      "Draped over the back table until the room is ready to be cleaned",
+      "Rolled soiled side in, into the correct waste or linen bag",
+      "Folded with the soiled side out and left on the patient’s legs"
+    ],
+    "answer": 2,
+    "explanation": "Roll drapes soiled side in and dispose of them correctly at once.",
+    "optionRationales": [
+      "Incorrect: Drapes on the floor spread contamination and are a slip hazard.",
+      "Incorrect: Used drapes must not contaminate the back table.",
+      "Correct: Rolling them soiled side in contains contamination; they go straight into the right container.",
+      "Incorrect: Soiled drapes are not left on the patient."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, standard precautions"
+  },
+  {
+    "id": "POS-Q-0010",
+    "category": "postop",
+    "subtopic": "I.C.2",
+    "difficulty": 1,
+    "stem": "How should dried blood and prep solution be removed from the patient’s skin after surgery?",
+    "options": [
+      "With a warm, moist cloth, then patting the skin dry",
+      "With a dry, rough towel rubbed firmly over the skin",
+      "With alcohol prep, left to dry on the skin",
+      "With sterile water poured over the patient on the table"
+    ],
+    "answer": 0,
+    "explanation": "Clean the skin gently with warm, moist cloths and dry it.",
+    "optionRationales": [
+      "Correct: Warm, moist cloths gently remove residue, and drying prevents skin damage and heat loss.",
+      "Incorrect: Rubbing harshly damages the skin.",
+      "Incorrect: Alcohol dries and irritates skin.",
+      "Incorrect: Pouring water soaks the linen and chills the patient."
+    ],
+    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+  },
+  {
+    "id": "POS-Q-0011",
+    "category": "postop",
+    "subtopic": "I.C.2",
+    "difficulty": 2,
+    "stem": "Why is the patient’s skin cleaned and dried before leaving the OR?",
+    "options": [
+      "To remove the surgeon’s site marking before the patient wakes up",
+      "To make sure the dressing comes off more easily in recovery",
+      "To sterilize the skin before the patient is moved to recovery",
+      "To remove irritants, protect the skin and keep the patient warm"
+    ],
+    "answer": 3,
+    "explanation": "Postop cleaning removes irritants, protects skin and helps keep the patient warm.",
+    "optionRationales": [
+      "Incorrect: Site marking removal is not the purpose.",
+      "Incorrect: The dressing should stay on.",
+      "Incorrect: Skin cannot be sterilized.",
+      "Correct: Prep residue and blood can irritate skin; wet skin loses heat; cleaning also supports dignity and comfort."
+    ],
+    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+  },
+  {
+    "id": "POS-Q-0012",
+    "category": "postop",
+    "subtopic": "I.C.2",
+    "difficulty": 2,
+    "stem": "While cleaning the patient after surgery, what should the team also check?",
+    "options": [
+      "The patient’s hair for any prep solution that was left behind",
+      "The patient’s nails for the color of the nail beds only",
+      "The surgical incision under the dressing for redness",
+      "The skin for burns, pressure injuries, blisters or rashes"
+    ],
+    "answer": 3,
+    "explanation": "Inspect the skin during postop cleaning and report any injury.",
+    "optionRationales": [
+      "Incorrect: Hair is not the main concern.",
+      "Incorrect: Nail beds alone do not show skin injuries.",
+      "Incorrect: The dressing is not removed to inspect the incision.",
+      "Correct: Postop cleaning is a chance to inspect the skin for injuries such as ESU burns, pressure areas or reactions."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, positioning and skin safety"
+  },
+  {
+    "id": "POS-Q-0013",
+    "category": "postop",
+    "subtopic": "I.C.2",
+    "difficulty": 2,
+    "stem": "After a lithotomy procedure, the perineum is wet with prep solution and fluid. What should be done?",
+    "options": [
+      "Leave it wet, because moisture helps the area to heal faster",
+      "Pour alcohol over the area to make sure it is clean and sterile",
+      "Gently clean and dry the perineum and apply a clean pad if needed",
+      "Cover it with the used drapes so that the patient stays warm"
+    ],
+    "answer": 2,
+    "explanation": "Clean and dry the perineum after lithotomy; maintain dignity.",
+    "optionRationales": [
+      "Incorrect: Moist skin breaks down more easily.",
+      "Incorrect: Alcohol irritates mucous membranes and is flammable.",
+      "Correct: Cleaning and drying protects skin and dignity, with a pad for drainage if needed.",
+      "Incorrect: Used drapes are contaminated."
+    ],
+    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+  },
+  {
+    "id": "POS-Q-0014",
+    "category": "postop",
+    "subtopic": "I.C.2",
+    "difficulty": 1,
+    "stem": "What is put on the patient after cleaning and before transfer?",
+    "options": [
+      "A clean gown and warm blankets",
+      "The used drapes from the case",
+      "Nothing until they reach recovery",
+      "A fresh sterile drape only"
+    ],
+    "answer": 0,
+    "explanation": "Cover the patient with a clean gown and warm blankets.",
+    "optionRationales": [
+      "Correct: A clean gown and warm blankets protect dignity and reduce heat loss.",
+      "Incorrect: Used drapes are contaminated.",
+      "Incorrect: The patient should be covered and kept warm for transport.",
+      "Incorrect: A sterile drape is not needed after surgery."
+    ],
+    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+  },
+  {
+    "id": "POS-Q-0015",
+    "category": "postop",
+    "subtopic": "I.C.2",
+    "difficulty": 3,
+    "stem": "An older patient has thin, fragile skin with tape from the drapes stuck to the arm. What is the safest way to remove it?",
+    "options": [
+      "Peel it slowly and low, supporting the skin, or use a remover",
+      "Cut the skin around the tape so that the tape lifts away easily",
+      "Pull it quickly upward in one movement to get it over with fast",
+      "Leave it in place for the recovery nurse to remove much later"
+    ],
+    "answer": 0,
+    "explanation": "Remove tape from fragile skin slowly, low and supported, using a remover if needed.",
+    "optionRationales": [
+      "Correct: Slow, low removal with skin support (or a medical adhesive remover) prevents skin tears.",
+      "Incorrect: Cutting the skin is never acceptable.",
+      "Incorrect: Fast upward pulling tears fragile skin.",
+      "Incorrect: Tape is removed carefully now, not left."
+    ],
+    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+  },
+  {
+    "id": "POS-Q-0016",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 2,
+    "stem": "While the drapes are removed, the scrub sees blood soaking quickly through the new dressing. What should happen?",
+    "options": [
+      "Wait to see if it stops before telling anyone",
+      "Add more dressing on top and say nothing about it",
+      "Tell the surgeon at once, before the patient leaves",
+      "Tell the recovery nurse when the patient arrives"
+    ],
+    "answer": 2,
+    "explanation": "Report bleeding through a dressing to the surgeon immediately.",
+    "optionRationales": [
+      "Incorrect: Waiting can let serious bleeding continue.",
+      "Incorrect: Hiding bleeding delays treatment.",
+      "Correct: Active bleeding may need immediate surgical attention, possibly with the sterile setup still available.",
+      "Incorrect: The surgeon needs to know now, in the OR."
+    ],
+    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+  },
+  {
+    "id": "POS-Q-0017",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 2,
+    "stem": "After surgery, the scrub notices a red, blistered area where the dispersive pad was. What should be done?",
+    "options": [
+      "Ignore it, since redness under a pad always goes away by itself",
+      "Report it so it is assessed and documented",
+      "Clean it with alcohol and mention it only if it is still there later",
+      "Cover it with a new pad so the patient does not notice the area"
+    ],
+    "answer": 1,
+    "explanation": "Possible ESU burns are reported, assessed and documented.",
+    "optionRationales": [
+      "Incorrect: Blistering suggests a burn, which needs assessment.",
+      "Correct: A possible burn is reported, assessed, treated and documented, and the equipment checked.",
+      "Incorrect: Alcohol irritates and delays reporting.",
+      "Incorrect: Hiding an injury is unsafe and unethical."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgical safety"
+  },
+  {
+    "id": "POS-Q-0018",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 2,
+    "stem": "A swelling that is growing and tense appears near the incision at the end of the case. What might it be?",
+    "options": [
+      "An allergic rash that is only cosmetic",
+      "A normal reaction that needs no attention",
+      "Air trapped under the skin from the prep solution",
+      "A hematoma, which is reported to the surgeon"
+    ],
+    "answer": 3,
+    "explanation": "A growing swelling near the wound may be a hematoma; report it.",
+    "optionRationales": [
+      "Incorrect: A rash is flat and different.",
+      "Incorrect: Expanding swelling is not normal.",
+      "Incorrect: Prep solution does not cause air under the skin.",
+      "Correct: A growing, tense swelling suggests a collection of blood (hematoma) that may need treatment."
+    ],
+    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+  },
+  {
+    "id": "POS-Q-0019",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 3,
+    "stem": "At the end of a case, the patient develops hives and the blood pressure falls. Latex gloves were used. What is the most likely problem?",
+    "options": [
+      "A reaction to the warm blankets put on the patient",
+      "An allergic (possibly anaphylactic) reaction",
+      "Low blood sugar from fasting before the surgery",
+      "A normal response to waking from general anesthesia"
+    ],
+    "answer": 1,
+    "explanation": "Hives with hypotension suggest anaphylaxis; alert the team immediately.",
+    "optionRationales": [
+      "Incorrect: Blankets do not cause hives and shock.",
+      "Correct: Hives with hypotension suggest anaphylaxis, possibly to latex or a drug; it is an emergency.",
+      "Incorrect: Low blood sugar does not cause hives.",
+      "Incorrect: Hives and falling pressure are not normal emergence."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, latex allergy"
+  },
+  {
+    "id": "POS-Q-0020",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 2,
+    "stem": "When a pneumatic tourniquet is released at the end of an extremity case, which finding should be reported?",
+    "options": [
+      "The limb becomes pink as blood returns",
+      "The skin under the cuff is slightly marked",
+      "The limb stays pale, cold or without a pulse",
+      "The patient’s heart rate changes slightly afterward"
+    ],
+    "answer": 2,
+    "explanation": "Report a limb that stays pale, cold or pulseless after tourniquet release.",
+    "optionRationales": [
+      "Incorrect: Pinking up is normal reperfusion.",
+      "Incorrect: Mild marking from the cuff is expected, though skin should still be checked.",
+      "Correct: A limb that does not reperfuse may have a vascular problem and needs urgent assessment.",
+      "Incorrect: Small heart-rate changes after release are common."
+    ],
+    "reference": "Fuller – Surgical Technology, pneumatic tourniquet"
+  },
+  {
+    "id": "POS-Q-0021",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 1,
+    "stem": "To whom does the scrub report an abnormal finding on the patient at the end of surgery?",
+    "options": [
+      "The surgeon and the circulator",
+      "The next scrub on duty that day",
+      "The hospital switchboard",
+      "The patient’s family"
+    ],
+    "answer": 0,
+    "explanation": "Report abnormal findings to the surgeon and circulator for action and documentation.",
+    "optionRationales": [
+      "Correct: The surgeon and circulator can act on and document the finding.",
+      "Incorrect: The next scrub is not responsible for this patient.",
+      "Incorrect: The switchboard is not involved.",
+      "Incorrect: Family are informed by the surgeon or team, not by the scrub first."
+    ],
+    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+  },
+  {
+    "id": "POS-Q-0022",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 2,
+    "stem": "After a long prone case, the patient’s face is swollen and there is a red mark on the cheek. What should happen?",
+    "options": [
+      "Cover it with makeup so the family is not upset",
+      "Report it so pressure areas are assessed and documented",
+      "Massage it hard to make the redness go away quickly",
+      "Ignore it, because prone patients always look like this"
+    ],
+    "answer": 1,
+    "explanation": "Report pressure marks after prone positioning; do not massage them.",
+    "optionRationales": [
+      "Incorrect: Hiding findings is inappropriate.",
+      "Correct: Redness over a pressure point may be a pressure injury and is reported and documented.",
+      "Incorrect: Massaging a pressure area can cause more damage.",
+      "Incorrect: Pressure marks still need assessment."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, positioning"
+  },
+  {
+    "id": "POS-Q-0023",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 2,
+    "stem": "Why are abnormal postop findings documented, not only reported verbally?",
+    "options": [
+      "So the surgeon can bill for an additional procedure",
+      "So the scrub can be paid for the extra time it takes",
+      "So the patient cannot complain about it later on",
+      "So there is a record for care and quality review"
+    ],
+    "answer": 3,
+    "explanation": "Findings are documented for continuity of care and quality review.",
+    "optionRationales": [
+      "Incorrect: Billing is not the reason.",
+      "Incorrect: Pay is not the reason.",
+      "Incorrect: The purpose is safety and accuracy, not avoiding complaints.",
+      "Correct: Documentation supports continuity of care, follow-up and safety improvement."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, documentation"
+  },
+  {
+    "id": "POS-Q-0024",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 3,
+    "stem": "The scrub sees a skin blister under where the prep solution pooled near the patient’s hip. What is the likely cause?",
+    "options": [
+      "A chemical burn from prep solution held against the skin",
+      "An allergy to the warm blankets used at the end of the case",
+      "Normal sweating under the drapes during the long procedure",
+      "A pressure injury caused by the dispersive pad on the thigh"
+    ],
+    "answer": 0,
+    "explanation": "Prep pooling can cause chemical burns; report and document them.",
+    "optionRationales": [
+      "Correct: Pooled prep solution held against skin can cause chemical burns; this is reported and documented.",
+      "Incorrect: Blankets do not cause localized blisters.",
+      "Incorrect: Sweating does not cause blisters.",
+      "Incorrect: The pad site would be on the thigh, not where solution pooled."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, patient skin antisepsis"
+  },
+  {
+    "id": "POS-Q-0025",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 1,
+    "stem": "Which of these is an abnormal finding that should be reported at the end of a case?",
+    "options": [
+      "A dry, intact dressing on the wound",
+      "Steady vital signs on the monitor",
+      "Warm, pink fingers and toes",
+      "A rash spreading across the chest"
+    ],
+    "answer": 3,
+    "explanation": "Rashes, bleeding, hematomas, burns and pressure marks are reported.",
+    "optionRationales": [
+      "Incorrect: A dry, intact dressing is expected.",
+      "Incorrect: Steady vital signs are reassuring.",
+      "Incorrect: Warm, pink fingers show good circulation.",
+      "Correct: A spreading rash may signal an allergic reaction."
+    ],
+    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+  },
+  {
+    "id": "POS-Q-0026",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 2,
+    "stem": "A urinary catheter bag shows dark red urine at the end of a pelvic procedure. What should the scrub do?",
+    "options": [
+      "Report it, since it may mean a bladder injury",
+      "Ignore it, because urine is always dark red after any surgery",
+      "Empty the bag quickly so the color does not upset the recovery staff",
+      "Flush the catheter with saline from the back table before leaving"
+    ],
+    "answer": 0,
+    "explanation": "Report hematuria after pelvic surgery; it may signal urinary tract injury.",
+    "optionRationales": [
+      "Correct: Hematuria after pelvic surgery can mean bladder or ureter injury and should be reported.",
+      "Incorrect: Bloody urine is not a normal finding.",
+      "Incorrect: Emptying the bag hides a finding.",
+      "Incorrect: Catheter management is done on the surgeon’s order, not by the scrub alone."
+    ],
+    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+  },
+  {
+    "id": "POS-Q-0027",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 3,
+    "stem": "At the end of a case, the patient is shivering and their temperature is 35 °C (95 °F). What is this?",
+    "options": [
+      "A normal finding that needs no treatment at all",
+      "Malignant hyperthermia, which is treated with dantrolene",
+      "Hypothermia, reported and treated with active warming",
+      "A sign that the patient is allergic to the anesthetic"
+    ],
+    "answer": 2,
+    "explanation": "Postop hypothermia (< 36 °C) is reported and actively treated.",
+    "optionRationales": [
+      "Incorrect: Hypothermia needs treatment.",
+      "Incorrect: MH causes a rise in temperature, not a fall.",
+      "Correct: A core temperature below 36 °C is hypothermia; it raises bleeding, infection and cardiac risk and is treated with warming.",
+      "Incorrect: Shivering with a low temperature is not an allergy sign."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, hypothermia prevention"
+  },
+  {
+    "id": "POS-Q-0028",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "difficulty": 2,
+    "stem": "Why must the scrub report the total amount of local anesthetic used on the field?",
+    "options": [
+      "So the pharmacy knows how many vials to bill to the surgeon’s office",
+      "So that the next case can use the same amount of local anesthetic",
+      "So the total dose is recorded and kept below the maximum",
+      "So the anesthesia provider can give the same dose again in recovery"
+    ],
+    "answer": 2,
+    "explanation": "The total local anesthetic used is reported and recorded because of toxicity limits.",
+    "optionRationales": [
+      "Incorrect: Billing is not the safety reason.",
+      "Incorrect: Doses are case-specific.",
+      "Correct: Local anesthetics have maximum doses; the amount used is recorded for safety (toxicity risk) and the record.",
+      "Incorrect: Recovery dosing is a separate decision."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "POS-Q-0029",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "difficulty": 2,
+    "stem": "Why is the volume of irrigation used during a case reported?",
+    "options": [
+      "So the scrub knows how much to pour at the next case",
+      "So it can be subtracted from suction totals",
+      "So the patient can be charged for every liter of saline used",
+      "So the irrigation can be reused on the next patient"
+    ],
+    "answer": 1,
+    "explanation": "Irrigation used is reported so suction totals can be corrected for blood loss.",
+    "optionRationales": [
+      "Incorrect: Volumes vary by case.",
+      "Correct: Irrigation collected in suction must be subtracted to estimate blood loss accurately.",
+      "Incorrect: Charges are not the safety reason.",
+      "Incorrect: Irrigation is never reused between patients."
+    ],
+    "reference": "Fuller – Surgical Technology, blood loss measurement"
+  },
+  {
+    "id": "POS-Q-0030",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "difficulty": 3,
+    "stem": "During a hysteroscopy, the irrigating fluid deficit is rising. Why must this be monitored and reported?",
+    "options": [
+      "Fluid lost to the floor makes the room slippery for the team",
+      "The deficit tells the surgeon when the hysteroscope needs cleaning",
+      "A rising deficit shows the patient is bleeding heavily from the uterus",
+      "Absorbed fluid can cause overload and low sodium"
+    ],
+    "answer": 3,
+    "explanation": "Hysteroscopic fluid deficit is monitored because absorption can cause overload and hyponatremia.",
+    "optionRationales": [
+      "Incorrect: Floor spills matter, but the deficit is about absorption.",
+      "Incorrect: It does not relate to scope cleaning.",
+      "Incorrect: The deficit measures fluid absorbed, not blood loss.",
+      "Correct: Absorbed distension fluid can cause overload and, with hypotonic fluids, dangerous hyponatremia; limits guide stopping the procedure."
+    ],
+    "reference": "Fuller – Surgical Technology, hysteroscopy"
+  },
+  {
+    "id": "POS-Q-0031",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "difficulty": 1,
+    "stem": "Who records the medications and solutions used during the case?",
+    "options": [
+      "The circulator, with totals confirmed by the scrub",
+      "The scrub, on the back table count sheet",
+      "The patient’s family, on the consent form",
+      "The surgeon, in the operative note only"
+    ],
+    "answer": 0,
+    "explanation": "The circulator records medication and solution totals confirmed with the scrub.",
+    "optionRationales": [
+      "Correct: The circulator documents medications and solutions, using amounts confirmed with the scrub.",
+      "Incorrect: The count sheet is for counted items.",
+      "Incorrect: Families do not record medications.",
+      "Incorrect: The surgeon may mention them, but the circulator records them."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, documentation"
+  },
+  {
+    "id": "POS-Q-0032",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "difficulty": 2,
+    "stem": "How does the scrub keep track of how much of a medication was used on the field?",
+    "options": [
+      "By reading the label on the empty vial left on the back table",
+      "By knowing how much was received and how much is left at the end",
+      "By asking the patient after surgery how much they remember",
+      "By guessing from how long the surgeon spent injecting the drug"
+    ],
+    "answer": 1,
+    "explanation": "Track field medications: amount received minus amount left = amount used.",
+    "optionRationales": [
+      "Incorrect: Vials stay with the circulator; the field cup or syringe is what is measured.",
+      "Correct: Amount used = amount received minus amount remaining, which is reported at the end.",
+      "Incorrect: The patient cannot know this.",
+      "Incorrect: Guessing is unsafe."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "POS-Q-0033",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "difficulty": 2,
+    "stem": "At the end of a TURP, which fluid amount is especially important to report?",
+    "options": [
+      "The amount of local anesthetic, because TURP is always done under local only",
+      "The amount of prep solution, because it is absorbed through the urethra",
+      "The irrigation used and returned, since absorption causes overload",
+      "The volume of saline used to wipe the instruments during the procedure"
+    ],
+    "answer": 2,
+    "explanation": "Irrigation in and out is tracked during TURP to detect absorption.",
+    "optionRationales": [
+      "Incorrect: TURP is usually under spinal or general anesthesia.",
+      "Incorrect: Prep solution absorption is not the key concern.",
+      "Correct: Irrigation absorbed through open prostatic veins can cause fluid overload and electrolyte problems (TURP syndrome).",
+      "Incorrect: Instrument wiping uses sterile water and is not tracked this way."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery – TURP"
+  },
+  {
+    "id": "POS-Q-0034",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "difficulty": 2,
+    "stem": "Heparinized saline was used on the field during a vascular case. What should the scrub report?",
+    "options": [
+      "The amount used, so the heparin given is part of the record",
+      "Only whether the cup was empty when the case finished",
+      "Only the color of the solution at the end of the case",
+      "Nothing, since heparin on the field is not counted as a drug"
+    ],
+    "answer": 0,
+    "explanation": "Drug-containing solutions such as heparinized saline are tracked and reported.",
+    "optionRationales": [
+      "Correct: Heparin in irrigation is still a drug given to the patient, so the amount used is recorded.",
+      "Incorrect: An empty cup does not show how much was given.",
+      "Incorrect: Color does not tell the amount.",
+      "Incorrect: All drugs on the field are tracked."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "POS-Q-0035",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "difficulty": 3,
+    "stem": "Contrast medium was injected several times during a cholangiogram. Why is the total amount reported?",
+    "options": [
+      "Contrast is used to estimate blood loss at the end of the procedure",
+      "Contrast can harm the kidneys and cause reactions",
+      "Contrast is radioactive, so every milliliter needs to be logged for disposal",
+      "Contrast amounts decide how long the patient must stay in recovery"
+    ],
+    "answer": 1,
+    "explanation": "Report and document contrast volumes because of renal and allergy risks.",
+    "optionRationales": [
+      "Incorrect: Contrast is not used to estimate blood loss.",
+      "Correct: Contrast agents can affect renal function and cause allergic reactions, so the total given is documented.",
+      "Incorrect: Iodinated contrast is not radioactive.",
+      "Incorrect: Recovery time depends on the patient, not contrast volume."
+    ],
+    "reference": "Fuller – Surgical Technology, radiology in surgery"
+  },
+  {
+    "id": "POS-Q-0036",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "difficulty": 1,
+    "stem": "In quantitative blood loss (QBL), how is the weight of blood-soaked sponges converted to blood volume?",
+    "options": [
+      "1 gram of total weight equals 2 mL of blood",
+      "1 gram of extra weight equals 10 mL of blood",
+      "1 gram of extra weight equals 1 mL of blood",
+      "10 grams of extra weight equal 1 mL of blood"
+    ],
+    "answer": 2,
+    "explanation": "QBL: (wet weight − dry weight) in grams ≈ blood loss in mL.",
+    "optionRationales": [
+      "Incorrect: The dry weight must be subtracted, and the ratio is 1:1.",
+      "Incorrect: This would greatly overestimate.",
+      "Correct: Blood weighs about the same as water, so 1 g of added weight ≈ 1 mL.",
+      "Incorrect: This would greatly underestimate."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss"
+  },
+  {
+    "id": "POS-Q-0037",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "difficulty": 2,
+    "stem": "The suction canister holds 1,200 mL. During the case 700 mL of irrigation was used. About how much blood is in the canister?",
+    "options": [
+      "700 mL",
+      "1,200 mL",
+      "1,900 mL",
+      "500 mL"
+    ],
+    "answer": 3,
+    "explanation": "Blood in suction = canister volume − irrigation used.",
+    "optionRationales": [
+      "Incorrect: That is the irrigation volume, not the blood.",
+      "Incorrect: This ignores the irrigation in the canister.",
+      "Incorrect: Irrigation is subtracted, not added.",
+      "Correct: Subtract irrigation from the canister total: 1,200 − 700 = 500 mL."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss"
+  },
+  {
+    "id": "POS-Q-0038",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "difficulty": 2,
+    "stem": "Why is quantitative blood loss preferred to visual estimation?",
+    "options": [
+      "Measuring is faster because sponges are never weighed",
+      "Measuring is more accurate than estimating by eye",
+      "Visual estimates always overestimate blood loss",
+      "Visual estimates are not allowed in the record"
+    ],
+    "answer": 1,
+    "explanation": "QBL is more accurate than visual estimation, which often underestimates large losses.",
+    "optionRationales": [
+      "Incorrect: Weighing takes some time; accuracy is the benefit.",
+      "Correct: Visual estimates are often inaccurate; weighing and measuring give a better figure.",
+      "Incorrect: Visual estimates often underestimate, especially large losses.",
+      "Incorrect: They are recorded but are less accurate."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss"
+  },
+  {
+    "id": "POS-Q-0039",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "difficulty": 3,
+    "stem": "During a cesarean section, why is amniotic fluid measured and suctioned separately before the placenta is delivered?",
+    "options": [
+      "So the baby’s blood type can be tested from the fluid",
+      "So the surgeon can see when the uterus is fully empty",
+      "So the fluid can be returned to the mother afterward",
+      "So it is not counted as blood in the QBL"
+    ],
+    "answer": 3,
+    "explanation": "Separate amniotic fluid from blood when calculating QBL in cesarean delivery.",
+    "optionRationales": [
+      "Incorrect: Blood typing is done on cord blood.",
+      "Incorrect: This is not how the surgeon judges the uterus.",
+      "Incorrect: Amniotic fluid is not returned.",
+      "Correct: Amniotic fluid would falsely raise the blood loss figure; it is separated or measured first."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, obstetric hemorrhage"
+  },
+  {
+    "id": "POS-Q-0040",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "difficulty": 2,
+    "stem": "Ten laparotomy sponges weigh 900 g when wet. Their dry weight is 200 g. What is the blood loss in the sponges?",
+    "options": [
+      "900 mL",
+      "700 mL",
+      "1,100 mL",
+      "200 mL"
+    ],
+    "answer": 1,
+    "explanation": "Sponge blood loss = wet weight − dry weight.",
+    "optionRationales": [
+      "Incorrect: This forgets to subtract the dry weight.",
+      "Correct: 900 g − 200 g = 700 g ≈ 700 mL.",
+      "Incorrect: Dry weight is subtracted, not added.",
+      "Incorrect: That is the dry weight."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss"
+  },
+  {
+    "id": "POS-Q-0041",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "difficulty": 1,
+    "stem": "Where is blood loss collected and measured from during QBL?",
+    "options": [
+      "Only from the color of the urine bag",
+      "Only from the patient’s hemoglobin",
+      "Suction, weighed sponges and soaked drapes",
+      "Only from the blood pressure readings"
+    ],
+    "answer": 2,
+    "explanation": "QBL combines suction, weighed sponges and other soaked materials.",
+    "optionRationales": [
+      "Incorrect: Urine color does not measure blood loss.",
+      "Incorrect: Hemoglobin changes lag and do not measure volume directly.",
+      "Correct: QBL adds blood from suction (minus irrigation), weighed sponges and soaked materials.",
+      "Incorrect: Blood pressure is not a volume measure."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss"
+  },
+  {
+    "id": "POS-Q-0042",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "difficulty": 2,
+    "stem": "Who usually totals the QBL and tells the team?",
+    "options": [
+      "The surgeon alone, from what they see in the wound",
+      "The patient’s family, from the recovery records",
+      "The circulator, using the scrub’s data",
+      "The anesthesia provider, from the blood pressure"
+    ],
+    "answer": 2,
+    "explanation": "The circulator calculates QBL with the scrub’s input.",
+    "optionRationales": [
+      "Incorrect: The surgeon’s view alone is an estimate, not QBL.",
+      "Incorrect: Families are not involved.",
+      "Correct: The circulator calculates QBL using measurements and the scrub’s information on irrigation and sponges.",
+      "Incorrect: Blood pressure does not measure blood loss."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss"
+  },
+  {
+    "id": "POS-Q-0043",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "difficulty": 3,
+    "stem": "Why should the team know the running blood loss during a case, not only at the end?",
+    "options": [
+      "So that the case can be stopped at exactly 500 mL every time",
+      "So the circulator can order more sponges before running out",
+      "So the hospital can bill for blood products before they are used",
+      "So fluid or blood can be replaced in time"
+    ],
+    "answer": 3,
+    "explanation": "Ongoing QBL guides timely resuscitation and decisions.",
+    "optionRationales": [
+      "Incorrect: There is no fixed stopping point.",
+      "Incorrect: Supply is not the main reason.",
+      "Incorrect: Billing is not the reason.",
+      "Correct: Timely blood loss figures guide fluid and blood replacement and surgical decisions."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss"
   }
 ]
