@@ -35,5 +35,399 @@
       "time-out"
     ],
     "explanation": "It is part of the Universal Protocol."
+  },
+  {
+    "id": "PRE-C-0004",
+    "category": "preop",
+    "subtopic": "I.A.1",
+    "text": "Hands that are visibly soiled are washed with soap and ___ rather than an alcohol rub.",
+    "answers": [
+      "water",
+      "running water"
+    ],
+    "explanation": "Alcohol does not remove visible soil or C. difficile spores."
+  },
+  {
+    "id": "PRE-C-0005",
+    "category": "preop",
+    "subtopic": "I.A.1",
+    "text": "Perioperative staff keep natural nails short and do not wear ___ nails.",
+    "answers": [
+      "artificial",
+      "fake",
+      "acrylic"
+    ],
+    "explanation": "Artificial nails harbour more bacteria and fungi."
+  },
+  {
+    "id": "PRE-C-0006",
+    "category": "preop",
+    "subtopic": "I.A.2",
+    "text": "The surgeon’s ___ card lists the instruments, supplies and setup wanted for a procedure.",
+    "answers": [
+      "preference"
+    ],
+    "explanation": "It is reviewed before pulling the case."
+  },
+  {
+    "id": "PRE-C-0007",
+    "category": "preop",
+    "subtopic": "I.A.3",
+    "text": "Faulty equipment is removed from service, ___ as defective and reported to biomedical engineering.",
+    "answers": [
+      "tagged",
+      "labeled",
+      "labelled"
+    ],
+    "explanation": "It is never used \"for now\"."
+  },
+  {
+    "id": "PRE-C-0008",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "text": "Informed consent for surgery is obtained by the ___.",
+    "answers": [
+      "surgeon"
+    ],
+    "explanation": "The circulator may witness the signature."
+  },
+  {
+    "id": "PRE-C-0009",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "text": "A patient taking warfarin has their PT and ___ checked before surgery.",
+    "answers": [
+      "INR"
+    ],
+    "explanation": "A high INR means a higher bleeding risk."
+  },
+  {
+    "id": "PRE-C-0010",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "text": "The abbreviation NPO means nothing by ___.",
+    "answers": [
+      "mouth"
+    ],
+    "explanation": "Fasting lowers the risk of aspiration."
+  },
+  {
+    "id": "PRE-C-0011",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "text": "A living will is one type of ___ directive.",
+    "answers": [
+      "advance"
+    ],
+    "explanation": "It states care wishes for when the patient cannot speak for themselves."
+  },
+  {
+    "id": "PRE-C-0012",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "text": "A patient with a latex allergy is ideally scheduled as the ___ case of the day.",
+    "answers": [
+      "first",
+      "1st"
+    ],
+    "explanation": "Airborne latex is lowest after the room has been empty."
+  },
+  {
+    "id": "PRE-C-0013",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "text": "Infants lose heat quickly because of their large body ___ area for their weight.",
+    "answers": [
+      "surface"
+    ],
+    "explanation": "The room is warmed before they arrive."
+  },
+  {
+    "id": "PRE-C-0014",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "text": "OR humidity is kept between 20% and ___%.",
+    "answers": [
+      "60"
+    ],
+    "explanation": "Low humidity raises static; high humidity encourages microbial growth."
+  },
+  {
+    "id": "PRE-C-0015",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "text": "The OR is kept at ___ pressure compared with the corridors.",
+    "answers": [
+      "positive"
+    ],
+    "explanation": "Air flows out of the room when the door opens."
+  },
+  {
+    "id": "PRE-C-0016",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "text": "Before the first case, horizontal surfaces and lights are ___ dusted with a disinfectant.",
+    "answers": [
+      "damp"
+    ],
+    "explanation": "Dust settles overnight."
+  },
+  {
+    "id": "PRE-C-0017",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "text": "Masks are required in the ___ area of the surgical suite.",
+    "answers": [
+      "restricted"
+    ],
+    "explanation": "Semi-restricted areas need surgical attire and head covers."
+  },
+  {
+    "id": "PRE-C-0018",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "text": "The dispersive pad is placed over a large, well-vascularized ___ mass near the operative site.",
+    "answers": [
+      "muscle"
+    ],
+    "explanation": "Avoid bony prominences, scars and metal implants."
+  },
+  {
+    "id": "PRE-C-0019",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "text": "Blowing warm air straight from a forced-air warmer hose without its blanket is called free ___.",
+    "answers": [
+      "hosing"
+    ],
+    "explanation": "It causes burns."
+  },
+  {
+    "id": "PRE-C-0020",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "text": "A limb is exsanguinated before tourniquet inflation with an ___ bandage.",
+    "answers": [
+      "Esmarch"
+    ],
+    "explanation": "Wrapped from distal to proximal."
+  },
+  {
+    "id": "PRE-C-0021",
+    "category": "preop",
+    "subtopic": "I.A.9",
+    "text": "Laparoscopic instruments are inspected for breaks in their ___ before use.",
+    "answers": [
+      "insulation"
+    ],
+    "explanation": "Damaged insulation lets current escape and burn tissue out of view."
+  },
+  {
+    "id": "PRE-C-0022",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "text": "Staff caring for a patient with active TB wear a fit-tested ___ respirator.",
+    "answers": [
+      "N95",
+      "N-95"
+    ],
+    "explanation": "Surgical masks do not protect against airborne particles."
+  },
+  {
+    "id": "PRE-C-0023",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "text": "When removing PPE, the ___ come off first because they are the most contaminated.",
+    "answers": [
+      "gloves"
+    ],
+    "explanation": "The mask comes off last, then hand hygiene."
+  },
+  {
+    "id": "PRE-C-0024",
+    "category": "preop",
+    "subtopic": "I.A.11",
+    "text": "Moisture soaking through a sterile barrier and carrying organisms with it is called ___.",
+    "answers": [
+      "strike-through",
+      "strikethrough",
+      "strike through"
+    ],
+    "explanation": "Wet or stained packages are considered contaminated."
+  },
+  {
+    "id": "PRE-C-0025",
+    "category": "preop",
+    "subtopic": "I.A.11",
+    "text": "Sterile stock is rotated first in, first ___.",
+    "answers": [
+      "out"
+    ],
+    "explanation": "Older items are used first."
+  },
+  {
+    "id": "PRE-C-0026",
+    "category": "preop",
+    "subtopic": "I.A.12",
+    "text": "Nonsterile staff stay at least ___ inches from the sterile field.",
+    "answers": [
+      "12",
+      "twelve"
+    ],
+    "explanation": "About 30 cm."
+  },
+  {
+    "id": "PRE-C-0027",
+    "category": "preop",
+    "subtopic": "I.A.12",
+    "text": "When opening a wrapped pack on a table, the flap ___ from the circulator is opened first.",
+    "answers": [
+      "farthest",
+      "furthest",
+      "away"
+    ],
+    "explanation": "The near flap is opened last so the circulator never reaches over the contents."
+  },
+  {
+    "id": "PRE-C-0028",
+    "category": "preop",
+    "subtopic": "I.A.12",
+    "text": "A sterile field that has been left ___ is considered contaminated.",
+    "answers": [
+      "unattended",
+      "unwatched",
+      "unobserved"
+    ],
+    "explanation": "Sterility depends on continuous observation."
+  },
+  {
+    "id": "PRE-C-0029",
+    "category": "preop",
+    "subtopic": "I.A.13",
+    "text": "During the surgical scrub, the hands are held ___ the elbows.",
+    "answers": [
+      "above",
+      "higher than"
+    ],
+    "explanation": "Water runs from the hands toward the elbows."
+  },
+  {
+    "id": "PRE-C-0030",
+    "category": "preop",
+    "subtopic": "I.A.13",
+    "text": "The surgical scrub covers the hands and arms to about ___ inches above the elbows.",
+    "answers": [
+      "2",
+      "two"
+    ],
+    "explanation": "All surfaces are cleaned."
+  },
+  {
+    "id": "PRE-C-0031",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "text": "In ___ gloving, the hands stay inside the gown sleeves until they are in the gloves.",
+    "answers": [
+      "closed"
+    ],
+    "explanation": "Open gloving is used for glove changes."
+  },
+  {
+    "id": "PRE-C-0032",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "text": "The ___ of a sterile gown is never considered sterile, even with a wraparound gown.",
+    "answers": [
+      "back"
+    ],
+    "explanation": "It cannot be watched by the wearer."
+  },
+  {
+    "id": "PRE-C-0033",
+    "category": "preop",
+    "subtopic": "I.A.16",
+    "text": "Keeping instruments that touched the open bowel on a separate setup is called ___ technique.",
+    "answers": [
+      "bowel",
+      "contamination",
+      "isolation"
+    ],
+    "explanation": "They are removed before closure."
+  },
+  {
+    "id": "PRE-C-0034",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "text": "Scalpel blades are loaded onto the handle with a ___.",
+    "answers": [
+      "needle holder",
+      "needle driver"
+    ],
+    "explanation": "Never with the fingers."
+  },
+  {
+    "id": "PRE-C-0035",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "text": "Sharps are placed and picked up from a ___ zone instead of being passed hand to hand.",
+    "answers": [
+      "neutral"
+    ],
+    "explanation": "This reduces sharps injuries."
+  },
+  {
+    "id": "PRE-C-0036",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "text": "The safety strap is placed about ___ inches above the knees.",
+    "answers": [
+      "2",
+      "two"
+    ],
+    "explanation": "Over a blanket, snug but not tight."
+  },
+  {
+    "id": "PRE-C-0037",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "text": "Arms on arm boards are kept at less than ___ degrees of abduction.",
+    "answers": [
+      "90",
+      "ninety"
+    ],
+    "explanation": "This protects the brachial plexus."
+  },
+  {
+    "id": "PRE-C-0038",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "text": "In the prone position, chest ___ run from the clavicles to the iliac crests.",
+    "answers": [
+      "rolls",
+      "bolsters"
+    ],
+    "explanation": "They let the chest and abdomen expand."
+  },
+  {
+    "id": "PRE-C-0039",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "text": "The sitting position for posterior fossa craniotomy carries a risk of venous air ___.",
+    "answers": [
+      "embolism",
+      "embolus"
+    ],
+    "explanation": "Open veins above the heart can draw in air."
+  },
+  {
+    "id": "PRE-C-0040",
+    "category": "preop",
+    "subtopic": "I.A.27",
+    "text": "The surgical site is marked by the person who will ___ the procedure.",
+    "answers": [
+      "perform",
+      "do"
+    ],
+    "explanation": "The mark must be visible after prep and draping."
   }
 ]

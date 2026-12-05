@@ -48,5 +48,184 @@
         "bucket": "u"
       }
     ]
+  },
+  {
+    "id": "PRE-M-002",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "kind": "match",
+    "title": "Positions and procedures",
+    "instructions": "Match each position to a procedure commonly done in it.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "Reverse Trendelenburg",
+        "right": "Laparoscopic cholecystectomy"
+      },
+      {
+        "id": "p2",
+        "left": "Prone on chest rolls",
+        "right": "Lumbar laminectomy"
+      },
+      {
+        "id": "p3",
+        "left": "Jackknife (Kraske)",
+        "right": "Pilonidal cyst excision"
+      },
+      {
+        "id": "p4",
+        "left": "Beach chair",
+        "right": "Shoulder arthroscopy"
+      },
+      {
+        "id": "p5",
+        "left": "Lithotomy",
+        "right": "Vaginal hysterectomy"
+      },
+      {
+        "id": "p6",
+        "left": "Lateral (kidney)",
+        "right": "Open nephrectomy"
+      }
+    ]
+  },
+  {
+    "id": "PRE-M-003",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "kind": "match",
+    "title": "Positioning injuries",
+    "instructions": "Match each nerve or structure to how it is injured during positioning.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "Brachial plexus",
+        "right": "Arm abducted more than 90°"
+      },
+      {
+        "id": "p2",
+        "left": "Ulnar nerve",
+        "right": "Pressure on the elbow with the palm down"
+      },
+      {
+        "id": "p3",
+        "left": "Common peroneal nerve",
+        "right": "Lateral knee against a stirrup post"
+      },
+      {
+        "id": "p4",
+        "left": "Eyes (retina)",
+        "right": "Pressure on the face in prone position"
+      },
+      {
+        "id": "p5",
+        "left": "Fingers",
+        "right": "Caught in the table break as the foot is raised"
+      }
+    ]
+  },
+  {
+    "id": "PRE-M-004",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "kind": "sort",
+    "title": "Surgical suite areas",
+    "instructions": "Sort each place into the correct traffic area.",
+    "buckets": [
+      {
+        "id": "un",
+        "label": "Unrestricted"
+      },
+      {
+        "id": "semi",
+        "label": "Semi-restricted"
+      },
+      {
+        "id": "res",
+        "label": "Restricted"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "label": "Locker room",
+        "bucket": "un"
+      },
+      {
+        "id": "i2",
+        "label": "Front desk",
+        "bucket": "un"
+      },
+      {
+        "id": "i3",
+        "label": "Corridor to the ORs",
+        "bucket": "semi"
+      },
+      {
+        "id": "i4",
+        "label": "Sterile storage (sterile core)",
+        "bucket": "semi"
+      },
+      {
+        "id": "i5",
+        "label": "Operating room with open sterile supplies",
+        "bucket": "res"
+      },
+      {
+        "id": "i6",
+        "label": "Procedure room during a sterile procedure",
+        "bucket": "res"
+      }
+    ]
+  },
+  {
+    "id": "PRE-M-005",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "kind": "sort",
+    "title": "Prep order: clean to dirty",
+    "instructions": "Sort each area: prepped at the start (from the incision) or prepped last with separate sponges.",
+    "buckets": [
+      {
+        "id": "first",
+        "label": "Start here (clean)"
+      },
+      {
+        "id": "last",
+        "label": "Prep last (dirty)"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "label": "Planned incision line",
+        "bucket": "first"
+      },
+      {
+        "id": "i2",
+        "label": "Skin around the incision site",
+        "bucket": "first"
+      },
+      {
+        "id": "i3",
+        "label": "Colostomy stoma",
+        "bucket": "last"
+      },
+      {
+        "id": "i4",
+        "label": "Vagina",
+        "bucket": "last"
+      },
+      {
+        "id": "i5",
+        "label": "Anus",
+        "bucket": "last"
+      },
+      {
+        "id": "i6",
+        "label": "Open, draining wound",
+        "bucket": "last"
+      }
+    ]
   }
 ]

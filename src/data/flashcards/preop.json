@@ -23,5 +23,1085 @@
     "front": "Lithotomy position",
     "back": "Supine with legs raised and abducted in stirrups. Used for perineal, vaginal and rectal procedures.",
     "extra": "Raise and lower both legs slowly and together. Pad the lateral knee (peroneal nerve)."
+  },
+  {
+    "id": "PRE-F-0004",
+    "category": "preop",
+    "subtopic": "I.A.1",
+    "kind": "fact",
+    "front": "Soap and water vs alcohol rub",
+    "back": "Soap and water when hands are visibly soiled or after C. difficile (spores). Otherwise an alcohol-based rub is preferred."
+  },
+  {
+    "id": "PRE-F-0005",
+    "category": "preop",
+    "subtopic": "I.A.1",
+    "kind": "fact",
+    "front": "Nails for perioperative staff",
+    "back": "Natural nails, short and clean. No artificial nails or extenders."
+  },
+  {
+    "id": "PRE-F-0006",
+    "category": "preop",
+    "subtopic": "I.A.1",
+    "kind": "fact",
+    "front": "Jewelry and hand hygiene",
+    "back": "Rings, watches and bracelets are removed: they trap organisms and stop thorough cleaning."
+  },
+  {
+    "id": "PRE-F-0007",
+    "category": "preop",
+    "subtopic": "I.A.1",
+    "kind": "term",
+    "front": "Transient flora",
+    "back": "Organisms picked up on the skin surface from contact. Easily removed by hand hygiene."
+  },
+  {
+    "id": "PRE-F-0008",
+    "category": "preop",
+    "subtopic": "I.A.1",
+    "kind": "term",
+    "front": "Resident flora",
+    "back": "Organisms living in the deeper skin layers and hair follicles. Reduced, never eliminated, by the surgical scrub."
+  },
+  {
+    "id": "PRE-F-0009",
+    "category": "preop",
+    "subtopic": "I.A.2",
+    "kind": "term",
+    "front": "Preference card",
+    "back": "Surgeon- and procedure-specific list of gloves, instruments, supplies, sutures, equipment, positioning and drugs."
+  },
+  {
+    "id": "PRE-F-0010",
+    "category": "preop",
+    "subtopic": "I.A.2",
+    "kind": "fact",
+    "front": "Unusual item on a preference card",
+    "back": "Pull it as listed and confirm with the surgeon or charge person; get the card corrected if it is wrong."
+  },
+  {
+    "id": "PRE-F-0011",
+    "category": "preop",
+    "subtopic": "I.A.2",
+    "kind": "fact",
+    "front": "Implants and the preference card",
+    "back": "Confirm the implant system and sizes are available before the patient enters the room."
+  },
+  {
+    "id": "PRE-F-0012",
+    "category": "preop",
+    "subtopic": "I.A.3",
+    "kind": "fact",
+    "front": "Defective equipment",
+    "back": "Remove from service, tag as defective, report to biomedical engineering, get a replacement. Never \"use it for now\"."
+  },
+  {
+    "id": "PRE-F-0013",
+    "category": "preop",
+    "subtopic": "I.A.3",
+    "kind": "fact",
+    "front": "Suction check",
+    "back": "Turn on and test suction before the patient enters (airway emergencies at induction)."
+  },
+  {
+    "id": "PRE-F-0014",
+    "category": "preop",
+    "subtopic": "I.A.3",
+    "kind": "fact",
+    "front": "Laparoscopy equipment check",
+    "back": "Camera, light source, insufflator, CO₂ supply (and a spare tank) tested before the patient arrives."
+  },
+  {
+    "id": "PRE-F-0015",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "kind": "fact",
+    "front": "Who obtains surgical consent",
+    "back": "The surgeon performing the procedure. Others (often the circulator) may witness the signature."
+  },
+  {
+    "id": "PRE-F-0016",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "kind": "fact",
+    "front": "Consent and sedation",
+    "back": "Consent is signed before premedication; a sedated patient may not be competent to consent."
+  },
+  {
+    "id": "PRE-F-0017",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "kind": "fact",
+    "front": "Consent for a minor",
+    "back": "Parent or legal guardian, unless a legal exception applies (e.g. emancipated minor)."
+  },
+  {
+    "id": "PRE-F-0018",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "kind": "term",
+    "front": "Advance directive",
+    "back": "Legal document stating care wishes if the patient cannot decide: living will, durable power of attorney for health care."
+  },
+  {
+    "id": "PRE-F-0019",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "kind": "fact",
+    "front": "DNR orders in the OR",
+    "back": "\"Required reconsideration\": discussed with patient, surgeon and anesthesia; plan for the OR agreed and documented. Never automatically suspended."
+  },
+  {
+    "id": "PRE-F-0020",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "kind": "fact",
+    "front": "Warfarin – lab to check",
+    "back": "PT/INR. A high INR means a higher bleeding risk."
+  },
+  {
+    "id": "PRE-F-0021",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "kind": "fact",
+    "front": "Heparin – lab to check",
+    "back": "aPTT (activated partial thromboplastin time)."
+  },
+  {
+    "id": "PRE-F-0022",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "kind": "fact",
+    "front": "Potassium (normal ≈ 3.5–5.0 mEq/L)",
+    "back": "Too low or too high → risk of cardiac dysrhythmias under anesthesia."
+  },
+  {
+    "id": "PRE-F-0023",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "kind": "fact",
+    "front": "Pregnancy test before surgery",
+    "back": "hCG test for patients of childbearing age, especially before radiation or teratogenic drugs."
+  },
+  {
+    "id": "PRE-F-0024",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "kind": "term",
+    "front": "NPO",
+    "back": "Nil per os: nothing by mouth. Reduces the risk of aspiration under anesthesia."
+  },
+  {
+    "id": "PRE-F-0025",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "kind": "fact",
+    "front": "Hemoglobin and hematocrit",
+    "back": "Show oxygen-carrying capacity and blood loss; low values may need correction or blood ready."
+  },
+  {
+    "id": "PRE-F-0026",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "kind": "fact",
+    "front": "Type and crossmatch",
+    "back": "Ordered when blood loss is expected so compatible blood is available."
+  },
+  {
+    "id": "PRE-F-0027",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "kind": "fact",
+    "front": "Bariatric patient – equipment",
+    "back": "Weight-rated OR table and extensions, lift/air-assisted transfer devices, extra-long instruments, large BP cuffs."
+  },
+  {
+    "id": "PRE-F-0028",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "kind": "fact",
+    "front": "Geriatric patient – risks",
+    "back": "Fragile skin (tears, pressure injury), hypothermia, stiff joints, slower drug clearance, hearing or vision loss."
+  },
+  {
+    "id": "PRE-F-0029",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "kind": "fact",
+    "front": "Infants and heat loss",
+    "back": "Large surface area for weight, thin skin, little fat, can’t shiver → warm the room before arrival."
+  },
+  {
+    "id": "PRE-F-0030",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "kind": "fact",
+    "front": "Latex allergy – scheduling",
+    "back": "First case of the day, latex-safe room and cart, signs posted, whole team informed."
+  },
+  {
+    "id": "PRE-F-0031",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "kind": "fact",
+    "front": "Latex cross-reacting foods",
+    "back": "Banana, avocado, kiwi, chestnut (latex-fruit syndrome)."
+  },
+  {
+    "id": "PRE-F-0032",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "kind": "fact",
+    "front": "Immunocompromised patient",
+    "back": "Higher infection risk → strict asepsis, timely prophylactic antibiotics."
+  },
+  {
+    "id": "PRE-F-0033",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "kind": "fact",
+    "front": "Diabetic patient, fasting",
+    "back": "Risk of hypoglycemia; check glucose, manage as ordered; often scheduled early."
+  },
+  {
+    "id": "PRE-F-0034",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "kind": "fact",
+    "front": "Interpreters",
+    "back": "Use a qualified medical interpreter for consent and teaching, not family members or children."
+  },
+  {
+    "id": "PRE-F-0035",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "kind": "fact",
+    "front": "Arthritic patient positioning",
+    "back": "Position only within the range the patient tolerates awake."
+  },
+  {
+    "id": "PRE-F-0036",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "kind": "fact",
+    "front": "OR temperature",
+    "back": "68–75 °F (20–24 °C); warmer for infants, burns and the elderly."
+  },
+  {
+    "id": "PRE-F-0037",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "kind": "fact",
+    "front": "OR humidity",
+    "back": "20–60%. Too low → static; too high → microbial growth."
+  },
+  {
+    "id": "PRE-F-0038",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "kind": "fact",
+    "front": "OR air pressure",
+    "back": "Positive pressure relative to corridors: air flows out. Doors kept closed."
+  },
+  {
+    "id": "PRE-F-0039",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "kind": "fact",
+    "front": "Air exchanges in the OR",
+    "back": "At least 20 total air exchanges per hour, at least 4 of them fresh (outdoor) air."
+  },
+  {
+    "id": "PRE-F-0040",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "kind": "term",
+    "front": "Damp dusting",
+    "back": "Wiping horizontal surfaces, lights and furniture with hospital disinfectant before the first case of the day."
+  },
+  {
+    "id": "PRE-F-0041",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "kind": "term",
+    "front": "Unrestricted area",
+    "back": "Street clothes allowed (e.g. locker rooms, front desk)."
+  },
+  {
+    "id": "PRE-F-0042",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "kind": "term",
+    "front": "Semi-restricted area",
+    "back": "Surgical attire and head cover required (corridors, sterile core, processing)."
+  },
+  {
+    "id": "PRE-F-0043",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "kind": "term",
+    "front": "Restricted area",
+    "back": "Surgical attire, head cover and mask required (ORs, procedure rooms with open sterile supplies)."
+  },
+  {
+    "id": "PRE-F-0044",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "kind": "term",
+    "front": "Negative-pressure room",
+    "back": "Air flows in and is exhausted safely; used for airborne isolation (e.g. TB)."
+  },
+  {
+    "id": "PRE-F-0045",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "kind": "term",
+    "front": "Terminal cleaning",
+    "back": "Thorough cleaning of the OR and furniture at the end of the day."
+  },
+  {
+    "id": "PRE-F-0046",
+    "category": "preop",
+    "subtopic": "I.A.7",
+    "kind": "fact",
+    "front": "Case cart",
+    "back": "Checked against the pick list and preference card before the case; missing items replaced early."
+  },
+  {
+    "id": "PRE-F-0047",
+    "category": "preop",
+    "subtopic": "I.A.7",
+    "kind": "fact",
+    "front": "Emergency cesarean supplies",
+    "back": "C-section pack and set kept ready in the OB OR for immediate use."
+  },
+  {
+    "id": "PRE-F-0048",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "kind": "fact",
+    "front": "Dispersive pad site",
+    "back": "Clean, dry, hairless skin over well-perfused muscle, close to the site. Avoid bony prominences, scars, implants, tattoos and fluid pooling."
+  },
+  {
+    "id": "PRE-F-0049",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "kind": "fact",
+    "front": "When to place the dispersive pad",
+    "back": "After final positioning, before prep and draping."
+  },
+  {
+    "id": "PRE-F-0050",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "kind": "fact",
+    "front": "Dispersive pad – never",
+    "back": "Never cut, fold or reuse; use the size made for the patient’s weight."
+  },
+  {
+    "id": "PRE-F-0051",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "kind": "fact",
+    "front": "Tourniquet cuff placement",
+    "back": "Over smooth padding on the proximal limb, before prep; protect from pooled prep solution."
+  },
+  {
+    "id": "PRE-F-0052",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "kind": "fact",
+    "front": "Tourniquet time",
+    "back": "Tracked and reported to the surgeon at intervals (commonly every hour)."
+  },
+  {
+    "id": "PRE-F-0053",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "kind": "term",
+    "front": "Free hosing",
+    "back": "Blowing forced warm air from the hose without its blanket: causes burns. Never done."
+  },
+  {
+    "id": "PRE-F-0054",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "kind": "term",
+    "front": "Esmarch bandage",
+    "back": "Rubber bandage wrapped distal to proximal to exsanguinate a limb before tourniquet inflation."
+  },
+  {
+    "id": "PRE-F-0055",
+    "category": "preop",
+    "subtopic": "I.A.9",
+    "kind": "fact",
+    "front": "Bioburden in a sterile set",
+    "back": "Whole set considered not sterile; replace it and report to sterile processing."
+  },
+  {
+    "id": "PRE-F-0056",
+    "category": "preop",
+    "subtopic": "I.A.9",
+    "kind": "fact",
+    "front": "Laparoscopic instrument check",
+    "back": "Look for cracks or gaps in the insulation (stray current burns)."
+  },
+  {
+    "id": "PRE-F-0057",
+    "category": "preop",
+    "subtopic": "I.A.9",
+    "kind": "fact",
+    "front": "Ratcheted instrument check",
+    "back": "Jaws meet evenly; ratchet holds and releases; box lock moves freely."
+  },
+  {
+    "id": "PRE-F-0058",
+    "category": "preop",
+    "subtopic": "I.A.9",
+    "kind": "fact",
+    "front": "Count sheet",
+    "back": "List of a set’s contents used for checking and for the initial and final counts."
+  },
+  {
+    "id": "PRE-F-0059",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "kind": "fact",
+    "front": "Surgical mask",
+    "back": "Covers nose and mouth, tied securely; changed when wet or soiled and between cases; never worn dangling."
+  },
+  {
+    "id": "PRE-F-0060",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "kind": "fact",
+    "front": "Respirator for TB",
+    "back": "Fit-tested N95 (or higher). A surgical mask does not protect the wearer from airborne particles."
+  },
+  {
+    "id": "PRE-F-0061",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "kind": "fact",
+    "front": "PPE removal order",
+    "back": "Gloves → eye protection → gown → mask, then hand hygiene."
+  },
+  {
+    "id": "PRE-F-0062",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "kind": "fact",
+    "front": "Radiation PPE",
+    "back": "Lead apron and thyroid shield, put on before scrubbing (under the sterile gown)."
+  },
+  {
+    "id": "PRE-F-0063",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "kind": "term",
+    "front": "Perforation indicator system",
+    "back": "Colored inner glove under the outer glove: a hole shows as a colored patch."
+  },
+  {
+    "id": "PRE-F-0064",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "kind": "fact",
+    "front": "Eye protection",
+    "back": "Worn by everyone at risk of splashes, including the whole scrubbed team."
+  },
+  {
+    "id": "PRE-F-0065",
+    "category": "preop",
+    "subtopic": "I.A.11",
+    "kind": "fact",
+    "front": "External chemical indicator",
+    "back": "Shows the package went through a sterilization process. It does not prove sterility."
+  },
+  {
+    "id": "PRE-F-0066",
+    "category": "preop",
+    "subtopic": "I.A.11",
+    "kind": "term",
+    "front": "Strike-through",
+    "back": "Moisture soaking through a barrier, carrying organisms with it. A wet or stained package is contaminated."
+  },
+  {
+    "id": "PRE-F-0067",
+    "category": "preop",
+    "subtopic": "I.A.11",
+    "kind": "fact",
+    "front": "Package checks before opening",
+    "back": "Intact, dry, sealed, indicator changed, expiration date (if dated), correct item."
+  },
+  {
+    "id": "PRE-F-0068",
+    "category": "preop",
+    "subtopic": "I.A.11",
+    "kind": "fact",
+    "front": "Rigid container checks",
+    "back": "Tamper-evident locks intact; filter dry and intact; internal indicator checked by the scrub."
+  },
+  {
+    "id": "PRE-F-0069",
+    "category": "preop",
+    "subtopic": "I.A.11",
+    "kind": "fact",
+    "front": "Sterile storage",
+    "back": "Clean, dry, controlled area; off the floor, away from ceilings and sprinklers and outside walls; first in, first out."
+  },
+  {
+    "id": "PRE-F-0070",
+    "category": "preop",
+    "subtopic": "I.A.12",
+    "kind": "fact",
+    "front": "Opening a wrapped pack on a table",
+    "back": "Far flap first, then the sides, then the near flap last. Never reach over the sterile contents."
+  },
+  {
+    "id": "PRE-F-0071",
+    "category": "preop",
+    "subtopic": "I.A.12",
+    "kind": "fact",
+    "front": "Heavy or sharp items",
+    "back": "Presented directly to the scrub, never flipped onto the field."
+  },
+  {
+    "id": "PRE-F-0072",
+    "category": "preop",
+    "subtopic": "I.A.12",
+    "kind": "fact",
+    "front": "Pouring solutions",
+    "back": "Pour slowly near the table edge; bottle never touches the basin; opened bottles are not recapped."
+  },
+  {
+    "id": "PRE-F-0073",
+    "category": "preop",
+    "subtopic": "I.A.12",
+    "kind": "fact",
+    "front": "Distance from the sterile field",
+    "back": "Nonsterile staff stay at least 12 inches (30 cm) away."
+  },
+  {
+    "id": "PRE-F-0074",
+    "category": "preop",
+    "subtopic": "I.A.12",
+    "kind": "fact",
+    "front": "Sterile table edges",
+    "back": "Only the top is sterile; the edges and anything below table level are not."
+  },
+  {
+    "id": "PRE-F-0075",
+    "category": "preop",
+    "subtopic": "I.A.12",
+    "kind": "fact",
+    "front": "Unattended sterile field",
+    "back": "Considered contaminated: sterility depends on continuous observation."
+  },
+  {
+    "id": "PRE-F-0076",
+    "category": "preop",
+    "subtopic": "I.A.13",
+    "kind": "fact",
+    "front": "Hands during the scrub",
+    "back": "Held above the elbows so water drains from the hands toward the elbows."
+  },
+  {
+    "id": "PRE-F-0077",
+    "category": "preop",
+    "subtopic": "I.A.13",
+    "kind": "fact",
+    "front": "Scrub area",
+    "back": "Fingertips to about 2 inches above the elbows, all surfaces."
+  },
+  {
+    "id": "PRE-F-0078",
+    "category": "preop",
+    "subtopic": "I.A.13",
+    "kind": "fact",
+    "front": "First scrub of the day",
+    "back": "Clean under the nails with a nail cleaner under running water."
+  },
+  {
+    "id": "PRE-F-0079",
+    "category": "preop",
+    "subtopic": "I.A.13",
+    "kind": "fact",
+    "front": "Touching the faucet during a scrub",
+    "back": "Repeat the scrub for the contaminated area as policy states."
+  },
+  {
+    "id": "PRE-F-0080",
+    "category": "preop",
+    "subtopic": "I.A.13",
+    "kind": "fact",
+    "front": "Alcohol-based surgical hand rub",
+    "back": "Prewash if soiled or as the maker directs; hands dry; apply as directed; let dry fully before gowning."
+  },
+  {
+    "id": "PRE-F-0081",
+    "category": "preop",
+    "subtopic": "I.A.13",
+    "kind": "fact",
+    "front": "Before starting the scrub",
+    "back": "Mask, head cover and eye protection on; jewelry off; nails checked."
+  },
+  {
+    "id": "PRE-F-0082",
+    "category": "preop",
+    "subtopic": "I.A.13",
+    "kind": "fact",
+    "front": "Drying after the scrub",
+    "back": "Sterile towel, fingertips to elbow, a different end for each arm."
+  },
+  {
+    "id": "PRE-F-0083",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "kind": "fact",
+    "front": "Sterile areas of a gown",
+    "back": "Front from chest to sterile-field level; sleeves from 2 inches above the elbow to the cuff."
+  },
+  {
+    "id": "PRE-F-0084",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "kind": "fact",
+    "front": "Unsterile areas of a gown",
+    "back": "Back, neckline, shoulders, axillae and anything below field level."
+  },
+  {
+    "id": "PRE-F-0085",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "kind": "fact",
+    "front": "Torn glove during a case",
+    "back": "Circulator removes it; another sterile member regloves the scrub (assisted). Closed gloving can’t be repeated."
+  },
+  {
+    "id": "PRE-F-0086",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "kind": "fact",
+    "front": "Tying a wraparound gown",
+    "back": "Pass the tie card to a sterile member or circulator, turn, take the tie back and fasten at the side."
+  },
+  {
+    "id": "PRE-F-0087",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "kind": "term",
+    "front": "Open gloving",
+    "back": "Gloving with the hands already through the cuffs; used for glove changes and some sterile procedures."
+  },
+  {
+    "id": "PRE-F-0088",
+    "category": "preop",
+    "subtopic": "I.A.15",
+    "kind": "fact",
+    "front": "Draping the Mayo stand",
+    "back": "Hands inside the cuff of the Mayo cover; slide it over the tray and frame; steady the stand with a foot."
+  },
+  {
+    "id": "PRE-F-0089",
+    "category": "preop",
+    "subtopic": "I.A.15",
+    "kind": "fact",
+    "front": "When the Mayo stand comes over the patient",
+    "back": "After draping, just above the patient without touching them."
+  },
+  {
+    "id": "PRE-F-0090",
+    "category": "preop",
+    "subtopic": "I.A.15",
+    "kind": "fact",
+    "front": "Towels on the Mayo tray",
+    "back": "Reinforce the drape, cushion instruments and absorb moisture."
+  },
+  {
+    "id": "PRE-F-0091",
+    "category": "preop",
+    "subtopic": "I.A.16",
+    "kind": "term",
+    "front": "Bowel technique",
+    "back": "Instruments that touched the open bowel are kept on a separate setup and removed before closure; gloves changed."
+  },
+  {
+    "id": "PRE-F-0092",
+    "category": "preop",
+    "subtopic": "I.A.16",
+    "kind": "term",
+    "front": "Tumor isolation technique",
+    "back": "Instruments and gloves are changed after the tumor is removed, to avoid seeding cancer cells."
+  },
+  {
+    "id": "PRE-F-0093",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "kind": "fact",
+    "front": "Loading a scalpel blade",
+    "back": "Use a needle holder, never fingers; blade pointing away."
+  },
+  {
+    "id": "PRE-F-0094",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "kind": "fact",
+    "front": "Initial count",
+    "back": "Before incision; scrub and circulator count aloud together, viewing each item; sponges separated."
+  },
+  {
+    "id": "PRE-F-0095",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "kind": "fact",
+    "front": "Package with the wrong number of sponges",
+    "back": "Remove the whole package from the field, bag and label it, and keep it out of the count."
+  },
+  {
+    "id": "PRE-F-0096",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "kind": "fact",
+    "front": "Medications on the field",
+    "back": "Every container and syringe labeled (name, strength) and verified aloud with the circulator."
+  },
+  {
+    "id": "PRE-F-0097",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "kind": "term",
+    "front": "Neutral zone",
+    "back": "A set spot for placing and picking up sharps so they are not passed hand to hand."
+  },
+  {
+    "id": "PRE-F-0098",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "kind": "term",
+    "front": "Radiopaque sponge marker",
+    "back": "Strip in surgical sponges that shows on x-ray if one is retained."
+  },
+  {
+    "id": "PRE-F-0099",
+    "category": "preop",
+    "subtopic": "I.A.18",
+    "kind": "fact",
+    "front": "Before transfer",
+    "back": "Lock the stretcher and OR table wheels; level the surfaces."
+  },
+  {
+    "id": "PRE-F-0100",
+    "category": "preop",
+    "subtopic": "I.A.18",
+    "kind": "fact",
+    "front": "Transferring an anesthetized patient",
+    "back": "At least 4 people: anesthesia at the head (airway, calls the move), one at the feet, one each side; use a lateral transfer device."
+  },
+  {
+    "id": "PRE-F-0101",
+    "category": "preop",
+    "subtopic": "I.A.18",
+    "kind": "fact",
+    "front": "Suspected spine injury",
+    "back": "Keep the head, neck and spine aligned; move as one unit (log roll)."
+  },
+  {
+    "id": "PRE-F-0102",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "kind": "fact",
+    "front": "Safety strap",
+    "back": "About 2 inches above the knees, over a blanket; snug but not restricting circulation."
+  },
+  {
+    "id": "PRE-F-0103",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "kind": "fact",
+    "front": "Arm boards",
+    "back": "Abduction below 90°; palms up; elbows padded (brachial plexus, ulnar nerve)."
+  },
+  {
+    "id": "PRE-F-0104",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "kind": "fact",
+    "front": "Supine pressure points",
+    "back": "Occiput, scapulae, elbows, sacrum, heels."
+  },
+  {
+    "id": "PRE-F-0105",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "kind": "fact",
+    "front": "After any position change",
+    "back": "Recheck alignment, padding and every safety device."
+  },
+  {
+    "id": "PRE-F-0106",
+    "category": "preop",
+    "subtopic": "I.A.20",
+    "kind": "fact",
+    "front": "When SCDs are started",
+    "back": "Applied and turned on before induction."
+  },
+  {
+    "id": "PRE-F-0107",
+    "category": "preop",
+    "subtopic": "I.A.20",
+    "kind": "fact",
+    "front": "SCD fit",
+    "back": "Snug with about two fingers of space between sleeve and leg."
+  },
+  {
+    "id": "PRE-F-0108",
+    "category": "preop",
+    "subtopic": "I.A.20",
+    "kind": "fact",
+    "front": "SCD contraindications",
+    "back": "Known DVT in the leg, severe arterial disease, leg infection or wound, recent graft."
+  },
+  {
+    "id": "PRE-F-0109",
+    "category": "preop",
+    "subtopic": "I.A.20",
+    "kind": "term",
+    "front": "Virchow’s triad",
+    "back": "Venous stasis + vessel wall injury + hypercoagulability → DVT."
+  },
+  {
+    "id": "PRE-F-0110",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "kind": "procedure",
+    "front": "Supine",
+    "back": "On the back. Most common. Pillow under knees, heels padded, arms <90°."
+  },
+  {
+    "id": "PRE-F-0111",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "kind": "procedure",
+    "front": "Trendelenburg",
+    "back": "Supine, head down. Lower abdomen and pelvis. Risks: ↑ intracranial/intraocular pressure, ↓ lung expansion."
+  },
+  {
+    "id": "PRE-F-0112",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "kind": "procedure",
+    "front": "Reverse Trendelenburg",
+    "back": "Supine, head up. Upper abdomen (lap chole), head and neck. Risk: venous pooling in legs."
+  },
+  {
+    "id": "PRE-F-0113",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "kind": "procedure",
+    "front": "Fowler / beach chair",
+    "back": "Semi-sitting. Shoulder, some cranial surgery. Risk: venous air embolism, hypotension."
+  },
+  {
+    "id": "PRE-F-0114",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "kind": "procedure",
+    "front": "Prone",
+    "back": "Face down on chest rolls (clavicles to iliac crests). Eyes, breasts and genitals free of pressure. Spine surgery."
+  },
+  {
+    "id": "PRE-F-0115",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "kind": "procedure",
+    "front": "Jackknife (Kraske)",
+    "back": "Prone with hips flexed over the table break. Rectal and pilonidal procedures."
+  },
+  {
+    "id": "PRE-F-0116",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "kind": "procedure",
+    "front": "Lateral",
+    "back": "On the side, named for the side down. Axillary roll below the down-side axilla; lower leg flexed, pillow between legs."
+  },
+  {
+    "id": "PRE-F-0117",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "kind": "procedure",
+    "front": "Kidney position",
+    "back": "Lateral with the flank over the kidney rest and the table flexed to open the space between ribs and iliac crest."
+  },
+  {
+    "id": "PRE-F-0118",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "kind": "fact",
+    "front": "Common peroneal nerve",
+    "back": "Injured by pressure at the lateral knee (stirrup post) → foot drop."
+  },
+  {
+    "id": "PRE-F-0119",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "kind": "fact",
+    "front": "Lithotomy – end of case",
+    "back": "Lower legs slowly and together; keep fingers clear of the table break when the foot section is raised."
+  },
+  {
+    "id": "PRE-F-0120",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "kind": "fact",
+    "front": "Hair removal",
+    "back": "Only if it interferes; electric clippers, not razors; as close to surgery as possible, outside the OR if possible."
+  },
+  {
+    "id": "PRE-F-0121",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "kind": "fact",
+    "front": "Prep direction",
+    "back": "Incision site outward (clean to dirty); a sponge that reached the edge is discarded."
+  },
+  {
+    "id": "PRE-F-0122",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "kind": "fact",
+    "front": "Dirty areas in the prep field",
+    "back": "Umbilicus (cleaned first with applicators), stoma, vagina, anus, open wounds: prepped last, separate sponges."
+  },
+  {
+    "id": "PRE-F-0123",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "kind": "fact",
+    "front": "Alcohol-based preps",
+    "back": "Flammable. Dry completely, no pooling, remove soaked linen before draping and ESU use."
+  },
+  {
+    "id": "PRE-F-0124",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "kind": "fact",
+    "front": "Chlorhexidine – avoid",
+    "back": "Eyes, middle ear (ototoxic), meninges and mucous membranes."
+  },
+  {
+    "id": "PRE-F-0125",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "kind": "fact",
+    "front": "Vaginal prep agent",
+    "back": "Povidone-iodine (aqueous) is commonly used on mucous membranes."
+  },
+  {
+    "id": "PRE-F-0126",
+    "category": "preop",
+    "subtopic": "I.A.23",
+    "kind": "fact",
+    "front": "Gowning another person",
+    "back": "Hold the gown at the shoulders with your hands under the folded outer layer."
+  },
+  {
+    "id": "PRE-F-0127",
+    "category": "preop",
+    "subtopic": "I.A.23",
+    "kind": "fact",
+    "front": "Gloving another person",
+    "back": "Stretch the cuff open, palm toward them, your thumbs kept out of the cuff."
+  },
+  {
+    "id": "PRE-F-0128",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "kind": "fact",
+    "front": "Draping direction",
+    "back": "Place at the incision site, then unfold outward. Never slide a drape toward the incision."
+  },
+  {
+    "id": "PRE-F-0129",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "kind": "fact",
+    "front": "Penetrating towel clip",
+    "back": "Tips contaminated once through the drape; leave it in place until the end."
+  },
+  {
+    "id": "PRE-F-0130",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "kind": "fact",
+    "front": "Drape below table level",
+    "back": "Unsterile; do not bring it back up."
+  },
+  {
+    "id": "PRE-F-0131",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "kind": "term",
+    "front": "Incise drape (e.g. Ioban)",
+    "back": "Adhesive plastic drape applied to dry, prepped skin; the incision is made through it."
+  },
+  {
+    "id": "PRE-F-0132",
+    "category": "preop",
+    "subtopic": "I.A.25",
+    "kind": "fact",
+    "front": "Securing cords and tubing",
+    "back": "Non-perforating holders. Never coil an ESU cord around a metal clamp."
+  },
+  {
+    "id": "PRE-F-0133",
+    "category": "preop",
+    "subtopic": "I.A.25",
+    "kind": "fact",
+    "front": "ESU pencil not in use",
+    "back": "Kept in an insulated holster."
+  },
+  {
+    "id": "PRE-F-0134",
+    "category": "preop",
+    "subtopic": "I.A.26",
+    "kind": "fact",
+    "front": "Draped C-arm",
+    "back": "Sterile only at or above the level of the field; parts below the table are not."
+  },
+  {
+    "id": "PRE-F-0135",
+    "category": "preop",
+    "subtopic": "I.A.26",
+    "kind": "fact",
+    "front": "Robot arms",
+    "back": "Draped by sterile team members with the maker’s drapes before docking."
+  },
+  {
+    "id": "PRE-F-0136",
+    "category": "preop",
+    "subtopic": "I.A.27",
+    "kind": "term",
+    "front": "Universal Protocol",
+    "back": "Preprocedure verification + site marking + time out (and sign-out at the end)."
+  },
+  {
+    "id": "PRE-F-0137",
+    "category": "preop",
+    "subtopic": "I.A.27",
+    "kind": "fact",
+    "front": "Site marking",
+    "back": "By the person performing the procedure; must be visible after prep and draping."
+  },
+  {
+    "id": "PRE-F-0138",
+    "category": "preop",
+    "subtopic": "I.A.27",
+    "kind": "fact",
+    "front": "Time out",
+    "back": "Immediately before incision; all activity stops; whole team confirms patient, procedure, site, position, implants, equipment."
   }
 ]
