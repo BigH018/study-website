@@ -9414,5 +9414,1149 @@
       "Incorrect: Slings are for arms."
     ],
     "reference": "Fuller – Surgical Technology, orthopedic surgery – casts and splints"
+  },
+  {
+    "id": "INT-Q-0429",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 1,
+    "stem": "What is \"countertraction\" when assisting the surgeon?",
+    "options": [
+      "Pushing tissue toward the surgeon so it lies loose and slack",
+      "Pulling tissue in the opposite direction to the surgeon’s pull",
+      "Holding the retractor still while the surgeon closes the skin",
+      "Releasing all tension so the tissue can rest between surgical steps"
+    ],
+    "answer": 1,
+    "explanation": "Traction and countertraction open tissue planes for safer, cleaner dissection.",
+    "optionRationales": [
+      "Incorrect: Slack tissue is harder to dissect, the opposite of the goal.",
+      "Correct: Opposing tension stretches the tissue plane so the surgeon can see and cut along it.",
+      "Incorrect: Holding a retractor is retraction, not countertraction.",
+      "Incorrect: Releasing tension loses the exposure."
+    ],
+    "reference": "Fuller – Surgical Technology, assisting the surgeon"
+  },
+  {
+    "id": "INT-Q-0430",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 1,
+    "stem": "Whose direction does the surgical technologist follow when assisting during surgery?",
+    "options": [
+      "The most senior nurse’s, whoever is present",
+      "The anesthesia provider’s, who monitors the patient",
+      "The operating surgeon’s",
+      "The circulator’s, who runs the room and the record"
+    ],
+    "answer": 2,
+    "explanation": "Assisting tasks are done under the surgeon’s direction and within the CST’s scope of practice.",
+    "optionRationales": [
+      "Incorrect: Seniority doesn’t determine who directs operative assistance.",
+      "Incorrect: Anesthesia directs anesthetic care, not operative assistance.",
+      "Correct: Intraoperative assistance is given under the direction of the operating surgeon, within scope of practice and policy.",
+      "Incorrect: The circulator coordinates the room but doesn’t direct operative tasks."
+    ],
+    "reference": "Fuller – Surgical Technology, roles of the surgical team"
+  },
+  {
+    "id": "INT-Q-0431",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 2,
+    "stem": "The surgeon is dissecting and asks the scrub to \"hold this up.\" What is the scrub’s best approach?",
+    "options": [
+      "Grasp the nearest tissue with a toothed clamp and pull upward firmly",
+      "Hold the tissue with the fingers of a gloved hand to feel the tension",
+      "Wait until the surgeon finishes and then lift the tissue with a sponge",
+      "Grasp where shown, with the instrument and tension the surgeon wants"
+    ],
+    "answer": 3,
+    "explanation": "Follow the surgeon’s direction on where and how to retract or hold tissue.",
+    "optionRationales": [
+      "Incorrect: A toothed clamp and firm pull can tear delicate tissue.",
+      "Incorrect: Fingers slip and give poor, uneven control compared with an instrument.",
+      "Incorrect: The surgeon needs the exposure now, not afterwards.",
+      "Correct: Using the right instrument at the spot shown, with controlled tension, gives exposure without tearing tissue."
+    ],
+    "reference": "Fuller – Surgical Technology, assisting the surgeon"
+  },
+  {
+    "id": "INT-Q-0432",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 2,
+    "stem": "While the surgeon sews a running bowel anastomosis, what does the assistant usually do?",
+    "options": [
+      "Tie a knot after each throw the surgeon makes",
+      "Pull the suture as tight as possible each time",
+      "Cut the suture after each stitch is placed",
+      "Follow the suture, keeping light tension on it"
+    ],
+    "answer": 3,
+    "explanation": "Following a running suture means steady, light tension.",
+    "optionRationales": [
+      "Incorrect: Knots are only tied at the ends of a running suture.",
+      "Incorrect: Excess tension can tear through bowel or purse-string it.",
+      "Incorrect: A running suture isn’t cut after each stitch.",
+      "Correct: Following keeps the running suture snug and out of the way without cutting through the bowel."
+    ],
+    "reference": "Fuller – Surgical Technology, gastrointestinal surgery"
+  },
+  {
+    "id": "INT-Q-0433",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 2,
+    "stem": "During a laparotomy, the surgeon asks the assistant to \"run the bowel.\" What is being done?",
+    "options": [
+      "Irrigating the bowel lumen with warm saline through a catheter",
+      "Removing a segment of bowel and sending it as a pathology specimen",
+      "Placing the bowel in a bag outside the abdomen during closure",
+      "Inspecting the small bowel along its length, section by section"
+    ],
+    "answer": 3,
+    "explanation": "Running the bowel is a systematic inspection of its length.",
+    "optionRationales": [
+      "Incorrect: This doesn’t involve irrigating the lumen.",
+      "Incorrect: No resection is involved.",
+      "Incorrect: Bowel bags hold bowel aside during some cases but this isn’t \"running\" it.",
+      "Correct: Running the bowel means passing it hand over hand (or with atraumatic clamps) to inspect its whole length for injury or disease."
+    ],
+    "reference": "Fuller – Surgical Technology, gastrointestinal surgery"
+  },
+  {
+    "id": "INT-Q-0434",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 3,
+    "stem": "While retracting, the scrub notices the retractor blade is pressing on the liver edge and the tissue is turning pale. What should the scrub do?",
+    "options": [
+      "Pull harder so the surgeon gets a better view of the area",
+      "Tell the surgeon and ask to reposition the blade",
+      "Remove the retractor quickly without saying anything",
+      "Keep the same pressure, since the surgeon placed the blade"
+    ],
+    "answer": 1,
+    "explanation": "Report tissue blanching or injury from retraction promptly.",
+    "optionRationales": [
+      "Incorrect: More force worsens the ischemia.",
+      "Correct: Pale tissue under a blade suggests ischemia; the surgeon is told so the blade can be moved safely.",
+      "Incorrect: Removing it suddenly can cause loss of exposure or injury.",
+      "Incorrect: The scrub must speak up when tissue is at risk."
+    ],
+    "reference": "Fuller – Surgical Technology, assisting the surgeon"
+  },
+  {
+    "id": "INT-Q-0435",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 1,
+    "stem": "Which task is commonly within the CST’s role as an assistant during surgery?",
+    "options": [
+      "Deciding the surgical approach and choosing the incision site",
+      "Signing the operative consent on the patient’s behalf",
+      "Retracting, suctioning and cutting suture as directed",
+      "Prescribing postoperative pain medicine for the patient"
+    ],
+    "answer": 2,
+    "explanation": "CST assisting duties are performed under direction and within policy.",
+    "optionRationales": [
+      "Incorrect: The surgeon decides the approach.",
+      "Incorrect: Consent is the patient’s (or legal representative’s) and the surgeon’s responsibility.",
+      "Correct: CSTs commonly retract, suction, sponge, cut suture and drive the camera under the surgeon’s direction.",
+      "Incorrect: Prescribing is outside the CST’s scope."
+    ],
+    "reference": "Fuller – Surgical Technology, roles of the surgical team"
+  },
+  {
+    "id": "INT-Q-0436",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 2,
+    "stem": "During a skin closure with staples, what does the assistant do with the toothed forceps?",
+    "options": [
+      "Lift the stapler away after each firing",
+      "Hold the skin edges inverted so they touch underneath",
+      "Press the skin down flat with the side of the forceps",
+      "Evert and line up the skin edges ahead of the stapler"
+    ],
+    "answer": 3,
+    "explanation": "Evert and align the skin edges with toothed forceps ahead of each staple.",
+    "optionRationales": [
+      "Incorrect: The surgeon controls the stapler.",
+      "Incorrect: Inverted edges heal poorly.",
+      "Incorrect: Pressing flat doesn’t align or evert the edges.",
+      "Correct: Everting and aligning the edges ahead of each staple gives a flat, well-healed scar."
+    ],
+    "reference": "Fuller – Surgical Technology, wound closure"
+  },
+  {
+    "id": "INT-Q-0437",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 2,
+    "stem": "The surgeon asks the scrub to put pressure on a bleeding area with a lap sponge. How long should pressure usually be held?",
+    "options": [
+      "Until the scrub’s hand gets tired, then let go",
+      "Just a few seconds, then lift it to check whether the bleeding has stopped",
+      "Only while the surgeon is looking at the site",
+      "Until the surgeon says to release, often several minutes"
+    ],
+    "answer": 3,
+    "explanation": "Hold pressure steadily until the surgeon directs otherwise.",
+    "optionRationales": [
+      "Incorrect: Pressure is released when directed, not by fatigue.",
+      "Incorrect: Frequent lifting disturbs the forming clot.",
+      "Incorrect: Pressure is maintained until told to release.",
+      "Correct: Steady pressure for several minutes lets a clot form; lifting early disrupts it."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0438",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 3,
+    "stem": "The surgeon asks the scrub to cut a tissue that the scrub isn’t sure is the right structure. What should the scrub do?",
+    "options": [
+      "Ask the circulator to look at it first",
+      "Cut halfway and then wait for instructions",
+      "Cut it, since the surgeon gave the order",
+      "Clarify with the surgeon before cutting"
+    ],
+    "answer": 3,
+    "explanation": "When in doubt about a structure or an instruction, clarify with the surgeon before acting.",
+    "optionRationales": [
+      "Incorrect: The surgeon, not the circulator, knows the anatomy and intent.",
+      "Incorrect: A partial cut still causes injury.",
+      "Incorrect: Acting on doubt risks harm.",
+      "Correct: If there is any doubt about the structure, the scrub confirms with the surgeon before acting; cutting the wrong structure can cause serious injury."
+    ],
+    "reference": "Fuller – Surgical Technology, assisting the surgeon"
+  },
+  {
+    "id": "INT-Q-0439",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 1,
+    "stem": "What is the main purpose of suctioning during dissection?",
+    "options": [
+      "To keep the instruments clean between uses",
+      "To cool the tissue after electrosurgery",
+      "To remove tissue that the surgeon has cut away",
+      "To keep the field clear so the surgeon can see"
+    ],
+    "answer": 3,
+    "explanation": "Suction keeps the field clear of blood and fluid so structures can be seen.",
+    "optionRationales": [
+      "Incorrect: Instruments are wiped with a sponge.",
+      "Incorrect: Cooling is done with irrigation.",
+      "Incorrect: Tissue is removed with instruments, not suction.",
+      "Correct: Suction removes blood and fluid so the surgeon can see structures clearly."
+    ],
+    "reference": "Fuller – Surgical Technology, assisting the surgeon"
+  },
+  {
+    "id": "INT-Q-0440",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 2,
+    "stem": "During a laparoscopic case, the surgeon asks the scrub to retract the gallbladder fundus over the liver. Which port is usually used?",
+    "options": [
+      "Any port, using the suction-irrigator tip to push it",
+      "The umbilical port, holding the camera only",
+      "The epigastric port, with the clip applier",
+      "A lateral port, with a grasper on the fundus"
+    ],
+    "answer": 3,
+    "explanation": "In lap chole, the assistant retracts the fundus cephalad through a lateral port.",
+    "optionRationales": [
+      "Incorrect: Suction tips don’t hold the fundus.",
+      "Incorrect: The umbilical port holds the camera.",
+      "Incorrect: The epigastric port is the surgeon’s working port.",
+      "Correct: A grasper through a lateral port holds the fundus up over the liver to expose Calot’s triangle."
+    ],
+    "reference": "Fuller – Surgical Technology, laparoscopic cholecystectomy"
+  },
+  {
+    "id": "INT-Q-0441",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 1,
+    "stem": "Why does the assistant keep hands and instruments out of the surgeon’s line of sight?",
+    "options": [
+      "So the instruments stay warm",
+      "So the surgeon can see the operative site clearly",
+      "So the camera can record the whole procedure",
+      "So the circulator can see the surgeon’s hands and the field"
+    ],
+    "answer": 1,
+    "explanation": "Keep the surgeon’s view clear while assisting.",
+    "optionRationales": [
+      "Incorrect: Warmth isn’t the reason.",
+      "Correct: A clear view is essential for safe surgery; the assistant positions hands and instruments to keep it open.",
+      "Incorrect: Recording isn’t the reason.",
+      "Incorrect: This isn’t about the circulator’s view."
+    ],
+    "reference": "Fuller – Surgical Technology, assisting the surgeon"
+  },
+  {
+    "id": "INT-Q-0442",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 2,
+    "stem": "The surgeon is about to place a stitch close to a vessel and asks the assistant to \"retract the vessel gently.\" Which item is best?",
+    "options": [
+      "A towel clip",
+      "A vessel loop",
+      "A Kocher clamp",
+      "A Backhaus clamp"
+    ],
+    "answer": 1,
+    "explanation": "Use vessel loops or atraumatic instruments to retract vessels.",
+    "optionRationales": [
+      "Incorrect: Towel clips pierce tissue.",
+      "Correct: Vessel loops (silicone bands) retract vessels gently without crushing them.",
+      "Incorrect: Kochers have teeth and can damage vessels.",
+      "Incorrect: Backhaus clamps pierce tissue."
+    ],
+    "reference": "Fuller – Surgical Technology, vascular surgery"
+  },
+  {
+    "id": "INT-Q-0443",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 3,
+    "stem": "The surgeon asks the CST to close the skin. Under what conditions may the CST do this?",
+    "options": [
+      "Never, since CSTs cannot touch the incision",
+      "When it is within scope, permitted by policy and directed by the surgeon",
+      "Whenever the surgeon has left the room early",
+      "Only if the patient gives verbal permission first"
+    ],
+    "answer": 1,
+    "explanation": "Scope of practice depends on law, policy and the surgeon’s direction.",
+    "optionRationales": [
+      "Incorrect: CSTs often assist with closure when policy allows.",
+      "Correct: Tasks like skin closure may be done by qualified personnel when allowed by state law, facility policy and the surgeon’s direction.",
+      "Incorrect: The surgeon remains responsible and must direct it.",
+      "Incorrect: Patient permission isn’t how scope is determined."
+    ],
+    "reference": "Fuller – Surgical Technology, roles of the surgical team"
+  },
+  {
+    "id": "INT-Q-0444",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 1,
+    "stem": "Which incision gives the fastest entry and widest exposure to the abdomen, so it is common in trauma?",
+    "options": [
+      "Midline (vertical)",
+      "McBurney (right lower quadrant)",
+      "Right subcostal (Kocher)",
+      "Pfannenstiel (low transverse)"
+    ],
+    "answer": 0,
+    "explanation": "The midline laparotomy is the trauma incision: quick, flexible and extendable.",
+    "optionRationales": [
+      "Correct: The midline incision through the linea alba is quick, relatively bloodless and can be extended.",
+      "Incorrect: McBurney’s is a small appendectomy incision.",
+      "Incorrect: The subcostal exposes the gallbladder and biliary tract.",
+      "Incorrect: The Pfannenstiel gives limited, pelvic-only exposure."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical incisions"
+  },
+  {
+    "id": "INT-Q-0445",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 1,
+    "stem": "Which incision is commonly used for an open appendectomy?",
+    "options": [
+      "Left subcostal (along the costal margin)",
+      "McBurney (right lower quadrant)",
+      "Median sternotomy",
+      "Thoracoabdominal"
+    ],
+    "answer": 1,
+    "explanation": "McBurney (or Rocky-Davis) incisions are used for open appendectomy.",
+    "optionRationales": [
+      "Incorrect: The left subcostal is used for the spleen.",
+      "Correct: McBurney’s muscle-splitting incision lies over the appendix in the right lower quadrant.",
+      "Incorrect: The sternotomy opens the chest.",
+      "Incorrect: The thoracoabdominal opens chest and abdomen together."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical incisions"
+  },
+  {
+    "id": "INT-Q-0446",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 1,
+    "stem": "Which incision is used for most cesarean sections and many gynecologic procedures?",
+    "options": [
+      "McBurney",
+      "Right subcostal",
+      "Pfannenstiel",
+      "Posterolateral thoracotomy"
+    ],
+    "answer": 2,
+    "explanation": "Pfannenstiel: low transverse \"bikini\" incision for pelvic surgery.",
+    "optionRationales": [
+      "Incorrect: McBurney’s is for the appendix.",
+      "Incorrect: The right subcostal is for the gallbladder.",
+      "Correct: The Pfannenstiel is a low transverse incision above the pubis; it is strong and cosmetic.",
+      "Incorrect: A thoracotomy opens the chest."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical incisions"
+  },
+  {
+    "id": "INT-Q-0447",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 1,
+    "stem": "Which incision is used for an open cholecystectomy?",
+    "options": [
+      "Pfannenstiel (low transverse)",
+      "Right subcostal (Kocher)",
+      "Left subcostal",
+      "Left inguinal"
+    ],
+    "answer": 1,
+    "explanation": "Right subcostal = gallbladder and biliary tree; left subcostal = spleen.",
+    "optionRationales": [
+      "Incorrect: The Pfannenstiel is pelvic.",
+      "Correct: The right subcostal incision follows the costal margin over the gallbladder.",
+      "Incorrect: The left subcostal is on the wrong side.",
+      "Incorrect: The inguinal incision is for hernia."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical incisions"
+  },
+  {
+    "id": "INT-Q-0448",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 2,
+    "stem": "Which incision is commonly used for an open splenectomy?",
+    "options": [
+      "McBurney",
+      "Right subcostal",
+      "Left subcostal",
+      "Pfannenstiel"
+    ],
+    "answer": 2,
+    "explanation": "Subcostal incisions follow the costal margin on the side of the organ.",
+    "optionRationales": [
+      "Incorrect: McBurney’s is for the appendix.",
+      "Incorrect: The right subcostal is for the gallbladder.",
+      "Correct: The left subcostal incision gives access to the spleen beneath the left costal margin (a midline may be used in trauma).",
+      "Incorrect: The Pfannenstiel is pelvic."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical incisions"
+  },
+  {
+    "id": "INT-Q-0449",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 1,
+    "stem": "Which incision is used for most open-heart procedures?",
+    "options": [
+      "Flank",
+      "Bilateral subcostal (chevron)",
+      "Median sternotomy",
+      "Posterolateral thoracotomy"
+    ],
+    "answer": 2,
+    "explanation": "The median sternotomy, splitting the sternum, is the standard incision for cardiac surgery.",
+    "optionRationales": [
+      "Incorrect: The flank incision is for the kidney.",
+      "Incorrect: The chevron is for upper abdominal organs.",
+      "Correct: Splitting the sternum gives full access to the heart and great vessels.",
+      "Incorrect: The posterolateral thoracotomy is for lung surgery."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical incisions"
+  },
+  {
+    "id": "INT-Q-0450",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 2,
+    "stem": "Which incision is most often used for an open lobectomy?",
+    "options": [
+      "Pfannenstiel",
+      "Median sternotomy (sternal split)",
+      "Posterolateral thoracotomy",
+      "Right subcostal"
+    ],
+    "answer": 2,
+    "explanation": "Lung surgery: posterolateral thoracotomy with the patient lateral.",
+    "optionRationales": [
+      "Incorrect: The Pfannenstiel is pelvic.",
+      "Incorrect: The sternotomy is for the heart and mediastinum.",
+      "Correct: The posterolateral thoracotomy, with the patient lateral, gives wide access to the lung.",
+      "Incorrect: The subcostal is abdominal."
+    ],
+    "reference": "Fuller – Surgical Technology, thoracic surgery"
+  },
+  {
+    "id": "INT-Q-0451",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 2,
+    "stem": "Which incision is used for an open nephrectomy, with the patient in the lateral position?",
+    "options": [
+      "Flank",
+      "McBurney",
+      "Pfannenstiel",
+      "Median sternotomy"
+    ],
+    "answer": 0,
+    "explanation": "Flank incisions approach the kidney in the lateral position.",
+    "optionRationales": [
+      "Correct: The flank incision, between the 12th rib and iliac crest, reaches the kidney retroperitoneally.",
+      "Incorrect: McBurney’s is for the appendix.",
+      "Incorrect: The Pfannenstiel is pelvic.",
+      "Incorrect: The sternotomy is cardiac."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery"
+  },
+  {
+    "id": "INT-Q-0452",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 3,
+    "stem": "A liver transplant or pancreatic resection needs wide upper abdominal exposure. Which incision is often used?",
+    "options": [
+      "Pfannenstiel",
+      "McBurney",
+      "Left inguinal",
+      "Bilateral subcostal (chevron)"
+    ],
+    "answer": 3,
+    "explanation": "Chevron incisions expose the liver, pancreas and upper abdomen widely.",
+    "optionRationales": [
+      "Incorrect: The Pfannenstiel is pelvic.",
+      "Incorrect: McBurney’s is small and in the right lower quadrant.",
+      "Incorrect: The inguinal incision is for hernias.",
+      "Correct: The chevron (bilateral subcostal) gives wide exposure of the upper abdomen."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical incisions"
+  },
+  {
+    "id": "INT-Q-0453",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 3,
+    "stem": "Which incision opens the chest and abdomen together, for example for an esophagogastrectomy?",
+    "options": [
+      "Flank",
+      "Thoracoabdominal",
+      "Median sternotomy",
+      "Pfannenstiel"
+    ],
+    "answer": 1,
+    "explanation": "Thoracoabdominal incisions open both cavities.",
+    "optionRationales": [
+      "Incorrect: The flank is retroperitoneal.",
+      "Correct: The thoracoabdominal incision crosses the costal margin to open both cavities.",
+      "Incorrect: The sternotomy opens only the chest.",
+      "Incorrect: The Pfannenstiel is pelvic."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical incisions"
+  },
+  {
+    "id": "INT-Q-0454",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 2,
+    "stem": "Why do transverse abdominal incisions tend to heal with less risk of dehiscence than vertical ones?",
+    "options": [
+      "They cut through less skin than a vertical incision does",
+      "They run along the lines of tension of the abdominal wall",
+      "They are made through the linea alba, which is very strong",
+      "They are always much shorter than vertical incisions"
+    ],
+    "answer": 1,
+    "explanation": "Transverse incisions are stronger and more cosmetic; vertical incisions are faster and extendable.",
+    "optionRationales": [
+      "Incorrect: The amount of skin isn’t the reason.",
+      "Correct: Transverse incisions follow the fibers and tension lines of the abdominal wall, so closure is under less stress.",
+      "Incorrect: The linea alba is the site of midline (vertical) incisions.",
+      "Incorrect: Length varies."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical incisions"
+  },
+  {
+    "id": "INT-Q-0455",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 2,
+    "stem": "Which incision is used for an open inguinal hernia repair?",
+    "options": [
+      "A right subcostal incision",
+      "A long midline incision from the xiphoid to the pubis",
+      "An oblique incision above the inguinal ligament",
+      "A median sternotomy"
+    ],
+    "answer": 2,
+    "explanation": "Inguinal incisions lie parallel to the inguinal ligament.",
+    "optionRationales": [
+      "Incorrect: The subcostal is upper abdominal.",
+      "Incorrect: A full midline is unnecessary.",
+      "Correct: An oblique incision parallel to the inguinal ligament exposes the inguinal canal.",
+      "Incorrect: The sternotomy is cardiac."
+    ],
+    "reference": "Fuller – Surgical Technology, hernia repair"
+  },
+  {
+    "id": "INT-Q-0456",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 1,
+    "stem": "What is a paramedian incision?",
+    "options": [
+      "A transverse incision just above the pubic bone, in the skin crease",
+      "An incision along the costal margin",
+      "A vertical incision a short distance to one side of the midline",
+      "An incision through the sternum"
+    ],
+    "answer": 2,
+    "explanation": "Paramedian incisions are vertical and off the midline.",
+    "optionRationales": [
+      "Incorrect: That is the Pfannenstiel.",
+      "Incorrect: That is subcostal.",
+      "Correct: A paramedian incision is vertical and lateral to the midline, through the rectus sheath.",
+      "Incorrect: That is a sternotomy."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical incisions"
+  },
+  {
+    "id": "INT-Q-0457",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 2,
+    "stem": "Why are skin incisions planned along Langer’s lines when possible?",
+    "options": [
+      "They heal with thinner, less noticeable scars",
+      "They are always the shortest route to the organ",
+      "They bleed much more, which helps healing",
+      "They avoid the need for any suture"
+    ],
+    "answer": 0,
+    "explanation": "Langer’s lines guide cosmetic incision placement.",
+    "optionRationales": [
+      "Correct: Langer’s (tension) lines follow the direction of skin fibers; incisions along them gape less and scar better.",
+      "Incorrect: Cosmesis, not distance, is the reason.",
+      "Incorrect: Bleeding doesn’t help healing.",
+      "Incorrect: Closure is still needed."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical incisions"
+  },
+  {
+    "id": "INT-Q-0458",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 3,
+    "stem": "During an open appendectomy, the surgeon needs more exposure than a McBurney incision allows. What is a common option?",
+    "options": [
+      "Close it and reopen through a Pfannenstiel incision instead",
+      "Use only stronger retraction",
+      "Make a median sternotomy for extra room",
+      "Extend the incision or convert to a lower midline"
+    ],
+    "answer": 3,
+    "explanation": "Incisions can be extended or changed when exposure is inadequate.",
+    "optionRationales": [
+      "Incorrect: A Pfannenstiel doesn’t give better access to the appendix.",
+      "Incorrect: Excess retraction can injure tissue and may still be inadequate.",
+      "Incorrect: The sternotomy is the chest.",
+      "Correct: The incision can be extended (muscle-cutting) or a midline incision made for better exposure."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical incisions"
+  },
+  {
+    "id": "INT-Q-0459",
+    "category": "intraop",
+    "subtopic": "I.B.20",
+    "difficulty": 1,
+    "stem": "When should an implant package be opened onto the field?",
+    "options": [
+      "As soon as the circulator brings it into the room",
+      "At the start of setup, with all the other supplies",
+      "After the surgeon confirms the exact type and size",
+      "Before the time-out, so it is ready to use"
+    ],
+    "answer": 2,
+    "explanation": "Verify the implant with the surgeon before opening it.",
+    "optionRationales": [
+      "Incorrect: Bringing it in doesn’t confirm it is right.",
+      "Incorrect: Opening early risks the wrong size being used or wasted.",
+      "Correct: Implants are opened only after the surgeon confirms type, size and side, to avoid wrong implants and waste.",
+      "Incorrect: Confirmation comes before opening, at the time it is needed."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, implant management"
+  },
+  {
+    "id": "INT-Q-0460",
+    "category": "intraop",
+    "subtopic": "I.B.20",
+    "difficulty": 2,
+    "stem": "Before opening an implant, what should be checked on the package?",
+    "options": [
+      "Only the color coding on the box",
+      "Only the price printed on the package",
+      "Type, size, side, expiration date and package integrity",
+      "Only the brand name of the manufacturer"
+    ],
+    "answer": 2,
+    "explanation": "Verify every implant detail before opening.",
+    "optionRationales": [
+      "Incorrect: Color coding alone can mislead.",
+      "Incorrect: Price isn’t relevant.",
+      "Correct: All details must match the surgeon’s request, and the package must be intact and in date.",
+      "Incorrect: Brand alone doesn’t confirm type or size."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, implant management"
+  },
+  {
+    "id": "INT-Q-0461",
+    "category": "intraop",
+    "subtopic": "I.B.20",
+    "difficulty": 2,
+    "stem": "Why are lot and serial numbers of implants recorded?",
+    "options": [
+      "So patients can be traced if there is a recall",
+      "So the implant can be reused later",
+      "So the surgeon gets credit for using them in the case",
+      "So the circulator can order the same color"
+    ],
+    "answer": 0,
+    "explanation": "Implant tracking supports patient safety and recalls.",
+    "optionRationales": [
+      "Correct: Traceability allows patients to be notified and treated if an implant is recalled.",
+      "Incorrect: Implants aren’t reused.",
+      "Incorrect: Credit isn’t the reason.",
+      "Incorrect: Color isn’t the reason."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, implant management"
+  },
+  {
+    "id": "INT-Q-0462",
+    "category": "intraop",
+    "subtopic": "I.B.20",
+    "difficulty": 2,
+    "stem": "What is the purpose of trial (sizer) implants?",
+    "options": [
+      "To measure the length of the incision",
+      "To find the correct size before opening the real implant",
+      "To test the patient for allergies to the material",
+      "To be left in the patient if the real one is unavailable"
+    ],
+    "answer": 1,
+    "explanation": "Trials are removed; only the final implant stays.",
+    "optionRationales": [
+      "Incorrect: They don’t measure incisions.",
+      "Correct: Trials let the surgeon choose the right size; they are removed and never left in the patient.",
+      "Incorrect: They don’t test for allergy.",
+      "Incorrect: Trials are never implanted."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-0463",
+    "category": "intraop",
+    "subtopic": "I.B.20",
+    "difficulty": 3,
+    "stem": "A hip implant needs to be sterilized urgently because the only one available is unsterile. What is the AORN-recommended approach?",
+    "options": [
+      "Avoid immediate-use sterilization; if unavoidable, use a BI and document it",
+      "Soak it in a chemical disinfectant for ten minutes",
+      "Wipe it with alcohol and implant it",
+      "Flash sterilize it and implant it without any monitoring"
+    ],
+    "answer": 0,
+    "explanation": "Plan implant availability to avoid immediate-use sterilization.",
+    "optionRationales": [
+      "Correct: Implants shouldn’t undergo immediate-use steam sterilization except in a documented emergency, with a biological indicator (ideally rapid readout) run.",
+      "Incorrect: Disinfection isn’t sterilization.",
+      "Incorrect: Alcohol doesn’t sterilize.",
+      "Incorrect: Unmonitored flash sterilization of implants is unsafe."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sterilization"
+  },
+  {
+    "id": "INT-Q-0464",
+    "category": "intraop",
+    "subtopic": "I.B.20",
+    "difficulty": 2,
+    "stem": "Why should orthopedic joint implants be handled carefully and never scratched?",
+    "options": [
+      "Scratches make the implant lighter",
+      "Scratches can increase wear and shorten implant life",
+      "Scratches make the implant harder to see on a later x-ray",
+      "Scratches change the implant’s size"
+    ],
+    "answer": 1,
+    "explanation": "Protect implant surfaces from scratches.",
+    "optionRationales": [
+      "Incorrect: Weight isn’t the issue.",
+      "Correct: Scratched bearing surfaces wear faster and can fail early.",
+      "Incorrect: X-ray appearance isn’t affected.",
+      "Incorrect: Size isn’t changed meaningfully."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-0465",
+    "category": "intraop",
+    "subtopic": "I.B.20",
+    "difficulty": 2,
+    "stem": "Before a cataract surgery, what must be verified about the intraocular lens?",
+    "options": [
+      "The lens is the cheapest one available",
+      "The lens has been opened onto the field before the time-out",
+      "The lens power matches the surgeon’s plan for that eye",
+      "The lens color matches the patient’s iris color"
+    ],
+    "answer": 2,
+    "explanation": "Verify IOL power and type against the plan.",
+    "optionRationales": [
+      "Incorrect: Cost doesn’t determine the lens.",
+      "Incorrect: It is opened after verification.",
+      "Correct: The lens power (diopters) and type are checked against the plan and the patient’s measurements.",
+      "Incorrect: Lens color isn’t chosen this way."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic surgery"
+  },
+  {
+    "id": "INT-Q-0466",
+    "category": "intraop",
+    "subtopic": "I.B.20",
+    "difficulty": 1,
+    "stem": "An implant’s package is torn. What should be done?",
+    "options": [
+      "Tape the package closed and use it if the implant looks clean",
+      "Wipe it with alcohol and use it",
+      "Use it, since the implant is still clean",
+      "Do not use it; obtain another sterile implant"
+    ],
+    "answer": 3,
+    "explanation": "Damaged packaging means the item is unsterile.",
+    "optionRationales": [
+      "Incorrect: Tape doesn’t restore sterility.",
+      "Incorrect: Alcohol doesn’t sterilize.",
+      "Incorrect: Clean isn’t sterile.",
+      "Correct: A breached package means the implant is no longer sterile."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, implant management"
+  },
+  {
+    "id": "INT-Q-0467",
+    "category": "intraop",
+    "subtopic": "I.B.20",
+    "difficulty": 3,
+    "stem": "The surgeon asks for a 40 mm screw, but the depth gauge showed 36 mm. What should the scrub do?",
+    "options": [
+      "Confirm the size with the surgeon before passing it",
+      "Pass the 40 mm screw without comment",
+      "Quietly pass a 36 mm screw without telling the surgeon",
+      "Cut the 40 mm screw down to size"
+    ],
+    "answer": 0,
+    "explanation": "Clarify implant size discrepancies with the surgeon.",
+    "optionRationales": [
+      "Correct: The scrub clarifies the discrepancy before the screw is used; a wrong length can harm the patient.",
+      "Incorrect: Silence risks the wrong implant.",
+      "Incorrect: Changing the size without telling the surgeon is unsafe.",
+      "Incorrect: Screws aren’t cut."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, implant management"
+  },
+  {
+    "id": "INT-Q-0468",
+    "category": "intraop",
+    "subtopic": "I.B.20",
+    "difficulty": 2,
+    "stem": "Why are breast implants handled minimally and kept covered until insertion?",
+    "options": [
+      "To reduce contamination and lint or debris on the implant",
+      "To keep them from changing size",
+      "To keep them from drying out",
+      "To keep them warm"
+    ],
+    "answer": 0,
+    "explanation": "Handle implants minimally to reduce contamination.",
+    "optionRationales": [
+      "Correct: Minimal handling and keeping them covered reduce contamination and particles that could cause infection or capsular contracture.",
+      "Incorrect: Size doesn’t change.",
+      "Incorrect: Implants don’t dry out.",
+      "Incorrect: Warmth isn’t the reason."
+    ],
+    "reference": "Fuller – Surgical Technology, plastic surgery"
+  },
+  {
+    "id": "INT-Q-0469",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 1,
+    "stem": "What is an autograft?",
+    "options": [
+      "Tissue taken from the patient’s own body",
+      "Tissue from an animal",
+      "Tissue taken from another human donor via a tissue bank",
+      "A synthetic material"
+    ],
+    "answer": 0,
+    "explanation": "Autograft = self; allograft = human donor; xenograft = animal; synthetic = man-made.",
+    "optionRationales": [
+      "Correct: An autograft is the patient’s own tissue, such as iliac crest bone or saphenous vein.",
+      "Incorrect: That is a xenograft.",
+      "Incorrect: That is an allograft.",
+      "Incorrect: That is a synthetic graft."
+    ],
+    "reference": "Fuller – Surgical Technology, grafts and tissue banking"
+  },
+  {
+    "id": "INT-Q-0470",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 1,
+    "stem": "A porcine heart valve is an example of which graft type?",
+    "options": [
+      "Synthetic graft",
+      "Xenograft",
+      "Allograft",
+      "Autograft"
+    ],
+    "answer": 1,
+    "explanation": "Xenografts come from another species, such as porcine valves or bovine tissue.",
+    "optionRationales": [
+      "Incorrect: Synthetic grafts are man-made.",
+      "Correct: Tissue from another species, such as pig, is a xenograft.",
+      "Incorrect: Allograft is from another human.",
+      "Incorrect: Autograft is the patient’s own."
+    ],
+    "reference": "Fuller – Surgical Technology, grafts and tissue banking"
+  },
+  {
+    "id": "INT-Q-0471",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 1,
+    "stem": "Freeze-dried bone from a tissue bank is an example of which graft type?",
+    "options": [
+      "Allograft",
+      "Autograft",
+      "Xenograft",
+      "Synthetic graft"
+    ],
+    "answer": 0,
+    "explanation": "Allografts come from human donors via tissue banks.",
+    "optionRationales": [
+      "Correct: Donor human tissue processed by a tissue bank is allograft.",
+      "Incorrect: Autograft is from the patient.",
+      "Incorrect: Xenograft is from another species.",
+      "Incorrect: Synthetic grafts are man-made."
+    ],
+    "reference": "Fuller – Surgical Technology, grafts and tissue banking"
+  },
+  {
+    "id": "INT-Q-0472",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 2,
+    "stem": "How should freeze-dried allograft bone usually be prepared?",
+    "options": [
+      "Soaked in sterile water for 24 hours",
+      "Heated in the warmer until soft",
+      "Reconstituted per the tissue bank’s instructions",
+      "Used straight from the package without any preparation"
+    ],
+    "answer": 2,
+    "explanation": "Follow the tissue bank’s preparation instructions.",
+    "optionRationales": [
+      "Incorrect: Sterile water isn’t standard and 24 hours isn’t practical.",
+      "Incorrect: Heating isn’t part of preparation.",
+      "Correct: Freeze-dried grafts are reconstituted (e.g., in saline or antibiotic solution) as the tissue bank directs.",
+      "Incorrect: Many grafts need rehydration first."
+    ],
+    "reference": "Fuller – Surgical Technology, grafts and tissue banking"
+  },
+  {
+    "id": "INT-Q-0473",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 2,
+    "stem": "Why must allograft tracking numbers be documented?",
+    "options": [
+      "To trace the graft back to the donor if a problem arises",
+      "To bill the patient correctly",
+      "To let the tissue bank know when to send a replacement graft",
+      "To decide where the graft will be placed"
+    ],
+    "answer": 0,
+    "explanation": "Document graft tracking numbers for traceability.",
+    "optionRationales": [
+      "Correct: Tracking links the recipient to the donor for disease transmission investigations and recalls.",
+      "Incorrect: Billing isn’t the main reason.",
+      "Incorrect: Reordering isn’t the reason.",
+      "Incorrect: Placement is a surgical decision."
+    ],
+    "reference": "Fuller – Surgical Technology, grafts and tissue banking"
+  },
+  {
+    "id": "INT-Q-0474",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 2,
+    "stem": "An autograft bone is harvested from the iliac crest. How should it be kept until used?",
+    "options": [
+      "Dry on the back table, uncovered",
+      "Soaking in sterile water",
+      "In a labeled basin, covered with a saline-moistened sponge",
+      "In formalin"
+    ],
+    "answer": 2,
+    "explanation": "Keep autografts moist, labeled and protected.",
+    "optionRationales": [
+      "Incorrect: Drying damages living tissue.",
+      "Incorrect: Water is hypotonic and damages cells.",
+      "Correct: Moist, labeled and protected, the graft stays viable and won’t be mistaken for waste.",
+      "Incorrect: Formalin kills tissue."
+    ],
+    "reference": "Fuller – Surgical Technology, grafts and tissue banking"
+  },
+  {
+    "id": "INT-Q-0475",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 2,
+    "stem": "What device is used to harvest a split-thickness skin graft?",
+    "options": [
+      "Dermatome",
+      "Rongeur",
+      "Mesher",
+      "Osteotome"
+    ],
+    "answer": 0,
+    "explanation": "A dermatome harvests the split-thickness graft; a mesher then expands it.",
+    "optionRationales": [
+      "Correct: A dermatome cuts a thin layer of skin at a set thickness.",
+      "Incorrect: A rongeur bites bone.",
+      "Incorrect: A mesher expands the harvested graft.",
+      "Incorrect: An osteotome cuts bone."
+    ],
+    "reference": "Fuller – Surgical Technology, plastic surgery"
+  },
+  {
+    "id": "INT-Q-0476",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 2,
+    "stem": "Why is a split-thickness skin graft meshed?",
+    "options": [
+      "To expand it to cover a larger area and let fluid drain",
+      "To sterilize it",
+      "To change its color",
+      "To make it thicker"
+    ],
+    "answer": 0,
+    "explanation": "Meshing expands grafts and allows drainage.",
+    "optionRationales": [
+      "Correct: Meshing cuts slits so the graft stretches and lets blood and fluid escape.",
+      "Incorrect: Meshing doesn’t sterilize.",
+      "Incorrect: Color doesn’t change.",
+      "Incorrect: Meshing doesn’t thicken it."
+    ],
+    "reference": "Fuller – Surgical Technology, plastic surgery"
+  },
+  {
+    "id": "INT-Q-0477",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 3,
+    "stem": "During CABG, the saphenous vein graft is harvested. How is it usually prepared?",
+    "options": [
+      "Kept dry on the back table",
+      "Flushed and stored in a heparinized solution, checked for leaks",
+      "Sent to pathology first",
+      "Placed in formalin until needed"
+    ],
+    "answer": 1,
+    "explanation": "Vein grafts are kept moist in heparinized solution and leak-tested.",
+    "optionRationales": [
+      "Incorrect: Drying damages it.",
+      "Correct: The vein is gently flushed with heparinized solution to check for leaks and keep it from clotting.",
+      "Incorrect: It isn’t sent to pathology.",
+      "Incorrect: Formalin destroys tissue."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery"
+  },
+  {
+    "id": "INT-Q-0478",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 2,
+    "stem": "What is applied to the donor site skin before using a dermatome?",
+    "options": [
+      "Formalin, to fix the skin",
+      "Bone wax, to reduce bleeding",
+      "Alcohol, to tighten the skin and reduce bacteria before cutting",
+      "Sterile mineral oil, to help the dermatome glide"
+    ],
+    "answer": 3,
+    "explanation": "Lubricate the donor site for dermatome use.",
+    "optionRationales": [
+      "Incorrect: Formalin kills tissue.",
+      "Incorrect: Bone wax is for bone.",
+      "Incorrect: Alcohol isn’t used for this.",
+      "Correct: Mineral oil helps the dermatome slide smoothly for an even graft."
+    ],
+    "reference": "Fuller – Surgical Technology, plastic surgery"
+  },
+  {
+    "id": "INT-Q-0479",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 3,
+    "stem": "Which graft is an example of a synthetic vascular graft?",
+    "options": [
+      "Saphenous vein",
+      "Cadaver artery",
+      "Porcine valve",
+      "Expanded PTFE (e.g., Gore-Tex)"
+    ],
+    "answer": 3,
+    "explanation": "Synthetic vascular grafts include ePTFE and Dacron.",
+    "optionRationales": [
+      "Incorrect: Saphenous vein is an autograft.",
+      "Incorrect: Cadaver arteries are allografts.",
+      "Incorrect: Porcine valves are xenografts.",
+      "Correct: ePTFE is a man-made vascular graft material."
+    ],
+    "reference": "Fuller – Surgical Technology, peripheral vascular surgery"
+  },
+  {
+    "id": "INT-Q-0480",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 2,
+    "stem": "Why is a full-thickness skin graft \"defatted\" before use?",
+    "options": [
+      "Fat beneath the dermis prevents the graft from taking",
+      "Fat makes the graft too heavy",
+      "Fat changes the graft color",
+      "Fat makes the graft too thin"
+    ],
+    "answer": 0,
+    "explanation": "Defatting improves full-thickness graft take.",
+    "optionRationales": [
+      "Correct: Removing fat lets the dermis contact the recipient bed so new vessels can grow in.",
+      "Incorrect: Weight isn’t the reason.",
+      "Incorrect: Color isn’t the reason.",
+      "Incorrect: Fat makes it thicker, not thinner."
+    ],
+    "reference": "Fuller – Surgical Technology, plastic surgery"
   }
 ]
