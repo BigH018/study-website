@@ -26,7 +26,7 @@ q(E, 2, 'Which anesthetic agents can trigger malignant hyperthermia?',
 q(E, 3, 'During an MH crisis in an open abdominal case, how can the scrub help cool the patient?',
   ['Irrigate the open cavity with cold sterile saline as directed', 'Cover the patient with warm blankets to stop shivering', 'Leave the abdomen open and stop all irrigation until the crisis ends', 'Turn off the room air conditioning to keep the room quiet'],
   ['Cold saline lavage of an open body cavity, cold IV fluids and ice packs help lower core temperature in MH.', 'Warming worsens hyperthermia.', 'Cooling irrigation is helpful, not harmful.', 'The room should be kept cool, not warmer.'],
-  'MH cooling: cold IV saline, ice to groin, axillae and neck, and cold lavage of open cavities, stopping at about 101.3 °F (38.5 °C).', MH);
+  'MH cooling: cold IV saline, ice to groin, axillae and neck, and cold lavage of open cavities, stopping once core temperature falls to about 100.4 °F (38 °C).', MH);
 q(E, 3, 'Dantrolene (Dantrium/Revonto) is being prepared for an MH crisis. What is it reconstituted with?',
   ['Sterile water without preservatives', 'Normal saline with a small amount of added heparin', 'Lactated Ringer’s solution', 'Dextrose 5% in water'],
   ['Each 20 mg vial is mixed with 60 mL of preservative-free sterile water and shaken until clear. Many people are needed to mix enough vials quickly.', 'Saline makes the drug precipitate.', 'LR isn’t the diluent for dantrolene.', 'D5W isn’t the diluent for dantrolene.'],

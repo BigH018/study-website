@@ -114,7 +114,9 @@ scripts/
   apply-review.ts                 ✅ `npm run apply-review -- --category <cat> [--date] [--dry-run] <findings.json>...`: applies the
                                      reviewer's exact fixes/deletes, stamps `reviewed`, adds the notes marker when every section
                                      was reviewed, validates (all-or-nothing), appends every finding to docs/review-log.md
-  authoring/                      ✅ content generator scripts (lib.mjs key-balancing helper + per-batch drafts; see its README)
+  authoring/                      ✅ content generator scripts (see its README): lib.mjs key-balancing helper (SHOW_LONGEST=1 lists
+                                     key-longest offenders; rejects explanations < 40 chars), intraop-b1…b9.mjs (questions),
+                                     intraop-cards.mjs, intraop-cloze-match.mjs, intraop-cases.mjs (writes CASE-003/004 directly)
   merge-batch.ts                  ✅ `npm run merge-batch -- <batch.json> [--dry-run] [--report]`: one type + one category per batch;
                                      ids "auto" get the next free numbers; runs the full validator on the merged result and
                                      writes nothing if the batch has errors; writes the file sorted by id
@@ -134,8 +136,9 @@ src/
     flashcards/<cat>.json            Flashcard[] (3 per category)
     cloze/<cat>.json                 ClozeItem[] (3 per category)
     match/<cat>.json                 MatchSet[]  (1 per category)
-    cases/case-00N.json              CaseWalkthrough, one per file (lap chole, C-section)
-  notes/<cat>.md                  ✅ micro: full high-yield notes (6 sections, tables, mnemonics, quiz links). Others: stubs
+    cases/case-00N.json              CaseWalkthrough, one per file (001 lap chole, 002 C-section, 003 lap appendectomy, 004 TKA)
+  notes/<cat>.md                  ✅ micro: full high-yield notes (6 sections, tables, mnemonics, quiz links). intraop: full (14 sections,
+                                     quiz links for all 29 ECO tasks). Others: stubs
   lib/                            (all Node-safe except content.ts / storage.ts load+save; see §11 PDF notes)
     content.ts                    ✅ lazy loaders via import.meta.glob + in-memory cache (browser/Vite only):
                                      loadQuestions(cat)/loadAllQuestions(), flashcards, cloze, match, cases, notes
@@ -682,7 +685,8 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
 - [ ] **Stage 3: Content generation** (remaining categories, in the order above)
   - [ ] scripts/validate.ts + merge-batch.ts
   - [ ] **Microbiology end-to-end** (questions, flashcards, cloze, match, notes), then **STOP for quality review**
-  - [ ] Remaining 7 categories
+  - [x] **Intraop** content complete (2026-12-05): 550 Q (all 29 ECO tasks), 190 cards, 40 cloze, 6 sets, full notes, CASE-003/004 → **STOPPED for Harry’s review**
+  - [ ] Remaining 6 categories (Preop → A&P → Equipment → Postop → Admin → Pharm)
   - [ ] ~10 case walkthroughs
   - [ ] Original SVG diagrams
 - [ ] **Stage 4: Accuracy review**: per category, **before** that category deploys, by independent reviewer subagents (§7). Every item checked; set `reviewed`; log in docs/review-log.md
@@ -733,6 +737,7 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 - **2026-12-05 (session 1, cont.):** **Deployed** at https://bigh018.github.io/study-website/. A live check found the notes review marker (an HTML comment) rendered as visible text; it is now stripped in `loadNotes`, with an E2E guard. Harry asked about making the repo private while keeping the link working (options in §11).
 - **2026-12-05 (session 1, cont.):** Harry approved Micro as the template. New rules: key-longest ≤ 30% (validator warning), and Stage 4 reviews by independent subagents. **Micro reviewed and stamped**; `apply-review.ts` and the deploy workflow were added, and `base: './'` was verified under a sub-path. Fixed a bug where Practice didn't re-read `?cat=` when only the query changed (it now re-mounts on cat/sub change).
 - **2026-12-05 (session 1, cont.):** Step 1 done: desktop/iPad layouts, shortcuts, review gate, Playwright (51 pass), finished validator + merge-batch, **Microbiology complete** (80 Q / 84 cards / 43 cloze / 5 sets / notes). Self-check fixed one ambiguous distractor (MIC-Q-0046 "Lahey clamp" → "Single-tooth tenaculum"). Stopped for Harry's review.
+- **2026-12-05 (session 2):** **Intraop content complete, unreviewed.** Batch 1 fixed (key-longest 70% → 23%, +1 I.B.1, longer explanations), then batches 2–9 merged (550/550 Q; keys 137/138/137/138; difficulty 143/300/107 = 26/55/19%; key-longest 23.6%), 187 cards, 37 cloze, 5 sets, full notes, CASE-003 + CASE-004 (CASE-001/002 re-checked, no change). One commit per step. Lesson: drafts drift toward keys longer than distractors and toward short explanations; the helper now reports offenders (`SHOW_LONGEST=1`) and rejects explanations < 40 chars, and each batch needed a distractor-lengthening pass (facts unchanged). Weak or implausible distractors were replaced during those passes. Self-check fixes before review: MH cooling endpoint (stop at ~38 °C/100.4 °F) and oxytocin timing (given after the baby, not after the placenta). Validate 0/0, 24 unit tests, lint, build, E2E 51 pass / 17 skipped.
 - **2026-12-05 (session 1, cont.):** Harry approved all five Stage 2 decisions. **Scope change:** desktop + 13" iPad Pro only (no phones). **Order change:** Micro first → deploy → remaining categories by exam weight, each reviewed before going live. Samples kept as real content.
 
 ## 11. Known issues / reported questions / TODO
@@ -766,17 +771,11 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 
 ## 12. How to resume
 
-**Current state (2026-12-05):** the site is **live** at https://bigh018.github.io/study-website/ with **Microbiology only** (reviewed). The other 7 categories are hidden as "Coming soon". The app features are done except **Printables (PDFs)**. Harry asked to be told the plan before work starts. This is the plan he was given:
+**Current state (2026-12-05, end of session 2):** the site is **live** at https://bigh018.github.io/study-website/ with **Microbiology only** (reviewed). **Intraop content is complete but unreviewed** (hidden on the live site; visible with an "Unreviewed" badge in `npm run dev`). The app features are done except **Printables (PDFs)**. This is the plan Harry was given:
 
 1. ✅ Remove build-stage jargon from user-facing text (done, deployed).
-2. **Intraoperative Procedures (IN PROGRESS). EXACT NEXT STEP:** questions are **done: 550/550**, all 29 ECO tasks at target (keys 137/138/137/138, difficulty 143/300/107, key-longest 23.6%), merged in 9 batches from `scripts/authoring/intraop-b1…b9.mjs`. Next: Intraop flashcards (~150), cloze (~40), match/sort sets (~6), full notes `src/notes/intraop.md`, then CASE-003 (lap appendectomy) and CASE-004 (TKA) plus a final check of CASE-001/002. Then STOP for Harry’s review.
-   Full scope for this step:
-   - 550 questions across all 29 ECO tasks (targets below)
-   - ~150 flashcards, ~40 cloze, ~6 match/sort sets, full notes
-   - case walkthroughs: CASE-003 lap appendectomy and CASE-004 total knee arthroplasty, plus a final check of CASE-001/002
-
-   Author in batches per ECO task (§9 workflow, key-longest ≤ 30% from the start), and update §10 counts after each batch. Then **STOP for Harry's quality review**.
-3. After approval: independent review subagents (§7), then apply-review, then redeploy.
+2. ✅ **Intraoperative Procedures content (done 2026-12-05, waiting on Harry’s quality review).** 550/550 questions over all 29 ECO tasks (keys 137/138/137/138, difficulty 143/300/107, key-longest 23.6%), 190 flashcards, 40 cloze, 6 match/sort sets, full notes, CASE-003 (lap appendectomy) and CASE-004 (TKA); CASE-001/002 re-checked. **EXACT NEXT STEP:** wait for Harry’s go-ahead (he reviews on the iPad with `npm run dev -- --host`). Then step 3.
+3. After approval: independent review subagents (§7), then apply-review, then redeploy. Intraop is big (550 Q + 190 cards + 40 cloze + 6 sets + notes + 4 cases), so split it across about 8 parallel reviewers, e.g., Q by ID range ×6 (about 90 each), cards + cloze + sets ×1, notes + cases ×1 (CASE-001/002/003/004 are all intraop-tagged; review them here).
 4. Build the PDF generator (Stage 4.5, §6.14) once Intraop is live; the first PDFs are Micro + Intraop.
 5. Remaining categories in order: **Preop → A&P → Equipment → Postop → Admin → Pharm**. Each goes content + notes + cases → Harry's review → independent review → PDFs → redeploy. Original SVG diagrams where useful.
 6. After each category goes live: update the README "What's covered" table and screenshots, and CLAUDE.md.

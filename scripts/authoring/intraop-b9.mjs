@@ -92,7 +92,7 @@ q(N, 1, 'After the baby is delivered, how many clamps are placed on the umbilica
   ['Two', 'One', 'Three', 'None'],
   ['Two clamps are placed and the cord is cut between them.', 'One clamp would leave one end bleeding.', 'Two are standard.', 'The cord must be clamped.'],
   'Clamp the cord twice and cut between the clamps.', ref('obstetric surgery'));
-q(N, 2, 'Soon after the placenta is delivered at cesarean section, what does the anesthesia provider usually give to contract the uterus?',
+q(N, 2, 'Once the baby is delivered at cesarean section, what does the anesthesia provider usually give to contract the uterus?',
   ['Oxytocin (Pitocin)', 'Heparin', 'Dantrolene', 'Protamine sulfate IV'],
   ['Oxytocin makes the uterus contract and reduces bleeding.', 'Heparin is an anticoagulant.', 'Dantrolene treats MH.', 'Protamine reverses heparin.'],
   'Oxytocin is given after delivery to contract the uterus.', ref('obstetric surgery'));

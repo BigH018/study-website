@@ -401,7 +401,7 @@
 | **Open appendectomy** | McBurney → mesoappendix clamped and tied → base crushed and ligated → divide (**bowel technique** for the knife and instruments) → purse-string to invert the stump |
 | **Inguinal hernia** | Oblique incision → **Penrose** around the cord → sac → **mesh** fixed with Prolene |
 | **Bowel resection** | Divide mesentery → GIA across bowel → side-to-side anastomosis → **TA** closes the common opening → close the **mesenteric defect** → count before fascia |
-| **C-section** | Pfannenstiel → bladder flap → low transverse uterine incision → baby (**mouth, then nose**) → **two clamps** on the cord → placenta → **oxytocin** → close |
+| **C-section** | Pfannenstiel → bladder flap → low transverse uterine incision → baby (**mouth, then nose**) → **two clamps** on the cord → **oxytocin** (anesthesia) → placenta → close |
 | **Abdominal hysterectomy** | Each pedicle: **clamp (Heaney), cut, suture-ligate**; vaginal cuff instruments isolated |
 | **D&C** | Speculum → tenaculum → **sound** → **dilate** → curette |
 | **TKA** | Tourniquet → arthrotomy → cuts → **trials** → lavage and dry → **cement on the surgeon’s call** (warn anesthesia: hypotension) → implants |
