@@ -114,6 +114,7 @@ scripts/
   apply-review.ts                 ✅ `npm run apply-review -- --category <cat> [--date] [--dry-run] <findings.json>...`: applies the
                                      reviewer's exact fixes/deletes, stamps `reviewed`, adds the notes marker when every section
                                      was reviewed, validates (all-or-nothing), appends every finding to docs/review-log.md
+  authoring/                      ✅ content generator scripts (lib.mjs key-balancing helper + per-batch drafts; see its README)
   merge-batch.ts                  ✅ `npm run merge-batch -- <batch.json> [--dry-run] [--report]`: one type + one category per batch;
                                      ids "auto" get the next free numbers; runs the full validator on the merged result and
                                      writes nothing if the batch has errors; writes the file sorted by id
@@ -727,6 +728,7 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 - **2026-12-05 (session 1, cont.):** Stage 1 done and committed. Tooling note: headless Edge's `--window-size` can't go below ~500px wide, so phone checks use a DevTools-protocol script with `Emulation.setDeviceMetricsOverride` (390×844, mobile). It lives in the session scratchpad only, so recreate it if needed.
 - **2026-12-05 (session 1, cont.):** Harry added **Stage 4.5, GoodNotes PDF workbooks** (spec in §6.14, constraints in §11). The Printables placeholder page is routed. Stage order is unchanged: Stage 2 is next.
 - **2026-12-05 (session 1, cont.):** Stage 2 done and committed. The E2E script (DevTools protocol, scratchpad only) drives every mode. Gotcha: stopping a backgrounded `vite preview` shell can leave the Vite process alive on :4173, so kill it by PID. Not yet tried on a real phone by Harry.
+- **2026-12-05 (session 1, end):** Plan given to Harry (§12). Build-stage jargon removed from the UI and deployed. Started Intraop: authoring helper and batch 1 draft moved to `scripts/authoring/` (draft not merged; key-longest needs fixing). Session ended near the usage limit.
 - **2026-12-05 (session 1, cont.):** Harry chose to **keep the repo public**. Commit history was rewritten locally to remove the "Co-Authored-By: Claude" trailers (backup tag `backup/before-trailer-strip`); **the force-push was blocked by the permission system, so Harry must run `git push --force-with-lease origin main`**. Added a comprehensive README with live-site screenshots. Micro notes now match the reviewed MIC-Q-0036 on handling heavy items (logged).
 - **2026-12-05 (session 1, cont.):** **Deployed** at https://bigh018.github.io/study-website/. A live check found the notes review marker (an HTML comment) rendered as visible text; it is now stripped in `loadNotes`, with an E2E guard. Harry asked about making the repo private while keeping the link working (options in §11).
 - **2026-12-05 (session 1, cont.):** Harry approved Micro as the template. New rules: key-longest ≤ 30% (validator warning), and Stage 4 reviews by independent subagents. **Micro reviewed and stamped**; `apply-review.ts` and the deploy workflow were added, and `base: './'` was verified under a sub-path. Fixed a bug where Practice didn't re-read `?cat=` when only the query changed (it now re-mounts on cat/sub change).
@@ -767,7 +769,8 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 **Current state (2026-12-05):** the site is **live** at https://bigh018.github.io/study-website/ with **Microbiology only** (reviewed). The other 7 categories are hidden as "Coming soon". The app features are done except **Printables (PDFs)**. Harry asked to be told the plan before work starts. This is the plan he was given:
 
 1. ✅ Remove build-stage jargon from user-facing text (done, deployed).
-2. **Intraoperative Procedures (IN PROGRESS):**
+2. **Intraoperative Procedures (IN PROGRESS). EXACT NEXT STEP:** batch 1 is drafted in `scripts/authoring/intraop-b1.mjs` (I.B.1 ×24, I.B.2 ×15, I.B.4 ×24) but **NOT merged**. The key is the single longest option in 70% of its questions (max 30%), so rewrite keys shorter / distractors longer (facts unchanged). Also add 1 more I.B.1 question (→ 25) and lengthen 2 short explanations. Then run `node scripts/authoring/intraop-b1.mjs content-batches` → `npm run merge-batch -- content-batches/intraop-b1.json`. After that, write batches 2+ (one script per few ECO tasks, same pattern, **draft distractors as long as the key**), working down the targets table below. src/data/questions/intraop.json currently has only the 3 original items.
+   Full scope for this step:
    - 550 questions across all 29 ECO tasks (targets below)
    - ~150 flashcards, ~40 cloze, ~6 match/sort sets, full notes
    - case walkthroughs: CASE-003 lap appendectomy and CASE-004 total knee arthroplasty, plus a final check of CASE-001/002
