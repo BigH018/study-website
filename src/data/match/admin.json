@@ -33,5 +33,159 @@
         "right": "Unexpected occurrence causing death or serious harm"
       }
     ]
+  },
+  {
+    "id": "ADM-M-002",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "kind": "match",
+    "title": "Ethical principles",
+    "instructions": "Match each ethical principle to its meaning.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "Autonomy",
+        "right": "Respecting the patient’s own decisions"
+      },
+      {
+        "id": "p2",
+        "left": "Beneficence",
+        "right": "Doing good for the patient"
+      },
+      {
+        "id": "p3",
+        "left": "Nonmaleficence",
+        "right": "Doing no harm"
+      },
+      {
+        "id": "p4",
+        "left": "Justice",
+        "right": "Fair treatment for all"
+      },
+      {
+        "id": "p5",
+        "left": "Veracity",
+        "right": "Telling the truth"
+      }
+    ]
+  },
+  {
+    "id": "ADM-M-003",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "kind": "sort",
+    "title": "START triage",
+    "instructions": "Sort each casualty into a triage color.",
+    "buckets": [
+      {
+        "id": "red",
+        "label": "Red (immediate)"
+      },
+      {
+        "id": "yellow",
+        "label": "Yellow (delayed)"
+      },
+      {
+        "id": "green",
+        "label": "Green (minor)"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "label": "Breathing over 30 a minute",
+        "bucket": "red"
+      },
+      {
+        "id": "i2",
+        "label": "Does not follow simple commands",
+        "bucket": "red"
+      },
+      {
+        "id": "i3",
+        "label": "Cannot walk, but breathing and alert",
+        "bucket": "yellow"
+      },
+      {
+        "id": "i4",
+        "label": "Closed leg fracture, stable vital signs",
+        "bucket": "yellow"
+      },
+      {
+        "id": "i5",
+        "label": "Walking wounded with cuts",
+        "bucket": "green"
+      },
+      {
+        "id": "i6",
+        "label": "Sprained wrist, able to walk",
+        "bucket": "green"
+      }
+    ]
+  },
+  {
+    "id": "ADM-M-004",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "kind": "match",
+    "title": "Hazards and protection",
+    "instructions": "Match each OR hazard to its main protection.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "Surgical smoke",
+        "right": "Smoke evacuator at the source"
+      },
+      {
+        "id": "p2",
+        "left": "Laser beam",
+        "right": "Wavelength-specific eyewear"
+      },
+      {
+        "id": "p3",
+        "left": "Fluoroscopy",
+        "right": "Time, distance, shielding"
+      },
+      {
+        "id": "p4",
+        "left": "Waste anesthetic gases",
+        "right": "Scavenging system"
+      },
+      {
+        "id": "p5",
+        "left": "Chemical in the eye",
+        "right": "Eyewash for 15 minutes"
+      }
+    ]
+  },
+  {
+    "id": "ADM-M-005",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "kind": "match",
+    "title": "Communication tools",
+    "instructions": "Match each communication tool to what it does.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "SBAR",
+        "right": "Structured handoff or urgent report"
+      },
+      {
+        "id": "p2",
+        "left": "Closed-loop communication",
+        "right": "Repeating a request back"
+      },
+      {
+        "id": "p3",
+        "left": "CUS words",
+        "right": "Speaking up about a safety concern"
+      },
+      {
+        "id": "p4",
+        "left": "Debrief",
+        "right": "Team review at the end of the case"
+      }
+    ]
   }
 ]

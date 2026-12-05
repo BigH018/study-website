@@ -29,5 +29,385 @@
       "rescue"
     ],
     "explanation": "Rescue, Alarm, Contain, Extinguish/Evacuate."
+  },
+  {
+    "id": "ADM-C-0004",
+    "category": "admin",
+    "subtopic": "II.A.1",
+    "text": "Preference card changes are approved by the ___.",
+    "answers": [
+      "surgeon"
+    ],
+    "explanation": "Through the facility’s process."
+  },
+  {
+    "id": "ADM-C-0005",
+    "category": "admin",
+    "subtopic": "II.A.2",
+    "text": "Single-use devices may be reprocessed only by an FDA-regulated third-party ___.",
+    "answers": [
+      "reprocessor"
+    ],
+    "explanation": "Never resterilized in-house."
+  },
+  {
+    "id": "ADM-C-0006",
+    "category": "admin",
+    "subtopic": "II.A.2",
+    "text": "Costly items wanted \"just in case\" are kept in the room ___.",
+    "answers": [
+      "unopened"
+    ],
+    "explanation": "They are opened only if needed."
+  },
+  {
+    "id": "ADM-C-0007",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "text": "In START triage, a ___ tag means immediate care.",
+    "answers": [
+      "red"
+    ],
+    "explanation": "Yellow delayed, green minor, black expectant."
+  },
+  {
+    "id": "ADM-C-0008",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "text": "During a power failure, critical equipment goes into the ___ outlets.",
+    "answers": [
+      "red"
+    ],
+    "explanation": "They run on the emergency generator."
+  },
+  {
+    "id": "ADM-C-0009",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "text": "A fire or power failure inside the hospital is an ___ disaster.",
+    "answers": [
+      "internal"
+    ],
+    "explanation": "Mass casualties from outside are external."
+  },
+  {
+    "id": "ADM-C-0010",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "text": "Victims of chemical exposure are ___ before entering the hospital.",
+    "answers": [
+      "decontaminated"
+    ],
+    "explanation": "To protect staff and other patients."
+  },
+  {
+    "id": "ADM-C-0011",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "text": "Chemical hazard and first-aid information is found in the Safety ___ Sheet.",
+    "answers": [
+      "Data"
+    ],
+    "explanation": "SDS."
+  },
+  {
+    "id": "ADM-C-0012",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "text": "A chemical splash in the eye is flushed for about ___ minutes.",
+    "answers": [
+      "15",
+      "fifteen"
+    ],
+    "explanation": "Then the exposure is reported."
+  },
+  {
+    "id": "ADM-C-0013",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "text": "Surgical smoke is captured at the ___ with a smoke evacuator.",
+    "answers": [
+      "source"
+    ],
+    "explanation": "Close to where it is made."
+  },
+  {
+    "id": "ADM-C-0014",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "text": "Laser eyewear must match the laser’s ___.",
+    "answers": [
+      "wavelength"
+    ],
+    "explanation": "Ordinary glasses do not protect."
+  },
+  {
+    "id": "ADM-C-0015",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "text": "ALARA stands for As Low As ___ Achievable.",
+    "answers": [
+      "Reasonably"
+    ],
+    "explanation": "Time, distance and shielding."
+  },
+  {
+    "id": "ADM-C-0016",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "text": "Without shielding, stand at least ___ feet from the x-ray source.",
+    "answers": [
+      "6",
+      "six"
+    ],
+    "explanation": "About 2 meters."
+  },
+  {
+    "id": "ADM-C-0017",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "text": "Waste anesthetic gases are removed by the ___ system.",
+    "answers": [
+      "scavenging"
+    ],
+    "explanation": "Protecting staff."
+  },
+  {
+    "id": "ADM-C-0018",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "text": "Electrical resistance is measured in ___.",
+    "answers": [
+      "ohms",
+      "ohm"
+    ],
+    "explanation": "Volts = pressure; amperes = current."
+  },
+  {
+    "id": "ADM-C-0019",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "text": "Electrical fires are put out with a CO₂ or Class ___ extinguisher.",
+    "answers": [
+      "C"
+    ],
+    "explanation": "Never water."
+  },
+  {
+    "id": "ADM-C-0020",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "text": "A tiny current reaching the heart through a catheter can cause ___.",
+    "answers": [
+      "microshock",
+      "fibrillation",
+      "ventricular fibrillation"
+    ],
+    "explanation": "Microshock."
+  },
+  {
+    "id": "ADM-C-0021",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "text": "Current passing through intact insulation into a nearby metal trocar is capacitive ___.",
+    "answers": [
+      "coupling"
+    ],
+    "explanation": "All-metal or all-plastic trocars reduce the risk."
+  },
+  {
+    "id": "ADM-C-0022",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "text": "Negligence requires duty, breach, causation and ___.",
+    "answers": [
+      "damages",
+      "damage",
+      "harm"
+    ],
+    "explanation": "All four must be shown."
+  },
+  {
+    "id": "ADM-C-0023",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "text": "Touching a patient without consent is ___.",
+    "answers": [
+      "battery"
+    ],
+    "explanation": "A threat of harm is assault."
+  },
+  {
+    "id": "ADM-C-0024",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "text": "Written false statements that harm a reputation are called ___.",
+    "answers": [
+      "libel"
+    ],
+    "explanation": "Spoken ones are slander."
+  },
+  {
+    "id": "ADM-C-0025",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "text": "Errors in paper records are corrected with a single ___ through them.",
+    "answers": [
+      "line"
+    ],
+    "explanation": "Plus the correction, initials and date."
+  },
+  {
+    "id": "ADM-C-0026",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "text": "Admitting and fixing a break in technique, even if nobody saw it, is surgical ___.",
+    "answers": [
+      "conscience"
+    ],
+    "explanation": "A core professional value."
+  },
+  {
+    "id": "ADM-C-0027",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "text": "The ethical principle \"do no harm\" is called ___.",
+    "answers": [
+      "nonmaleficence",
+      "non-maleficence"
+    ],
+    "explanation": "Beneficence is doing good."
+  },
+  {
+    "id": "ADM-C-0028",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "text": "Forensic evidence needs an unbroken chain of ___.",
+    "answers": [
+      "custody"
+    ],
+    "explanation": "Documented every time it changes hands."
+  },
+  {
+    "id": "ADM-C-0029",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "text": "An unexpected event causing death or serious harm is a ___ event.",
+    "answers": [
+      "sentinel"
+    ],
+    "explanation": "It needs root cause analysis."
+  },
+  {
+    "id": "ADM-C-0030",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "text": "Repeating a request back to confirm it is ___-loop communication.",
+    "answers": [
+      "closed"
+    ],
+    "explanation": "It prevents misunderstandings."
+  },
+  {
+    "id": "ADM-C-0031",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "text": "SBAR stands for Situation, Background, Assessment, ___.",
+    "answers": [
+      "Recommendation"
+    ],
+    "explanation": "A structured communication tool."
+  },
+  {
+    "id": "ADM-C-0032",
+    "category": "admin",
+    "subtopic": "II.A.9",
+    "text": "A competent adult’s refusal of blood respects the principle of ___.",
+    "answers": [
+      "autonomy"
+    ],
+    "explanation": "Alternatives are planned in advance."
+  },
+  {
+    "id": "ADM-C-0033",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "text": "The first Kübler-Ross stage of grief is ___.",
+    "answers": [
+      "denial"
+    ],
+    "explanation": "Then anger, bargaining, depression, acceptance."
+  },
+  {
+    "id": "ADM-C-0034",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "text": "In a medical examiner case, tubes and lines are left in ___.",
+    "answers": [
+      "place"
+    ],
+    "explanation": "They are evidence."
+  },
+  {
+    "id": "ADM-C-0035",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "text": "Possible organ donors are referred to the organ procurement ___.",
+    "answers": [
+      "organization"
+    ],
+    "explanation": "OPO."
+  },
+  {
+    "id": "ADM-C-0036",
+    "category": "admin",
+    "subtopic": "II.A.11",
+    "text": "Feedback to a student is given promptly and ___.",
+    "answers": [
+      "privately"
+    ],
+    "explanation": "And specifically."
+  },
+  {
+    "id": "ADM-C-0037",
+    "category": "admin",
+    "subtopic": "II.A.11",
+    "text": "A preceptor increases a student’s responsibility ___ as competence grows.",
+    "answers": [
+      "gradually"
+    ],
+    "explanation": "Patient safety comes first."
+  },
+  {
+    "id": "ADM-C-0038",
+    "category": "admin",
+    "subtopic": "II.A.12",
+    "text": "Before a scrub is relieved, a ___ of counts and field medications is given.",
+    "answers": [
+      "handoff",
+      "hand-off"
+    ],
+    "explanation": "To keep the case safe."
+  },
+  {
+    "id": "ADM-C-0039",
+    "category": "admin",
+    "subtopic": "II.A.13",
+    "text": "New and traveling staff are shown where the emergency ___ are kept.",
+    "answers": [
+      "carts",
+      "cart"
+    ],
+    "explanation": "Crash cart and MH cart."
+  },
+  {
+    "id": "ADM-C-0040",
+    "category": "admin",
+    "subtopic": "II.A.3",
+    "text": "Preference cards are specific to both the surgeon and the ___.",
+    "answers": [
+      "procedure"
+    ],
+    "explanation": "Two surgeons may have different cards for the same procedure."
   }
 ]

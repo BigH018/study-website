@@ -22,5 +22,549 @@
     "kind": "fact",
     "front": "PASS",
     "back": "Using an extinguisher: Pull the pin, Aim at the base, Squeeze the handle, Sweep side to side."
+  },
+  {
+    "id": "ADM-F-0004",
+    "category": "admin",
+    "subtopic": "II.A.1",
+    "kind": "fact",
+    "front": "Revising a preference card",
+    "back": "Through the facility’s process, with the surgeon’s approval."
+  },
+  {
+    "id": "ADM-F-0005",
+    "category": "admin",
+    "subtopic": "II.A.1",
+    "kind": "fact",
+    "front": "Items opened every case but never used",
+    "back": "Move to \"hold\" (available, unopened) or remove, with agreement."
+  },
+  {
+    "id": "ADM-F-0006",
+    "category": "admin",
+    "subtopic": "II.A.3",
+    "kind": "fact",
+    "front": "What a preference card lists",
+    "back": "Gloves, instruments, supplies, sutures, equipment, positioning, drugs for one surgeon and procedure."
+  },
+  {
+    "id": "ADM-F-0007",
+    "category": "admin",
+    "subtopic": "II.A.3",
+    "kind": "fact",
+    "front": "New surgeon’s card",
+    "back": "Built from the surgeon’s input; refined after the first cases."
+  },
+  {
+    "id": "ADM-F-0008",
+    "category": "admin",
+    "subtopic": "II.A.2",
+    "kind": "fact",
+    "front": "\"Just in case\" items",
+    "back": "Keep them in the room unopened; open only when needed."
+  },
+  {
+    "id": "ADM-F-0009",
+    "category": "admin",
+    "subtopic": "II.A.2",
+    "kind": "fact",
+    "front": "Reprocessing single-use devices",
+    "back": "Only by an FDA-regulated third-party reprocessor."
+  },
+  {
+    "id": "ADM-F-0010",
+    "category": "admin",
+    "subtopic": "II.A.2",
+    "kind": "fact",
+    "front": "Cost containment and safety",
+    "back": "Savings never override safety (no expired items, no skipped counts)."
+  },
+  {
+    "id": "ADM-F-0011",
+    "category": "admin",
+    "subtopic": "II.A.2",
+    "kind": "fact",
+    "front": "Ways to save",
+    "back": "Accurate cards, open on demand, return unopened items, standardize supplies, good instrument care, turn off unused equipment."
+  },
+  {
+    "id": "ADM-F-0012",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "kind": "term",
+    "front": "Internal vs external disaster",
+    "back": "Internal: fire, power or utility failure in the facility. External: mass casualties from outside."
+  },
+  {
+    "id": "ADM-F-0013",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "kind": "fact",
+    "front": "START triage colors",
+    "back": "Red immediate · yellow delayed · green minor · black expectant/deceased."
+  },
+  {
+    "id": "ADM-F-0014",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "kind": "fact",
+    "front": "Mass-casualty event and elective surgery",
+    "back": "Elective cases are postponed."
+  },
+  {
+    "id": "ADM-F-0015",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "kind": "fact",
+    "front": "Power failure",
+    "back": "Red outlets run on the emergency generator; plug critical equipment into them."
+  },
+  {
+    "id": "ADM-F-0016",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "kind": "term",
+    "front": "Incident command system",
+    "back": "Organizes roles and communication in a disaster."
+  },
+  {
+    "id": "ADM-F-0017",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "kind": "fact",
+    "front": "HAZMAT victims",
+    "back": "Decontaminated before they enter the hospital."
+  },
+  {
+    "id": "ADM-F-0018",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "kind": "fact",
+    "front": "OR evacuation during surgery",
+    "back": "Stabilize the patient as directed (pack, cover) and move together."
+  },
+  {
+    "id": "ADM-F-0019",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "kind": "term",
+    "front": "Safety Data Sheet (SDS)",
+    "back": "Hazards, handling, PPE, spill and first-aid information for a chemical (OSHA Hazard Communication)."
+  },
+  {
+    "id": "ADM-F-0020",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "kind": "fact",
+    "front": "Chemical in the eye",
+    "back": "Eyewash for about 15 minutes, then report."
+  },
+  {
+    "id": "ADM-F-0021",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "kind": "fact",
+    "front": "Methyl methacrylate (bone cement)",
+    "back": "Irritating fumes: closed mixing system or evacuation."
+  },
+  {
+    "id": "ADM-F-0022",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "kind": "term",
+    "front": "Surgical smoke (plume)",
+    "back": "Toxic gases, particles, possibly viable organisms; capture at the source with a smoke evacuator."
+  },
+  {
+    "id": "ADM-F-0023",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "kind": "fact",
+    "front": "Laser safety",
+    "back": "Wavelength-specific eyewear, door signs, wet towels around the site, standby mode when not firing."
+  },
+  {
+    "id": "ADM-F-0024",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "kind": "term",
+    "front": "ALARA",
+    "back": "Radiation: As Low As Reasonably Achievable: time, distance, shielding."
+  },
+  {
+    "id": "ADM-F-0025",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "kind": "fact",
+    "front": "Distance from an x-ray source",
+    "back": "At least 6 feet if not shielded."
+  },
+  {
+    "id": "ADM-F-0026",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "kind": "term",
+    "front": "Scavenging system",
+    "back": "Removes waste anesthetic gases."
+  },
+  {
+    "id": "ADM-F-0027",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "kind": "fact",
+    "front": "Formalin spill",
+    "back": "Clear the area, PPE, spill kit, follow the SDS, report."
+  },
+  {
+    "id": "ADM-F-0028",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "kind": "term",
+    "front": "Volt / ampere / ohm",
+    "back": "Pressure / current flow / resistance (V = I × R)."
+  },
+  {
+    "id": "ADM-F-0029",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "kind": "fact",
+    "front": "Ground prong",
+    "back": "Carries fault current safely to ground."
+  },
+  {
+    "id": "ADM-F-0030",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "kind": "fact",
+    "front": "Electrical fire extinguisher",
+    "back": "CO₂ or Class C-rated. Never water."
+  },
+  {
+    "id": "ADM-F-0031",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "kind": "term",
+    "front": "Microshock",
+    "back": "Tiny current reaching the heart directly (catheter, pacing wire) can cause fibrillation."
+  },
+  {
+    "id": "ADM-F-0032",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "kind": "fact",
+    "front": "Extension cords in the OR",
+    "back": "Avoided: overload, broken grounding, trip hazards."
+  },
+  {
+    "id": "ADM-F-0033",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "kind": "term",
+    "front": "Capacitive coupling",
+    "back": "Monopolar current transfers through intact insulation into nearby metal (e.g. a metal trocar)."
+  },
+  {
+    "id": "ADM-F-0034",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "kind": "fact",
+    "front": "Damaged cord or plug",
+    "back": "Out of service; send to biomedical engineering."
+  },
+  {
+    "id": "ADM-F-0035",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "kind": "fact",
+    "front": "Negligence: four elements",
+    "back": "Duty, breach, causation, damages."
+  },
+  {
+    "id": "ADM-F-0036",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "kind": "term",
+    "front": "Battery / assault",
+    "back": "Touching without consent / threat of harm."
+  },
+  {
+    "id": "ADM-F-0037",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "kind": "term",
+    "front": "Slander / libel",
+    "back": "Spoken / written false statements that damage reputation."
+  },
+  {
+    "id": "ADM-F-0038",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "kind": "term",
+    "front": "False imprisonment",
+    "back": "Restraining or detaining a patient without justification."
+  },
+  {
+    "id": "ADM-F-0039",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "kind": "term",
+    "front": "Abandonment",
+    "back": "Leaving a patient in your care without a proper handoff."
+  },
+  {
+    "id": "ADM-F-0040",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "kind": "term",
+    "front": "Standard of care",
+    "back": "What a reasonable, prudent ST with similar training would do."
+  },
+  {
+    "id": "ADM-F-0041",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "kind": "fact",
+    "front": "Correcting a paper record",
+    "back": "Single line through, correction, initials, date. Never erase or obliterate."
+  },
+  {
+    "id": "ADM-F-0042",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "kind": "term",
+    "front": "Incident report",
+    "back": "Records an unusual event for quality improvement; not a disciplinary tool."
+  },
+  {
+    "id": "ADM-F-0043",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "kind": "term",
+    "front": "Sentinel event",
+    "back": "Unexpected death or serious harm (e.g. wrong-site surgery, retained item) → root cause analysis."
+  },
+  {
+    "id": "ADM-F-0044",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "kind": "term",
+    "front": "Surgical conscience",
+    "back": "Admit and correct any break in technique, seen or unseen."
+  },
+  {
+    "id": "ADM-F-0045",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "kind": "fact",
+    "front": "Ethical principles",
+    "back": "Autonomy, beneficence (do good), nonmaleficence (do no harm), justice, veracity, fidelity."
+  },
+  {
+    "id": "ADM-F-0046",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "kind": "fact",
+    "front": "Forensic evidence (e.g. a bullet)",
+    "back": "Don’t mark it; keep it dry and labeled; document the chain of custody."
+  },
+  {
+    "id": "ADM-F-0047",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "kind": "term",
+    "front": "HIPAA",
+    "back": "Protects patient health information; share only with those who need it for care."
+  },
+  {
+    "id": "ADM-F-0048",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "kind": "term",
+    "front": "Closed-loop communication",
+    "back": "The receiver repeats the message back to confirm it."
+  },
+  {
+    "id": "ADM-F-0049",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "kind": "term",
+    "front": "SBAR",
+    "back": "Situation, Background, Assessment, Recommendation."
+  },
+  {
+    "id": "ADM-F-0050",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "kind": "term",
+    "front": "CUS words (TeamSTEPPS)",
+    "back": "\"I’m Concerned… I’m Uncomfortable… This is a Safety issue.\""
+  },
+  {
+    "id": "ADM-F-0051",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "kind": "fact",
+    "front": "Conflict with a colleague",
+    "back": "Discuss privately and respectfully; escalate through the chain of command if needed."
+  },
+  {
+    "id": "ADM-F-0052",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "kind": "fact",
+    "front": "Disruptive behavior",
+    "back": "Report it through the facility’s process."
+  },
+  {
+    "id": "ADM-F-0053",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "kind": "term",
+    "front": "Assertive vs aggressive",
+    "back": "Clear and respectful vs hostile; assertive supports teamwork."
+  },
+  {
+    "id": "ADM-F-0054",
+    "category": "admin",
+    "subtopic": "II.A.9",
+    "kind": "fact",
+    "front": "Jehovah’s Witness refusing blood",
+    "back": "Respect a competent adult’s documented refusal; plan alternatives in advance."
+  },
+  {
+    "id": "ADM-F-0055",
+    "category": "admin",
+    "subtopic": "II.A.9",
+    "kind": "fact",
+    "front": "Religious items",
+    "back": "Allowed when safe, secured per policy; never on the sterile field."
+  },
+  {
+    "id": "ADM-F-0056",
+    "category": "admin",
+    "subtopic": "II.A.9",
+    "kind": "term",
+    "front": "Cultural competence",
+    "back": "Respecting and adapting care to each patient’s beliefs, without stereotyping."
+  },
+  {
+    "id": "ADM-F-0057",
+    "category": "admin",
+    "subtopic": "II.A.9",
+    "kind": "fact",
+    "front": "Pain and culture",
+    "back": "Expression varies; assess pain directly."
+  },
+  {
+    "id": "ADM-F-0058",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "kind": "term",
+    "front": "Kübler-Ross stages",
+    "back": "Denial, anger, bargaining, depression, acceptance (DABDA)."
+  },
+  {
+    "id": "ADM-F-0059",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "kind": "fact",
+    "front": "Medical examiner case",
+    "back": "Leave all tubes, lines and drains in place."
+  },
+  {
+    "id": "ADM-F-0060",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "kind": "fact",
+    "front": "Time of death",
+    "back": "Pronounced and documented by a physician or authorized provider."
+  },
+  {
+    "id": "ADM-F-0061",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "kind": "term",
+    "front": "OPO",
+    "back": "Organ procurement organization: notified about every possible donor."
+  },
+  {
+    "id": "ADM-F-0062",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "kind": "fact",
+    "front": "Brain-dead donor in the OR",
+    "back": "Ventilation and circulation are supported to keep organs perfused."
+  },
+  {
+    "id": "ADM-F-0063",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "kind": "fact",
+    "front": "After a death in the OR",
+    "back": "Debrief and offer staff support services."
+  },
+  {
+    "id": "ADM-F-0064",
+    "category": "admin",
+    "subtopic": "II.A.11",
+    "kind": "fact",
+    "front": "Student about to contaminate the field",
+    "back": "Stop them at once; teach afterward."
+  },
+  {
+    "id": "ADM-F-0065",
+    "category": "admin",
+    "subtopic": "II.A.11",
+    "kind": "fact",
+    "front": "Giving feedback",
+    "back": "Prompt, private, specific, with ways to improve."
+  },
+  {
+    "id": "ADM-F-0066",
+    "category": "admin",
+    "subtopic": "II.A.11",
+    "kind": "fact",
+    "front": "Increasing a student’s responsibility",
+    "back": "Gradually, as competence is shown."
+  },
+  {
+    "id": "ADM-F-0067",
+    "category": "admin",
+    "subtopic": "II.A.12",
+    "kind": "fact",
+    "front": "Relief for breaks",
+    "back": "Handoff of counts, field medications, specimens and case progress."
+  },
+  {
+    "id": "ADM-F-0068",
+    "category": "admin",
+    "subtopic": "II.A.12",
+    "kind": "fact",
+    "front": "Helping another room",
+    "back": "Never leave your own open sterile field unattended."
+  },
+  {
+    "id": "ADM-F-0069",
+    "category": "admin",
+    "subtopic": "II.A.13",
+    "kind": "fact",
+    "front": "Orienting traveling staff",
+    "back": "Layout, emergency equipment (crash cart, MH cart, extinguishers), policies, introductions."
+  },
+  {
+    "id": "ADM-F-0070",
+    "category": "admin",
+    "subtopic": "II.A.13",
+    "kind": "fact",
+    "front": "Competency checks for new staff",
+    "back": "Confirm they can do assigned tasks safely; target support."
+  },
+  {
+    "id": "ADM-F-0071",
+    "category": "admin",
+    "subtopic": "II.A.13",
+    "kind": "fact",
+    "front": "Good mentor",
+    "back": "Approachable, patient, models safe practice."
   }
 ]
