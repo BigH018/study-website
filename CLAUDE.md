@@ -741,6 +741,13 @@ One ordered list. Work top to bottom: tick a step only when it is fully done, th
    3. **PDF notes:** `scripts/generate-pdfs.ts` currently skips images (comment near line 313). Add SVG embedding (e.g. `svg-to-pdfkit` dependency) scaled to the text width; check the notes PDFs open in GoodNotes.
    4. Update README (Study Notes section: mention diagrams; add one screenshot), §4 file map (`public/svg/` ✅), §10.
 
+10. [ ] **Double the question bank** (Harry, 2026-12-05, session 5: the friend's only feedback was "double up the questions"). 1,510 → **3,020 new-and-original questions**, i.e. every category's bank target ×2: preop 400, intraop 1100, postop 240, admin 200, equipment 360, anatomy 400, micro 160, pharm 160. Raise `bankTarget` in `src/config.ts` to match. Each category goes through the normal routine (write → Harry's check → independent review → push live), one category at a time, highest exam weight first (intraop, preop, anatomy, equipment, postop, admin, micro, pharm) so the most-tested content lands soonest. Rules for the new questions:
+   - **New questions, not rewordings of existing ones.** `merge-batch` already rejects near-duplicates (Jaccard ≥ 0.8); also avoid testing the exact same fact with the same scenario. Prefer new OR scenarios, more difficulty-2/3 application items, and the less-covered ECO tasks (`npm run validate -- --verbose` shows questions per task).
+   - Same quality bar as before: ECO subtopic, all 4 rationales, keys balanced 25% A–D (the category total stays balanced), key-longest and key-shortest ≤ 30%, difficulty about 30/50/20.
+   - New IDs continue from the highest in each category (never reuse).
+   - Independent review before anything goes live; only reviewed questions appear on the site, so the existing bank stays live throughout.
+   - Afterwards update the §10 counts table, the README "What's covered" table, and check that mocks still draw fresh questions (mock PDFs regenerate automatically).
+
 Running alongside: case walkthroughs at 6 (Harry, 2026-12-05: no more needed).
 
 ### Content counts (update after every batch)
@@ -822,6 +829,6 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 
 **Rebrand (session 4):** BigH Study Tool name, logo and dark mode are **LIVE** (pushed 2026-12-05, deploy green, checked on the live site). **Harry confirmed the real Google sign-in works on the PC and the iPad** (2026-12-05), so sync is fully verified.
 
-**Exact next step for Claude:** roadmap **step 9 (diagrams)**, task 1: `git switch diagrams`, independent review of the example diagram, then merge to main and push. Then tasks 2–4. Everything else is live and done (no more case walkthroughs wanted). Reviewer notes worth a later look (passed, not fixed): PRE-Q-0139 gonadal shielding (AAPM 2019 moved away from routine shielding), near-duplicates EQP-Q-0002/0039 and ADM-Q-0025/0051, a few weak distractors (billing/appearance options) in Postop/Admin.
+**Exact next step for Claude:** roadmap **step 9 (diagrams)**, task 1: `git switch diagrams`, independent review of the example diagram, then merge to main and push. Then tasks 2–4. Then **step 10 (double the question bank)**, unless Harry wants it first. Everything else is live and done (no more case walkthroughs wanted). Reviewer notes worth a later look (passed, not fixed): PRE-Q-0139 gonadal shielding (AAPM 2019 moved away from routine shielding), near-duplicates EQP-Q-0002/0039 and ADM-Q-0025/0051, a few weak distractors (billing/appearance options) in Postop/Admin.
 
 Useful commands: `npm run validate -- --verbose` (questions per ECO task), `npm run merge-batch`, `npm run apply-review`, and `npm run dev -- --host` (Harry reviews on the iPad). The per-ECO-task targets used for Intraop are in git history (commit ed6d075, §12); plan each new category's targets the same way, weighting the high-yield tasks.
