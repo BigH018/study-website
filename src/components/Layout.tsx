@@ -34,6 +34,7 @@ export default function Layout({ children }: { children: ReactNode }) {
           {MODES.map((m) => <SideLink key={m.path} to={m.path} icon={m.icon} label={m.title} />)}
           <p className="px-3 pt-4 pb-1 text-xs font-semibold tracking-wide text-slate-400 uppercase">More</p>
           <SideLink to="/results" icon="calendar" label="Mock results" />
+          <SideLink to="/printables" icon="printer" label="Printables (PDF)" />
           <SideLink to="/settings" icon="gear" label="Settings" />
         </nav>
       </aside>

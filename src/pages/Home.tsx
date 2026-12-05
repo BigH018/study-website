@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import CategoryCard from '../components/CategoryCard';
 import ComingSoon from '../components/ComingSoon';
 import Countdown from '../components/Countdown';
-import Icon from '../components/Icon';
+import Icon, { type IconName } from '../components/Icon';
 import { CATEGORIES } from '../config';
 import { useAsync } from '../hooks/useAsync';
 import { useProgress } from '../hooks/useProgress';
@@ -68,6 +68,28 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <section aria-labelledby="more-h">
+        <h2 id="more-h" className="mb-3 text-lg font-semibold">More</h2>
+        <div className="divide-y divide-slate-100 overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-slate-200">
+          {MORE.map((l) => (
+            <Link key={l.to} to={l.to} className="flex min-h-14 items-center gap-3 px-4 hover:bg-slate-50">
+              <Icon name={l.icon} className="size-6 text-brand-700" />
+              <span className="flex-1">
+                <span className="block font-medium text-slate-900">{l.label}</span>
+                <span className="block text-sm text-slate-500">{l.sub}</span>
+              </span>
+              <Icon name="right" className="size-5 text-slate-400" />
+            </Link>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }
+
+const MORE: { to: string; label: string; sub: string; icon: IconName }[] = [
+  { to: '/results', label: 'Mock exam results', sub: 'Scores and wrong-answer review', icon: 'calendar' },
+  { to: '/printables', label: 'Printables', sub: 'PDF workbooks for GoodNotes', icon: 'printer' },
+  { to: '/settings', label: 'Settings', sub: 'Exam date, timer, backup', icon: 'gear' },
+];

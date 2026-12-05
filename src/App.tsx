@@ -16,6 +16,7 @@ const MockExam = lazy(() => import('./pages/MockExam'))
 const Results = lazy(() => import('./pages/Results'))
 const Notes = lazy(() => import('./pages/Notes'))
 const Settings = lazy(() => import('./pages/Settings'))
+const Printables = lazy(() => import('./pages/Printables'))
 
 export default function App() {
   return (
@@ -37,6 +38,7 @@ export default function App() {
           <Route path="/notes" element={<Notes />} />
           <Route path="/notes/:cat" element={<Notes />} />
           <Route path="/settings" element={<Settings />} />
+          <Route path="/printables" element={<Printables />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </Suspense>
