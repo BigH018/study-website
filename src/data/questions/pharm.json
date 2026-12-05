@@ -790,5 +790,973 @@
       "Incorrect: That is an endotracheal tube."
     ],
     "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0037",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "A patient with a history of anaphylaxis to penicillin needs surgical antibiotic prophylaxis. Which choice is commonly ordered instead of cefazolin?",
+    "options": [
+      "Clindamycin or vancomycin",
+      "Ampicillin with sulbactam",
+      "Penicillin G benzathine",
+      "Amoxicillin with clavulanate"
+    ],
+    "answer": 0,
+    "explanation": "Severe penicillin allergy: avoid beta-lactams; clindamycin or vancomycin are common prophylaxis alternatives.",
+    "optionRationales": [
+      "Correct: For severe beta-lactam allergy, clindamycin or vancomycin are common alternatives, as ordered.",
+      "Incorrect: Ampicillin is a penicillin.",
+      "Incorrect: Penicillin G is a penicillin.",
+      "Incorrect: Amoxicillin is a penicillin."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+  },
+  {
+    "id": "PHA-Q-0038",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 1,
+    "stem": "Which IV solution is isotonic and contains electrolytes such as potassium, calcium and lactate?",
+    "options": [
+      "Lactated Ringer’s solution",
+      "Sterile water for injection",
+      "3% hypertonic saline",
+      "5% dextrose in water only"
+    ],
+    "answer": 0,
+    "explanation": "LR and 0.9% saline are isotonic crystalloids.",
+    "optionRationales": [
+      "Correct: Lactated Ringer’s is an isotonic balanced electrolyte solution.",
+      "Incorrect: Sterile water is hypotonic and not given IV alone.",
+      "Incorrect: 3% saline is hypertonic.",
+      "Incorrect: D5W has no electrolytes and acts as free water once the glucose is used."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+  },
+  {
+    "id": "PHA-Q-0039",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Which drug reverses the effect of heparin?",
+    "options": [
+      "Naloxone",
+      "Vitamin K",
+      "Dantrolene",
+      "Protamine sulfate"
+    ],
+    "answer": 3,
+    "explanation": "Heparin → protamine; warfarin → vitamin K.",
+    "optionRationales": [
+      "Incorrect: Naloxone reverses opioids.",
+      "Incorrect: Vitamin K reverses warfarin.",
+      "Incorrect: Dantrolene treats MH.",
+      "Correct: Protamine binds heparin and neutralizes it."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+  },
+  {
+    "id": "PHA-Q-0040",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Which drug reverses the effect of warfarin (Coumadin)?",
+    "options": [
+      "Vitamin K (phytonadione)",
+      "Atropine sulfate",
+      "Flumazenil (Romazicon)",
+      "Protamine sulfate"
+    ],
+    "answer": 0,
+    "explanation": "Warfarin is reversed with vitamin K (or factor concentrates in emergencies).",
+    "optionRationales": [
+      "Correct: Vitamin K restores production of clotting factors blocked by warfarin.",
+      "Incorrect: Atropine treats bradycardia.",
+      "Incorrect: Flumazenil reverses benzodiazepines.",
+      "Incorrect: Protamine reverses heparin."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+  },
+  {
+    "id": "PHA-Q-0041",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 3,
+    "stem": "During a sentinel node biopsy, isosulfan blue dye is injected. What reaction should the team watch for?",
+    "options": [
+      "Muscle rigidity similar to malignant hyperthermia",
+      "Green urine that means kidney failure",
+      "A drop in blood sugar requiring glucose",
+      "A serious allergic reaction (anaphylaxis)"
+    ],
+    "answer": 3,
+    "explanation": "Isosulfan blue (Lymphazurin) can cause anaphylaxis; it also falsely lowers pulse oximetry readings.",
+    "optionRationales": [
+      "Incorrect: It does not cause MH-like rigidity.",
+      "Incorrect: Blue-green urine can follow some blue dyes but is not kidney failure.",
+      "Incorrect: It does not cause hypoglycemia.",
+      "Correct: Isosulfan blue can cause anaphylaxis, so the team watches for it."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+  },
+  {
+    "id": "PHA-Q-0042",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Which dye is used with a special camera to show blood flow or bile ducts by fluorescence?",
+    "options": [
+      "Indocyanine green (ICG)",
+      "Methylene blue dye",
+      "Povidone-iodine (Betadine)",
+      "Gentian violet"
+    ],
+    "answer": 0,
+    "explanation": "ICG is used with near-infrared imaging for perfusion and biliary mapping.",
+    "optionRationales": [
+      "Correct: ICG fluoresces under near-infrared light, showing perfusion and biliary anatomy.",
+      "Incorrect: Methylene blue is a visible blue dye.",
+      "Incorrect: Povidone-iodine is an antiseptic.",
+      "Incorrect: Gentian violet is used for skin marking."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+  },
+  {
+    "id": "PHA-Q-0043",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Why is indigo carmine (or methylene blue) sometimes given IV during pelvic surgery?",
+    "options": [
+      "It stains the uterus so that it can be removed more easily from the pelvis",
+      "It colors the urine so that leaks from the ureters or bladder can be seen",
+      "It numbs the bladder wall so that the catheter is more comfortable",
+      "It thins the blood so that clots cannot form in the pelvic veins"
+    ],
+    "answer": 1,
+    "explanation": "Blue dyes in the urine help confirm ureteral patency and find bladder injuries.",
+    "optionRationales": [
+      "Incorrect: It does not stain the uterus for removal.",
+      "Correct: The blue dye is excreted in urine, helping to check ureteral patency and find urinary leaks.",
+      "Incorrect: It is not an anesthetic.",
+      "Incorrect: It is not an anticoagulant."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+  },
+  {
+    "id": "PHA-Q-0044",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 1,
+    "stem": "What is gentian violet commonly used for in the OR?",
+    "options": [
+      "Stopping bleeding",
+      "Numbing the skin",
+      "Marking the skin",
+      "Irrigating wounds"
+    ],
+    "answer": 2,
+    "explanation": "Gentian violet is used to mark the skin.",
+    "optionRationales": [
+      "Incorrect: It is not a hemostatic.",
+      "Incorrect: It is not an anesthetic.",
+      "Correct: Gentian violet is a marking dye for the skin.",
+      "Incorrect: It is not an irrigant."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+  },
+  {
+    "id": "PHA-Q-0045",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 3,
+    "stem": "Which uterotonic drug should be avoided in a patient with high blood pressure?",
+    "options": [
+      "Methylergonovine (Methergine)",
+      "Carboprost tromethamine (Hemabate)",
+      "Oxytocin (Pitocin)",
+      "Misoprostol (Cytotec)"
+    ],
+    "answer": 0,
+    "explanation": "Methylergonovine is avoided in hypertension; carboprost is avoided in asthma.",
+    "optionRationales": [
+      "Correct: Methylergonovine causes vasoconstriction and can dangerously raise blood pressure.",
+      "Incorrect: Carboprost is used with caution in asthma, not mainly hypertension.",
+      "Incorrect: Oxytocin is the first-line uterotonic.",
+      "Incorrect: Misoprostol is not the classic hypertension concern."
+    ],
+    "reference": "Fuller – Surgical Technology, obstetric pharmacology"
+  },
+  {
+    "id": "PHA-Q-0046",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Which drug is given IV to lower intracranial pressure by drawing fluid out of brain tissue?",
+    "options": [
+      "Atropine",
+      "Heparin",
+      "Oxytocin",
+      "Mannitol"
+    ],
+    "answer": 3,
+    "explanation": "Mannitol (osmotic diuretic) reduces intracranial pressure.",
+    "optionRationales": [
+      "Incorrect: Atropine treats bradycardia.",
+      "Incorrect: Heparin is an anticoagulant.",
+      "Incorrect: Oxytocin contracts the uterus.",
+      "Correct: Mannitol is an osmotic diuretic that reduces brain swelling and ICP."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgical pharmacology"
+  },
+  {
+    "id": "PHA-Q-0047",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "During cataract surgery, what is a viscoelastic agent (e.g., Healon) used for?",
+    "options": [
+      "To numb the surface of the eye during the procedure",
+      "To stain the lens capsule so that the surgeon can see it easily under the microscope",
+      "To keep the anterior chamber formed and protect the corneal endothelium",
+      "To dilate the pupil before the incision is made in the cornea"
+    ],
+    "answer": 2,
+    "explanation": "Viscoelastics maintain the anterior chamber and protect the endothelium.",
+    "optionRationales": [
+      "Incorrect: Topical anesthetics numb the eye.",
+      "Incorrect: Capsule stains (e.g., trypan blue) are different agents.",
+      "Correct: Viscoelastics maintain space in the eye and protect delicate tissue.",
+      "Incorrect: Pupils are dilated with mydriatic drops."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic pharmacology"
+  },
+  {
+    "id": "PHA-Q-0048",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "What does a mydriatic eye drop do?",
+    "options": [
+      "Lowers eye pressure",
+      "Constricts the pupil",
+      "Dilates the pupil",
+      "Numbs the cornea"
+    ],
+    "answer": 2,
+    "explanation": "Mydriatic drops dilate the pupil; miotic drops constrict it.",
+    "optionRationales": [
+      "Incorrect: Glaucoma drugs lower pressure.",
+      "Incorrect: Miotics constrict the pupil.",
+      "Correct: Mydriatics (e.g., phenylephrine, tropicamide) dilate the pupil.",
+      "Incorrect: Topical anesthetics numb the cornea."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic pharmacology"
+  },
+  {
+    "id": "PHA-Q-0049",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 1,
+    "stem": "Which solution is used to irrigate the inside of the eye during surgery?",
+    "options": [
+      "Balanced salt solution (BSS)",
+      "Hydrogen peroxide 3%",
+      "Povidone-iodine 10%",
+      "Sterile water for irrigation"
+    ],
+    "answer": 0,
+    "explanation": "BSS is the intraocular irrigating solution.",
+    "optionRationales": [
+      "Correct: BSS is formulated to match intraocular fluid.",
+      "Incorrect: Peroxide damages tissues.",
+      "Incorrect: Concentrated iodine is not an intraocular irrigant.",
+      "Incorrect: Sterile water damages eye tissues."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic pharmacology"
+  },
+  {
+    "id": "PHA-Q-0050",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 3,
+    "stem": "Why is barium contrast never used during an open abdominal procedure?",
+    "options": [
+      "Barium dissolves the absorbable sutures used to close the bowel wall",
+      "Barium is radioactive and contaminates the operating room",
+      "Barium in the peritoneal cavity causes severe inflammation (peritonitis)",
+      "Barium cannot be seen on x-ray images taken during surgery"
+    ],
+    "answer": 2,
+    "explanation": "Intraoperative imaging uses water-soluble iodinated contrast, not barium.",
+    "optionRationales": [
+      "Incorrect: Barium does not dissolve sutures.",
+      "Incorrect: Barium is not radioactive.",
+      "Correct: Barium is not absorbed and causes severe peritoneal reaction; water-soluble iodinated contrast is used instead.",
+      "Incorrect: Barium is radiopaque."
+    ],
+    "reference": "Fuller – Surgical Technology, radiology in surgery"
+  },
+  {
+    "id": "PHA-Q-0051",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Before iodinated contrast is used, what should be checked in the patient’s history?",
+    "options": [
+      "Previous contrast reactions and kidney function",
+      "Whether the patient wears glasses or contact lenses",
+      "The patient’s blood type and crossmatch",
+      "The patient’s preferred pain medication"
+    ],
+    "answer": 0,
+    "explanation": "Check contrast allergy history and kidney function before iodinated contrast.",
+    "optionRationales": [
+      "Correct: Prior reactions and kidney problems raise the risks of iodinated contrast.",
+      "Incorrect: Glasses are unrelated.",
+      "Incorrect: Blood type is unrelated.",
+      "Incorrect: Pain preferences are unrelated."
+    ],
+    "reference": "Fuller – Surgical Technology, radiology in surgery"
+  },
+  {
+    "id": "PHA-Q-0052",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Which drug class is enoxaparin (Lovenox)?",
+    "options": [
+      "Local anesthetic used for infiltration",
+      "Neuromuscular blocker used for intubation",
+      "Antibiotic used for surgical prophylaxis",
+      "Low-molecular-weight heparin (anticoagulant)"
+    ],
+    "answer": 3,
+    "explanation": "Enoxaparin is a low-molecular-weight heparin for DVT prevention.",
+    "optionRationales": [
+      "Incorrect: It is not an anesthetic.",
+      "Incorrect: It is not a muscle relaxant.",
+      "Incorrect: It is not an antibiotic.",
+      "Correct: Enoxaparin is an LMWH used to prevent and treat clots."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+  },
+  {
+    "id": "PHA-Q-0053",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Which drug is the first-line treatment for anaphylaxis?",
+    "options": [
+      "Diphenhydramine",
+      "Midazolam",
+      "Ondansetron",
+      "Epinephrine"
+    ],
+    "answer": 3,
+    "explanation": "Epinephrine is first-line for anaphylaxis.",
+    "optionRationales": [
+      "Incorrect: Antihistamines help but are not first line.",
+      "Incorrect: Midazolam is a sedative.",
+      "Incorrect: Ondansetron is an antiemetic.",
+      "Correct: Epinephrine reverses airway swelling and hypotension in anaphylaxis."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+  },
+  {
+    "id": "PHA-Q-0054",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 1,
+    "stem": "Which drug class does cefazolin (Ancef) belong to?",
+    "options": [
+      "A muscle relaxant",
+      "A cephalosporin antibiotic",
+      "An anticoagulant",
+      "A local anesthetic"
+    ],
+    "answer": 1,
+    "explanation": "Cefazolin is a cephalosporin used for surgical prophylaxis.",
+    "optionRationales": [
+      "Incorrect: It is not a muscle relaxant.",
+      "Correct: Cefazolin is a first-generation cephalosporin, common for surgical prophylaxis.",
+      "Incorrect: It is not an anticoagulant.",
+      "Incorrect: It is not an anesthetic."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+  },
+  {
+    "id": "PHA-Q-0055",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 3,
+    "stem": "A patient on long-term steroids is having major surgery. Why might extra IV hydrocortisone be ordered?",
+    "options": [
+      "Hydrocortisone stops all bleeding from the surgical wound",
+      "Hydrocortisone works as an antibiotic for wound infections",
+      "Their adrenal glands may not make enough cortisol for the stress of surgery",
+      "Steroids speed up the patient’s recovery from the general anesthetic"
+    ],
+    "answer": 2,
+    "explanation": "Patients on chronic steroids may need stress-dose steroids for surgery.",
+    "optionRationales": [
+      "Incorrect: Steroids are not hemostatics.",
+      "Incorrect: Steroids are not antibiotics.",
+      "Correct: Long-term steroids suppress the adrenal response, so a stress dose prevents adrenal crisis.",
+      "Incorrect: They do not speed emergence."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+  },
+  {
+    "id": "PHA-Q-0056",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Which drug is commonly used to raise blood pressure during anesthesia?",
+    "options": [
+      "Naloxone",
+      "Heparin",
+      "Phenylephrine",
+      "Furosemide"
+    ],
+    "answer": 2,
+    "explanation": "Phenylephrine and ephedrine are common vasopressors in anesthesia.",
+    "optionRationales": [
+      "Incorrect: Naloxone reverses opioids.",
+      "Incorrect: Heparin is an anticoagulant.",
+      "Correct: Phenylephrine is a vasopressor that raises blood pressure.",
+      "Incorrect: Furosemide is a diuretic."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+  },
+  {
+    "id": "PHA-Q-0057",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Which drug is a loop diuretic that increases urine output?",
+    "options": [
+      "Mannitol (Osmitrol)",
+      "Furosemide (Lasix)",
+      "Ketorolac (Toradol)",
+      "Oxytocin (Pitocin)"
+    ],
+    "answer": 1,
+    "explanation": "Furosemide = loop diuretic; mannitol = osmotic diuretic.",
+    "optionRationales": [
+      "Incorrect: Mannitol is an osmotic diuretic.",
+      "Correct: Furosemide is a loop diuretic.",
+      "Incorrect: Ketorolac is an NSAID.",
+      "Incorrect: Oxytocin contracts the uterus."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+  },
+  {
+    "id": "PHA-Q-0058",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Why might a surgeon stop a patient’s aspirin before an elective operation?",
+    "options": [
+      "It reduces platelet function and increases bleeding",
+      "It raises the blood sugar to dangerous levels",
+      "It causes malignant hyperthermia under anesthesia",
+      "It makes local anesthetics stop working completely"
+    ],
+    "answer": 0,
+    "explanation": "Antiplatelet and anticoagulant drugs are reviewed before surgery because of bleeding risk.",
+    "optionRationales": [
+      "Correct: Aspirin irreversibly inhibits platelets, increasing bleeding risk.",
+      "Incorrect: It does not cause dangerous hyperglycemia.",
+      "Incorrect: Aspirin is not an MH trigger.",
+      "Incorrect: It does not block local anesthetics."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+  },
+  {
+    "id": "PHA-Q-0059",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 1,
+    "stem": "Which solution is most commonly used to irrigate a wound or body cavity?",
+    "options": [
+      "Sterile water for injection",
+      "Normal saline (0.9% sodium chloride)",
+      "Hydrogen peroxide 3% solution",
+      "Isopropyl alcohol 70% solution"
+    ],
+    "answer": 1,
+    "explanation": "Normal saline (0.9%) is the standard isotonic irrigant.",
+    "optionRationales": [
+      "Incorrect: Sterile water is hypotonic and can lyse cells.",
+      "Correct: Isotonic saline is safe for tissues and cavities.",
+      "Incorrect: Peroxide damages tissue.",
+      "Incorrect: Alcohol damages tissue and is flammable."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+  },
+  {
+    "id": "PHA-Q-0060",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 3,
+    "stem": "Topical epinephrine 1:1,000 is placed on cottonoids during sinus surgery. Why must it be labeled and kept apart from injectables?",
+    "options": [
+      "It is very concentrated and could be fatal if injected by mistake",
+      "It loses its effect if it is placed near the light handles",
+      "It must be kept cold, so it cannot sit near the other drugs",
+      "It reacts with saline and turns into a toxic gas on the sterile field"
+    ],
+    "answer": 0,
+    "explanation": "Concentrated topical epinephrine must be clearly labeled and kept separate from injectables.",
+    "optionRationales": [
+      "Correct: 1:1,000 epinephrine is 1 mg/mL, far stronger than injectable local mixes; mix-ups can cause arrhythmias or death.",
+      "Incorrect: Light handles do not affect it.",
+      "Incorrect: Storage temperature is not the reason.",
+      "Incorrect: It does not form a gas with saline."
+    ],
+    "reference": "Fuller – Surgical Technology, medication safety"
+  },
+  {
+    "id": "PHA-Q-0061",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 1,
+    "stem": "How many milliliters are in 1 cubic centimeter (cc)?",
+    "options": [
+      "10 mL",
+      "1 mL",
+      "0.1 mL",
+      "100 mL"
+    ],
+    "answer": 1,
+    "explanation": "1 cc = 1 mL; the two units are used interchangeably.",
+    "optionRationales": [
+      "Incorrect: 10 mL would be 10 cc, not 1 cc.",
+      "Correct: 1 cc equals 1 mL: a cubic centimeter is the same volume as a milliliter.",
+      "Incorrect: 0.1 mL would be 0.1 cc.",
+      "Incorrect: 100 mL would be 100 cc."
+    ],
+    "reference": "Fuller – Surgical Technology, pharmacology math"
+  },
+  {
+    "id": "PHA-Q-0062",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 2,
+    "stem": "A patient weighs 154 lb. What is their weight in kilograms?",
+    "options": [
+      "77 kg",
+      "339 kg",
+      "60 kg",
+      "70 kg"
+    ],
+    "answer": 3,
+    "explanation": "1 kg = 2.2 lb; divide pounds by 2.2 to get kilograms.",
+    "optionRationales": [
+      "Incorrect: 77 kg comes from dividing by 2.",
+      "Incorrect: This multiplies instead of dividing.",
+      "Incorrect: 60 kg is too low.",
+      "Correct: 154 ÷ 2.2 = 70 kg."
+    ],
+    "reference": "Fuller – Surgical Technology, pharmacology math"
+  },
+  {
+    "id": "PHA-Q-0063",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 1,
+    "stem": "How many milligrams are in 1 gram?",
+    "options": [
+      "100 mg",
+      "1,000 mg",
+      "10,000 mg",
+      "10 mg"
+    ],
+    "answer": 1,
+    "explanation": "1 g = 1,000 mg; 1 mg = 1,000 mcg; each step is a factor of 1,000.",
+    "optionRationales": [
+      "Incorrect: 100 mg is only one-tenth of a gram.",
+      "Correct: 1 g = 1,000 mg (milli- means one-thousandth).",
+      "Incorrect: 10,000 mg would be 10 grams.",
+      "Incorrect: 10 mg is only one-hundredth of a gram."
+    ],
+    "reference": "Fuller – Surgical Technology, pharmacology math"
+  },
+  {
+    "id": "PHA-Q-0064",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 2,
+    "stem": "How many micrograms are in 0.5 mg?",
+    "options": [
+      "5 mcg",
+      "5,000 mcg",
+      "500 mcg",
+      "50 mcg"
+    ],
+    "answer": 2,
+    "explanation": "To convert mg to mcg, multiply by 1,000.",
+    "optionRationales": [
+      "Incorrect: 5 mcg is 0.005 mg, a hundred times too small.",
+      "Incorrect: 5,000 mcg is 5 mg, ten times too large.",
+      "Correct: 0.5 mg × 1,000 = 500 mcg.",
+      "Incorrect: 50 mcg is 0.05 mg, ten times too small."
+    ],
+    "reference": "Fuller – Surgical Technology, pharmacology math"
+  },
+  {
+    "id": "PHA-Q-0065",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 2,
+    "stem": "A patient’s temperature is 104 °F. What is it in Celsius?",
+    "options": [
+      "36 °C",
+      "40 °C",
+      "38 °C",
+      "42 °C"
+    ],
+    "answer": 1,
+    "explanation": "°C = (°F − 32) × 5/9; °F = °C × 9/5 + 32.",
+    "optionRationales": [
+      "Incorrect: 36 °C is 96.8 °F.",
+      "Correct: (104 − 32) × 5/9 = 40 °C.",
+      "Incorrect: 38 °C is 100.4 °F.",
+      "Incorrect: 42 °C is 107.6 °F."
+    ],
+    "reference": "Fuller – Surgical Technology, pharmacology math"
+  },
+  {
+    "id": "PHA-Q-0066",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 2,
+    "stem": "How many milligrams of lidocaine are in each mL of a 2% solution?",
+    "options": [
+      "0.2 mg/mL",
+      "200 mg/mL",
+      "20 mg/mL",
+      "2 mg/mL"
+    ],
+    "answer": 2,
+    "explanation": "Percent strength × 10 = mg per mL (1% = 10 mg/mL).",
+    "optionRationales": [
+      "Incorrect: This is far too little.",
+      "Incorrect: This is ten times too much.",
+      "Correct: A 1% solution is 10 mg/mL, so 2% is 20 mg/mL.",
+      "Incorrect: This forgets that 1% = 10 mg/mL."
+    ],
+    "reference": "Fuller – Surgical Technology, pharmacology math"
+  },
+  {
+    "id": "PHA-Q-0067",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 3,
+    "stem": "Epinephrine 1:100,000 is mixed with a local anesthetic. How much epinephrine is in each mL?",
+    "options": [
+      "1 mg (1,000 mcg)",
+      "0.01 mg (10 mcg)",
+      "0.001 mg (1 mcg)",
+      "0.1 mg (100 mcg)"
+    ],
+    "answer": 1,
+    "explanation": "1:1,000 = 1 mg/mL; 1:10,000 = 0.1 mg/mL; 1:100,000 = 0.01 mg/mL; 1:200,000 = 0.005 mg/mL.",
+    "optionRationales": [
+      "Incorrect: That is 1:1,000.",
+      "Correct: 1:100,000 = 1 g in 100,000 mL = 1,000 mg in 100,000 mL = 0.01 mg/mL.",
+      "Incorrect: That is 1:1,000,000.",
+      "Incorrect: That is 1:10,000."
+    ],
+    "reference": "Fuller – Surgical Technology, pharmacology math"
+  },
+  {
+    "id": "PHA-Q-0068",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 1,
+    "stem": "How many milliliters are in 1 liter?",
+    "options": [
+      "1,000 mL",
+      "10 mL",
+      "10,000 mL",
+      "100 mL"
+    ],
+    "answer": 0,
+    "explanation": "1 L = 1,000 mL; a liter bag of saline holds 1,000 mL.",
+    "optionRationales": [
+      "Correct: 1 L = 1,000 mL (milli- means one-thousandth).",
+      "Incorrect: 10 mL is one-hundredth of a liter.",
+      "Incorrect: 10,000 mL would be 10 liters.",
+      "Incorrect: 100 mL is one-tenth of a liter (a deciliter)."
+    ],
+    "reference": "Fuller – Surgical Technology, pharmacology math"
+  },
+  {
+    "id": "PHA-Q-0069",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 2,
+    "stem": "About how many milliliters are in 1 fluid ounce?",
+    "options": [
+      "5 mL",
+      "15 mL",
+      "30 mL",
+      "100 mL"
+    ],
+    "answer": 2,
+    "explanation": "1 oz ≈ 30 mL; 1 tbsp = 15 mL; 1 tsp = 5 mL.",
+    "optionRationales": [
+      "Incorrect: 5 mL is a teaspoon.",
+      "Incorrect: 15 mL is a tablespoon.",
+      "Correct: 1 fl oz ≈ 30 mL.",
+      "Incorrect: 100 mL is far too much."
+    ],
+    "reference": "Fuller – Surgical Technology, pharmacology math"
+  },
+  {
+    "id": "PHA-Q-0070",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 3,
+    "stem": "The surgeon injected 15 mL of 0.5% bupivacaine. How many milligrams were given?",
+    "options": [
+      "30 mg",
+      "7.5 mg",
+      "750 mg",
+      "75 mg"
+    ],
+    "answer": 3,
+    "explanation": "Milligrams given = mL × (percent × 10); 0.5% = 5 mg/mL.",
+    "optionRationales": [
+      "Incorrect: 30 mg uses 2 mg/mL, which is not 0.5%.",
+      "Incorrect: 7.5 mg treats 0.5% as 0.5 mg/mL, ten times too little.",
+      "Incorrect: 750 mg treats 0.5% as 50 mg/mL, ten times too much.",
+      "Correct: 0.5% = 5 mg/mL; 15 mL × 5 mg/mL = 75 mg."
+    ],
+    "reference": "Fuller – Surgical Technology, pharmacology math"
+  },
+  {
+    "id": "PHA-Q-0071",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 1,
+    "stem": "How many centimeters are in 1 inch?",
+    "options": [
+      "5.08 cm",
+      "2.54 cm",
+      "10 cm",
+      "1.5 cm"
+    ],
+    "answer": 1,
+    "explanation": "1 inch = 2.54 cm; useful for sizing implants and dressings.",
+    "optionRationales": [
+      "Incorrect: 5.08 cm is 2 inches, not 1.",
+      "Correct: 1 inch = 2.54 cm exactly.",
+      "Incorrect: 10 cm is about 4 inches.",
+      "Incorrect: 1.5 cm is only about 0.6 inch."
+    ],
+    "reference": "Fuller – Surgical Technology, pharmacology math"
+  },
+  {
+    "id": "PHA-Q-0072",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "difficulty": 2,
+    "stem": "What is a commonly cited maximum dose of plain lidocaine (without epinephrine) for an adult?",
+    "options": [
+      "About 2.5 mg/kg, up to 175 mg",
+      "About 7 mg/kg, up to 500 mg",
+      "About 15 mg/kg, up to 1,000 mg",
+      "About 4.5 mg/kg, up to 300 mg"
+    ],
+    "answer": 3,
+    "explanation": "Lidocaine: plain ≈ 4.5 mg/kg (300 mg max); with epinephrine ≈ 7 mg/kg (500 mg max).",
+    "optionRationales": [
+      "Incorrect: That is plain bupivacaine.",
+      "Incorrect: That is lidocaine with epinephrine.",
+      "Incorrect: That is far above safe limits.",
+      "Correct: Plain lidocaine is commonly limited to about 4.5 mg/kg (max about 300 mg)."
+    ],
+    "reference": "Fuller – Surgical Technology, local anesthetics"
+  },
+  {
+    "id": "PHA-Q-0073",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "difficulty": 2,
+    "stem": "What is a commonly cited maximum dose of lidocaine with epinephrine for an adult?",
+    "options": [
+      "About 1 mg/kg, up to 50 mg",
+      "About 3 mg/kg, up to 225 mg",
+      "About 4.5 mg/kg, up to 300 mg",
+      "About 7 mg/kg, up to 500 mg"
+    ],
+    "answer": 3,
+    "explanation": "Epinephrine allows a higher local anesthetic dose by slowing absorption.",
+    "optionRationales": [
+      "Incorrect: That is far too low.",
+      "Incorrect: That is bupivacaine with epinephrine.",
+      "Incorrect: That is plain lidocaine.",
+      "Correct: Epinephrine slows absorption, so the limit rises to about 7 mg/kg (max about 500 mg)."
+    ],
+    "reference": "Fuller – Surgical Technology, local anesthetics"
+  },
+  {
+    "id": "PHA-Q-0074",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "difficulty": 2,
+    "stem": "What is a commonly cited maximum dose of plain bupivacaine (Marcaine) for an adult?",
+    "options": [
+      "About 2.5 mg/kg, up to 175 mg",
+      "About 7 mg/kg, up to 500 mg",
+      "About 10 mg/kg, up to 700 mg",
+      "About 4.5 mg/kg, up to 300 mg"
+    ],
+    "answer": 0,
+    "explanation": "Bupivacaine: plain ≈ 2.5 mg/kg (175 mg); with epinephrine ≈ 3 mg/kg (225 mg).",
+    "optionRationales": [
+      "Correct: Bupivacaine is more potent and cardiotoxic, so its limit is lower (about 2.5 mg/kg, max about 175 mg).",
+      "Incorrect: That is lidocaine with epinephrine.",
+      "Incorrect: That is far too high.",
+      "Incorrect: That is plain lidocaine."
+    ],
+    "reference": "Fuller – Surgical Technology, local anesthetics"
+  },
+  {
+    "id": "PHA-Q-0075",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "difficulty": 3,
+    "stem": "A 60 kg patient is having local infiltration with plain 1% lidocaine. Using 4.5 mg/kg, about how many mL is the maximum?",
+    "options": [
+      "60 mL",
+      "27 mL",
+      "18 mL",
+      "45 mL"
+    ],
+    "answer": 1,
+    "explanation": "Maximum mL = (kg × mg/kg) ÷ (percent × 10), never above the absolute maximum.",
+    "optionRationales": [
+      "Incorrect: This would be 600 mg, far over the limit.",
+      "Correct: 60 × 4.5 = 270 mg; 1% = 10 mg/mL; 270 ÷ 10 = 27 mL.",
+      "Incorrect: This is too low a calculation.",
+      "Incorrect: This would be 450 mg, over the limit."
+    ],
+    "reference": "Fuller – Surgical Technology, pharmacology math"
+  },
+  {
+    "id": "PHA-Q-0076",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "difficulty": 3,
+    "stem": "Why is bupivacaine’s maximum dose lower than lidocaine’s?",
+    "options": [
+      "It is given only by mouth, never by injection",
+      "It is always mixed with a strong antibiotic",
+      "It is more potent and more toxic to the heart",
+      "It wears off much faster than lidocaine does"
+    ],
+    "answer": 2,
+    "explanation": "Bupivacaine is long-acting and more cardiotoxic than lidocaine.",
+    "optionRationales": [
+      "Incorrect: It is injected.",
+      "Incorrect: It is not mixed with antibiotics.",
+      "Correct: Bupivacaine is long-acting and more cardiotoxic, so overdose is especially dangerous.",
+      "Incorrect: It lasts longer, not shorter."
+    ],
+    "reference": "Fuller – Surgical Technology, local anesthetics"
+  },
+  {
+    "id": "PHA-Q-0077",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "difficulty": 2,
+    "stem": "Why is the total amount of local anesthetic tracked during a case?",
+    "options": [
+      "So the surgeon knows exactly when to switch to a general anesthetic",
+      "So the patient can be charged for every milliliter that was used",
+      "So the same amount can be ordered again for the next patient",
+      "So the total stays under the maximum safe dose for the patient’s weight"
+    ],
+    "answer": 3,
+    "explanation": "Track local anesthetic totals to stay below maximum doses.",
+    "optionRationales": [
+      "Incorrect: Switching anesthesia type is not decided by this.",
+      "Incorrect: Billing is not the safety reason.",
+      "Incorrect: Ordering is not the safety reason.",
+      "Correct: Exceeding the maximum dose risks local anesthetic systemic toxicity."
+    ],
+    "reference": "Fuller – Surgical Technology, local anesthetics"
+  },
+  {
+    "id": "PHA-Q-0078",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "difficulty": 3,
+    "stem": "What is the treatment for severe local anesthetic systemic toxicity (LAST) after airway support?",
+    "options": [
+      "IV protamine sulfate",
+      "IV lipid emulsion (20% Intralipid)",
+      "IV naloxone (Narcan) bolus",
+      "IV dantrolene (Dantrium/Revonto)"
+    ],
+    "answer": 1,
+    "explanation": "LAST: stop the injection, support the airway, treat seizures, give lipid emulsion 20%.",
+    "optionRationales": [
+      "Incorrect: Protamine reverses heparin.",
+      "Correct: Lipid emulsion binds local anesthetic and is the specific treatment, along with airway and seizure management.",
+      "Incorrect: Naloxone reverses opioids.",
+      "Incorrect: Dantrolene treats MH."
+    ],
+    "reference": "Fuller – Surgical Technology, local anesthetics"
+  },
+  {
+    "id": "PHA-Q-0079",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "difficulty": 2,
+    "stem": "How is heparin dose measured and written on a label?",
+    "options": [
+      "In milliliters only, with no strength",
+      "In \"U\", the short abbreviation",
+      "In units, written out as \"units\"",
+      "In milligrams, abbreviated \"mg\""
+    ],
+    "answer": 2,
+    "explanation": "Heparin is dosed in units; write \"units\", never \"U\".",
+    "optionRationales": [
+      "Incorrect: Strength must be on the label.",
+      "Incorrect: \"U\" is a dangerous abbreviation.",
+      "Correct: Heparin is dosed in units; \"U\" is on the do-not-use list because it can be misread as 0 or 4.",
+      "Incorrect: Heparin is not dosed in mg in practice."
+    ],
+    "reference": "Fuller – Surgical Technology, medication safety"
+  },
+  {
+    "id": "PHA-Q-0080",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "difficulty": 2,
+    "stem": "Why does adding epinephrine to lidocaine allow a larger maximum dose?",
+    "options": [
+      "It blocks the lidocaine from reaching the heart at all",
+      "It makes the lidocaine wear off more quickly in tissue",
+      "It speeds up how fast the liver breaks down the lidocaine",
+      "It constricts vessels, slowing absorption into the blood"
+    ],
+    "answer": 3,
+    "explanation": "Epinephrine slows absorption, prolonging the block and reducing peak blood levels.",
+    "optionRationales": [
+      "Incorrect: It does not block the drug from the heart.",
+      "Incorrect: It makes the block last longer, not shorter.",
+      "Incorrect: It does not change liver metabolism this way.",
+      "Correct: Vasoconstriction keeps the drug in the tissue longer, lowering peak blood levels."
+    ],
+    "reference": "Fuller – Surgical Technology, local anesthetics"
   }
 ]
