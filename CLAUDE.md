@@ -11,7 +11,7 @@
 - **What:** a free study website (a personal study tool, not a product) for one person (Harry's friend) preparing for the **NBSTSA Certified Surgical Technologist (CST)** exam.
 - **Exam date:** `src/config.ts` `EXAM_DATE` (default **2026-12-23**) is the default. If the friend picks a date in Settings (`progress.settings.examDate`), that **overrides** it. The **effective exam date** (`getExamDate(progress)` = override ?? default) is what the countdown, Daily Plan and readiness all use. Never read `EXAM_DATE` directly in UI code. The project started on 2026-12-05, leaving about 18 days of study.
 - **Goal:** pass the CST, i.e. **≥ 98 correct of 150 scored questions**. Every feature serves that goal: maximise retention of exam-weighted content in 18 days.
-- **Hosting:** GitHub Pages, a public but unlisted link (no SEO and not linked anywhere; add `<meta name="robots" content="noindex">`). Repo: **github.com/BigH018/study-website** (public; `origin` remote). **Site URL: https://bigh018.github.io/study-website/** (live once Harry finishes the Stage 5 steps below).
+- **Hosting:** GitHub Pages, a public but unlisted link (no SEO and not linked anywhere; add `<meta name="robots" content="noindex">`). Repo: **github.com/BigH018/study-website** (public; `origin` remote). **Site URL: https://bigh018.github.io/study-website/** (LIVE since 2026-12-05; Microbiology is the first live category).
 - **No backend.** All progress lives in the browser's `localStorage`. Export/import JSON moves it between devices.
 - **Devices: in scope (decided 2026-12-05).** It only has to work well on two devices:
   1. **Desktop PC**, Chrome/Edge, mouse + keyboard. Has keyboard shortcuts (§6.16).
@@ -695,7 +695,7 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
   - [ ] Only reviewed content included; `manifest.json`; `public/pdfs/` gitignored
   - [ ] Printables page lists PDFs from the manifest; check download → GoodNotes flow on iPad
   - [ ] Add the `npm run pdfs` step to the deploy workflow before build
-- [ ] **Stage 5: Deploy to GitHub Pages** (workflow ready and committed; **waiting for Harry's steps**):
+- [x] **Stage 5: Deploy to GitHub Pages** (2026-12-05). Harry asked Claude to do the steps. Pages source was switched to GitHub Actions with `gh api -X PUT repos/BigH018/study-website/pages -f build_type=workflow`, then main was pushed. The first run passed (validate → test → build → deploy). Verified live in Chromium (desktop) and WebKit (iPad size): Micro shows as Live, no errors, `noindex` meta present. **Redeploy = commit + `git push origin main`** (then `gh run watch`).
   1. GitHub → repo **Settings → Pages → Build and deployment → Source: "GitHub Actions"**. On 2026-12-05 it was "Deploy from a branch" (legacy, main /), which serves the old template and makes `deploy-pages` fail.
   2. `git push origin main` (fast-forward; GitHub only had the initial template commit).
   3. Watch **Actions → "Deploy to GitHub Pages"** (about 2 min), then open the URL on the PC and the iPad.
@@ -724,6 +724,7 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 - **2026-12-05 (session 1, cont.):** Stage 1 done and committed. Tooling note: headless Edge's `--window-size` can't go below ~500px wide, so phone checks use a DevTools-protocol script with `Emulation.setDeviceMetricsOverride` (390×844, mobile). It lives in the session scratchpad only, so recreate it if needed.
 - **2026-12-05 (session 1, cont.):** Harry added **Stage 4.5, GoodNotes PDF workbooks** (spec in §6.14, constraints in §11). The Printables placeholder page is routed. Stage order is unchanged: Stage 2 is next.
 - **2026-12-05 (session 1, cont.):** Stage 2 done and committed. The E2E script (DevTools protocol, scratchpad only) drives every mode. Gotcha: stopping a backgrounded `vite preview` shell can leave the Vite process alive on :4173, so kill it by PID. Not yet tried on a real phone by Harry.
+- **2026-12-05 (session 1, cont.):** **Deployed** at https://bigh018.github.io/study-website/. A live check found the notes review marker (an HTML comment) rendered as visible text; it is now stripped in `loadNotes`, with an E2E guard. Harry asked about making the repo private while keeping the link working (options in §11).
 - **2026-12-05 (session 1, cont.):** Harry approved Micro as the template. New rules: key-longest ≤ 30% (validator warning), and Stage 4 reviews by independent subagents. **Micro reviewed and stamped**; `apply-review.ts` and the deploy workflow were added, and `base: './'` was verified under a sub-path. Fixed a bug where Practice didn't re-read `?cat=` when only the query changed (it now re-mounts on cat/sub change).
 - **2026-12-05 (session 1, cont.):** Step 1 done: desktop/iPad layouts, shortcuts, review gate, Playwright (51 pass), finished validator + merge-batch, **Microbiology complete** (80 Q / 84 cards / 43 cloze / 5 sets / notes). Self-check fixed one ambiguous distractor (MIC-Q-0046 "Lahey clamp" → "Single-tooth tenaculum"). Stopped for Harry's review.
 - **2026-12-05 (session 1, cont.):** Harry approved all five Stage 2 decisions. **Scope change:** desktop + 13" iPad Pro only (no phones). **Order change:** Micro first → deploy → remaining categories by exam weight, each reviewed before going live. Samples kept as real content.
@@ -736,6 +737,12 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
   - The Settings exam date overrides the config default.
   - `base: './'`, so the site works under any repo name.
 - **Stage 5:** `base: './'` verified on 2026-12-05. The production build was served under `/any-repo-name/` by a static server and checked in Chromium: home, `#/mock`, `#/notes/micro` and `#/practice?cat=micro` all load, deep links survive a reload, there were no 404s, and no requests went outside the base path.
+- **Privacy (asked 2026-12-05, undecided):** on GitHub Free, Pages needs a public repo, so making it private takes the site down. Options:
+  - **GitHub Pro**: private repo, and the site stays public at the same URL.
+  - **Cloudflare Pages / Netlify** (free): deploy from the private repo; the URL changes.
+  - **Keep as is**: public repo, `noindex` site.
+
+  The account plan shows as null via the API, so check github.com/settings/billing.
 - Pass mark and time come from nbstsa.org, not the ECO. Re-check close to the exam date.
 - **PDF generation notes (Stage 4.5).** These are constraints on work done *before* 4.5 so the PDFs don't need rework later:
   1. **One source of truth.** The PDF script reads `src/data/**` and `src/notes/*.md` directly with `fs`, like `validate.ts`. Never create PDF-only copies of content.
