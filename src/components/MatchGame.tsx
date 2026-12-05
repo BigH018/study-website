@@ -104,18 +104,27 @@ export default function MatchGame({ set, onFirstCheck }: Props) {
   const chip = (p: Piece) => (
     <PieceChip key={p.id} piece={p} selected={selected === p.id} disabled={checked}
       status={checked ? (targetOf(p.id) === p.correct ? 'right' : 'wrong') : undefined}
-      onTap={() => !checked && setSelected((s) => (s === p.id ? null : p.id))} />
+      onTap={() => {
+        if (checked) return;
+        // Tapping a card that's already in a bucket while another card is selected = "put it here too".
+        const there = targetOf(p.id);
+        if (selected && selected !== p.id && there) move(selected, there);
+        else setSelected((s) => (s === p.id ? null : p.id));
+      }} />
   );
 
   return (
     <DndContext sensors={sensors} onDragEnd={onDragEnd}>
-      <div className="space-y-4">
+      <div className="space-y-4 @4xl:grid @4xl:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] @4xl:items-start @4xl:gap-6 @4xl:space-y-0">
+        <div className="space-y-2 @4xl:sticky @4xl:top-20">
         <Drop id={POOL} className="min-h-16 rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50 p-3"
           onTap={() => selected && targetOf(selected) && move(selected, null)}>
           {pool.length ? <div className="flex flex-wrap gap-2">{pool.map(chip)}</div>
             : <p className="py-2 text-center text-sm text-slate-500">{checked ? '' : 'All placed. Check your answers below.'}</p>}
         </Drop>
-        <p className="text-center text-xs text-slate-500">Drag a card onto its match, or tap a card then tap where it goes.</p>
+        <p className="text-center text-xs text-slate-500">Drag a card onto its match (mouse, finger or Pencil), or tap a card then tap where it goes.</p>
+        </div>
+        <div className="space-y-4">
 
         <div className={set.kind === 'sort' ? 'grid gap-3 sm:grid-cols-2' : 'space-y-2'}>
           {targets.map((t) => (
@@ -123,7 +132,7 @@ export default function MatchGame({ set, onFirstCheck }: Props) {
               className={`rounded-2xl border-2 bg-white p-3 transition-colors ${selected ? 'border-brand-600 bg-brand-50/40' : 'border-slate-200'}`}
               style={{ borderLeft: `6px solid ${color(t.id)}` }}>
               <p className="mb-2 font-semibold" style={{ color: set.kind === 'sort' ? color(t.id) : undefined }}>{t.label}</p>
-              <div className="flex min-h-11 flex-wrap gap-2">
+              <div className={`flex flex-wrap content-start gap-2 ${set.kind === 'sort' ? 'min-h-28' : 'min-h-12'}`}>
                 {inTarget(t.id).map(chip)}
                 {!inTarget(t.id).length && <span className="self-center text-sm text-slate-400">{set.kind === 'match' ? 'Drop the match here' : 'Drop items here'}</span>}
               </div>
@@ -145,6 +154,7 @@ export default function MatchGame({ set, onFirstCheck }: Props) {
             {allPlaced ? 'Check' : `Place ${pool.length} more`}
           </button>
         )}
+        </div>
       </div>
     </DndContext>
   );

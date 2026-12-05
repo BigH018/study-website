@@ -29,9 +29,9 @@ export default function Notes() {
   if (cat && isCategoryId(cat)) return <NotesPage cat={cat} />;
   const mode = MODE_BY_PATH['/notes'];
   return (
-    <div>
+    <div className="mx-auto max-w-4xl">
       <PageHeader title={mode.title} method={mode.method}>{mode.blurb}</PageHeader>
-      <div className="grid gap-3 sm:grid-cols-2">
+      <div className="grid gap-3 sm:grid-cols-2 @4xl:grid-cols-3">
         {CATEGORIES.map((c) => (
           <Link key={c.id} to={`/notes/${c.id}`} className="flex min-h-16 items-center gap-3 rounded-2xl border-l-[6px] bg-white p-4 shadow-sm ring-1 ring-slate-200 hover:shadow-md" style={{ borderLeftColor: c.color }}>
             <span className="flex-1 font-semibold">{c.name}</span>
@@ -48,7 +48,7 @@ function NotesPage({ cat }: { cat: keyof typeof CATEGORY_BY_ID }) {
   const c = CATEGORY_BY_ID[cat];
   if (loading) return <Loading />;
   return (
-    <div>
+    <div className="mx-auto max-w-4xl">
       <Link to="/notes" className="text-sm font-medium text-brand-700">← All notes</Link>
       <div className="mt-2 mb-4 h-1.5 w-16 rounded-full" style={{ backgroundColor: c.color }} />
       {md ? (

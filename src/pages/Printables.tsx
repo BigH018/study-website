@@ -6,7 +6,7 @@ import { CATEGORIES } from '../config';
 // (CLAUDE.md §6.14). Links must stay relative ("pdfs/<file>.pdf") so they work with base './'.
 export default function Printables() {
   return (
-    <div>
+    <div className="mx-auto max-w-4xl">
       <PageHeader title="Printables" method="PDF workbooks for GoodNotes">
         Download question workbooks and study notes to write on with an Apple Pencil.
       </PageHeader>

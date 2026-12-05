@@ -66,7 +66,8 @@ export default function Layout({ children }: { children: ReactNode }) {
           </div>
         )}
 
-        <main className="mx-auto w-full max-w-2xl flex-1 px-4 pt-5 pb-28 md:max-w-3xl md:px-8 md:pb-12">{children}</main>
+        {/* Container queries (@4xl: etc.) respond to the space beside the sidebar: iPad portrait ≈ 776px, landscape ≈ 1120px. */}
+        <main className="@container mx-auto w-full max-w-6xl flex-1 px-4 pt-6 pb-28 md:px-8 md:pb-12">{children}</main>
 
         {/* Phone bottom tab bar */}
         {!immersive && (

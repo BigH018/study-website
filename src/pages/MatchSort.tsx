@@ -5,6 +5,8 @@ import Loading from '../components/Loading';
 import MatchGame from '../components/MatchGame';
 import PageHeader from '../components/PageHeader';
 import ReportButton from '../components/ReportButton';
+import UnreviewedBadge from '../components/UnreviewedBadge';
+import { isUnreviewed } from '../lib/content';
 import { useAsync } from '../hooks/useAsync';
 import { useProgress } from '../hooks/useProgress';
 import { loadAllMatchSets } from '../lib/content';
@@ -38,9 +40,9 @@ export default function MatchSort() {
   }
 
   return (
-    <div>
+    <div className="mx-auto max-w-4xl">
       <PageHeader title={mode.title} method={mode.method}>{mode.blurb}</PageHeader>
-      <div className="space-y-3">
+      <div className="grid gap-3 @4xl:grid-cols-2">
         {(sets ?? []).map((s) => {
           const rec = progress.match[s.id];
           return (
@@ -48,6 +50,7 @@ export default function MatchSort() {
               className="block w-full rounded-2xl bg-white p-4 text-left shadow-sm ring-1 ring-slate-200 hover:shadow-md">
               <div className="flex items-center gap-2">
                 <CategoryChip cat={s.category} />
+                {isUnreviewed(s) && <UnreviewedBadge />}
                 <span className="ml-auto rounded-full bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-600">
                   {s.kind === 'match' ? `Match · ${s.pairs.length}` : `Sort · ${s.items.length}`}
                 </span>

@@ -9,6 +9,8 @@ import Loading from '../components/Loading';
 import PageHeader from '../components/PageHeader';
 import ProgressBar from '../components/ProgressBar';
 import ReportButton from '../components/ReportButton';
+import UnreviewedBadge from '../components/UnreviewedBadge';
+import { isUnreviewed } from '../lib/content';
 import { useAsync } from '../hooks/useAsync';
 import { useProgress } from '../hooks/useProgress';
 import { isClozeMatch } from '../lib/answerMatch';
@@ -76,7 +78,7 @@ export default function Cloze() {
   const pool = all.filter((c) => cat === 'mixed' || c.category === cat);
   const n = count === 'all' ? pool.length : Math.min(Number(count), pool.length);
   return (
-    <div>
+    <div className="mx-auto max-w-4xl">
       <PageHeader title={mode.title} method={mode.method}>{mode.blurb} Small typos and accepted alternatives are fine; numbers must be exact.</PageHeader>
       {session && (
         <ContinueBanner label="Unfinished fill-in-the-blank session" pos={session.index} total={session.itemIds.length}
@@ -105,9 +107,9 @@ function ClozeCard({ item, saved, onCheck, onNext }: {
   const checked = saved?.correct != null;
   const [before, after] = item.text.split('___');
   return (
-    <form className="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200"
+    <form className="mx-auto max-w-3xl rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200"
       onSubmit={(e) => { e.preventDefault(); if (checked) onNext(); else if (value.trim()) onCheck(value, isClozeMatch(value, item.answers)); }}>
-      <CategoryChip cat={item.category} />
+      <div className="flex items-center gap-2"><CategoryChip cat={item.category} />{isUnreviewed(item) && <UnreviewedBadge />}</div>
       <p className="mt-3 text-xl leading-relaxed">
         {before}
         <span className={`mx-1 inline-block min-w-20 border-b-2 px-1 text-center font-semibold ${checked ? (saved!.correct ? 'border-green-600 text-green-700' : 'border-red-500 text-red-600') : 'border-slate-400 text-slate-400'}`}>

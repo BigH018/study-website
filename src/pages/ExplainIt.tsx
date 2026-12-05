@@ -9,6 +9,8 @@ import ProgressBar from '../components/ProgressBar';
 import QuestionCard from '../components/QuestionCard';
 import ReportButton from '../components/ReportButton';
 import { useAllContent } from '../hooks/useContent';
+import { useHotkeys } from '../hooks/useHotkeys';
+import ShortcutHint from '../components/ShortcutHint';
 import { useProgress } from '../hooks/useProgress';
 import { endSession, gotoIndex, setExplain, setSessionAnswer, startSession } from '../lib/progressOps';
 import { shuffle } from '../lib/shuffle';
@@ -77,7 +79,7 @@ export default function ExplainIt() {
 
   const pool = data.questions.filter((q) => cat === 'mixed' || q.category === cat);
   return (
-    <div>
+    <div className="mx-auto max-w-4xl">
       <PageHeader title={mode.title} method={mode.method}>{mode.blurb}</PageHeader>
       {session && (
         <ContinueBanner label="Unfinished Explain It session" pos={session.index} total={session.itemIds.length}
@@ -106,6 +108,7 @@ function ExplainItem({ q, draft, onDraft, onMark }: {
 }) {
   const [text, setText] = useState(draft);
   const [revealed, setRevealed] = useState(false);
+  useHotkeys({ '1': () => onMark('got'), '2': () => onMark('partly'), '3': () => onMark('missed') }, revealed);
   return (
     <div className="space-y-4">
       <QuestionCard question={q} selected={null} revealed={revealed} showKey />
@@ -126,6 +129,7 @@ function ExplainItem({ q, draft, onDraft, onMark }: {
             <p className="mt-1 whitespace-pre-wrap">{text}</p>
           </div>
           <p className="font-semibold">How did your explanation compare?</p>
+          <ShortcutHint items={[['1', 'got it'], ['2', 'partly'], ['3', 'missed it']]} />
           <div className="grid grid-cols-3 gap-2">
             <button type="button" onClick={() => onMark('got')} className="min-h-12 rounded-xl border-2 border-green-600 bg-white font-semibold text-green-800">Got it</button>
             <button type="button" onClick={() => onMark('partly')} className="min-h-12 rounded-xl border-2 border-amber-500 bg-white font-semibold text-amber-800">Partly</button>

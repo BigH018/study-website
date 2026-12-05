@@ -10,7 +10,7 @@ import { addDays, daysBetween } from '../../src/lib/dates.ts';
 import { applyFlashRating, applyQuestionResult } from '../../src/lib/leitner.ts';
 import { recordQuestionAttempt } from '../../src/lib/progressOps.ts';
 import { categoryStats, readiness, scaledPassMark, streak } from '../../src/lib/scoring.ts';
-import { emptyProgress } from '../../src/lib/storage.ts';
+import { emptyProgress, migrate, STORAGE_VERSION } from '../../src/lib/storage.ts';
 import type { CategoryId, Flashcard, Question } from '../../src/types.ts';
 
 const T = '2026-12-05';
@@ -143,3 +143,38 @@ function mkQuestions(spec: Partial<Record<CategoryId, number>>): Question[] {
   }
   return out;
 }
+
+describe('storage migration (progress must survive every redeploy)', () => {
+  it('keeps all existing data and fills missing fields', () => {
+    const old = {
+      version: 1,
+      questions: { 'MIC-Q-0001': { attempts: [{ at: '2026-12-05T10:00:00Z', chosen: 1, correct: true, confidence: 'sure', mode: 'practice' }], seen: 1, sr: { box: 2, due: '2026-12-06' } } },
+      flashcards: { 'MIC-F-0001': { box: 3, due: '2026-12-08' } },
+      mocks: [],
+      settings: { examDate: '2026-12-30' },
+      // cloze/match/cases/sessions/studyLog/reports missing (as if saved by an older build)
+    };
+    const p = migrate(JSON.parse(JSON.stringify(old)));
+    assert.deepEqual(p.questions, old.questions);
+    assert.deepEqual(p.flashcards, old.flashcards);
+    assert.equal(p.settings.examDate, '2026-12-30');
+    assert.deepEqual(p.cloze, {});
+    assert.deepEqual(p.reports, []);
+    assert.equal(p.version, STORAGE_VERSION);
+  });
+  it('repairs null / wrong-typed containers without throwing', () => {
+    const p = migrate({ questions: null, mocks: {}, reports: 'x', settings: [] });
+    assert.deepEqual(p.questions, {});
+    assert.deepEqual(p.mocks, []);
+    assert.deepEqual(p.reports, []);
+    assert.deepEqual(p.settings, {});
+  });
+  it('preserves unknown fields (written by a newer build)', () => {
+    const p = migrate({ questions: {}, futureField: { a: 1 } }) as unknown as Record<string, unknown>;
+    assert.deepEqual(p.futureField, { a: 1 });
+  });
+  it('garbage input gives an empty, valid progress object', () => {
+    assert.deepEqual(migrate('nope'), emptyProgress());
+    assert.deepEqual(migrate(null), emptyProgress());
+  });
+});

@@ -49,7 +49,7 @@ export default function SmartReview() {
   const dueF = due.length - dueQ;
 
   return (
-    <div>
+    <div className="mx-auto max-w-4xl">
       <PageHeader title={mode.title} method={mode.method}>{mode.blurb}</PageHeader>
       {session && (
         <ContinueBanner label="Unfinished review" pos={session.index} total={session.itemIds.length}

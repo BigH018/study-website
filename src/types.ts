@@ -30,6 +30,7 @@ export interface Question {
   optionRationales: [string, string, string, string]; // REQUIRED, index-aligned with options
   reference: string; // textbook topic, e.g. 'Fuller – Surgical Technology, wound classification'
   tags?: string[];
+  reviewed?: ISODate; // set when the item passes the Stage 4 accuracy review (CLAUDE.md §6.15)
 }
 
 export interface Flashcard {
@@ -40,6 +41,7 @@ export interface Flashcard {
   front: string;
   back: string;
   extra?: string;
+  reviewed?: ISODate;
 }
 
 export interface ClozeItem {
@@ -49,6 +51,7 @@ export interface ClozeItem {
   text: string; // exactly one '___'
   answers: string[]; // [canonical, ...accepted alternatives]
   explanation?: string;
+  reviewed?: ISODate;
 }
 
 interface MatchBase {
@@ -58,6 +61,7 @@ interface MatchBase {
   title: string;
   instructions: string;
   image?: string; // path under public/, e.g. 'svg/gram-stain.svg'
+  reviewed?: ISODate;
 }
 
 export interface MatchPairsSet extends MatchBase {
@@ -105,6 +109,7 @@ export interface CaseWalkthrough {
   summary: string;
   categories: CategoryId[];
   steps: CaseStep[];
+  reviewed?: ISODate;
 }
 
 // ---------------------------------------------------------------- progress

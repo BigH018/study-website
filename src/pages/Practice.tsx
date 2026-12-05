@@ -96,7 +96,7 @@ export default function Practice() {
   const n = Math.min(count, filtered.length);
 
   return (
-    <div>
+    <div className="mx-auto max-w-4xl">
       <PageHeader title={mode.title} method={mode.method}>{mode.blurb}</PageHeader>
       {session && (
         <ContinueBanner label="Unfinished practice session" pos={session.index} total={session.itemIds.length}

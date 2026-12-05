@@ -2,8 +2,9 @@
 // Used by Practice, Smart Review and Today's Plan. Every answer is saved immediately together with the
 // session position, so closing the tab never loses work (CLAUDE.md §6.1, §6.2, §6.11).
 import { useMemo, useState } from 'react';
+import { answerKeys, useHotkeys } from '../hooks/useHotkeys';
 import { useProgress } from '../hooks/useProgress';
-import { endSession, gotoIndex, rateFlashcard, recordQuestionAttempt, requeue, setSessionAnswer } from '../lib/progressOps';
+import { endSession, gotoIndex, rateFlashcard, recordQuestionAttempt, requeue, setSessionAnswer, toggleFlag } from '../lib/progressOps';
 import { hashString, permutation, seededRng } from '../lib/shuffle';
 import type { AttemptMode, Confidence, FlashRating, Flashcard as FlashcardT, OptionIndex, Question, SessionKey } from '../types';
 import ConfidencePicker from './ConfidencePicker';
@@ -14,6 +15,7 @@ import ProgressBar from './ProgressBar';
 import QuestionCard from './QuestionCard';
 import RatingButtons from './RatingButtons';
 import ReportButton from './ReportButton';
+import ShortcutHint from './ShortcutHint';
 
 export interface RunnerBlock {
   label: string;
@@ -105,11 +107,22 @@ function QuestionItem({ q, seed, saved, onSubmit, onNext, isLast }: {
 }) {
   const [selected, setSelected] = useState<OptionIndex | null>(saved?.chosen ?? null);
   const order = useMemo(() => permutation(4, seededRng(seed)), [seed]);
-  if (!q) return <Missing onNext={onNext} />;
+  const { update } = useProgress();
   const revealed = saved?.chosen != null;
+  const submit = (c: Confidence) => q && selected != null && !revealed && onSubmit(q, selected, c);
+  useHotkeys({
+    ...(revealed ? {} : answerKeys((pos) => setSelected(order[pos] as OptionIndex))),
+    s: () => submit('sure'),
+    u: () => submit('unsure'),
+    g: () => submit('guess'),
+    enter: () => revealed && onNext(),
+    f: () => q && update((p) => toggleFlag(p, q.id)),
+  }, !!q);
+  if (!q) return <Missing onNext={onNext} />;
   return (
     <QuestionCard question={q} order={order} selected={revealed ? saved!.chosen! : selected} revealed={revealed}
       onSelect={setSelected}
+      hint={<ShortcutHint items={revealed ? [['Enter', 'next'], ['F', 'flag']] : [['1–4', 'or A–D answer'], ['S', 'sure'], ['U', 'unsure'], ['G', 'guess']]} />}
       footer={
         revealed ? (
           <div className="space-y-3">
@@ -132,10 +145,20 @@ function QuestionItem({ q, seed, saved, onSubmit, onNext, isLast }: {
 
 function CardItem({ card, onRate, onSkip }: { card: FlashcardT | undefined; onRate: (r: FlashRating) => void; onSkip: () => void }) {
   const [flipped, setFlipped] = useState(false);
+  const rate = (r: FlashRating) => flipped && onRate(r);
+  useHotkeys({
+    space: () => setFlipped((f) => !f),
+    enter: () => setFlipped(true),
+    '1': () => rate('again'),
+    '2': () => rate('hard'),
+    '3': () => rate('good'),
+    '4': () => rate('easy'),
+  }, !!card);
   if (!card) return <Missing onNext={onSkip} />;
   return (
-    <div className="space-y-4">
+    <div className="mx-auto max-w-3xl space-y-4">
       <Flashcard card={card} flipped={flipped} onFlip={() => setFlipped((f) => !f)} onSwipe={(d) => onRate(d === 'right' ? 'good' : 'again')} />
+      <ShortcutHint items={flipped ? [['1', 'again'], ['2', 'hard'], ['3', 'good'], ['4', 'easy'], ['Space', 'flip']] : [['Space', 'flip']]} />
       {flipped ? <RatingButtons onRate={onRate} /> : (
         <button type="button" onClick={() => setFlipped(true)} className="min-h-12 w-full rounded-xl bg-brand-700 font-semibold text-white">Show answer</button>
       )}

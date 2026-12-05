@@ -50,7 +50,7 @@ export default function Settings() {
     progress.reports.map((r) => `${r.resolved ? '[resolved] ' : ''}${r.itemId} (${r.itemType}) – ${r.at.slice(0, 10)}${r.note ? `\n  ${r.note}` : ''}`).join('\n');
 
   return (
-    <div className="space-y-6">
+    <div className="mx-auto max-w-4xl space-y-6">
       <PageHeader title="Settings" />
       {flash && <p className="rounded-xl bg-green-50 px-4 py-2 font-medium text-green-800" role="status">{flash}</p>}
 

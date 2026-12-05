@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import Chips from '../components/Chips';
 import Icon from '../components/Icon';
+import ShortcutHint from '../components/ShortcutHint';
 import Loading from '../components/Loading';
 import Modal from '../components/Modal';
 import PageHeader from '../components/PageHeader';
@@ -16,6 +17,7 @@ import {
   SCORED_QUESTIONS,
 } from '../config';
 import { useAllContent } from '../hooks/useContent';
+import { answerKeys, useHotkeys } from '../hooks/useHotkeys';
 import { formatDuration, useNow } from '../hooks/useNow';
 import { useProgress } from '../hooks/useProgress';
 import { blueprintCounts, drawBlueprint } from '../lib/blueprint';
@@ -60,7 +62,7 @@ function MockSetup({ questions }: { questions: Question[] }) {
   };
 
   return (
-    <div>
+    <div className="mx-auto max-w-4xl">
       <PageHeader title={mode.title} method={mode.method}>{mode.blurb}</PageHeader>
       <div className="mb-5 overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-slate-200">
         <table className="w-full text-left text-[15px]">
@@ -160,60 +162,85 @@ function MockRunner({ s, qMap }: { s: ActiveSession; qMap: Map<string, Question>
   const resume = () => setTimer({ paused: false, endsAt: Date.now() + m.remainingMs });
   const go = (i: number) => update((p) => gotoIndex(p, 'mock', Math.max(0, Math.min(qs.length - 1, i))));
 
+  const toggleMockFlag = () => update((p) => setSessionAnswer(p, 'mock', pos, { flagged: !ans(pos)?.flagged }));
+  useHotkeys({
+    ...answerKeys((dp) => update((p) => setSessionAnswer(p, 'mock', pos, { chosen: order[dp] as OptionIndex }))),
+    arrowleft: () => go(pos - 1),
+    arrowright: () => go(pos + 1),
+    enter: () => (pos + 1 < qs.length ? go(pos + 1) : setConfirmOpen(true)),
+    f: toggleMockFlag,
+    n: () => setNavOpen(true),
+  }, !m.paused && !!q);
+
   if (!q) return <Loading />;
   const low = timed && remaining < 5 * 60_000;
 
+  const navGrid = (inModal: boolean) => (
+    <>
+      <div className="mb-3 flex flex-wrap gap-3 text-xs text-slate-600">
+        <span className="flex items-center gap-1"><span className="size-3 rounded bg-brand-700" /> answered</span>
+        <span className="flex items-center gap-1"><span className="size-3 rounded ring-2 ring-amber-500" /> flagged</span>
+        <span className="flex items-center gap-1"><span className="size-3 rounded border border-slate-300" /> not answered</span>
+      </div>
+      <div className={`grid gap-1.5 ${inModal ? 'grid-cols-6 sm:grid-cols-10' : 'grid-cols-5'}`}>
+        {qs.map((_, i) => {
+          const a = ans(i);
+          return (
+            <button key={i} type="button" onClick={() => { go(i); setNavOpen(false); }} aria-label={`Question ${i + 1}${a?.chosen != null ? ', answered' : ''}${a?.flagged ? ', flagged' : ''}`}
+              className={`min-h-10 rounded-lg text-sm font-semibold ${a?.chosen != null ? 'bg-brand-700 text-white' : 'border border-slate-300 bg-white text-slate-700'} ${a?.flagged ? 'ring-2 ring-amber-500 ring-offset-1' : ''} ${i === pos ? 'outline-2 outline-offset-1 outline-slate-900' : ''}`}>
+              {i + 1}
+            </button>
+          );
+        })}
+      </div>
+      <button type="button" onClick={() => { setNavOpen(false); setConfirmOpen(true); }} className="mt-4 min-h-12 w-full rounded-xl bg-brand-700 font-semibold text-white">Submit exam</button>
+    </>
+  );
+
   return (
     <div className="-mt-2">
-      <div className="sticky top-0 z-20 -mx-4 mb-3 flex items-center gap-2 border-b border-slate-200 bg-white/95 px-4 py-2 backdrop-blur md:-mx-8 md:px-8">
-        <span className={`font-mono text-lg font-bold tabular-nums ${low ? 'text-red-600' : 'text-slate-900'}`} aria-live={low ? 'polite' : 'off'}>
+      <div className="sticky top-0 z-20 -mx-4 mb-4 flex items-center gap-3 border-b border-slate-200 bg-white/95 px-4 py-2 backdrop-blur md:-mx-8 md:px-8">
+        <span className={`font-mono text-xl font-bold tabular-nums ${low ? 'text-red-600' : 'text-slate-900'}`} aria-live={low ? 'polite' : 'off'}>
           {timed ? formatDuration(remaining) : formatDuration(elapsed)}
         </span>
-        {timed && <button type="button" onClick={pause} className="min-h-10 rounded-lg px-2 text-sm font-medium text-slate-600 hover:bg-slate-100">Pause</button>}
-        <button type="button" onClick={() => setNavOpen(true)} className="ml-auto min-h-10 rounded-lg bg-slate-100 px-3 text-sm font-semibold text-slate-700">
-          {pos + 1} / {qs.length} · Navigator
+        {timed && <button type="button" onClick={pause} className="min-h-11 rounded-lg px-3 text-sm font-medium text-slate-600 pointer-fine:hover:bg-slate-100">Pause</button>}
+        <span className="ml-auto text-sm font-semibold text-slate-700">Question {pos + 1} of {qs.length}</span>
+        <button type="button" onClick={() => setNavOpen(true)} className="min-h-11 rounded-lg bg-slate-100 px-3 text-sm font-semibold text-slate-700 @5xl:hidden">
+          Navigator
         </button>
       </div>
 
-      <QuestionCard key={pos} question={{ ...q, category: undefined }} order={order} selected={ans(pos)?.chosen ?? null} revealed={false}
-        onSelect={(c: OptionIndex) => update((p) => setSessionAnswer(p, 'mock', pos, { chosen: c }))}
-        footer={
-          <div className="flex items-center gap-2">
-            <button type="button" onClick={() => go(pos - 1)} disabled={pos === 0} aria-label="Previous question"
-              className="grid size-12 place-items-center rounded-xl border border-slate-300 bg-white disabled:opacity-30"><Icon name="left" /></button>
-            <button type="button" aria-pressed={!!ans(pos)?.flagged}
-              onClick={() => update((p) => setSessionAnswer(p, 'mock', pos, { flagged: !ans(pos)?.flagged }))}
-              className={`flex min-h-12 flex-1 items-center justify-center gap-1 rounded-xl border font-medium ${ans(pos)?.flagged ? 'border-amber-500 bg-amber-50 text-amber-800' : 'border-slate-300 bg-white text-slate-600'}`}>
-              <Icon name="flag" className={`size-5 ${ans(pos)?.flagged ? 'fill-amber-400' : ''}`} /> {ans(pos)?.flagged ? 'Flagged' : 'Flag for review'}
-            </button>
-            {pos + 1 < qs.length ? (
-              <button type="button" onClick={() => go(pos + 1)} aria-label="Next question"
-                className="grid size-12 place-items-center rounded-xl bg-brand-700 text-white"><Icon name="right" /></button>
-            ) : (
-              <button type="button" onClick={() => setConfirmOpen(true)} className="min-h-12 rounded-xl bg-brand-700 px-4 font-semibold text-white">Submit</button>
-            )}
-          </div>
-        } />
-      <p className="mt-3 text-center text-sm text-slate-500">{answered} answered · {flagged} flagged · {qs.length - answered} left</p>
+      <div className="@5xl:grid @5xl:grid-cols-[minmax(0,1fr)_18rem] @5xl:items-start @5xl:gap-6">
+        <div>
+          <QuestionCard key={pos} question={{ ...q, category: undefined, subtopic: undefined }} order={order} selected={ans(pos)?.chosen ?? null} revealed={false}
+            onSelect={(c: OptionIndex) => update((p) => setSessionAnswer(p, 'mock', pos, { chosen: c }))}
+            hint={<ShortcutHint items={[['1–4', 'or A–D answer'], ['← →', 'move'], ['Enter', 'next'], ['F', 'flag'], ['N', 'navigator']]} />}
+            footer={
+              <div className="flex items-center gap-2">
+                <button type="button" onClick={() => go(pos - 1)} disabled={pos === 0} aria-label="Previous question"
+                  className="grid size-12 place-items-center rounded-xl border border-slate-300 bg-white disabled:opacity-30"><Icon name="left" /></button>
+                <button type="button" aria-pressed={!!ans(pos)?.flagged} onClick={toggleMockFlag}
+                  className={`flex min-h-12 flex-1 items-center justify-center gap-1 rounded-xl border font-medium ${ans(pos)?.flagged ? 'border-amber-500 bg-amber-50 text-amber-800' : 'border-slate-300 bg-white text-slate-600'}`}>
+                  <Icon name="flag" className={`size-5 ${ans(pos)?.flagged ? 'fill-amber-400' : ''}`} /> {ans(pos)?.flagged ? 'Flagged' : 'Flag for review'}
+                </button>
+                {pos + 1 < qs.length ? (
+                  <button type="button" onClick={() => go(pos + 1)} aria-label="Next question"
+                    className="grid size-12 place-items-center rounded-xl bg-brand-700 text-white"><Icon name="right" /></button>
+                ) : (
+                  <button type="button" onClick={() => setConfirmOpen(true)} className="min-h-12 rounded-xl bg-brand-700 px-4 font-semibold text-white">Submit</button>
+                )}
+              </div>
+            } />
+          <p className="mt-3 text-center text-sm text-slate-500">{answered} answered · {flagged} flagged · {qs.length - answered} left</p>
+        </div>
+        <aside className="sticky top-20 hidden max-h-[calc(100dvh-6rem)] overflow-y-auto rounded-2xl bg-white p-4 shadow-sm ring-1 ring-slate-200 @5xl:block" aria-label="Question navigator">
+          <h2 className="mb-2 font-semibold">Navigator</h2>
+          {navGrid(false)}
+        </aside>
+      </div>
 
       <Modal open={navOpen} title="Question navigator" onClose={() => setNavOpen(false)}>
-        <div className="mb-3 flex flex-wrap gap-3 text-xs text-slate-600">
-          <span className="flex items-center gap-1"><span className="size-3 rounded bg-brand-700" /> answered</span>
-          <span className="flex items-center gap-1"><span className="size-3 rounded ring-2 ring-amber-500" /> flagged</span>
-          <span className="flex items-center gap-1"><span className="size-3 rounded border border-slate-300" /> not answered</span>
-        </div>
-        <div className="grid grid-cols-6 gap-1.5 sm:grid-cols-10">
-          {qs.map((_, i) => {
-            const a = ans(i);
-            return (
-              <button key={i} type="button" onClick={() => { go(i); setNavOpen(false); }} aria-label={`Question ${i + 1}${a?.chosen != null ? ', answered' : ''}${a?.flagged ? ', flagged' : ''}`}
-                className={`min-h-10 rounded-lg text-sm font-semibold ${a?.chosen != null ? 'bg-brand-700 text-white' : 'border border-slate-300 bg-white text-slate-700'} ${a?.flagged ? 'ring-2 ring-amber-500 ring-offset-1' : ''} ${i === pos ? 'outline-2 outline-slate-900' : ''}`}>
-                {i + 1}
-              </button>
-            );
-          })}
-        </div>
-        <button type="button" onClick={() => { setNavOpen(false); setConfirmOpen(true); }} className="mt-4 min-h-12 w-full rounded-xl bg-brand-700 font-semibold text-white">Submit exam</button>
+        {navGrid(true)}
       </Modal>
 
       <Modal open={confirmOpen} title="Submit your mock exam?" onClose={() => setConfirmOpen(false)}>

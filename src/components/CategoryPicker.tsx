@@ -17,10 +17,10 @@ export default function CategoryPicker({ value, onChange, allowMixed = true, cou
   const on = 'border-brand-700 bg-brand-50 text-brand-800 ring-1 ring-brand-700';
   const off = 'border-slate-200 bg-white text-slate-700 hover:border-slate-300';
   return (
-    <div className="grid grid-cols-2 gap-2 sm:grid-cols-3" role="radiogroup" aria-label="Category">
+    <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 @4xl:grid-cols-4" role="radiogroup" aria-label="Category">
       {allowMixed && (
         <button type="button" role="radio" aria-checked={value === 'mixed'} onClick={() => onChange('mixed')}
-          className={`${base} col-span-2 sm:col-span-3 ${value === 'mixed' ? on : off}`}>
+          className={`${base} col-span-2 sm:col-span-3 @4xl:col-span-4 ${value === 'mixed' ? on : off}`}>
           <span className="flex gap-0.5" aria-hidden>
             {CATEGORIES.map((c) => <span key={c.id} className="h-3 w-1.5 rounded-sm" style={{ backgroundColor: c.color }} />)}
           </span>

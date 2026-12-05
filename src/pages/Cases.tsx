@@ -8,6 +8,10 @@ import ProgressBar from '../components/ProgressBar';
 import QuestionCard from '../components/QuestionCard';
 import ReportButton from '../components/ReportButton';
 import { useAsync } from '../hooks/useAsync';
+import { answerKeys, useHotkeys } from '../hooks/useHotkeys';
+import ShortcutHint from '../components/ShortcutHint';
+import UnreviewedBadge from '../components/UnreviewedBadge';
+import { isUnreviewed } from '../lib/content';
 import { useProgress } from '../hooks/useProgress';
 import { loadCases } from '../lib/content';
 import { endSession, gotoIndex, recordCaseStep, setSessionAnswer, startSession } from '../lib/progressOps';
@@ -31,10 +35,10 @@ export default function Cases() {
   if (id && current) return <CasePlayer key={current.id} c={current} />;
 
   return (
-    <div>
+    <div className="mx-auto max-w-4xl">
       <PageHeader title={mode.title} method={mode.method}>{mode.blurb}</PageHeader>
       {id && <p className="mb-4 rounded-lg bg-amber-50 px-3 py-2 text-amber-900">Case not found.</p>}
-      <div className="space-y-3">
+      <div className="grid gap-3 @4xl:grid-cols-2">
         {(cases ?? []).map((c) => {
           const rec = progress.cases[c.id];
           const s = progress.sessions[`case:${c.id}`];
@@ -42,7 +46,7 @@ export default function Cases() {
           return (
             <Link key={c.id} to={`/cases/${c.id}`} className="block rounded-2xl bg-white p-4 shadow-sm ring-1 ring-slate-200 hover:shadow-md">
               <div className="flex items-start justify-between gap-2">
-                <p className="text-sm font-medium text-brand-700">{c.specialty}</p>
+                <p className="flex items-center gap-2 text-sm font-medium text-brand-700">{c.specialty}{isUnreviewed(c) && <UnreviewedBadge />}</p>
                 {s ? <span className="rounded-full bg-amber-100 px-2 py-0.5 text-xs font-semibold text-amber-800">Step {Math.min(s.index + 1, c.steps.length)} / {c.steps.length}</span>
                   : rec?.completedAt ? <span className="rounded-full bg-green-100 px-2 py-0.5 text-xs font-semibold text-green-800">Done · {right}/{c.steps.length}</span> : null}
               </div>
@@ -69,7 +73,7 @@ function CasePlayer({ c }: { c: CaseWalkthrough }) {
   if (!s) {
     const rec = progress.cases[c.id];
     return (
-      <div>
+      <div className="mx-auto max-w-4xl">
         <Link to="/cases" className="text-sm font-medium text-brand-700">← All cases</Link>
         <p className="mt-2 text-sm font-medium text-brand-700">{c.specialty}</p>
         <h1 className="text-2xl font-bold">{c.title}</h1>
@@ -128,12 +132,15 @@ function StepQuestion({ c, i, seed, saved, onSubmit, onNext }: {
   const order = permutation(4, seededRng(seed));
   const step = c.steps[i];
   const revealed = saved != null;
+  const act = () => (revealed ? onNext() : selected != null && onSubmit(selected));
+  useHotkeys({ ...(revealed ? {} : answerKeys((pos) => setSelected(order[pos] as OptionIndex))), enter: act });
   return (
     <QuestionCard question={step.question} order={order} selected={revealed ? saved : selected} revealed={revealed} onSelect={setSelected}
+      hint={<ShortcutHint items={revealed ? [['Enter', 'next step']] : [['1–4', 'or A–D answer'], ['Enter', 'check']]} />}
       footer={
         <div className="space-y-2">
           <button type="button" disabled={selected == null}
-            onClick={() => (revealed ? onNext() : selected != null && onSubmit(selected))}
+            onClick={act}
             className="min-h-12 w-full rounded-xl bg-brand-700 font-semibold text-white hover:bg-brand-800 disabled:bg-slate-300">
             {!revealed ? 'Check answer' : i + 1 === c.steps.length ? 'Finish case' : 'Next step'}
           </button>

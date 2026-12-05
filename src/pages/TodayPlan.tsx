@@ -45,7 +45,7 @@ export default function TodayPlan() {
   };
 
   return (
-    <div>
+    <div className="mx-auto max-w-4xl">
       <PageHeader title="Today’s plan" method={plan.daysLeft > 0 ? `${plan.daysLeft} day${plan.daysLeft === 1 ? '' : 's'} to the exam` : undefined}>
         {plan.headline}
       </PageHeader>

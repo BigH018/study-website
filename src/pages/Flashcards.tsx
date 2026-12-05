@@ -51,7 +51,7 @@ export default function Flashcards() {
   }
 
   return (
-    <div>
+    <div className="mx-auto max-w-4xl">
       <PageHeader title={mode.title} method={mode.method}>{mode.blurb} Swipe right for Good, left for Again.</PageHeader>
       {session && (
         <ContinueBanner label="Unfinished flashcard deck" pos={session.index} total={session.itemIds.length}

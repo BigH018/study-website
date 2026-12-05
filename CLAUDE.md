@@ -96,11 +96,14 @@ public/
                                      cst-<cat>-questions.pdf ×8, cst-<cat>-notes.pdf ×8, cst-mock-exam-{1,2,3}.pdf,
                                      manifest.json (title, file, kind, category, pages, bytes, generatedAt) read by Printables
 .github/workflows/deploy.yml      🔜 S5 validate, build and deploy to Pages
+playwright.config.ts              ✅ E2E projects (desktop + iPad, Chromium + WebKit) and the two preview servers
+tests/e2e/app.spec.ts             ✅ E2E: layout/overflow, two-column switch, practice + resume, keyboard, swipe (touch + pen),
+                                     match tap/mouse-drag/pen-drag, mock (timer survives reload, navigator), cloze, case resume, review gate
 scripts/
   validate.ts                     ✅ S1 basic version: schema, IDs, ECO codes, required optionRationales,
                                      duplicate stems, counts vs targets, A–D balance, difficulty mix.
                                      S3 adds near-duplicate stems + stricter coverage gates
-  tests/logic.test.ts             ✅ node:test unit tests for lib logic (`npm test`)
+  tests/logic.test.ts             ✅ node:test unit tests for lib logic + storage migration (`npm test`)
   merge-batch.ts                  🔜 S3 validates a batch file and appends it to a category JSON
   generate-pdfs.ts                🔜 S4.5 GoodNotes PDF workbooks from src/data + src/notes (`npm run pdfs`, §6.14)
   fonts/                          🔜 S4.5 embedded open-licence TTF (e.g. Noto Sans, OFL) for the PDFs (see §11 PDF notes)
@@ -142,6 +145,7 @@ src/
     useAsync.ts                   ✅ tiny loader hook (deps must be primitives; loading is derived)
     useStudyTimer.ts              ✅ active study time → studyLog (mounted in Layout; off on /settings)
     useNow.ts                     ✅ ticking clock + formatDuration (mock timer)
+    useHotkeys.ts                 ✅ desktop shortcuts (ignores typing/dialogs/modifiers) + answerKeys() helper
   components/
     Layout.tsx                    ✅ top bar (countdown), sidebar ≥768px (desktop + iPad), legacy bottom tabs <768px; immersive during a mock
     StudyRunner.tsx               ✅ resumable mixed q/f session runner (Practice, Review, Plan, Flashcards), summary screen
@@ -153,6 +157,7 @@ src/
     ReportButton.tsx, FlagButton.tsx  ✅ report dialog → progress.reports; persistent question flag
     ReadinessMeter.tsx, ScoreChart.tsx ✅ readiness bar vs 98; SVG mock score line with pass line
     ContinueBanner.tsx, Chips.tsx, Modal.tsx  ✅ resume card; pill radio group; bottom-sheet dialog
+    ShortcutHint.tsx, UnreviewedBadge.tsx     ✅ key hints (fine pointers only); dev-only "Unreviewed" chip
     CategoryCard.tsx, CategoryPicker.tsx, CategoryChip.tsx, ProgressBar.tsx, Countdown.tsx,
     PageHeader.tsx, Loading.tsx, EmptyState.tsx, ComingSoon.tsx, Icon.tsx   ✅ presentational pieces
   pages/                          ✅ all routed and functional (S2):
@@ -557,6 +562,7 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
 | `npm run lint` | oxlint over the project |
 | `npm run build` | `tsc -b` type-check, then a production build to `dist/` |
 | `npm run preview` | Serves the built `dist/` locally to check the production build |
+| `npm run test:e2e` | Playwright (`playwright.config.ts`, `tests/e2e/app.spec.ts`). Projects: desktop-chromium, desktop-webkit (1920×1080), ipad-portrait-webkit (1032×1376), ipad-landscape-webkit (1376×1032, touch). It builds twice: `dist-e2e` with `VITE_SHOW_UNREVIEWED=1` on :4174 for the flows, and a real production build in `dist-prodcheck` on :4175 for the review-gate test. Browsers: `npx playwright install chromium webkit` (one-time) |
 | `npm test` | `tsx --test scripts/tests/*.test.ts`: node:test unit tests for the pure logic (Leitner, blueprint, cloze matching, daily plan phases, scoring, streak). Also proves those modules are Node-safe |
 | `npm run validate` | `tsx scripts/validate.ts`: checks all content against schemas and rules (§9) and prints counts vs targets. Exits non-zero on errors (warnings don't fail) |
 | `npm run pdfs` | *(Stage 4.5)* `tsx scripts/generate-pdfs.ts`: builds the GoodNotes PDF workbooks, notes PDFs and 3 mock-exam PDFs from reviewed content into `public/pdfs/` plus `manifest.json` (§6.14). Run before `npm run dev` to see them locally |
@@ -633,12 +639,12 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
 > 4. Case walkthroughs and SVG diagrams are added alongside the categories they belong to.
 
 - [ ] **Step 1: device scope + validator + Microbiology** (in progress)
-  - [ ] Large-screen layouts (container queries, two-column QuestionCard, wider pages, mock side navigator)
-  - [ ] Keyboard shortcuts + on-screen hints (§6.16)
-  - [ ] iPad: pointer capture for swipe, touch/Pencil-safe drag, no hover reliance
-  - [ ] Review gate: `reviewed` field, production filter, dev "Unreviewed" badge, Live / Coming soon on the dashboard (§6.15)
-  - [ ] Redeploy safety: `vite:preloadError` reload; migration test for old and partial progress
-  - [ ] Playwright E2E: desktop 1920×1080 + iPad 1032×1376 portrait/landscape, Chromium + WebKit (`npm run test:e2e`)
+  - [x] Large-screen layouts (container queries, two-column QuestionCard, wider pages, mock side navigator, two-column Match board, wide dashboard)
+  - [x] Keyboard shortcuts + on-screen hints (§6.16)
+  - [x] iPad: pointer capture for swipe, touch/Pencil-safe drag, no hover reliance (Tailwind v4 `hover:` only applies on hover-capable devices). Fixed: a touch swipe could swallow the next tap; tapping a placed card while another is selected now places the selected one
+  - [x] Review gate: `reviewed` field, production filter, dev "Unreviewed" badge, Live / Coming soon on the dashboard (§6.15)
+  - [x] Redeploy safety: `vite:preloadError` reload; migration tests for old and partial progress (`npm test`, 24 tests)
+  - [x] Playwright E2E: desktop 1920×1080 + iPad 1032×1376 portrait/landscape, Chromium + WebKit (`npm run test:e2e`): 51 pass / 17 skipped by design
   - [ ] Finish validator (near-dups, key-length bias, difficulty mix, coverage) + `merge-batch.ts`
   - [ ] Samples kept as real content: untag, validate (delete failures), count toward targets
   - [ ] Microbiology end-to-end (≈80 Q, ≈80 cards, ≈40 cloze, match sets, full notes) → **STOP for review**
@@ -707,6 +713,7 @@ Counts come from `npm run validate`, which prints this table.
   8. **Mock PDF supply.** Three disjoint 150-question sets need at least 3× the blueprint count of *reviewed* questions per category (§6.14). Current bank targets exceed this comfortably.
 - Bundle size: intraop questions (~550) could be about 800 KB of raw JSON (≈200 KB gzipped). That's acceptable when lazy-loaded; split per subtopic if it becomes a problem.
 - Possible later: PWA/offline caching; merge (rather than replace) on import.
+- E2E: one unexplained failure in about 480 runs (2026-12-05, not reproducible). `retries: 1` is set, and Playwright reports a retried pass as **flaky**. Investigate if it shows up again.
 - Reported questions: _none yet_ (they live in the friend's browser; ask for an export).
 
 ## 12. How to resume

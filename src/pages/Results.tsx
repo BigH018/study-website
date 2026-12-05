@@ -21,7 +21,7 @@ export default function Results() {
   if (id && mock) return <ResultDetail m={mock} />;
 
   return (
-    <div>
+    <div className="mx-auto max-w-4xl">
       <PageHeader title="Mock exam results" />
       {progress.mocks.length === 0 ? (
         <EmptyState title="No mock exams yet">
@@ -61,7 +61,7 @@ function ResultDetail({ m }: { m: MockResult }) {
   const wrong = m.answers.filter((a) => !a.correct);
 
   return (
-    <div className="space-y-5">
+    <div className="mx-auto max-w-4xl space-y-5">
       <Link to="/results" className="text-sm font-medium text-brand-700">← All results</Link>
       <section className={`rounded-2xl p-5 text-white ${pass ? 'bg-green-700' : 'bg-slate-800'}`}>
         <p className="text-sm opacity-80">{fmtDate(m.finishedAt)} · {formatDuration(m.timeUsedSec * 1000)} used</p>

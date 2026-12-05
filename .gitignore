@@ -4,6 +4,13 @@ node_modules/
 # Build output
 dist/
 dist-ssr/
+dist-e2e/
+dist-prodcheck/
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
 *.tsbuildinfo
 
 # Content staging (batches are merged into src/data via merge-batch)
