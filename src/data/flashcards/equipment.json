@@ -22,5 +22,941 @@
     "kind": "term",
     "front": "Spaulding: critical item",
     "back": "Enters sterile tissue or the vascular system, so it must be sterile (e.g. surgical instruments, implants)."
+  },
+  {
+    "id": "EQP-F-0004",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "ESU return-electrode (REM) alarm",
+    "back": "Check pad contact and cord connection. Never raise the power to override it."
+  },
+  {
+    "id": "EQP-F-0005",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "Surgeon keeps asking for more ESU power",
+    "back": "Check the active tip for eschar, the pad and cords before raising power."
+  },
+  {
+    "id": "EQP-F-0006",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "Cleaning a coated ESU tip",
+    "back": "Moist sponge. Scratch pads only on uncoated tips."
+  },
+  {
+    "id": "EQP-F-0007",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "ESU pencil activates by itself",
+    "back": "Remove from the field, replace, keep and report the faulty pencil."
+  },
+  {
+    "id": "EQP-F-0008",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "Suction not working",
+    "back": "Full canister (shut-off valve), kinked tubing, loose connection, regulator off."
+  },
+  {
+    "id": "EQP-F-0009",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "Dark or yellow laparoscopic image",
+    "back": "Check the light cable connection and light source; test the cable for broken fibers."
+  },
+  {
+    "id": "EQP-F-0010",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "Testing a fiberoptic light cable",
+    "back": "Shine light through one end: dark spots at the other end = broken fibers."
+  },
+  {
+    "id": "EQP-F-0011",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "Fogged laparoscope",
+    "back": "Warm the scope; use anti-fog solution."
+  },
+  {
+    "id": "EQP-F-0012",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "Wrong colors on the monitor",
+    "back": "White-balance the camera on a white surface."
+  },
+  {
+    "id": "EQP-F-0013",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "Insufflator: high pressure, low flow at start",
+    "back": "Veress not free in the peritoneum, closed stopcock or kinked tubing."
+  },
+  {
+    "id": "EQP-F-0014",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "Insufflator: constant flow, pressure falling",
+    "back": "Leak at a port, open stopcock or loose connection."
+  },
+  {
+    "id": "EQP-F-0015",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "Power drill won’t run",
+    "back": "Battery charged and seated? Safety switch off? Attachment seated?"
+  },
+  {
+    "id": "EQP-F-0016",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "Tourniquet losing pressure",
+    "back": "Check cuff, tubing and connections for leaks; tell the surgeon."
+  },
+  {
+    "id": "EQP-F-0017",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "term",
+    "front": "Safe Medical Devices Act (SMDA)",
+    "back": "Device-related deaths and serious injuries must be reported; keep the device for investigation."
+  },
+  {
+    "id": "EQP-F-0018",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "Defective equipment",
+    "back": "Replace with a working unit; tag the faulty one; report to biomedical engineering."
+  },
+  {
+    "id": "EQP-F-0019",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "Failed or aborted sterilizer cycle",
+    "back": "Load is not sterile: do not use; reprocess; check the sterilizer."
+  },
+  {
+    "id": "EQP-F-0020",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "Wet packs",
+    "back": "Contaminated. Causes: overloading, heavy metal sets, poor drying, sterilizer faults."
+  },
+  {
+    "id": "EQP-F-0021",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "term",
+    "front": "Spaulding: semicritical item",
+    "back": "Contacts mucous membranes or non-intact skin → at least high-level disinfection (e.g. flexible endoscopes)."
+  },
+  {
+    "id": "EQP-F-0022",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "term",
+    "front": "Spaulding: noncritical item",
+    "back": "Contacts intact skin only → low- or intermediate-level disinfection (BP cuffs, positioning devices)."
+  },
+  {
+    "id": "EQP-F-0023",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "term",
+    "front": "High-level disinfection (HLD)",
+    "back": "Kills all microorganisms except high numbers of bacterial spores."
+  },
+  {
+    "id": "EQP-F-0024",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "term",
+    "front": "Intermediate-level disinfectant",
+    "back": "Tuberculocidal: kills mycobacteria, vegetative bacteria, most viruses and fungi."
+  },
+  {
+    "id": "EQP-F-0025",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "term",
+    "front": "Low-level disinfectant",
+    "back": "Kills vegetative bacteria and some viruses and fungi; not mycobacteria or spores."
+  },
+  {
+    "id": "EQP-F-0026",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "drug",
+    "front": "Glutaraldehyde",
+    "back": "HLD (sterilant only with ~10 h immersion). Irritating fumes: covered container, ventilation, PPE; test MEC before each use."
+  },
+  {
+    "id": "EQP-F-0027",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "drug",
+    "front": "Ortho-phthalaldehyde (OPA)",
+    "back": "HLD that stains skin and protein gray; rinse devices thoroughly."
+  },
+  {
+    "id": "EQP-F-0028",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "term",
+    "front": "Minimum effective concentration (MEC)",
+    "back": "Test-strip check of a reusable HLD before each use; discard if it fails."
+  },
+  {
+    "id": "EQP-F-0029",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "fact",
+    "front": "Point-of-use care",
+    "back": "Wipe instruments with sterile water (not saline); flush lumens; keep soil moist."
+  },
+  {
+    "id": "EQP-F-0030",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "fact",
+    "front": "Saline and instruments",
+    "back": "Saline corrodes and pits stainless steel."
+  },
+  {
+    "id": "EQP-F-0031",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "fact",
+    "front": "Decontamination PPE",
+    "back": "Fluid-resistant gown, heavy-duty gloves, face and eye protection."
+  },
+  {
+    "id": "EQP-F-0032",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "fact",
+    "front": "Decontamination room pressure",
+    "back": "Negative pressure; one-way flow dirty → clean → sterile."
+  },
+  {
+    "id": "EQP-F-0033",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "fact",
+    "front": "Manual cleaning",
+    "back": "Brush below the water surface (no aerosols); soft brushes; never steel wool."
+  },
+  {
+    "id": "EQP-F-0034",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "term",
+    "front": "Ultrasonic cleaner",
+    "back": "Cavitation removes fine debris from serrations and box locks; after gross cleaning; lid closed; don’t mix dissimilar metals."
+  },
+  {
+    "id": "EQP-F-0035",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "term",
+    "front": "Washer-disinfector",
+    "back": "Automated cleaning + thermal disinfection; does not sterilize."
+  },
+  {
+    "id": "EQP-F-0036",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "term",
+    "front": "Instrument milk",
+    "back": "Water-soluble lubricant for hinges; never oil or silicone (blocks steam)."
+  },
+  {
+    "id": "EQP-F-0037",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "fact",
+    "front": "Flexible endoscope before immersion",
+    "back": "Leak test."
+  },
+  {
+    "id": "EQP-F-0038",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "fact",
+    "front": "Prions (CJD)",
+    "back": "Resist standard processing; follow the facility CJD protocol (disposables or special cycles)."
+  },
+  {
+    "id": "EQP-F-0039",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "fact",
+    "front": "Disinfectant contact time",
+    "back": "Surface must stay wet for the label time to kill the listed organisms."
+  },
+  {
+    "id": "EQP-F-0040",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "fact",
+    "front": "C. difficile room cleaning",
+    "back": "Sporicidal disinfectant (often bleach-based)."
+  },
+  {
+    "id": "EQP-F-0041",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "fact",
+    "front": "Terminal cleaning",
+    "back": "At the end of each day the room is used."
+  },
+  {
+    "id": "EQP-F-0042",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "fact",
+    "front": "Between-case cleaning",
+    "back": "Same for every patient (standard precautions): patient-zone surfaces and spills with a registered disinfectant."
+  },
+  {
+    "id": "EQP-F-0043",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "kind": "term",
+    "front": "Enzymatic cleaner",
+    "back": "Breaks down organic soil: protease (protein, blood), lipase (fat), amylase (starch). Does not disinfect."
+  },
+  {
+    "id": "EQP-F-0044",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "kind": "fact",
+    "front": "Water temperature for the first rinse",
+    "back": "Cool to lukewarm: hot water coagulates protein onto instruments."
+  },
+  {
+    "id": "EQP-F-0045",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "kind": "fact",
+    "front": "Enzymatic solution",
+    "back": "Dilution, temperature and soak time per IFU; changed after each use."
+  },
+  {
+    "id": "EQP-F-0046",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "kind": "fact",
+    "front": "Order of processing",
+    "back": "Clean → inspect → package → sterilize → store."
+  },
+  {
+    "id": "EQP-F-0047",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "kind": "fact",
+    "front": "Instruments into a basin at the end of a case",
+    "back": "Sterile water or enzymatic product, never saline; heavy on the bottom, delicate separate."
+  },
+  {
+    "id": "EQP-F-0048",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "kind": "fact",
+    "front": "Light cables after a case",
+    "back": "Coil loosely in large loops."
+  },
+  {
+    "id": "EQP-F-0049",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "kind": "fact",
+    "front": "Disposable sharps",
+    "back": "Removed into a sharps container by the user at point of use."
+  },
+  {
+    "id": "EQP-F-0050",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "kind": "fact",
+    "front": "Transporting contaminated items",
+    "back": "Closed, leak-proof, puncture-resistant container with a biohazard label; soiled route."
+  },
+  {
+    "id": "EQP-F-0051",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "kind": "fact",
+    "front": "Keeping soil moist in transport",
+    "back": "Towel moistened with water or an enzymatic foam or spray."
+  },
+  {
+    "id": "EQP-F-0052",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "kind": "fact",
+    "front": "Soiled case carts",
+    "back": "Cleaned and disinfected before reuse for clean supplies."
+  },
+  {
+    "id": "EQP-F-0053",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "kind": "fact",
+    "front": "Inspecting instruments",
+    "back": "Lighted magnification; check serrations, box locks, lumens, tips, alignment, ratchets."
+  },
+  {
+    "id": "EQP-F-0054",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "kind": "fact",
+    "front": "Testing scissors",
+    "back": "Cut the maker’s recommended test material with the tips."
+  },
+  {
+    "id": "EQP-F-0055",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "kind": "fact",
+    "front": "Testing a needle holder",
+    "back": "Clamp a suitable needle: it must not rotate."
+  },
+  {
+    "id": "EQP-F-0056",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "kind": "fact",
+    "front": "Stain or corrosion?",
+    "back": "Rub with an eraser: a stain rubs off; a remaining pit = corrosion (repair or replace)."
+  },
+  {
+    "id": "EQP-F-0057",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "kind": "term",
+    "front": "Passivation layer",
+    "back": "Protective chromium-oxide film on stainless steel; damaged by abrasives and harsh chemicals."
+  },
+  {
+    "id": "EQP-F-0058",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "kind": "fact",
+    "front": "Assembling ringed instruments",
+    "back": "Open and unlocked on a stringer."
+  },
+  {
+    "id": "EQP-F-0059",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "kind": "fact",
+    "front": "Tray weight limit",
+    "back": "≤ 25 lb (11.3 kg) including the container."
+  },
+  {
+    "id": "EQP-F-0060",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "kind": "fact",
+    "front": "Internal chemical indicator placement",
+    "back": "Where the sterilant has most trouble reaching, usually the center of the tray."
+  },
+  {
+    "id": "EQP-F-0061",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "kind": "fact",
+    "front": "Nesting basins",
+    "back": "Absorbent material between them, all facing the same way."
+  },
+  {
+    "id": "EQP-F-0062",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "kind": "fact",
+    "front": "Labeling packages",
+    "back": "On tape or a label with a felt-tip marker: contents, load number, date, initials. Never on the wrap."
+  },
+  {
+    "id": "EQP-F-0063",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "kind": "fact",
+    "front": "Double peel pouch",
+    "back": "Inner pouch unfolded; paper faces paper."
+  },
+  {
+    "id": "EQP-F-0064",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "kind": "fact",
+    "front": "Sequential (double) wrap",
+    "back": "Barrier + aseptic opening: circulator opens the outer wrap, the inner stays sterile."
+  },
+  {
+    "id": "EQP-F-0065",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "kind": "fact",
+    "front": "Rigid container checks",
+    "back": "Filters or valves, gaskets, latches, tamper-evident locks."
+  },
+  {
+    "id": "EQP-F-0066",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "kind": "fact",
+    "front": "Laparoscopic insulation damage",
+    "back": "Stray monopolar current burns outside the view; test insulation and remove damaged items."
+  },
+  {
+    "id": "EQP-F-0067",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "fact",
+    "front": "Steam parameters",
+    "back": "Time, temperature, pressure, saturated steam (plus air removal)."
+  },
+  {
+    "id": "EQP-F-0068",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "term",
+    "front": "Gravity-displacement sterilizer",
+    "back": "Steam enters at the top and pushes air down and out the drain."
+  },
+  {
+    "id": "EQP-F-0069",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "term",
+    "front": "Prevacuum (dynamic air removal) sterilizer",
+    "back": "Vacuum pump removes air → faster, better steam penetration."
+  },
+  {
+    "id": "EQP-F-0070",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "fact",
+    "front": "Common prevacuum cycle",
+    "back": "132 °C (270 °F) for 4 minutes for wrapped instruments, plus drying (follow the IFU)."
+  },
+  {
+    "id": "EQP-F-0071",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "fact",
+    "front": "Steam cycle phases",
+    "back": "Conditioning (air removal) → exposure → exhaust → drying."
+  },
+  {
+    "id": "EQP-F-0072",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "term",
+    "front": "IUSS",
+    "back": "Immediate-use steam sterilization: urgent need only; closed IUSS container; used at once; not for implants (except documented emergency)."
+  },
+  {
+    "id": "EQP-F-0073",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "fact",
+    "front": "Loading a steam sterilizer",
+    "back": "Heavy trays low, linen above; peel pouches on edge, paper-to-plastic; basins tilted; no overloading."
+  },
+  {
+    "id": "EQP-F-0074",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "fact",
+    "front": "After a steam cycle",
+    "back": "Let packs cool on racks away from cold surfaces and vents before handling."
+  },
+  {
+    "id": "EQP-F-0075",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "fact",
+    "front": "Biological indicator frequency (steam)",
+    "back": "At least weekly (preferably daily) and in every implant load."
+  },
+  {
+    "id": "EQP-F-0076",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "fact",
+    "front": "Implant loads",
+    "back": "Quarantined until the BI is negative (early release only in a documented emergency with a Class 5 integrator)."
+  },
+  {
+    "id": "EQP-F-0077",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "fact",
+    "front": "Positive BI",
+    "back": "Recall items back to the last negative BI; take the sterilizer out of service; investigate."
+  },
+  {
+    "id": "EQP-F-0078",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "term",
+    "front": "Control BI",
+    "back": "Unexposed BI from the same lot: must grow, proving spores and incubation were valid."
+  },
+  {
+    "id": "EQP-F-0079",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "term",
+    "front": "Process challenge device (PCD)",
+    "back": "Test pack that challenges the cycle and holds the indicator."
+  },
+  {
+    "id": "EQP-F-0080",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "term",
+    "front": "Physical monitors",
+    "back": "Printouts and gauges: time, temperature, pressure for every cycle."
+  },
+  {
+    "id": "EQP-F-0081",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "fact",
+    "front": "Chemical indicator classes",
+    "back": "1 process · 2 specific test (Bowie-Dick) · 3 single-variable · 4 multivariable · 5 integrating · 6 emulating."
+  },
+  {
+    "id": "EQP-F-0082",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "fact",
+    "front": "Internal indicator not changed",
+    "back": "Do not use the tray; report it; return for reprocessing."
+  },
+  {
+    "id": "EQP-F-0083",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "term",
+    "front": "Bacillus atrophaeus",
+    "back": "BI organism for ethylene oxide and dry heat."
+  },
+  {
+    "id": "EQP-F-0084",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "term",
+    "front": "Ethylene oxide (EtO)",
+    "back": "Low-temp alkylating gas for heat/moisture-sensitive items. Toxic, carcinogenic, flammable. Needs aeration."
+  },
+  {
+    "id": "EQP-F-0085",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "term",
+    "front": "Hydrogen peroxide gas plasma",
+    "back": "Low temp, short cycle, leaves water and oxygen. No cellulose, no liquids; lumen limits; items dry."
+  },
+  {
+    "id": "EQP-F-0086",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "term",
+    "front": "Peracetic acid system",
+    "back": "Low-temp liquid sterilant for immersible devices; used immediately, not stored."
+  },
+  {
+    "id": "EQP-F-0087",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "term",
+    "front": "Dry heat",
+    "back": "About 160 °C (320 °F) for 2 h; oils, powders, glass. Slow heat transfer."
+  },
+  {
+    "id": "EQP-F-0088",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "fact",
+    "front": "Load records",
+    "back": "Sterilizer, cycle number, date, contents, operator: allow recalls."
+  },
+  {
+    "id": "EQP-F-0089",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "kind": "fact",
+    "front": "Unopened, intact supplies after a case",
+    "back": "Inspect and return to stock (unless isolation policy says discard)."
+  },
+  {
+    "id": "EQP-F-0090",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "kind": "fact",
+    "front": "Opened but unused single-use item",
+    "back": "Discard or send to an FDA-approved reprocessor; never resterilize in-house."
+  },
+  {
+    "id": "EQP-F-0091",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "kind": "fact",
+    "front": "Opened but unused instrument set",
+    "back": "Fully reprocessed before reuse."
+  },
+  {
+    "id": "EQP-F-0092",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "kind": "term",
+    "front": "Par level",
+    "back": "Set quantity of each supply kept on hand without overstocking."
+  },
+  {
+    "id": "EQP-F-0093",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "kind": "fact",
+    "front": "Where not to store sterile supplies",
+    "back": "Under sinks or near water pipes."
+  },
+  {
+    "id": "EQP-F-0094",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "Insufflator low gas-supply alarm",
+    "back": "CO₂ cylinder nearly empty: change to the full spare."
+  },
+  {
+    "id": "EQP-F-0095",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "Microscope light fails mid-case",
+    "back": "Switch to the built-in backup lamp."
+  },
+  {
+    "id": "EQP-F-0096",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "Forced-air warmer blowing cold",
+    "back": "Check settings and connections; replace if still faulty. Never free-hose."
+  },
+  {
+    "id": "EQP-F-0097",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "Fluid warmer reading too hot",
+    "back": "Stop using it, remove the fluids, replace the unit."
+  },
+  {
+    "id": "EQP-F-0098",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "Smoke evacuator not clearing plume",
+    "back": "Saturated filter or blocked/disconnected tubing."
+  },
+  {
+    "id": "EQP-F-0099",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "Suction tip clogging with clots",
+    "back": "Clear with the stylet or by suctioning saline."
+  },
+  {
+    "id": "EQP-F-0100",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "fact",
+    "front": "OR table won’t move",
+    "back": "Power or battery, and lock settings."
+  },
+  {
+    "id": "EQP-F-0101",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "fact",
+    "front": "After HLD of an endoscope",
+    "back": "Rinse thoroughly as directed: residue can cause chemical injury (e.g. colitis)."
+  },
+  {
+    "id": "EQP-F-0102",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "fact",
+    "front": "Hinged instruments at the end of a case",
+    "back": "Open box locks, disassemble, keep moist."
+  },
+  {
+    "id": "EQP-F-0103",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "fact",
+    "front": "Powered handpieces",
+    "back": "Clean per IFU; most must not be immersed or put in ultrasonic cleaners."
+  },
+  {
+    "id": "EQP-F-0104",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "fact",
+    "front": "Blood-saturated linen",
+    "back": "Leak-proof bag labeled or colored for biohazard."
+  },
+  {
+    "id": "EQP-F-0105",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "kind": "term",
+    "front": "Lipase / amylase",
+    "back": "Enzymes that break down fats / starches."
+  },
+  {
+    "id": "EQP-F-0106",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "kind": "fact",
+    "front": "Over-soaking in enzymatic solution",
+    "back": "Soil may redeposit and finishes can be damaged; follow the label time."
+  },
+  {
+    "id": "EQP-F-0107",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "kind": "fact",
+    "front": "Lumened instruments in pre-cleaning",
+    "back": "Fill and flush the lumen so solution reaches inner surfaces."
+  },
+  {
+    "id": "EQP-F-0108",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "kind": "fact",
+    "front": "Microsurgical instruments after use",
+    "back": "Kept separate in their own tray or holder; tips easily damaged."
+  },
+  {
+    "id": "EQP-F-0109",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "kind": "fact",
+    "front": "Laparoscope after the case",
+    "back": "Kept apart and protected; never under heavy instruments."
+  },
+  {
+    "id": "EQP-F-0110",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "kind": "fact",
+    "front": "Basin of bloody instruments, no container",
+    "back": "Get a proper closed container first; never carry open basins."
+  },
+  {
+    "id": "EQP-F-0111",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "kind": "fact",
+    "front": "Soiled vs clean traffic",
+    "back": "Separate routes and elevators."
+  },
+  {
+    "id": "EQP-F-0112",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "kind": "fact",
+    "front": "Sharp tips in a tray",
+    "back": "Tip protectors approved for the sterilization method."
+  },
+  {
+    "id": "EQP-F-0113",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "kind": "fact",
+    "front": "Instruments that come apart",
+    "back": "Disassemble per IFU so sterilant reaches all surfaces."
+  },
+  {
+    "id": "EQP-F-0114",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "kind": "fact",
+    "front": "Power equipment check",
+    "back": "Run it; inspect cord or battery and attachments."
+  },
+  {
+    "id": "EQP-F-0115",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "kind": "fact",
+    "front": "Delicate scope in a mixed tray",
+    "back": "Secure in its own holder away from heavy instruments."
+  },
+  {
+    "id": "EQP-F-0116",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "fact",
+    "front": "Bowie-Dick failure",
+    "back": "Non-uniform color (pale center) = trapped air; sterilizer out of service."
+  },
+  {
+    "id": "EQP-F-0117",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "fact",
+    "front": "Superheated steam",
+    "back": "Too dry: transfers heat poorly, sterilizes less well."
+  },
+  {
+    "id": "EQP-F-0118",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "fact",
+    "front": "Basins in a steam load",
+    "back": "Sterilized empty, with absorbent material between nested basins."
+  },
+  {
+    "id": "EQP-F-0119",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "fact",
+    "front": "Device IFU vs department cycle",
+    "back": "Always use a cycle that meets the device maker’s validated parameters."
+  },
+  {
+    "id": "EQP-F-0120",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "fact",
+    "front": "Glutaraldehyde as a sterilant",
+    "back": "Only with prolonged immersion (about 10 h per label)."
   }
 ]

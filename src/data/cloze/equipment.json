@@ -30,5 +30,390 @@
       "water"
     ],
     "explanation": "Saline’s salt corrodes stainless steel."
+  },
+  {
+    "id": "EQP-C-0004",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "text": "A return-electrode alarm on the ESU means checking the dispersive ___ and its connection.",
+    "answers": [
+      "pad",
+      "electrode"
+    ],
+    "explanation": "Never raise the power to override the alarm."
+  },
+  {
+    "id": "EQP-C-0005",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "text": "Before insertion, the laparoscopic camera is ___ balanced.",
+    "answers": [
+      "white"
+    ],
+    "explanation": "This makes the colors accurate."
+  },
+  {
+    "id": "EQP-C-0006",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "text": "Device-related serious injuries must be reported under the Safe Medical ___ Act.",
+    "answers": [
+      "Devices"
+    ],
+    "explanation": "Keep the device for investigation."
+  },
+  {
+    "id": "EQP-C-0007",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "text": "Packs that come out of a steam cycle damp are called ___ packs and are not used.",
+    "answers": [
+      "wet"
+    ],
+    "explanation": "Moisture allows strike-through."
+  },
+  {
+    "id": "EQP-C-0008",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "text": "Instruments are wiped during a case and stored moist, but never with ___, which pits steel.",
+    "answers": [
+      "saline",
+      "normal saline"
+    ],
+    "explanation": "Use sterile water."
+  },
+  {
+    "id": "EQP-C-0009",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "text": "Items that contact mucous membranes are called ___ items in the Spaulding classification.",
+    "answers": [
+      "semicritical",
+      "semi-critical"
+    ],
+    "explanation": "They need at least high-level disinfection."
+  },
+  {
+    "id": "EQP-C-0010",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "text": "A disinfectant that kills M. tuberculosis is called ___.",
+    "answers": [
+      "tuberculocidal"
+    ],
+    "explanation": "That makes it at least intermediate-level."
+  },
+  {
+    "id": "EQP-C-0011",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "text": "Reusable HLD solutions are tested for their minimum effective ___ before each use.",
+    "answers": [
+      "concentration"
+    ],
+    "explanation": "Use the matching test strip."
+  },
+  {
+    "id": "EQP-C-0012",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "text": "Ultrasonic cleaners remove debris by ___.",
+    "answers": [
+      "cavitation"
+    ],
+    "explanation": "Tiny bubbles implode and dislodge soil."
+  },
+  {
+    "id": "EQP-C-0013",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "text": "The decontamination area is kept at ___ air pressure.",
+    "answers": [
+      "negative"
+    ],
+    "explanation": "Contaminated air stays in the room."
+  },
+  {
+    "id": "EQP-C-0014",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "text": "Flexible endoscopes have a ___ test before they are immersed.",
+    "answers": [
+      "leak"
+    ],
+    "explanation": "Leaks let fluid in and damage the scope."
+  },
+  {
+    "id": "EQP-C-0015",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "text": "Rooms used for C. difficile patients are cleaned with a ___ disinfectant.",
+    "answers": [
+      "sporicidal"
+    ],
+    "explanation": "Often bleach-based."
+  },
+  {
+    "id": "EQP-C-0016",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "text": "The enzyme ___ breaks down blood and other proteins.",
+    "answers": [
+      "protease"
+    ],
+    "explanation": "Lipase breaks down fats; amylase starches."
+  },
+  {
+    "id": "EQP-C-0017",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "text": "Very hot water ___ protein soil onto instruments.",
+    "answers": [
+      "coagulates",
+      "cooks",
+      "fixes",
+      "bakes"
+    ],
+    "explanation": "Use cool to lukewarm water first."
+  },
+  {
+    "id": "EQP-C-0018",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "text": "Fiberoptic light cables are coiled ___ to protect the fibers.",
+    "answers": [
+      "loosely"
+    ],
+    "explanation": "Tight coils and kinks break fibers."
+  },
+  {
+    "id": "EQP-C-0019",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "text": "Contaminated instruments are transported in closed, leak-proof containers labeled with the ___ symbol.",
+    "answers": [
+      "biohazard"
+    ],
+    "explanation": "They travel by the soiled route."
+  },
+  {
+    "id": "EQP-C-0020",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "text": "Ringed instruments are sterilized open, often on a ___.",
+    "answers": [
+      "stringer"
+    ],
+    "explanation": "Locked box locks block steam."
+  },
+  {
+    "id": "EQP-C-0021",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "text": "An instrument set should weigh no more than ___ pounds including its container.",
+    "answers": [
+      "25",
+      "twenty-five"
+    ],
+    "explanation": "About 11.3 kg."
+  },
+  {
+    "id": "EQP-C-0022",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "text": "A protective chromium oxide film on stainless steel is called the ___ layer.",
+    "answers": [
+      "passivation",
+      "passive"
+    ],
+    "explanation": "Abrasives damage it."
+  },
+  {
+    "id": "EQP-C-0023",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "text": "In a double peel pouch, paper faces ___.",
+    "answers": [
+      "paper"
+    ],
+    "explanation": "And the inner pouch is not folded."
+  },
+  {
+    "id": "EQP-C-0024",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "text": "Hinged instruments are lubricated with a water-soluble instrument ___ before steam.",
+    "answers": [
+      "milk",
+      "lubricant"
+    ],
+    "explanation": "Oil or silicone would block steam."
+  },
+  {
+    "id": "EQP-C-0025",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "text": "Steam sterilization kills by moist heat that ___ proteins.",
+    "answers": [
+      "coagulates",
+      "denatures"
+    ],
+    "explanation": "Saturated steam is essential."
+  },
+  {
+    "id": "EQP-C-0026",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "text": "A common prevacuum cycle for wrapped instruments is 270 °F (132 °C) for ___ minutes.",
+    "answers": [
+      "4",
+      "four"
+    ],
+    "explanation": "Follow the device IFU."
+  },
+  {
+    "id": "EQP-C-0027",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "text": "In a gravity sterilizer, steam pushes air down and out through the ___.",
+    "answers": [
+      "drain"
+    ],
+    "explanation": "Air is heavier than steam."
+  },
+  {
+    "id": "EQP-C-0028",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "text": "IUSS stands for immediate-use ___ sterilization.",
+    "answers": [
+      "steam"
+    ],
+    "explanation": "For urgent need only."
+  },
+  {
+    "id": "EQP-C-0029",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "text": "Implant loads are quarantined until the biological indicator is ___.",
+    "answers": [
+      "negative"
+    ],
+    "explanation": "Except documented emergencies."
+  },
+  {
+    "id": "EQP-C-0030",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "text": "Ethylene oxide kills microorganisms by ___.",
+    "answers": [
+      "alkylation"
+    ],
+    "explanation": "It works at low temperature."
+  },
+  {
+    "id": "EQP-C-0031",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "text": "Items sterilized with ethylene oxide must be ___ before use.",
+    "answers": [
+      "aerated"
+    ],
+    "explanation": "To remove toxic residues."
+  },
+  {
+    "id": "EQP-C-0032",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "text": "The BI organism for ethylene oxide is Bacillus ___.",
+    "answers": [
+      "atrophaeus"
+    ],
+    "explanation": "Also used for dry heat."
+  },
+  {
+    "id": "EQP-C-0033",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "text": "Hydrogen peroxide plasma cannot process ___ materials such as paper and linen.",
+    "answers": [
+      "cellulose"
+    ],
+    "explanation": "Cellulose absorbs the peroxide."
+  },
+  {
+    "id": "EQP-C-0034",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "text": "Hydrogen peroxide plasma leaves only water and ___.",
+    "answers": [
+      "oxygen"
+    ],
+    "explanation": "So no aeration is needed."
+  },
+  {
+    "id": "EQP-C-0035",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "text": "Oils and powders are sterilized with ___ heat.",
+    "answers": [
+      "dry"
+    ],
+    "explanation": "About 160 °C for 2 hours."
+  },
+  {
+    "id": "EQP-C-0036",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "text": "External indicator tape is a Class ___ chemical indicator.",
+    "answers": [
+      "1",
+      "one"
+    ],
+    "explanation": "It shows the item was processed."
+  },
+  {
+    "id": "EQP-C-0037",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "text": "A Class ___ integrating indicator reacts to all critical variables.",
+    "answers": [
+      "5",
+      "five"
+    ],
+    "explanation": "Its performance is matched to a BI."
+  },
+  {
+    "id": "EQP-C-0038",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "text": "A test pack holding an indicator is called a process challenge ___.",
+    "answers": [
+      "device"
+    ],
+    "explanation": "Abbreviated PCD."
+  },
+  {
+    "id": "EQP-C-0039",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "text": "Sterile stock is rotated first in, first ___.",
+    "answers": [
+      "out"
+    ],
+    "explanation": "Older items are used first."
+  },
+  {
+    "id": "EQP-C-0040",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "text": "Opened single-use devices are not ___ in-house.",
+    "answers": [
+      "resterilized",
+      "re-sterilized",
+      "reprocessed"
+    ],
+    "explanation": "They are discarded or sent to an approved reprocessor."
   }
 ]

@@ -52,5 +52,160 @@
         "bucket": "n"
       }
     ]
+  },
+  {
+    "id": "EQP-M-002",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "match",
+    "title": "Sterilization methods and their BI organisms",
+    "instructions": "Match each sterilization method to its biological indicator organism or key fact.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "Steam",
+        "right": "Geobacillus stearothermophilus"
+      },
+      {
+        "id": "p2",
+        "left": "Ethylene oxide",
+        "right": "Bacillus atrophaeus (plus aeration)"
+      },
+      {
+        "id": "p3",
+        "left": "Hydrogen peroxide gas plasma",
+        "right": "No cellulose; leaves water and oxygen"
+      },
+      {
+        "id": "p4",
+        "left": "Dry heat",
+        "right": "Oils and powders"
+      },
+      {
+        "id": "p5",
+        "left": "Peracetic acid (liquid)",
+        "right": "Immersible devices, used immediately"
+      }
+    ]
+  },
+  {
+    "id": "EQP-M-003",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "kind": "match",
+    "title": "Chemical indicator classes",
+    "instructions": "Match each class to what it is.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "Class 1",
+        "right": "Process indicator (tape)"
+      },
+      {
+        "id": "p2",
+        "left": "Class 2",
+        "right": "Specific test (Bowie-Dick)"
+      },
+      {
+        "id": "p3",
+        "left": "Class 4",
+        "right": "Multivariable"
+      },
+      {
+        "id": "p4",
+        "left": "Class 5",
+        "right": "Integrating (all critical variables)"
+      },
+      {
+        "id": "p5",
+        "left": "Class 6",
+        "right": "Emulating (specific cycle)"
+      }
+    ]
+  },
+  {
+    "id": "EQP-M-004",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "kind": "match",
+    "title": "Equipment problems and first checks",
+    "instructions": "Match each problem to the first thing to check.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "ESU return-electrode alarm",
+        "right": "Pad contact and cord"
+      },
+      {
+        "id": "p2",
+        "left": "Dark, yellow laparoscopic image",
+        "right": "Light cable and light source"
+      },
+      {
+        "id": "p3",
+        "left": "Suction stops working",
+        "right": "Full canister or kinked tubing"
+      },
+      {
+        "id": "p4",
+        "left": "Pneumoperitoneum keeps falling",
+        "right": "Leak at a port or stopcock"
+      },
+      {
+        "id": "p5",
+        "left": "Drill won’t run",
+        "right": "Battery and safety switch"
+      }
+    ]
+  },
+  {
+    "id": "EQP-M-005",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "kind": "sort",
+    "title": "Clean or harmful for instruments?",
+    "instructions": "Sort each practice: good for instruments, or harmful.",
+    "buckets": [
+      {
+        "id": "ok",
+        "label": "Good practice"
+      },
+      {
+        "id": "bad",
+        "label": "Harmful"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "label": "Wiping with sterile water during the case",
+        "bucket": "ok"
+      },
+      {
+        "id": "i2",
+        "label": "Water-soluble instrument lubricant",
+        "bucket": "ok"
+      },
+      {
+        "id": "i3",
+        "label": "Soft brushes below the water line",
+        "bucket": "ok"
+      },
+      {
+        "id": "i4",
+        "label": "Soaking in saline",
+        "bucket": "bad"
+      },
+      {
+        "id": "i5",
+        "label": "Steel wool on stains",
+        "bucket": "bad"
+      },
+      {
+        "id": "i6",
+        "label": "Very hot first rinse of bloody instruments",
+        "bucket": "bad"
+      }
+    ]
   }
 ]
