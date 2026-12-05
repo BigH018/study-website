@@ -251,6 +251,19 @@ test.describe('other modes', () => {
   });
 });
 
+test.describe('printables', () => {
+  test('lists the PDF workbooks and the links serve real PDFs', async ({ page }) => {
+    await page.goto('/#/printables');
+    const links = page.getByRole('link', { name: /Open PDF/ });
+    await expect(links.first()).toBeVisible();
+    const href = await links.first().getAttribute('href');
+    expect(href).toMatch(/^pdfs\/cst-[a-z0-9-]+\.pdf$/); // relative, so it works under any repo name
+    const res = await page.request.get(new URL(href!, page.url()).href);
+    expect(res.status()).toBe(200);
+    expect((await res.body()).subarray(0, 5).toString()).toBe('%PDF-');
+  });
+});
+
 test.describe('review gate (production build)', () => {
   // Data-driven: works whatever has been reviewed so far (CLAUDE.md §6.15).
   const reviewedCount = (cat: string) => {

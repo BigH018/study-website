@@ -31,7 +31,8 @@ jobs:
         run: npm run validate
       - name: Unit tests
         run: npm test
-      # Stage 4.5 will add: - run: npm run pdfs
+      - name: PDF workbooks (reviewed content only)
+        run: npm run pdfs
       - name: Build
         run: npm run build
       - uses: actions/configure-pages@v6

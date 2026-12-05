@@ -11,7 +11,7 @@
     "test": "tsx --test scripts/tests/*.test.ts",
     "lint": "oxlint",
     "deploy": "npm run validate && npm test && npm run build && git push",
-    "test:e2e": "playwright test",
+    "test:e2e": "npm run pdfs && playwright test",
     "merge-batch": "tsx scripts/merge-batch.ts",
     "apply-review": "tsx scripts/apply-review.ts",
     "pdfs": "tsx scripts/generate-pdfs.ts"

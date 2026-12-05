@@ -1,26 +1,92 @@
-import ComingSoon from '../components/ComingSoon';
+import type { ReactNode } from 'react';
+import EmptyState from '../components/EmptyState';
+import Loading from '../components/Loading';
 import PageHeader from '../components/PageHeader';
-import { CATEGORIES } from '../config';
+import { CATEGORIES, CATEGORY_BY_ID } from '../config';
+import { useAsync } from '../hooks/useAsync';
+import type { CategoryId } from '../types';
 
-// Placeholder until the PDF generator exists (CLAUDE.md §6.14), which will fill this from public/pdfs/manifest.json written by scripts/generate-pdfs.ts
-// (CLAUDE.md §6.14). Links must stay relative ("pdfs/<file>.pdf") so they work with base './'.
+// Lists the GoodNotes PDFs written by scripts/generate-pdfs.ts (CLAUDE.md §6.14). The manifest and PDF links are
+// RELATIVE ("pdfs/…") so they work with base './' under any repo name. PDFs open in a new tab: on iPad Safari,
+// Share → "Open in GoodNotes".
+interface ManifestEntry { title: string; file: string; kind: 'questions' | 'notes' | 'mock'; category: CategoryId | null; pages: number; bytes: number; generatedAt: string }
+
+async function loadManifest(): Promise<ManifestEntry[]> {
+  const res = await fetch('pdfs/manifest.json', { cache: 'no-cache' });
+  if (!res.ok) return [];
+  return (await res.json()) as ManifestEntry[];
+}
+
+const size = (b: number) => (b >= 1024 * 1024 ? `${(b / 1024 / 1024).toFixed(1)} MB` : `${Math.max(1, Math.round(b / 1024))} KB`);
+
+function PdfCard({ e, label }: { e: ManifestEntry; label: string }) {
+  const color = e.category ? CATEGORY_BY_ID[e.category].color : '#0f766e';
+  return (
+    <a
+      href={`pdfs/${e.file}`}
+      target="_blank"
+      rel="noopener"
+      className="flex min-h-11 items-center justify-between gap-3 rounded-xl border-l-4 bg-white p-4 shadow-sm ring-1 ring-slate-200 hover:bg-slate-50"
+      style={{ borderLeftColor: color }}
+    >
+      <span>
+        <span className="block font-semibold text-slate-800">{label}</span>
+        <span className="text-sm text-slate-500">
+          {e.pages} pages · {size(e.bytes)}
+        </span>
+      </span>
+      <span className="shrink-0 rounded-lg bg-slate-100 px-3 py-2 text-sm font-medium text-slate-700">Open PDF</span>
+    </a>
+  );
+}
+
+function Section({ title, blurb, children }: { title: string; blurb: string; children: ReactNode }) {
+  return (
+    <section className="mt-8">
+      <h2 className="text-lg font-semibold text-slate-800">{title}</h2>
+      <p className="mb-3 text-slate-600">{blurb}</p>
+      <div className="grid gap-3 @2xl:grid-cols-2">{children}</div>
+    </section>
+  );
+}
+
 export default function Printables() {
+  const { data, loading } = useAsync(loadManifest, []);
+  const byKind = (k: ManifestEntry['kind']) =>
+    (data ?? []).filter((e) => e.kind === k).sort((a, b) => CATEGORIES.findIndex((c) => c.id === a.category) - CATEGORIES.findIndex((c) => c.id === b.category));
+  const covered = new Set((data ?? []).map((e) => e.category));
+  const waiting = CATEGORIES.filter((c) => !covered.has(c.id));
+
   return (
     <div className="mx-auto max-w-4xl">
       <PageHeader title="Printables" method="PDF workbooks for GoodNotes">
-        Download question workbooks and study notes to write on with an Apple Pencil.
+        Workbooks to write on with an Apple Pencil, made from the same questions and notes as this site. On the iPad, open a PDF, tap
+        Share, then “Open in GoodNotes”.
       </PageHeader>
-      <ComingSoon>
-        <p>PDFs made from the same content as this site. Each category’s PDFs are added once it has passed the accuracy check:</p>
-        <ul className="list-disc space-y-1 pl-5">
-          <li>A question workbook for each category: answer bubbles to circle and space for notes, with the answer key and explanations at the end.</li>
-          <li>3 full mock exams (150 questions each, in real exam proportions).</li>
-          <li>Study notes for each category.</li>
-        </ul>
-        <p className="text-sm">
-          Categories: {CATEGORIES.map((c) => c.short).join(' · ')}
-        </p>
-      </ComingSoon>
+      {loading ? (
+        <Loading />
+      ) : !data?.length ? (
+        <EmptyState title="No PDFs yet">PDFs appear here once a category has passed its accuracy check.</EmptyState>
+      ) : (
+        <>
+          <Section title="Question workbooks" blurb="Questions with A–D bubbles to circle and space to write; the answer key with every explanation is at the back. Tap a question number to jump to its answer.">
+            {byKind('questions').map((e) => <PdfCard key={e.file} e={e} label={CATEGORY_BY_ID[e.category!].name} />)}
+          </Section>
+          <Section title="Study notes" blurb="The high-yield notes for each category, with bookmarks for every section.">
+            {byKind('notes').map((e) => <PdfCard key={e.file} e={e} label={CATEGORY_BY_ID[e.category!].name} />)}
+          </Section>
+          <Section title="Mock exams" blurb="Three full 150-question exams in real exam proportions, with no question repeated across them.">
+            {byKind('mock').length ? (
+              byKind('mock').map((e) => <PdfCard key={e.file} e={e} label={e.title} />)
+            ) : (
+              <p className="text-slate-600 @2xl:col-span-2">The mock exam PDFs are added once every category is live, so each exam can match the real blueprint.</p>
+            )}
+          </Section>
+          {waiting.length > 0 && (
+            <p className="mt-8 text-sm text-slate-500">Coming as each category passes its accuracy check: {waiting.map((c) => c.short).join(' · ')}.</p>
+          )}
+        </>
+      )}
     </div>
   );
 }
