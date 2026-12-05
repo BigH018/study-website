@@ -12,6 +12,7 @@
     "lint": "oxlint",
     "deploy": "npm run validate && npm test && npm run build && git push",
     "test:e2e": "npm run pdfs && playwright test",
+    "test:sync": "npx --yes firebase-tools@15 emulators:exec --only auth,firestore --project demo-cst-study \"playwright test -c playwright.sync.config.ts\"",
     "merge-batch": "tsx scripts/merge-batch.ts",
     "apply-review": "tsx scripts/apply-review.ts",
     "pdfs": "tsx scripts/generate-pdfs.ts"

@@ -41,6 +41,8 @@ interface Hint extends SyncUser {
 const DEBOUNCE_MS = 4_000;
 /** …but no more often than this (the study timer saves every 15 s). */
 const MIN_INTERVAL_MS = 20_000;
+/** After a failed sync, retry automatically after these delays (then every 5 min). */
+const RETRY_MS = [5_000, 15_000, 60_000, 300_000];
 
 function readHint(): Hint | null {
   try {
@@ -99,6 +101,8 @@ export class SyncEngine {
   private again = false;
   private lastPush = 0;
   private timer: ReturnType<typeof setTimeout> | null = null;
+  private retryTimer: ReturnType<typeof setTimeout> | null = null;
+  private failures = 0;
   private readonly device: string;
   private readonly local: { readonly current: Progress };
   private readonly mergeIn: (p: Progress) => void;
@@ -206,7 +210,9 @@ export class SyncEngine {
     if (!u) {
       this.uid = null;
       if (this.timer) clearTimeout(this.timer);
-      this.timer = null;
+      if (this.retryTimer) clearTimeout(this.retryTimer);
+      this.timer = this.retryTimer = null;
+      this.failures = 0;
       writeHint(null);
       this.set({ user: null, status: 'signed-out', lastSyncedAt: null });
       return;
@@ -234,12 +240,23 @@ export class SyncEngine {
     const now = new Date().toISOString();
     const h = readHint();
     if (h?.uid === uid) writeHint({ ...h, lastSyncedAt: now });
+    this.failures = 0;
     this.set({ status: 'synced', lastSyncedAt: now, error: '' });
   }
 
   private fail(e: unknown) {
-    const offline = !navigator.onLine || errorCode(e) === 'unavailable';
+    const code = errorCode(e);
+    const offline = !navigator.onLine || code === 'unavailable';
     this.set({ status: offline ? 'offline' : 'error', error: describeSyncError(offline ? { code: 'unavailable' } : e) });
+    // Retry on its own (flaky Wi-Fi, a dropped request), unless retrying can't help.
+    if (code === 'too-large' || code === 'permission-denied' || !this.uid) return;
+    if (this.retryTimer) clearTimeout(this.retryTimer);
+    const delay = RETRY_MS[Math.min(this.failures, RETRY_MS.length - 1)];
+    this.failures += 1;
+    this.retryTimer = setTimeout(() => {
+      this.retryTimer = null;
+      void this.push();
+    }, delay);
   }
 
   /** Merge local with the cloud copy and save both. Overlapping calls are coalesced into one more run. */
@@ -252,7 +269,8 @@ export class SyncEngine {
     }
     this.inFlight = true;
     if (this.timer) clearTimeout(this.timer);
-    this.timer = null;
+    if (this.retryTimer) clearTimeout(this.retryTimer);
+    this.timer = this.retryTimer = null;
     this.set({ status: 'syncing' });
     try {
       const c = await this.load();

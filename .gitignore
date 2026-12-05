@@ -6,6 +6,7 @@ dist/
 dist-ssr/
 dist-e2e/
 dist-prodcheck/
+dist-sync/
 
 # Playwright
 test-results/

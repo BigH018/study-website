@@ -105,7 +105,7 @@ export default function Settings() {
       <section className={card}>
         <h2 className="text-lg font-semibold">Your progress</h2>
         <p className="mt-1 text-sm text-slate-600">
-          {mine.questionsAttempted} questions tried · {mine.attempts} answers · {mine.flashcards} cards · {mine.mocks} mocks · {mine.studyDays} study days.
+          {mine.questionsAttempted} questions tried · {mine.attempts} answers · {mine.flashcards} cards · {mine.mocks} mocks · {mine.studyDays} study days.{' '}
           {syncing
             ? 'Saved on this device and synced to your Google account. Export a file any time as an extra backup.'
             : 'Saved only on this device; export it to move it to another device or keep a backup.'}
