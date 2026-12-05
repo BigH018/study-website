@@ -79,6 +79,8 @@ CLAUDE.md                         ✅ this file: project memory
 README.md                         ✅ public-facing overview (Harry, 2026-12-05): live link, deploy badge, coverage status, every study mode
                                      with screenshots, scheduling, shortcuts, progress/privacy, accuracy process, dev commands. No AI mentions.
                                      **Update the "What's covered" table whenever a category goes live.**
+pictures/                         ✅ added by Harry 2026-12-05, NOT yet used or committed: ico.ico + miraikitsu-chibi-gojo.jpg.
+                                     Assets for the final plan step, a website rebrand (§12 step 7). Don't use them before then
 docs/images/*.png                 ✅ README screenshots, taken from the LIVE site with Playwright (desktop 1440×900 Chromium, iPad WebKit)
 .gitignore                        ✅ node_modules, dist, .env, OS files, content-batches/
 .oxlintrc.json                    ✅ oxlint config (from the Vite template); `npm run lint`
@@ -779,6 +781,7 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 4. Build the PDF generator (Stage 4.5, §6.14) once Intraop is live; the first PDFs are Micro + Intraop.
 5. Remaining categories in order: **Preop → A&P → Equipment → Postop → Admin → Pharm**. Each goes content + notes + cases → Harry's review → independent review → PDFs → redeploy. Original SVG diagrams where useful.
 6. After each category goes live: update the README "What's covered" table and screenshots, and CLAUDE.md.
+7. **Final step: website rebrand** (Harry, 2026-12-05). Use the files Harry put in `pictures/` (`ico.ico` → favicon, `miraikitsu-chibi-gojo.jpg` → branding imagery). Scope (name, colours, where the image appears) still to be agreed with Harry. Before it goes on the public site, confirm the image is OK to publish (§7 rule 8: no copied images), and keep the category colours and AA contrast.
 
 **Intraop question targets per ECO task (sum 550, including the 3 existing):**
 
