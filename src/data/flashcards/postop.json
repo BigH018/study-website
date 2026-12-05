@@ -22,5 +22,605 @@
     "kind": "fact",
     "front": "Where do used blades and needles go?",
     "back": "Into a puncture-resistant, labelled sharps container at point of use. Never into red bags or regular trash."
+  },
+  {
+    "id": "POS-F-0004",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "kind": "fact",
+    "front": "When drapes come off",
+    "back": "After the dressing is applied and the final count is correct."
+  },
+  {
+    "id": "POS-F-0005",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "kind": "fact",
+    "front": "Protecting the dressing",
+    "back": "Hold it in place and peel the drapes away from it."
+  },
+  {
+    "id": "POS-F-0006",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "kind": "fact",
+    "front": "Sterile setup at the end of a case",
+    "back": "Kept intact until the patient leaves the room (emergency re-entry)."
+  },
+  {
+    "id": "POS-F-0007",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "kind": "fact",
+    "front": "Adhesive incise drape removal",
+    "back": "Slowly, low to the skin, supporting the skin."
+  },
+  {
+    "id": "POS-F-0008",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "kind": "fact",
+    "front": "Before removing drapes",
+    "back": "Clear sharps and devices attached to the drapes (ESU pencil, suction)."
+  },
+  {
+    "id": "POS-F-0009",
+    "category": "postop",
+    "subtopic": "I.C.2",
+    "kind": "fact",
+    "front": "Cleaning the patient after surgery",
+    "back": "Warm, moist cloths to remove blood and prep; pat dry; clean gown and warm blankets."
+  },
+  {
+    "id": "POS-F-0010",
+    "category": "postop",
+    "subtopic": "I.C.2",
+    "kind": "fact",
+    "front": "Skin check during postop cleaning",
+    "back": "Look for ESU burns, pressure injuries, blisters, rashes, prep burns."
+  },
+  {
+    "id": "POS-F-0011",
+    "category": "postop",
+    "subtopic": "I.C.2",
+    "kind": "fact",
+    "front": "Tape on fragile skin",
+    "back": "Peel slowly and low with skin support, or use an adhesive remover."
+  },
+  {
+    "id": "POS-F-0012",
+    "category": "postop",
+    "subtopic": "I.C.2",
+    "kind": "fact",
+    "front": "After lithotomy",
+    "back": "Clean and dry the perineum; pad if needed; protect dignity."
+  },
+  {
+    "id": "POS-F-0013",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "kind": "fact",
+    "front": "Bleeding through the dressing",
+    "back": "Tell the surgeon at once, before the patient leaves the OR."
+  },
+  {
+    "id": "POS-F-0014",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "kind": "term",
+    "front": "Hematoma",
+    "back": "Collection of blood under the skin: a growing, tense swelling. Report it."
+  },
+  {
+    "id": "POS-F-0015",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "kind": "fact",
+    "front": "Hives + falling BP at the end of a case",
+    "back": "Possible anaphylaxis (latex, drug): emergency."
+  },
+  {
+    "id": "POS-F-0016",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "kind": "fact",
+    "front": "After tourniquet release",
+    "back": "Report a limb that stays pale, cold or pulseless."
+  },
+  {
+    "id": "POS-F-0017",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "kind": "fact",
+    "front": "Blister under pooled prep solution",
+    "back": "Chemical burn: report and document."
+  },
+  {
+    "id": "POS-F-0018",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "kind": "fact",
+    "front": "Bloody urine after pelvic surgery",
+    "back": "Possible bladder or ureter injury: report."
+  },
+  {
+    "id": "POS-F-0019",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "kind": "term",
+    "front": "Postop hypothermia",
+    "back": "Core temperature < 36 °C (96.8 °F): report and actively warm."
+  },
+  {
+    "id": "POS-F-0020",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "kind": "fact",
+    "front": "Who to report abnormal findings to",
+    "back": "The surgeon and the circulator; findings are documented."
+  },
+  {
+    "id": "POS-F-0021",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "kind": "fact",
+    "front": "Local anesthetic total",
+    "back": "Reported and recorded: maximum safe doses (toxicity)."
+  },
+  {
+    "id": "POS-F-0022",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "kind": "fact",
+    "front": "Irrigation total",
+    "back": "Reported so it can be subtracted from suction when calculating blood loss."
+  },
+  {
+    "id": "POS-F-0023",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "kind": "term",
+    "front": "Hysteroscopy fluid deficit",
+    "back": "Fluid in minus fluid out; absorption can cause overload and low sodium."
+  },
+  {
+    "id": "POS-F-0024",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "kind": "term",
+    "front": "TURP syndrome",
+    "back": "Absorbed irrigation → fluid overload and electrolyte problems."
+  },
+  {
+    "id": "POS-F-0025",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "kind": "fact",
+    "front": "Drug used on the field",
+    "back": "Amount received − amount left = amount used; the circulator documents it."
+  },
+  {
+    "id": "POS-F-0026",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "kind": "fact",
+    "front": "Contrast media",
+    "back": "Total recorded: kidney effects and allergic reactions."
+  },
+  {
+    "id": "POS-F-0027",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "kind": "fact",
+    "front": "QBL from sponges",
+    "back": "Wet weight − dry weight (g) ≈ mL of blood."
+  },
+  {
+    "id": "POS-F-0028",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "kind": "fact",
+    "front": "QBL from suction",
+    "back": "Canister volume − irrigation used."
+  },
+  {
+    "id": "POS-F-0029",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "kind": "fact",
+    "front": "QBL in cesarean delivery",
+    "back": "Suction amniotic fluid separately before the placenta."
+  },
+  {
+    "id": "POS-F-0030",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "kind": "fact",
+    "front": "Why QBL, not visual estimate",
+    "back": "Measuring is more accurate; eyeballing often underestimates large losses."
+  },
+  {
+    "id": "POS-F-0031",
+    "category": "postop",
+    "subtopic": "I.C.6",
+    "kind": "fact",
+    "front": "Returning a patient to supine",
+    "back": "Slowly, to avoid hypotension and joint or nerve strain."
+  },
+  {
+    "id": "POS-F-0032",
+    "category": "postop",
+    "subtopic": "I.C.6",
+    "kind": "fact",
+    "front": "Removing positioning devices",
+    "back": "Inspect the skin underneath; enough staff to turn safely."
+  },
+  {
+    "id": "POS-F-0033",
+    "category": "postop",
+    "subtopic": "I.C.6",
+    "kind": "term",
+    "front": "Abduction pillow",
+    "back": "Between the legs after posterior hip arthroplasty to help prevent dislocation."
+  },
+  {
+    "id": "POS-F-0034",
+    "category": "postop",
+    "subtopic": "I.C.6",
+    "kind": "fact",
+    "front": "Safety strap at the end of a case",
+    "back": "Removed just before transfer to the stretcher."
+  },
+  {
+    "id": "POS-F-0035",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "kind": "fact",
+    "front": "Lines and drains in transfer",
+    "back": "Gather and protect them; move them with the patient."
+  },
+  {
+    "id": "POS-F-0036",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "kind": "fact",
+    "front": "Urinary drainage bag",
+    "back": "Below bladder level."
+  },
+  {
+    "id": "POS-F-0037",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "kind": "fact",
+    "front": "After moving to the stretcher",
+    "back": "Side rails up, warm blankets, never left alone."
+  },
+  {
+    "id": "POS-F-0038",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "kind": "fact",
+    "front": "Prone patient to stretcher",
+    "back": "Log-roll supine onto the stretcher with the spine aligned."
+  },
+  {
+    "id": "POS-F-0039",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "kind": "fact",
+    "front": "External fixator",
+    "back": "Support the limb and frame together; never lift by the frame."
+  },
+  {
+    "id": "POS-F-0040",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "kind": "fact",
+    "front": "PACU handoff",
+    "back": "Given by anesthesia and the circulator."
+  },
+  {
+    "id": "POS-F-0041",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "kind": "fact",
+    "front": "Sharps container fill level",
+    "back": "Replace at the fill line (about three-quarters full)."
+  },
+  {
+    "id": "POS-F-0042",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "kind": "fact",
+    "front": "Recapping needles",
+    "back": "Never two-handed: one-handed scoop or a safety device."
+  },
+  {
+    "id": "POS-F-0043",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "kind": "fact",
+    "front": "Needlestick",
+    "back": "Wash with soap and water; report immediately."
+  },
+  {
+    "id": "POS-F-0044",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "kind": "fact",
+    "front": "Broken ampules",
+    "back": "Sharps container."
+  },
+  {
+    "id": "POS-F-0045",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "kind": "term",
+    "front": "Regulated medical waste (red bag)",
+    "back": "Items that would release blood or OPIM if squeezed."
+  },
+  {
+    "id": "POS-F-0046",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "kind": "fact",
+    "front": "Clean paper wrappers",
+    "back": "Regular waste or recycling."
+  },
+  {
+    "id": "POS-F-0047",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "kind": "fact",
+    "front": "Soiled linen",
+    "back": "Bag at the point of use; minimal handling; no shaking."
+  },
+  {
+    "id": "POS-F-0048",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "kind": "fact",
+    "front": "Chemotherapy waste",
+    "back": "Designated hazardous drug containers."
+  },
+  {
+    "id": "POS-F-0049",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "kind": "fact",
+    "front": "Suction fluid disposal",
+    "back": "Closed system or solidifier per policy."
+  },
+  {
+    "id": "POS-F-0050",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "kind": "term",
+    "front": "Debrief / sign-out",
+    "back": "End of case, before the patient leaves: procedure, counts, specimen labels, equipment problems, recovery concerns."
+  },
+  {
+    "id": "POS-F-0051",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "kind": "fact",
+    "front": "Equipment problem noticed in a case",
+    "back": "Raise it at the debrief so it is fixed."
+  },
+  {
+    "id": "POS-F-0052",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "kind": "fact",
+    "front": "Preference card differences",
+    "back": "Raise them at the debrief so the card is updated."
+  },
+  {
+    "id": "POS-F-0053",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "kind": "fact",
+    "front": "Specimen labels at sign-out",
+    "back": "Read aloud: patient, specimen, side."
+  },
+  {
+    "id": "POS-F-0054",
+    "category": "postop",
+    "subtopic": "I.C.11",
+    "kind": "fact",
+    "front": "When turnover cleaning starts",
+    "back": "After the patient leaves the room."
+  },
+  {
+    "id": "POS-F-0055",
+    "category": "postop",
+    "subtopic": "I.C.11",
+    "kind": "fact",
+    "front": "Turnover cleaning",
+    "back": "Patient-zone surfaces, floor around the table, spills, kick buckets; contact times kept."
+  },
+  {
+    "id": "POS-F-0056",
+    "category": "postop",
+    "subtopic": "I.C.11",
+    "kind": "fact",
+    "front": "Turnover in a hurry",
+    "back": "Work fast but never skip steps or contact times."
+  },
+  {
+    "id": "POS-F-0057",
+    "category": "postop",
+    "subtopic": "I.C.12",
+    "kind": "fact",
+    "front": "Closed suction system",
+    "back": "Drained and rinsed at its docking station; less splash exposure."
+  },
+  {
+    "id": "POS-F-0058",
+    "category": "postop",
+    "subtopic": "I.C.12",
+    "kind": "fact",
+    "front": "Docking error",
+    "back": "Follow the IFU troubleshooting; report; never pour out by hand."
+  },
+  {
+    "id": "POS-F-0059",
+    "category": "postop",
+    "subtopic": "I.C.13",
+    "kind": "fact",
+    "front": "Unopened, intact supplies",
+    "back": "Checked and returned to storage (unless isolation policy says no)."
+  },
+  {
+    "id": "POS-F-0060",
+    "category": "postop",
+    "subtopic": "I.C.13",
+    "kind": "fact",
+    "front": "Dropped package",
+    "back": "Follow policy; if in doubt, not returned as sterile."
+  },
+  {
+    "id": "POS-F-0061",
+    "category": "postop",
+    "subtopic": "I.C.14",
+    "kind": "fact",
+    "front": "Equipment OR staff wipe",
+    "back": "ESU, warmers, monitors, keyboards, cords near the patient."
+  },
+  {
+    "id": "POS-F-0062",
+    "category": "postop",
+    "subtopic": "I.C.14",
+    "kind": "fact",
+    "front": "Electronics",
+    "back": "Approved disinfectant wipes; never spray liquid into them."
+  },
+  {
+    "id": "POS-F-0063",
+    "category": "postop",
+    "subtopic": "I.C.14",
+    "kind": "fact",
+    "front": "Anesthesia machine",
+    "back": "Cleaned between cases, usually by anesthesia staff per policy."
+  },
+  {
+    "id": "POS-F-0064",
+    "category": "postop",
+    "subtopic": "I.C.15",
+    "kind": "fact",
+    "front": "Robot console and video tower",
+    "back": "Wipe high-touch areas with products approved in the IFU."
+  },
+  {
+    "id": "POS-F-0065",
+    "category": "postop",
+    "subtopic": "I.C.16",
+    "kind": "fact",
+    "front": "Resetting the room",
+    "back": "Clean linen, standard positioning items, new suction canister and tubing, standard layout."
+  },
+  {
+    "id": "POS-F-0066",
+    "category": "postop",
+    "subtopic": "I.C.16",
+    "kind": "fact",
+    "front": "Before the next patient enters",
+    "back": "Cleaning complete and surfaces dry."
+  },
+  {
+    "id": "POS-F-0067",
+    "category": "postop",
+    "subtopic": "I.C.16",
+    "kind": "fact",
+    "front": "Next case needs special positioning",
+    "back": "Set out its positioning devices during reset."
+  },
+  {
+    "id": "POS-F-0068",
+    "category": "postop",
+    "subtopic": "I.C.17",
+    "kind": "fact",
+    "front": "Expired sterile item",
+    "back": "Removed from stock for reprocessing or disposal."
+  },
+  {
+    "id": "POS-F-0069",
+    "category": "postop",
+    "subtopic": "I.C.17",
+    "kind": "fact",
+    "front": "Torn wrapper in storage",
+    "back": "Reprocess and report the cause."
+  },
+  {
+    "id": "POS-F-0070",
+    "category": "postop",
+    "subtopic": "I.C.17",
+    "kind": "fact",
+    "front": "New stock",
+    "back": "Placed behind older stock (first in, first out)."
+  },
+  {
+    "id": "POS-F-0071",
+    "category": "postop",
+    "subtopic": "I.C.17",
+    "kind": "fact",
+    "front": "Low stock found",
+    "back": "Report early so it is reordered."
+  },
+  {
+    "id": "POS-F-0072",
+    "category": "postop",
+    "subtopic": "I.C.18",
+    "kind": "fact",
+    "front": "End of the day",
+    "back": "Terminal cleaning, then restock and organize every room to par."
+  },
+  {
+    "id": "POS-F-0073",
+    "category": "postop",
+    "subtopic": "I.C.18",
+    "kind": "fact",
+    "front": "Repeated midday shortage",
+    "back": "Report it so the par level is reviewed."
+  },
+  {
+    "id": "POS-F-0074",
+    "category": "postop",
+    "subtopic": "I.C.18",
+    "kind": "fact",
+    "front": "Heavy supplies",
+    "back": "Lower shelves."
+  },
+  {
+    "id": "POS-F-0075",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "kind": "fact",
+    "front": "Who totals QBL",
+    "back": "The circulator, using the scrub’s irrigation and sponge information."
+  },
+  {
+    "id": "POS-F-0076",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "kind": "fact",
+    "front": "Disposable sharps from trays",
+    "back": "Removed by the user at the point of use, before decontamination."
+  },
+  {
+    "id": "POS-F-0077",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "kind": "fact",
+    "front": "Waste bags",
+    "back": "Don’t overfill: they split and leak."
+  },
+  {
+    "id": "POS-F-0078",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "kind": "fact",
+    "front": "Why everyone speaks at debrief",
+    "back": "Each person may have seen a risk the others missed."
   }
 ]

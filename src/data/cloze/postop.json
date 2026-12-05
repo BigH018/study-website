@@ -33,5 +33,389 @@
       "inwards"
     ],
     "explanation": "This contains contamination and protects the dressing."
+  },
+  {
+    "id": "POS-C-0004",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "text": "Drapes are removed only after the dressing is on and the final ___ is correct.",
+    "answers": [
+      "count"
+    ],
+    "explanation": "Nothing can be lost in the drapes."
+  },
+  {
+    "id": "POS-C-0005",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "text": "The sterile setup is kept until the patient leaves the ___.",
+    "answers": [
+      "room",
+      "OR"
+    ],
+    "explanation": "In case of emergency re-entry."
+  },
+  {
+    "id": "POS-C-0006",
+    "category": "postop",
+    "subtopic": "I.C.2",
+    "text": "Blood and prep solution are removed with warm, ___ cloths.",
+    "answers": [
+      "moist",
+      "damp",
+      "wet"
+    ],
+    "explanation": "Then the skin is patted dry."
+  },
+  {
+    "id": "POS-C-0007",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "text": "A growing, tense swelling near the incision may be a ___.",
+    "answers": [
+      "hematoma"
+    ],
+    "explanation": "Report it to the surgeon."
+  },
+  {
+    "id": "POS-C-0008",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "text": "Hives with a falling blood pressure suggest ___.",
+    "answers": [
+      "anaphylaxis"
+    ],
+    "explanation": "An emergency; latex or drugs are common causes."
+  },
+  {
+    "id": "POS-C-0009",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "text": "A core temperature below 36 °C is called ___.",
+    "answers": [
+      "hypothermia"
+    ],
+    "explanation": "Report it and actively warm the patient."
+  },
+  {
+    "id": "POS-C-0010",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "text": "The amount of irrigation used is subtracted from the ___ total when calculating blood loss.",
+    "answers": [
+      "suction",
+      "canister"
+    ],
+    "explanation": "Otherwise blood loss is overestimated."
+  },
+  {
+    "id": "POS-C-0011",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "text": "Absorbed irrigation during a TURP can cause fluid ___.",
+    "answers": [
+      "overload"
+    ],
+    "explanation": "And electrolyte problems (TURP syndrome)."
+  },
+  {
+    "id": "POS-C-0012",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "text": "During hysteroscopy, fluid in minus fluid out is called the fluid ___.",
+    "answers": [
+      "deficit"
+    ],
+    "explanation": "It is monitored and reported."
+  },
+  {
+    "id": "POS-C-0013",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "text": "Blood loss in sponges = wet weight minus ___ weight.",
+    "answers": [
+      "dry"
+    ],
+    "explanation": "1 g ≈ 1 mL."
+  },
+  {
+    "id": "POS-C-0014",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "text": "In a cesarean delivery, ___ fluid is suctioned separately before the placenta.",
+    "answers": [
+      "amniotic"
+    ],
+    "explanation": "So it is not counted as blood."
+  },
+  {
+    "id": "POS-C-0015",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "text": "Measuring blood loss by weighing and measuring is called ___ blood loss.",
+    "answers": [
+      "quantitative"
+    ],
+    "explanation": "QBL is more accurate than visual estimation."
+  },
+  {
+    "id": "POS-C-0016",
+    "category": "postop",
+    "subtopic": "I.C.6",
+    "text": "An ___ pillow is placed between the legs after posterior hip arthroplasty.",
+    "answers": [
+      "abduction"
+    ],
+    "explanation": "It helps prevent dislocation."
+  },
+  {
+    "id": "POS-C-0017",
+    "category": "postop",
+    "subtopic": "I.C.6",
+    "text": "Patients are returned to supine ___ to avoid a drop in blood pressure.",
+    "answers": [
+      "slowly"
+    ],
+    "explanation": "Rapid repositioning shifts blood volume."
+  },
+  {
+    "id": "POS-C-0018",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "text": "The urinary drainage bag is kept below the level of the ___.",
+    "answers": [
+      "bladder"
+    ],
+    "explanation": "To prevent backflow."
+  },
+  {
+    "id": "POS-C-0019",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "text": "After spine surgery in prone position, the patient is ___-rolled onto the stretcher.",
+    "answers": [
+      "log"
+    ],
+    "explanation": "Keeping the spine aligned."
+  },
+  {
+    "id": "POS-C-0020",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "text": "After transfer, the stretcher side ___ are raised.",
+    "answers": [
+      "rails"
+    ],
+    "explanation": "To prevent falls."
+  },
+  {
+    "id": "POS-C-0021",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "text": "The PACU handoff is given by anesthesia and the ___.",
+    "answers": [
+      "circulator",
+      "circulating nurse"
+    ],
+    "explanation": "The scrub may add information."
+  },
+  {
+    "id": "POS-C-0022",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "text": "Sharps containers are replaced when they are about three-___ full.",
+    "answers": [
+      "quarters",
+      "quarter"
+    ],
+    "explanation": "At the fill line."
+  },
+  {
+    "id": "POS-C-0023",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "text": "Needles are never recapped with ___ hands.",
+    "answers": [
+      "two",
+      "both"
+    ],
+    "explanation": "Use a one-handed scoop or a safety device."
+  },
+  {
+    "id": "POS-C-0024",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "text": "After a needlestick, wash the area with soap and ___ and report it.",
+    "answers": [
+      "water"
+    ],
+    "explanation": "Prompt reporting allows prophylaxis if needed."
+  },
+  {
+    "id": "POS-C-0025",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "text": "Items that would release blood if squeezed go in a ___ bag.",
+    "answers": [
+      "red",
+      "biohazard"
+    ],
+    "explanation": "Regulated medical waste."
+  },
+  {
+    "id": "POS-C-0026",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "text": "Chemotherapy waste goes in designated hazardous ___ containers.",
+    "answers": [
+      "drug"
+    ],
+    "explanation": "Not regular red bags."
+  },
+  {
+    "id": "POS-C-0027",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "text": "Soiled linen is bagged at the point of ___.",
+    "answers": [
+      "use"
+    ],
+    "explanation": "With minimal handling."
+  },
+  {
+    "id": "POS-C-0028",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "text": "The end-of-case debrief is also called the ___-out.",
+    "answers": [
+      "sign"
+    ],
+    "explanation": "From the WHO Surgical Safety Checklist."
+  },
+  {
+    "id": "POS-C-0029",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "text": "Specimen labels are read ___ at sign-out.",
+    "answers": [
+      "aloud",
+      "out loud"
+    ],
+    "explanation": "To catch labeling errors."
+  },
+  {
+    "id": "POS-C-0030",
+    "category": "postop",
+    "subtopic": "I.C.11",
+    "text": "Turnover cleaning starts after the patient has ___ the room.",
+    "answers": [
+      "left"
+    ],
+    "explanation": "Never around the patient."
+  },
+  {
+    "id": "POS-C-0031",
+    "category": "postop",
+    "subtopic": "I.C.11",
+    "text": "Disinfectants must stay wet for their full contact ___.",
+    "answers": [
+      "time"
+    ],
+    "explanation": "Even when the turnover is rushed."
+  },
+  {
+    "id": "POS-C-0032",
+    "category": "postop",
+    "subtopic": "I.C.12",
+    "text": "Closed suction systems are emptied at their ___ station.",
+    "answers": [
+      "docking"
+    ],
+    "explanation": "This limits splash exposure."
+  },
+  {
+    "id": "POS-C-0033",
+    "category": "postop",
+    "subtopic": "I.C.13",
+    "text": "Unopened, intact supplies can be returned to ___.",
+    "answers": [
+      "storage",
+      "stock"
+    ],
+    "explanation": "After checking their integrity."
+  },
+  {
+    "id": "POS-C-0034",
+    "category": "postop",
+    "subtopic": "I.C.14",
+    "text": "Electronic equipment is cleaned with approved wipes, never by ___ liquid into it.",
+    "answers": [
+      "spraying",
+      "pouring"
+    ],
+    "explanation": "Liquid can damage electronics."
+  },
+  {
+    "id": "POS-C-0035",
+    "category": "postop",
+    "subtopic": "I.C.15",
+    "text": "Robot consoles are cleaned only with products approved in the maker’s ___.",
+    "answers": [
+      "IFU",
+      "instructions"
+    ],
+    "explanation": "Instructions for use."
+  },
+  {
+    "id": "POS-C-0036",
+    "category": "postop",
+    "subtopic": "I.C.16",
+    "text": "At reset, a new suction canister and ___ are set up.",
+    "answers": [
+      "tubing"
+    ],
+    "explanation": "And suction is tested."
+  },
+  {
+    "id": "POS-C-0037",
+    "category": "postop",
+    "subtopic": "I.C.17",
+    "text": "New stock is placed ___ older stock.",
+    "answers": [
+      "behind"
+    ],
+    "explanation": "First in, first out."
+  },
+  {
+    "id": "POS-C-0038",
+    "category": "postop",
+    "subtopic": "I.C.17",
+    "text": "A sterile package with a torn wrapper is sent for ___.",
+    "answers": [
+      "reprocessing"
+    ],
+    "explanation": "And the cause is reported."
+  },
+  {
+    "id": "POS-C-0039",
+    "category": "postop",
+    "subtopic": "I.C.18",
+    "text": "At the end of the day, each room is restocked to its ___ levels.",
+    "answers": [
+      "par"
+    ],
+    "explanation": "So the next day starts ready."
+  },
+  {
+    "id": "POS-C-0040",
+    "category": "postop",
+    "subtopic": "I.C.18",
+    "text": "Heavy supplies are stored on ___ shelves.",
+    "answers": [
+      "lower",
+      "low",
+      "bottom"
+    ],
+    "explanation": "To prevent lifting injuries."
   }
 ]
