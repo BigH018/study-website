@@ -51,6 +51,14 @@ export function author(category, { outDir, stateFile, initialKeys = [0, 0, 0, 0]
         reference: x.reference,
       };
     });
+    if (process.env.SHOW_LONGEST) {
+      // List the questions whose key is the unique longest option, with how many chars a distractor must gain.
+      Q.forEach((x, i) => {
+        const L = x.opts.map((o) => o.length);
+        const maxD = Math.max(L[1], L[2], L[3]);
+        if (L[0] > maxD) console.log(`  #${i} ${x.subtopic} key+${L[0] - maxD}: ${x.stem.slice(0, 70)}`);
+      });
+    }
     const file = join(outDir, `${batchName}.json`);
     writeFileSync(file, JSON.stringify(items, null, 2));
     state.keys = counts;
