@@ -710,14 +710,14 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
 | Category | Questions (current / target) | Flashcards (current / ~target) | Cloze (current / ~40) | Match sets | Notes | ECO leaf codes covered |
 |---|---|---|---|---|---|---|
 | preop | 3 / 200 | 3 / 120 | 3 / 40 | 1 | stub | 3 / 27 |
-| intraop | 550 / 550 | 3 / 150 | 3 / 40 | 1 | stub | 29 / 29 |
+| intraop | 550 / 550 | 190 / 150 | 3 / 40 | 1 | stub | 29 / 29 |
 | postop | 3 / 120 | 3 / 80 | 3 / 40 | 1 | stub | 3 / 18 |
 | admin | 3 / 100 | 3 / 80 | 3 / 40 | 1 | stub | 3 / 13 |
 | equipment | 3 / 180 | 3 / 120 | 3 / 40 | 1 | stub | 3 / 8 |
 | anatomy | 3 / 200 | 3 / 150 | 3 / 40 | 1 | stub | 3 / 33 |
 | micro | **80 / 80** ✓ reviewed | 84 / 80 ✓ | 43 / 40 ✓ | 5 ✓ | ✓ full, reviewed | **6 / 6** |
 | pharm | 3 / 80 | 3 / 100 | 3 / 40 | 1 | stub | 3 / 5 |
-| **Total** | **648 / 1510** | **105 / ~1000** | **64 / 320** | **12** | **1 / 8 full** | **53 / 139** (question coverage) |
+| **Total** | **648 / 1510** | **292 / ~1000** | **64 / 320** | **12** | **1 / 8 full** | **53 / 139** (question coverage) |
 
 Case walkthroughs: 2 / ~10 (CASE-001 lap chole, CASE-002 C-section; 5 steps each).
 The 24 Stage 1 sample questions (and the sample cards, cloze, match sets and cases) **are kept as real content** (Harry, 2026-12-05). They count toward targets, must pass the finished validator (delete any that fail), and go through Stage 4 review like everything else.

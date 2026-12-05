@@ -22,5 +22,1508 @@
     "kind": "instrument",
     "front": "Poole suction tip",
     "back": "Abdominal suction with a perforated outer sleeve, which stops bowel or omentum being sucked in. Used for large volumes of fluid."
+  },
+  {
+    "id": "INT-F-0004",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "#10 blade",
+    "back": "Large curved blade on a #3 handle. Used for most skin incisions.",
+    "extra": "Blades 10, 11, 12 and 15 fit #3 and #7 handles."
+  },
+  {
+    "id": "INT-F-0005",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "#11 blade",
+    "back": "Pointed stab blade. Used for stab incisions: drain sites, trocar sites, arteriotomy."
+  },
+  {
+    "id": "INT-F-0006",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "#15 blade",
+    "back": "Small curved blade for short, fine incisions (plastics, pediatrics, vascular)."
+  },
+  {
+    "id": "INT-F-0007",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "#20 blade",
+    "back": "Large blade that fits the #4 handle. Used for big incisions and heavy tissue.",
+    "extra": "#4 handle takes blades 20–25."
+  },
+  {
+    "id": "INT-F-0008",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "#12 blade",
+    "back": "Hooked, sickle-shaped blade, used for special tasks such as in the mouth and throat."
+  },
+  {
+    "id": "INT-F-0009",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Curved Mayo scissors",
+    "back": "Heavy scissors for cutting tough tissue such as fascia and muscle."
+  },
+  {
+    "id": "INT-F-0010",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Straight Mayo scissors",
+    "back": "Suture scissors. Kept for cutting suture so tissue scissors stay sharp."
+  },
+  {
+    "id": "INT-F-0011",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Potts scissors",
+    "back": "Fine angled scissors used to extend an arteriotomy."
+  },
+  {
+    "id": "INT-F-0012",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Jorgenson scissors",
+    "back": "Heavy, sharply curved scissors used on the vaginal cuff during hysterectomy."
+  },
+  {
+    "id": "INT-F-0013",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Iris scissors",
+    "back": "Small, fine scissors for delicate work (eye, plastics)."
+  },
+  {
+    "id": "INT-F-0014",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Lister bandage scissors",
+    "back": "Blunt-tipped scissors for cutting dressings without injuring skin."
+  },
+  {
+    "id": "INT-F-0015",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Stevens tenotomy scissors",
+    "back": "Fine, delicate scissors used for small dissection (eye, plastics, hand)."
+  },
+  {
+    "id": "INT-F-0016",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Allis clamp",
+    "back": "Grasps tissue edges with rows of short teeth. Slightly traumatic.",
+    "extra": "Allis = \"a little traumatic\"; Babcock = \"bowel-safe\"."
+  },
+  {
+    "id": "INT-F-0017",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Babcock clamp",
+    "back": "Atraumatic clamp with rounded, fenestrated jaws for tubular structures: bowel, appendix, fallopian tube."
+  },
+  {
+    "id": "INT-F-0018",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Adson forceps (with teeth)",
+    "back": "Small toothed tissue forceps used to hold skin edges."
+  },
+  {
+    "id": "INT-F-0019",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "DeBakey forceps",
+    "back": "Atraumatic tissue forceps with fine longitudinal grooves, for vessels and bowel."
+  },
+  {
+    "id": "INT-F-0020",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Ferris Smith forceps",
+    "back": "Heavy toothed tissue forceps for fascia and tough tissue."
+  },
+  {
+    "id": "INT-F-0021",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Russian forceps",
+    "back": "Heavy forceps with broad, rounded tips for grasping bulky tissue."
+  },
+  {
+    "id": "INT-F-0022",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Bayonet forceps",
+    "back": "Forceps with an offset handle so the hand stays out of view in narrow fields (neuro, nasal)."
+  },
+  {
+    "id": "INT-F-0023",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Sponge forceps (Foerster)",
+    "back": "Ring forceps that hold a folded sponge for prepping or as a \"sponge stick\" in deep areas."
+  },
+  {
+    "id": "INT-F-0024",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Backhaus towel clip",
+    "back": "Penetrating towel clip with sharp points. Tips are contaminated once through a drape."
+  },
+  {
+    "id": "INT-F-0025",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Mosquito (Halsted) hemostat",
+    "back": "Smallest hemostat, with fine jaws, for tiny superficial vessels."
+  },
+  {
+    "id": "INT-F-0026",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Crile hemostat",
+    "back": "Curved or straight hemostat with transverse serrations along the WHOLE jaw.",
+    "extra": "Crile = complete; Kelly = half."
+  },
+  {
+    "id": "INT-F-0027",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Kelly hemostat",
+    "back": "Hemostat with transverse serrations on the DISTAL HALF of the jaw only."
+  },
+  {
+    "id": "INT-F-0028",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Rochester-Pean clamp",
+    "back": "Large, heavy hemostat for big pedicles and heavy tissue."
+  },
+  {
+    "id": "INT-F-0029",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Mixter (right-angle) clamp",
+    "back": "Dissects behind structures and passes ties around vessels and ducts."
+  },
+  {
+    "id": "INT-F-0030",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Heaney clamp",
+    "back": "Heavy clamp with teeth at the tip for large gyn pedicles (hysterectomy)."
+  },
+  {
+    "id": "INT-F-0031",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Satinsky clamp",
+    "back": "Side-biting vascular clamp that partially occludes a large vessel (e.g., aorta) so flow continues."
+  },
+  {
+    "id": "INT-F-0032",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Bulldog clamp",
+    "back": "Small spring-loaded atraumatic clamp for temporary occlusion of small vessels."
+  },
+  {
+    "id": "INT-F-0033",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Doyen intestinal clamp",
+    "back": "Non-crushing bowel clamp with long flexible jaws; goes on the bowel that stays."
+  },
+  {
+    "id": "INT-F-0034",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Payr clamp",
+    "back": "Crushing bowel clamp; goes on the segment being removed."
+  },
+  {
+    "id": "INT-F-0035",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Duval lung clamp",
+    "back": "Atraumatic clamp with triangular jaws for holding lung tissue."
+  },
+  {
+    "id": "INT-F-0036",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Mayo-Hegar needle holder",
+    "back": "Standard general-purpose needle holder."
+  },
+  {
+    "id": "INT-F-0037",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Castroviejo needle holder",
+    "back": "Spring-handled micro needle holder for 8-0 to 10-0 sutures."
+  },
+  {
+    "id": "INT-F-0038",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Webster needle holder",
+    "back": "Small, fine needle holder for small sutures (plastics)."
+  },
+  {
+    "id": "INT-F-0039",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Heaney needle holder",
+    "back": "Curved-jaw needle holder for deep pelvic sutures (gyn)."
+  },
+  {
+    "id": "INT-F-0040",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "fact",
+    "front": "Gold handles on scissors or needle holders",
+    "back": "Tungsten carbide inserts: longer-lasting, better grip.",
+    "extra": "Black handles usually mean \"supercut\" scissors."
+  },
+  {
+    "id": "INT-F-0041",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Yankauer suction tip",
+    "back": "Rigid, large-bore tip for the mouth and throat and superficial wounds."
+  },
+  {
+    "id": "INT-F-0042",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Frazier suction tip",
+    "back": "Fine angled tip with a thumb port to vary suction. Used in neuro and ENT; has a stylet to clear clots."
+  },
+  {
+    "id": "INT-F-0043",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Senn retractor",
+    "back": "Small double-ended handheld retractor (rake one end, blade the other) for superficial tissue."
+  },
+  {
+    "id": "INT-F-0044",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Army-Navy retractor",
+    "back": "Double-ended handheld retractor with right-angle blades for superficial layers."
+  },
+  {
+    "id": "INT-F-0045",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Deaver retractor",
+    "back": "Large curved handheld retractor for deep abdominal or chest work (e.g., liver)."
+  },
+  {
+    "id": "INT-F-0046",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Richardson retractor",
+    "back": "Handheld right-angle abdominal wall retractor."
+  },
+  {
+    "id": "INT-F-0047",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Weitlaner retractor",
+    "back": "Small self-retaining retractor with toothed blades and a ratchet."
+  },
+  {
+    "id": "INT-F-0048",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Gelpi retractor",
+    "back": "Self-retaining retractor with single sharp points (spine, ortho)."
+  },
+  {
+    "id": "INT-F-0049",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Balfour retractor",
+    "back": "Self-retaining abdominal retractor with side blades and a removable center (bladder) blade."
+  },
+  {
+    "id": "INT-F-0050",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Bookwalter retractor",
+    "back": "Table-mounted ring retractor: post on the table rail, ring and adjustable blades."
+  },
+  {
+    "id": "INT-F-0051",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Finochietto retractor",
+    "back": "Self-retaining rib spreader for thoracotomy."
+  },
+  {
+    "id": "INT-F-0052",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Bailey rib approximator",
+    "back": "Brings the ribs together at the end of a thoracotomy."
+  },
+  {
+    "id": "INT-F-0053",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Kerrison rongeur",
+    "back": "Punch rongeur with a footplate that bites small, controlled pieces of bone near the dura (spine)."
+  },
+  {
+    "id": "INT-F-0054",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Leksell rongeur",
+    "back": "Heavy double-action rongeur for biting larger pieces of bone (e.g., spinous processes)."
+  },
+  {
+    "id": "INT-F-0055",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Pituitary rongeur",
+    "back": "Grasps and removes disc material during discectomy."
+  },
+  {
+    "id": "INT-F-0056",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Cobb elevator",
+    "back": "Broad periosteal elevator that strips paraspinal muscle from bone."
+  },
+  {
+    "id": "INT-F-0057",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Freer elevator",
+    "back": "Small, thin double-ended elevator for fine dissection off bone."
+  },
+  {
+    "id": "INT-F-0058",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Penfield dissector",
+    "back": "Neuro dissector (#1–#5) for separating dura from bone and delicate dissection."
+  },
+  {
+    "id": "INT-F-0059",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Curette",
+    "back": "Spoon-shaped scraper used to remove tissue from bone or a cavity."
+  },
+  {
+    "id": "INT-F-0060",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Osteotome vs chisel",
+    "back": "Osteotome: bevelled on both sides (cuts through bone). Chisel: bevelled on one side (shaves bone)."
+  },
+  {
+    "id": "INT-F-0061",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Hohmann retractor",
+    "back": "Narrow retractor with a pointed tip that levers around bone (hip, knee)."
+  },
+  {
+    "id": "INT-F-0062",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Depth gauge",
+    "back": "Measures a drilled hole so the correct screw length is chosen.",
+    "extra": "Drill → measure → tap → screw."
+  },
+  {
+    "id": "INT-F-0063",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Hegar dilators",
+    "back": "Graduated dilators for the cervix."
+  },
+  {
+    "id": "INT-F-0064",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Bakes dilators",
+    "back": "Malleable olive-tipped dilators for the common bile duct."
+  },
+  {
+    "id": "INT-F-0065",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Uterine sound",
+    "back": "Graduated probe that measures uterine depth and direction before dilation."
+  },
+  {
+    "id": "INT-F-0066",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Single-tooth tenaculum",
+    "back": "Grasps and steadies the cervix."
+  },
+  {
+    "id": "INT-F-0067",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Randall stone forceps",
+    "back": "Curved forceps for grasping kidney stones."
+  },
+  {
+    "id": "INT-F-0068",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Veress needle",
+    "back": "Spring-loaded needle with a blunt stylet, used to insufflate CO₂ in closed laparoscopic entry."
+  },
+  {
+    "id": "INT-F-0069",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Hasson trocar",
+    "back": "Blunt trocar placed by open cut-down (open entry) under direct vision."
+  },
+  {
+    "id": "INT-F-0070",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Maryland dissector",
+    "back": "Fine curved laparoscopic dissector (e.g., Calot’s triangle)."
+  },
+  {
+    "id": "INT-F-0071",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Gigli saw",
+    "back": "Flexible wire saw passed between burr holes to cut the skull."
+  },
+  {
+    "id": "INT-F-0072",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Raney scalp clips",
+    "back": "Clips applied to scalp edges to control bleeding in craniotomy."
+  },
+  {
+    "id": "INT-F-0073",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Crowe-Davis mouth gag",
+    "back": "Holds the mouth open and the tongue down for tonsillectomy."
+  },
+  {
+    "id": "INT-F-0074",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "kind": "instrument",
+    "front": "Hill-Ferguson retractor",
+    "back": "Anal retractor for hemorrhoid and anorectal surgery."
+  },
+  {
+    "id": "INT-F-0075",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "fact",
+    "front": "USP suture sizes",
+    "back": "More zeros = finer suture (6-0 is finer than 2-0). Above 0, bigger numbers = heavier (#2 > #1)."
+  },
+  {
+    "id": "INT-F-0076",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "term",
+    "front": "Plain gut",
+    "back": "Natural absorbable suture; loses strength in about 7–10 days; digested by enzymes, so quite reactive."
+  },
+  {
+    "id": "INT-F-0077",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "term",
+    "front": "Chromic gut",
+    "back": "Gut treated with chromium salts: lasts a little longer and is less reactive than plain gut."
+  },
+  {
+    "id": "INT-F-0078",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "term",
+    "front": "Polyglactin 910 (Vicryl)",
+    "back": "Synthetic braided absorbable suture, absorbed by hydrolysis in about 2 months."
+  },
+  {
+    "id": "INT-F-0079",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "term",
+    "front": "Poliglecaprone 25 (Monocryl)",
+    "back": "Synthetic absorbable monofilament; loses strength fast. Common for subcuticular skin closure."
+  },
+  {
+    "id": "INT-F-0080",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "term",
+    "front": "Polydioxanone (PDS)",
+    "back": "Long-lasting absorbable monofilament; holds strength for weeks. Common for fascia."
+  },
+  {
+    "id": "INT-F-0081",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "term",
+    "front": "Silk",
+    "back": "Natural braided suture classed as nonabsorbable. Handles and ties very well, but reactive and degrades slowly."
+  },
+  {
+    "id": "INT-F-0082",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "term",
+    "front": "Nylon (Ethilon)",
+    "back": "Nonabsorbable monofilament with memory. Standard for removable skin sutures."
+  },
+  {
+    "id": "INT-F-0083",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "term",
+    "front": "Polypropylene (Prolene)",
+    "back": "Nonabsorbable, inert monofilament. Standard for vascular anastomoses and mesh fixation."
+  },
+  {
+    "id": "INT-F-0084",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "term",
+    "front": "Braided polyester (Ethibond)",
+    "back": "Strong permanent braided suture, used with pledgets for heart valves."
+  },
+  {
+    "id": "INT-F-0085",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "term",
+    "front": "Stainless steel wire",
+    "back": "Strongest suture; used for sternal closure."
+  },
+  {
+    "id": "INT-F-0086",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "term",
+    "front": "Capillarity",
+    "back": "Wicking of fluid (and bacteria) along a suture strand. High in braided sutures."
+  },
+  {
+    "id": "INT-F-0087",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "term",
+    "front": "Suture memory",
+    "back": "A strand’s tendency to return to its packaged shape. High memory = more knot throws needed."
+  },
+  {
+    "id": "INT-F-0088",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "term",
+    "front": "Taper (round-body) needle",
+    "back": "Pierces and spreads tissue without cutting. For bowel, vessels, peritoneum."
+  },
+  {
+    "id": "INT-F-0089",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "term",
+    "front": "Reverse cutting needle",
+    "back": "Third cutting edge on the OUTER curve, so the suture is less likely to tear out. For skin."
+  },
+  {
+    "id": "INT-F-0090",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "term",
+    "front": "Conventional cutting needle",
+    "back": "Third cutting edge on the INNER curve, toward the wound edge."
+  },
+  {
+    "id": "INT-F-0091",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "term",
+    "front": "Blunt needle",
+    "back": "Rounded point that separates friable tissue (liver, kidney); also reduces needlesticks."
+  },
+  {
+    "id": "INT-F-0092",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "term",
+    "front": "Spatula needle",
+    "back": "Flat needle with side cutting edges that splits the layers of the eye."
+  },
+  {
+    "id": "INT-F-0093",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "term",
+    "front": "Swaged needle",
+    "back": "Needle permanently attached to the suture; a single strand passes through tissue (less trauma)."
+  },
+  {
+    "id": "INT-F-0094",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "term",
+    "front": "Retention sutures",
+    "back": "Heavy nonabsorbable sutures through all layers, tied over bolsters, to support wounds at risk of dehiscence."
+  },
+  {
+    "id": "INT-F-0095",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "kind": "term",
+    "front": "Pledget",
+    "back": "Small felt pad threaded on a suture to stop it cutting through fragile tissue."
+  },
+  {
+    "id": "INT-F-0096",
+    "category": "intraop",
+    "subtopic": "I.B.15",
+    "kind": "procedure",
+    "front": "Loading a curved needle",
+    "back": "Clamp the needle at the tip of the jaws, about one-third of the way from the swaged end."
+  },
+  {
+    "id": "INT-F-0097",
+    "category": "intraop",
+    "subtopic": "I.B.15",
+    "kind": "procedure",
+    "front": "Cutting a knot",
+    "back": "Slide the scissors down to the knot, tilt (turn) the blades, cut with the tips in view."
+  },
+  {
+    "id": "INT-F-0098",
+    "category": "intraop",
+    "subtopic": "I.B.15",
+    "kind": "term",
+    "front": "Tie on a pass",
+    "back": "A tie clamped in the tip of a long hemostat, passed around a deep vessel."
+  },
+  {
+    "id": "INT-F-0099",
+    "category": "intraop",
+    "subtopic": "I.B.15",
+    "kind": "term",
+    "front": "Stick tie (suture ligature)",
+    "back": "A tie on a needle passed through the vessel before tying, so it can’t slip off."
+  },
+  {
+    "id": "INT-F-0100",
+    "category": "intraop",
+    "subtopic": "I.B.15",
+    "kind": "term",
+    "front": "Following a running suture",
+    "back": "Keeping light tension on the strand as the surgeon sews, so it stays snug and out of the way."
+  },
+  {
+    "id": "INT-F-0101",
+    "category": "intraop",
+    "subtopic": "I.B.16",
+    "kind": "instrument",
+    "front": "TA stapler",
+    "back": "Linear stapler: places staggered rows of staples, no knife."
+  },
+  {
+    "id": "INT-F-0102",
+    "category": "intraop",
+    "subtopic": "I.B.16",
+    "kind": "instrument",
+    "front": "GIA stapler",
+    "back": "Linear cutting stapler: places rows of staples and cuts between them."
+  },
+  {
+    "id": "INT-F-0103",
+    "category": "intraop",
+    "subtopic": "I.B.16",
+    "kind": "instrument",
+    "front": "EEA (circular) stapler",
+    "back": "Creates circular end-to-end or end-to-side anastomoses; check both tissue donuts are complete."
+  },
+  {
+    "id": "INT-F-0104",
+    "category": "intraop",
+    "subtopic": "I.B.16",
+    "kind": "fact",
+    "front": "Why staples close in a \"B\" shape",
+    "back": "Tissue is compressed without cutting off its blood supply, so the edges heal."
+  },
+  {
+    "id": "INT-F-0105",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "kind": "drug",
+    "front": "Absorbable gelatin sponge (Gelfoam)",
+    "back": "Physical scaffold for clotting; can be soaked in thrombin or saline. Swells, so excess is removed near nerves."
+  },
+  {
+    "id": "INT-F-0106",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "kind": "drug",
+    "front": "Oxidized regenerated cellulose (Surgicel)",
+    "back": "Applied DRY. Acidic: inactivates thrombin and is bactericidal."
+  },
+  {
+    "id": "INT-F-0107",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "kind": "drug",
+    "front": "Microfibrillar collagen (Avitene)",
+    "back": "Attracts platelets. Handle with DRY gloves and instruments; it sticks to anything wet."
+  },
+  {
+    "id": "INT-F-0108",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "kind": "drug",
+    "front": "Topical thrombin",
+    "back": "Converts fibrinogen to fibrin. TOPICAL ONLY: never injected. Label \"topical\"."
+  },
+  {
+    "id": "INT-F-0109",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "kind": "drug",
+    "front": "Gelatin-thrombin matrix (Floseal)",
+    "back": "Flowable hemostat that works with the patient’s blood. Topical only; never into vessels."
+  },
+  {
+    "id": "INT-F-0110",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "kind": "drug",
+    "front": "Polysaccharide hemospheres (Arista)",
+    "back": "Plant-starch powder applied dry; concentrates clotting factors."
+  },
+  {
+    "id": "INT-F-0111",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "kind": "drug",
+    "front": "Fibrin sealant (Tisseel)",
+    "back": "Two components (fibrinogen + thrombin) combined only as they are applied."
+  },
+  {
+    "id": "INT-F-0112",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "kind": "drug",
+    "front": "Bone wax",
+    "back": "Beeswax-based mechanical seal for bleeding bone. Not absorbed; use sparingly."
+  },
+  {
+    "id": "INT-F-0113",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "kind": "fact",
+    "front": "Three methods of hemostasis",
+    "back": "Mechanical (clamps, ties, clips, pressure, bone wax), thermal (ESU, laser, ultrasonic, cryo), chemical (thrombin, epinephrine, hemostatic agents)."
+  },
+  {
+    "id": "INT-F-0114",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "kind": "fact",
+    "front": "Monopolar vs bipolar",
+    "back": "Monopolar: current through the patient to a dispersive pad. Bipolar: current only between the forceps tips, no pad."
+  },
+  {
+    "id": "INT-F-0115",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "kind": "fact",
+    "front": "Dispersive pad placement",
+    "back": "Clean, dry skin over a large muscle mass near the site; avoid bone, scars, hair, metal implants."
+  },
+  {
+    "id": "INT-F-0116",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "kind": "instrument",
+    "front": "Vessel sealer (e.g., LigaSure)",
+    "back": "Bipolar energy plus pressure fuses vessel walls; many have a built-in blade."
+  },
+  {
+    "id": "INT-F-0117",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "kind": "instrument",
+    "front": "Harmonic (ultrasonic) scalpel",
+    "back": "Cuts and coagulates by ultrasonic vibration. No current through the patient, but the blade gets hot."
+  },
+  {
+    "id": "INT-F-0118",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "kind": "instrument",
+    "front": "Argon beam coagulator",
+    "back": "Non-contact monopolar coagulation through argon gas, for broad oozing surfaces such as liver."
+  },
+  {
+    "id": "INT-F-0119",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "kind": "procedure",
+    "front": "Esmarch exsanguination",
+    "back": "Wrap the limb from distal to proximal to push blood out, then inflate the tourniquet."
+  },
+  {
+    "id": "INT-F-0120",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "kind": "instrument",
+    "front": "Peanut (Kittner) dissector",
+    "back": "Small rolled sponge on a clamp for blunt dissection and spot pressure. Counted."
+  },
+  {
+    "id": "INT-F-0121",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "kind": "fact",
+    "front": "Medication transfer to the field",
+    "back": "Scrub and circulator verify aloud: drug name, strength, amount, expiration. Label every container at once."
+  },
+  {
+    "id": "INT-F-0122",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "kind": "fact",
+    "front": "Unlabeled syringe on the field",
+    "back": "Discard it. Never guess what an unlabeled medication is."
+  },
+  {
+    "id": "INT-F-0123",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "kind": "drug",
+    "front": "Lidocaine (Xylocaine) with epinephrine",
+    "back": "Epinephrine causes vasoconstriction: longer anesthesia, less bleeding, slower absorption. Traditionally avoided in fingers and toes."
+  },
+  {
+    "id": "INT-F-0124",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "kind": "drug",
+    "front": "Normal saline 0.9%",
+    "back": "Isotonic; the routine wound and cavity irrigant."
+  },
+  {
+    "id": "INT-F-0125",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "kind": "drug",
+    "front": "Sterile water for irrigation",
+    "back": "Hypotonic: can make cells swell and burst (hemolysis) if absorbed."
+  },
+  {
+    "id": "INT-F-0126",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "kind": "drug",
+    "front": "Glycine 1.5% / sorbitol",
+    "back": "Non-conductive irrigants for monopolar resection (e.g., TURP). Absorption can cause hyponatremia."
+  },
+  {
+    "id": "INT-F-0127",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "kind": "drug",
+    "front": "Heparinized saline",
+    "back": "High-alert drug. Label with name and concentration (units/mL); report amounts used."
+  },
+  {
+    "id": "INT-F-0128",
+    "category": "intraop",
+    "subtopic": "I.B.19",
+    "kind": "fact",
+    "front": "Early local anesthetic toxicity",
+    "back": "Metallic taste, tinnitus, circumoral numbness, lightheadedness. Can progress to seizures and arrest."
+  },
+  {
+    "id": "INT-F-0129",
+    "category": "intraop",
+    "subtopic": "I.B.19",
+    "kind": "fact",
+    "front": "Blood loss in suction canisters",
+    "back": "Canister total minus irrigation used."
+  },
+  {
+    "id": "INT-F-0130",
+    "category": "intraop",
+    "subtopic": "I.B.19",
+    "kind": "fact",
+    "front": "Hysteroscopy fluid deficit",
+    "back": "Fluid in minus fluid out = absorbed fluid. Large deficits risk overload and hyponatremia."
+  },
+  {
+    "id": "INT-F-0131",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "kind": "procedure",
+    "front": "White balance",
+    "back": "Aim the scope at a white sponge with the light on and press the white-balance button, before insertion."
+  },
+  {
+    "id": "INT-F-0132",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "kind": "fact",
+    "front": "Preventing scope fogging",
+    "back": "Warm the scope tip (warm saline or warmer) or use anti-fog solution."
+  },
+  {
+    "id": "INT-F-0133",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "kind": "fact",
+    "front": "Light cable safety",
+    "back": "The cable tip gets hot enough to burn drapes. Put the light source on standby when the scope is out."
+  },
+  {
+    "id": "INT-F-0134",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "kind": "fact",
+    "front": "Laparoscopy insufflation",
+    "back": "CO₂ (non-flammable, absorbed quickly), usually about 12–15 mmHg in adults."
+  },
+  {
+    "id": "INT-F-0135",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "kind": "term",
+    "front": "Scope angle (0°, 30°, 70°)",
+    "back": "The direction of view at the tip. Rotate the light post to look around; keep the camera head level."
+  },
+  {
+    "id": "INT-F-0136",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "kind": "term",
+    "front": "Microscope objective lens",
+    "back": "Its focal length sets the working distance (e.g., 200–400 mm)."
+  },
+  {
+    "id": "INT-F-0137",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "kind": "term",
+    "front": "Phacoemulsification",
+    "back": "Ultrasonic handpiece that emulsifies the cataract while irrigating and aspirating."
+  },
+  {
+    "id": "INT-F-0138",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "kind": "fact",
+    "front": "Power drill safety",
+    "back": "Test away from the field, pass with the safety ON, irrigate to prevent thermal bone necrosis."
+  },
+  {
+    "id": "INT-F-0139",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "kind": "fact",
+    "front": "Laser safety",
+    "back": "Wavelength-specific eyewear for all, door sign, standby mode, wet sponges, low O₂, non-reflective instruments."
+  },
+  {
+    "id": "INT-F-0140",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "kind": "fact",
+    "front": "Robotic surgery roles",
+    "back": "Console surgeon is UNSTERILE; bedside assistant and scrub are sterile. Know emergency undocking."
+  },
+  {
+    "id": "INT-F-0141",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "kind": "term",
+    "front": "Midline (vertical) laparotomy",
+    "back": "Through the linea alba. Fast, bloodless, extendable: the trauma incision."
+  },
+  {
+    "id": "INT-F-0142",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "kind": "term",
+    "front": "McBurney incision",
+    "back": "Oblique muscle-splitting incision in the right lower quadrant for open appendectomy."
+  },
+  {
+    "id": "INT-F-0143",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "kind": "term",
+    "front": "Pfannenstiel incision",
+    "back": "Low transverse suprapubic incision for C-section and gyn surgery. Strong and cosmetic."
+  },
+  {
+    "id": "INT-F-0144",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "kind": "term",
+    "front": "Right subcostal (Kocher) incision",
+    "back": "Along the right costal margin: gallbladder and biliary tract.",
+    "extra": "Left subcostal: spleen."
+  },
+  {
+    "id": "INT-F-0145",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "kind": "term",
+    "front": "Chevron (bilateral subcostal) incision",
+    "back": "Wide upper abdominal exposure: liver transplant, pancreas."
+  },
+  {
+    "id": "INT-F-0146",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "kind": "term",
+    "front": "Median sternotomy",
+    "back": "Splits the sternum: heart and great vessels."
+  },
+  {
+    "id": "INT-F-0147",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "kind": "term",
+    "front": "Posterolateral thoracotomy",
+    "back": "Lateral position, through the rib space: lung surgery."
+  },
+  {
+    "id": "INT-F-0148",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "kind": "term",
+    "front": "Flank incision",
+    "back": "Lateral position, between the 12th rib and iliac crest: kidney."
+  },
+  {
+    "id": "INT-F-0149",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "kind": "term",
+    "front": "Thoracoabdominal incision",
+    "back": "Opens chest and abdomen together (e.g., esophagogastrectomy)."
+  },
+  {
+    "id": "INT-F-0150",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "kind": "term",
+    "front": "Paramedian incision",
+    "back": "Vertical incision a short distance lateral to the midline, through the rectus sheath."
+  },
+  {
+    "id": "INT-F-0151",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "kind": "fact",
+    "front": "Frozen section",
+    "back": "Send FRESH (no formalin) immediately; the pathologist freezes it in the lab."
+  },
+  {
+    "id": "INT-F-0152",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "kind": "fact",
+    "front": "Specimens never put in formalin",
+    "back": "Cultures, frozen sections, stones (sent dry), lymph nodes for lymphoma (fresh), washings (cytology)."
+  },
+  {
+    "id": "INT-F-0153",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "kind": "fact",
+    "front": "Forensic evidence (e.g., bullet)",
+    "back": "Handle with padded instruments or gloved fingers, keep dry, document chain of custody."
+  },
+  {
+    "id": "INT-F-0154",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "kind": "fact",
+    "front": "Specimen label",
+    "back": "Two patient identifiers, specimen name, site and side. Label the container, not the lid."
+  },
+  {
+    "id": "INT-F-0155",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "kind": "instrument",
+    "front": "Penrose drain",
+    "back": "Soft latex passive drain (gravity and capillary action). A safety pin stops it retracting."
+  },
+  {
+    "id": "INT-F-0156",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "kind": "instrument",
+    "front": "Jackson-Pratt (JP) drain",
+    "back": "Closed-suction drain with a squeezable bulb."
+  },
+  {
+    "id": "INT-F-0157",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "kind": "instrument",
+    "front": "Hemovac drain",
+    "back": "Closed-suction drain with a spring-loaded canister."
+  },
+  {
+    "id": "INT-F-0158",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "kind": "instrument",
+    "front": "T-tube",
+    "back": "Placed in the common bile duct after exploration to drain bile."
+  },
+  {
+    "id": "INT-F-0159",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "kind": "fact",
+    "front": "French (Fr) size",
+    "back": "Outer diameter: 1 Fr ≈ 0.33 mm. Bigger number = bigger tube (opposite of suture sizes)."
+  },
+  {
+    "id": "INT-F-0160",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "kind": "instrument",
+    "front": "Coudé catheter",
+    "back": "Urinary catheter with a curved tip to pass an enlarged prostate."
+  },
+  {
+    "id": "INT-F-0161",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "kind": "instrument",
+    "front": "Three-way Foley",
+    "back": "Ports for balloon, drainage and irrigation inflow (continuous bladder irrigation after TURP)."
+  },
+  {
+    "id": "INT-F-0162",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "kind": "instrument",
+    "front": "Pezzer and Malecot catheters",
+    "back": "Self-retaining catheters: Pezzer has a mushroom tip, Malecot has wings."
+  },
+  {
+    "id": "INT-F-0163",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "kind": "instrument",
+    "front": "Fogarty catheter",
+    "back": "Balloon catheter passed beyond an arterial clot, inflated and withdrawn to remove it."
+  },
+  {
+    "id": "INT-F-0164",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "kind": "fact",
+    "front": "Foley balloon inflation",
+    "back": "Use sterile water (saline can crystallize in the channel)."
+  },
+  {
+    "id": "INT-F-0165",
+    "category": "intraop",
+    "subtopic": "I.B.27",
+    "kind": "fact",
+    "front": "Chest tube drainage",
+    "back": "Water-seal system kept below the chest; suction usually about −20 cm H₂O as ordered; no dependent loops."
+  },
+  {
+    "id": "INT-F-0166",
+    "category": "intraop",
+    "subtopic": "I.B.27",
+    "kind": "fact",
+    "front": "Salem sump blue pigtail",
+    "back": "Air vent that stops the tube sucking onto the stomach lining. Keep it open and above the stomach."
+  },
+  {
+    "id": "INT-F-0167",
+    "category": "intraop",
+    "subtopic": "I.B.28",
+    "kind": "fact",
+    "front": "Dressing layers",
+    "back": "Contact (nonadherent, e.g., Telfa, Xeroform) → intermediate (absorbent, e.g., 4×4, ABD) → outer (securing: tape, Kerlix)."
+  },
+  {
+    "id": "INT-F-0168",
+    "category": "intraop",
+    "subtopic": "I.B.28",
+    "kind": "term",
+    "front": "Xeroform",
+    "back": "Petrolatum gauze with bismuth: nonadherent, mildly antibacterial contact layer."
+  },
+  {
+    "id": "INT-F-0169",
+    "category": "intraop",
+    "subtopic": "I.B.28",
+    "kind": "term",
+    "front": "Montgomery straps",
+    "back": "Tie-over straps for wounds that need frequent dressing changes (spares the skin from tape)."
+  },
+  {
+    "id": "INT-F-0170",
+    "category": "intraop",
+    "subtopic": "I.B.28",
+    "kind": "term",
+    "front": "Bolster (tie-over) dressing",
+    "back": "Holds a skin graft firmly against its bed so it can take."
+  },
+  {
+    "id": "INT-F-0171",
+    "category": "intraop",
+    "subtopic": "I.B.28",
+    "kind": "fact",
+    "front": "Liquid skin adhesive (Dermabond)",
+    "back": "Thin layers on dry skin; no ointment on top; keep out of the eyes and wound."
+  },
+  {
+    "id": "INT-F-0172",
+    "category": "intraop",
+    "subtopic": "I.B.29",
+    "kind": "fact",
+    "front": "Plaster casts",
+    "back": "Lukewarm water; support with palms (not fingertips); check circulation, movement and sensation after."
+  },
+  {
+    "id": "INT-F-0173",
+    "category": "intraop",
+    "subtopic": "I.B.29",
+    "kind": "fact",
+    "front": "Splint vs cast after surgery",
+    "back": "Splints aren’t circumferential, so they allow for swelling."
+  },
+  {
+    "id": "INT-F-0174",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "kind": "fact",
+    "front": "Sterile zone of a gown",
+    "back": "Front from chest to the level of the sterile field, and sleeves from 2 in above the elbow to the cuff."
+  },
+  {
+    "id": "INT-F-0175",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "kind": "fact",
+    "front": "Item falls below table level",
+    "back": "It is contaminated. Never pull it back onto the field."
+  },
+  {
+    "id": "INT-F-0176",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "kind": "fact",
+    "front": "When counts are done",
+    "back": "Before incision (baseline), before closing a cavity, at wound closure, at skin closure, at permanent relief, and when items are added."
+  },
+  {
+    "id": "INT-F-0177",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "kind": "fact",
+    "front": "Closing count order",
+    "back": "Surgical site → Mayo → back table → items off the field."
+  },
+  {
+    "id": "INT-F-0178",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "kind": "fact",
+    "front": "Unresolved count",
+    "back": "Search, recount, then x-ray read before the patient leaves the OR (if stable); document."
+  },
+  {
+    "id": "INT-F-0179",
+    "category": "intraop",
+    "subtopic": "I.B.2",
+    "kind": "fact",
+    "front": "Sharps injury",
+    "back": "Wash with soap and water, report immediately, follow the exposure protocol (PEP works best early)."
+  },
+  {
+    "id": "INT-F-0180",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "kind": "term",
+    "front": "Graft types",
+    "back": "Autograft = self. Allograft = human donor. Xenograft = another species. Synthetic = man-made (PTFE, Dacron)."
+  },
+  {
+    "id": "INT-F-0181",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "kind": "instrument",
+    "front": "Dermatome and mesher",
+    "back": "Dermatome harvests a split-thickness skin graft; a mesher expands it and lets fluid drain."
+  },
+  {
+    "id": "INT-F-0182",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "kind": "fact",
+    "front": "Malignant hyperthermia",
+    "back": "Early sign: rising end-tidal CO₂. Triggers: volatile agents, succinylcholine. Treat: stop triggers, 100% O₂, dantrolene, cool."
+  },
+  {
+    "id": "INT-F-0183",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "kind": "drug",
+    "front": "Dantrolene",
+    "back": "MH treatment. Each 20 mg vial mixed with 60 mL preservative-free sterile water."
+  },
+  {
+    "id": "INT-F-0184",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "kind": "fact",
+    "front": "Fire triangle",
+    "back": "Ignition source (ESU, laser, light cable) + fuel (drapes, alcohol prep) + oxidizer (O₂, N₂O)."
+  },
+  {
+    "id": "INT-F-0185",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "kind": "fact",
+    "front": "Airway fire",
+    "back": "Stop gas → remove ET tube → pour saline into airway → re-establish ventilation and assess."
+  },
+  {
+    "id": "INT-F-0186",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "kind": "fact",
+    "front": "RACE and PASS",
+    "back": "RACE: Rescue, Alarm, Confine, Extinguish. PASS: Pull, Aim at base, Squeeze, Sweep."
+  },
+  {
+    "id": "INT-F-0187",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "kind": "fact",
+    "front": "Arm position on armboards",
+    "back": "Keep abduction below 90° to protect the brachial plexus."
+  },
+  {
+    "id": "INT-F-0188",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "kind": "procedure",
+    "front": "Lap chole sequence",
+    "back": "Insufflate → ports → retract fundus → dissect Calot’s triangle → critical view → clip and cut duct and artery → remove from liver bed → bag and extract → close 10 mm+ fascia."
+  },
+  {
+    "id": "INT-F-0189",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "kind": "procedure",
+    "front": "C-section sequence",
+    "back": "Pfannenstiel → fascia → peritoneum → bladder flap → low transverse uterine incision → baby (suction mouth, then nose) → cord (two clamps) → placenta → close."
+  },
+  {
+    "id": "INT-F-0190",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "kind": "procedure",
+    "front": "Screw insertion (ORIF)",
+    "back": "Drill → depth gauge → tap → insert screw."
   }
 ]
