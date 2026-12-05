@@ -922,5 +922,577 @@
       "Incorrect: Water does not neutralize it and can spread it."
     ],
     "reference": "AORN Guidelines for Perioperative Practice, environmental hazards"
+  },
+  {
+    "id": "ADM-Q-0043",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "difficulty": 1,
+    "stem": "Which unit measures the force that pushes electrical current through a circuit?",
+    "options": [
+      "Ampere",
+      "Watt",
+      "Ohm",
+      "Volt"
+    ],
+    "answer": 3,
+    "explanation": "Volts = pressure; amperes = current; ohms = resistance; watts = power.",
+    "optionRationales": [
+      "Incorrect: Amperes measure current flow.",
+      "Incorrect: Watts measure power.",
+      "Incorrect: Ohms measure resistance.",
+      "Correct: Voltage is the electrical \"pressure\" that drives current."
+    ],
+    "reference": "Fuller – Surgical Technology, electricity and electrical safety"
+  },
+  {
+    "id": "ADM-Q-0044",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "difficulty": 2,
+    "stem": "Why is the third (ground) prong on an equipment plug important?",
+    "options": [
+      "It carries fault current safely to ground",
+      "It makes the plug fit tightly so it cannot be pulled out",
+      "It doubles the power that reaches the equipment",
+      "It lets the plug be used in any outlet abroad"
+    ],
+    "answer": 0,
+    "explanation": "The ground prong protects people by carrying fault current safely to ground.",
+    "optionRationales": [
+      "Correct: Grounding diverts stray or fault current away from people.",
+      "Incorrect: Fit is not its purpose.",
+      "Incorrect: It does not increase power.",
+      "Incorrect: It is not about international use."
+    ],
+    "reference": "Fuller – Surgical Technology, electricity and electrical safety"
+  },
+  {
+    "id": "ADM-Q-0045",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "difficulty": 2,
+    "stem": "A power cord on a warming unit has a cracked plug. What should be done?",
+    "options": [
+      "Use it only with a long extension cord to keep it away from the patient",
+      "Use it if it still works, because cracks do not affect safety",
+      "Take the unit out of service and send it to biomedical engineering",
+      "Wrap the plug with tape and keep using it until the end of the day"
+    ],
+    "answer": 2,
+    "explanation": "Damaged cords or plugs: remove from service and send to biomedical engineering.",
+    "optionRationales": [
+      "Incorrect: Extension cords add risk and do not fix the fault.",
+      "Incorrect: Cracks expose conductors and are unsafe.",
+      "Correct: Damaged cords and plugs are shock and fire hazards; the device is removed and repaired.",
+      "Incorrect: Tape does not make it safe."
+    ],
+    "reference": "Fuller – Surgical Technology, electricity and electrical safety"
+  },
+  {
+    "id": "ADM-Q-0046",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "difficulty": 1,
+    "stem": "Which type of fire extinguisher is used on an electrical fire?",
+    "options": [
+      "A wet chemical extinguisher",
+      "A foam extinguisher",
+      "A water extinguisher",
+      "Carbon dioxide (Class C)"
+    ],
+    "answer": 3,
+    "explanation": "Electrical fires need a CO₂ or Class C-rated extinguisher, never water.",
+    "optionRationales": [
+      "Incorrect: Wet chemical is for kitchen fires.",
+      "Incorrect: Foam contains water and can conduct.",
+      "Incorrect: Water conducts electricity and can cause shock.",
+      "Correct: CO₂ or other Class C-rated agents do not conduct electricity."
+    ],
+    "reference": "Fuller – Surgical Technology, electricity and electrical safety"
+  },
+  {
+    "id": "ADM-Q-0047",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "difficulty": 3,
+    "stem": "Why is a patient connected to a lot of equipment at risk of \"microshock\"?",
+    "options": [
+      "A tiny current can reach the heart through a line",
+      "The patient’s hair conducts the current from one device to another",
+      "The equipment raises the patient’s blood pressure to danger levels",
+      "Large currents pass through the skin from every device at once"
+    ],
+    "answer": 0,
+    "explanation": "Microshock: very small currents reaching the heart directly can cause fibrillation.",
+    "optionRationales": [
+      "Correct: Even very small leakage currents can cause fibrillation if they reach the heart through an intracardiac line or pacing wire.",
+      "Incorrect: Hair is not the pathway.",
+      "Incorrect: Blood pressure is not the mechanism.",
+      "Incorrect: Microshock involves small currents, not large ones through the skin."
+    ],
+    "reference": "Fuller – Surgical Technology, electricity and electrical safety"
+  },
+  {
+    "id": "ADM-Q-0048",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "difficulty": 2,
+    "stem": "Why are extension cords generally avoided in the OR?",
+    "options": [
+      "They make equipment work too quickly",
+      "They overload circuits and cause trips",
+      "They absorb the current before it arrives",
+      "They are always too short to be useful"
+    ],
+    "answer": 1,
+    "explanation": "Avoid extension cords: overload, grounding and trip hazards.",
+    "optionRationales": [
+      "Incorrect: They do not speed up equipment.",
+      "Correct: Extension cords can overload circuits, break grounding and cause trips.",
+      "Incorrect: They do not absorb current that way.",
+      "Incorrect: Length is not the main issue."
+    ],
+    "reference": "Fuller – Surgical Technology, electricity and electrical safety"
+  },
+  {
+    "id": "ADM-Q-0049",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "difficulty": 2,
+    "stem": "What does the inspection sticker from biomedical engineering on a piece of equipment show?",
+    "options": [
+      "It passed its scheduled safety check",
+      "It is owned by the surgeon and not the hospital",
+      "It can be used in water without any risk",
+      "It is brand new and has never been used before"
+    ],
+    "answer": 0,
+    "explanation": "Biomedical inspection stickers show equipment passed its safety check.",
+    "optionRationales": [
+      "Correct: Biomedical engineering tags show that equipment has passed safety inspection and when it is next due.",
+      "Incorrect: Ownership is not what it shows.",
+      "Incorrect: Inspection does not make equipment waterproof.",
+      "Incorrect: Stickers do not mean new."
+    ],
+    "reference": "Fuller – Surgical Technology, electricity and electrical safety"
+  },
+  {
+    "id": "ADM-Q-0050",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "difficulty": 3,
+    "stem": "During laparoscopy, energy from a monopolar instrument passes into a metal trocar without touching it directly. What is this called?",
+    "options": [
+      "Direct coupling",
+      "Bipolar coupling",
+      "Grounding error",
+      "Capacitive coupling"
+    ],
+    "answer": 3,
+    "explanation": "Capacitive coupling: stray current transfers through insulation to nearby metal; all-metal or all-plastic trocars reduce risk.",
+    "optionRationales": [
+      "Incorrect: Direct coupling is when the active electrode touches another metal object.",
+      "Incorrect: Bipolar does not describe this stray current.",
+      "Incorrect: Grounding is a safety path, not a stray-current mechanism.",
+      "Correct: Current can transfer through intact insulation into nearby conductors such as metal cannulas (capacitive coupling)."
+    ],
+    "reference": "Fuller – Surgical Technology, laparoscopic electrosurgery"
+  },
+  {
+    "id": "ADM-Q-0051",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "difficulty": 1,
+    "stem": "Which outlets in the OR are connected to the emergency generator?",
+    "options": [
+      "The ceiling outlets",
+      "The white outlets",
+      "The floor outlets",
+      "The red outlets"
+    ],
+    "answer": 3,
+    "explanation": "Red outlets are on emergency (generator) power.",
+    "optionRationales": [
+      "Incorrect: Location does not define emergency power.",
+      "Incorrect: Standard outlets are not on emergency power.",
+      "Incorrect: Location does not define emergency power.",
+      "Correct: Red outlets are on emergency power in most US hospitals."
+    ],
+    "reference": "Fuller – Surgical Technology, electricity and electrical safety"
+  },
+  {
+    "id": "ADM-Q-0052",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "What are the four elements a patient must prove in a negligence claim?",
+    "options": [
+      "Consent, documentation, witness and injury",
+      "Error, apology, payment and discharge",
+      "Intent, motive, opportunity and harm",
+      "Duty, breach, causation and damages"
+    ],
+    "answer": 3,
+    "explanation": "Negligence: duty, breach, causation, damages.",
+    "optionRationales": [
+      "Incorrect: These are not the legal elements.",
+      "Incorrect: These are not legal elements.",
+      "Incorrect: Intent is about intentional torts, not negligence.",
+      "Correct: Negligence requires a duty of care, a breach of that duty, injury caused by the breach, and damages."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0053",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 1,
+    "stem": "What is battery in a healthcare setting?",
+    "options": [
+      "Restraining a patient without reason",
+      "Telling others a patient’s diagnosis",
+      "Threatening to harm a patient",
+      "Touching a patient without consent"
+    ],
+    "answer": 3,
+    "explanation": "Battery = touching without consent; assault = threat of harm.",
+    "optionRationales": [
+      "Incorrect: Unjustified restraint is false imprisonment.",
+      "Incorrect: Disclosing information is invasion of privacy.",
+      "Incorrect: Threatening harm is assault.",
+      "Correct: Battery is unconsented touching, such as operating without consent."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0054",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "A surgical technologist tells a friend about a well-known patient’s surgery. Which right has been violated?",
+    "options": [
+      "The patient’s right to an interpreter",
+      "The patient’s right to privacy (HIPAA)",
+      "The patient’s right to choose their own surgeon",
+      "The patient’s right to refuse treatment"
+    ],
+    "answer": 1,
+    "explanation": "Patient information is shared only with those who need it for care (HIPAA).",
+    "optionRationales": [
+      "Incorrect: Interpreter rights are unrelated.",
+      "Correct: Sharing health information without a need to know breaks confidentiality and HIPAA.",
+      "Incorrect: Surgeon choice is unrelated.",
+      "Incorrect: Refusal of treatment is unrelated."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0055",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "How should an error in a paper record be corrected?",
+    "options": [
+      "Tear out the page and start a new one from the beginning",
+      "Cover the error with correction fluid and write over it neatly",
+      "One line through it, plus correction, initials and date",
+      "Erase the error completely so the page looks clean"
+    ],
+    "answer": 2,
+    "explanation": "Correct errors with a single line, initials and date; never erase or obliterate.",
+    "optionRationales": [
+      "Incorrect: Removing pages is falsifying the record.",
+      "Incorrect: Correction fluid hides the original and looks like tampering.",
+      "Correct: A single line keeps the original readable; initials and date show who changed it and when.",
+      "Incorrect: Erasing destroys the record."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0056",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "What is the purpose of an incident (occurrence) report?",
+    "options": [
+      "To record an event so it can be reviewed",
+      "To discipline the staff member who made a mistake",
+      "To replace the entry in the patient’s medical record",
+      "To inform the patient’s lawyer about what happened"
+    ],
+    "answer": 0,
+    "explanation": "Incident reports are for quality improvement, not blame.",
+    "optionRationales": [
+      "Correct: Incident reports support quality improvement and risk management.",
+      "Incorrect: They are not mainly disciplinary tools.",
+      "Incorrect: The medical record still documents the facts of care.",
+      "Incorrect: They are internal documents, not for lawyers."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0057",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 3,
+    "stem": "What does \"standard of care\" mean when judging a surgical technologist’s actions?",
+    "options": [
+      "What a reasonable ST with similar training would do",
+      "What the ST’s own facility usually does, even if it breaks national standards",
+      "What the most experienced ST in the country would have done in that case",
+      "Whatever the surgeon tells the ST to do, even if it breaks policy"
+    ],
+    "answer": 0,
+    "explanation": "Standard of care = what a reasonable, prudent ST with similar training would do.",
+    "optionRationales": [
+      "Correct: Standard of care is the reasonable practice of a peer with similar training and circumstances.",
+      "Incorrect: National standards and professional guidelines also define it.",
+      "Incorrect: It is not the highest possible level of expertise.",
+      "Incorrect: Following orders does not excuse breaking standards."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0058",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 1,
+    "stem": "Which ethical principle means \"do no harm\"?",
+    "options": [
+      "Nonmaleficence",
+      "Beneficence",
+      "Distributive justice",
+      "Autonomy"
+    ],
+    "answer": 0,
+    "explanation": "Nonmaleficence = do no harm; beneficence = do good; autonomy = self-determination; justice = fairness.",
+    "optionRationales": [
+      "Correct: Nonmaleficence is the duty to avoid harm.",
+      "Incorrect: Beneficence is the duty to do good.",
+      "Incorrect: Justice is fairness in care.",
+      "Incorrect: Autonomy is respecting the patient’s choices."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0059",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "A scrub breaks sterile technique where nobody else could see it. What does \"surgical conscience\" require?",
+    "options": [
+      "Say nothing, because nobody saw it happen",
+      "Admit the break at once and correct it",
+      "Wait to see if the patient gets an infection",
+      "Report it at the end of the case instead"
+    ],
+    "answer": 1,
+    "explanation": "Surgical conscience: admit and correct any break in technique, seen or unseen.",
+    "optionRationales": [
+      "Incorrect: Hiding a break endangers the patient.",
+      "Correct: Surgical conscience means admitting and fixing breaks in technique, whether seen or not.",
+      "Incorrect: Waiting for infection is unethical.",
+      "Incorrect: Delaying lets contamination affect the case."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0060",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "Which act is outside a surgical technologist’s scope of practice?",
+    "options": [
+      "Writing medication orders",
+      "Passing instruments to the surgeon",
+      "Setting up the sterile field",
+      "Counting sponges with the circulator"
+    ],
+    "answer": 0,
+    "explanation": "STs work within their scope; ordering medications is not part of it.",
+    "optionRationales": [
+      "Correct: Ordering medications is a prescriber’s role, not the ST’s.",
+      "Incorrect: Passing instruments is a core ST task.",
+      "Incorrect: Setting up the field is a core ST task.",
+      "Incorrect: Counting with the circulator is a core ST task."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0061",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 3,
+    "stem": "A bullet is removed from a gunshot victim. How should the scrub handle it?",
+    "options": [
+      "Given to the patient’s family to take home as a keepsake",
+      "Without marking it, kept dry and labeled, with chain of custody",
+      "With metal forceps, then placed in formalin like any other specimen",
+      "Rinsed and cleaned thoroughly before handing it to the police"
+    ],
+    "answer": 1,
+    "explanation": "Forensic evidence: avoid marking it, keep it dry and labeled, document the chain of custody.",
+    "optionRationales": [
+      "Incorrect: Evidence goes to the authorities through chain of custody.",
+      "Correct: Forensic evidence must not be marked or altered and needs an unbroken chain of custody.",
+      "Incorrect: Metal instruments can scratch it; formalin is not used for bullets.",
+      "Incorrect: Cleaning removes evidence."
+    ],
+    "reference": "Fuller – Surgical Technology, forensic evidence"
+  },
+  {
+    "id": "ADM-Q-0062",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "Under \"respondeat superior\", who can be held liable for an employee’s negligent act at work?",
+    "options": [
+      "Only the surgeon in charge",
+      "Nobody, if it was an accident",
+      "The employer, and the employee",
+      "Only the patient who was injured"
+    ],
+    "answer": 2,
+    "explanation": "Respondeat superior: the employer is liable for employees’ acts on the job.",
+    "optionRationales": [
+      "Incorrect: The surgeon is not automatically liable for all staff.",
+      "Incorrect: Negligent accidents can still lead to liability.",
+      "Correct: Respondeat superior makes employers liable for employees acting within their duties; the employee remains responsible too.",
+      "Incorrect: The patient is the injured party, not the liable one."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0063",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "What is a sentinel event, according to The Joint Commission?",
+    "options": [
+      "Any minor delay in starting the first case of the day",
+      "A routine change to a surgeon’s preference card",
+      "A patient complaint about the hospital parking lot",
+      "An unexpected event causing death or serious harm"
+    ],
+    "answer": 3,
+    "explanation": "Sentinel events cause death or serious harm and require root cause analysis.",
+    "optionRationales": [
+      "Incorrect: Minor delays are not sentinel events.",
+      "Incorrect: Card changes are routine.",
+      "Incorrect: Parking complaints are not patient safety events.",
+      "Correct: Sentinel events (e.g., wrong-site surgery, retained items) need investigation and root cause analysis."
+    ],
+    "reference": "The Joint Commission, sentinel events"
+  },
+  {
+    "id": "ADM-Q-0064",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 1,
+    "stem": "What is slander?",
+    "options": [
+      "Leaving a patient without care",
+      "False spoken statements that damage someone’s reputation",
+      "False written statements that damage someone’s reputation",
+      "Touching a patient without consent"
+    ],
+    "answer": 1,
+    "explanation": "Defamation: slander (spoken) and libel (written).",
+    "optionRationales": [
+      "Incorrect: Leaving a patient is abandonment.",
+      "Correct: Slander is spoken defamation.",
+      "Incorrect: Written defamation is libel.",
+      "Incorrect: Touching without consent is battery."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0065",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 3,
+    "stem": "Why should a scrub never leave the sterile field and the patient during surgery without someone taking over?",
+    "options": [
+      "It stops the counts from being done at the end",
+      "It means the patient will need a second consent",
+      "It could be abandonment and endanger the patient",
+      "It would make the surgeon finish the case faster"
+    ],
+    "answer": 2,
+    "explanation": "Leaving a patient without a proper handoff can be abandonment.",
+    "optionRationales": [
+      "Incorrect: Counts are still done, but handoff is the issue.",
+      "Incorrect: Consent is not affected.",
+      "Correct: Leaving without a proper handoff can be abandonment and puts the patient at risk.",
+      "Incorrect: It does not speed up the case."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0066",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "Which ethical principle is respected when a competent patient’s decision to refuse a blood transfusion is honored?",
+    "options": [
+      "Beneficence",
+      "Justice",
+      "Autonomy",
+      "Fidelity"
+    ],
+    "answer": 2,
+    "explanation": "Honoring a competent patient’s refusal respects autonomy.",
+    "optionRationales": [
+      "Incorrect: Beneficence is doing good, which can conflict with a refusal.",
+      "Incorrect: Justice is fairness in care.",
+      "Correct: Autonomy is the patient’s right to make decisions about their own care.",
+      "Incorrect: Fidelity is keeping promises."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0067",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "What is the main purpose of the AST Code of Ethics for surgical technologists?",
+    "options": [
+      "To list each surgeon’s preferences",
+      "To guide ethical professional conduct",
+      "To replace hospital policies",
+      "To set the price of surgical procedures"
+    ],
+    "answer": 1,
+    "explanation": "The AST Code of Ethics guides professional conduct.",
+    "optionRationales": [
+      "Incorrect: Preference cards list preferences.",
+      "Correct: The Code of Ethics sets expectations for ethical professional behavior.",
+      "Incorrect: It supports, but does not replace, hospital policies.",
+      "Incorrect: It does not set prices."
+    ],
+    "reference": "AST Code of Ethics"
+  },
+  {
+    "id": "ADM-Q-0068",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 1,
+    "stem": "Who is legally responsible for a surgical technologist’s own actions?",
+    "options": [
+      "Only the employing hospital",
+      "Only the patient who consented",
+      "The surgical technologist",
+      "Only the surgeon in charge"
+    ],
+    "answer": 2,
+    "explanation": "Every professional is accountable for their own actions.",
+    "optionRationales": [
+      "Incorrect: The hospital may share liability but does not replace personal responsibility.",
+      "Incorrect: The patient is not responsible for staff actions.",
+      "Correct: Each professional is responsible for their own actions, even when others may also be liable.",
+      "Incorrect: The surgeon is not solely responsible for the ST’s acts."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
   }
 ]
