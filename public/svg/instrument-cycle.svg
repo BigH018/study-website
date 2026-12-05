@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 650" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title id="t">The instrument cycle</title>
+  <desc id="d">One-way flow of surgical instruments: point of use, transport, decontamination (soiled), prep and pack (clean), sterilize and sterile storage (sterile), then back to the OR.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <text x="30" y="36" font-size="22" font-weight="700" fill="#0f172a">The instrument cycle: one way only, dirty → clean → sterile</text>
+
+  <!-- Zones -->
+  <rect x="15" y="55" width="1030" height="225" rx="18" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="32" y="80" font-size="13" font-weight="700" letter-spacing="1.5" fill="#b91c1c">SOILED</text>
+  <rect x="715" y="345" width="330" height="255" rx="18" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="732" y="370" font-size="13" font-weight="700" letter-spacing="1.5" fill="#1d4ed8">CLEAN</text>
+  <rect x="15" y="345" width="685" height="255" rx="18" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="32" y="370" font-size="13" font-weight="700" letter-spacing="1.5" fill="#15803d">STERILE</text>
+
+  <g font-size="14.5" fill="#334155">
+    <!-- 1 Point of use -->
+    <rect x="30" y="92" width="300" height="172" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="57" cy="120" r="14" fill="#b91c1c"/><text x="57" y="125" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+    <text x="80" y="126" font-size="17" font-weight="700" fill="#0f172a">Point of use (in the OR)</text>
+    <text x="48" y="158">• Wipe with sterile water, never saline</text>
+    <text x="48" y="181">• Keep soil moist; flush lumens</text>
+    <text x="48" y="204">• Remove disposable sharps</text>
+    <text x="48" y="227">• Open box locks; disassemble</text>
+
+    <!-- 2 Transport -->
+    <rect x="380" y="92" width="300" height="172" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="407" cy="120" r="14" fill="#b91c1c"/><text x="407" y="125" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+    <text x="430" y="126" font-size="17" font-weight="700" fill="#0f172a">Transport</text>
+    <text x="398" y="158">• Closed, leak-proof container</text>
+    <text x="398" y="181">• Puncture-resistant, biohazard label</text>
+    <text x="398" y="204">• Soiled route kept separate</text>
+    <text x="398" y="227">• Send promptly; never an open basin</text>
+
+    <!-- 3 Decontamination -->
+    <rect x="730" y="92" width="300" height="172" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="757" cy="120" r="14" fill="#b91c1c"/><text x="757" y="125" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+    <text x="780" y="126" font-size="17" font-weight="700" fill="#0f172a">Decontamination</text>
+    <text x="748" y="158">• Negative pressure; full PPE</text>
+    <text x="748" y="181">• Lukewarm first rinse (not hot)</text>
+    <text x="748" y="204">• Brush below the water line</text>
+    <text x="748" y="227">• Ultrasonic; washer-disinfector</text>
+    <text x="761" y="250" font-style="italic" fill="#64748b">(washer-disinfector ≠ sterile)</text>
+
+    <!-- 4 Prep & pack -->
+    <rect x="730" y="385" width="300" height="200" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="757" cy="413" r="14" fill="#1d4ed8"/><text x="757" y="418" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+    <text x="780" y="419" font-size="17" font-weight="700" fill="#0f172a">Prep &amp; pack</text>
+    <text x="748" y="451">• Inspect under lighted magnification</text>
+    <text x="748" y="474">• Test; tag damaged items out</text>
+    <text x="748" y="497">• Ringed instruments open on a stringer</text>
+    <text x="748" y="520">• Internal CI where steam reaches least</text>
+    <text x="748" y="543">• Label on tape, never on the wrap</text>
+    <text x="748" y="566">• Set ≤ 25 lb</text>
+
+    <!-- 5 Sterilize -->
+    <rect x="380" y="385" width="300" height="200" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="407" cy="413" r="14" fill="#15803d"/><text x="407" y="418" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+    <text x="430" y="419" font-size="17" font-weight="700" fill="#0f172a">Sterilize + monitor</text>
+    <text x="398" y="451">• Physical: every cycle's printout</text>
+    <text x="398" y="474">• Chemical: Bowie-Dick daily, empty</text>
+    <text x="411" y="497">prevac chamber, before 1st load</text>
+    <text x="398" y="520">• Biological: weekly (ideally daily)</text>
+    <text x="411" y="543">and in every implant load</text>
+    <text x="398" y="566">• Load record → recalls possible</text>
+
+    <!-- 6 Sterile storage -->
+    <rect x="30" y="385" width="300" height="200" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="57" cy="413" r="14" fill="#15803d"/><text x="57" y="418" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+    <text x="80" y="419" font-size="17" font-weight="700" fill="#0f172a">Sterile storage</text>
+    <text x="48" y="451">• Event-related sterility</text>
+    <text x="48" y="474">• First in, first out; par levels</text>
+    <text x="48" y="497">• Never under sinks</text>
+    <text x="48" y="520">• Check integrity and expiration</text>
+  </g>
+
+  <!-- Flow arrows -->
+  <g stroke="#334155" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <line x1="332" y1="178" x2="374" y2="178"/>
+    <line x1="682" y1="178" x2="724" y2="178"/>
+    <line x1="880" y1="266" x2="880" y2="379"/>
+    <line x1="728" y1="485" x2="686" y2="485"/>
+    <line x1="378" y1="485" x2="336" y2="485"/>
+    <line x1="180" y1="383" x2="180" y2="270"/>
+  </g>
+  <g font-size="13.5" fill="#334155">
+    <text x="895" y="318" font-weight="600">Only cleaned items</text>
+    <text x="895" y="336" font-weight="600">cross to the clean side</text>
+    <text x="196" y="312" font-weight="600">Back to the OR: the scrub checks</text>
+    <text x="196" y="330" font-weight="600">the internal indicator on opening</text>
+  </g>
+  <text x="530" y="630" font-size="13.5" fill="#64748b" text-anchor="middle">Order never changes: clean → inspect → package → sterilize → store. You can't sterilize what isn't clean.</text>
+</svg>

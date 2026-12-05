@@ -48,6 +48,7 @@
   .notes strong { @apply font-semibold text-slate-900; }
   .notes blockquote { @apply my-4 rounded-r-lg border-l-4 border-brand-600 bg-brand-50 px-4 py-2 text-slate-800; }
   .notes code { @apply rounded bg-slate-100 px-1 py-0.5 text-[0.9em]; }
+  .notes img { @apply my-5 w-full rounded-xl; }
   .notes .table-wrap { @apply my-4 overflow-x-auto rounded-lg border border-slate-200; }
   .notes table { @apply w-full border-collapse bg-white text-left text-[15px]; }
   .notes th { @apply bg-slate-100 px-3 py-2 font-semibold whitespace-nowrap; }
@@ -62,4 +63,6 @@
   .dark .notes table { @apply bg-slate-900; }
   .dark .notes th { @apply bg-slate-800; }
   .dark .notes td { @apply border-slate-700; }
+  /* Diagrams are drawn light; in dark mode invert lightness but keep the hues (red stays red, green stays green). */
+  .dark .notes img[src$=".svg"] { filter: invert(0.88) hue-rotate(180deg); }
 }

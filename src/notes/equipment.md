@@ -29,6 +29,8 @@
 
 ## 2. Decontamination, cleaning and disinfection
 
+![The instrument cycle: point of use, transport, decontamination, prep and pack, sterilize, sterile storage, back to the OR](svg/instrument-cycle.svg)
+
 ### Spaulding classification
 
 | Class | Contact | Minimum processing | Examples |
