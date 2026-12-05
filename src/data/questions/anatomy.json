@@ -2374,5 +2374,621 @@
       "Incorrect: Progesterone relaxes the uterus during pregnancy."
     ],
     "reference": "Tortora – Principles of Anatomy and Physiology, labor"
+  },
+  {
+    "id": "ANA-Q-0109",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "difficulty": 1,
+    "stem": "What is the correct order of the meninges, from the outside in?",
+    "options": [
+      "Pia mater, arachnoid mater, dura mater",
+      "Arachnoid mater, dura mater, pia mater",
+      "Dura mater, pia mater, arachnoid mater",
+      "Dura mater, arachnoid mater, pia mater"
+    ],
+    "answer": 3,
+    "explanation": "Meninges from outside in: Dura, Arachnoid, Pia (\"DAP\").",
+    "optionRationales": [
+      "Incorrect: This is the inside-out order.",
+      "Incorrect: The dura is the outermost layer.",
+      "Incorrect: The arachnoid lies between the dura and pia.",
+      "Correct: The tough dura is outermost, then the arachnoid, then the delicate pia on the brain surface."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0110",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "difficulty": 2,
+    "stem": "Where does cerebrospinal fluid (CSF) circulate around the brain?",
+    "options": [
+      "In the subarachnoid space, between the arachnoid and pia",
+      "In the epidural space, between the skull and the dura mater",
+      "In the subdural space, between the dura and the arachnoid",
+      "Inside the blood vessels that run on the surface of the brain"
+    ],
+    "answer": 0,
+    "explanation": "CSF fills the ventricles and the subarachnoid space.",
+    "optionRationales": [
+      "Correct: CSF flows through the ventricles and the subarachnoid space.",
+      "Incorrect: The epidural space normally holds no CSF.",
+      "Incorrect: The subdural space is a potential space, not where CSF circulates.",
+      "Incorrect: CSF is not inside blood vessels."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0111",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "difficulty": 3,
+    "stem": "A patient with a skull fracture over the temple loses consciousness after a lucid interval. Which vessel is most likely bleeding?",
+    "options": [
+      "The bridging veins, causing a slowly growing subdural hematoma",
+      "The superior sagittal sinus, causing bleeding into the ventricles",
+      "The middle meningeal artery, causing an epidural hematoma",
+      "The internal carotid artery, causing a large stroke in the cortex"
+    ],
+    "answer": 2,
+    "explanation": "Epidural hematoma: middle meningeal artery, lucid interval; subdural: bridging veins.",
+    "optionRationales": [
+      "Incorrect: Bridging veins cause subdural hematomas, usually slower and often in older patients.",
+      "Incorrect: The sagittal sinus is in the midline, not over the temple.",
+      "Correct: A temporal fracture can tear the middle meningeal artery; arterial blood collects above the dura (epidural), often after a lucid interval.",
+      "Incorrect: Carotid injury does not classically follow a temporal fracture with a lucid interval."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0112",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "difficulty": 2,
+    "stem": "At about which vertebral level does the spinal cord end in adults?",
+    "options": [
+      "L1–L2",
+      "L4–L5",
+      "S1–S2",
+      "T6–T7"
+    ],
+    "answer": 0,
+    "explanation": "The cord ends at about L1–L2; lumbar punctures are done below, at L3–L4 or L4–L5.",
+    "optionRationales": [
+      "Correct: The adult cord ends at the conus medullaris around L1–L2; below this is the cauda equina.",
+      "Incorrect: L4–L5 is below the cord, which is why lumbar punctures are done there.",
+      "Incorrect: The sacral level is far below the end of the cord.",
+      "Incorrect: T6–T7 is mid-thoracic; the cord continues below this."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0113",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "difficulty": 2,
+    "stem": "During a thyroidectomy, which nerve must be protected to avoid hoarseness?",
+    "options": [
+      "The hypoglossal nerve to the tongue",
+      "The facial nerve",
+      "The recurrent laryngeal nerve",
+      "The phrenic nerve"
+    ],
+    "answer": 2,
+    "explanation": "Recurrent laryngeal nerve injury after thyroidectomy causes hoarseness (bilateral injury can block the airway).",
+    "optionRationales": [
+      "Incorrect: The hypoglossal nerve moves the tongue.",
+      "Incorrect: The facial nerve is at risk in parotid surgery.",
+      "Correct: The recurrent laryngeal nerve runs close to the thyroid and supplies most muscles of the larynx; injury causes hoarseness.",
+      "Incorrect: The phrenic nerve controls the diaphragm."
+    ],
+    "reference": "Fuller – Surgical Technology, thyroid surgery"
+  },
+  {
+    "id": "ANA-Q-0114",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "difficulty": 2,
+    "stem": "During a parotidectomy, which nerve runs through the parotid gland and must be preserved?",
+    "options": [
+      "The optic nerve (CN II)",
+      "The facial nerve (CN VII)",
+      "The vagus nerve (CN X)",
+      "The trigeminal nerve (CN V)"
+    ],
+    "answer": 1,
+    "explanation": "The facial nerve runs through the parotid; a nerve stimulator is often used to protect it.",
+    "optionRationales": [
+      "Incorrect: The optic nerve is behind the eye.",
+      "Correct: The facial nerve branches within the parotid gland; injury causes facial paralysis on that side.",
+      "Incorrect: The vagus runs in the carotid sheath.",
+      "Incorrect: The trigeminal nerve is mainly sensory to the face."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0115",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "difficulty": 1,
+    "stem": "How many pairs of cranial nerves are there?",
+    "options": [
+      "31",
+      "8",
+      "12",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "12 pairs of cranial nerves; 31 pairs of spinal nerves.",
+    "optionRationales": [
+      "Incorrect: There are 31 pairs of spinal nerves.",
+      "Incorrect: Eight is the number of cervical spinal nerve pairs.",
+      "Correct: There are 12 pairs of cranial nerves.",
+      "Incorrect: Twenty-four is the total number of individual cranial nerves (12 pairs)."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, nervous system"
+  },
+  {
+    "id": "ANA-Q-0116",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "difficulty": 2,
+    "stem": "Which part of the brain coordinates balance and smooth movement?",
+    "options": [
+      "The medulla oblongata",
+      "The hypothalamus",
+      "The cerebellum",
+      "The frontal lobe"
+    ],
+    "answer": 2,
+    "explanation": "Cerebellum = coordination and balance; medulla = vital centers.",
+    "optionRationales": [
+      "Incorrect: The medulla controls breathing and heart rate.",
+      "Incorrect: The hypothalamus controls temperature, hunger and hormones.",
+      "Correct: The cerebellum coordinates movement, posture and balance.",
+      "Incorrect: The frontal lobe handles planning, personality and voluntary movement."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, brain"
+  },
+  {
+    "id": "ANA-Q-0117",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "difficulty": 3,
+    "stem": "Which nerve is compressed in carpal tunnel syndrome, and is released in a carpal tunnel release?",
+    "options": [
+      "The median nerve",
+      "The musculocutaneous nerve",
+      "The ulnar nerve",
+      "The radial nerve"
+    ],
+    "answer": 0,
+    "explanation": "Carpal tunnel release divides the transverse carpal ligament to free the median nerve.",
+    "optionRationales": [
+      "Correct: The median nerve passes through the carpal tunnel under the transverse carpal ligament, which is divided in the release.",
+      "Incorrect: The musculocutaneous nerve supplies the front of the arm.",
+      "Incorrect: The ulnar nerve passes through Guyon’s canal, not the carpal tunnel.",
+      "Incorrect: The radial nerve runs on the back and thumb side of the forearm."
+    ],
+    "reference": "Fuller – Surgical Technology, hand surgery"
+  },
+  {
+    "id": "ANA-Q-0118",
+    "category": "anatomy",
+    "subtopic": "III.A.3.h",
+    "difficulty": 2,
+    "stem": "Which part of the brain contains the vital centers that control breathing and heart rate?",
+    "options": [
+      "The cerebellum",
+      "The medulla oblongata",
+      "The occipital lobe",
+      "The thalamus"
+    ],
+    "answer": 1,
+    "explanation": "The medulla oblongata controls vital functions such as breathing and heart rate.",
+    "optionRationales": [
+      "Incorrect: The cerebellum coordinates movement.",
+      "Correct: The medulla oblongata holds the vital cardiac, vasomotor and respiratory centers.",
+      "Incorrect: The occipital lobe processes vision.",
+      "Incorrect: The thalamus relays sensory information."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, brainstem"
+  },
+  {
+    "id": "ANA-Q-0119",
+    "category": "anatomy",
+    "subtopic": "III.A.3.h",
+    "difficulty": 2,
+    "stem": "What happens when the parasympathetic nervous system (for example, the vagus nerve) is stimulated?",
+    "options": [
+      "The heart rate slows",
+      "The airways dilate",
+      "The pupils dilate",
+      "The blood sugar rises"
+    ],
+    "answer": 0,
+    "explanation": "Parasympathetic = \"rest and digest\" (slows the heart); sympathetic = \"fight or flight\".",
+    "optionRationales": [
+      "Correct: Vagal stimulation slows the heart; this is why traction on some organs can cause bradycardia.",
+      "Incorrect: Bronchodilation is sympathetic.",
+      "Incorrect: Pupil dilation is sympathetic.",
+      "Incorrect: Raised blood sugar is a sympathetic stress response."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, autonomic nervous system"
+  },
+  {
+    "id": "ANA-Q-0120",
+    "category": "anatomy",
+    "subtopic": "III.A.3.h",
+    "difficulty": 3,
+    "stem": "After a craniotomy, rising intracranial pressure is feared. Why is it dangerous?",
+    "options": [
+      "Rising pressure makes the brain produce more oxygen than it needs",
+      "The skull cannot expand, so pressure compresses brain tissue and its blood supply",
+      "Rising pressure lowers the body temperature to dangerous levels",
+      "The skull expands and pushes the brain out through the incision"
+    ],
+    "answer": 1,
+    "explanation": "Raised ICP reduces cerebral perfusion and can cause herniation.",
+    "optionRationales": [
+      "Incorrect: Pressure reduces oxygen delivery; the brain does not produce oxygen.",
+      "Correct: The rigid skull means extra volume (blood, swelling, CSF) raises pressure, reducing cerebral blood flow and risking herniation.",
+      "Incorrect: Temperature is not the main danger.",
+      "Incorrect: The adult skull does not expand."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery – intracranial pressure"
+  },
+  {
+    "id": "ANA-Q-0121",
+    "category": "anatomy",
+    "subtopic": "III.A.3.h",
+    "difficulty": 1,
+    "stem": "What is the main function of cerebrospinal fluid?",
+    "options": [
+      "To clot blood in the vessels of the brain",
+      "To produce the hormones that control growth",
+      "To carry oxygen and glucose to the neurons of the brain",
+      "To cushion and protect the brain and spinal cord"
+    ],
+    "answer": 3,
+    "explanation": "CSF cushions the CNS; it is made by the choroid plexus and absorbed by arachnoid villi.",
+    "optionRationales": [
+      "Incorrect: CSF does not clot blood.",
+      "Incorrect: Hormones come from glands, not CSF.",
+      "Incorrect: Oxygen is carried by blood.",
+      "Correct: CSF cushions the brain and cord, supports them and removes waste."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, CSF"
+  },
+  {
+    "id": "ANA-Q-0122",
+    "category": "anatomy",
+    "subtopic": "III.A.2.i",
+    "difficulty": 2,
+    "stem": "Which structure is removed and replaced with an intraocular lens in cataract surgery?",
+    "options": [
+      "The iris around the pupil",
+      "The cornea at the front",
+      "The retina at the back",
+      "The clouded natural lens"
+    ],
+    "answer": 3,
+    "explanation": "Cataract surgery removes the cloudy lens and implants an intraocular lens.",
+    "optionRationales": [
+      "Incorrect: The iris is preserved.",
+      "Incorrect: Replacing the cornea is a corneal transplant.",
+      "Incorrect: The retina is not removed.",
+      "Correct: A cataract is a clouding of the lens; it is removed (often by phacoemulsification) and replaced with an IOL."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0123",
+    "category": "anatomy",
+    "subtopic": "III.A.2.i",
+    "difficulty": 1,
+    "stem": "Which is the clear front part of the eye’s outer layer?",
+    "options": [
+      "Retina",
+      "Cornea",
+      "Sclera",
+      "Choroid"
+    ],
+    "answer": 1,
+    "explanation": "Outer layer: cornea (clear front) and sclera (white); middle: choroid, ciliary body, iris; inner: retina.",
+    "optionRationales": [
+      "Incorrect: The retina is the inner light-sensing layer.",
+      "Correct: The cornea is the transparent front of the outer (fibrous) layer.",
+      "Incorrect: The sclera is the white, opaque part of the outer layer.",
+      "Incorrect: The choroid is the vascular middle layer."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0124",
+    "category": "anatomy",
+    "subtopic": "III.A.2.i",
+    "difficulty": 2,
+    "stem": "Where is the aqueous humor produced?",
+    "options": [
+      "The retina",
+      "The lacrimal gland",
+      "The optic nerve",
+      "The ciliary body"
+    ],
+    "answer": 3,
+    "explanation": "Aqueous humor is made by the ciliary body and drains via the canal of Schlemm; blocked drainage causes glaucoma.",
+    "optionRationales": [
+      "Incorrect: The retina senses light.",
+      "Incorrect: The lacrimal gland makes tears.",
+      "Incorrect: The optic nerve carries visual signals.",
+      "Correct: The ciliary body makes aqueous humor, which drains through the canal of Schlemm."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0125",
+    "category": "anatomy",
+    "subtopic": "III.A.2.i",
+    "difficulty": 3,
+    "stem": "During a strabismus repair, the surgeon works on the muscles that move the eye. How many extraocular muscles move each eye?",
+    "options": [
+      "Eight",
+      "Four",
+      "Two",
+      "Six"
+    ],
+    "answer": 3,
+    "explanation": "Six extraocular muscles: superior, inferior, medial and lateral rectus, and superior and inferior oblique.",
+    "optionRationales": [
+      "Incorrect: Eight is too many.",
+      "Incorrect: There are four recti, plus two obliques.",
+      "Incorrect: Two is too few.",
+      "Correct: Each eye has six extraocular muscles: four recti and two obliques."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0126",
+    "category": "anatomy",
+    "subtopic": "III.A.2.i",
+    "difficulty": 2,
+    "stem": "Which layer of the eye contains the photoreceptors (rods and cones)?",
+    "options": [
+      "The choroid",
+      "The retina",
+      "The conjunctiva",
+      "The sclera"
+    ],
+    "answer": 1,
+    "explanation": "The retina holds the rods (dim light) and cones (color).",
+    "optionRationales": [
+      "Incorrect: The choroid supplies blood to the retina.",
+      "Correct: The retina is the inner layer with rods and cones.",
+      "Incorrect: The conjunctiva lines the eyelids and covers the sclera.",
+      "Incorrect: The sclera is the protective white coat."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0127",
+    "category": "anatomy",
+    "subtopic": "III.A.3.i",
+    "difficulty": 3,
+    "stem": "During strabismus surgery, traction on an eye muscle suddenly slows the patient’s heart rate. What is this called?",
+    "options": [
+      "The baroreceptor reflex",
+      "The Cushing reflex",
+      "The gag reflex",
+      "The oculocardiac reflex"
+    ],
+    "answer": 3,
+    "explanation": "Oculocardiac reflex: eye traction → vagal bradycardia; the surgeon stops traction.",
+    "optionRationales": [
+      "Incorrect: The baroreceptor reflex responds to blood pressure changes.",
+      "Incorrect: The Cushing reflex is hypertension with bradycardia from raised ICP.",
+      "Incorrect: The gag reflex is triggered in the throat.",
+      "Correct: Pressure on the globe or traction on extraocular muscles triggers a vagal response that slows the heart."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0128",
+    "category": "anatomy",
+    "subtopic": "III.A.3.i",
+    "difficulty": 2,
+    "stem": "What is the main problem in glaucoma?",
+    "options": [
+      "Inflammation of the conjunctiva and lids",
+      "Clouding of the lens that blurs the vision",
+      "Raised intraocular pressure that damages the optic nerve",
+      "Detachment of the retina from the choroid"
+    ],
+    "answer": 2,
+    "explanation": "Glaucoma: raised IOP damaging the optic nerve; treated with drops, laser or drainage surgery.",
+    "optionRationales": [
+      "Incorrect: That is conjunctivitis or blepharitis.",
+      "Incorrect: Lens clouding is a cataract.",
+      "Correct: Glaucoma is optic nerve damage, usually from raised intraocular pressure due to poor aqueous drainage.",
+      "Incorrect: That is retinal detachment."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0129",
+    "category": "anatomy",
+    "subtopic": "III.A.2.j",
+    "difficulty": 1,
+    "stem": "Which bones are the ossicles of the middle ear?",
+    "options": [
+      "Maxilla, mandible and hyoid",
+      "Cochlea, vestibule and canals",
+      "Malleus, incus and stapes",
+      "Ethmoid, sphenoid and vomer"
+    ],
+    "answer": 2,
+    "explanation": "Ossicles: malleus, incus, stapes; a stapedectomy treats otosclerosis.",
+    "optionRationales": [
+      "Incorrect: These are facial and neck bones.",
+      "Incorrect: These are parts of the inner ear.",
+      "Correct: The malleus (hammer), incus (anvil) and stapes (stirrup) carry sound to the inner ear.",
+      "Incorrect: These are skull and nasal bones."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0130",
+    "category": "anatomy",
+    "subtopic": "III.A.2.j",
+    "difficulty": 2,
+    "stem": "What does the eustachian (auditory) tube connect?",
+    "options": [
+      "The nasal cavity and the maxillary sinus",
+      "The inner ear and the brain",
+      "The middle ear and the nasopharynx",
+      "The outer ear and the middle ear"
+    ],
+    "answer": 2,
+    "explanation": "The eustachian tube equalizes middle-ear pressure; blockage leads to fluid and infection.",
+    "optionRationales": [
+      "Incorrect: Sinus ostia connect the sinuses to the nose.",
+      "Incorrect: The vestibulocochlear nerve connects the inner ear to the brain.",
+      "Correct: The eustachian tube links the middle ear to the nasopharynx and equalizes pressure.",
+      "Incorrect: The tympanic membrane separates the outer and middle ear."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0131",
+    "category": "anatomy",
+    "subtopic": "III.A.2.j",
+    "difficulty": 2,
+    "stem": "Which is the only complete ring of cartilage in the airway?",
+    "options": [
+      "The cricoid cartilage",
+      "The tracheal rings",
+      "The thyroid cartilage",
+      "The epiglottis"
+    ],
+    "answer": 0,
+    "explanation": "The cricoid cartilage is the only complete ring; cricoid pressure compresses the esophagus behind it.",
+    "optionRationales": [
+      "Correct: The cricoid is a complete ring below the thyroid cartilage; it is pressed during cricoid pressure.",
+      "Incorrect: Tracheal rings are C-shaped, open at the back.",
+      "Incorrect: The thyroid cartilage is open at the back.",
+      "Incorrect: The epiglottis is a leaf-shaped flap."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0132",
+    "category": "anatomy",
+    "subtopic": "III.A.2.j",
+    "difficulty": 2,
+    "stem": "Which structures are removed in an adenoidectomy?",
+    "options": [
+      "The pharyngeal tonsils in the nasopharynx",
+      "The lymph nodes along the side of the neck",
+      "The palatine tonsils at the sides of the throat",
+      "The lingual tonsils at the base of the tongue"
+    ],
+    "answer": 0,
+    "explanation": "Adenoids = pharyngeal tonsils; tonsillectomy removes the palatine tonsils.",
+    "optionRationales": [
+      "Correct: The adenoids are the pharyngeal tonsils, high in the nasopharynx.",
+      "Incorrect: Neck lymph nodes are removed in a neck dissection.",
+      "Incorrect: Palatine tonsils are removed in a tonsillectomy.",
+      "Incorrect: Lingual tonsils are at the tongue base."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0133",
+    "category": "anatomy",
+    "subtopic": "III.A.2.j",
+    "difficulty": 1,
+    "stem": "Which is the largest of the paranasal sinuses?",
+    "options": [
+      "The frontal sinus",
+      "The maxillary sinus",
+      "The sphenoid sinus",
+      "The ethmoid sinus"
+    ],
+    "answer": 1,
+    "explanation": "Paranasal sinuses: maxillary (largest), frontal, ethmoid, sphenoid.",
+    "optionRationales": [
+      "Incorrect: The frontal sinuses are above the eyes.",
+      "Correct: The maxillary sinuses, in the cheekbones, are the largest.",
+      "Incorrect: The sphenoid sinus is deep behind the nose.",
+      "Incorrect: The ethmoid sinuses are small air cells between the eyes."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0134",
+    "category": "anatomy",
+    "subtopic": "III.A.2.j",
+    "difficulty": 3,
+    "stem": "Which part of the inner ear is responsible for balance?",
+    "options": [
+      "The tympanic membrane and ossicles",
+      "The cochlea and its organ of Corti",
+      "The external auditory canal",
+      "The semicircular canals and vestibule"
+    ],
+    "answer": 3,
+    "explanation": "Inner ear: cochlea for hearing; vestibule and semicircular canals for balance.",
+    "optionRationales": [
+      "Incorrect: The eardrum and ossicles transmit sound.",
+      "Incorrect: The cochlea is for hearing.",
+      "Incorrect: The external canal carries sound to the eardrum.",
+      "Correct: The semicircular canals and vestibule sense head movement and position."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0135",
+    "category": "anatomy",
+    "subtopic": "III.A.3.j",
+    "difficulty": 3,
+    "stem": "After a total thyroidectomy, a patient develops tingling around the mouth and muscle cramps. What is the likely cause?",
+    "options": [
+      "High calcium because the thyroid hormone level has suddenly fallen",
+      "Low calcium because the parathyroid glands were injured or removed",
+      "Low glucose because the patient has been NPO since midnight",
+      "Low potassium because of fluid lost through the neck drain"
+    ],
+    "answer": 1,
+    "explanation": "Post-thyroidectomy hypocalcemia comes from parathyroid injury (watch for tingling and tetany).",
+    "optionRationales": [
+      "Incorrect: Calcium falls, not rises, in this case.",
+      "Correct: The parathyroids lie behind the thyroid; injury lowers parathyroid hormone and calcium, causing tingling and tetany.",
+      "Incorrect: Low glucose does not typically cause perioral tingling and tetany.",
+      "Incorrect: This picture is typical of hypocalcemia, not hypokalemia."
+    ],
+    "reference": "Fuller – Surgical Technology, thyroid surgery"
+  },
+  {
+    "id": "ANA-Q-0136",
+    "category": "anatomy",
+    "subtopic": "III.A.3.j",
+    "difficulty": 2,
+    "stem": "Why do children with repeated middle ear infections often have tubes placed in the eardrum (myringotomy with tubes)?",
+    "options": [
+      "To ventilate the middle ear and let fluid drain out",
+      "To widen the outer ear canal so wax can drain out",
+      "To replace the ossicles that have been damaged",
+      "To deliver antibiotics directly into the cochlea"
+    ],
+    "answer": 0,
+    "explanation": "Tympanostomy tubes ventilate the middle ear when the eustachian tube is not working well.",
+    "optionRationales": [
+      "Correct: Tubes bypass a poorly working eustachian tube, ventilating the middle ear and draining fluid.",
+      "Incorrect: The outer canal is not the problem.",
+      "Incorrect: The ossicles are not replaced.",
+      "Incorrect: Tubes do not deliver drugs to the cochlea."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery – anatomy"
   }
 ]
