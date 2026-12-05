@@ -2726,5 +2726,621 @@
       "Incorrect: Items opened for one case are never used for the next patient."
     ],
     "reference": "Fuller – Surgical Technology, suture handling"
+  },
+  {
+    "id": "EQP-Q-0125",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "How does steam sterilization kill microorganisms?",
+    "options": [
+      "Radiation breaks the chemical bonds in their cell walls",
+      "Moist heat denatures and coagulates their proteins",
+      "Chemical gas alkylates their DNA and proteins",
+      "Dry heat slowly burns them up by oxidation alone"
+    ],
+    "answer": 1,
+    "explanation": "Steam kills by moist heat coagulating proteins.",
+    "optionRationales": [
+      "Incorrect: Radiation is used industrially, not in steam sterilizers.",
+      "Correct: Saturated steam under pressure transfers heat that denatures and coagulates proteins.",
+      "Incorrect: Alkylation is how ethylene oxide works.",
+      "Incorrect: Oxidation by dry heat is how dry-heat sterilizers work."
+    ],
+    "reference": "Fuller – Surgical Technology, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0126",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "What are the critical parameters of steam sterilization?",
+    "options": [
+      "Time, light, humidity and gas concentration",
+      "Temperature, alcohol level, time and the airflow",
+      "Pressure, radiation, pH and temperature",
+      "Time, temperature, pressure and saturated steam"
+    ],
+    "answer": 3,
+    "explanation": "Steam parameters: time, temperature, pressure, saturated steam (and air removal).",
+    "optionRationales": [
+      "Incorrect: Gas concentration applies to EtO; light is not a factor.",
+      "Incorrect: Alcohol and airflow are not steam parameters.",
+      "Incorrect: Radiation and pH are not steam parameters.",
+      "Correct: Steam sterilization needs the right time at the right temperature, with pressure and good-quality saturated steam."
+    ],
+    "reference": "Fuller – Surgical Technology, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0127",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "Why must air be removed from a steam sterilizer chamber and packs?",
+    "options": [
+      "Air makes the chamber pressure rise too much",
+      "Air makes the steam too hot for the instruments",
+      "Air carries spores that survive the steam cycle",
+      "Trapped air stops steam reaching every surface"
+    ],
+    "answer": 3,
+    "explanation": "Air removal lets steam penetrate packs; trapped air causes sterilization failure.",
+    "optionRationales": [
+      "Incorrect: Air removal is about steam penetration, not pressure safety.",
+      "Incorrect: Air does not overheat steam.",
+      "Incorrect: The problem is lack of steam contact, not airborne spores.",
+      "Correct: Air pockets block steam contact, so those surfaces may not be sterilized."
+    ],
+    "reference": "Fuller – Surgical Technology, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0128",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "What is the main difference between a gravity-displacement and a dynamic-air-removal (prevacuum) steam sterilizer?",
+    "options": [
+      "Prevacuum sterilizers do not use pressure, so they are much safer for staff",
+      "Gravity sterilizers need no air removal at all, because steam rises to the top",
+      "Prevacuum pulls air out mechanically, so cycles are shorter and penetration better",
+      "Gravity sterilizers use gas instead of steam, so they work at lower temperature"
+    ],
+    "answer": 2,
+    "explanation": "Gravity: steam pushes air out the bottom drain; prevacuum: a pump pulls air out, allowing shorter cycles.",
+    "optionRationales": [
+      "Incorrect: Both use pressure.",
+      "Incorrect: Gravity sterilizers remove air by letting steam push it down and out the drain.",
+      "Correct: Prevacuum sterilizers remove air with a vacuum pump, giving faster, more reliable steam penetration.",
+      "Incorrect: Both use steam."
+    ],
+    "reference": "AAMI ST79, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0129",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "In a gravity-displacement sterilizer, how is air removed?",
+    "options": [
+      "Air is absorbed by the wrappers and removed when packs are taken out",
+      "Steam enters at the top and pushes the heavier air down and out the drain",
+      "A vacuum pump pulls the air out before the steam is let in",
+      "Air is burned off by the heating coils at the bottom of the sterilizer chamber"
+    ],
+    "answer": 1,
+    "explanation": "Gravity sterilizers rely on steam displacing air downward to the drain.",
+    "optionRationales": [
+      "Incorrect: Wrappers do not absorb air.",
+      "Correct: Air is heavier than steam, so incoming steam displaces it downward through the drain.",
+      "Incorrect: That describes a prevacuum sterilizer.",
+      "Incorrect: Air is not burned off."
+    ],
+    "reference": "Fuller – Surgical Technology, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0130",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Which is a common exposure setting for wrapped instruments in a prevacuum steam sterilizer?",
+    "options": [
+      "320 °F (160 °C) for 2 hours",
+      "212 °F (100 °C) for 30 minutes",
+      "250 °F (121 °C) for 4 minutes",
+      "270 °F (132 °C) for 4 minutes"
+    ],
+    "answer": 3,
+    "explanation": "Prevacuum: 132 °C (270 °F) for 4 minutes for wrapped instruments (follow the device IFU).",
+    "optionRationales": [
+      "Incorrect: 160 °C for 2 hours is a dry-heat cycle.",
+      "Incorrect: Boiling-point steam without pressure does not sterilize reliably.",
+      "Incorrect: 121 °C needs much longer exposure (about 30 minutes in gravity).",
+      "Correct: Prevacuum cycles commonly run at 132 °C (270 °F) for 4 minutes for wrapped instruments, plus drying time."
+    ],
+    "reference": "AAMI ST79, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0131",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "Why is a dry-time phase important at the end of a steam cycle?",
+    "options": [
+      "Wet packs wick organisms through the wrap, so they are not sterile",
+      "Dry time cools instruments so they can go straight into the patient",
+      "Dry time is when sterilization actually happens inside the chamber",
+      "Dry time lets the internal indicator change color more slowly"
+    ],
+    "answer": 0,
+    "explanation": "Adequate drying prevents wet packs, which are considered contaminated.",
+    "optionRationales": [
+      "Correct: Moisture left in packs allows strike-through; packs must leave the sterilizer dry.",
+      "Incorrect: Drying does not cool instruments for use; they still cool before handling.",
+      "Incorrect: Sterilization happens during exposure, not drying.",
+      "Incorrect: Indicator color change happens during exposure."
+    ],
+    "reference": "Fuller – Surgical Technology, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0132",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Why should packs be left to cool before they are handled after a steam cycle?",
+    "options": [
+      "Warm packs touched or set on cold surfaces form condensation",
+      "Warm packs set off the smoke detectors in the sterile storage area",
+      "Warm packs can melt the indicator tape so the label cannot be read",
+      "Warm packs are still being sterilized and need more time to finish the cycle"
+    ],
+    "answer": 0,
+    "explanation": "Let packs cool on racks away from cold surfaces and air vents before handling.",
+    "optionRationales": [
+      "Correct: Warm packs form condensation if touched or placed on cold surfaces, which can wick organisms in.",
+      "Incorrect: Smoke detectors are not triggered.",
+      "Incorrect: Indicator tape does not melt.",
+      "Incorrect: Sterilization ended with the exposure time."
+    ],
+    "reference": "AAMI ST79, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0133",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "How should peel pouches be placed in a steam sterilizer load?",
+    "options": [
+      "Inside a closed rigid container together with other instrument sets",
+      "On edge, in a basket, with paper and plastic sides facing the same way",
+      "Flat on top of the heavy metal trays with the plastic side facing down",
+      "Stacked flat in a tight pile so they do not move during the cycle"
+    ],
+    "answer": 1,
+    "explanation": "Place peel pouches on edge, paper-to-plastic in the same direction.",
+    "optionRationales": [
+      "Incorrect: Pouches are not put inside other containers unless validated.",
+      "Correct: On-edge placement with consistent orientation allows steam contact and drying.",
+      "Incorrect: Lying under or on heavy trays traps condensation, and plastic-down blocks steam.",
+      "Incorrect: Tight stacking prevents steam contact and drying."
+    ],
+    "reference": "AAMI ST79, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0134",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "How should heavy instrument trays be positioned in a mixed steam load?",
+    "options": [
+      "On the lower shelves, with lighter items and linens above",
+      "Stacked directly on top of the linen packs to save space",
+      "Standing on end so that the instruments slide to one side",
+      "On the top shelf, so their heat spreads down through the load"
+    ],
+    "answer": 0,
+    "explanation": "In mixed loads, heavy metal goes on the bottom; textiles above.",
+    "optionRationales": [
+      "Correct: Heavy metal trays go low so condensate does not drip onto other items.",
+      "Incorrect: Stacking trays on linen crushes packs and traps moisture.",
+      "Incorrect: Trays are kept flat so instruments stay in place.",
+      "Incorrect: Trays on top drip condensation onto items below."
+    ],
+    "reference": "AAMI ST79, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0135",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "What is immediate-use steam sterilization (IUSS)?",
+    "options": [
+      "Steam sterilizing an item for urgent use when routine processing is impossible",
+      "Steam sterilization of implants so they can be stored for later use",
+      "A low-temperature method used for heat-sensitive endoscopes and cameras",
+      "Steam sterilization of every set between cases to save on buying more instruments"
+    ],
+    "answer": 0,
+    "explanation": "IUSS is for urgent immediate use only, not for convenience or inventory shortfalls.",
+    "optionRationales": [
+      "Correct: IUSS is for urgent, unplanned needs where routine (terminal) processing is not possible; items are used at once.",
+      "Incorrect: IUSS items are not stored, and implants are avoided except in documented emergencies.",
+      "Incorrect: IUSS uses steam, not low-temperature methods.",
+      "Incorrect: IUSS is not a substitute for adequate inventory."
+    ],
+    "reference": "Fuller – Surgical Technology, immediate-use steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0136",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "After an IUSS cycle, how should the item be moved to the sterile field?",
+    "options": [
+      "In a peel pouch placed on the back table to cool down first",
+      "In a closed container designed for IUSS, used immediately",
+      "In an open tray carried quickly through the corridor",
+      "Wrapped in a towel and stored for use later in the day"
+    ],
+    "answer": 1,
+    "explanation": "IUSS items travel in closed, validated containers and are used immediately.",
+    "optionRationales": [
+      "Incorrect: Peel pouches are not the IUSS transfer method, and storage is not allowed.",
+      "Correct: IUSS items are moved in a closed container made for this purpose, so they are not contaminated on the way, and used at once.",
+      "Incorrect: Open trays risk contamination during transport.",
+      "Incorrect: IUSS items are never stored."
+    ],
+    "reference": "Fuller – Surgical Technology, immediate-use steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0137",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "What does a Bowie-Dick test check?",
+    "options": [
+      "Whether the door gasket is clean enough to use today",
+      "Whether spores are killed in a gravity sterilizer",
+      "The temperature of the steam inside a gravity sterilizer chamber",
+      "Air removal and steam penetration in a prevacuum sterilizer"
+    ],
+    "answer": 3,
+    "explanation": "Bowie-Dick: daily air-removal test for prevacuum sterilizers, run in an empty chamber before the first load.",
+    "optionRationales": [
+      "Incorrect: Gaskets are inspected visually.",
+      "Incorrect: Spore kill is measured by a biological indicator.",
+      "Incorrect: Temperature is shown by physical monitors.",
+      "Correct: The Bowie-Dick (air-removal) test checks that the vacuum removes air so steam can penetrate."
+    ],
+    "reference": "Fuller – Surgical Technology, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0138",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "A Bowie-Dick test sheet shows a pale, unchanged area in the center. What does this mean?",
+    "options": [
+      "The test sheet was out of date, so the result can be ignored",
+      "The cycle was too long, so the center of the sheet was bleached by heat",
+      "The test passed, because the edges of the sheet changed fully",
+      "Air removal failed; do not use the sterilizer until it is fixed"
+    ],
+    "answer": 3,
+    "explanation": "Non-uniform Bowie-Dick color = air-removal failure; take the sterilizer out of service.",
+    "optionRationales": [
+      "Incorrect: A failed result is acted on, not ignored; retest and report.",
+      "Incorrect: Too long a cycle does not bleach the center.",
+      "Incorrect: A pass needs uniform color across the sheet.",
+      "Correct: A uniform color change is a pass; an unchanged center shows trapped air (failed air removal)."
+    ],
+    "reference": "Fuller – Surgical Technology, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0139",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "When should a Bowie-Dick test be run?",
+    "options": [
+      "Once a month, with a full load of instrument trays in the chamber",
+      "After every load that contains implants, before they are released",
+      "Only when a wet pack has been found in a previous load",
+      "Daily, in an empty chamber before the first load"
+    ],
+    "answer": 3,
+    "explanation": "Run the Bowie-Dick test daily in an empty prevacuum sterilizer before the first load.",
+    "optionRationales": [
+      "Incorrect: Monthly is too infrequent, and it is run with the chamber empty.",
+      "Incorrect: Implant loads are monitored with biological indicators.",
+      "Incorrect: It is a routine daily test, not only after problems.",
+      "Correct: It is run daily, before the first processed load, in an empty chamber."
+    ],
+    "reference": "AAMI ST79, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0140",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "What do the physical (mechanical) monitors on a sterilizer show?",
+    "options": [
+      "Whether each package is still sealed, intact and dry",
+      "Which staff member loaded the sterilizer and when",
+      "The time, temperature and pressure reached in each cycle",
+      "Whether bacterial spores were killed in the load"
+    ],
+    "answer": 2,
+    "explanation": "Physical monitors (printouts, gauges) are reviewed for every cycle.",
+    "optionRationales": [
+      "Incorrect: Package condition is checked by inspection.",
+      "Incorrect: Staff details go on the load record.",
+      "Correct: Printouts and gauges record cycle time, temperature and pressure; they are checked after every cycle.",
+      "Incorrect: Spore kill is shown by biological indicators."
+    ],
+    "reference": "Fuller – Surgical Technology, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0141",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "The sterilizer printout shows the temperature did not reach the set point during exposure. What should be done?",
+    "options": [
+      "Release only the items that are needed in the OR straight away",
+      "Do not release the load; reprocess it and report the sterilizer",
+      "Run the same load again without telling anyone about the fault",
+      "Release the load if the indicator tape on the packs has changed color"
+    ],
+    "answer": 1,
+    "explanation": "If physical monitors show a failed cycle, the load is not released.",
+    "optionRationales": [
+      "Incorrect: Urgent need does not make the load sterile.",
+      "Correct: A failed physical parameter means sterility is not assured; the load is reprocessed and the sterilizer checked.",
+      "Incorrect: Faults must be reported so the sterilizer can be repaired.",
+      "Incorrect: Tape change does not prove the cycle met the parameters."
+    ],
+    "reference": "Fuller – Surgical Technology, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0142",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "Which organism is used in biological indicators for steam sterilization?",
+    "options": [
+      "Staphylococcus aureus cells",
+      "Geobacillus stearothermophilus spores",
+      "Bacillus atrophaeus spores",
+      "Clostridioides (Clostridium) difficile spores"
+    ],
+    "answer": 1,
+    "explanation": "Steam (and H₂O₂) BIs use G. stearothermophilus; EtO and dry heat use B. atrophaeus.",
+    "optionRationales": [
+      "Incorrect: S. aureus is not spore-forming and not used as a BI.",
+      "Correct: G. stearothermophilus spores are highly heat-resistant, so they challenge steam sterilization.",
+      "Incorrect: B. atrophaeus is used for EtO and dry heat.",
+      "Incorrect: C. difficile is a pathogen, not a BI organism."
+    ],
+    "reference": "Fuller – Surgical Technology, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0143",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "How often should a biological indicator be run in a steam sterilizer, at minimum?",
+    "options": [
+      "Once a year, during the sterilizer’s routine maintenance",
+      "At least weekly (ideally daily) and in every implant load",
+      "Only when the Bowie-Dick test fails for two days in a row",
+      "Only when a new staff member starts using the sterilizer"
+    ],
+    "answer": 1,
+    "explanation": "BIs: at least weekly (preferably daily) and in every implant load.",
+    "optionRationales": [
+      "Incorrect: Yearly is far too infrequent.",
+      "Correct: AAMI recommends BI monitoring at least weekly, preferably daily, and in every load with an implant.",
+      "Incorrect: BIs are routine monitoring, not only after failures.",
+      "Incorrect: Staff changes do not set BI frequency."
+    ],
+    "reference": "AAMI ST79, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0144",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "A load containing an orthopedic implant has just finished. When can the implant be released?",
+    "options": [
+      "After the pack has cooled for ten minutes on the sterilizer loading cart",
+      "As soon as the external indicator tape on the package has changed",
+      "As soon as the physical monitor printout shows the correct parameters",
+      "When its BI is negative (early release only in a documented emergency)"
+    ],
+    "answer": 3,
+    "explanation": "Implants are quarantined until the BI is negative, except documented emergencies.",
+    "optionRationales": [
+      "Incorrect: Cooling time does not prove sterility.",
+      "Incorrect: Tape change shows exposure only.",
+      "Incorrect: Physical monitors alone are not enough for implants.",
+      "Correct: Implant loads are quarantined until the BI result is negative; emergency early release needs a Class 5 integrator and documentation."
+    ],
+    "reference": "AAMI ST79, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0145",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "A routine steam biological indicator comes back positive. What should happen?",
+    "options": [
+      "Recall only the items from that one load, then keep using the sterilizer",
+      "Nothing, since the chemical indicators inside all the packs had changed color",
+      "Recall items back to the last negative BI; take the sterilizer out of service",
+      "Repeat the BI test once and ignore the first result if it is negative"
+    ],
+    "answer": 2,
+    "explanation": "A positive BI triggers a recall to the last negative result and sterilizer investigation.",
+    "optionRationales": [
+      "Incorrect: Other loads since the last negative BI may also be affected.",
+      "Incorrect: Chemical indicators do not override a positive BI.",
+      "Correct: A positive BI means the sterilizer may have failed; items back to the last negative BI are recalled and the sterilizer is investigated per policy.",
+      "Incorrect: A positive result is acted on, not ignored."
+    ],
+    "reference": "AAMI ST79, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0146",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Why are sterilizer load records (sterilizer, cycle number, date, contents) kept?",
+    "options": [
+      "So items can be traced and recalled if a problem is found",
+      "So the OR can bill the patient for each instrument used",
+      "So the sterilizer can choose its own cycle next time",
+      "So staff can see which surgeon prefers which of the instruments"
+    ],
+    "answer": 0,
+    "explanation": "Load records (sterilizer, cycle, date, contents) make recalls possible.",
+    "optionRationales": [
+      "Correct: Load records allow recalls and quality tracking.",
+      "Incorrect: Billing is not the purpose.",
+      "Incorrect: Sterilizers do not use records to choose cycles.",
+      "Incorrect: Preference cards handle surgeon preferences."
+    ],
+    "reference": "AAMI ST79, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0147",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "What is a process challenge device (PCD)?",
+    "options": [
+      "A box that cools the packs quickly after the cycle ends",
+      "A tool that removes the air from the sterilizer chamber",
+      "A test pack that is hard to sterilize, holding an indicator",
+      "A device that seals peel pouches before sterilizing"
+    ],
+    "answer": 2,
+    "explanation": "A PCD is a test pack that challenges the cycle and holds the indicator.",
+    "optionRationales": [
+      "Incorrect: Packs cool on racks, not in a box.",
+      "Incorrect: Air removal is done by the sterilizer.",
+      "Correct: A PCD (test pack) creates a challenge at least as hard as the load, with a BI and/or chemical indicator inside.",
+      "Incorrect: Pouch sealers are separate equipment."
+    ],
+    "reference": "AAMI ST79, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0148",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Why is saline or tap water never used to fill basins put into a steam sterilizer?",
+    "options": [
+      "Liquid blocks steam contact and causes wet packs",
+      "Water raises the temperature too high inside the basins",
+      "Tap water makes the steam too pure to sterilize properly",
+      "Saline turns into a gas that damages the sterilizer chamber"
+    ],
+    "answer": 0,
+    "explanation": "Basins and containers are sterilized empty so steam can contact all surfaces and drain.",
+    "optionRationales": [
+      "Correct: Basins are sterilized empty and on edge or with absorbent material; liquid prevents steam contact and drying.",
+      "Incorrect: Water does not raise the temperature too high.",
+      "Incorrect: Water purity is not the issue here.",
+      "Incorrect: Saline does not become a damaging gas."
+    ],
+    "reference": "AAMI ST79, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0149",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "Which items are suitable for steam sterilization?",
+    "options": [
+      "Electronic items that cannot get wet at all",
+      "Heat-sensitive items such as flexible endoscopes",
+      "Heat- and moisture-stable stainless steel instruments",
+      "Powders and oils that block moisture"
+    ],
+    "answer": 2,
+    "explanation": "Steam is the method of choice for heat- and moisture-stable items.",
+    "optionRationales": [
+      "Incorrect: Moisture-sensitive electronics need low-temperature methods.",
+      "Incorrect: Heat-sensitive scopes need low-temperature methods.",
+      "Correct: Steam is the first choice for items that tolerate heat and moisture.",
+      "Incorrect: Powders and oils need dry heat."
+    ],
+    "reference": "Fuller – Surgical Technology, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0150",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "What happens to the steam sterilization cycle if the steam is \"superheated\" (too dry)?",
+    "options": [
+      "It sterilizes less well, because drier steam transfers less heat",
+      "It makes the packs wetter, because the extra heat condenses inside them",
+      "It has no effect, since only the cycle time matters in steam sterilization",
+      "It sterilizes faster, because superheated steam is hotter than normal steam"
+    ],
+    "answer": 0,
+    "explanation": "Saturated steam is needed; superheated steam sterilizes poorly.",
+    "optionRationales": [
+      "Correct: Superheated steam behaves more like dry heat, transferring heat poorly and reducing effectiveness.",
+      "Incorrect: Superheated steam causes dryness and can scorch textiles, not wet packs.",
+      "Incorrect: Steam quality is one of the critical parameters.",
+      "Incorrect: Hotter but drier steam is less effective, not faster."
+    ],
+    "reference": "Fuller – Surgical Technology, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0151",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "An instrument set’s IFU calls for a 10-minute exposure, but the department’s standard prevacuum cycle is 4 minutes. What should be done?",
+    "options": [
+      "Run the 4-minute cycle twice in a row to add up the time",
+      "Sterilize it by IUSS instead, which shortens the time",
+      "Use a cycle that meets the instrument maker’s instructions",
+      "Use the standard 4-minute cycle, since all prevacuum cycles are equal"
+    ],
+    "answer": 2,
+    "explanation": "Always follow the device manufacturer’s validated sterilization parameters.",
+    "optionRationales": [
+      "Incorrect: Two short cycles are not equivalent to one validated cycle.",
+      "Incorrect: IUSS is not a way around IFU requirements.",
+      "Correct: The device IFU defines the validated cycle; the department must use a cycle that meets it.",
+      "Incorrect: A shorter cycle than validated may not sterilize the device."
+    ],
+    "reference": "AAMI ST79, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0152",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "What is the purpose of the exhaust phase at the end of a steam cycle?",
+    "options": [
+      "To cool the instruments enough to use on the patient at once",
+      "To add extra moisture to the packs so that the wrap stays soft",
+      "To remove the steam and lower chamber pressure safely before drying",
+      "To sterilize the outside of the packs after the inside has been done"
+    ],
+    "answer": 2,
+    "explanation": "Steam cycle phases: conditioning (air removal) → exposure → exhaust → drying.",
+    "optionRationales": [
+      "Incorrect: Instruments still need to cool before use.",
+      "Incorrect: Extra moisture would cause wet packs.",
+      "Correct: Exhaust removes steam and returns the chamber toward atmospheric pressure, followed by drying.",
+      "Incorrect: Sterilization occurs during exposure."
+    ],
+    "reference": "Fuller – Surgical Technology, steam sterilization"
   }
 ]
