@@ -1,8 +1,8 @@
 # CLAUDE.md — CST Exam Study Site
 
-> **Resuming?** Read §12 "How to resume" first, then §10 for status.
-> **Rule:** at the end of every stage, and before ending any session, update this file: tick tasks (§10), update the file map (§4), content counts (§10), known issues (§11) and the next step (§12). Never let it go stale.
-> **Working agreement:** build in stages (order in §10, changed 2026-12-05) and **stop to check in with Harry after each stage**. Don't start the next stage without the go-ahead. **At the end of every stage:** update this file, then **git commit** (Harry approved per-stage commits on 2026-12-05).
+> **Resuming?** Read §12 "How to resume" first, then the roadmap in §10.
+> **Rule:** at the end of every roadmap step, and before ending any session, update this file: tick tasks (§10), update the file map (§4), content counts (§10), known issues (§11) and the next step (§12). Never let it go stale.
+> **Working agreement:** work through the roadmap in §10 in order and **stop to check in with Harry after each step**. Don't start the next step without the go-ahead. **At the end of every step:** update this file, then **git commit** (Harry approved per-step commits on 2026-12-05).
 
 ---
 
@@ -79,8 +79,8 @@ CLAUDE.md                         ✅ this file: project memory
 README.md                         ✅ public-facing overview (Harry, 2026-12-05): live link, deploy badge, coverage status, every study mode
                                      with screenshots, scheduling, shortcuts, progress/privacy, accuracy process, dev commands. No AI mentions.
                                      **Update the "What's covered" table whenever a category goes live.**
-pictures/                         ✅ added by Harry 2026-12-05, NOT yet used or committed: ico.ico + miraikitsu-chibi-gojo.jpg.
-                                     Assets for the final plan step, a website rebrand (§12 step 7). Don't use them before then
+pictures/                         ✅ Harry's own images (bought from the artist; OK to publish): ico.ico + miraikitsu-chibi-gojo.jpg.
+                                     For the website rebrand (§10 roadmap, last step). Not used by the site yet
 docs/images/*.png                 ✅ README screenshots, taken from the LIVE site with Playwright (desktop 1440×900 Chromium, iPad WebKit)
 .gitignore                        ✅ node_modules, dist, .env, OS files, content-batches/
 .oxlintrc.json                    ✅ oxlint config (from the Vite template); `npm run lint`
@@ -639,77 +639,48 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
 
 ## 10. Status / progress log
 
-### Stages
-- [x] **Stage 0: CLAUDE.md and syllabus** (2026-12-05)
-  - [x] Fetched the NBSTSA ECO PDF; summary and subtopic codes in docs/content-outline.md
-  - [x] Verified exam facts (175/150, 4 h, 98/150) against nbstsa.org
-  - [x] CLAUDE.md written (this file); docs/review-log.md created
-- [x] **Stage 1: Project setup** (2026-12-05)
-  - [x] Scaffold Vite react-ts (Vite 8, React 19, TS 7); removed old static template files
-  - [x] Tailwind v4, react-router-dom 7 (HashRouter), react-markdown + remark-gfm, @dnd-kit/core, tsx
-  - [x] `config.ts`, `types.ts`, `eco.ts`, `modes.ts`, `lib/content.ts` lazy loaders, `lib/shuffle.ts`, `lib/dates.ts`, `lib/storage.ts` (basic)
-  - [x] Layout and responsive nav; all 12 pages routed (several already usable on sample data, see §4)
-  - [x] Sample data: 3 questions / 3 flashcards / 3 cloze / 1 match set per category, 2 cases, 8 note files
-  - [x] Basic `npm run validate` (0 errors); `npm run build` and `npm run lint` clean
-  - [x] Checked in headless Edge with phone emulation (390×844): every page fits with no horizontal overflow, no console errors; quiz, case step, flashcard flip and exam-date override all work
-- [x] **Stage 2: Progress saving and study modes** (2026-12-05)
-  - [x] storage.ts (versioned, migrate, export/import), useProgress (+ replace), progressOps.ts, useStudyTimer
-  - [x] Dashboard (countdown, streak, today, time, category cards, readiness, plan card, chart, continue cards)
-  - [x] Practice + Mixed mode with confidence; pools All/Unseen/Wrong/Flagged; subtopic filter; resume
-  - [x] Smart Review (leitner.ts), re-queue wrong once
-  - [x] Flashcards (flip, rate, swipe)
-  - [x] Explain It
-  - [x] Case Walkthroughs (saving + resume)
-  - [x] Cloze (answerMatch.ts)
-  - [x] Match & Sort (dnd-kit + tap fallback)
-  - [x] Mock Exam + Results (timer survives refresh, pause, navigator, flags, immersive, review/practice wrong)
-  - [x] Notes (markdown, quiz-me links) — done in S1
-  - [x] Daily Plan (dailyPlan.ts, /plan)
-  - [x] Report button + Settings (export/import/reset, reports, daily new cap)
-  - [x] `npm test`: 20 unit tests pass; lint + build clean
-  - [x] Browser E2E (headless Edge, 390×844): 31/31 checks pass, no console errors. Covered answer saving, reload → resume, flashcard rating, cloze, match tap-to-place, Explain It → box 1, case resume, mock timer surviving reload, navigator, submit → results, plan session, report, reset, and no horizontal overflow on any page
-> **Stage order changed 2026-12-05** (exam is close, so ship early):
-> 1. Device-scope changes → validator + merge-batch → **Microbiology end-to-end** → STOP for Harry's quality review.
-> 2. After Micro is approved: Stage 4 review of Micro → **Stage 5 deploy** straight away, so the friend can start.
-> 3. Remaining categories in exam-weight order: **Intraop → Preop → A&P → Equipment/Sterilization → Postop → Admin → Pharm**. Each one goes generate → Stage 4 review → PDFs (4.5) → redeploy. Only reviewed content goes live (§6.15).
-> 4. Case walkthroughs and SVG diagrams are added alongside the categories they belong to.
+### Roadmap
 
-- [x] **Step 1: device scope + validator + Microbiology** (2026-12-05). Harry approved Micro as the template for all categories.
-  - [x] Large-screen layouts (container queries, two-column QuestionCard, wider pages, mock side navigator, two-column Match board, wide dashboard)
-  - [x] Keyboard shortcuts + on-screen hints (§6.16)
-  - [x] iPad: pointer capture for swipe, touch/Pencil-safe drag, no hover reliance (Tailwind v4 `hover:` only applies on hover-capable devices). Fixed: a touch swipe could swallow the next tap; tapping a placed card while another is selected now places the selected one
-  - [x] Review gate: `reviewed` field, production filter, dev "Unreviewed" badge, Live / Coming soon on the dashboard (§6.15)
-  - [x] Redeploy safety: `vite:preloadError` reload; migration tests for old and partial progress (`npm test`, 24 tests)
-  - [x] Playwright E2E: desktop 1920×1080 + iPad 1032×1376 portrait/landscape, Chromium + WebKit (`npm run test:e2e`): 51 pass / 17 skipped by design
-  - [x] Finish validator (near-dups, key-length bias, difficulty mix, rationale wording, `reviewed` format, notes links, coverage gate) + `merge-batch.ts`
-  - [x] Samples kept as real content: untagged; all 24 pass the finished validator (none deleted); counted toward targets
-  - [x] Microbiology end-to-end: 80/80 Q (all 6 ECO tasks; keys 20/20/20/20; difficulty 29/40/11; key-longest 31%), 84 cards, 43 cloze, 5 match/sort sets, full notes → **STOPPED for review**
-- [ ] **Stage 3: Content generation** (remaining categories, in the order above)
-  - [ ] scripts/validate.ts + merge-batch.ts
-  - [ ] **Microbiology end-to-end** (questions, flashcards, cloze, match, notes), then **STOP for quality review**
-  - [x] **Intraop** content complete (2026-12-05): 550 Q (all 29 ECO tasks), 190 cards, 40 cloze, 6 sets, full notes, CASE-003/004 → **STOPPED for Harry’s review**
-  - [ ] Remaining 6 categories (Preop → A&P → Equipment → Postop → Admin → Pharm)
-  - [ ] ~10 case walkthroughs
-  - [ ] Original SVG diagrams
-- [ ] **Stage 4: Accuracy review**: per category, **before** that category deploys, by independent reviewer subagents (§7). Every item checked; set `reviewed`; log in docs/review-log.md
-  - [x] **Microbiology** (2026-12-05): 3 parallel reviewers (Q 1–40, Q 41–80, cards/cloze/sets/notes) covered 218 items. 201 passed, 15 fixed (all minor), 0 deleted, 2 notes sections fixed. Follow-up edits (no factual change): 4 distractors lengthened to bring key-longest to ≤ 30%, and 12 references corrected (1999 CDC / 2013 ASHP). **Everything is stamped `reviewed: 2026-12-05`; Micro is live in production builds.**
-  - [ ] Intraop · Preop · A&P · Equipment · Postop · Admin · Pharm (each before it deploys)
-  - [ ] Add the review marker to content types plus validator support (see §11 PDF notes), and set it on every item that passes
-- [ ] **Stage 4.5: GoodNotes PDF workbooks** (after Stage 4; spec in §6.14)
-  - [x] Printables page placeholder routed (`/printables`, sidebar + Home "More") (2026-12-05)
-  - [ ] Add `pdfkit`, `remark-parse`, embedded TTF font; `npm run pdfs` script entry
-  - [ ] `scripts/generate-pdfs.ts`: 8 category question workbooks (questions, then answer key with rationales)
-  - [ ] Question ↔ answer internal links, PDF outline/bookmarks, header colour band, page numbers, Letter portrait, 11–12 pt
-  - [ ] 3 mock-exam PDFs (150 Qs, blueprint proportions, disjoint sets, seeded)
-  - [ ] 8 Study Notes PDFs from markdown
-  - [ ] Only reviewed content included; `manifest.json`; `public/pdfs/` gitignored
-  - [ ] Printables page lists PDFs from the manifest; check download → GoodNotes flow on iPad
-  - [ ] Add the `npm run pdfs` step to the deploy workflow before build
-- [x] **Stage 5: Deploy to GitHub Pages** (2026-12-05). Harry asked Claude to do the steps. Pages source was switched to GitHub Actions with `gh api -X PUT repos/BigH018/study-website/pages -f build_type=workflow`, then main was pushed. The first run passed (validate → test → build → deploy). Verified live in Chromium (desktop) and WebKit (iPad size): Micro shows as Live, no errors, `noindex` meta present. **Redeploy = commit + `git push origin main`** (then `gh run watch`).
-  1. GitHub → repo **Settings → Pages → Build and deployment → Source: "GitHub Actions"**. On 2026-12-05 it was "Deploy from a branch" (legacy, main /), which serves the old template and makes `deploy-pages` fail.
-  2. `git push origin main` (fast-forward; GitHub only had the initial template commit).
-  3. Watch **Actions → "Deploy to GitHub Pages"** (about 2 min), then open the URL on the PC and the iPad.
-- Original Stage 5 notes: right after Micro is approved and reviewed (vite base check, workflow with validate + test (+ pdfs once 4.5 exists) + build, user steps, final URL here). Redeploy after each later category
+One ordered list. Work top to bottom: tick a step only when it is fully done, then commit and check in with Harry before starting the next one. (Older notes and commit messages use stage numbers: **Stage 3** = writing content, **Stage 4** = independent accuracy review, **Stage 4.5** = PDF workbooks, **Stage 5** = deploy.)
+
+**Every category goes through the same routine**, and is only "done" at the end of it:
+1. Write the content: questions to the bank target, flashcards, cloze, match/sort sets, full notes, and any case walkthroughs for it (§9 authoring workflow).
+2. Harry's quality review (`npm run dev -- --host` on the iPad).
+3. Independent accuracy review by reviewer subagents (§7), then `npm run apply-review`, which stamps `reviewed`.
+4. Commit and `git push origin main`. The category goes live, because production shows only reviewed items (§6.15).
+5. Once the PDF generator exists, the category's PDFs are rebuilt automatically on deploy. Update the README "What's covered" table and the §10 counts.
+
+#### Done
+
+- [x] **Syllabus and project memory** (2026-12-05): NBSTSA ECO summarised in docs/content-outline.md; exam facts checked against nbstsa.org; this file and docs/review-log.md.
+- [x] **Project setup** (2026-12-05): Vite + React + TS, Tailwind v4, HashRouter, lazy content loaders, all 12 pages routed, sample content (3 Q / 3 cards / 3 cloze / 1 set per category, 2 cases).
+- [x] **Progress saving and every study mode** (2026-12-05): storage + migrate + export/import, dashboard, Practice/Mixed, Smart Review (Leitner), Flashcards, Explain It, Cases, Cloze, Match & Sort, Mock Exam + Results, Notes, Daily Plan, Report button, Settings.
+- [x] **Desktop + iPad, quality tooling** (2026-12-05): large-screen layouts, keyboard shortcuts, touch/Pencil gestures, review gate (`reviewed` field, production filter, dev "Unreviewed" badge, Live / Coming soon), redeploy safety, Playwright E2E (51 pass / 17 skipped by design), full validator, `merge-batch`, `apply-review`, 24 unit tests.
+- [x] **Microbiology: live** (2026-12-05). Content: 80 Q, 84 cards, 43 cloze, 5 sets, full notes. Independent review: 3 reviewers, 218 items, 201 passed, 15 fixed, 0 deleted; everything stamped `reviewed: 2026-12-05`.
+- [x] **Deploy to GitHub Pages** (2026-12-05): GitHub Actions workflow (validate → test → build → deploy), Pages source set to "GitHub Actions". **To redeploy: commit, `git push origin main`, then `gh run watch`.** Live at https://bigh018.github.io/study-website/.
+- [x] **Plain wording for the student**: build-stage jargon removed from the UI.
+- [x] **Intraop content written** (2026-12-05) and **approved by Harry** (2026-12-05): 550 Q over all 29 ECO tasks, 190 cards, 40 cloze, 6 sets, full notes, CASE-003 (lap appendectomy) and CASE-004 (TKA); CASE-001/002 re-checked.
+
+#### Next (in order)
+
+1. [ ] **Intraop: independent accuracy review → live.** About 8 reviewer subagents in parallel: questions by ID range ×6 (about 90 each), cards + cloze + sets ×1, notes + all 4 cases ×1 (they are all intraop-tagged). Then apply-review, push, and update the README table.
+2. [ ] **PDF workbooks** (spec §6.14, constraints §11), starting with Micro + Intraop:
+   - [x] Printables page placeholder (`/printables`)
+   - [ ] `pdfkit`, `remark-parse`, embedded open-licence TTF; `npm run pdfs`
+   - [ ] One question workbook per category: questions first (A–D bubbles), answer key with rationales at the end, question ↔ answer links, bookmarks, colour header band, page numbers, US Letter, 11–12 pt
+   - [ ] 3 mock-exam PDFs (150 Q each, blueprint proportions, no repeats across the three, fixed seeds)
+   - [ ] One Study Notes PDF per category
+   - [ ] Reviewed content only; `manifest.json`; `public/pdfs/` gitignored; `npm run pdfs` added to the deploy workflow before build
+   - [ ] Printables page lists the PDFs from the manifest; test download → GoodNotes on the iPad
+3. [ ] **Preoperative Care** (200 Q target), through the routine above.
+4. [ ] **Anatomy & Physiology** (200 Q).
+5. [ ] **Equipment, Sterilization & Maintenance** (180 Q).
+6. [ ] **Postoperative Procedures** (120 Q).
+7. [ ] **Administrative & Personnel** (100 Q).
+8. [ ] **Surgical Pharmacology** (80 Q).
+9. [ ] **Website rebrand** (Harry, 2026-12-05): use Harry's images in `pictures/` (`ico.ico` → favicon, `miraikitsu-chibi-gojo.jpg` → branding imagery). Harry bought them from the artist and owns them, so they can be published. Agree the scope (name, colours, where the image appears) with Harry first; keep the category colours and AA contrast.
+
+Running alongside steps 3–8: bring case walkthroughs up to about 10 in total (4 done) and add original SVG diagrams (`public/svg/`), each with the category it belongs to.
 
 ### Content counts (update after every batch)
 
@@ -773,29 +744,8 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 
 ## 12. How to resume
 
-**Current state (2026-12-05, end of session 2):** the site is **live** at https://bigh018.github.io/study-website/ with **Microbiology only** (reviewed). **Intraop content is complete but unreviewed** (hidden on the live site; visible with an "Unreviewed" badge in `npm run dev`). The app features are done except **Printables (PDFs)**. This is the plan Harry was given:
+**Current state (2026-12-05, session 2):** the site is live at https://bigh018.github.io/study-website/. **Microbiology** is live (reviewed). **Intraop** is written and approved by Harry, and is going through the independent accuracy review; it stays hidden on the live site until its items are stamped `reviewed`. All app features are done except the PDF workbooks.
 
-1. ✅ Remove build-stage jargon from user-facing text (done, deployed).
-2. ✅ **Intraoperative Procedures content (done 2026-12-05, waiting on Harry’s quality review).** 550/550 questions over all 29 ECO tasks (keys 137/138/137/138, difficulty 143/300/107, key-longest 23.6%), 190 flashcards, 40 cloze, 6 match/sort sets, full notes, CASE-003 (lap appendectomy) and CASE-004 (TKA); CASE-001/002 re-checked. **EXACT NEXT STEP:** wait for Harry’s go-ahead (he reviews on the iPad with `npm run dev -- --host`). Then step 3.
-3. After approval: independent review subagents (§7), then apply-review, then redeploy. Intraop is big (550 Q + 190 cards + 40 cloze + 6 sets + notes + 4 cases), so split it across about 8 parallel reviewers, e.g., Q by ID range ×6 (about 90 each), cards + cloze + sets ×1, notes + cases ×1 (CASE-001/002/003/004 are all intraop-tagged; review them here).
-4. Build the PDF generator (Stage 4.5, §6.14) once Intraop is live; the first PDFs are Micro + Intraop.
-5. Remaining categories in order: **Preop → A&P → Equipment → Postop → Admin → Pharm**. Each goes content + notes + cases → Harry's review → independent review → PDFs → redeploy. Original SVG diagrams where useful.
-6. After each category goes live: update the README "What's covered" table and screenshots, and CLAUDE.md.
-7. **Final step: website rebrand** (Harry, 2026-12-05). Use the files Harry put in `pictures/` (`ico.ico` → favicon, `miraikitsu-chibi-gojo.jpg` → branding imagery). Scope (name, colours, where the image appears) still to be agreed with Harry. Before it goes on the public site, confirm the image is OK to publish (§7 rule 8: no copied images), and keep the category colours and AA contrast.
+**Exact next step:** the first unticked item in the §10 roadmap ("Next (in order)", step 1). Read §7 (content rules and review process) and §9 (authoring workflow) before writing or reviewing content.
 
-**Intraop question targets per ECO task (sum 550, including the 3 existing):**
-
-| Task | Target | Task | Target | Task | Target |
-|---|---|---|---|---|---|
-| I.B.1 aseptic/breaks | 25 | I.B.11 retractors | 12 | I.B.21 grafts | 12 |
-| I.B.2 precautions | 15 | I.B.12 2nd scrub | 8 | I.B.22 specimens | 20 |
-| I.B.3 anticipate steps | 67 | I.B.13 passing | 15 | I.B.23 drains/catheters | 18 |
-| I.B.4 counts | 25 | I.B.14 sutures/needles/staplers | 35 | I.B.24 observe status | 10 |
-| I.B.5 hemostatic agents | 15 | I.B.15 prepare/pass/cut suture | 12 | I.B.25 emergencies | 25 |
-| I.B.6 meds/solutions | 20 | I.B.16 staplers | 10 | I.B.26 preventive actions | 12 |
-| I.B.7 intraop assistance | 15 | I.B.17 hemostasis methods | 20 | I.B.27 drains to suction | 8 |
-| I.B.8 incisions | 15 | I.B.18 irrigate/suction/sponge | 10 | I.B.28 dressings | 12 |
-| I.B.9 instruments | 55 | I.B.19 monitor meds | 8 | I.B.29 casts/splints | 8 |
-| I.B.10 specialty equipment | 30 | I.B.20 implants | 10 | | |
-
-Batch progress: see §10 counts and `npm run validate -- --verbose` (questions per ECO task).
+Useful commands: `npm run validate -- --verbose` (questions per ECO task), `npm run merge-batch`, `npm run apply-review`, and `npm run dev -- --host` (Harry reviews on the iPad). The per-ECO-task targets used for Intraop are in git history (commit ed6d075, §12); plan each new category's targets the same way, weighting the high-yield tasks.
