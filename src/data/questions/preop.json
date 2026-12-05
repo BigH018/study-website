@@ -3562,5 +3562,841 @@
       "Correct: Anesthesia controls and protects the head, neck and airway, while the whole team checks the full position."
     ],
     "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0163",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 1,
+    "stem": "If hair must be removed from the operative site, which method is recommended?",
+    "options": [
+      "Electric clippers",
+      "A disposable razor",
+      "A depilatory cream",
+      "A reusable straight razor"
+    ],
+    "answer": 0,
+    "explanation": "Hair is removed only when necessary, with clippers rather than razors.",
+    "optionRationales": [
+      "Correct: Clippers cut hair without nicking the skin, which lowers the risk of surgical site infection.",
+      "Incorrect: Razors cause small cuts that bacteria can colonise, raising infection risk.",
+      "Incorrect: Depilatory creams can irritate the skin and are not the standard method.",
+      "Incorrect: Straight razors also nick the skin."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0164",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 1,
+    "stem": "When is hair at the surgical site removed?",
+    "options": [
+      "Only if it would interfere with the procedure",
+      "Only after the incision has been made",
+      "Always, at home on the night before the surgery",
+      "Always, from the whole surgical area"
+    ],
+    "answer": 0,
+    "explanation": "Hair is only removed if it interferes with the procedure.",
+    "optionRationales": [
+      "Correct: Hair is left in place unless it interferes with the incision, the procedure or dressings.",
+      "Incorrect: Hair is managed before prep and draping, not after incision.",
+      "Incorrect: Earlier removal gives organisms time to grow in any skin damage.",
+      "Incorrect: Routine removal is not recommended because it can raise infection risk."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0165",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 2,
+    "stem": "How is a skin prep usually applied for an abdominal incision (unless the product’s instructions say otherwise)?",
+    "options": [
+      "From the edges of the prep area inward toward the incision site",
+      "From the feet upward toward the head, finishing over the incision site at the very end",
+      "From the incision site outward toward the edges, never back to the center",
+      "Back and forth across the whole area with the same sponge each time"
+    ],
+    "answer": 2,
+    "explanation": "Skin prep goes from the incision site outward (clean to dirty), following the product’s instructions.",
+    "optionRationales": [
+      "Incorrect: Working inward carries organisms from the periphery to the incision.",
+      "Incorrect: This brings organisms toward the incision.",
+      "Correct: Prepping from the clean incision site outward moves organisms away from it; a sponge that reached the edge is not brought back.",
+      "Incorrect: Some products use a back-and-forth scrub, but the same contaminated sponge is never brought back over the cleaned site."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0166",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 2,
+    "stem": "During an abdominal prep, how is the umbilicus handled?",
+    "options": [
+      "It is cleaned first with cotton-tipped applicators, and the prep then starts at the incision",
+      "It is prepped last, after the rest of the abdomen, using the same sponge as before",
+      "It is not prepped at all, because it lies outside the planned area of the incision",
+      "It is covered with tape before the prep so the solution cannot pool inside it"
+    ],
+    "answer": 0,
+    "explanation": "The umbilicus is cleaned separately with applicators before the abdominal prep.",
+    "optionRationales": [
+      "Correct: The umbilicus collects debris, so it is cleaned separately with applicators (and that applicator discarded) before the main prep.",
+      "Incorrect: Prepping it last with a used sponge would drag dirt across the prepped skin.",
+      "Incorrect: It lies within the abdominal prep area and must be cleaned.",
+      "Incorrect: Tape does not clean it and is not standard."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0167",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 2,
+    "stem": "A patient with a colostomy needs an abdominal procedure. How is the stoma handled during the prep?",
+    "options": [
+      "It is prepped first, since it is closest to the incision site",
+      "It is left out of the prep, so it is exposed and unprepped",
+      "It is covered and prepped last, as the most contaminated area",
+      "It is prepped with the same sponge used for the incision site"
+    ],
+    "answer": 2,
+    "explanation": "Contaminated areas such as stomas are prepped last with separate sponges.",
+    "optionRationales": [
+      "Incorrect: Prepping the dirty area first would spread organisms to the clean area.",
+      "Incorrect: The stoma within the field must be prepped, last.",
+      "Correct: Prep goes from clean to dirty; the stoma is isolated (often covered with a sponge) and prepped last with separate sponges.",
+      "Incorrect: Using the same sponge carries stoma organisms to the incision."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0168",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 3,
+    "stem": "An alcohol-based skin prep has just been applied before a procedure using electrosurgery. What is the most important safety step?",
+    "options": [
+      "Turn the ESU to a low setting so the alcohol cannot catch fire",
+      "Let it dry fully and check it has not pooled before draping",
+      "Drape straight away to trap the alcohol vapors under the drapes",
+      "Blot the prep with a towel so the area is dry for the incision"
+    ],
+    "answer": 1,
+    "explanation": "Alcohol-based preps must dry completely, without pooling, before draping and ESU use.",
+    "optionRationales": [
+      "Incorrect: Any spark can ignite alcohol vapor; a lower setting does not make it safe.",
+      "Correct: Alcohol is flammable; drying fully and removing pooled solution or soaked linen prevents surgical fires.",
+      "Incorrect: Draping too soon traps flammable vapors, a fire risk.",
+      "Incorrect: Blotting removes the antiseptic before it has worked."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, surgical fire prevention"
+  },
+  {
+    "id": "PRE-Q-0169",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 1,
+    "stem": "Which agent should NOT be used to prep the inside of the vagina or other mucous membranes?",
+    "options": [
+      "Sterile saline for rinsing the area",
+      "Chlorhexidine gluconate in alcohol",
+      "Iodophor scrub followed by paint",
+      "Povidone-iodine aqueous solution"
+    ],
+    "answer": 1,
+    "explanation": "Alcohol-based CHG is avoided on mucous membranes; povidone-iodine is commonly used for vaginal prep.",
+    "optionRationales": [
+      "Incorrect: Saline is used to rinse, not as an antiseptic, and is safe.",
+      "Correct: Alcohol-based chlorhexidine is not used on mucous membranes; it irritates them and the alcohol is a fire risk.",
+      "Incorrect: Iodophors are suitable for mucous membranes.",
+      "Incorrect: Povidone-iodine is commonly used for vaginal prep."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0170",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 1,
+    "stem": "Why should chlorhexidine (CHG) not be used near the middle ear?",
+    "options": [
+      "It stains the skin a deep orange color",
+      "It does not work on hair-bearing skin",
+      "It becomes inactive at body temperature",
+      "It is ototoxic and can damage hearing"
+    ],
+    "answer": 3,
+    "explanation": "Chlorhexidine is ototoxic and is kept away from the middle ear, eyes and meninges.",
+    "optionRationales": [
+      "Incorrect: Staining is a feature of iodine preps, not a reason to avoid CHG.",
+      "Incorrect: CHG works on hair-bearing skin.",
+      "Incorrect: CHG remains active at body temperature.",
+      "Correct: CHG can damage the inner ear if it reaches it through a perforated eardrum."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0171",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 2,
+    "stem": "How wide should the prep area be?",
+    "options": [
+      "Only a narrow strip along the planned line of the incision",
+      "Exactly the size of the fenestration in the drape to be used",
+      "Wide enough to allow for extending the incision and placing drains",
+      "Only the area the surgeon marked earlier with the sterile skin marker"
+    ],
+    "answer": 2,
+    "explanation": "The prep covers a wide area, allowing for incision extension and drains.",
+    "optionRationales": [
+      "Incorrect: A narrow strip leaves no margin if plans change.",
+      "Incorrect: The prep extends beyond the fenestration to give a margin under the drape edges.",
+      "Correct: A generous prep area allows the incision to be extended and drains placed without leaving the prepped field.",
+      "Incorrect: The site mark shows the location, not the prep limits."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0172",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 3,
+    "stem": "During a leg prep for a total knee arthroplasty, who holds the leg and how?",
+    "options": [
+      "Nobody holds it; the leg is prepped on the table and the underside is left out",
+      "The scrub holds the foot with sterile gloves while also doing the prep",
+      "The patient holds the leg up, since they are usually still awake at this time",
+      "A team member holds the leg (or a holder is used) so it can be prepped all around"
+    ],
+    "answer": 3,
+    "explanation": "Extremities are prepped circumferentially while held by a team member or a holder.",
+    "optionRationales": [
+      "Incorrect: An extremity is prepped all around because the drapes encircle it.",
+      "Incorrect: The scrub does not hold an unprepped limb with sterile gloves needed for the field.",
+      "Incorrect: The patient is usually under anesthesia and cannot hold the leg steady.",
+      "Correct: A limb is prepped circumferentially; a team member (with gloves) or a leg holder supports it."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery – skin prep"
+  },
+  {
+    "id": "PRE-Q-0173",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 3,
+    "stem": "After a prep, the circulator notices that the sheet under the patient’s hip is soaked with prep solution. What should be done?",
+    "options": [
+      "Turn the patient onto that side so that the prep solution drains off onto the floor",
+      "Leave it, since the solution will dry under the patient during the case",
+      "Cover it with a dry towel and drape the patient as normal",
+      "Remove or replace the soaked linen before draping, to prevent burns and fire"
+    ],
+    "answer": 3,
+    "explanation": "Prep solution must not pool; soaked linens are removed before draping.",
+    "optionRationales": [
+      "Incorrect: Turning the patient disrupts positioning and does not remove the hazard.",
+      "Incorrect: Pooled solution under the patient stays wet and in contact with the skin.",
+      "Incorrect: A towel on top does not remove the solution in contact with the skin.",
+      "Correct: Pooled prep solution can cause chemical burns and, if alcohol-based, fuels fires; soaked linen is removed before draping."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0174",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 1,
+    "stem": "What is the main purpose of the preoperative skin prep?",
+    "options": [
+      "To make the skin at the incision site completely sterile",
+      "To numb the skin before the first incision is made by the surgeon",
+      "To reduce the number of microorganisms on the skin at the incision site",
+      "To make the skin easier to see under the bright surgical lights"
+    ],
+    "answer": 2,
+    "explanation": "Skin prep reduces skin microorganisms; it cannot sterilize the skin.",
+    "optionRationales": [
+      "Incorrect: Skin cannot be sterilized.",
+      "Incorrect: Prep agents do not numb the skin.",
+      "Correct: Antiseptic prep reduces skin flora to a minimum; skin cannot be made sterile.",
+      "Incorrect: Visibility is not the purpose."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0175",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 1,
+    "stem": "Which prep sponge rule is correct?",
+    "options": [
+      "A sponge that has reached the edge of the area is discarded, not used again",
+      "A sponge is used for the whole prep area, as long as it stays wet with solution",
+      "A sponge is reused for the incision site after the edges have been done",
+      "A sponge is rinsed in the basin and used again for the next area"
+    ],
+    "answer": 0,
+    "explanation": "Prep sponges move from clean to dirty and are discarded at the periphery.",
+    "optionRationales": [
+      "Correct: Once a sponge has touched the less-clean periphery, bringing it back would carry organisms to the clean site.",
+      "Incorrect: Staying wet does not keep a sponge clean.",
+      "Incorrect: Returning to the center with a used sponge contaminates the incision site.",
+      "Incorrect: Rinsing does not remove organisms from the sponge."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0176",
+    "category": "preop",
+    "subtopic": "I.A.23",
+    "difficulty": 2,
+    "stem": "How does the scrub protect their own gloves when gowning the surgeon?",
+    "options": [
+      "By holding the gown at the shoulders with the hands under the folded outer layer",
+      "By holding the gown by the sleeves so the surgeon can reach the cuffs",
+      "By holding the gown with one hand and drying the surgeon’s arms with the other hand",
+      "By holding the gown at the hem and letting the surgeon step into it"
+    ],
+    "answer": 0,
+    "explanation": "When gowning another person, the scrub’s hands are protected under the gown’s folded shoulder area.",
+    "optionRationales": [
+      "Correct: The scrub’s gloved hands are covered by the gown’s folded shoulders, so they never touch the surgeon’s bare arms.",
+      "Incorrect: Holding the sleeves leaves the gloves near the surgeon’s bare hands.",
+      "Incorrect: Drying and gowning are separate steps, and the hands must be protected.",
+      "Incorrect: Gowns are not held at the hem; it would drag over unsterile areas."
+    ],
+    "reference": "Fuller – Surgical Technology, gowning others"
+  },
+  {
+    "id": "PRE-Q-0177",
+    "category": "preop",
+    "subtopic": "I.A.23",
+    "difficulty": 2,
+    "stem": "When the scrub gloves the surgeon using open-assisted gloving, how is the glove held?",
+    "options": [
+      "Stretched open by the cuff, palm toward the surgeon, with the scrub’s thumbs out",
+      "Flat on the Mayo stand, so that the surgeon can slide a bare hand into it without any help",
+      "Folded in half, so the surgeon can push their hand into the palm side",
+      "By the fingers, so the surgeon can pull the cuff on with their bare hand"
+    ],
+    "answer": 0,
+    "explanation": "In assisted gloving, the scrub holds the glove cuff stretched open with thumbs kept out.",
+    "optionRationales": [
+      "Correct: The scrub stretches the cuff open with fingers under it, keeping their thumbs out so the surgeon’s hand cannot touch them.",
+      "Incorrect: Gloves are not put on from a table by the surgeon in assisted gloving.",
+      "Incorrect: Folding does not open the glove for the hand.",
+      "Incorrect: The surgeon’s bare hand would touch the outside of the glove."
+    ],
+    "reference": "Fuller – Surgical Technology, gloving others"
+  },
+  {
+    "id": "PRE-Q-0178",
+    "category": "preop",
+    "subtopic": "I.A.23",
+    "difficulty": 1,
+    "stem": "How does the scrub hand a sterile towel to the surgeon after the surgeon’s hand scrub?",
+    "options": [
+      "Crumpled into a ball and tossed gently to the surgeon",
+      "Dropped onto the gown table for the surgeon to pick up",
+      "Held out by one corner so the surgeon can pull it away from the scrub",
+      "Unfolded and laid across the surgeon’s hand without touching it"
+    ],
+    "answer": 3,
+    "explanation": "The drying towel is placed on the surgeon’s hand without the scrub touching their skin.",
+    "optionRationales": [
+      "Incorrect: Tossing is uncontrolled and the towel can fall.",
+      "Incorrect: The towel is handed directly; the gown area is part of the sterile setup.",
+      "Incorrect: The surgeon’s hand could touch the scrub’s glove if they pull it away.",
+      "Correct: The towel is opened and placed on the surgeon’s hand so the scrub’s gloves never touch the wet, unsterile skin."
+    ],
+    "reference": "Fuller – Surgical Technology, gowning others"
+  },
+  {
+    "id": "PRE-Q-0179",
+    "category": "preop",
+    "subtopic": "I.A.23",
+    "difficulty": 2,
+    "stem": "Who ties the inside ties of the surgeon’s gown at the back?",
+    "options": [
+      "The circulator, who is not sterile",
+      "Anesthesia, from the head of the table",
+      "The surgeon, by reaching behind",
+      "The scrub, with sterile gloved hands"
+    ],
+    "answer": 0,
+    "explanation": "The circulator fastens the inside back ties of a sterile gown.",
+    "optionRationales": [
+      "Correct: The back of the gown is unsterile, so the circulator fastens the inner ties.",
+      "Incorrect: Anesthesia does not help gown the team.",
+      "Incorrect: Reaching behind would contaminate the surgeon’s gloves.",
+      "Incorrect: The scrub’s sterile gloves must not touch the unsterile back."
+    ],
+    "reference": "Fuller – Surgical Technology, gowning others"
+  },
+  {
+    "id": "PRE-Q-0180",
+    "category": "preop",
+    "subtopic": "I.A.23",
+    "difficulty": 3,
+    "stem": "While gloving the surgeon, the surgeon’s bare fingertip touches the outside of the scrub’s glove. What should happen?",
+    "options": [
+      "The scrub wipes the glove with a sterile towel and continues",
+      "The surgeon’s glove is changed, but the scrub’s is kept on",
+      "The scrub changes the contaminated glove before continuing",
+      "The scrub carries on, since the surgeon has just scrubbed"
+    ],
+    "answer": 2,
+    "explanation": "Contact with a person’s bare skin contaminates a sterile glove.",
+    "optionRationales": [
+      "Incorrect: Wiping does not make the glove sterile again.",
+      "Incorrect: The scrub’s glove is the one that was contaminated.",
+      "Correct: Scrubbed skin is clean but not sterile; contact contaminates the scrub’s glove, which is changed.",
+      "Incorrect: A surgical scrub does not make skin sterile."
+    ],
+    "reference": "Fuller – Surgical Technology, principles of sterile technique"
+  },
+  {
+    "id": "PRE-Q-0181",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "difficulty": 1,
+    "stem": "In what direction is a sterile drape unfolded over the patient?",
+    "options": [
+      "From the edges inward toward the incision site",
+      "In any direction, as long as it covers the patient",
+      "From the floor upward toward the patient",
+      "From the incision site outward toward the edges"
+    ],
+    "answer": 3,
+    "explanation": "Drapes are placed at the incision site and opened outward.",
+    "optionRationales": [
+      "Incorrect: Working inward would bring unsterile edges toward the site.",
+      "Incorrect: Direction matters to keep the incision area sterile.",
+      "Incorrect: Drapes are never lifted from the floor.",
+      "Correct: Drapes are placed at the incision site first and then unfolded away from it, so the area over the site stays sterile."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0182",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "difficulty": 2,
+    "stem": "A drape has been placed slightly too far from the incision. What should be done?",
+    "options": [
+      "Slide the drape toward the incision until it is in the right place",
+      "Lift it off the skin and drop it in the right place without changing gloves",
+      "Pull it into place by its lower edge from below the table level",
+      "Leave it, or have it removed and replaced; never slide it toward the incision"
+    ],
+    "answer": 3,
+    "explanation": "Once placed, a drape is not moved toward the incision; it is left or replaced.",
+    "optionRationales": [
+      "Incorrect: Sliding toward the incision contaminates the site.",
+      "Incorrect: Lifting it after contact with the skin and replacing it can contaminate the field.",
+      "Incorrect: Below table level is unsterile.",
+      "Correct: Moving a drape toward the incision drags unsterile material into the sterile area; it is left or replaced."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0183",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "difficulty": 2,
+    "stem": "A towel clip has been pushed through a drape. What does this mean for the clip?",
+    "options": [
+      "It can be moved to a new spot whenever the surgeon wants to change it",
+      "It should be removed and passed back to the scrub for the Mayo stand",
+      "It stays sterile, because the drape protects the tips beneath it",
+      "Its tips are considered contaminated and it is not removed until the end"
+    ],
+    "answer": 3,
+    "explanation": "Towel clips that penetrate drapes are left in place; their tips are contaminated.",
+    "optionRationales": [
+      "Incorrect: Moving it brings contaminated tips back through the drape.",
+      "Incorrect: A contaminated clip does not return to the sterile Mayo.",
+      "Incorrect: The tips are below the drape, in an unsterile area.",
+      "Correct: Once its tips have gone through the drape they have touched unsterile areas, so it stays in place until the end."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0184",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "difficulty": 1,
+    "stem": "What is the purpose of the fenestration in a laparotomy sheet?",
+    "options": [
+      "To let the patient’s skin breathe during a long procedure",
+      "To allow the circulator to see the patient’s face during the case",
+      "To expose the incision site while covering the rest of the patient",
+      "To let fluid drain through the drape onto the floor"
+    ],
+    "answer": 2,
+    "explanation": "The fenestration exposes the operative site.",
+    "optionRationales": [
+      "Incorrect: Breathing of skin is not the purpose.",
+      "Incorrect: The face is visible to anesthesia over the anesthesia screen.",
+      "Correct: The fenestration (opening) is placed over the incision site so it is exposed while the rest is covered.",
+      "Incorrect: Fluid control pouches handle fluid; the opening is for the incision."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0185",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "difficulty": 2,
+    "stem": "How does the scrub protect their gloves while placing a drape on the patient?",
+    "options": [
+      "By holding the drape only at its lowest corners",
+      "By asking the circulator to place the drape",
+      "By wearing a third pair of gloves during the draping",
+      "By cuffing the end of the drape over the gloved hands"
+    ],
+    "answer": 3,
+    "explanation": "A cuff of drape over the gloved hands protects them during draping.",
+    "optionRationales": [
+      "Incorrect: The lowest corners may hang below the table and be unsterile.",
+      "Incorrect: The circulator is not sterile and does not place sterile drapes.",
+      "Incorrect: Extra gloves are not part of standard draping.",
+      "Correct: Turning the drape’s edge over the hands keeps the gloves from touching the unsterile patient or table."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0186",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "difficulty": 3,
+    "stem": "A drape falls below table level while the scrub is placing it. What should the scrub do?",
+    "options": [
+      "Fold that part under the patient so it is out of the way",
+      "Ask the circulator to lift it back up to table level for the scrub",
+      "Let it go and consider that part unsterile; do not lift it back up",
+      "Lift it back onto the patient, because it touched nothing on the way"
+    ],
+    "answer": 2,
+    "explanation": "A drape that falls below table level is not brought back up.",
+    "optionRationales": [
+      "Incorrect: Folding it under the patient brings it back toward the field.",
+      "Incorrect: Lifting it brings contamination into the field.",
+      "Correct: Anything below table level is unsterile; it is not brought back up into the field.",
+      "Incorrect: Below table level is unsterile even if nothing was touched."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0187",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "difficulty": 2,
+    "stem": "When is an adhesive incise drape (e.g., Ioban) applied?",
+    "options": [
+      "At the end of the case, as a dressing over the incision",
+      "Before the prep, so the solution soaks through it to the skin",
+      "After the incision, to hold the wound edges together",
+      "After the prep solution has dried completely on the skin"
+    ],
+    "answer": 3,
+    "explanation": "Incise drapes are applied to dry skin after the prep.",
+    "optionRationales": [
+      "Incorrect: It is not used as the final dressing.",
+      "Incorrect: Prep is applied to skin, not through a drape.",
+      "Incorrect: The incision is made through the incise drape, not before it.",
+      "Correct: Incise drapes stick properly only to dry skin; they are applied after the prep dries."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0188",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "difficulty": 1,
+    "stem": "What property should surgical drapes have to protect the field from fluid?",
+    "options": [
+      "They are thin, so the surgeon can feel through them",
+      "They are colored white, so blood stains are easy to see on them",
+      "They are fluid-resistant, so moisture cannot soak through",
+      "They are absorbent, so blood soaks quickly into them"
+    ],
+    "answer": 2,
+    "explanation": "Drapes must resist fluid to prevent strike-through.",
+    "optionRationales": [
+      "Incorrect: Thinness is not a protective property.",
+      "Incorrect: Color does not protect the field; darker colors reduce glare.",
+      "Correct: Fluid-resistant drapes prevent strike-through, which would carry organisms through the barrier.",
+      "Incorrect: Absorbent drapes allow strike-through."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0189",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "difficulty": 3,
+    "stem": "Which order is correct for draping an extremity for a TKA?",
+    "options": [
+      "Impervious sheet under the leg, stockinette up the leg, then the extremity sheet",
+      "Extremity sheet first, then the stockinette, then the sheet under the leg",
+      "Stockinette first, then the prep, then the impervious sheet under the leg",
+      "The extremity sheet only, because the stockinette is no longer used for any limb draping"
+    ],
+    "answer": 0,
+    "explanation": "Limb draping: sheet under the limb, stockinette, then the extremity (fenestrated) sheet.",
+    "optionRationales": [
+      "Correct: The table under the limb is covered first, the stockinette is rolled up over the prepped leg, and the extremity sheet goes over it.",
+      "Incorrect: The extremity sheet goes on last, over the protected leg.",
+      "Incorrect: Prep happens before any drapes.",
+      "Incorrect: Stockinette is commonly used to cover the foot and leg."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery – draping"
+  },
+  {
+    "id": "PRE-Q-0190",
+    "category": "preop",
+    "subtopic": "I.A.25",
+    "difficulty": 2,
+    "stem": "How should the ESU cord and suction tubing be secured to the drapes?",
+    "options": [
+      "Coiled tightly around a metal hemostat on top of the drape",
+      "With a non-perforating clamp or holder that does not pierce the drape",
+      "Tied in a loose knot around the Mayo stand so that they cannot fall off the field",
+      "With a sharp towel clip pushed through the drape and the tubing"
+    ],
+    "answer": 1,
+    "explanation": "Cords and tubing are secured with non-perforating devices.",
+    "optionRationales": [
+      "Incorrect: Coiling an ESU cord around metal can couple energy into the metal and cause burns.",
+      "Correct: Non-perforating devices hold cords without making holes in the sterile barrier.",
+      "Incorrect: Tying tubing to the Mayo stand restricts its movement and can pull items.",
+      "Incorrect: Piercing the drape creates a hole in the barrier."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgical safety"
+  },
+  {
+    "id": "PRE-Q-0191",
+    "category": "preop",
+    "subtopic": "I.A.25",
+    "difficulty": 1,
+    "stem": "When not in use, where should the ESU pencil be kept on the field?",
+    "options": [
+      "In a basin of sterile water on the table",
+      "On top of the Mayo stand instruments",
+      "In an insulated holster on the drape",
+      "On the patient’s drape beside the wound"
+    ],
+    "answer": 2,
+    "explanation": "The ESU pencil is kept in a holster when not in use.",
+    "optionRationales": [
+      "Incorrect: Water does not make a pencil safe and can cause shorts.",
+      "Incorrect: Lying on metal instruments, it can activate and conduct current.",
+      "Correct: A holster prevents accidental activation burning the patient or igniting drapes.",
+      "Incorrect: Leaving it loose risks activation and burns."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, electrosurgery safety"
+  },
+  {
+    "id": "PRE-Q-0192",
+    "category": "preop",
+    "subtopic": "I.A.25",
+    "difficulty": 1,
+    "stem": "Who attaches sterile light handles to the surgical lights?",
+    "options": [
+      "The scrub, after gowning and gloving",
+      "Anesthesia, after induction",
+      "The surgeon, before scrubbing in",
+      "The circulator, before the setup"
+    ],
+    "answer": 0,
+    "explanation": "The scrub fits the sterile light handles.",
+    "optionRationales": [
+      "Correct: The sterile handles are put on by a sterile team member so they can be used to position the lights from the field.",
+      "Incorrect: Anesthesia is not sterile.",
+      "Incorrect: An unscrubbed surgeon cannot handle sterile items.",
+      "Incorrect: The circulator would contaminate them."
+    ],
+    "reference": "Fuller – Surgical Technology, sterile setup"
+  },
+  {
+    "id": "PRE-Q-0193",
+    "category": "preop",
+    "subtopic": "I.A.26",
+    "difficulty": 2,
+    "stem": "Once a C-arm is draped, which part is considered sterile?",
+    "options": [
+      "The whole C-arm, including the base on the floor",
+      "None of it, so no part of it may ever touch the sterile field",
+      "Only the part under the table, near the patient",
+      "Only the draped part at or above the level of the sterile field"
+    ],
+    "answer": 3,
+    "explanation": "A draped C-arm is sterile only at and above the level of the field.",
+    "optionRationales": [
+      "Incorrect: The base and parts below the table are not sterile.",
+      "Incorrect: The draped upper part is treated as sterile while it stays intact.",
+      "Incorrect: Below table level is unsterile.",
+      "Correct: Like other sterile surfaces, only the draped portion at or above field level is considered sterile."
+    ],
+    "reference": "Fuller – Surgical Technology, radiology equipment – draping"
+  },
+  {
+    "id": "PRE-Q-0194",
+    "category": "preop",
+    "subtopic": "I.A.26",
+    "difficulty": 2,
+    "stem": "Who drapes the arms of a surgical robot before docking?",
+    "options": [
+      "The biomedical engineer who is on call for the robot",
+      "Sterile team members, using the maker’s sterile drapes",
+      "Nobody, because the arms are sterilized",
+      "The circulator, with clean gloves only"
+    ],
+    "answer": 1,
+    "explanation": "Robot arms are draped by gowned and gloved team members before docking.",
+    "optionRationales": [
+      "Incorrect: Biomedical staff do not drape for cases.",
+      "Correct: Robot arms are draped by sterile staff with the system’s sterile covers before docking to the patient.",
+      "Incorrect: The arms are not sterilized; they are draped.",
+      "Incorrect: Clean gloves are not sterile."
+    ],
+    "reference": "Fuller – Surgical Technology, robotic surgery"
+  },
+  {
+    "id": "PRE-Q-0195",
+    "category": "preop",
+    "subtopic": "I.A.26",
+    "difficulty": 3,
+    "stem": "During a microsurgery case, the scrub sees a small tear in the microscope drape near the eyepieces. What should happen?",
+    "options": [
+      "The tear is taped shut so the surgeon can continue without delay",
+      "The drape is treated as contaminated and replaced before further use",
+      "The surgeon keeps using it but avoids touching that part of the drape",
+      "Nothing, because the eyepieces are not near the patient’s wound"
+    ],
+    "answer": 1,
+    "explanation": "A torn drape on specialty equipment breaks sterility and must be fixed before further use.",
+    "optionRationales": [
+      "Incorrect: Tape does not restore sterility.",
+      "Correct: A tear breaks the sterile barrier, so the drape is replaced before the microscope is used again.",
+      "Incorrect: Avoiding the area is unreliable during microsurgery.",
+      "Incorrect: The surgeon handles the eyepiece area, so it can contaminate gloves."
+    ],
+    "reference": "Fuller – Surgical Technology, microsurgery"
+  },
+  {
+    "id": "PRE-Q-0196",
+    "category": "preop",
+    "subtopic": "I.A.26",
+    "difficulty": 1,
+    "stem": "Why is a microscope used in surgery covered with a sterile drape?",
+    "options": [
+      "So the microscope stays warm and free of fog during the case",
+      "So the surgeon can touch and adjust it during the case",
+      "So the lenses are kept free of dust while in storage",
+      "So the light does not reflect into the team’s eyes"
+    ],
+    "answer": 1,
+    "explanation": "Sterile microscope drapes allow the surgeon to handle the microscope.",
+    "optionRationales": [
+      "Incorrect: Warmth is not the purpose.",
+      "Correct: The drape provides a sterile surface over the unsterile microscope so it can be handled from the field.",
+      "Incorrect: Storage covers are different from sterile drapes.",
+      "Incorrect: Glare is not the reason for draping."
+    ],
+    "reference": "Fuller – Surgical Technology, microsurgery"
+  },
+  {
+    "id": "PRE-Q-0197",
+    "category": "preop",
+    "subtopic": "I.A.27",
+    "difficulty": 1,
+    "stem": "When is the surgical time out performed?",
+    "options": [
+      "After the skin has been closed",
+      "Immediately before the incision",
+      "Before the patient is positioned",
+      "Before the patient leaves the unit"
+    ],
+    "answer": 1,
+    "explanation": "The time out is done immediately before the incision.",
+    "optionRationales": [
+      "Incorrect: After closure is the sign-out.",
+      "Correct: The time out is the final check, done just before the incision with the whole team.",
+      "Incorrect: Positioning comes before the final time out.",
+      "Incorrect: Verification starts on the unit, but the time out happens in the OR before incision."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, Universal Protocol"
+  },
+  {
+    "id": "PRE-Q-0198",
+    "category": "preop",
+    "subtopic": "I.A.27",
+    "difficulty": 2,
+    "stem": "Who marks the surgical site before surgery?",
+    "options": [
+      "The surgeon (or the person performing the procedure)",
+      "The scrub, during the setup of the sterile field",
+      "The patient, using a skin marker given to them by the nurse",
+      "The circulator, after the patient is in the OR"
+    ],
+    "answer": 0,
+    "explanation": "The site is marked by the person who will perform the procedure.",
+    "optionRationales": [
+      "Correct: The person performing the procedure marks the site so it reflects their plan; it must be visible after prep and draping.",
+      "Incorrect: The scrub does not mark the site.",
+      "Incorrect: The patient does not mark their own site under the Universal Protocol.",
+      "Incorrect: The circulator does not mark the site."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, Universal Protocol – site marking"
+  },
+  {
+    "id": "PRE-Q-0199",
+    "category": "preop",
+    "subtopic": "I.A.27",
+    "difficulty": 2,
+    "stem": "What happens in the room during the time out?",
+    "options": [
+      "Only the surgeon and circulator speak while the scrub keeps setting up",
+      "All activity stops and every team member takes part and agrees",
+      "Music is turned up so that the whole team can hear the time out",
+      "The scrub counts instruments while the circulator reads the consent"
+    ],
+    "answer": 1,
+    "explanation": "During the time out all activity stops and the whole team participates.",
+    "optionRationales": [
+      "Incorrect: Every member, including the scrub, takes part.",
+      "Correct: The time out needs full attention and active participation; activity stops until it is complete.",
+      "Incorrect: Distractions are removed, not increased.",
+      "Incorrect: Other tasks are paused during the time out."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, Universal Protocol"
+  },
+  {
+    "id": "PRE-Q-0200",
+    "category": "preop",
+    "subtopic": "I.A.27",
+    "difficulty": 3,
+    "stem": "Which part of the Universal Protocol happens before the patient enters the OR?",
+    "options": [
+      "The sign-out, confirming specimen labels and the final counts",
+      "Preprocedure verification of the patient, procedure, site, documents and equipment",
+      "Draping of the site, so the team can see the marked area when the patient arrives",
+      "The time out, with the surgical team gathered in the preoperative area"
+    ],
+    "answer": 1,
+    "explanation": "The Universal Protocol includes preprocedure verification, site marking and the time out.",
+    "optionRationales": [
+      "Incorrect: Sign-out happens at the end of the procedure.",
+      "Correct: Verification starts early (scheduling, preop area) so mismatches are found before the patient reaches the OR.",
+      "Incorrect: Draping happens in the OR after positioning and prep.",
+      "Incorrect: The time out takes place in the OR immediately before the incision."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, Universal Protocol"
   }
 ]
