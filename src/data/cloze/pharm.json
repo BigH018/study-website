@@ -32,5 +32,397 @@
       "ten"
     ],
     "explanation": "1 g / 100 mL = 1000 mg / 100 mL = 10 mg/mL."
+  },
+  {
+    "id": "PHA-C-0004",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "text": "The milky-white IV induction agent is ___.",
+    "answers": [
+      "propofol",
+      "Diprivan"
+    ],
+    "explanation": "Rapid onset; can lower blood pressure."
+  },
+  {
+    "id": "PHA-C-0005",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "text": "The depolarizing muscle relaxant that can trigger MH is ___.",
+    "answers": [
+      "succinylcholine",
+      "Anectine"
+    ],
+    "explanation": "It causes fasciculations."
+  },
+  {
+    "id": "PHA-C-0006",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "text": "Opioids are reversed with ___.",
+    "answers": [
+      "naloxone",
+      "Narcan"
+    ],
+    "explanation": "Benzodiazepines are reversed with flumazenil."
+  },
+  {
+    "id": "PHA-C-0007",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "text": "Benzodiazepines such as midazolam are reversed with ___.",
+    "answers": [
+      "flumazenil",
+      "Romazicon"
+    ],
+    "explanation": "Opioids are reversed with naloxone."
+  },
+  {
+    "id": "PHA-C-0008",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "text": "Rocuronium can be reversed by ___, which binds the drug directly.",
+    "answers": [
+      "sugammadex",
+      "Bridion"
+    ],
+    "explanation": "Neostigmine is another reversal agent."
+  },
+  {
+    "id": "PHA-C-0009",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "text": "An early sign of malignant hyperthermia is a rise in end-tidal ___.",
+    "answers": [
+      "CO2",
+      "CO₂",
+      "carbon dioxide"
+    ],
+    "explanation": "Fever often comes later."
+  },
+  {
+    "id": "PHA-C-0010",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "text": "Bradycardia during surgery is treated with ___.",
+    "answers": [
+      "atropine",
+      "glycopyrrolate"
+    ],
+    "explanation": "Both are anticholinergics."
+  },
+  {
+    "id": "PHA-C-0011",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "text": "The anesthetic that causes a dissociative state is ___.",
+    "answers": [
+      "ketamine",
+      "Ketalar"
+    ],
+    "explanation": "It can cause emergence hallucinations."
+  },
+  {
+    "id": "PHA-C-0012",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "text": "The three phases of general anesthesia are induction, maintenance and ___.",
+    "answers": [
+      "emergence"
+    ],
+    "explanation": "Keep the room quiet at induction and emergence."
+  },
+  {
+    "id": "PHA-C-0013",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "text": "Spinal anesthesia is injected into the ___ space.",
+    "answers": [
+      "subarachnoid"
+    ],
+    "explanation": "Into the CSF."
+  },
+  {
+    "id": "PHA-C-0014",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "text": "A headache after spinal anesthesia is caused by a leak of ___.",
+    "answers": [
+      "CSF",
+      "cerebrospinal fluid"
+    ],
+    "explanation": "It may be treated with a blood patch."
+  },
+  {
+    "id": "PHA-C-0015",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "text": "MAC stands for monitored anesthesia ___.",
+    "answers": [
+      "care"
+    ],
+    "explanation": "Sedation plus monitoring, usually with local."
+  },
+  {
+    "id": "PHA-C-0016",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "text": "In a Bier block, the local anesthetic is held in the limb by a ___.",
+    "answers": [
+      "tourniquet"
+    ],
+    "explanation": "Early release risks toxicity."
+  },
+  {
+    "id": "PHA-C-0017",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "text": "An epidural is given outside the ___ mater.",
+    "answers": [
+      "dura"
+    ],
+    "explanation": "Often through a catheter."
+  },
+  {
+    "id": "PHA-C-0018",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "text": "An LMA sits above the ___.",
+    "answers": [
+      "larynx",
+      "vocal cords",
+      "glottis"
+    ],
+    "explanation": "It is a supraglottic airway."
+  },
+  {
+    "id": "PHA-C-0019",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "text": "Warfarin is reversed with vitamin ___.",
+    "answers": [
+      "K"
+    ],
+    "explanation": "Heparin is reversed with protamine."
+  },
+  {
+    "id": "PHA-C-0020",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "text": "Isosulfan blue can cause ___, so the team watches the patient closely.",
+    "answers": [
+      "anaphylaxis"
+    ],
+    "explanation": "It is used for sentinel node mapping."
+  },
+  {
+    "id": "PHA-C-0021",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "text": "Indocyanine ___ is used with near-infrared imaging.",
+    "answers": [
+      "green"
+    ],
+    "explanation": "ICG shows perfusion and bile ducts."
+  },
+  {
+    "id": "PHA-C-0022",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "text": "Mannitol is an ___ diuretic that lowers intracranial pressure.",
+    "answers": [
+      "osmotic"
+    ],
+    "explanation": "Furosemide is a loop diuretic."
+  },
+  {
+    "id": "PHA-C-0023",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "text": "Methylergonovine is avoided in patients with ___.",
+    "answers": [
+      "hypertension",
+      "high blood pressure"
+    ],
+    "explanation": "It causes vasoconstriction."
+  },
+  {
+    "id": "PHA-C-0024",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "text": "Mydriatic eye drops ___ the pupil.",
+    "answers": [
+      "dilate",
+      "enlarge",
+      "widen"
+    ],
+    "explanation": "Miotics constrict it."
+  },
+  {
+    "id": "PHA-C-0025",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "text": "The intraocular irrigating solution is balanced ___ solution.",
+    "answers": [
+      "salt"
+    ],
+    "explanation": "BSS."
+  },
+  {
+    "id": "PHA-C-0026",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "text": "The first-line drug for anaphylaxis is ___.",
+    "answers": [
+      "epinephrine",
+      "adrenaline"
+    ],
+    "explanation": "Antihistamines are second-line."
+  },
+  {
+    "id": "PHA-C-0027",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "text": "Lactated Ringer’s is an ___ IV solution.",
+    "answers": [
+      "isotonic"
+    ],
+    "explanation": "Like 0.9% saline."
+  },
+  {
+    "id": "PHA-C-0028",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "text": "___ contrast is never used in an open abdomen.",
+    "answers": [
+      "Barium"
+    ],
+    "explanation": "Water-soluble iodinated contrast is used instead."
+  },
+  {
+    "id": "PHA-C-0029",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "text": "1 kg equals ___ pounds.",
+    "answers": [
+      "2.2"
+    ],
+    "explanation": "Divide pounds by 2.2 to get kilograms."
+  },
+  {
+    "id": "PHA-C-0030",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "text": "1 mg equals ___ micrograms.",
+    "answers": [
+      "1000",
+      "1,000"
+    ],
+    "explanation": "1 g = 1,000 mg."
+  },
+  {
+    "id": "PHA-C-0031",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "text": "98.6 °F equals ___ °C.",
+    "answers": [
+      "37"
+    ],
+    "explanation": "°C = (°F − 32) × 5/9."
+  },
+  {
+    "id": "PHA-C-0032",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "text": "A 0.5% solution contains ___ mg per mL.",
+    "answers": [
+      "5",
+      "five"
+    ],
+    "explanation": "Percent × 10 = mg/mL."
+  },
+  {
+    "id": "PHA-C-0033",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "text": "Epinephrine 1:100,000 contains ___ mg per mL.",
+    "answers": [
+      "0.01",
+      ".01"
+    ],
+    "explanation": "That is 10 mcg per mL."
+  },
+  {
+    "id": "PHA-C-0034",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "text": "One fluid ounce is about ___ mL.",
+    "answers": [
+      "30",
+      "thirty"
+    ],
+    "explanation": "One teaspoon is 5 mL."
+  },
+  {
+    "id": "PHA-C-0035",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "text": "The commonly cited maximum dose of plain lidocaine is about ___ mg/kg.",
+    "answers": [
+      "4.5"
+    ],
+    "explanation": "Up to about 300 mg."
+  },
+  {
+    "id": "PHA-C-0036",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "text": "With epinephrine, the lidocaine maximum rises to about ___ mg/kg.",
+    "answers": [
+      "7",
+      "seven"
+    ],
+    "explanation": "Up to about 500 mg."
+  },
+  {
+    "id": "PHA-C-0037",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "text": "The commonly cited maximum dose of plain bupivacaine is about ___ mg/kg.",
+    "answers": [
+      "2.5"
+    ],
+    "explanation": "Up to about 175 mg."
+  },
+  {
+    "id": "PHA-C-0038",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "text": "Severe local anesthetic toxicity is treated with IV ___ emulsion.",
+    "answers": [
+      "lipid",
+      "fat"
+    ],
+    "explanation": "20% Intralipid."
+  },
+  {
+    "id": "PHA-C-0039",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "text": "Heparin is dosed in ___.",
+    "answers": [
+      "units"
+    ],
+    "explanation": "Write \"units\", never \"U\"."
+  },
+  {
+    "id": "PHA-C-0040",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "text": "Bupivacaine is more toxic to the ___ than lidocaine.",
+    "answers": [
+      "heart"
+    ],
+    "explanation": "So its maximum dose is lower."
   }
 ]

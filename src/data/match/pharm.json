@@ -38,5 +38,164 @@
         "right": "Long-acting local anesthetic"
       }
     ]
+  },
+  {
+    "id": "PHA-M-002",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "kind": "match",
+    "title": "Drugs and their reversal agents",
+    "instructions": "Match each drug to the agent that reverses it.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "Fentanyl (opioid)",
+        "right": "Naloxone"
+      },
+      {
+        "id": "p2",
+        "left": "Midazolam (benzodiazepine)",
+        "right": "Flumazenil"
+      },
+      {
+        "id": "p3",
+        "left": "Rocuronium",
+        "right": "Sugammadex"
+      },
+      {
+        "id": "p4",
+        "left": "Heparin",
+        "right": "Protamine sulfate"
+      },
+      {
+        "id": "p5",
+        "left": "Warfarin",
+        "right": "Vitamin K"
+      }
+    ]
+  },
+  {
+    "id": "PHA-M-003",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "kind": "match",
+    "title": "Types of anesthesia",
+    "instructions": "Match each type of anesthesia to its description.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "Spinal",
+        "right": "Injected into the CSF"
+      },
+      {
+        "id": "p2",
+        "left": "Epidural",
+        "right": "Outside the dura, often by catheter"
+      },
+      {
+        "id": "p3",
+        "left": "Bier block",
+        "right": "IV local anesthetic under a tourniquet"
+      },
+      {
+        "id": "p4",
+        "left": "MAC",
+        "right": "Sedation monitored by anesthesia"
+      },
+      {
+        "id": "p5",
+        "left": "General",
+        "right": "Unconscious, airway managed"
+      }
+    ]
+  },
+  {
+    "id": "PHA-M-004",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "kind": "match",
+    "title": "Strengths and conversions",
+    "instructions": "Match each strength or unit to its equivalent.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "1% solution",
+        "right": "10 mg/mL"
+      },
+      {
+        "id": "p2",
+        "left": "Epinephrine 1:1,000",
+        "right": "1 mg/mL"
+      },
+      {
+        "id": "p3",
+        "left": "Epinephrine 1:100,000",
+        "right": "0.01 mg/mL"
+      },
+      {
+        "id": "p4",
+        "left": "1 kg",
+        "right": "2.2 lb"
+      },
+      {
+        "id": "p5",
+        "left": "1 fluid ounce",
+        "right": "About 30 mL"
+      }
+    ]
+  },
+  {
+    "id": "PHA-M-005",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "kind": "sort",
+    "title": "Drug classes",
+    "instructions": "Sort each drug into its class.",
+    "buckets": [
+      {
+        "id": "ab",
+        "label": "Antibiotic"
+      },
+      {
+        "id": "ac",
+        "label": "Anticoagulant"
+      },
+      {
+        "id": "ut",
+        "label": "Uterotonic"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "label": "Cefazolin",
+        "bucket": "ab"
+      },
+      {
+        "id": "i2",
+        "label": "Clindamycin",
+        "bucket": "ab"
+      },
+      {
+        "id": "i3",
+        "label": "Heparin",
+        "bucket": "ac"
+      },
+      {
+        "id": "i4",
+        "label": "Enoxaparin",
+        "bucket": "ac"
+      },
+      {
+        "id": "i5",
+        "label": "Oxytocin",
+        "bucket": "ut"
+      },
+      {
+        "id": "i6",
+        "label": "Methylergonovine",
+        "bucket": "ut"
+      }
+    ]
   }
 ]
