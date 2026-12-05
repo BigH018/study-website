@@ -1340,5 +1340,665 @@
       "Correct: Under standard precautions, all patients are treated as potentially infectious, so cleaning is consistent."
     ],
     "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning"
+  },
+  {
+    "id": "EQP-Q-0062",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 1,
+    "stem": "What does an enzymatic cleaner do?",
+    "options": [
+      "Sterilizes instruments without any heat or steam",
+      "Breaks down organic soil such as blood, protein and fat",
+      "Disinfects instruments to a high level in minutes",
+      "Polishes instruments to stop them from rusting in storage"
+    ],
+    "answer": 1,
+    "explanation": "Enzymatic cleaners break down bioburden; they do not disinfect or sterilize.",
+    "optionRationales": [
+      "Incorrect: Enzymatic cleaners do not sterilize.",
+      "Correct: Enzymes (protease, lipase, amylase) digest organic material so it can be removed.",
+      "Incorrect: They do not disinfect; they clean.",
+      "Incorrect: They are not polishes or rust inhibitors."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+  },
+  {
+    "id": "EQP-Q-0063",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 2,
+    "stem": "Why is an enzymatic foam or spray applied to instruments at the end of a case?",
+    "options": [
+      "To sterilize the instruments before they leave the operating room",
+      "To replace the need for any cleaning in the decontamination area",
+      "To make the instruments safe to handle with bare hands afterwards",
+      "To keep soil moist and start breaking it down until cleaning begins"
+    ],
+    "answer": 3,
+    "explanation": "Point-of-use enzymatic pretreatment keeps soil moist; full cleaning still follows.",
+    "optionRationales": [
+      "Incorrect: Pretreatment does not sterilize.",
+      "Incorrect: Full cleaning is still required.",
+      "Incorrect: Instruments are still contaminated and handled with PPE.",
+      "Correct: Pretreatment keeps soil from drying and begins breaking it down during transport."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+  },
+  {
+    "id": "EQP-Q-0064",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 2,
+    "stem": "Which enzyme in an enzymatic cleaner breaks down blood and other proteins?",
+    "options": [
+      "Protease",
+      "Amylase",
+      "Lactase",
+      "Lipase"
+    ],
+    "answer": 0,
+    "explanation": "Protease → protein; lipase → fat; amylase → starch.",
+    "optionRationales": [
+      "Correct: Proteases digest proteins such as blood and tissue.",
+      "Incorrect: Amylases break down starches.",
+      "Incorrect: Lactase breaks down milk sugar and is not used in instrument cleaners.",
+      "Incorrect: Lipases break down fats."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+  },
+  {
+    "id": "EQP-Q-0065",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 3,
+    "stem": "Why should very hot water not be used for the first rinse of bloody instruments?",
+    "options": [
+      "Hot water makes stainless steel soften and bend out of shape",
+      "Heat coagulates the protein in blood, making it stick to the instruments",
+      "Hot water makes the enzymes in the cleaner work far too quickly to control",
+      "Hot water turns the blood into steam that can burn the worker"
+    ],
+    "answer": 1,
+    "explanation": "Use cool to lukewarm water first; heat fixes protein soil to instruments.",
+    "optionRationales": [
+      "Incorrect: Water temperatures used here do not soften steel.",
+      "Correct: Hot water \"cooks\" protein onto surfaces; cool or lukewarm water is used first.",
+      "Incorrect: Heat above the label range destroys enzymes rather than speeding them safely.",
+      "Incorrect: This does not happen at sink temperatures."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+  },
+  {
+    "id": "EQP-Q-0066",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 2,
+    "stem": "How should enzymatic solution be prepared for soaking instruments?",
+    "options": [
+      "At the dilution and temperature in the maker’s instructions, made fresh",
+      "In saline instead of water, so that it matches the body’s own fluids",
+      "In boiling water, so that the enzymes work faster on the soil",
+      "As strong as possible, by pouring the concentrate straight in"
+    ],
+    "answer": 0,
+    "explanation": "Follow the IFU for dilution, temperature, soak time and changing the solution.",
+    "optionRationales": [
+      "Correct: Enzymatic cleaners work only at the correct dilution and temperature, and the solution is replaced as directed.",
+      "Incorrect: Saline corrodes instruments.",
+      "Incorrect: Boiling water destroys enzymes.",
+      "Incorrect: Too strong wastes product and may leave residue."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+  },
+  {
+    "id": "EQP-Q-0067",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 2,
+    "stem": "How often should enzymatic soaking solution be changed?",
+    "options": [
+      "Never, as long as more concentrate is added to the basin each day to keep it strong",
+      "Only when the container is empty from evaporation",
+      "As the maker directs, usually after each use because it becomes soiled",
+      "Once a week, as long as it still looks reasonably clear"
+    ],
+    "answer": 2,
+    "explanation": "Enzymatic soaking solution is replaced as directed, usually after each use.",
+    "optionRationales": [
+      "Incorrect: Adding concentrate does not remove soil.",
+      "Incorrect: Waiting for evaporation means reusing soiled solution.",
+      "Correct: Used solution is full of soil and spent enzymes; it is usually single-use or changed as directed.",
+      "Incorrect: Clear-looking solution may still be spent and contaminated."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+  },
+  {
+    "id": "EQP-Q-0068",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 1,
+    "stem": "What must happen after instruments are soaked in an enzymatic cleaner?",
+    "options": [
+      "They are put away in the sterile storage room",
+      "They are wrapped while still wet with enzyme",
+      "They are rinsed and then fully cleaned",
+      "They are dried and sent straight to the OR"
+    ],
+    "answer": 2,
+    "explanation": "Enzymatic soaking is followed by rinsing and thorough cleaning.",
+    "optionRationales": [
+      "Incorrect: Instruments are not stored until processed.",
+      "Incorrect: Residue must be removed, and wet packs are not sterilized.",
+      "Correct: Enzymatic soaking is a pre-clean; instruments are rinsed and cleaned before inspection and sterilization.",
+      "Incorrect: They are not sterile or clean enough for the OR."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+  },
+  {
+    "id": "EQP-Q-0069",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 3,
+    "stem": "An instrument has been soaking in enzymatic solution for many hours longer than the label allows. What is the concern?",
+    "options": [
+      "Soil may settle back and the solution may damage or corrode the instrument",
+      "Nothing, because longer soaking always gives cleaner instruments",
+      "The instrument will be over-sterilized and cannot be used in surgery",
+      "The enzymes will turn into a disinfectant and leave toxic residue on the steel"
+    ],
+    "answer": 0,
+    "explanation": "Soak times follow the label; over-soaking can harm instruments.",
+    "optionRationales": [
+      "Correct: Over-soaking can let soil redeposit and some products can damage instrument finishes; label times are followed.",
+      "Incorrect: Longer is not always better; the label time is used.",
+      "Incorrect: Soaking does not sterilize.",
+      "Incorrect: Enzymes do not become disinfectants."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+  },
+  {
+    "id": "EQP-Q-0070",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 2,
+    "stem": "Which PPE is needed when preparing enzymatic solution?",
+    "options": [
+      "Gloves and eye or face protection against splashes",
+      "A sterile gown and gloves, as in the operating room",
+      "No PPE, because enzymes are harmless to the skin",
+      "A lead apron, because enzymes give off radiation"
+    ],
+    "answer": 0,
+    "explanation": "Wear gloves and eye protection when handling enzymatic concentrates.",
+    "optionRationales": [
+      "Correct: Enzymatic concentrates can irritate skin, eyes and airways, so gloves and eye protection are worn.",
+      "Incorrect: Sterile attire is not needed for this task.",
+      "Incorrect: Enzymes can irritate and sensitize skin and airways.",
+      "Incorrect: Enzymes do not give off radiation."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+  },
+  {
+    "id": "EQP-Q-0071",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 2,
+    "stem": "Why are lumened instruments flushed with enzymatic solution during pre-cleaning?",
+    "options": [
+      "So the solution reaches soil inside the channels, not just the outside",
+      "So the instrument floats in the basin and is easy to find later",
+      "So the channel is sealed against steam during sterilization",
+      "So that the instrument stays warm until it reaches the sterilizer for its cycle"
+    ],
+    "answer": 0,
+    "explanation": "Fill and flush lumens so cleaning solutions contact all inner surfaces.",
+    "optionRationales": [
+      "Correct: Soil inside lumens can only be treated if the solution fills the channel.",
+      "Incorrect: Floating is not a goal.",
+      "Incorrect: Channels must be open to the sterilant, not sealed.",
+      "Incorrect: Warmth is not the purpose."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+  },
+  {
+    "id": "EQP-Q-0072",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 1,
+    "stem": "Does an enzymatic cleaner disinfect instruments?",
+    "options": [
+      "No, it only helps remove soil",
+      "Yes, it sterilizes them fully",
+      "Yes, to a high level",
+      "Yes, to a low level"
+    ],
+    "answer": 0,
+    "explanation": "Cleaning (including enzymatic) removes soil but does not disinfect.",
+    "optionRationales": [
+      "Correct: Enzymatic cleaners help remove soil; disinfection or sterilization is a separate step.",
+      "Incorrect: They do not sterilize.",
+      "Incorrect: They are not high-level disinfectants.",
+      "Incorrect: They are not registered disinfectants."
+    ],
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+  },
+  {
+    "id": "EQP-Q-0073",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 2,
+    "stem": "What is the correct order of instrument processing?",
+    "options": [
+      "Package → clean → sterilize → inspect → store",
+      "Clean → inspect → package → sterilize → store",
+      "Sterilize → clean → inspect → package → store",
+      "Inspect → sterilize → clean → package → store"
+    ],
+    "answer": 1,
+    "explanation": "Cleaning always comes first: you cannot sterilize what is not clean.",
+    "optionRationales": [
+      "Incorrect: Packaging dirty instruments prevents cleaning.",
+      "Correct: Instruments are cleaned first, then inspected, packaged, sterilized and stored.",
+      "Incorrect: Sterilizing dirty instruments does not work, because soil shields organisms.",
+      "Incorrect: Inspection is done after cleaning, and cleaning comes before sterilization."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument processing"
+  },
+  {
+    "id": "EQP-Q-0074",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "difficulty": 2,
+    "stem": "At the end of the case, the scrub places used instruments in a basin. What liquid is used?",
+    "options": [
+      "Sterile water (or an enzymatic solution)",
+      "Hydrogen peroxide from the sterile field",
+      "Normal saline from the back table",
+      "Povidone-iodine prep solution"
+    ],
+    "answer": 0,
+    "explanation": "Instruments are kept moist with water or enzymatic product, never saline.",
+    "optionRationales": [
+      "Correct: Water or enzymatic solution keeps instruments moist without corroding them.",
+      "Incorrect: Peroxide can damage instruments and is not the standard.",
+      "Incorrect: Saline causes pitting and corrosion.",
+      "Incorrect: Prep solutions are not for instrument soaking."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument care"
+  },
+  {
+    "id": "EQP-Q-0075",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "difficulty": 2,
+    "stem": "How should instruments be arranged when placed in a basin at the end of a case?",
+    "options": [
+      "Delicate instruments on the bottom so they are covered by the water",
+      "Sharp instruments on top so that they are easy to grab by hand",
+      "All instruments tangled together so they fit into one basin",
+      "Heavy instruments on the bottom and delicate ones separate or on top"
+    ],
+    "answer": 3,
+    "explanation": "Heavy instruments go on the bottom; delicate instruments are protected.",
+    "optionRationales": [
+      "Incorrect: Heavy instruments on top would crush delicate ones.",
+      "Incorrect: Disposable sharps are removed; reusable sharp items are handled carefully, not grabbed.",
+      "Incorrect: Tangling causes damage and injuries.",
+      "Correct: Heavy instruments on the bottom protect delicate ones from damage; delicate items may be kept separate."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument care"
+  },
+  {
+    "id": "EQP-Q-0076",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "difficulty": 1,
+    "stem": "Why are microsurgical instruments kept separate from heavy instruments after a case?",
+    "options": [
+      "They contaminate the heavier instruments if they touch them",
+      "They are disposable and go straight in the trash after use",
+      "Their fine tips are easily bent or broken by heavier instruments",
+      "They must be sterilized at a much lower temperature than others"
+    ],
+    "answer": 2,
+    "explanation": "Protect delicate and microsurgical instruments from damage.",
+    "optionRationales": [
+      "Incorrect: Contamination is not the reason for separating them.",
+      "Incorrect: Many are reusable and expensive.",
+      "Correct: Delicate tips are protected by keeping them in their own tray or holder.",
+      "Incorrect: Most are steam-sterilized normally; this is not the reason."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument care"
+  },
+  {
+    "id": "EQP-Q-0077",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "difficulty": 2,
+    "stem": "Why should instruments not be left in a basin of saline at the end of a case?",
+    "options": [
+      "Saline stains the instruments bright red",
+      "Saline dissolves the instrument coating",
+      "Salt corrodes and pits stainless steel",
+      "Saline makes instruments too slippery"
+    ],
+    "answer": 2,
+    "explanation": "Saline corrodes instruments; use water or enzymatic product.",
+    "optionRationales": [
+      "Incorrect: Saline does not stain instruments red.",
+      "Incorrect: Corrosion of the steel is the issue.",
+      "Correct: Chloride in saline attacks stainless steel, causing pitting and rust.",
+      "Incorrect: Slipperiness is not the issue."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument care"
+  },
+  {
+    "id": "EQP-Q-0078",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "difficulty": 3,
+    "stem": "At the end of a laparoscopic case, how should the laparoscope be handled when instruments are separated?",
+    "options": [
+      "Thrown into the basin with the rest of the instruments to save time at turnover",
+      "Placed under the heavy retractors in the basin so it does not roll onto the floor",
+      "Kept apart from other instruments and protected so the lens and shaft are not damaged",
+      "Coiled tightly with the light cable wrapped around the shaft to save space"
+    ],
+    "answer": 2,
+    "explanation": "Laparoscopes and cables are handled separately and gently; cables are coiled loosely.",
+    "optionRationales": [
+      "Incorrect: Throwing it in risks damage.",
+      "Incorrect: Heavy instruments can crack the scope.",
+      "Correct: Scopes are fragile; they are kept separate and protected to prevent damage to optics.",
+      "Incorrect: Tightly coiling cables damages fibers; cables are coiled loosely."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive equipment care"
+  },
+  {
+    "id": "EQP-Q-0079",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "difficulty": 2,
+    "stem": "How should a fiberoptic light cable be prepared for transport after the case?",
+    "options": [
+      "Folded sharply in half twice",
+      "Coiled tightly around a basin",
+      "Knotted so it does not unwind",
+      "Coiled loosely in large loops"
+    ],
+    "answer": 3,
+    "explanation": "Light cables are coiled loosely to protect the fibers.",
+    "optionRationales": [
+      "Incorrect: Sharp folds break fibers.",
+      "Incorrect: Tight coiling breaks fibers.",
+      "Incorrect: Knots break fibers.",
+      "Correct: Loose coils protect the glass fibers inside."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive equipment care"
+  },
+  {
+    "id": "EQP-Q-0080",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "difficulty": 2,
+    "stem": "Why are instruments kept moist between the end of the case and cleaning?",
+    "options": [
+      "Moisture sterilizes the instruments during transport",
+      "Moist soil is much easier to remove than dried soil",
+      "Wet instruments are lighter and easier to carry",
+      "Moisture prevents the instruments from being counted twice"
+    ],
+    "answer": 1,
+    "explanation": "Keep instruments moist after use so soil does not dry on them.",
+    "optionRationales": [
+      "Incorrect: Moisture does not sterilize.",
+      "Correct: Keeping soil moist stops it hardening, so cleaning is effective.",
+      "Incorrect: Wet instruments are not lighter.",
+      "Incorrect: Counting is unrelated."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, instrument cleaning"
+  },
+  {
+    "id": "EQP-Q-0081",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "difficulty": 1,
+    "stem": "What should be done with disposable sharps before instruments are placed in the basin?",
+    "options": [
+      "Bend the needles so they cannot stick",
+      "Wrap them in a towel with the instruments",
+      "Leave them on the knife handles",
+      "Remove them into a sharps container"
+    ],
+    "answer": 3,
+    "explanation": "Remove disposable sharps at point of use; never send them with instruments.",
+    "optionRationales": [
+      "Incorrect: Bending needles is a sharps hazard.",
+      "Incorrect: Wrapping hides sharps and causes injuries.",
+      "Incorrect: Blades left on handles injure processing staff.",
+      "Correct: Disposable blades and needles go into a sharps container at point of use."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sharps safety"
+  },
+  {
+    "id": "EQP-Q-0082",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "difficulty": 1,
+    "stem": "How should contaminated instruments be transported to decontamination?",
+    "options": [
+      "Wrapped in the patient’s used linen from the case",
+      "In a closed, leak-proof container labeled as biohazard",
+      "In an open basin carried by hand through the halls",
+      "On the case cart, uncovered so that they can dry out on the way"
+    ],
+    "answer": 1,
+    "explanation": "Transport contaminated items in closed, leak-proof, labeled containers.",
+    "optionRationales": [
+      "Incorrect: Linen does not contain fluid or sharps.",
+      "Correct: A closed, leak-proof, puncture-resistant and labeled container protects staff and the environment.",
+      "Incorrect: Open basins can spill and expose others.",
+      "Incorrect: Uncovered transport exposes others and lets soil dry."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items"
+  },
+  {
+    "id": "EQP-Q-0083",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "difficulty": 2,
+    "stem": "Why should contaminated instruments be sent for cleaning promptly after the case?",
+    "options": [
+      "So they are counted again in the decontamination area",
+      "So the OR team can go on their break sooner",
+      "So they are sterilized before the next day begins",
+      "So soil does not dry and harden on the instruments"
+    ],
+    "answer": 3,
+    "explanation": "Send soiled instruments to decontamination promptly so soil does not dry.",
+    "optionRationales": [
+      "Incorrect: Counting is not the purpose.",
+      "Incorrect: Breaks are not the reason.",
+      "Incorrect: The goal is effective cleaning, not a fixed deadline.",
+      "Correct: Prompt transport limits drying of soil, making cleaning effective."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items"
+  },
+  {
+    "id": "EQP-Q-0084",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "difficulty": 2,
+    "stem": "Which route should a soiled case cart take back to sterile processing?",
+    "options": [
+      "The same elevator as the clean sterile supplies, to save time at turnover",
+      "Through the patient waiting area, where there is more room",
+      "A route or elevator kept for soiled items, away from clean supplies",
+      "Any route, as long as the cart is pushed quickly through it"
+    ],
+    "answer": 2,
+    "explanation": "Soiled items travel separately from clean and sterile supplies.",
+    "optionRationales": [
+      "Incorrect: Mixing clean and soiled traffic risks contamination.",
+      "Incorrect: Soiled items are kept away from patients and the public.",
+      "Correct: Separating soiled and clean traffic prevents cross-contamination.",
+      "Incorrect: Speed does not replace separation."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items"
+  },
+  {
+    "id": "EQP-Q-0085",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "difficulty": 3,
+    "stem": "A soiled instrument tray is sent to decontamination with a scalpel blade still on its handle. What is the main risk?",
+    "options": [
+      "A sharps injury to processing staff, with exposure to bloodborne pathogens",
+      "The blade will set off the metal detector at the door of sterile processing",
+      "The blade will be counted twice during the next case setup",
+      "The blade will become dull before it can be sterilized for reuse"
+    ],
+    "answer": 0,
+    "explanation": "The user removes all disposable sharps before sending instruments for processing.",
+    "optionRationales": [
+      "Correct: Hidden sharps injure decontamination staff and expose them to blood; users must remove them.",
+      "Incorrect: Metal detectors are not the issue.",
+      "Incorrect: Counting is not the concern.",
+      "Incorrect: Blades are disposable and not reused."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sharps safety"
+  },
+  {
+    "id": "EQP-Q-0086",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "difficulty": 2,
+    "stem": "How should reusable equipment such as a power drill be sent to sterile processing after a case?",
+    "options": [
+      "Wiped with saline and placed straight back on the shelf",
+      "Left in the OR for the next case if it looks clean",
+      "Contained and labeled as contaminated, with its parts kept together",
+      "Mixed in loose with the used linen in the soiled linen hamper at the door"
+    ],
+    "answer": 2,
+    "explanation": "All used reusable items, including power equipment, go to sterile processing contained and labeled.",
+    "optionRationales": [
+      "Incorrect: Saline wiping is not processing.",
+      "Incorrect: Looks are not a measure of cleanliness.",
+      "Correct: All used reusable items are contained and sent for processing, with components kept together.",
+      "Incorrect: Linen hampers are for linen only."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items"
+  },
+  {
+    "id": "EQP-Q-0087",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "difficulty": 1,
+    "stem": "What label is used on a container of contaminated instruments?",
+    "options": [
+      "A sterile label",
+      "A flammable label",
+      "A fragile label",
+      "A biohazard label"
+    ],
+    "answer": 3,
+    "explanation": "Contaminated items are labeled with the biohazard symbol.",
+    "optionRationales": [
+      "Incorrect: The contents are not sterile.",
+      "Incorrect: Instruments are not flammable.",
+      "Incorrect: Fragile labels may be added but are not the required label.",
+      "Correct: OSHA requires a biohazard label (or red container) for contaminated items."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items"
+  },
+  {
+    "id": "EQP-Q-0088",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "difficulty": 2,
+    "stem": "Why are contaminated instruments covered with a towel moistened with water (or an enzymatic product) for transport?",
+    "options": [
+      "To stop them being counted by mistake",
+      "To keep soil moist until cleaning begins",
+      "To hide them from patients in the hall",
+      "To sterilize them while they are moved"
+    ],
+    "answer": 1,
+    "explanation": "Keep instruments moist during transport.",
+    "optionRationales": [
+      "Incorrect: Counting is unrelated.",
+      "Correct: A moist towel or pretreatment product keeps soil from drying.",
+      "Incorrect: Closed containers already shield them.",
+      "Incorrect: It does not sterilize."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items"
+  },
+  {
+    "id": "EQP-Q-0089",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "difficulty": 3,
+    "stem": "A circulator wants to carry a basin of bloody instruments through the corridor because the transport container is missing. What is best?",
+    "options": [
+      "Leave the basin in the corridor for collection later",
+      "Get a proper closed container before moving them",
+      "Cover the basin with a sterile towel and carry it",
+      "Carry the basin quickly, holding it with both hands"
+    ],
+    "answer": 1,
+    "explanation": "Never transport contaminated items in open basins; use a closed container.",
+    "optionRationales": [
+      "Incorrect: Leaving contaminated items in the corridor exposes others.",
+      "Correct: Contaminated items must be contained to prevent spills and exposure; a proper container is obtained.",
+      "Incorrect: A towel is not leak-proof containment.",
+      "Incorrect: Speed does not stop spills."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items"
+  },
+  {
+    "id": "EQP-Q-0090",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "difficulty": 2,
+    "stem": "What happens to a case cart after it has been used to return soiled instruments?",
+    "options": [
+      "It is left in the corridor until the end of the week, when all carts are cleaned",
+      "It is cleaned and disinfected before it is used for clean supplies again",
+      "It is sent back to the OR at once for the next scheduled case",
+      "It is wiped with a dry cloth and then used for sterile supplies"
+    ],
+    "answer": 1,
+    "explanation": "Soiled case carts are cleaned and disinfected before reuse.",
+    "optionRationales": [
+      "Incorrect: Carts are cleaned promptly, not left out.",
+      "Correct: Carts that carried soiled items are cleaned (often in a cart washer) before reuse.",
+      "Incorrect: An uncleaned cart would contaminate clean supplies.",
+      "Incorrect: Dry wiping does not disinfect."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items"
+  },
+  {
+    "id": "EQP-Q-0091",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "difficulty": 1,
+    "stem": "Who sends used instruments from the OR to decontamination?",
+    "options": [
+      "The anesthesia provider, after the patient is extubated",
+      "The patient’s family after discharge",
+      "The surgeon, after writing the operative note",
+      "The OR team (scrub or circulator) at the end of the case"
+    ],
+    "answer": 3,
+    "explanation": "The OR team prepares and sends used instruments for processing.",
+    "optionRationales": [
+      "Incorrect: Anesthesia handles its own equipment.",
+      "Incorrect: Families are not involved.",
+      "Incorrect: The surgeon is not responsible for this.",
+      "Correct: The OR team prepares and sends used instruments, usually the scrub with the circulator."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items"
   }
 ]
