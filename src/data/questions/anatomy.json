@@ -2990,5 +2990,775 @@
       "Incorrect: Tubes do not deliver drugs to the cochlea."
     ],
     "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0137",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 1,
+    "stem": "How many bones are in the adult human skeleton?",
+    "options": [
+      "186",
+      "226",
+      "206",
+      "256"
+    ],
+    "answer": 2,
+    "explanation": "An adult has 206 bones; infants have more, which fuse with growth.",
+    "optionRationales": [
+      "Incorrect: 186 is too few; it leaves out bones of the skeleton.",
+      "Incorrect: 226 is too many; an infant has more bones than an adult, but an adult has 206.",
+      "Correct: the adult skeleton has 206 bones once the bones of infancy have fused.",
+      "Incorrect: 256 is far too many; an adult has 206 bones."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, skeletal system"
+  },
+  {
+    "id": "ANA-Q-0138",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 1,
+    "stem": "What is the shaft of a long bone called?",
+    "options": [
+      "Diaphysis",
+      "Metaphysis",
+      "Periosteum",
+      "Epiphysis"
+    ],
+    "answer": 0,
+    "explanation": "Long bone: diaphysis (shaft), epiphyses (ends), metaphysis between them; periosteum covers it.",
+    "optionRationales": [
+      "Correct: The diaphysis is the shaft, containing the medullary cavity.",
+      "Incorrect: The metaphysis is the flared region between shaft and end.",
+      "Incorrect: The periosteum is the membrane covering the bone.",
+      "Incorrect: The epiphysis is the end of the bone."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, bone structure"
+  },
+  {
+    "id": "ANA-Q-0139",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 1,
+    "stem": "How many cervical vertebrae are there?",
+    "options": [
+      "9",
+      "12",
+      "5",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "Vertebrae: 7 cervical, 12 thoracic, 5 lumbar, then the sacrum and coccyx.",
+    "optionRationales": [
+      "Incorrect: There is no group of 9.",
+      "Incorrect: There are 12 thoracic vertebrae.",
+      "Incorrect: There are 5 lumbar vertebrae.",
+      "Correct: There are 7 cervical vertebrae."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, vertebral column"
+  },
+  {
+    "id": "ANA-Q-0140",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 2,
+    "stem": "What type of joint is the hip?",
+    "options": [
+      "A fixed fibrous joint (suture type)",
+      "A ball-and-socket synovial joint",
+      "A hinge synovial joint",
+      "A pivot synovial joint"
+    ],
+    "answer": 1,
+    "explanation": "The hip and shoulder are ball-and-socket joints.",
+    "optionRationales": [
+      "Incorrect: Skull sutures are fixed fibrous joints.",
+      "Correct: The femoral head (ball) sits in the acetabulum (socket), allowing movement in many directions.",
+      "Incorrect: The knee and elbow are hinge joints.",
+      "Incorrect: The joint between C1 and C2 is a pivot joint."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0141",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 2,
+    "stem": "During a total hip arthroplasty, which part of the pelvis receives the acetabular cup?",
+    "options": [
+      "The ischial tuberosity",
+      "The acetabulum",
+      "The iliac crest",
+      "The pubic symphysis"
+    ],
+    "answer": 1,
+    "explanation": "The acetabular cup replaces the socket; the femoral stem replaces the head and neck.",
+    "optionRationales": [
+      "Incorrect: The ischial tuberosity is the bone we sit on.",
+      "Correct: The acetabulum is the hip socket, formed by the ilium, ischium and pubis, and is reamed for the cup.",
+      "Incorrect: The iliac crest is the upper edge of the pelvis.",
+      "Incorrect: The pubic symphysis joins the pubic bones in front."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0142",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 2,
+    "stem": "Which ligament stops the tibia sliding forward on the femur and is often reconstructed after sports injuries?",
+    "options": [
+      "Anterior cruciate ligament (ACL)",
+      "Posterior cruciate ligament (PCL)",
+      "Patellar ligament (tendon)",
+      "Medial collateral ligament (MCL)"
+    ],
+    "answer": 0,
+    "explanation": "ACL: stops anterior tibial translation; PCL: stops posterior translation.",
+    "optionRationales": [
+      "Correct: The ACL limits forward movement of the tibia and is commonly torn in pivoting injuries.",
+      "Incorrect: The PCL stops the tibia moving backward.",
+      "Incorrect: The patellar ligament joins the patella to the tibia.",
+      "Incorrect: The MCL resists valgus (inward knee) stress."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0143",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 3,
+    "stem": "A patient fell on an outstretched hand and has pain in the anatomical snuffbox. Why is a fracture there a concern?",
+    "options": [
+      "The ulnar nerve runs through the snuffbox and is easily injured there",
+      "The scaphoid’s blood supply can be cut off, leading to avascular necrosis",
+      "The radius often breaks into the joint and needs a total wrist replacement",
+      "The hamate bone pierces the skin, so the fracture is always open"
+    ],
+    "answer": 1,
+    "explanation": "Scaphoid fractures risk nonunion and avascular necrosis because of their blood supply.",
+    "optionRationales": [
+      "Incorrect: The ulnar nerve is on the other side of the wrist.",
+      "Correct: The scaphoid gets its blood supply from distal to proximal, so a waist fracture can leave the proximal part without blood (avascular necrosis).",
+      "Incorrect: Snuffbox pain points to the scaphoid, not a radial fracture needing replacement.",
+      "Incorrect: The hamate is not in the snuffbox."
+    ],
+    "reference": "Fuller – Surgical Technology, hand surgery"
+  },
+  {
+    "id": "ANA-Q-0144",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 2,
+    "stem": "Which bone is the largest sesamoid bone in the body?",
+    "options": [
+      "The patella",
+      "The calcaneus",
+      "The talus",
+      "The pisiform"
+    ],
+    "answer": 0,
+    "explanation": "The patella is a sesamoid bone in the quadriceps tendon.",
+    "optionRationales": [
+      "Correct: The patella develops within the quadriceps tendon and is the largest sesamoid bone.",
+      "Incorrect: The calcaneus is the heel bone.",
+      "Incorrect: The talus is an ankle bone.",
+      "Incorrect: The pisiform is a small carpal bone (a sesamoid, but small)."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0145",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 2,
+    "stem": "What are the first two cervical vertebrae called?",
+    "options": [
+      "Manubrium (C1) and body (C2)",
+      "Axis (C1) and atlas (C2)",
+      "Atlas (C1) and axis (C2)",
+      "Sacrum (C1) and coccyx (C2)"
+    ],
+    "answer": 2,
+    "explanation": "C1 = atlas; C2 = axis (its dens allows head rotation).",
+    "optionRationales": [
+      "Incorrect: The manubrium and body are parts of the sternum.",
+      "Incorrect: The order is reversed.",
+      "Correct: C1 is the atlas (holds the skull) and C2 is the axis (with the dens).",
+      "Incorrect: The sacrum and coccyx are at the bottom of the spine."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, vertebral column"
+  },
+  {
+    "id": "ANA-Q-0146",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 3,
+    "stem": "During a total knee arthroplasty, which bones are resurfaced?",
+    "options": [
+      "The distal femur and proximal tibia (and often the patella)",
+      "The distal tibia and the talus of the ankle joint",
+      "The proximal fibula and the distal femur only, leaving the tibia",
+      "The proximal femur and the acetabulum of the pelvis"
+    ],
+    "answer": 0,
+    "explanation": "TKA: femoral component, tibial component (with a polyethylene insert), often a patellar button.",
+    "optionRationales": [
+      "Correct: A TKA resurfaces the end of the femur and top of the tibia, with or without the patella.",
+      "Incorrect: These form the ankle joint.",
+      "Incorrect: The fibula is not part of the knee joint surface.",
+      "Incorrect: These are replaced in a total hip arthroplasty."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0147",
+    "category": "anatomy",
+    "subtopic": "III.A.3.n",
+    "difficulty": 2,
+    "stem": "Which cells build new bone?",
+    "options": [
+      "Chondrocytes",
+      "Osteoclasts",
+      "Erythrocytes",
+      "Osteoblasts"
+    ],
+    "answer": 3,
+    "explanation": "OsteoBlasts Build; osteoClasts Chew (resorb) bone.",
+    "optionRationales": [
+      "Incorrect: Chondrocytes maintain cartilage.",
+      "Incorrect: Osteoclasts break down (resorb) bone.",
+      "Incorrect: Erythrocytes are red blood cells.",
+      "Correct: Osteoblasts lay down new bone matrix."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, bone tissue"
+  },
+  {
+    "id": "ANA-Q-0148",
+    "category": "anatomy",
+    "subtopic": "III.A.3.n",
+    "difficulty": 3,
+    "stem": "After a fracture, what is the usual order of bone healing?",
+    "options": [
+      "Hard callus, soft callus, hematoma, remodeling",
+      "Soft callus, remodeling, hematoma, hard (bony) callus",
+      "Remodeling, hematoma, soft callus, hard (bony) callus",
+      "Hematoma, soft callus, hard (bony) callus, remodeling"
+    ],
+    "answer": 3,
+    "explanation": "Bone healing: hematoma → soft callus → hard callus → remodeling.",
+    "optionRationales": [
+      "Incorrect: This is reversed.",
+      "Incorrect: The hematoma comes first.",
+      "Incorrect: Remodeling comes last.",
+      "Correct: A clot (hematoma) forms, then fibrocartilage (soft callus), then woven bone (hard callus), then remodeling."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, fracture repair"
+  },
+  {
+    "id": "ANA-Q-0149",
+    "category": "anatomy",
+    "subtopic": "III.A.3.n",
+    "difficulty": 1,
+    "stem": "Where are most blood cells made in adults?",
+    "options": [
+      "In the red bone marrow",
+      "In the spleen",
+      "In the liver",
+      "In the lymph nodes of the neck"
+    ],
+    "answer": 0,
+    "explanation": "Hematopoiesis in adults takes place in red bone marrow.",
+    "optionRationales": [
+      "Correct: Red marrow (in flat bones, vertebrae and long-bone ends) produces blood cells.",
+      "Incorrect: The spleen filters blood and stores some cells.",
+      "Incorrect: The liver makes blood cells in the fetus, not normally in adults.",
+      "Incorrect: Lymph nodes house lymphocytes but do not make most blood cells."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, bone marrow"
+  },
+  {
+    "id": "ANA-Q-0150",
+    "category": "anatomy",
+    "subtopic": "III.A.2.g",
+    "difficulty": 2,
+    "stem": "Which four muscles form the rotator cuff?",
+    "options": [
+      "Supraspinatus, infraspinatus, teres minor, subscapularis",
+      "Deltoid, biceps brachii, triceps, pectoralis major",
+      "Trapezius, latissimus dorsi, rhomboids, teres major",
+      "Supraspinatus, deltoid, biceps, coracobrachialis"
+    ],
+    "answer": 0,
+    "explanation": "Rotator cuff = SITS: supraspinatus, infraspinatus, teres minor, subscapularis.",
+    "optionRationales": [
+      "Correct: The rotator cuff (SITS) stabilises the shoulder joint.",
+      "Incorrect: These move the shoulder and elbow but are not the rotator cuff.",
+      "Incorrect: These are back and shoulder muscles, not the cuff.",
+      "Incorrect: Only the supraspinatus is a cuff muscle here."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0151",
+    "category": "anatomy",
+    "subtopic": "III.A.2.g",
+    "difficulty": 1,
+    "stem": "What connects a muscle to a bone?",
+    "options": [
+      "A tendon",
+      "A fascia",
+      "A cartilage",
+      "A ligament"
+    ],
+    "answer": 0,
+    "explanation": "Tendon: muscle to bone; ligament: bone to bone.",
+    "optionRationales": [
+      "Correct: Tendons attach muscles to bones.",
+      "Incorrect: Fascia wraps muscles and organs.",
+      "Incorrect: Cartilage cushions joints.",
+      "Incorrect: Ligaments join bone to bone."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, muscular system"
+  },
+  {
+    "id": "ANA-Q-0152",
+    "category": "anatomy",
+    "subtopic": "III.A.2.g",
+    "difficulty": 2,
+    "stem": "Which muscle group straightens (extends) the knee?",
+    "options": [
+      "The gluteus maximus",
+      "The quadriceps femoris",
+      "The gastrocnemius",
+      "The hamstrings"
+    ],
+    "answer": 1,
+    "explanation": "Quadriceps extend the knee; hamstrings flex it.",
+    "optionRationales": [
+      "Incorrect: The gluteus maximus extends the hip.",
+      "Correct: The four quadriceps muscles extend the knee through the patellar tendon.",
+      "Incorrect: The gastrocnemius flexes the knee slightly and points the foot.",
+      "Incorrect: The hamstrings flex the knee."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0153",
+    "category": "anatomy",
+    "subtopic": "III.A.2.g",
+    "difficulty": 2,
+    "stem": "Which tendon is repaired when a patient ruptures the tendon at the back of the heel?",
+    "options": [
+      "The peroneus longus tendon",
+      "The Achilles (calcaneal) tendon",
+      "The patellar tendon",
+      "The tibialis anterior tendon"
+    ],
+    "answer": 1,
+    "explanation": "The Achilles tendon attaches the calf muscles to the heel bone.",
+    "optionRationales": [
+      "Incorrect: Peroneus longus runs behind the lateral ankle bone.",
+      "Correct: The Achilles tendon joins the gastrocnemius and soleus to the calcaneus.",
+      "Incorrect: The patellar tendon is below the kneecap.",
+      "Incorrect: Tibialis anterior is at the front of the ankle."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0154",
+    "category": "anatomy",
+    "subtopic": "III.A.2.g",
+    "difficulty": 2,
+    "stem": "Which muscle runs vertically on each side of the midline of the anterior abdominal wall?",
+    "options": [
+      "Transversus abdominis",
+      "Latissimus dorsi",
+      "External oblique",
+      "Rectus abdominis"
+    ],
+    "answer": 3,
+    "explanation": "Rectus abdominis lies either side of the linea alba within the rectus sheath.",
+    "optionRationales": [
+      "Incorrect: The transversus abdominis runs horizontally, deepest.",
+      "Incorrect: The latissimus dorsi is a back muscle.",
+      "Incorrect: The external oblique runs downward and inward on the side.",
+      "Correct: The paired rectus abdominis muscles run vertically either side of the linea alba."
+    ],
+    "reference": "Fuller – Surgical Technology, abdominal wall anatomy"
+  },
+  {
+    "id": "ANA-Q-0155",
+    "category": "anatomy",
+    "subtopic": "III.A.2.g",
+    "difficulty": 3,
+    "stem": "During a paramedian or transverse abdominal incision, which muscle layers lie lateral to the rectus, from outside in?",
+    "options": [
+      "External oblique, transversus abdominis, internal oblique",
+      "External oblique, internal oblique, transversus abdominis",
+      "Transversus abdominis, internal oblique, external oblique",
+      "Internal oblique, external oblique, transversus abdominis"
+    ],
+    "answer": 1,
+    "explanation": "Lateral abdominal wall from outside in: external oblique, internal oblique, transversus abdominis.",
+    "optionRationales": [
+      "Incorrect: The internal oblique lies between the other two.",
+      "Correct: The flat muscles lateral to the rectus are, from superficial to deep, external oblique, internal oblique and transversus abdominis.",
+      "Incorrect: This is the deep-to-superficial order.",
+      "Incorrect: The external oblique is the most superficial."
+    ],
+    "reference": "Fuller – Surgical Technology, abdominal wall anatomy"
+  },
+  {
+    "id": "ANA-Q-0156",
+    "category": "anatomy",
+    "subtopic": "III.A.3.g",
+    "difficulty": 2,
+    "stem": "Which neurotransmitter is released at the neuromuscular junction to make skeletal muscle contract?",
+    "options": [
+      "Epinephrine",
+      "Serotonin",
+      "Dopamine",
+      "Acetylcholine"
+    ],
+    "answer": 3,
+    "explanation": "ACh at the neuromuscular junction triggers contraction; paralytic drugs block it.",
+    "optionRationales": [
+      "Incorrect: Epinephrine is a hormone and sympathetic transmitter.",
+      "Incorrect: Serotonin acts in the brain and gut.",
+      "Incorrect: Dopamine acts mainly in the brain.",
+      "Correct: Acetylcholine crosses the junction and triggers muscle contraction; neuromuscular blockers act here."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, muscle contraction"
+  },
+  {
+    "id": "ANA-Q-0157",
+    "category": "anatomy",
+    "subtopic": "III.A.3.g",
+    "difficulty": 1,
+    "stem": "Which type of muscle is under voluntary control?",
+    "options": [
+      "Cardiac muscle",
+      "Smooth muscle",
+      "Skeletal muscle",
+      "Visceral muscle"
+    ],
+    "answer": 2,
+    "explanation": "Skeletal = voluntary; cardiac and smooth = involuntary.",
+    "optionRationales": [
+      "Incorrect: Cardiac muscle contracts involuntarily.",
+      "Incorrect: Smooth muscle in organs and vessels is involuntary.",
+      "Correct: Skeletal muscle is consciously controlled.",
+      "Incorrect: Visceral (smooth) muscle is involuntary."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, muscle tissue"
+  },
+  {
+    "id": "ANA-Q-0158",
+    "category": "anatomy",
+    "subtopic": "III.A.3.g",
+    "difficulty": 3,
+    "stem": "Which ion, released inside muscle cells, directly triggers contraction and is involved in malignant hyperthermia?",
+    "options": [
+      "Chloride",
+      "Calcium",
+      "Potassium",
+      "Sodium"
+    ],
+    "answer": 1,
+    "explanation": "Calcium triggers muscle contraction; dantrolene reduces its release in MH.",
+    "optionRationales": [
+      "Incorrect: Chloride is not the trigger.",
+      "Correct: Calcium released from the sarcoplasmic reticulum starts contraction; in MH, uncontrolled calcium release causes rigidity and heat.",
+      "Incorrect: Potassium rises in MH as cells break down but does not trigger contraction.",
+      "Incorrect: Sodium carries the action potential but does not trigger the contractile proteins."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, muscle contraction"
+  },
+  {
+    "id": "ANA-Q-0159",
+    "category": "anatomy",
+    "subtopic": "III.A.2.e",
+    "difficulty": 1,
+    "stem": "What are the layers of the skin, from the surface inward?",
+    "options": [
+      "Epidermis, subcutaneous tissue (hypodermis), then dermis",
+      "Subcutaneous tissue (hypodermis), dermis, then epidermis",
+      "Dermis, epidermis, then subcutaneous tissue (hypodermis)",
+      "Epidermis, dermis, then subcutaneous tissue (hypodermis)"
+    ],
+    "answer": 3,
+    "explanation": "Skin: epidermis → dermis → hypodermis (subcutaneous tissue).",
+    "optionRationales": [
+      "Incorrect: The dermis lies between the epidermis and subcutaneous tissue.",
+      "Incorrect: This is the inside-out order.",
+      "Incorrect: The epidermis is the outermost layer.",
+      "Correct: The epidermis is on the surface, the dermis beneath it, and the subcutaneous layer below."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, integumentary system"
+  },
+  {
+    "id": "ANA-Q-0160",
+    "category": "anatomy",
+    "subtopic": "III.A.2.e",
+    "difficulty": 2,
+    "stem": "A split-thickness skin graft contains which layers?",
+    "options": [
+      "The full dermis and the subcutaneous fat",
+      "The epidermis only, without any dermis",
+      "The epidermis and part of the dermis",
+      "The epidermis, full dermis and the fascia"
+    ],
+    "answer": 2,
+    "explanation": "Split-thickness: epidermis + part of dermis; full-thickness: epidermis + all of the dermis.",
+    "optionRationales": [
+      "Incorrect: A full-thickness graft includes all the dermis; fat is removed.",
+      "Incorrect: Some dermis is always included.",
+      "Correct: A split-thickness graft takes the epidermis and part of the dermis, so the donor site can heal on its own.",
+      "Incorrect: Fascia is not part of a skin graft."
+    ],
+    "reference": "Fuller – Surgical Technology, plastic surgery – skin grafts"
+  },
+  {
+    "id": "ANA-Q-0161",
+    "category": "anatomy",
+    "subtopic": "III.A.2.e",
+    "difficulty": 2,
+    "stem": "Why do surgeons try to make skin incisions along Langer’s (cleavage) lines?",
+    "options": [
+      "These lines show where the skin is thickest and strongest",
+      "Skin along these lines has no nerve endings, so there is less pain",
+      "Incisions along these lines tend to heal with less noticeable scars",
+      "These lines mark where the large arteries run under the skin"
+    ],
+    "answer": 2,
+    "explanation": "Incisions parallel to Langer’s lines heal with finer scars.",
+    "optionRationales": [
+      "Incorrect: They show fiber direction, not thickness.",
+      "Incorrect: Skin along them still has nerves.",
+      "Correct: Langer’s lines follow the collagen orientation; incisions parallel to them gap less and scar less.",
+      "Incorrect: They do not mark arteries."
+    ],
+    "reference": "Fuller – Surgical Technology, plastic surgery"
+  },
+  {
+    "id": "ANA-Q-0162",
+    "category": "anatomy",
+    "subtopic": "III.A.2.e",
+    "difficulty": 2,
+    "stem": "A full-thickness (third-degree) burn destroys which layers?",
+    "options": [
+      "The epidermis only, leaving the dermis",
+      "The subcutaneous fat only, under the skin",
+      "The upper part of the dermis only",
+      "The epidermis and the entire dermis"
+    ],
+    "answer": 3,
+    "explanation": "Full-thickness burns destroy epidermis and dermis and usually need grafts.",
+    "optionRationales": [
+      "Incorrect: That describes a superficial (first-degree) burn.",
+      "Incorrect: The skin layers above are destroyed first.",
+      "Incorrect: That describes a partial-thickness burn.",
+      "Correct: A full-thickness burn destroys both the epidermis and dermis, including nerve endings, so it often needs grafting."
+    ],
+    "reference": "Fuller – Surgical Technology, burn surgery"
+  },
+  {
+    "id": "ANA-Q-0163",
+    "category": "anatomy",
+    "subtopic": "III.A.3.e",
+    "difficulty": 2,
+    "stem": "Months after surgery, a scar slowly becomes flatter, paler and stronger as its collagen reorganises. Which phase of wound healing is this?",
+    "options": [
+      "The inflammatory phase",
+      "The hemostasis (clotting) phase",
+      "The proliferative phase",
+      "The maturation (remodeling) phase"
+    ],
+    "answer": 3,
+    "explanation": "The maturation (remodeling) phase can last a year; a scar reaches only about 80% of normal skin strength.",
+    "optionRationales": [
+      "Incorrect: Inflammation happens in the first few days.",
+      "Incorrect: Hemostasis happens in the first minutes.",
+      "Incorrect: Proliferation (granulation, new collagen, contraction) happens over the first few weeks.",
+      "Correct: In maturation, collagen is reorganised and cross-linked over months to a year, so the scar gains strength and fades."
+    ],
+    "reference": "Fuller – Surgical Technology, wound healing"
+  },
+  {
+    "id": "ANA-Q-0164",
+    "category": "anatomy",
+    "subtopic": "III.A.3.e",
+    "difficulty": 3,
+    "stem": "A contaminated wound is left open, packed, and closed with sutures a few days later once it looks clean. What type of healing is this?",
+    "options": [
+      "First intention (primary closure)",
+      "Fourth intention (closure with a skin graft)",
+      "Third intention (delayed primary closure)",
+      "Second intention (granulation)"
+    ],
+    "answer": 2,
+    "explanation": "First = closed at once; second = left to granulate; third = delayed primary closure.",
+    "optionRationales": [
+      "Incorrect: First intention closes a clean wound at once.",
+      "Incorrect: There is no standard fourth intention.",
+      "Correct: Delayed primary closure, or third intention, closes a wound after a period left open to reduce infection.",
+      "Incorrect: Second intention leaves the wound to heal by granulation without closure."
+    ],
+    "reference": "Fuller – Surgical Technology, wound healing"
+  },
+  {
+    "id": "ANA-Q-0165",
+    "category": "anatomy",
+    "subtopic": "III.A.3.e",
+    "difficulty": 2,
+    "stem": "Which function of the skin helps control body temperature?",
+    "options": [
+      "Storing calcium in the deeper layers",
+      "Sweating and changes in blood flow to the skin",
+      "Producing melanin to absorb ultraviolet light",
+      "Making vitamin D when exposed to sunlight"
+    ],
+    "answer": 1,
+    "explanation": "Skin regulates temperature through sweating and blood flow changes.",
+    "optionRationales": [
+      "Incorrect: Skin does not store calcium.",
+      "Correct: Sweat evaporation and dilation or narrowing of skin vessels regulate heat loss.",
+      "Incorrect: Melanin protects against UV, not temperature control.",
+      "Incorrect: Vitamin D synthesis is a skin function, but not for temperature."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, skin functions"
+  },
+  {
+    "id": "ANA-Q-0166",
+    "category": "anatomy",
+    "subtopic": "III.A.2.f",
+    "difficulty": 2,
+    "stem": "In a sentinel lymph node biopsy for breast cancer, what is the sentinel node?",
+    "options": [
+      "The node closest to the skin over the breast",
+      "The largest node in the axilla, wherever it lies",
+      "The first node (or nodes) the tumor drains to",
+      "The node at the top of the neck nearest the ear"
+    ],
+    "answer": 2,
+    "explanation": "The sentinel node is the first draining node; if it is clear, the rest of the basin is likely clear.",
+    "optionRationales": [
+      "Incorrect: Closeness to the skin does not define it.",
+      "Incorrect: Size does not define the sentinel node.",
+      "Correct: The sentinel node is the first node in the tumor’s lymphatic drainage, found with dye or a radioactive tracer.",
+      "Incorrect: Breast lymph usually drains to the axilla, not the upper neck."
+    ],
+    "reference": "Fuller – Surgical Technology, breast surgery"
+  },
+  {
+    "id": "ANA-Q-0167",
+    "category": "anatomy",
+    "subtopic": "III.A.2.f",
+    "difficulty": 2,
+    "stem": "Where does the thoracic duct empty?",
+    "options": [
+      "Into the cisterna chyli in the upper abdomen, behind the aorta",
+      "Into the left subclavian vein (near the internal jugular)",
+      "Into the portal vein below the liver, with the intestinal blood",
+      "Into the right atrium of the heart"
+    ],
+    "answer": 1,
+    "explanation": "The thoracic duct starts at the cisterna chyli and drains into the left subclavian vein.",
+    "optionRationales": [
+      "Incorrect: The cisterna chyli is where the duct begins.",
+      "Correct: The thoracic duct returns most of the body’s lymph into the venous system at the junction of the left subclavian and internal jugular veins.",
+      "Incorrect: The portal vein carries intestinal blood to the liver.",
+      "Incorrect: Lymph enters veins, not the heart directly."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, lymphatic system"
+  },
+  {
+    "id": "ANA-Q-0168",
+    "category": "anatomy",
+    "subtopic": "III.A.2.f",
+    "difficulty": 1,
+    "stem": "Which organ is the largest lymphatic organ?",
+    "options": [
+      "The thymus",
+      "The appendix",
+      "The spleen",
+      "The tonsil"
+    ],
+    "answer": 2,
+    "explanation": "The spleen is the largest lymphatic organ.",
+    "optionRationales": [
+      "Incorrect: The thymus is important in childhood but smaller.",
+      "Incorrect: The appendix contains lymphatic tissue but is small.",
+      "Correct: The spleen is the largest lymphatic organ.",
+      "Incorrect: Tonsils are small lymphatic tissue."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, lymphatic system"
+  },
+  {
+    "id": "ANA-Q-0169",
+    "category": "anatomy",
+    "subtopic": "III.A.3.f",
+    "difficulty": 2,
+    "stem": "What is a main function of the lymphatic system?",
+    "options": [
+      "Returning excess tissue fluid to the blood",
+      "Pumping oxygenated blood to the tissues",
+      "Filtering urine out of the blood plasma",
+      "Producing bile to digest dietary fats"
+    ],
+    "answer": 0,
+    "explanation": "The lymphatic system returns tissue fluid, absorbs fats and supports immunity.",
+    "optionRationales": [
+      "Correct: Lymphatics collect fluid that leaks from capillaries and return it to the veins; they also support immunity.",
+      "Incorrect: The heart and arteries carry blood.",
+      "Incorrect: The kidneys filter urine.",
+      "Incorrect: The liver makes bile."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, lymphatic system"
+  },
+  {
+    "id": "ANA-Q-0170",
+    "category": "anatomy",
+    "subtopic": "III.A.3.f",
+    "difficulty": 3,
+    "stem": "After an axillary lymph node dissection, a patient’s arm swells over the following months. What is the cause?",
+    "options": [
+      "Lymph cannot drain from the arm well, so fluid builds up (lymphedema)",
+      "The nerves to the arm were cut, so the muscles fill with fluid",
+      "The patient’s kidneys stop working properly after the dissection",
+      "The arm’s arteries were tied off, so blood collects in the arm"
+    ],
+    "answer": 0,
+    "explanation": "Lymph node dissection can cause lymphedema; sentinel node biopsy reduces the risk.",
+    "optionRationales": [
+      "Correct: Removing axillary nodes disrupts lymph drainage from the arm, causing lymphedema.",
+      "Incorrect: Nerve injury does not cause this kind of swelling.",
+      "Incorrect: Kidney function is not affected by the dissection.",
+      "Incorrect: Arteries are not tied off in a node dissection."
+    ],
+    "reference": "Fuller – Surgical Technology, breast surgery"
+  },
+  {
+    "id": "ANA-Q-0171",
+    "category": "anatomy",
+    "subtopic": "III.A.3.f",
+    "difficulty": 2,
+    "stem": "Why are patients given vaccines against encapsulated bacteria (such as pneumococcus) after a splenectomy?",
+    "options": [
+      "The spleen makes all of the body’s antibodies, so none can be made after removal",
+      "The vaccines replace the red blood cells that the spleen used to make",
+      "The spleen helps clear these bacteria, so infections can be overwhelming without it",
+      "Splenectomy always leaves an open wound that these bacteria can easily enter"
+    ],
+    "answer": 2,
+    "explanation": "After splenectomy, vaccines protect against pneumococcus, meningococcus and Haemophilus influenzae.",
+    "optionRationales": [
+      "Incorrect: Other lymphatic tissues still make antibodies.",
+      "Incorrect: The adult spleen does not make red blood cells.",
+      "Correct: Without the spleen, the body is less able to clear encapsulated bacteria, risking overwhelming post-splenectomy infection.",
+      "Incorrect: The wound is not the reason for the vaccines."
+    ],
+    "reference": "Fuller – Surgical Technology, splenectomy"
   }
 ]
