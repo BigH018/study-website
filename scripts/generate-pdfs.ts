@@ -8,6 +8,9 @@ import * as fontkit from 'fontkit';
 import { CATEGORIES, type CategoryConfig } from '../src/config.ts';
 import { ECO, ecoLabel } from '../src/eco.ts';
 import type { Question } from '../src/types.ts';
+import { unified } from 'unified';
+import remarkParse from 'remark-parse';
+import remarkGfm from 'remark-gfm';
 
 const ROOT = join(import.meta.dirname, '..');
 const OUT = join(ROOT, 'public', 'pdfs');
@@ -194,6 +197,136 @@ async function questionWorkbook(cat: CategoryConfig, qs: Question[], date: strin
   return { title, file, kind: 'questions', category: cat.id, pages, bytes: statSync(join(OUT, file)).size, generatedAt: date };
 }
 
+// ---------- notes PDFs (markdown → PDF; CLAUDE.md §11 note 5 subset) ----------
+interface MdNode { type: string; value?: string; depth?: number; url?: string; ordered?: boolean; start?: number | null; children?: MdNode[]; align?: (string | null)[] }
+interface Seg { text: string; font: FontKey }
+
+function inlineSegs(nodes: MdNode[] = [], font: FontKey = 'regular'): Seg[] {
+  return nodes.flatMap((n): Seg[] => {
+    if (n.type === 'text' || n.type === 'inlineCode') return [{ text: n.value ?? '', font }];
+    if (n.type === 'strong') return inlineSegs(n.children, 'bold');
+    if (n.type === 'emphasis') return inlineSegs(n.children, font === 'bold' ? 'bold' : 'italic');
+    if (n.type === 'delete') return inlineSegs(n.children, font);
+    if (n.type === 'break') return [{ text: '\n', font }];
+    if (n.type === 'link') return n.url?.startsWith('#/') ? [] : inlineSegs(n.children, font); // in-app links are dropped
+    return [];
+  });
+}
+const plain = (segs: Seg[]) => segs.map((s) => s.text).join('');
+/** Mixed-font text that wraps as one paragraph (bold/italic runs + math fallback glyphs). */
+function writeRich(doc: Doc, segs: Seg[], size: number, x: number, width: number, y?: number, extra: PDFKit.Mixins.TextOptions = {}) {
+  const pieces = segs.flatMap((s) => runs(s.text).map((r) => ({ str: r.str, font: (r.math ? 'math' : s.font) as string })));
+  if (!pieces.length) return;
+  pieces.forEach((p, i) => {
+    doc.font(p.font).fontSize(size);
+    const more = i < pieces.length - 1;
+    if (i === 0) doc.text(p.str, x, y ?? doc.y, { width, lineGap: 1.5, ...extra, continued: more });
+    else doc.text(p.str, { continued: more });
+  });
+}
+
+function drawTable(doc: Doc, node: MdNode, color: string) {
+  const rows = (node.children ?? []).map((r) => (r.children ?? []).map((c) => inlineSegs(c.children)));
+  if (!rows.length) return;
+  const cols = rows[0].length, size = 9.2, pad = 4;
+  doc.fontSize(size);
+  const natural = Array.from({ length: cols }, (_, c) => Math.max(...rows.map((r, ri) => { doc.font(ri === 0 ? 'bold' : 'regular'); return doc.widthOfString(plain(r[c] ?? [])) + pad * 2; })));
+  const capped = natural.map((w) => Math.min(Math.max(w, 48), WIDTH * 0.62));
+  const total = capped.reduce((a, b) => a + b, 0);
+  const widths = capped.map((w) => (w / total) * WIDTH);
+  const rowHeight = (r: Seg[][], header: boolean) => Math.max(...r.map((cell, c) => { doc.font(header || cell.some((sg) => sg.font === 'bold') ? 'bold' : 'regular').fontSize(size); return doc.heightOfString(plain(cell) || ' ', { width: widths[c] - pad * 2, lineGap: 1.5 }); })) + pad * 2;
+  const drawRow = (r: Seg[][], header: boolean) => {
+    const h = rowHeight(r, header);
+    if (doc.y + h > PAGE.h - M.bottom) { doc.addPage(); if (!header) drawRow(rows[0], true); }
+    const y = doc.y;
+    if (header) doc.rect(M.left, y, WIDTH, h).fill('#f3f4f6');
+    let x = M.left;
+    r.forEach((cell, c) => {
+      doc.fillColor(INK);
+      writeRich(doc, header ? cell.map((s) => ({ ...s, font: 'bold' as FontKey })) : cell, size, x + pad, widths[c] - pad * 2, y + pad);
+      x += widths[c];
+    });
+    doc.strokeColor(header ? color : RULE).lineWidth(header ? 1 : 0.5).moveTo(M.left, y + h).lineTo(PAGE.w - M.right, y + h).stroke();
+    doc.x = M.left; doc.y = y + h;
+  };
+  rows.forEach((r, i) => drawRow(r, i === 0));
+  doc.moveDown(0.8);
+}
+
+function renderBlocks(doc: Doc, nodes: MdNode[], color: string, indent = 0) {
+  for (const n of nodes) {
+    const x = M.left + indent, w = WIDTH - indent;
+    if (n.type === 'heading') {
+      const text = plain(inlineSegs(n.children));
+      if (n.depth === 1) continue; // title is on the cover
+      if (n.depth === 2) {
+        if (doc.y > M.top + 40) ensureSpace(doc, 140);
+        doc.outline.addItem(text);
+        doc.moveDown(0.6);
+        doc.fillColor(color === '#EAB308' ? '#854d0e' : color);
+        writeRich(doc, [{ text, font: 'bold' }], 16, M.left, WIDTH);
+        doc.fillColor(INK).moveDown(0.5);
+      } else {
+        ensureSpace(doc, 70);
+        doc.moveDown(0.4);
+        writeRich(doc, [{ text, font: 'bold' }], 12.5, M.left, WIDTH);
+        doc.moveDown(0.3);
+      }
+    } else if (n.type === 'paragraph') {
+      const segs = inlineSegs(n.children);
+      if (!plain(segs).replace(/[\s·|]/g, '')) continue; // e.g. a line of quiz-me links only
+      ensureSpace(doc, 30);
+      doc.fillColor(INK);
+      writeRich(doc, segs, 10.8, x, w);
+      doc.moveDown(0.45);
+    } else if (n.type === 'list') {
+      (n.children ?? []).forEach((item, i) => {
+        const bullet = n.ordered ? `${(n.start ?? 1) + i}.` : '•';
+        ensureSpace(doc, 24);
+        const y = doc.y;
+        doc.fillColor(INK);
+        writeRich(doc, [{ text: bullet, font: 'regular' }], 10.8, x + 2, 16, y);
+        doc.y = y;
+        const [first, ...rest] = item.children ?? [];
+        if (first?.type === 'paragraph') { writeRich(doc, inlineSegs(first.children), 10.8, x + 18, w - 18, y); doc.moveDown(0.25); renderBlocks(doc, rest, color, indent + 18); }
+        else renderBlocks(doc, item.children ?? [], color, indent + 18);
+      });
+      doc.moveDown(0.3);
+    } else if (n.type === 'table') {
+      drawTable(doc, n, color);
+    } else if (n.type === 'blockquote') {
+      const y0 = doc.y;
+      doc.fillColor('#374151');
+      renderBlocks(doc, n.children ?? [], color, indent + 14);
+      doc.rect(x + 2, y0, 3, Math.max(doc.y - y0 - 6, 10)).fill(color);
+      doc.fillColor(INK);
+    } else if (n.type === 'thematicBreak') {
+      doc.strokeColor(RULE).lineWidth(0.5).moveTo(M.left, doc.y).lineTo(PAGE.w - M.right, doc.y).stroke();
+      doc.moveDown(0.6);
+    }
+    // html (the review marker comment), images and anything else are skipped
+  }
+}
+
+async function notesPdf(cat: CategoryConfig, md: string, date: string): Promise<ManifestEntry> {
+  const tree = unified().use(remarkParse).use(remarkGfm).parse(md) as unknown as MdNode;
+  const sections = (tree.children ?? []).filter((n) => n.type === 'heading' && n.depth === 2).length;
+  const file = `cst-${cat.id}-notes.pdf`;
+  const title = `${cat.name}: study notes`;
+  const doc = newDoc(title);
+  coverPage(doc, cat, cat.name, `Study notes · ${sections} sections · ECO ${cat.eco} · about ${cat.examItems} of 150 exam questions`, [
+    'High-yield notes for this category: rules, comparison tables and key sequences. Use the bookmarks panel to jump to a section.',
+    'There is plenty of margin to annotate. The same notes are on the study website, where each section links to practice questions.',
+    `Generated ${date}. Original notes written for CST exam practice; not affiliated with the NBSTSA.`,
+  ]);
+  doc.addPage();
+  renderBlocks(doc, tree.children ?? [], cat.color);
+  decorate(doc, `CST Study · ${cat.name} · Study notes`, cat.color);
+  const pages = await finish(doc, file);
+  return { title, file, kind: 'notes', category: cat.id, pages, bytes: statSync(join(OUT, file)).size, generatedAt: date };
+}
+const REVIEWED_NOTES = /^\s*<!--\s*reviewed:\s*\d{4}-\d{2}-\d{2}\s*-->/;
+
 // ---------- main ----------
 async function main() {
   rmSync(OUT, { recursive: true, force: true });
@@ -206,6 +339,14 @@ async function main() {
     const e = await questionWorkbook(cat, qs, date);
     manifest.push(e);
     console.log(`✓ ${e.file}: ${qs.length} questions, ${e.pages} pages, ${(e.bytes / 1024).toFixed(0)} KB`);
+  }
+  for (const cat of CATEGORIES) {
+    const path = join(ROOT, 'src', 'notes', `${cat.id}.md`);
+    const md = existsSync(path) ? readFileSync(path, 'utf8') : '';
+    if (!REVIEWED_NOTES.test(md)) { console.log(`- ${cat.id}: notes not reviewed yet, no notes PDF`); continue; }
+    const e = await notesPdf(cat, md, date);
+    manifest.push(e);
+    console.log(`✓ ${e.file}: ${e.pages} pages, ${(e.bytes / 1024).toFixed(0)} KB`);
   }
   writeFileSync(join(OUT, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
   console.log(`manifest.json: ${manifest.length} PDFs → ${OUT}`);
