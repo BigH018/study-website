@@ -382,7 +382,7 @@
     "options": [
       "By copying another surgeon’s card without asking anyone",
       "By the supply company, without involving the surgeon",
-      "From the surgeon’s input, refined after cases",
+      "From the surgeon’s input, then refined after the first cases",
       "By guessing from the procedure name on the OR schedule"
     ],
     "answer": 2,
@@ -405,7 +405,7 @@
       "Electronic cards never need to be reviewed again",
       "Paper cards are against the law in most states",
       "Electronic cards order the supplies by themselves",
-      "They are easy to update and share"
+      "They are easy to update and to share with the team"
     ],
     "answer": 3,
     "explanation": "Electronic preference cards are easy to update and share.",
@@ -820,7 +820,7 @@
     "difficulty": 3,
     "stem": "Which principle reduces staff exposure to ionizing radiation during fluoroscopy?",
     "options": [
-      "Time, distance and shielding (ALARA)",
+      "Time, distance and shielding (ALARA principle)",
       "Standing as close to the tube as possible",
       "Wearing the dosimeter under the lead apron only",
       "Taking off the thyroid shield to see better"
@@ -1018,7 +1018,7 @@
     "difficulty": 3,
     "stem": "Why is a patient connected to a lot of equipment at risk of \"microshock\"?",
     "options": [
-      "A tiny current can reach the heart through a line",
+      "A tiny current can reach the heart directly through a line",
       "The patient’s hair conducts the current from one device to another",
       "The equipment raises the patient’s blood pressure to danger levels",
       "Large currents pass through the skin from every device at once"
@@ -1216,7 +1216,7 @@
     "difficulty": 2,
     "stem": "What is the purpose of an incident (occurrence) report?",
     "options": [
-      "To record an event so it can be reviewed",
+      "To record an unusual event so it can be reviewed and prevented",
       "To discipline the staff member who made a mistake",
       "To replace the entry in the patient’s medical record",
       "To inform the patient’s lawyer about what happened"
@@ -1238,7 +1238,7 @@
     "difficulty": 3,
     "stem": "What does \"standard of care\" mean when judging a surgical technologist’s actions?",
     "options": [
-      "What a reasonable ST with similar training would do",
+      "What a reasonable ST with similar training would do in that situation",
       "What the ST’s own facility usually does, even if it breaks national standards",
       "What the most experienced ST in the country would have done in that case",
       "Whatever the surgeon tells the ST to do, even if it breaks policy"
@@ -1304,7 +1304,7 @@
     "difficulty": 2,
     "stem": "Which act is outside a surgical technologist’s scope of practice?",
     "options": [
-      "Writing medication orders",
+      "Writing medication orders for patients",
       "Passing instruments to the surgeon",
       "Setting up the sterile field",
       "Counting sponges with the circulator"
@@ -1568,7 +1568,7 @@
     "difficulty": 3,
     "stem": "A scrub believes the surgeon is about to use an instrument that touched the floor. What should the scrub do?",
     "options": [
-      "Speak up clearly at once",
+      "Speak up clearly at once, using agreed safety words if needed",
       "Write it on the count board for someone to notice",
       "Mention it after the case, during the debrief only",
       "Say nothing, because the surgeon outranks the scrub"
@@ -1681,7 +1681,7 @@
       "Ask the family to sign a consent for blood instead",
       "Give blood anyway if the bleeding becomes heavy",
       "Cancel the surgery without speaking to the patient",
-      "Respect the decision and plan around it"
+      "Respect the documented decision and plan the care around it"
     ],
     "answer": 3,
     "explanation": "Respect a competent patient’s refusal of blood and plan alternatives in advance.",
@@ -1723,7 +1723,7 @@
     "stem": "A patient prefers to be cared for by staff of the same gender for modesty reasons. What is appropriate?",
     "options": [
       "Refuse, because the request is not medically necessary",
-      "Accommodate it when possible",
+      "Accommodate the request when possible and keep the patient covered",
       "Ignore it once the patient is under anesthesia",
       "Tell the patient that modesty does not matter in surgery"
     ],
@@ -1745,7 +1745,7 @@
     "stem": "What is cultural competence in perioperative care?",
     "options": [
       "Asking patients to follow the culture of the hospital staff",
-      "Adapting care to each patient’s beliefs",
+      "Adapting care to each patient’s own beliefs and background",
       "Learning a single fact about each culture to apply to everyone",
       "Treating every patient exactly the same in every way"
     ],
@@ -1769,7 +1769,7 @@
       "The patient is being difficult and should be ignored",
       "Pain relief should be withheld until they complain",
       "The patient is not in pain, because they look calm",
-      "Pain expression varies, so assess it directly"
+      "Pain expression varies by culture, so assess it directly"
     ],
     "answer": 3,
     "explanation": "Pain expression varies by culture; assess it directly.",
@@ -1835,7 +1835,7 @@
       "Remove only the ones that were not working at the time",
       "Remove them all and clean the body before the family visits",
       "Cut them short and discard the removed pieces",
-      "Leave them all in place"
+      "Leave them all in place, as the medical examiner requires"
     ],
     "answer": 3,
     "explanation": "In medical examiner cases, leave all tubes, lines and drains in place.",
@@ -1945,7 +1945,7 @@
       "To return the instruments to sterile processing quickly",
       "To clean the OR before anyone sees the patient",
       "To remove the patient’s identification bands",
-      "To prepare the body with respect"
+      "To prepare the body with respect for the family"
     ],
     "answer": 3,
     "explanation": "Postmortem care treats the body with respect and keeps identification on it.",
@@ -1989,7 +1989,7 @@
       "Loudly in front of the team so others learn too",
       "Only in the final written evaluation at the end",
       "Through other students instead of directly",
-      "Promptly, privately and specifically"
+      "Promptly, privately and specifically, with ways to improve"
     ],
     "answer": 3,
     "explanation": "Give feedback promptly, privately and specifically.",
@@ -2097,7 +2097,7 @@
     "stem": "A scrub is asked to help in an emergency in another room while their own sterile field is still open but the case is not yet started. What should happen?",
     "options": [
       "The scrub takes their sterile back table into the other room",
-      "Someone must watch the field, per policy",
+      "Someone must watch or cover the open field, as policy states",
       "The scrub closes the doors so no one enters the empty room",
       "The scrub leaves at once and the open field is left alone"
     ],
@@ -2121,7 +2121,7 @@
       "The surgeons’ personal phone numbers for after hours",
       "The salaries of the permanent staff in the department",
       "Only the location of the staff lounge and the lockers",
-      "The layout, emergency equipment and policies"
+      "The department layout, emergency equipment and key policies"
     ],
     "answer": 3,
     "explanation": "Orient new and traveling staff to layout, emergency equipment and policies.",

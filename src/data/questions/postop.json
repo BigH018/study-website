@@ -117,7 +117,7 @@
     "stem": "Why does the scrub keep the sterile setup intact until the patient has left the OR?",
     "options": [
       "Because the instruments must cool on the field before they are moved",
-      "In case the patient must be reopened in an emergency",
+      "In case the patient must be reopened in an emergency, such as bleeding",
       "Because the counts cannot be finished until the room has been cleaned",
       "So the next case can use the same setup without opening new supplies"
     ],
@@ -138,7 +138,7 @@
     "difficulty": 2,
     "stem": "An adhesive incise drape is stuck firmly to the patient’s skin. How should it be removed?",
     "options": [
-      "Slowly and low to the skin, supporting the skin",
+      "Slowly and low to the skin, while supporting the skin",
       "Quickly in one pull, to reduce the patient’s discomfort",
       "By soaking it with alcohol prep and pulling it off upward",
       "With a scalpel blade lifting the edge all the way around"
@@ -359,7 +359,7 @@
     "stem": "After surgery, the scrub notices a red, blistered area where the dispersive pad was. What should be done?",
     "options": [
       "Ignore it, since redness under a pad always goes away by itself",
-      "Report it so it is assessed and documented",
+      "Report it to the surgeon and circulator so it is assessed and documented",
       "Clean it with alcohol and mention it only if it is still there later",
       "Cover it with a new pad so the patient does not notice the area"
     ],
@@ -556,7 +556,7 @@
     "difficulty": 2,
     "stem": "A urinary catheter bag shows dark red urine at the end of a pelvic procedure. What should the scrub do?",
     "options": [
-      "Report it, since it may mean a bladder injury",
+      "Point it out to the surgeon, since it may mean a bladder injury",
       "Ignore it, because urine is always dark red after any surgery",
       "Empty the bag quickly so the color does not upset the recovery staff",
       "Flush the catheter with saline from the back table before leaving"
@@ -602,7 +602,7 @@
     "options": [
       "So the pharmacy knows how many vials to bill to the surgeon’s office",
       "So that the next case can use the same amount of local anesthetic",
-      "So the total dose is recorded and kept below the maximum",
+      "So the total dose is recorded and kept below the safe maximum",
       "So the anesthesia provider can give the same dose again in recovery"
     ],
     "answer": 2,
@@ -623,7 +623,7 @@
     "stem": "Why is the volume of irrigation used during a case reported?",
     "options": [
       "So the scrub knows how much to pour at the next case",
-      "So it can be subtracted from suction totals",
+      "So it can be subtracted from the suction canister totals",
       "So the patient can be charged for every liter of saline used",
       "So the irrigation can be reused on the next patient"
     ],
@@ -647,7 +647,7 @@
       "Fluid lost to the floor makes the room slippery for the team",
       "The deficit tells the surgeon when the hysteroscope needs cleaning",
       "A rising deficit shows the patient is bleeding heavily from the uterus",
-      "Absorbed fluid can cause overload and low sodium"
+      "Fluid absorbed into the circulation can cause overload and low sodium"
     ],
     "answer": 3,
     "explanation": "Hysteroscopic fluid deficit is monitored because absorption can cause overload and hyponatremia.",
@@ -755,7 +755,7 @@
     "stem": "Contrast medium was injected several times during a cholangiogram. Why is the total amount reported?",
     "options": [
       "Contrast is used to estimate blood loss at the end of the procedure",
-      "Contrast can harm the kidneys and cause reactions",
+      "Contrast can harm the kidneys and can cause allergic reactions",
       "Contrast is radioactive, so every milliliter needs to be logged for disposal",
       "Contrast amounts decide how long the patient must stay in recovery"
     ],
@@ -845,7 +845,7 @@
       "So the baby’s blood type can be tested from the fluid",
       "So the surgeon can see when the uterus is fully empty",
       "So the fluid can be returned to the mother afterward",
-      "So it is not counted as blood in the QBL"
+      "So that it is not counted as blood in the QBL total"
     ],
     "answer": 3,
     "explanation": "Separate amniotic fluid from blood when calculating QBL in cesarean delivery.",
@@ -910,7 +910,7 @@
     "options": [
       "The surgeon alone, from what they see in the wound",
       "The patient’s family, from the recovery records",
-      "The circulator, using the scrub’s data",
+      "The circulator, using the irrigation and sponge data from the scrub",
       "The anesthesia provider, from the blood pressure"
     ],
     "answer": 2,
@@ -933,7 +933,7 @@
       "So that the case can be stopped at exactly 500 mL every time",
       "So the circulator can order more sponges before running out",
       "So the hospital can bill for blood products before they are used",
-      "So fluid or blood can be replaced in time"
+      "So that lost fluid or blood can be replaced in good time"
     ],
     "answer": 3,
     "explanation": "Ongoing QBL guides timely resuscitation and decisions.",
@@ -977,7 +977,7 @@
       "The serial numbers, for the equipment log only",
       "The color of the devices, to match the next case",
       "The weight of each device, for the inventory list",
-      "The skin underneath, for pressure injury"
+      "The skin underneath, for redness or pressure injury"
     ],
     "answer": 3,
     "explanation": "Inspect the skin under positioning devices as they are removed.",
@@ -998,7 +998,7 @@
     "options": [
       "Nobody; the devices are left for the recovery staff to remove",
       "The scrub alone, while the rest of the team leaves the room",
-      "Enough team members to turn the patient safely",
+      "Enough team members to turn the patient safely onto the bed",
       "The patient, who is asked to roll over without any help"
     ],
     "answer": 2,
@@ -1131,7 +1131,7 @@
       "Left prone on the OR table until they are fully awake and can turn themselves",
       "Lifted by two people under the arms and knees, with the head left unsupported",
       "Turned onto their side on the OR table first, then asked to slide across by themselves",
-      "Log-rolled supine onto the stretcher, keeping the spine aligned"
+      "Log-rolled supine onto the stretcher as a unit, keeping the spine aligned"
     ],
     "answer": 3,
     "explanation": "Prone patients are log-rolled supine onto the stretcher with the spine aligned.",
@@ -1239,7 +1239,7 @@
     "stem": "A patient with an external fixator on the leg is being moved to the stretcher. What is important?",
     "options": [
       "Let the leg hang off the table while the body is moved first",
-      "Support the limb and frame together",
+      "Support the limb and the frame together as one unit",
       "Lift the patient by holding the fixator frame like a handle",
       "Remove the fixator so the patient can be moved more easily"
     ],
@@ -1263,7 +1263,7 @@
       "The clock, so the transfer takes exactly one minute",
       "The color of the drapes going into the linen bag",
       "The number of instruments left on the back table",
-      "The airway, breathing and vital signs"
+      "The airway, breathing and the vital signs"
     ],
     "answer": 3,
     "explanation": "Watch the airway and vital signs during transfer.",
@@ -1284,7 +1284,7 @@
     "options": [
       "An arm board fastened to the side of the OR table",
       "A Mayo stand placed between the table and stretcher",
-      "A slider board or air-assisted mattress",
+      "A slider (lateral transfer) board or an air-assisted mattress",
       "A pneumatic tourniquet cuff and its pressure tubing"
     ],
     "answer": 2,
@@ -1326,7 +1326,7 @@
     "difficulty": 2,
     "stem": "How should used suture needles be handled at the end of a case?",
     "options": [
-      "Counted, then put in a needle counter",
+      "Counted, then put in a needle counter or sharps container",
       "Wrapped in a sponge and put in the linen bag",
       "Placed back in the suture packet and thrown in the trash",
       "Left loose on the Mayo stand for the cleaning staff"
@@ -1372,7 +1372,7 @@
     "options": [
       "Squeeze the wound hard and finish the cleanup before saying anything",
       "Cover it with a bandage and report it at the end of the shift",
-      "Wash it with soap and water, then report it at once",
+      "Wash it with soap and water, then report it at once for follow-up",
       "Soak the finger in bleach to kill any virus present in the wound"
     ],
     "answer": 2,
@@ -1547,7 +1547,7 @@
     "stem": "How is fluid in suction canisters usually disposed of at the end of a case?",
     "options": [
       "By leaving it in the room for housekeeping to empty later",
-      "With a closed system or a solidifier, per policy",
+      "With a closed system, or a solidifier, as policy directs",
       "By pouring it into the scrub sink and rinsing the sink well",
       "By pouring it into the linen bag so it soaks into the drapes"
     ],
@@ -1571,7 +1571,7 @@
       "Full bags make the room look too clean",
       "Overfilled bags are cheaper to replace",
       "Overfilled bags weigh too little to move",
-      "They can split or leak"
+      "They can split, leak or be hard to close"
     ],
     "answer": 3,
     "explanation": "Do not overfill waste bags; they can split and leak.",
@@ -1879,7 +1879,7 @@
       "Spray disinfectant on the table and wipe it off straight away",
       "Let the next patient in while housekeeping finishes cleaning",
       "Skip wiping the surfaces near the table, since they look clean enough",
-      "Work quickly but complete every required step"
+      "Work quickly but complete every required cleaning step"
     ],
     "answer": 3,
     "explanation": "Turnover speed never justifies skipping cleaning steps or contact times.",
@@ -1920,7 +1920,7 @@
     "difficulty": 2,
     "stem": "After cleaning, what is restocked in the room?",
     "options": [
-      "Used supplies, back to the room’s par levels",
+      "The supplies that were used, back to the room’s par levels",
       "Nothing until the end of the day, when everything is restocked",
       "Only the items the next surgeon has asked for by phone",
       "Every item in the stock room, so the room never runs out"
@@ -1967,7 +1967,7 @@
       "They sterilize the fluid so it can go down any drain",
       "They hold so much fluid that they never need emptying",
       "They are cheaper to buy than any other system available",
-      "They reduce staff exposure to splashes"
+      "They reduce staff exposure to splashes of blood and fluid"
     ],
     "answer": 3,
     "explanation": "Closed fluid systems reduce exposure to blood and fluids.",
@@ -2142,7 +2142,7 @@
     "options": [
       "By spraying disinfectant straight onto the keys until wet",
       "By soaking it in an enzymatic solution after every case",
-      "With an approved disinfectant wipe",
+      "With an approved disinfectant wipe, not a liquid spray",
       "It is never cleaned, because it does not touch patients"
     ],
     "answer": 2,
@@ -2273,7 +2273,7 @@
     "stem": "A cleaning product is not on the list in the console maker’s instructions. What should the team do?",
     "options": [
       "Mix it with water to make it gentle enough for the console",
-      "Use only a product the maker approves",
+      "Use only a product the maker approves in the IFU",
       "Use it only on the screen, and use water on the rest",
       "Use it anyway, since all hospital disinfectants work the same way"
     ],
@@ -2361,7 +2361,7 @@
     "stem": "The next case on the schedule is a lateral-position nephrectomy. What should the reset include?",
     "options": [
       "Only the standard arm boards, since positioning needs are decided later",
-      "Lateral positioning devices, such as a beanbag",
+      "The lateral positioning devices, such as a beanbag and an axillary roll",
       "Stirrups for lithotomy, because they are kept in every room by default",
       "A prone headrest and chest rolls, which cover most kinds of positioning"
     ],
@@ -2449,7 +2449,7 @@
     "stem": "Some commercially sterile items have expiration dates. What do they usually relate to?",
     "options": [
       "The day the item must be used for a specific patient",
-      "Product stability and the maker’s testing",
+      "Product stability and the results of the maker’s testing",
       "The date the hospital received the item from its supplier",
       "The date the stock room was last cleaned by housekeeping"
     ],
@@ -2602,7 +2602,7 @@
     "difficulty": 3,
     "stem": "At the end of the day, the scrub notices that a room is always short of one type of sponge by midday. What is the best action?",
     "options": [
-      "Report it so the par level is reviewed",
+      "Report it so the room’s par level can be reviewed",
       "Take sponges from the room next door each day",
       "Ask the surgeons to use fewer sponges in future",
       "Hide extra sponges in a drawer for emergencies"
@@ -2627,7 +2627,7 @@
       "On top of the cabinets",
       "On the floor by the door",
       "On the highest shelves",
-      "On lower shelves"
+      "On the lower shelves"
     ],
     "answer": 3,
     "explanation": "Store heavy supplies on lower shelves to prevent lifting injuries.",
