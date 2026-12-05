@@ -746,5 +746,797 @@
       "Incorrect: Anesthesia reduces muscle heat production and blocks shivering."
     ],
     "reference": "Tortora – Principles of Anatomy and Physiology, thermoregulation"
+  },
+  {
+    "id": "ANA-Q-0035",
+    "category": "anatomy",
+    "subtopic": "III.A.2.b",
+    "difficulty": 1,
+    "stem": "Which valve lies between the left atrium and the left ventricle?",
+    "options": [
+      "Mitral (bicuspid) valve",
+      "Pulmonary valve",
+      "Aortic valve",
+      "Tricuspid (right AV) valve"
+    ],
+    "answer": 0,
+    "explanation": "Right side: tricuspid then pulmonary valve; left side: mitral then aortic valve.",
+    "optionRationales": [
+      "Correct: The mitral (bicuspid) valve separates the left atrium from the left ventricle.",
+      "Incorrect: The pulmonary valve is between the right ventricle and the pulmonary trunk.",
+      "Incorrect: The aortic valve is between the left ventricle and the aorta.",
+      "Incorrect: The tricuspid valve is between the right atrium and right ventricle."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0036",
+    "category": "anatomy",
+    "subtopic": "III.A.2.b",
+    "difficulty": 2,
+    "stem": "Which vessels carry oxygen-rich blood from the lungs back to the heart?",
+    "options": [
+      "The coronary veins, into the left ventricle",
+      "The pulmonary arteries, into the right atrium",
+      "The venae cavae, into the right atrium",
+      "The pulmonary veins, into the left atrium"
+    ],
+    "answer": 3,
+    "explanation": "Pulmonary veins carry oxygenated blood to the left atrium; pulmonary arteries carry deoxygenated blood to the lungs.",
+    "optionRationales": [
+      "Incorrect: Coronary veins drain heart muscle into the coronary sinus and right atrium.",
+      "Incorrect: Pulmonary arteries carry deoxygenated blood away from the heart to the lungs.",
+      "Incorrect: The venae cavae return deoxygenated blood from the body.",
+      "Correct: Pulmonary veins are the veins that carry oxygenated blood; they empty into the left atrium."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0037",
+    "category": "anatomy",
+    "subtopic": "III.A.2.b",
+    "difficulty": 2,
+    "stem": "Which coronary artery is most often grafted with the left internal mammary (thoracic) artery during a CABG?",
+    "options": [
+      "The coronary sinus on the back of the heart",
+      "The right coronary artery near its origin",
+      "The posterior descending artery",
+      "The left anterior descending (LAD) artery"
+    ],
+    "answer": 3,
+    "explanation": "The LIMA is usually anastomosed to the LAD; saphenous vein grafts are used for other targets.",
+    "optionRationales": [
+      "Incorrect: The coronary sinus is a vein, not an artery that is bypassed.",
+      "Incorrect: The RCA is usually grafted with a vein or other conduit.",
+      "Incorrect: The posterior descending artery is often reached with a vein graft.",
+      "Correct: The LIMA-to-LAD graft is the classic, long-lasting bypass for the left anterior descending artery."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0038",
+    "category": "anatomy",
+    "subtopic": "III.A.2.b",
+    "difficulty": 1,
+    "stem": "Which layer of the heart wall is the thick muscle layer?",
+    "options": [
+      "Epicardium",
+      "Endocardium",
+      "Fibrous pericardium",
+      "Myocardium"
+    ],
+    "answer": 3,
+    "explanation": "Heart wall from inside out: endocardium, myocardium, epicardium; then the pericardial sac.",
+    "optionRationales": [
+      "Incorrect: The epicardium is the visceral layer of serous pericardium on the heart surface.",
+      "Incorrect: The endocardium lines the chambers and valves.",
+      "Incorrect: The fibrous pericardium is the tough outer sac.",
+      "Correct: The myocardium is the contractile cardiac muscle."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0039",
+    "category": "anatomy",
+    "subtopic": "III.A.2.b",
+    "difficulty": 2,
+    "stem": "Where does the coronary sinus empty?",
+    "options": [
+      "Into the aorta",
+      "Into the left atrium",
+      "Into the right atrium",
+      "Into the pulmonary trunk"
+    ],
+    "answer": 2,
+    "explanation": "The coronary sinus drains heart venous blood into the right atrium (used for retrograde cardioplegia).",
+    "optionRationales": [
+      "Incorrect: The aorta is an artery leaving the left ventricle.",
+      "Incorrect: The left atrium receives the pulmonary veins.",
+      "Correct: The coronary sinus collects venous blood from the heart wall and drains into the right atrium.",
+      "Incorrect: The pulmonary trunk leaves the right ventricle."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0040",
+    "category": "anatomy",
+    "subtopic": "III.A.2.b",
+    "difficulty": 1,
+    "stem": "What is the natural pacemaker of the heart?",
+    "options": [
+      "Atrioventricular (AV) node",
+      "Sinoatrial (SA) node",
+      "Purkinje fibers",
+      "Bundle of His"
+    ],
+    "answer": 1,
+    "explanation": "Conduction: SA node → AV node → bundle of His → bundle branches → Purkinje fibers.",
+    "optionRationales": [
+      "Incorrect: The AV node delays the impulse before it reaches the ventricles.",
+      "Correct: The SA node in the right atrium sets the normal heart rate.",
+      "Incorrect: Purkinje fibers spread the impulse through the ventricles.",
+      "Incorrect: The bundle of His carries the impulse into the septum."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, cardiac conduction"
+  },
+  {
+    "id": "ANA-Q-0041",
+    "category": "anatomy",
+    "subtopic": "III.A.2.b",
+    "difficulty": 3,
+    "stem": "During cannulation for cardiopulmonary bypass, venous blood is drained from the right atrium. Which vessels bring that blood into the right atrium?",
+    "options": [
+      "The brachiocephalic and carotid arteries",
+      "The left and right coronary arteries",
+      "The superior and inferior venae cavae",
+      "The pulmonary veins from both lungs"
+    ],
+    "answer": 2,
+    "explanation": "Venous cannulas are placed in the right atrium or venae cavae; arterial return goes to the ascending aorta.",
+    "optionRationales": [
+      "Incorrect: The brachiocephalic trunk and carotids are arteries leaving the aorta.",
+      "Incorrect: Coronary arteries supply the heart muscle.",
+      "Correct: Systemic venous blood returns to the right atrium through the superior and inferior venae cavae.",
+      "Incorrect: Pulmonary veins return to the left atrium."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0042",
+    "category": "anatomy",
+    "subtopic": "III.A.2.b",
+    "difficulty": 2,
+    "stem": "What separates the left and right ventricles?",
+    "options": [
+      "The interventricular septum",
+      "The chordae tendineae",
+      "The interatrial septum",
+      "The fibrous pericardium"
+    ],
+    "answer": 0,
+    "explanation": "The interventricular septum separates the ventricles; a VSD is a defect in it.",
+    "optionRationales": [
+      "Correct: The interventricular septum is the muscular wall between the ventricles.",
+      "Incorrect: Chordae tendineae anchor the AV valve leaflets to the papillary muscles.",
+      "Incorrect: The interatrial septum separates the atria.",
+      "Incorrect: The fibrous pericardium surrounds the whole heart."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0043",
+    "category": "anatomy",
+    "subtopic": "III.A.2.b",
+    "difficulty": 3,
+    "stem": "During mitral valve repair, the surgeon inspects cords that tie the valve leaflets to muscles in the ventricle wall. What are these cords called?",
+    "options": [
+      "Trabeculae carneae",
+      "Pectinate muscles",
+      "Chordae tendineae",
+      "Ligamentum arteriosum"
+    ],
+    "answer": 2,
+    "explanation": "Ruptured chordae tendineae cause mitral regurgitation.",
+    "optionRationales": [
+      "Incorrect: Trabeculae carneae are muscular ridges in the ventricle walls.",
+      "Incorrect: Pectinate muscles are ridges in the atria.",
+      "Correct: Chordae tendineae connect the AV valve leaflets to the papillary muscles and stop them prolapsing.",
+      "Incorrect: The ligamentum arteriosum is a remnant of the fetal ductus arteriosus."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0044",
+    "category": "anatomy",
+    "subtopic": "III.A.3.b",
+    "difficulty": 1,
+    "stem": "How is cardiac output calculated?",
+    "options": [
+      "Blood pressure ÷ heart rate",
+      "Heart rate × stroke volume",
+      "Stroke volume ÷ heart rate",
+      "Heart rate × blood pressure"
+    ],
+    "answer": 1,
+    "explanation": "CO = HR × SV, about 5 L/min in a resting adult.",
+    "optionRationales": [
+      "Incorrect: This is not a cardiac output formula.",
+      "Correct: Cardiac output is the volume pumped per minute: beats per minute times volume per beat.",
+      "Incorrect: Dividing gives no meaningful output.",
+      "Incorrect: Blood pressure is not a factor in this formula."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, cardiac output"
+  },
+  {
+    "id": "ANA-Q-0045",
+    "category": "anatomy",
+    "subtopic": "III.A.3.b",
+    "difficulty": 2,
+    "stem": "On an ECG, what does the QRS complex represent?",
+    "options": [
+      "Ventricular depolarization",
+      "Atrial depolarization",
+      "Ventricular repolarization",
+      "Atrial repolarization only"
+    ],
+    "answer": 0,
+    "explanation": "P = atrial depolarization; QRS = ventricular depolarization; T = ventricular repolarization.",
+    "optionRationales": [
+      "Correct: The QRS complex is the electrical activation of the ventricles.",
+      "Incorrect: Atrial depolarization is the P wave.",
+      "Incorrect: Ventricular repolarization is the T wave.",
+      "Incorrect: Atrial repolarization is hidden within the QRS; it is not what the QRS represents."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, ECG"
+  },
+  {
+    "id": "ANA-Q-0046",
+    "category": "anatomy",
+    "subtopic": "III.A.3.b",
+    "difficulty": 2,
+    "stem": "What is the normal resting heart rate range for an adult?",
+    "options": [
+      "100–140 beats per minute",
+      "120–160 beats per minute",
+      "40–60 beats per minute",
+      "60–100 beats per minute"
+    ],
+    "answer": 3,
+    "explanation": "Adult HR 60–100; below 60 bradycardia; above 100 tachycardia.",
+    "optionRationales": [
+      "Incorrect: Above 100 is tachycardia in an adult.",
+      "Incorrect: This is closer to an infant’s rate.",
+      "Incorrect: Below 60 is bradycardia.",
+      "Correct: A normal adult resting heart rate is 60–100 bpm."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, cardiac physiology"
+  },
+  {
+    "id": "ANA-Q-0047",
+    "category": "anatomy",
+    "subtopic": "III.A.3.b",
+    "difficulty": 3,
+    "stem": "During cardiac surgery, cold cardioplegia solution rich in potassium is infused into the coronary arteries. What is its main effect?",
+    "options": [
+      "It speeds up the heart so that it pumps through the bypass",
+      "It makes the heart beat strongly once the clamp is released",
+      "It stops the heart in diastole and lowers its oxygen demand",
+      "It dissolves clots inside the coronary arteries quickly"
+    ],
+    "answer": 2,
+    "explanation": "Cardioplegia: potassium-rich, cold solution that arrests the heart and protects the muscle.",
+    "optionRationales": [
+      "Incorrect: Cardioplegia stops the heart; bypass does the pumping.",
+      "Incorrect: Its purpose is arrest and protection, not stronger beating.",
+      "Correct: High potassium arrests the heart in diastole, and cooling lowers metabolic demand, protecting the myocardium.",
+      "Incorrect: It is not a clot-dissolving agent."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery – cardioplegia"
+  },
+  {
+    "id": "ANA-Q-0048",
+    "category": "anatomy",
+    "subtopic": "III.A.3.b",
+    "difficulty": 2,
+    "stem": "Which blood pressure value is measured while the ventricles are contracting?",
+    "options": [
+      "Systolic pressure",
+      "Pulse pressure",
+      "Central venous pressure",
+      "Diastolic pressure"
+    ],
+    "answer": 0,
+    "explanation": "Systolic = contraction; diastolic = relaxation; pulse pressure = the difference.",
+    "optionRationales": [
+      "Correct: Systolic pressure is the peak arterial pressure during ventricular contraction.",
+      "Incorrect: Pulse pressure is systolic minus diastolic.",
+      "Incorrect: CVP is pressure in the great veins.",
+      "Incorrect: Diastolic is the pressure while the ventricles relax."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, blood pressure"
+  },
+  {
+    "id": "ANA-Q-0049",
+    "category": "anatomy",
+    "subtopic": "III.A.3.b",
+    "difficulty": 3,
+    "stem": "A patient in steep reverse Trendelenburg becomes hypotensive soon after positioning. What is the most likely reason?",
+    "options": [
+      "The diaphragm presses on the heart and stops it filling",
+      "Blood pools in the legs, so less returns to the heart",
+      "The heart rate slows because the head is lower than the feet",
+      "Fluid shifts from the legs into the chest and lungs"
+    ],
+    "answer": 1,
+    "explanation": "Head-up positions reduce venous return; SCDs and slow position changes help.",
+    "optionRationales": [
+      "Incorrect: Diaphragm pressure is a concern of head-down positions.",
+      "Correct: Head-up tilt lets blood pool in the lower body, reducing venous return (preload) and cardiac output.",
+      "Incorrect: In reverse Trendelenburg the head is higher, not lower.",
+      "Incorrect: Fluid moves toward the legs, not the chest."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, venous return"
+  },
+  {
+    "id": "ANA-Q-0050",
+    "category": "anatomy",
+    "subtopic": "III.A.3.b",
+    "difficulty": 2,
+    "stem": "Which term describes the stretch of the ventricles by the volume of blood returning to them before they contract?",
+    "options": [
+      "Ejection fraction",
+      "Contractility",
+      "Afterload",
+      "Preload"
+    ],
+    "answer": 3,
+    "explanation": "Preload = filling stretch; afterload = resistance to ejection.",
+    "optionRationales": [
+      "Incorrect: Ejection fraction is the percentage of blood pumped out per beat.",
+      "Incorrect: Contractility is the strength of contraction at a given preload.",
+      "Incorrect: Afterload is the resistance the ventricle pumps against.",
+      "Correct: Preload is the end-diastolic stretch of the ventricles, set by venous return."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, cardiac output"
+  },
+  {
+    "id": "ANA-Q-0051",
+    "category": "anatomy",
+    "subtopic": "III.A.2.k",
+    "difficulty": 2,
+    "stem": "At about which vertebral level does the abdominal aorta divide into the common iliac arteries?",
+    "options": [
+      "T12",
+      "L4",
+      "L1",
+      "S2"
+    ],
+    "answer": 1,
+    "explanation": "The aorta bifurcates at about L4; the IVC forms at about L5.",
+    "optionRationales": [
+      "Incorrect: T12 is where the aorta passes through the diaphragm.",
+      "Correct: The aortic bifurcation is at about the level of L4 (near the umbilicus).",
+      "Incorrect: L1 is near the renal arteries.",
+      "Incorrect: S2 is too low."
+    ],
+    "reference": "Fuller – Surgical Technology, peripheral vascular surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0052",
+    "category": "anatomy",
+    "subtopic": "III.A.2.k",
+    "difficulty": 2,
+    "stem": "The external iliac artery becomes which artery after it passes under the inguinal ligament?",
+    "options": [
+      "Common femoral artery",
+      "Internal iliac artery",
+      "Popliteal artery",
+      "Profunda femoris artery"
+    ],
+    "answer": 0,
+    "explanation": "External iliac → common femoral (below the inguinal ligament) → superficial femoral → popliteal.",
+    "optionRationales": [
+      "Correct: Below the inguinal ligament, the external iliac artery is renamed the common femoral artery.",
+      "Incorrect: The internal iliac is a separate branch of the common iliac.",
+      "Incorrect: The popliteal artery is behind the knee.",
+      "Incorrect: The profunda femoris is a branch of the common femoral."
+    ],
+    "reference": "Fuller – Surgical Technology, peripheral vascular surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0053",
+    "category": "anatomy",
+    "subtopic": "III.A.2.k",
+    "difficulty": 3,
+    "stem": "During a carotid endarterectomy, why does the surgeon identify the internal carotid artery before clamping?",
+    "options": [
+      "It is the first branch of the aortic arch on the left side of the neck",
+      "It supplies the brain and has no branches in the neck, so clamping risks stroke",
+      "It drains blood from the brain back down to the heart through the neck",
+      "It supplies the face and scalp, so it can be tied off safely if needed"
+    ],
+    "answer": 1,
+    "explanation": "The common carotid divides into the internal (brain, no neck branches) and external (face, neck) carotids.",
+    "optionRationales": [
+      "Incorrect: The left common carotid arises from the arch; the ICA is a branch of the common carotid.",
+      "Correct: The internal carotid supplies the brain; during clamping, cerebral perfusion may need a shunt.",
+      "Incorrect: The internal jugular vein drains the brain, not the carotid artery.",
+      "Incorrect: The external carotid supplies the face and scalp."
+    ],
+    "reference": "Fuller – Surgical Technology, peripheral vascular surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0054",
+    "category": "anatomy",
+    "subtopic": "III.A.2.k",
+    "difficulty": 1,
+    "stem": "Which vein is most often harvested for coronary artery bypass grafting?",
+    "options": [
+      "Cephalic vein",
+      "Femoral vein",
+      "Great saphenous vein",
+      "Internal jugular vein"
+    ],
+    "answer": 2,
+    "explanation": "The great saphenous vein runs up the medial leg from in front of the medial malleolus.",
+    "optionRationales": [
+      "Incorrect: The cephalic vein is sometimes used but is not the most common choice.",
+      "Incorrect: The femoral vein is a major deep vein needed for venous return.",
+      "Correct: The great saphenous vein is long, superficial and expendable, so it is the usual vein conduit.",
+      "Incorrect: The internal jugular drains the head and is not harvested."
+    ],
+    "reference": "Fuller – Surgical Technology, peripheral vascular surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0055",
+    "category": "anatomy",
+    "subtopic": "III.A.2.k",
+    "difficulty": 2,
+    "stem": "Which layer of an artery wall is removed in an endarterectomy?",
+    "options": [
+      "The tunica adventitia on the outside",
+      "The diseased tunica intima with its plaque",
+      "The tunica media, the smooth-muscle middle layer",
+      "All three layers of the vessel wall"
+    ],
+    "answer": 1,
+    "explanation": "Artery wall: intima (inner), media (muscle), adventitia (outer); plaque forms in the intima.",
+    "optionRationales": [
+      "Incorrect: The adventitia is left to hold the vessel together.",
+      "Correct: Endarterectomy removes the inner plaque with the diseased intima, leaving the outer layers.",
+      "Incorrect: The media is largely preserved; the plaque lies in the intima.",
+      "Incorrect: Removing all layers would remove the vessel itself."
+    ],
+    "reference": "Fuller – Surgical Technology, peripheral vascular surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0056",
+    "category": "anatomy",
+    "subtopic": "III.A.2.k",
+    "difficulty": 2,
+    "stem": "What are the three branches of the popliteal artery’s continuation into the lower leg?",
+    "options": [
+      "Dorsalis pedis, plantar and digital arteries",
+      "Anterior tibial, posterior tibial and peroneal (fibular) arteries",
+      "Femoral, profunda femoris and genicular arteries",
+      "Common iliac, internal iliac and external iliac arteries"
+    ],
+    "answer": 1,
+    "explanation": "Lower-leg runoff vessels: anterior tibial, posterior tibial, peroneal.",
+    "optionRationales": [
+      "Incorrect: These are foot vessels.",
+      "Correct: The popliteal artery gives the anterior tibial, then continues as the tibioperoneal trunk to the posterior tibial and peroneal arteries.",
+      "Incorrect: These are thigh-level vessels.",
+      "Incorrect: These are pelvic vessels."
+    ],
+    "reference": "Fuller – Surgical Technology, peripheral vascular surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0057",
+    "category": "anatomy",
+    "subtopic": "III.A.3.k",
+    "difficulty": 2,
+    "stem": "What helps blood in the leg veins return to the heart against gravity?",
+    "options": [
+      "Gravity pulling blood toward the heart when standing",
+      "The high pressure in the veins pushed from the heart",
+      "The thick muscle layer in the walls of the leg veins",
+      "One-way valves and the squeezing of the calf muscles"
+    ],
+    "answer": 3,
+    "explanation": "Venous return from the legs depends on valves and the skeletal muscle pump, which is why immobility raises DVT risk.",
+    "optionRationales": [
+      "Incorrect: Gravity pulls blood away from the heart when standing.",
+      "Incorrect: Venous pressure is low by the time blood reaches the veins.",
+      "Incorrect: Veins have thin walls with little muscle.",
+      "Correct: Valves stop backflow, and calf muscle contraction pumps blood upward (the muscle pump)."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, venous return"
+  },
+  {
+    "id": "ANA-Q-0058",
+    "category": "anatomy",
+    "subtopic": "III.A.3.k",
+    "difficulty": 3,
+    "stem": "A patient with chronic arterial occlusion of the superficial femoral artery still has a weak foot pulse. What most likely keeps the foot perfused?",
+    "options": [
+      "New blood made in the bones of the foot and ankle",
+      "Collateral vessels that developed around the blockage",
+      "Backward flow from the veins into the arteries of the foot",
+      "The lymphatic vessels carrying blood around the blockage"
+    ],
+    "answer": 1,
+    "explanation": "Chronic arterial disease leads to collateral circulation; sudden occlusion does not allow time for it.",
+    "optionRationales": [
+      "Incorrect: Bone marrow makes blood cells, not local perfusion.",
+      "Correct: Slow occlusion allows collateral arteries to enlarge and bypass the blockage.",
+      "Incorrect: Veins do not supply arterial blood to tissue.",
+      "Incorrect: Lymphatics carry lymph, not blood."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, circulation"
+  },
+  {
+    "id": "ANA-Q-0059",
+    "category": "anatomy",
+    "subtopic": "III.A.3.k",
+    "difficulty": 2,
+    "stem": "Why is an arterial embolus to the leg an emergency, while a slowly developing blockage may not be?",
+    "options": [
+      "A slow blockage is always cleared by the body’s clotting system",
+      "An embolus raises the blood pressure in the leg to a dangerous level",
+      "A sudden blockage leaves no time for collateral vessels to form",
+      "An embolus always travels on to the lungs within a few minutes"
+    ],
+    "answer": 2,
+    "explanation": "Acute arterial occlusion threatens the limb within hours; remember the 6 Ps (pain, pallor, pulselessness, paresthesia, paralysis, poikilothermia).",
+    "optionRationales": [
+      "Incorrect: The clotting system does not clear chronic blockages.",
+      "Incorrect: Blood pressure below the blockage falls, not rises.",
+      "Correct: Acute occlusion cuts off flow before collaterals can develop, so the limb becomes ischemic within hours.",
+      "Incorrect: An arterial embolus lodges in the limb; it does not go to the lungs."
+    ],
+    "reference": "Fuller – Surgical Technology, vascular surgery – embolectomy"
+  },
+  {
+    "id": "ANA-Q-0060",
+    "category": "anatomy",
+    "subtopic": "III.A.2.l",
+    "difficulty": 1,
+    "stem": "How many lobes does the right lung have?",
+    "options": [
+      "Four",
+      "Five",
+      "Three",
+      "Two"
+    ],
+    "answer": 2,
+    "explanation": "Right lung: 3 lobes; left lung: 2 lobes (with the lingula), leaving room for the heart.",
+    "optionRationales": [
+      "Incorrect: Neither lung has four lobes.",
+      "Incorrect: Five is the total for both lungs.",
+      "Correct: The right lung has upper, middle and lower lobes.",
+      "Incorrect: The left lung has two lobes."
+    ],
+    "reference": "Fuller – Surgical Technology, thoracic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0061",
+    "category": "anatomy",
+    "subtopic": "III.A.2.l",
+    "difficulty": 2,
+    "stem": "Why are aspirated foreign bodies more likely to enter the right main bronchus?",
+    "options": [
+      "It is shorter, wider and more vertical than the left main bronchus",
+      "It has more cartilage rings, which catch objects as they pass",
+      "It is closer to the esophagus, so swallowed items fall into it",
+      "It is longer and narrower, so objects get stuck in it more easily"
+    ],
+    "answer": 0,
+    "explanation": "The right main bronchus is shorter, wider and more vertical.",
+    "optionRationales": [
+      "Correct: The right main bronchus continues more directly in line with the trachea, so material falls into it more easily.",
+      "Incorrect: Cartilage rings do not explain this.",
+      "Incorrect: Its relationship to the esophagus is not the reason.",
+      "Incorrect: It is shorter and wider, not longer and narrower."
+    ],
+    "reference": "Fuller – Surgical Technology, thoracic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0062",
+    "category": "anatomy",
+    "subtopic": "III.A.2.l",
+    "difficulty": 2,
+    "stem": "What is the carina?",
+    "options": [
+      "The muscle that separates the chest from the abdomen",
+      "The ridge where the trachea divides into the two main bronchi",
+      "The membrane that lines the inside of the chest wall",
+      "The flap that closes over the larynx during swallowing of food"
+    ],
+    "answer": 1,
+    "explanation": "The carina marks the tracheal bifurcation, at about the level of the sternal angle (T4–T5).",
+    "optionRationales": [
+      "Incorrect: That is the diaphragm.",
+      "Correct: The carina is the internal ridge at the tracheal bifurcation, a sensitive landmark during bronchoscopy.",
+      "Incorrect: That is the parietal pleura.",
+      "Incorrect: That is the epiglottis."
+    ],
+    "reference": "Fuller – Surgical Technology, thoracic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0063",
+    "category": "anatomy",
+    "subtopic": "III.A.2.l",
+    "difficulty": 2,
+    "stem": "Which nerve supplies the diaphragm?",
+    "options": [
+      "The intercostal nerves",
+      "The recurrent laryngeal nerve",
+      "The phrenic nerve (C3–C5)",
+      "The vagus nerve (CN X)"
+    ],
+    "answer": 2,
+    "explanation": "\"C3, 4, 5 keeps the diaphragm alive\": the phrenic nerve.",
+    "optionRationales": [
+      "Incorrect: Intercostal nerves supply the intercostal muscles.",
+      "Incorrect: The recurrent laryngeal nerve supplies the larynx.",
+      "Correct: The phrenic nerve, from C3–C5, is the motor supply of the diaphragm.",
+      "Incorrect: The vagus supplies many viscera but not diaphragm movement."
+    ],
+    "reference": "Fuller – Surgical Technology, thoracic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0064",
+    "category": "anatomy",
+    "subtopic": "III.A.2.l",
+    "difficulty": 3,
+    "stem": "During a left upper lobectomy, the surgeon mentions the lingula. What is it?",
+    "options": [
+      "A tongue-shaped part of the left upper lobe, matching the right middle lobe",
+      "A lymph node at the hilum of the left lung that is often removed for staging",
+      "The fissure that separates the left upper lobe from the left lower lobe",
+      "The middle lobe of the left lung, which lies between the upper and lower lobes"
+    ],
+    "answer": 0,
+    "explanation": "The lingula is part of the left upper lobe.",
+    "optionRationales": [
+      "Correct: The lingula is part of the left upper lobe and corresponds to the right middle lobe.",
+      "Incorrect: The lingula is lung tissue, not a lymph node.",
+      "Incorrect: The fissure separating the lobes is the oblique fissure.",
+      "Incorrect: The left lung has no middle lobe."
+    ],
+    "reference": "Fuller – Surgical Technology, thoracic surgery – anatomy"
+  },
+  {
+    "id": "ANA-Q-0065",
+    "category": "anatomy",
+    "subtopic": "III.A.2.l",
+    "difficulty": 1,
+    "stem": "Where does gas exchange take place in the lungs?",
+    "options": [
+      "In the bronchi",
+      "In the trachea",
+      "In the pleura",
+      "In the alveoli"
+    ],
+    "answer": 3,
+    "explanation": "The alveoli are the site of gas exchange; the airways above them are conducting zone.",
+    "optionRationales": [
+      "Incorrect: Bronchi conduct air but do not exchange gas.",
+      "Incorrect: The trachea conducts air.",
+      "Incorrect: The pleura surrounds the lungs.",
+      "Correct: Oxygen and carbon dioxide diffuse across the thin walls of the alveoli and their capillaries."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, respiratory system"
+  },
+  {
+    "id": "ANA-Q-0066",
+    "category": "anatomy",
+    "subtopic": "III.A.3.l",
+    "difficulty": 2,
+    "stem": "What happens during normal quiet inspiration?",
+    "options": [
+      "The diaphragm contracts and flattens, lowering pressure in the chest",
+      "The abdominal muscles contract and push air into the lungs",
+      "The diaphragm relaxes and rises, raising pressure in the chest",
+      "The lungs expand on their own and pull the ribs outward"
+    ],
+    "answer": 0,
+    "explanation": "Inspiration is active (diaphragm contracts); quiet expiration is passive.",
+    "optionRationales": [
+      "Correct: Diaphragm contraction enlarges the chest cavity, lowering pressure so air flows in.",
+      "Incorrect: Abdominal muscles assist forced expiration, not quiet inspiration.",
+      "Incorrect: This describes expiration.",
+      "Incorrect: The lungs follow the chest wall; they do not expand on their own."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, ventilation"
+  },
+  {
+    "id": "ANA-Q-0067",
+    "category": "anatomy",
+    "subtopic": "III.A.3.l",
+    "difficulty": 2,
+    "stem": "What does surfactant do in the lungs?",
+    "options": [
+      "Traps dust and microorganisms in the airways",
+      "Narrows the airways to control the flow of air into the alveoli",
+      "Carries oxygen from the alveoli into the blood",
+      "Reduces surface tension so the alveoli do not collapse"
+    ],
+    "answer": 3,
+    "explanation": "Surfactant prevents alveolar collapse; premature infants may lack it.",
+    "optionRationales": [
+      "Incorrect: Mucus and cilia trap particles.",
+      "Incorrect: Smooth muscle in bronchioles controls airway size.",
+      "Incorrect: Hemoglobin carries oxygen in the blood.",
+      "Correct: Surfactant lowers surface tension in the alveoli, keeping them open at the end of expiration."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, respiratory physiology"
+  },
+  {
+    "id": "ANA-Q-0068",
+    "category": "anatomy",
+    "subtopic": "III.A.3.l",
+    "difficulty": 3,
+    "stem": "After a lung resection, a chest tube is connected to a water-seal drainage system. Why is it needed?",
+    "options": [
+      "To deliver oxygen straight into the pleural space for the healing lung",
+      "To push air into the chest to keep the remaining lung partly collapsed",
+      "To measure the patient’s blood pressure inside the chest after surgery",
+      "To remove air and fluid and restore negative pressure so the lung re-expands"
+    ],
+    "answer": 3,
+    "explanation": "Chest drainage removes air and fluid so the lung can re-expand; the water seal stops air from going back in.",
+    "optionRationales": [
+      "Incorrect: Oxygen is not delivered into the pleural space.",
+      "Incorrect: The aim is re-expansion, not collapse.",
+      "Incorrect: Chest tubes do not measure blood pressure.",
+      "Correct: Removing air and fluid from the pleural space re-establishes the negative pressure that keeps the lung expanded."
+    ],
+    "reference": "Fuller – Surgical Technology, thoracic surgery – chest drainage"
+  },
+  {
+    "id": "ANA-Q-0069",
+    "category": "anatomy",
+    "subtopic": "III.A.3.l",
+    "difficulty": 2,
+    "stem": "What is the main chemical stimulus for breathing in a healthy person?",
+    "options": [
+      "A rising level of oxygen in the blood",
+      "A falling level of nitrogen in the blood",
+      "A rising level of carbon dioxide in the blood",
+      "A falling level of glucose in the blood"
+    ],
+    "answer": 2,
+    "explanation": "Rising CO₂ is the main normal drive to breathe.",
+    "optionRationales": [
+      "Incorrect: High oxygen reduces, not increases, the drive.",
+      "Incorrect: Nitrogen does not control breathing.",
+      "Correct: Chemoreceptors respond mainly to rising CO₂ (and falling pH), increasing the drive to breathe.",
+      "Incorrect: Glucose does not drive breathing."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, control of breathing"
+  },
+  {
+    "id": "ANA-Q-0070",
+    "category": "anatomy",
+    "subtopic": "III.A.3.l",
+    "difficulty": 1,
+    "stem": "What is the normal respiratory rate of a resting adult?",
+    "options": [
+      "40–60 breaths per minute",
+      "4–8 breaths per minute",
+      "12–20 breaths per minute",
+      "25–35 breaths per minute"
+    ],
+    "answer": 2,
+    "explanation": "Adult respiratory rate is about 12–20 per minute.",
+    "optionRationales": [
+      "Incorrect: This is a newborn range.",
+      "Incorrect: This is too slow (bradypnea).",
+      "Correct: A resting adult breathes about 12–20 times per minute.",
+      "Incorrect: This is too fast for a resting adult."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, respiratory physiology"
   }
 ]
