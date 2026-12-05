@@ -2000,5 +2000,731 @@
       "Correct: The OR team prepares and sends used instruments, usually the scrub with the circulator."
     ],
     "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items"
+  },
+  {
+    "id": "EQP-Q-0092",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 1,
+    "stem": "How should instruments be inspected for cleanliness before packaging?",
+    "options": [
+      "By weighing each instrument and comparing it with the count sheet",
+      "Under lighted magnification, checking serrations, box locks and lumens",
+      "By smelling them, since any soil left behind will have a strong odor",
+      "Quickly by eye at arm’s length, since the washer has already cleaned every surface"
+    ],
+    "answer": 1,
+    "explanation": "Inspect instruments under lighted magnification, especially jaws, box locks and lumens.",
+    "optionRationales": [
+      "Incorrect: Weight does not show soil.",
+      "Correct: Lighted magnification helps find soil in hard-to-clean areas.",
+      "Incorrect: Smell is not an inspection method.",
+      "Incorrect: Washers can miss soil; every instrument is inspected."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+  },
+  {
+    "id": "EQP-Q-0093",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "How are fine scissors tested for sharpness during inspection?",
+    "options": [
+      "By cutting through a folded towel with the base of the blades only",
+      "By running a thumb along each blade edge to feel for any dull spots",
+      "By cutting the test material recommended by the maker with the distal tips",
+      "By closing them on a suture needle to see whether the blades bend or chip"
+    ],
+    "answer": 2,
+    "explanation": "Test scissors with the recommended test material at the tips.",
+    "optionRationales": [
+      "Incorrect: The tips must cut too, and towels are not the standard test for fine scissors.",
+      "Incorrect: Testing an edge with a thumb risks injury and is unreliable.",
+      "Correct: Scissors are tested on the recommended test material (e.g., a special test sheet) using the tips, where cutting matters most.",
+      "Incorrect: Closing on a needle damages the blades."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+  },
+  {
+    "id": "EQP-Q-0094",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "During inspection, a hemostat’s jaws do not meet evenly when closed. What should be done?",
+    "options": [
+      "Remove it from service and send it for repair",
+      "Bend the jaws back into line by hand",
+      "Leave it in the set for the next case",
+      "Tape the jaws together so that they stay closed"
+    ],
+    "answer": 0,
+    "explanation": "Instruments with misaligned jaws are removed from service and repaired.",
+    "optionRationales": [
+      "Correct: Misaligned jaws do not clamp tissue properly; the instrument is removed and repaired or replaced.",
+      "Incorrect: Bending by hand can crack the instrument.",
+      "Incorrect: A faulty instrument must not go back into a set.",
+      "Incorrect: Tape is not a repair."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+  },
+  {
+    "id": "EQP-Q-0095",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 3,
+    "stem": "A stainless steel instrument has brown spots. When rubbed with a pencil eraser, a small pit remains underneath. What does this show?",
+    "options": [
+      "Normal wear that shows the instrument has been sterilized many times",
+      "Corrosion (pitting) that needs repair or replacement of the instrument",
+      "Only a surface stain from water minerals that can be safely ignored",
+      "Leftover enzyme that will come off during the next steam cycle run"
+    ],
+    "answer": 1,
+    "explanation": "Stains rub off; pits mean corrosion, and the instrument is sent for repair or replaced.",
+    "optionRationales": [
+      "Incorrect: Pitting is damage, not normal wear.",
+      "Correct: A stain rubs off; a pit that remains shows corrosion, which harbors soil and weakens the instrument.",
+      "Incorrect: A stain would rub off completely.",
+      "Incorrect: Enzyme residue is not the explanation."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+  },
+  {
+    "id": "EQP-Q-0096",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "How should ringed instruments be placed in a tray for sterilization?",
+    "options": [
+      "Stacked in a pile with the heaviest ones on the very top",
+      "Wrapped together tightly with rubber bands into a single bundle",
+      "Opened (unlocked) on a stringer so steam can reach the box locks",
+      "Closed on the last ratchet so they do not move in the tray"
+    ],
+    "answer": 2,
+    "explanation": "Instruments are sterilized open and unlocked, often on stringers.",
+    "optionRationales": [
+      "Incorrect: Heavy items go on the bottom, not on top.",
+      "Incorrect: Rubber bands prevent steam contact.",
+      "Correct: Opened box locks allow sterilant to contact all surfaces; a stringer keeps them organized.",
+      "Incorrect: Locked ratchets block steam from the box lock and stress the instrument."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+  },
+  {
+    "id": "EQP-Q-0097",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 1,
+    "stem": "Where in a tray should heavy instruments be placed?",
+    "options": [
+      "On the very top",
+      "Outside the tray",
+      "Across the center",
+      "On the bottom"
+    ],
+    "answer": 3,
+    "explanation": "Heavy instruments on the bottom; delicate instruments protected on top.",
+    "optionRationales": [
+      "Incorrect: On top they can crush delicate items.",
+      "Incorrect: All instruments go inside the tray.",
+      "Incorrect: Placement is by weight, bottom first.",
+      "Correct: Heavy instruments go on the bottom so they do not damage lighter, delicate instruments."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+  },
+  {
+    "id": "EQP-Q-0098",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "Why are instruments that come apart taken apart before sterilization?",
+    "options": [
+      "So the sterilant can reach every surface",
+      "So the tray weighs less during transport",
+      "So that each part can be counted twice",
+      "So they can be sterilized faster"
+    ],
+    "answer": 0,
+    "explanation": "Disassemble instruments as the IFU directs so the sterilant reaches all surfaces.",
+    "optionRationales": [
+      "Correct: Disassembly exposes all surfaces to the sterilant, as directed in the IFU.",
+      "Incorrect: Weight is not the reason.",
+      "Incorrect: Counting is not the reason.",
+      "Incorrect: Cycle time is not shortened."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+  },
+  {
+    "id": "EQP-Q-0099",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 3,
+    "stem": "Where should the internal chemical indicator be placed in an instrument tray?",
+    "options": [
+      "Where the sterilant has most trouble reaching, usually the center",
+      "Taped to the count sheet so it can be found quickly when opened",
+      "On the outside of the wrapper, where it can be seen without opening",
+      "Under the tray, between the tray and the wrapper, for protection"
+    ],
+    "answer": 0,
+    "explanation": "Internal chemical indicators go where the sterilant has the most trouble reaching.",
+    "optionRationales": [
+      "Correct: The internal indicator goes where sterilant penetration is most difficult, such as the geometric center of the tray.",
+      "Incorrect: The count sheet location is not chosen for penetration.",
+      "Incorrect: External indicators go on the outside; the internal one shows conditions inside.",
+      "Incorrect: Under the tray is not the hardest-to-reach area inside."
+    ],
+    "reference": "Fuller – Surgical Technology, sterilization monitoring"
+  },
+  {
+    "id": "EQP-Q-0100",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "What is the recommended maximum weight of an instrument set (including its container) for steam sterilization?",
+    "options": [
+      "40 pounds (about 18 kg)",
+      "60 pounds (about 27 kg)",
+      "10 pounds (about 4.5 kg)",
+      "25 pounds (about 11 kg)"
+    ],
+    "answer": 3,
+    "explanation": "Instrument sets should weigh no more than 25 lb (11.3 kg) including the container.",
+    "optionRationales": [
+      "Incorrect: 40 lb is too heavy, risking wet packs and injury.",
+      "Incorrect: 60 lb is far too heavy.",
+      "Incorrect: There is no 10 lb limit; many sets weigh more.",
+      "Correct: Sets up to 25 lb help steam penetrate and dry properly and reduce lifting injuries."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, packaging systems"
+  },
+  {
+    "id": "EQP-Q-0101",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "How are sharp instruments protected in a tray before sterilization?",
+    "options": [
+      "With rubber caps cut from lengths of old suction tubing",
+      "With tip protectors made for the sterilization method",
+      "With tape wrapped tightly around the tips",
+      "With cotton balls pushed onto the tips"
+    ],
+    "answer": 1,
+    "explanation": "Use tip protectors approved for the sterilization method.",
+    "optionRationales": [
+      "Incorrect: Homemade caps may block sterilant and are not approved.",
+      "Correct: Tip protectors must be steam-permeable and approved for the sterilization method.",
+      "Incorrect: Tape blocks sterilant and leaves residue.",
+      "Incorrect: Cotton can shed lint and block sterilant."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+  },
+  {
+    "id": "EQP-Q-0102",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "How are basins nested for steam sterilization?",
+    "options": [
+      "With each basin filled with water so they do not dry out in the cycle",
+      "Stacked tightly together without any gaps so they take up less room",
+      "Upside down with a heavy instrument on top to keep them still",
+      "With absorbent material between them, all facing the same way"
+    ],
+    "answer": 3,
+    "explanation": "Nest basins with absorbent material between them and the same orientation.",
+    "optionRationales": [
+      "Incorrect: Water in basins causes wet packs and blocks steam.",
+      "Incorrect: Tight stacking traps air and condensate.",
+      "Incorrect: Heavy items on top do not help steam contact.",
+      "Correct: A towel between nested basins allows steam contact and drainage, preventing wet packs."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, packaging systems"
+  },
+  {
+    "id": "EQP-Q-0103",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 1,
+    "stem": "How should a sterile package be labeled?",
+    "options": [
+      "With a ballpoint pen pressed hard on the wrap",
+      "With no label, since the tape shows it is sterile",
+      "On the indicator tape or a label, not on the wrap",
+      "With a sticky note placed inside the package"
+    ],
+    "answer": 2,
+    "explanation": "Label on tape or a label (with a felt-tip marker), not directly on the wrapper.",
+    "optionRationales": [
+      "Incorrect: A ballpoint pen can puncture the wrap.",
+      "Incorrect: Packages need contents, date and load information.",
+      "Correct: Labels go on the tape or a label; writing on the wrap can puncture or mark through it.",
+      "Incorrect: Notes inside the package are not visible and add unprocessed material."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, packaging systems"
+  },
+  {
+    "id": "EQP-Q-0104",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "What information is usually on a sterile package label?",
+    "options": [
+      "The patient’s name and the surgeon who will use it",
+      "Only the color of the wrapper used for the package",
+      "Contents, load number, date and the packer’s initials",
+      "The temperature of the cycle and the weather that day"
+    ],
+    "answer": 2,
+    "explanation": "Package labels show contents, load ID, date and preparer for traceability and recall.",
+    "optionRationales": [
+      "Incorrect: Patient details are not on stock packages.",
+      "Incorrect: Wrapper color is not the required information.",
+      "Correct: Labels allow tracking: contents, load information (sterilizer, cycle), date and who packed it.",
+      "Incorrect: Cycle data are recorded on the load record, and weather is irrelevant."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, packaging systems"
+  },
+  {
+    "id": "EQP-Q-0105",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "When an item is placed in a double peel pouch, how should the inner pouch fit?",
+    "options": [
+      "With plastic facing the paper side",
+      "Sealed shut with tape instead of heat",
+      "Folded in half so it fits inside the outer pouch",
+      "Without being folded, with paper facing paper"
+    ],
+    "answer": 3,
+    "explanation": "Double pouches: inner pouch unfolded, paper to paper.",
+    "optionRationales": [
+      "Incorrect: Plastic against paper blocks steam passage.",
+      "Incorrect: Pouches are sealed as designed (heat or self-seal), not taped.",
+      "Incorrect: Folding blocks sterilant and can break the seal.",
+      "Correct: The inner pouch must fit without folding, and paper faces paper so steam can pass through."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, packaging systems"
+  },
+  {
+    "id": "EQP-Q-0106",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 3,
+    "stem": "Why is a sequential (double) wrap used for many instrument trays?",
+    "options": [
+      "It provides a barrier and allows aseptic opening onto the field",
+      "It allows the tray to be sterilized twice in the same cycle",
+      "It means the tray never needs a chemical indicator inside",
+      "It makes the tray heavy enough to stay in place on the case cart"
+    ],
+    "answer": 0,
+    "explanation": "Sequential wrapping gives barrier protection and aseptic presentation.",
+    "optionRationales": [
+      "Correct: Two layers give a strong barrier and let the outer wrap be opened by the circulator while the inner wrap stays sterile for the scrub.",
+      "Incorrect: The tray is sterilized once.",
+      "Incorrect: Internal indicators are still needed.",
+      "Incorrect: Weight is not the reason."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, packaging systems"
+  },
+  {
+    "id": "EQP-Q-0107",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "Which item in a rigid sterilization container must be checked before every use?",
+    "options": [
+      "The color of the container’s outer lid",
+      "The serial number stamped on the container base",
+      "The weight of the empty container alone",
+      "The filters or valves, latches and gaskets"
+    ],
+    "answer": 3,
+    "explanation": "Rigid containers are checked for intact filters or valves, gaskets and latches before use.",
+    "optionRationales": [
+      "Incorrect: Lid color does not matter.",
+      "Incorrect: The serial number does not show function.",
+      "Incorrect: Weight is not the key check.",
+      "Correct: Damaged filters, valves, gaskets or latches can stop sterilization or break the barrier."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, packaging systems"
+  },
+  {
+    "id": "EQP-Q-0108",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 3,
+    "stem": "A laparoscopic grasper has a small break in the insulation near the tip. What is the risk if it is used with monopolar current?",
+    "options": [
+      "The insufflation gas will leak out through the break",
+      "Current can escape and burn tissue outside the surgeon’s view",
+      "The camera image will become distorted during the case",
+      "The grasper will grip the tissue far too tightly and tear it"
+    ],
+    "answer": 1,
+    "explanation": "Damaged insulation on laparoscopic instruments causes stray-current burns; test and remove them.",
+    "optionRationales": [
+      "Incorrect: Gas does not leak through instrument insulation.",
+      "Correct: Insulation failures let current arc to nearby tissue, causing burns that may not be seen.",
+      "Incorrect: The camera is not affected.",
+      "Incorrect: Grip is not affected by insulation."
+    ],
+    "reference": "Fuller – Surgical Technology, laparoscopic instrument care"
+  },
+  {
+    "id": "EQP-Q-0109",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 1,
+    "stem": "What is done with an instrument found to be damaged during assembly?",
+    "options": [
+      "It is hidden at the bottom of the tray",
+      "It is removed, tagged and sent for repair or replacement",
+      "It is left in the set with a note to the surgeon",
+      "It is fixed on the spot by the person assembling the tray"
+    ],
+    "answer": 1,
+    "explanation": "Remove damaged instruments from service, tag them and arrange repair or replacement.",
+    "optionRationales": [
+      "Incorrect: Hiding them is unsafe.",
+      "Correct: Damaged instruments are taken out of service and tagged so they are repaired or replaced.",
+      "Incorrect: Faulty instruments do not go into sets.",
+      "Incorrect: Repairs are done by qualified services."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+  },
+  {
+    "id": "EQP-Q-0110",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "How is a needle holder tested during inspection?",
+    "options": [
+      "By clamping a suitable needle and checking it does not turn",
+      "By heating it to check that the jaws expand evenly",
+      "By dropping it to check that the ratchet opens on its own",
+      "By cutting a suture with the jaws to check that they are sharp"
+    ],
+    "answer": 0,
+    "explanation": "Needle holders must hold a needle securely without rotation.",
+    "optionRationales": [
+      "Correct: A needle holder must hold a needle firmly without it rotating.",
+      "Incorrect: Heating is not a test.",
+      "Incorrect: Dropping damages instruments.",
+      "Incorrect: Needle holders are not for cutting."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+  },
+  {
+    "id": "EQP-Q-0111",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "Why must lumens be checked to be clear and open before sterilization?",
+    "options": [
+      "Blocked lumens make the instrument count wrong",
+      "Blocked lumens stop the sterilant reaching all inner surfaces",
+      "Open lumens let the instrument dry more slowly after the cycle",
+      "Open lumens make the instrument lighter to carry"
+    ],
+    "answer": 1,
+    "explanation": "Lumens must be clean and open for sterilization to work.",
+    "optionRationales": [
+      "Incorrect: Counting is unrelated.",
+      "Correct: Sterilant must contact all surfaces, including inside lumens.",
+      "Incorrect: Open lumens dry faster, not slower.",
+      "Incorrect: Weight is not the reason."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+  },
+  {
+    "id": "EQP-Q-0112",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "Which check is done on power equipment before it goes to the OR?",
+    "options": [
+      "Weigh it to check that it is light enough for the surgeon to hold",
+      "Immerse it in water to look for leaks in the motor housing",
+      "Run it, and inspect its cord or battery and attachments",
+      "Remove all of the safety guards so it runs more smoothly"
+    ],
+    "answer": 2,
+    "explanation": "Function-test power equipment and inspect cords, batteries and attachments.",
+    "optionRationales": [
+      "Incorrect: Weight is not a safety check.",
+      "Incorrect: Immersion can damage motors.",
+      "Correct: Power equipment is function-tested and its cords, batteries and attachments are inspected.",
+      "Incorrect: Safety guards are never removed."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+  },
+  {
+    "id": "EQP-Q-0113",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 1,
+    "stem": "What is used to check the contents of an instrument set during assembly?",
+    "options": [
+      "The count sheet (instrument list) for that set",
+      "The patient’s chart from the last procedure done",
+      "The sterilizer’s printout from the last load",
+      "The surgeon’s preference card for the case"
+    ],
+    "answer": 0,
+    "explanation": "Assemble sets from their count sheet or instrument list.",
+    "optionRationales": [
+      "Correct: The set list shows which instruments go into the tray and how many.",
+      "Incorrect: The patient chart is unrelated to set assembly.",
+      "Incorrect: The printout records cycle data.",
+      "Incorrect: Preference cards list case needs, not set contents."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+  },
+  {
+    "id": "EQP-Q-0114",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "Why is the passivation layer on stainless steel instruments important?",
+    "options": [
+      "It is the layer that gives instruments their magnetic pull",
+      "It is a soft outer layer that cushions tissue during surgery",
+      "It is a coating that makes instruments sterile on their own",
+      "It is a protective chromium oxide film that resists corrosion"
+    ],
+    "answer": 3,
+    "explanation": "The passive chromium oxide layer protects instruments; avoid abrasives and harsh chemicals.",
+    "optionRationales": [
+      "Incorrect: Magnetism is not its purpose.",
+      "Incorrect: It is not a cushioning layer.",
+      "Incorrect: It does not sterilize.",
+      "Correct: The thin chromium oxide layer protects stainless steel; abrasives and harsh chemicals damage it."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+  },
+  {
+    "id": "EQP-Q-0115",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 3,
+    "stem": "A tray contains a lensed rigid endoscope and heavy retractors. How should it be assembled?",
+    "options": [
+      "Put the scope in a peel pouch on top of the closed rigid container lid",
+      "Tape the scope to a retractor so they are kept together as one unit",
+      "Secure the scope in its own holder or tray, away from the heavy instruments",
+      "Lay the scope under the retractors so it cannot roll around in the tray"
+    ],
+    "answer": 2,
+    "explanation": "Protect delicate scopes in their own holders away from heavy instruments.",
+    "optionRationales": [
+      "Incorrect: Items are not packaged on top of other containers.",
+      "Incorrect: Tape blocks sterilant and does not protect the optics.",
+      "Correct: Delicate optics are protected in a dedicated holder or tray to prevent damage.",
+      "Incorrect: Heavy instruments can crack the scope."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+  },
+  {
+    "id": "EQP-Q-0116",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "difficulty": 1,
+    "stem": "After a case, a package of sterile sponges was never opened and is intact. What happens to it?",
+    "options": [
+      "It must be resterilized before it can be used again",
+      "It must be thrown away because it was in the room during surgery",
+      "It can be returned to stock after its integrity is checked",
+      "It must be given to the next patient in the same room"
+    ],
+    "answer": 2,
+    "explanation": "Unopened, intact sterile items can usually be returned to stock after inspection.",
+    "optionRationales": [
+      "Incorrect: An intact package does not need reprocessing.",
+      "Incorrect: Being in the room does not contaminate an intact package unless policy says otherwise (e.g., isolation).",
+      "Correct: Unopened, intact, uncontaminated items can be returned to stock per policy.",
+      "Incorrect: Supplies go back to stock, not to a specific patient."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, supply management"
+  },
+  {
+    "id": "EQP-Q-0117",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "difficulty": 2,
+    "stem": "A single-use item was opened onto the field but not used. What should happen to it?",
+    "options": [
+      "Put it back in its package and return it to the shelf",
+      "Discard it, or send it to an FDA-approved reprocessor if policy allows",
+      "Resterilize it in the department steam sterilizer for the next case",
+      "Keep it on the back table, covered, for the next patient’s case"
+    ],
+    "answer": 1,
+    "explanation": "Opened single-use items are discarded or sent to an approved reprocessor, not resterilized in-house.",
+    "optionRationales": [
+      "Incorrect: An opened item is no longer sterile.",
+      "Correct: Opened single-use items cannot be resterilized in-house; they are discarded or reprocessed by an approved third party.",
+      "Incorrect: In-house resterilization of single-use devices is not allowed.",
+      "Incorrect: Items from one case are not used for the next."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, single-use devices"
+  },
+  {
+    "id": "EQP-Q-0118",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "difficulty": 2,
+    "stem": "An instrument set was opened for a case but none of its instruments were used. What should happen?",
+    "options": [
+      "It is thrown away because it can no longer be cleaned properly",
+      "It is rewrapped and put back in sterile storage",
+      "It is left open on the back table, ready for the next case",
+      "It is reprocessed (cleaned, inspected and sterilized) before reuse"
+    ],
+    "answer": 3,
+    "explanation": "Any opened set, used or not, is fully reprocessed.",
+    "optionRationales": [
+      "Incorrect: Reusable sets are reprocessed, not discarded.",
+      "Incorrect: Rewrapping without reprocessing is not acceptable.",
+      "Incorrect: Sets are not carried over between cases.",
+      "Correct: Once opened, a set is considered used and must go through full reprocessing."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, instrument processing"
+  },
+  {
+    "id": "EQP-Q-0119",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "difficulty": 1,
+    "stem": "When restocking sterile supplies on a shelf, which items go to the front?",
+    "options": [
+      "The older items, so they are used first",
+      "The heaviest items, so they are easy to see",
+      "The largest items, to fill the space",
+      "The newest items, so they look fresh"
+    ],
+    "answer": 0,
+    "explanation": "Rotate stock first in, first out so older items are used before newer ones.",
+    "optionRationales": [
+      "Correct: Stock is rotated first in, first out, so older items are used first.",
+      "Incorrect: Heavy items go on lower shelves, not necessarily in front.",
+      "Incorrect: Size does not decide rotation.",
+      "Incorrect: Putting new items in front leaves older stock unused."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sterile storage"
+  },
+  {
+    "id": "EQP-Q-0120",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "difficulty": 2,
+    "stem": "What should be checked on each sterile item when restocking it?",
+    "options": [
+      "The temperature of the item from storage",
+      "The weight of the item compared with the label",
+      "Package integrity and any expiration date",
+      "The color of the indicator inside the item"
+    ],
+    "answer": 2,
+    "explanation": "Check package integrity and expiration when restocking.",
+    "optionRationales": [
+      "Incorrect: Temperature is not checked.",
+      "Incorrect: Weight is not checked.",
+      "Correct: Packages are checked for damage and expiration (if dated) before they go on the shelf.",
+      "Incorrect: Internal indicators are checked by the scrub when opened."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sterile storage"
+  },
+  {
+    "id": "EQP-Q-0121",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "difficulty": 3,
+    "stem": "Unopened supplies were taken into the room of a patient on contact isolation, but were not used. What is the usual practice?",
+    "options": [
+      "Resterilize every item in the steam sterilizer before restocking",
+      "Always return them to the general stock room without any further checks",
+      "Wipe the outside with saline and give them to the next room",
+      "Follow infection-control policy, which often means discarding them"
+    ],
+    "answer": 3,
+    "explanation": "Follow infection-control policy for supplies exposed in isolation rooms.",
+    "optionRationales": [
+      "Incorrect: Many items cannot be steam sterilized, and policy decides.",
+      "Incorrect: Returning without checking risks spreading organisms.",
+      "Incorrect: Saline does not disinfect.",
+      "Correct: Items exposed in isolation settings may be contaminated on the outside; facility infection-control policy decides, often discard."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, transmission-based precautions"
+  },
+  {
+    "id": "EQP-Q-0122",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "difficulty": 2,
+    "stem": "Why do ORs use par levels when restocking supplies?",
+    "options": [
+      "To limit the number of times staff may enter a room",
+      "To keep a set amount of each supply ready without overstocking",
+      "To make sure every room has the most expensive items",
+      "To decide which surgeon gets which of the supplies first each day"
+    ],
+    "answer": 1,
+    "explanation": "Par levels keep stock adequate while controlling cost.",
+    "optionRationales": [
+      "Incorrect: Par levels are not about room entries.",
+      "Correct: Par levels set a target quantity so supplies are available without excess or waste.",
+      "Incorrect: Cost is controlled, not maximized.",
+      "Incorrect: They are not about surgeon priority."
+    ],
+    "reference": "Fuller – Surgical Technology, supply management"
+  },
+  {
+    "id": "EQP-Q-0123",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "difficulty": 2,
+    "stem": "Where should clean and sterile supplies NOT be stored when restocking?",
+    "options": [
+      "On racks off the floor in storage",
+      "In a dry, temperature-controlled room",
+      "Under sinks or near water pipes",
+      "On closed shelves away from traffic"
+    ],
+    "answer": 2,
+    "explanation": "Never store sterile supplies under sinks or where they may get wet.",
+    "optionRationales": [
+      "Incorrect: Racks off the floor are appropriate.",
+      "Incorrect: Dry, controlled rooms are appropriate.",
+      "Correct: Moisture from sinks and pipes can wet packages (strike-through).",
+      "Incorrect: Closed shelves away from traffic are appropriate."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sterile storage"
+  },
+  {
+    "id": "EQP-Q-0124",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "difficulty": 1,
+    "stem": "Leftover opened suture packets that were never used are found on the back table. What should happen?",
+    "options": [
+      "Discard them",
+      "Resterilize them",
+      "Return them to stock",
+      "Keep them for the next case"
+    ],
+    "answer": 0,
+    "explanation": "Opened suture is discarded, never returned to stock.",
+    "optionRationales": [
+      "Correct: Opened suture is no longer sterile and cannot be resterilized, so it is discarded.",
+      "Incorrect: Suture is not resterilized in-house.",
+      "Incorrect: Opened packets are not sterile and cannot go back to stock.",
+      "Incorrect: Items opened for one case are never used for the next patient."
+    ],
+    "reference": "Fuller – Surgical Technology, suture handling"
   }
 ]
