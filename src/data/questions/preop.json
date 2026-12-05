@@ -64,5 +64,753 @@
       "Correct: anyone on the team can and should stop the process until the side and consent match."
     ],
     "reference": "The Joint Commission Universal Protocol; Fuller – Surgical Technology, patient safety"
+  },
+  {
+    "id": "PRE-Q-0004",
+    "category": "preop",
+    "subtopic": "I.A.1",
+    "difficulty": 1,
+    "stem": "When is washing with soap and running water preferred over an alcohol-based hand rub?",
+    "options": [
+      "When the hands are visibly soiled or after caring for a patient with C. difficile",
+      "Only after removing sterile gloves at the end of each surgical procedure, whatever the hands look like",
+      "Before every patient contact, because rubs are less effective on clean hands",
+      "Whenever the hands feel dry, since the rub would irritate the skin"
+    ],
+    "answer": 0,
+    "explanation": "Soap and water physically remove soil and spores; alcohol rubs are preferred for clean hands.",
+    "optionRationales": [
+      "Correct: Alcohol does not remove visible soil and does not kill spores, so soap and running water are used for soiled hands and spore-forming organisms such as C. difficile.",
+      "Incorrect: Hand hygiene after glove removal can use a rub if the hands are not soiled; this is not the rule that decides the method.",
+      "Incorrect: On hands that are not visibly soiled, alcohol-based rubs are the preferred, more effective method of hand hygiene.",
+      "Incorrect: Dry skin is not a reason to choose soap and water; rubs contain emollients and are usually gentler."
+    ],
+    "reference": "Fuller – Surgical Technology, hand hygiene"
+  },
+  {
+    "id": "PRE-Q-0005",
+    "category": "preop",
+    "subtopic": "I.A.1",
+    "difficulty": 2,
+    "stem": "You are about to enter the OR suite at the start of your shift. Which basic hand-hygiene practice is correct?",
+    "options": [
+      "Scrub the hands and forearms with a stiff nail brush at every routine hand wash during the day",
+      "Remove rings and watch, then wash or rub all hand surfaces, including between the fingers",
+      "Wash only the palms, because the backs of the hands do not touch the patient",
+      "Keep a plain wedding band on, because a smooth metal band cannot hold enough bacteria to matter"
+    ],
+    "answer": 1,
+    "explanation": "Effective hand hygiene removes jewelry and covers every surface of the hands, including fingertips and between the fingers.",
+    "optionRationales": [
+      "Incorrect: Brushes are not used for routine hand hygiene; repeated brushing damages the skin, and damaged skin holds more bacteria.",
+      "Correct: Jewelry harbours microorganisms and prevents thorough cleaning, so it is removed, and every surface of the hands is cleaned.",
+      "Incorrect: All surfaces of the hands are cleaned, because any surface can carry and transfer organisms.",
+      "Incorrect: Even a smooth band traps moisture and bacteria under it; jewelry is removed for perioperative hand hygiene."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, hand hygiene"
+  },
+  {
+    "id": "PRE-Q-0006",
+    "category": "preop",
+    "subtopic": "I.A.1",
+    "difficulty": 2,
+    "stem": "During a basic hand wash at a sink without foot or knee controls, how should the faucet be turned off?",
+    "options": [
+      "With the elbow, after the hands have been dried on the front of the scrub top",
+      "Leave it running for the next person, because handles are always dirty",
+      "With the bare clean hand, then wash that hand again at once afterwards",
+      "With a clean paper towel, so the clean hands do not touch the faucet handle"
+    ],
+    "answer": 3,
+    "explanation": "Hands are dried with a paper towel, and a towel is used to turn off a hand-operated faucet.",
+    "optionRationales": [
+      "Incorrect: Drying hands on the scrub top recontaminates them; paper towels are used.",
+      "Incorrect: Leaving water running wastes water and is not an accepted practice.",
+      "Incorrect: Touching the handle recontaminates the hand and starts the cycle again.",
+      "Correct: The faucet handle is considered contaminated; using a paper towel protects the freshly washed hands."
+    ],
+    "reference": "Fuller – Surgical Technology, hand hygiene"
+  },
+  {
+    "id": "PRE-Q-0007",
+    "category": "preop",
+    "subtopic": "I.A.1",
+    "difficulty": 1,
+    "stem": "Which nail condition is acceptable for perioperative team members according to AORN guidance?",
+    "options": [
+      "Long natural nails, provided they are cleaned with a nail cleaner daily",
+      "Gel nail polish, as long as it is less than four days old and not chipped",
+      "Acrylic nails, provided they are shorter than the tips of the fingers",
+      "Natural nails kept short, clean and free of artificial nails or extenders"
+    ],
+    "answer": 3,
+    "explanation": "Perioperative staff keep natural nails short and clean; artificial nails are not worn.",
+    "optionRationales": [
+      "Incorrect: Long nails can puncture gloves and are harder to clean, whatever the cleaning routine.",
+      "Incorrect: Gel and shellac polish are not part of AORN’s accepted nail condition; chipped or long-wear coatings can harbour organisms.",
+      "Incorrect: Artificial nails of any length are not allowed for perioperative personnel.",
+      "Correct: Short natural nails are easy to clean; artificial nails and extenders harbour more bacteria and fungi, even after hand hygiene."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, hand hygiene"
+  },
+  {
+    "id": "PRE-Q-0008",
+    "category": "preop",
+    "subtopic": "I.A.2",
+    "difficulty": 1,
+    "stem": "What is the main purpose of the surgeon’s preference card?",
+    "options": [
+      "To document the sponge, sharps and instrument counts during the procedure",
+      "To list the surgeon’s preferred instruments, supplies, equipment and setup for a procedure",
+      "To show the surgeon’s schedule of cases for the day in each operating room of the department",
+      "To record the patient’s allergies, lab results and the consent for the procedure"
+    ],
+    "answer": 1,
+    "explanation": "The preference card is the pick list and setup guide for a surgeon’s procedure.",
+    "optionRationales": [
+      "Incorrect: Counts are documented on the count sheet or in the intraoperative record.",
+      "Correct: Preference cards tell the team what a particular surgeon needs for a particular procedure: gloves, instruments, supplies, sutures, equipment, positioning and medications.",
+      "Incorrect: The OR schedule shows the case list; the preference card is about how to set up.",
+      "Incorrect: Allergies, labs and consent are in the patient’s record, not on the preference card."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "PRE-Q-0009",
+    "category": "preop",
+    "subtopic": "I.A.2",
+    "difficulty": 2,
+    "stem": "While pulling supplies for a laparoscopic cholecystectomy, you see that the preference card lists 7-0 suture, which seems unusual for this case. What should you do?",
+    "options": [
+      "Replace it with the suture size you usually see used for this procedure",
+      "Pull the case as listed and ask the surgeon or charge nurse to confirm the item",
+      "Open the 7-0 suture onto the sterile field so it is ready if it is needed",
+      "Leave the suture off the cart without telling anyone, since it must be an error"
+    ],
+    "answer": 1,
+    "explanation": "Questionable preference-card items are confirmed with the surgeon or charge person; the card is updated if wrong.",
+    "optionRationales": [
+      "Incorrect: Substituting your own choice is guessing; the surgeon decides what is used.",
+      "Correct: Unusual items are clarified, not guessed. Pulling as listed and confirming keeps the case ready and gets the card corrected if needed.",
+      "Incorrect: Opening an unconfirmed item onto the field wastes supplies if it is not needed.",
+      "Incorrect: Silently removing items risks not having what the surgeon wants and leaves the card uncorrected."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "PRE-Q-0010",
+    "category": "preop",
+    "subtopic": "I.A.2",
+    "difficulty": 1,
+    "stem": "Which item is normally found on a surgeon’s preference card?",
+    "options": [
+      "The anesthesia provider’s drug choices",
+      "The patient’s preoperative vital signs",
+      "The patient’s blood type and crossmatch",
+      "The surgeon’s glove size and type"
+    ],
+    "answer": 3,
+    "explanation": "Preference cards hold surgeon-specific setup details such as gloves, instruments and supplies.",
+    "optionRationales": [
+      "Incorrect: Anesthesia plans its own drugs; they are not on the surgeon’s card.",
+      "Incorrect: Vital signs are patient data, not a surgeon’s preference.",
+      "Incorrect: Blood type belongs in the patient’s record and lab results.",
+      "Correct: Glove size and type are standard preference-card entries, along with instruments, sutures, drapes and equipment."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "PRE-Q-0011",
+    "category": "preop",
+    "subtopic": "I.A.2",
+    "difficulty": 2,
+    "stem": "You are setting up for a surgeon you have never worked with. Before opening supplies, what is the best use of the preference card?",
+    "options": [
+      "Wait until the surgeon arrives in the room, then ask them what will be needed for the case",
+      "Read it fully, noting special items, positioning and equipment so that nothing is missing",
+      "Glance at the glove size only, because every surgeon uses the same instruments",
+      "Open everything in the room, then remove what the card does not list"
+    ],
+    "answer": 1,
+    "explanation": "Reviewing the preference card in advance is how the scrub anticipates a surgeon’s needs.",
+    "optionRationales": [
+      "Incorrect: Waiting for the surgeon delays the case; the card exists so the team can prepare in advance.",
+      "Correct: Reviewing the whole card ahead of time lets the scrub plan the setup, find special items and check equipment before the patient arrives.",
+      "Incorrect: Surgeons differ widely; skipping the card leads to missing items and delays.",
+      "Incorrect: Opening everything wastes sterile supplies and money."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "PRE-Q-0012",
+    "category": "preop",
+    "subtopic": "I.A.2",
+    "difficulty": 3,
+    "stem": "The preference card for a total hip arthroplasty does not mention the implant system, but the surgeon’s last three cases used a different system from the one in stock. What should the surgical technologist do before the case?",
+    "options": [
+      "Wait until the time out to ask the surgeon, because that is when the team discusses implants",
+      "Pull every implant system in the department so that all choices are covered",
+      "Pull the system that is in stock, since the card does not name one",
+      "Confirm with the surgeon which implant system is planned and check it is available"
+    ],
+    "answer": 3,
+    "explanation": "Implant availability is verified before the case; gaps on the preference card are clarified with the surgeon.",
+    "optionRationales": [
+      "Incorrect: The time out confirms implants, but finding a problem then delays a patient who may already be anesthetized.",
+      "Incorrect: Pulling every system wastes time and space and still avoids the real question.",
+      "Incorrect: Assuming the in-stock system could leave the surgeon without the planned implant during the case.",
+      "Correct: Implants must be confirmed and available before the patient enters the room; the card gap is clarified and then fixed."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards and implant availability"
+  },
+  {
+    "id": "PRE-Q-0013",
+    "category": "preop",
+    "subtopic": "I.A.3",
+    "difficulty": 2,
+    "stem": "A craniotomy scheduled for this afternoon needs the operating microscope, and another room has booked it for the same time. When should the conflict be found and resolved?",
+    "options": [
+      "At the end of the day, during the review of each room’s equipment usage and booking conflicts",
+      "After induction, when the surgeon first asks for the microscope to be brought in",
+      "At the time out, when the team confirms that special equipment is available",
+      "While preparing for the case, by checking equipment against the schedule in advance"
+    ],
+    "answer": 3,
+    "explanation": "Special equipment is reserved and its availability verified before the case starts.",
+    "optionRationales": [
+      "Incorrect: An end-of-day review cannot help this afternoon’s case.",
+      "Incorrect: Finding out after induction means the anesthetized patient waits.",
+      "Incorrect: The time out confirms availability; discovering a conflict then is too late to fix it smoothly.",
+      "Correct: Reserving and checking special equipment ahead of time avoids delays and anesthesia time spent waiting for equipment."
+    ],
+    "reference": "Fuller – Surgical Technology, case preparation"
+  },
+  {
+    "id": "PRE-Q-0014",
+    "category": "preop",
+    "subtopic": "I.A.3",
+    "difficulty": 2,
+    "stem": "While checking the electrosurgical unit before a case, you find that its power cord is frayed. What should you do?",
+    "options": [
+      "Wrap the frayed area with tape and use the unit until biomedical can repair it",
+      "Use it at low power settings only, since a frayed cord only becomes a hazard at high power",
+      "Remove it from service, tag it as defective, report it and get a replacement unit",
+      "Tell the surgeon and use it if the surgeon agrees to continue with it"
+    ],
+    "answer": 2,
+    "explanation": "Defective equipment is removed from service, tagged and reported; it is never used \"for now\".",
+    "optionRationales": [
+      "Incorrect: Tape does not make a damaged cord safe to use.",
+      "Incorrect: Any damaged cord is unsafe, whatever the power setting.",
+      "Correct: Damaged electrical equipment is a shock and fire hazard; it is taken out of use, labelled and reported to biomedical engineering.",
+      "Incorrect: A surgeon cannot make faulty equipment safe; it must not be used."
+    ],
+    "reference": "Fuller – Surgical Technology, electrical safety"
+  },
+  {
+    "id": "PRE-Q-0015",
+    "category": "preop",
+    "subtopic": "I.A.3",
+    "difficulty": 1,
+    "stem": "Which check is part of verifying that suction is ready before the patient enters the room?",
+    "options": [
+      "Opening the sterile suction tubing onto the field before the room is cleaned",
+      "Turning it on and confirming that it pulls suction at the tubing end",
+      "Making sure the canister is labelled with the patient’s name and ID",
+      "Setting it to the highest pressure so it is ready for any bleeding"
+    ],
+    "answer": 1,
+    "explanation": "Working suction must be available before the patient enters the room, mainly for airway emergencies.",
+    "optionRationales": [
+      "Incorrect: Sterile tubing is opened with the rest of the setup, not before cleaning.",
+      "Correct: Suction is turned on and tested so it works immediately, for example if the patient vomits at induction.",
+      "Incorrect: Canisters are not labelled with patient ID as part of the readiness check.",
+      "Incorrect: Suction is set to an appropriate level, not routinely to maximum."
+    ],
+    "reference": "Fuller – Surgical Technology, OR preparation"
+  },
+  {
+    "id": "PRE-Q-0016",
+    "category": "preop",
+    "subtopic": "I.A.3",
+    "difficulty": 2,
+    "stem": "A laparoscopic case is scheduled. Which equipment check is most important before the patient arrives?",
+    "options": [
+      "The insufflator, light source and camera are working and the CO₂ tank has enough gas",
+      "The harmonic scalpel is opened onto the sterile field in case it is needed",
+      "The video monitors are switched off to stop them overheating during the setup and the time out",
+      "The OR table has been raised to its highest position for the procedure"
+    ],
+    "answer": 0,
+    "explanation": "Before laparoscopy, the camera, light source, insufflator and gas supply are tested.",
+    "optionRationales": [
+      "Correct: Laparoscopy depends on the video system and insufflation; they are checked and a spare CO₂ supply is available before the patient enters.",
+      "Incorrect: Opening single-use devices \"in case\" wastes them; checking that equipment works is the priority.",
+      "Incorrect: Monitors are tested, not switched off; overheating is not the issue.",
+      "Incorrect: Table height is set for the team once the patient is positioned."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment"
+  },
+  {
+    "id": "PRE-Q-0017",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "difficulty": 1,
+    "stem": "Who is responsible for obtaining the patient’s informed consent for surgery?",
+    "options": [
+      "The surgeon who will perform the procedure",
+      "The circulating nurse in the operating room",
+      "The anesthesia provider for the procedure",
+      "The surgical technologist scrubbed for the case"
+    ],
+    "answer": 0,
+    "explanation": "The surgeon explains the procedure and obtains informed consent; others may witness the signature.",
+    "optionRationales": [
+      "Correct: Informed consent requires explaining the procedure, risks, benefits and alternatives, which is the surgeon’s duty.",
+      "Incorrect: The circulator may witness the signature and verify the form but does not obtain consent for surgery.",
+      "Incorrect: Anesthesia obtains consent for the anesthetic, not for the surgery itself.",
+      "Incorrect: The surgical technologist does not obtain consent."
+    ],
+    "reference": "Fuller – Surgical Technology, legal issues – informed consent"
+  },
+  {
+    "id": "PRE-Q-0018",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "difficulty": 2,
+    "stem": "A patient received IV midazolam in the holding area before anyone noticed that the surgical consent was not signed. What is the main problem?",
+    "options": [
+      "The patient can no longer have surgery today under any circumstances",
+      "The sedative may affect the patient’s ability to give valid informed consent",
+      "Midazolam has no effect on decision-making, so the patient can simply sign it now",
+      "The consent can now be signed by the circulator on the patient’s behalf"
+    ],
+    "answer": 1,
+    "explanation": "Consent is obtained before sedation so that the patient is competent to give it.",
+    "optionRationales": [
+      "Incorrect: Surgery may still happen, for example after the sedation wears off or according to facility policy.",
+      "Correct: Consent must be given by a competent patient who is not impaired by mind-altering drugs; signing after sedation may make it invalid.",
+      "Incorrect: Sedatives impair judgement and memory, which is why consent is signed before premedication.",
+      "Incorrect: Staff cannot consent on a patient’s behalf."
+    ],
+    "reference": "Fuller – Surgical Technology, legal issues – informed consent"
+  },
+  {
+    "id": "PRE-Q-0019",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "difficulty": 2,
+    "stem": "A 16-year-old patient needs an elective tonsillectomy. Who usually signs the surgical consent?",
+    "options": [
+      "Any adult relative who comes with the patient",
+      "A parent or legal guardian, because the patient is a minor",
+      "The surgeon, because the procedure is elective",
+      "The patient alone, because they are old enough to understand"
+    ],
+    "answer": 1,
+    "explanation": "Minors generally need a parent’s or legal guardian’s consent, apart from legal exceptions such as emancipation.",
+    "optionRationales": [
+      "Incorrect: Only a parent, legal guardian or legally authorized person can consent, not any relative.",
+      "Correct: For a minor, consent is generally given by a parent or legal guardian (exceptions such as emancipated minors follow state law).",
+      "Incorrect: A surgeon cannot consent for the patient.",
+      "Incorrect: A minor usually cannot give legal consent for elective surgery, even if they understand it."
+    ],
+    "reference": "Fuller – Surgical Technology, legal issues – informed consent"
+  },
+  {
+    "id": "PRE-Q-0020",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "difficulty": 1,
+    "stem": "What is an advance directive?",
+    "options": [
+      "The anesthesia plan agreed with the patient during the preoperative visit",
+      "The surgeon’s written order to start the procedure once the team is ready",
+      "A legal document stating a patient’s wishes for care if they cannot speak for themselves",
+      "A preoperative checklist completed by the nursing unit before the patient is transported to surgery"
+    ],
+    "answer": 2,
+    "explanation": "Advance directives document a patient’s care wishes in advance, including whether to resuscitate.",
+    "optionRationales": [
+      "Incorrect: The anesthesia plan is not an advance directive.",
+      "Incorrect: This describes a surgical order, not an advance directive.",
+      "Correct: Advance directives, such as living wills and a durable power of attorney for health care, record wishes for care when the patient cannot decide.",
+      "Incorrect: The preoperative checklist is a different document."
+    ],
+    "reference": "Fuller – Surgical Technology, legal issues – advance directives"
+  },
+  {
+    "id": "PRE-Q-0021",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "difficulty": 2,
+    "stem": "A patient’s chart lists \"allergy: latex – anaphylaxis\". What is the most important action before the patient enters the room?",
+    "options": [
+      "Give the patient an antihistamine and use latex gloves as usual",
+      "Note the allergy in the chart again, since nothing else about the room or supplies needs to change",
+      "Use latex products only for items that will not touch the patient",
+      "Prepare a latex-safe room and supplies and make sure the whole team is aware"
+    ],
+    "answer": 3,
+    "explanation": "For latex allergy, the room is set up latex-safe and the team is informed before the patient arrives.",
+    "optionRationales": [
+      "Incorrect: Premedication does not make latex exposure safe in a patient with anaphylaxis.",
+      "Incorrect: Documentation alone does not protect the patient.",
+      "Incorrect: Airborne latex proteins and staff gloves can still trigger a reaction.",
+      "Correct: A latex-safe environment (latex-free gloves, catheters, tubing, a cart and signage) prevents a life-threatening reaction; the whole team must know."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, latex-safe environment"
+  },
+  {
+    "id": "PRE-Q-0022",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "difficulty": 2,
+    "stem": "Which preoperative lab result should the team pay special attention to in a patient taking warfarin (Coumadin)?",
+    "options": [
+      "The prothrombin time and INR",
+      "The white blood cell count",
+      "The urine specific gravity value",
+      "The serum glucose level"
+    ],
+    "answer": 0,
+    "explanation": "PT/INR monitors warfarin therapy and the patient’s bleeding risk.",
+    "optionRationales": [
+      "Correct: Warfarin prolongs the PT/INR; a high INR means a higher bleeding risk during surgery.",
+      "Incorrect: WBC count suggests infection, not anticoagulant effect.",
+      "Incorrect: Urine specific gravity reflects hydration, not anticoagulation.",
+      "Incorrect: Glucose matters for diabetics but is not the warfarin-related value."
+    ],
+    "reference": "Fuller – Surgical Technology, preoperative patient assessment – lab values"
+  },
+  {
+    "id": "PRE-Q-0023",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "difficulty": 2,
+    "stem": "A woman of childbearing age is scheduled for a procedure that needs intraoperative fluoroscopy. Which preoperative result is especially important?",
+    "options": [
+      "A pregnancy (hCG) test result",
+      "A throat culture result",
+      "A blood cholesterol level",
+      "A urine drug screen test result"
+    ],
+    "answer": 0,
+    "explanation": "Pregnancy status is confirmed before radiation exposure in patients of childbearing age.",
+    "optionRationales": [
+      "Correct: Ionizing radiation can harm an embryo or fetus, so pregnancy status is confirmed before procedures with radiation.",
+      "Incorrect: A throat culture is unrelated to this procedure.",
+      "Incorrect: Cholesterol has no bearing on radiation safety.",
+      "Incorrect: A drug screen does not address fetal radiation risk."
+    ],
+    "reference": "Fuller – Surgical Technology, preoperative patient assessment"
+  },
+  {
+    "id": "PRE-Q-0024",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "difficulty": 2,
+    "stem": "A patient’s preoperative potassium is 2.9 mEq/L (normal about 3.5–5.0). Why does this matter to the surgical team?",
+    "options": [
+      "It means the patient has an active infection that needs antibiotics",
+      "It shows that the patient has not fasted before surgery as they were instructed to",
+      "Low potassium raises the risk of cardiac dysrhythmias under anesthesia",
+      "It means the patient will clot too quickly during the procedure"
+    ],
+    "answer": 2,
+    "explanation": "Abnormal potassium is a cardiac risk and is reported and corrected before elective surgery.",
+    "optionRationales": [
+      "Incorrect: Potassium level does not indicate infection.",
+      "Incorrect: Potassium does not show whether the patient fasted.",
+      "Correct: Hypokalemia can cause dangerous heart rhythms, especially with anesthetic drugs; it is often corrected before elective surgery.",
+      "Incorrect: Potassium does not control clotting speed."
+    ],
+    "reference": "Fuller – Surgical Technology, preoperative patient assessment – lab values"
+  },
+  {
+    "id": "PRE-Q-0025",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "difficulty": 3,
+    "stem": "During the preoperative check, the patient says they have a \"do not resuscitate\" (DNR) order. What is the correct approach?",
+    "options": [
+      "The DNR is reviewed with the patient, surgeon and anesthesia, and the plan for the OR is documented",
+      "The surgical technologist decides with the patient whether to keep it for surgery",
+      "The DNR is automatically cancelled when the patient enters the operating room, without any discussion",
+      "The DNR is automatically kept and nobody may treat a cardiac arrest during surgery"
+    ],
+    "answer": 0,
+    "explanation": "A DNR order is reconsidered and documented before surgery, not automatically kept or cancelled.",
+    "optionRationales": [
+      "Correct: Professional guidance calls for \"required reconsideration\": the DNR is discussed and the plan (kept, changed or suspended) is agreed and documented before surgery.",
+      "Incorrect: This discussion is between the patient, surgeon and anesthesia provider, not the scrub.",
+      "Incorrect: DNR orders are not automatically suspended; that would ignore the patient’s wishes.",
+      "Incorrect: They are not automatically kept unchanged either; the patient may choose to accept some treatments."
+    ],
+    "reference": "Alexander’s Care of the Patient in Surgery, ethical and legal issues – DNR"
+  },
+  {
+    "id": "PRE-Q-0026",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "difficulty": 1,
+    "stem": "What does \"NPO\" on a preoperative order mean?",
+    "options": [
+      "No pain medication ordered",
+      "Not for postoperative care",
+      "Nothing by mouth",
+      "No previous operations"
+    ],
+    "answer": 2,
+    "explanation": "NPO means nothing by mouth; fasting reduces the risk of aspiration during anesthesia.",
+    "optionRationales": [
+      "Incorrect: NPO is not a medication order.",
+      "Incorrect: NPO is not about postoperative care.",
+      "Correct: NPO (nil per os) means nothing by mouth, to reduce the risk of aspiration under anesthesia.",
+      "Incorrect: NPO has nothing to do with surgical history."
+    ],
+    "reference": "Fuller – Surgical Technology, preoperative patient preparation"
+  },
+  {
+    "id": "PRE-Q-0027",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 2,
+    "stem": "A patient with a BMI of 52 is scheduled for a laparoscopic gastric bypass. Which preparation is most important?",
+    "options": [
+      "Confirm the OR table and transfer devices are rated for the patient’s weight",
+      "Choose the shortest laparoscopic instruments available, because they give better control in the abdomen",
+      "Plan to lift the patient manually with two people from the stretcher",
+      "Use the standard OR table, because table limits only apply to children"
+    ],
+    "answer": 0,
+    "explanation": "Bariatric patients need weight-rated tables, transfer devices and often extra-long instruments.",
+    "optionRationales": [
+      "Correct: Bariatric patients need equipment rated for their weight and width (table, extensions, lift devices) to keep patient and staff safe.",
+      "Incorrect: Bariatric cases often need extra-long instruments because of the thick abdominal wall.",
+      "Incorrect: Manual lifting by two people is unsafe for both patient and staff; lift devices are used.",
+      "Incorrect: Table weight limits matter most for bariatric patients."
+    ],
+    "reference": "Fuller – Surgical Technology, bariatric surgery – patient care"
+  },
+  {
+    "id": "PRE-Q-0028",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 2,
+    "stem": "An 88-year-old patient is having a hip fracture repaired. Which consideration is most specific to geriatric patients?",
+    "options": [
+      "Increased sensitivity to pain that means they usually need much larger doses of opioids",
+      "A larger body surface area for their weight, so they gain heat in the OR",
+      "A faster metabolism that clears anesthetic drugs from the body more quickly",
+      "Fragile skin that tears and bruises easily, so tape and positioning need extra care"
+    ],
+    "answer": 3,
+    "explanation": "Geriatric patients need gentle handling of fragile skin, attention to warmth and careful positioning.",
+    "optionRationales": [
+      "Incorrect: Older adults often need smaller, not larger, drug doses.",
+      "Incorrect: Older adults are prone to hypothermia, not heat gain.",
+      "Incorrect: Older adults usually clear drugs more slowly, not faster.",
+      "Correct: Older skin is thin and fragile, so careful positioning, padding and tape removal prevent skin tears and pressure injuries."
+    ],
+    "reference": "Fuller – Surgical Technology, geriatric patient considerations"
+  },
+  {
+    "id": "PRE-Q-0029",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 2,
+    "stem": "Why are infants at particular risk of hypothermia in the OR?",
+    "options": [
+      "They have a large body surface area for their weight and little fat for insulation",
+      "Their thick skin traps cold air from the OR and keeps it next to the body",
+      "They have a high metabolic rate that uses up the heat they produce too fast",
+      "They shiver strongly under anesthesia, which uses so much energy that they lose body heat"
+    ],
+    "answer": 0,
+    "explanation": "Infants lose heat fast, so the room is warmed and warming devices are used.",
+    "optionRationales": [
+      "Correct: A large surface-area-to-weight ratio, thin skin and little subcutaneous fat make infants lose heat quickly.",
+      "Incorrect: Infant skin is thin, not thick.",
+      "Incorrect: A high metabolic rate generates heat; it is not why they lose it.",
+      "Incorrect: Infants cannot shiver effectively; they rely on brown fat instead."
+    ],
+    "reference": "Fuller – Surgical Technology, pediatric patient considerations"
+  },
+  {
+    "id": "PRE-Q-0030",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 2,
+    "stem": "A child is scheduled for surgery. Which action best addresses the child’s needs before induction?",
+    "options": [
+      "Use adult equipment, because pediatric sizes are only needed for newborns",
+      "Warm the room, have pediatric-sized equipment ready and use simple, honest explanations",
+      "Keep the room cool, since children overheat easily under the surgical lights",
+      "Avoid speaking to the child at all, and talk only to the parents about the plan for surgery"
+    ],
+    "answer": 1,
+    "explanation": "Pediatric preparation includes warmth, sized equipment and age-appropriate explanations.",
+    "optionRationales": [
+      "Incorrect: Children need equipment sized to them, not just newborns.",
+      "Correct: A warm room, correctly sized equipment and age-appropriate communication reduce physical risk and fear.",
+      "Incorrect: Children lose heat faster than adults, so the room is warmed.",
+      "Incorrect: Speaking to the child at their level reduces fear and builds trust."
+    ],
+    "reference": "Fuller – Surgical Technology, pediatric patient considerations"
+  },
+  {
+    "id": "PRE-Q-0031",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 2,
+    "stem": "A patient receiving chemotherapy has a very low white blood cell count. Which consideration is most important?",
+    "options": [
+      "Placing the patient last on the day’s schedule, because they are contagious to other patients",
+      "Extra padding, because chemotherapy causes the bones to break easily",
+      "Strict aseptic technique, because the patient has a higher risk of infection",
+      "Avoiding all antibiotics, because they interfere with chemotherapy drugs"
+    ],
+    "answer": 2,
+    "explanation": "Immunocompromised patients need strict asepsis because they are highly susceptible to infection.",
+    "optionRationales": [
+      "Incorrect: Low WBC count makes the patient vulnerable, not contagious.",
+      "Incorrect: Chemotherapy does not typically cause brittle bones that need extra padding.",
+      "Correct: An immunocompromised patient cannot fight infection well, so strict asepsis and timely prophylactic antibiotics matter even more.",
+      "Incorrect: Prophylactic antibiotics are given as ordered; they are not avoided."
+    ],
+    "reference": "Fuller – Surgical Technology, immunocompromised patient"
+  },
+  {
+    "id": "PRE-Q-0032",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 3,
+    "stem": "A patient with a documented latex allergy is scheduled for a laparoscopic appendectomy. When is the best time to schedule the case?",
+    "options": [
+      "At any time, because latex proteins never stay in the air of an OR",
+      "As the last case of the day, so the room can be cleaned well afterwards",
+      "As the first case of the day, when airborne latex particles in the room are lowest",
+      "In the middle of the day, after the staff have finished their breaks and changed their gloves"
+    ],
+    "answer": 2,
+    "explanation": "Latex-allergic patients are ideally scheduled first in the day in a latex-safe room.",
+    "optionRationales": [
+      "Incorrect: Latex proteins can stay airborne and settle on surfaces.",
+      "Incorrect: Scheduling last means more airborne latex from earlier cases, not less.",
+      "Correct: Latex proteins can be carried on glove powder and in the air; the first case of the day reduces exposure after the room has been empty overnight.",
+      "Incorrect: Staff breaks do not change the latex risk."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, latex-safe environment"
+  },
+  {
+    "id": "PRE-Q-0033",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 2,
+    "stem": "A patient with a latex allergy says that eating certain foods makes their mouth itch. Which foods are known to cross-react with latex?",
+    "options": [
+      "Eggs, chicken, beef and pork",
+      "Rice, bread, cow’s milk and potatoes",
+      "Bananas, avocados, kiwi and chestnuts",
+      "Apples, pears, carrots and peas"
+    ],
+    "answer": 2,
+    "explanation": "Banana, avocado, kiwi and chestnut allergies suggest possible latex sensitivity.",
+    "optionRationales": [
+      "Incorrect: These foods are not associated with latex allergy.",
+      "Incorrect: These foods are not known latex cross-reactors.",
+      "Correct: These foods share proteins with natural rubber latex (latex-fruit syndrome).",
+      "Incorrect: These foods are not the classic latex cross-reactors."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, latex allergy"
+  },
+  {
+    "id": "PRE-Q-0034",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 2,
+    "stem": "A patient who is deaf is being brought to the OR. What is the best way to support communication?",
+    "options": [
+      "Avoid communicating, since the patient will be asleep soon anyway",
+      "Arrange a qualified interpreter or agreed method, and keep the face visible when speaking",
+      "Rely on a family member to explain everything to the patient before and during the procedure",
+      "Speak loudly and slowly from behind the patient while preparing equipment"
+    ],
+    "answer": 1,
+    "explanation": "Patients with hearing loss need an interpreter or agreed communication method and face-to-face speech.",
+    "optionRationales": [
+      "Incorrect: Communication before induction is essential for safety and reassurance.",
+      "Correct: Patients have a right to effective communication; an interpreter or agreed method (and facing the patient) supports consent, safety and comfort.",
+      "Incorrect: Family members are not professional interpreters and may not be available in the OR.",
+      "Incorrect: Shouting from behind does not help; the patient cannot see the speaker’s face."
+    ],
+    "reference": "Fuller – Surgical Technology, patient communication"
+  },
+  {
+    "id": "PRE-Q-0035",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 2,
+    "stem": "A patient with severe rheumatoid arthritis has limited movement in the neck and shoulders. Which precaution matters most?",
+    "options": [
+      "Position the patient after induction, when the joints are fully relaxed",
+      "Move the joints firmly into the standard position for the procedure",
+      "Position the patient only within their normal, comfortable range of motion",
+      "Avoid all padding, because padding makes stiff joints harder to move into the position needed"
+    ],
+    "answer": 2,
+    "explanation": "Patients with limited joint movement are positioned within their known, tolerated range.",
+    "optionRationales": [
+      "Incorrect: Under anesthesia the patient cannot report pain, so the safe range should be checked while awake.",
+      "Incorrect: Forcing stiff joints risks injury.",
+      "Correct: Joints are positioned within the range the patient can tolerate awake; forcing them can injure joints, nerves or the cervical spine.",
+      "Incorrect: Padding protects bony prominences and is still needed."
+    ],
+    "reference": "Fuller – Surgical Technology, positioning – special considerations"
+  },
+  {
+    "id": "PRE-Q-0036",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 1,
+    "stem": "A patient does not speak English. Who should interpret during the preoperative consent discussion?",
+    "options": [
+      "A qualified medical interpreter",
+      "Any staff member who knows a few words",
+      "The patient’s ten-year-old child",
+      "The surgical technologist assigned to the case"
+    ],
+    "answer": 0,
+    "explanation": "Qualified interpreters are used for medical communication, especially consent.",
+    "optionRationales": [
+      "Correct: Qualified medical interpreters make sure information is accurate and complete; this is needed for valid informed consent.",
+      "Incorrect: A few words are not enough for accurate medical communication.",
+      "Incorrect: Children should not interpret medical information.",
+      "Incorrect: The scrub is not a qualified interpreter and has other duties."
+    ],
+    "reference": "Fuller – Surgical Technology, legal issues – informed consent"
+  },
+  {
+    "id": "PRE-Q-0037",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 3,
+    "stem": "A patient with type 1 diabetes is scheduled late in the morning and has been NPO since midnight. What is the most important concern?",
+    "options": [
+      "Bleeding, because a long fast thins the blood of diabetic patients and slows clotting",
+      "Hyperthermia, so the room is cooled before the patient arrives",
+      "Hypokalemia, so potassium is given to every diabetic before surgery",
+      "Hypoglycemia, so the glucose is checked and managed as ordered before surgery"
+    ],
+    "answer": 3,
+    "explanation": "Fasting diabetics are at risk of hypoglycemia; glucose is monitored and managed perioperatively.",
+    "optionRationales": [
+      "Incorrect: Fasting does not thin the blood.",
+      "Incorrect: Fasting does not cause hyperthermia.",
+      "Incorrect: Potassium is not routinely given; it depends on labs.",
+      "Correct: Fasting with insulin therapy can cause low blood sugar; glucose is checked and managed, and diabetics are often scheduled early."
+    ],
+    "reference": "Fuller – Surgical Technology, diabetic patient considerations"
   }
 ]
