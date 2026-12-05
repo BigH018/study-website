@@ -9,7 +9,7 @@ export default function ProgressBar({ value, color, label, className = 'h-2' }: 
   const pct = Math.round(Math.max(0, Math.min(1, value)) * 100);
   return (
     <div
-      className={`w-full overflow-hidden rounded-full bg-slate-200 ${className}`}
+      className={`w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-700 ${className}`}
       role="progressbar"
       aria-valuenow={pct}
       aria-valuemin={0}

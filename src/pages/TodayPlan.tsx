@@ -54,14 +54,14 @@ export default function TodayPlan() {
         <section className="mb-4 rounded-2xl bg-brand-700 p-5 text-white">
           <p className="text-lg font-semibold">Full mock exam today</p>
           <p className="text-brand-100">150 questions in exam proportions. Treat it like the real thing.</p>
-          <Link to="/mock" className="mt-3 inline-flex min-h-11 items-center rounded-xl bg-white px-5 font-semibold text-brand-800">Go to mock exam</Link>
+          <Link to="/mock" className="mt-3 inline-flex min-h-11 items-center rounded-xl bg-white dark:bg-slate-900 px-5 font-semibold text-brand-800 dark:text-brand-200">Go to mock exam</Link>
         </section>
       )}
 
       {sessionToday ? (
-        <section className="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200">
+        <section className="rounded-2xl bg-white dark:bg-slate-900 p-5 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
           {sessionToday.index >= sessionToday.itemIds.length ? (
-            <p className="font-semibold text-green-700">Today’s plan is complete ✓</p>
+            <p className="font-semibold text-green-700 dark:text-green-400">Today’s plan is complete ✓</p>
           ) : (
             <p className="font-semibold">In progress: {sessionToday.index} / {sessionToday.itemIds.length}</p>
           )}
@@ -70,19 +70,19 @@ export default function TodayPlan() {
           </button>
         </section>
       ) : plan.blocks.length ? (
-        <section className="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200">
+        <section className="rounded-2xl bg-white dark:bg-slate-900 p-5 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
           <ol className="space-y-3">
             {plan.blocks.map((b, i) => (
               <li key={b.id} className="flex gap-3">
-                <span className="grid size-8 shrink-0 place-items-center rounded-full bg-brand-50 font-bold text-brand-800">{i + 1}</span>
+                <span className="grid size-8 shrink-0 place-items-center rounded-full bg-brand-50 dark:bg-brand-950/50 font-bold text-brand-800 dark:text-brand-200">{i + 1}</span>
                 <div>
-                  <p className="font-semibold">{b.label} <span className="font-normal text-slate-500">· {b.items.length}</span></p>
-                  <p className="text-sm text-slate-600">{b.detail}</p>
+                  <p className="font-semibold">{b.label} <span className="font-normal text-slate-500 dark:text-slate-400">· {b.items.length}</span></p>
+                  <p className="text-sm text-slate-600 dark:text-slate-300">{b.detail}</p>
                 </div>
               </li>
             ))}
           </ol>
-          <p className="mt-4 text-sm text-slate-500">About {plan.estMinutes} min. Your place is saved as you go.</p>
+          <p className="mt-4 text-sm text-slate-500 dark:text-slate-400">About {plan.estMinutes} min. Your place is saved as you go.</p>
           <button type="button" onClick={start} className="mt-3 min-h-12 w-full rounded-xl bg-brand-700 text-lg font-semibold text-white">Start today’s plan</button>
         </section>
       ) : (

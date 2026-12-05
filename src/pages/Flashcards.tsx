@@ -63,7 +63,7 @@ export default function Flashcards() {
         options={[{ id: 'all', label: 'All' }, { id: 'due', label: 'Due' }, { id: 'new', label: 'New' }]} />
       <button type="button" disabled={!deck.length}
         onClick={() => { update((p) => startSession(p, 'flashcards', deck.map((c) => `f:${c.id}`))); setRunning(true); }}
-        className="mt-6 min-h-12 w-full rounded-xl bg-brand-700 text-lg font-semibold text-white disabled:bg-slate-300">
+        className="mt-6 min-h-12 w-full rounded-xl bg-brand-700 text-lg font-semibold text-white disabled:bg-slate-300 dark:disabled:bg-slate-700">
         Study {deck.length} card{deck.length === 1 ? '' : 's'}
       </button>
     </div>

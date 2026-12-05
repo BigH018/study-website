@@ -1,4 +1,6 @@
-# CST Exam Prep
+<img src="public/brand/logo-96.webp" width="72" align="left" alt="">
+
+# BigH Study Tool
 
 **A free study site for the NBSTSA Certified Surgical Technologist (CST) exam**, built for one student with about 18 days to go. It uses spaced repetition, exam-weighted practice, realistic mock exams, and an honest readiness estimate against the real pass mark of **98 / 150**.
 
@@ -191,6 +193,10 @@ The site is designed for a **desktop browser** and a **13" iPad Pro in Safari**,
 | Flashcards | **Space** = flip · **1–4** = Again / Hard / Good / Easy |
 | Mock exam | **1–4 / A–D** · **← →** move · **Enter** next · **F** flag · **N** navigator |
 | Explain It | **1 / 2 / 3** = Got it / Partly / Missed it |
+
+**Dark mode.** Tap the moon / sun in the top bar to switch. **Settings → Appearance** also has *Match device*, which follows the PC's or iPad's own light/dark setting. The choice is saved on each device.
+
+![Dark mode on desktop](docs/images/practice-desktop-dark.png)
 
 **iPad.** All gestures work with touch **and Apple Pencil**: swipe flashcards, drag in Match & Sort, or tap to place. Tip: in Safari, use **Share → Add to Home Screen** to open it like an app.
 

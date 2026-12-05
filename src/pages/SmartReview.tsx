@@ -57,9 +57,9 @@ export default function SmartReview() {
       )}
 
       {due.length ? (
-        <section className="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200">
-          <p className="text-3xl font-bold">{due.length} <span className="text-lg font-semibold text-slate-600">due today</span></p>
-          <p className="mt-1 text-slate-600">{dueQ} question{dueQ === 1 ? '' : 's'} · {dueF} flashcard{dueF === 1 ? '' : 's'}</p>
+        <section className="rounded-2xl bg-white dark:bg-slate-900 p-5 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
+          <p className="text-3xl font-bold">{due.length} <span className="text-lg font-semibold text-slate-600 dark:text-slate-300">due today</span></p>
+          <p className="mt-1 text-slate-600 dark:text-slate-300">{dueQ} question{dueQ === 1 ? '' : 's'} · {dueF} flashcard{dueF === 1 ? '' : 's'}</p>
           <button type="button" onClick={() => { update((p) => startSession(p, 'review', due)); setRunning(true); }}
             className="mt-4 min-h-12 w-full rounded-xl bg-brand-700 text-lg font-semibold text-white">Start review</button>
         </section>
@@ -71,14 +71,14 @@ export default function SmartReview() {
       )}
 
       <h2 className="mt-6 mb-2 text-lg font-semibold">Your Leitner boxes</h2>
-      <div className="overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-slate-200">
+      <div className="overflow-hidden rounded-2xl bg-white dark:bg-slate-900 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
         <table className="w-full text-left text-[15px]">
-          <thead className="bg-slate-50"><tr><th className="px-3 py-2">Box</th><th className="px-3 py-2">Reviewed</th><th className="px-3 py-2 text-right">Questions</th><th className="px-3 py-2 text-right">Cards</th></tr></thead>
+          <thead className="bg-slate-50 dark:bg-slate-800/60"><tr><th className="px-3 py-2">Box</th><th className="px-3 py-2">Reviewed</th><th className="px-3 py-2 text-right">Questions</th><th className="px-3 py-2 text-right">Cards</th></tr></thead>
           <tbody>
             {([1, 2, 3, 4, 5] as Box[]).map((b) => (
-              <tr key={b} className="border-t border-slate-100">
+              <tr key={b} className="border-t border-slate-100 dark:border-slate-800">
                 <td className="px-3 py-2 font-semibold">{b === 5 ? '5 ✓' : b}</td>
-                <td className="px-3 py-2 text-slate-600">{b === 5 ? 'Mastered' : LEITNER_INTERVALS[b as 1] === 0 ? 'Same day' : `Every ${LEITNER_INTERVALS[b as 1]} day${LEITNER_INTERVALS[b as 1] === 1 ? '' : 's'}`}</td>
+                <td className="px-3 py-2 text-slate-600 dark:text-slate-300">{b === 5 ? 'Mastered' : LEITNER_INTERVALS[b as 1] === 0 ? 'Same day' : `Every ${LEITNER_INTERVALS[b as 1]} day${LEITNER_INTERVALS[b as 1] === 1 ? '' : 's'}`}</td>
                 <td className="px-3 py-2 text-right">{boxes.q[b - 1]}</td>
                 <td className="px-3 py-2 text-right">{boxes.f[b - 1]}</td>
               </tr>
@@ -86,7 +86,7 @@ export default function SmartReview() {
           </tbody>
         </table>
       </div>
-      <p className="mt-3 text-sm text-slate-500">Wrong → back to box 1. Right → up one box. Only answers marked “Sure” can reach Mastered; a correct guess doesn’t move up.</p>
+      <p className="mt-3 text-sm text-slate-500 dark:text-slate-400">Wrong → back to box 1. Right → up one box. Only answers marked “Sure” can reach Mastered; a correct guess doesn’t move up.</p>
     </div>
   );
 }

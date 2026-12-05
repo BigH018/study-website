@@ -91,7 +91,7 @@ export function parseImport(text: string): { ok: true; progress: Progress; summa
   const obj = raw as Record<string, unknown>;
   const inner = obj.app === EXPORT_APP ? obj.progress : obj;
   if (!inner || typeof inner !== 'object' || !('questions' in inner) || typeof (inner as Progress).questions !== 'object') {
-    return { ok: false, error: 'That file is not a CST Prep progress export.' };
+    return { ok: false, error: 'That file is not a BigH Study Tool progress export.' };
   }
   const progress = migrate(inner);
   return { ok: true, progress, summary: { ...summarize(progress), exportedAt: typeof obj.exportedAt === 'string' ? obj.exportedAt : undefined } };

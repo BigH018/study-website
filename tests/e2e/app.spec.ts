@@ -76,6 +76,25 @@ test.describe('layout', () => {
     else expect(side.y).toBeGreaterThan(opt.y + opt.height - 5);
   });
 
+  test('branding: site name and logo; dark mode toggles, persists across reload, and Settings can match the device', async ({ page }) => {
+    await page.emulateMedia({ colorScheme: 'light' });
+    await page.goto('/#/');
+    await expect(page).toHaveTitle('BigH Study Tool');
+    await expect(page.locator('aside').getByText('BigH Study Tool')).toBeVisible();
+    await expect(page.locator('aside img[src*="brand/logo"]')).toBeVisible();
+    const html = page.locator('html');
+    await expect(html).not.toHaveClass(/dark/);
+    await page.getByRole('button', { name: 'Switch to dark mode' }).click();
+    await expect(html).toHaveClass(/dark/);
+    await page.reload();
+    await expect(html).toHaveClass(/dark/); // applied before React mounts (index.html script)
+    await page.goto('/#/settings');
+    await page.getByRole('radio', { name: 'Match device' }).click();
+    await expect(html).not.toHaveClass(/dark/); // device is light
+    await page.emulateMedia({ colorScheme: 'dark' });
+    await expect(html).toHaveClass(/dark/); // follows the device live
+  });
+
   test('dashboard coverage banner shows only while some category is coming soon', async ({ page }) => {
     await page.goto('/#/');
     await expect(page.getByText(/^(Live|Coming soon)$/).first()).toBeVisible(); // category cards loaded

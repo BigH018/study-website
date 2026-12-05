@@ -65,7 +65,7 @@ function ensureSpace(doc: Doc, needed: number) {
 }
 
 function newDoc(title: string): Doc {
-  const doc = new PDFDocument({ size: 'LETTER', margins: M, bufferPages: true, info: { Title: title, Author: 'CST Study', Subject: 'CST exam study workbook' }, pdfVersion: '1.7' });
+  const doc = new PDFDocument({ size: 'LETTER', margins: M, bufferPages: true, info: { Title: title, Author: 'BigH Study Tool', Subject: 'CST exam study workbook' }, pdfVersion: '1.7' });
   for (const [k, path] of Object.entries(F)) doc.registerFont(k, path);
   doc.font('regular').fillColor(INK);
   return doc;
@@ -198,7 +198,7 @@ async function questionWorkbook(cat: CategoryConfig, qs: Question[], date: strin
   write(doc, 'Answer key', 'bold', 18, { x: M.left, width: WIDTH });
   doc.moveDown(0.8);
   sorted.forEach((q, i) => answerBlock(doc, i + 1, q));
-  decorate(doc, `CST Study · ${cat.name} · Question workbook`, cat.color);
+  decorate(doc, `BigH Study Tool · ${cat.name} · Question workbook`, cat.color);
   const pages = await finish(doc, file);
   return { title, file, kind: 'questions', category: cat.id, pages, bytes: statSync(join(OUT, file)).size, generatedAt: date };
 }
@@ -327,7 +327,7 @@ async function notesPdf(cat: CategoryConfig, md: string, date: string): Promise<
   ]);
   doc.addPage();
   renderBlocks(doc, tree.children ?? [], cat.color);
-  decorate(doc, `CST Study · ${cat.name} · Study notes`, cat.color);
+  decorate(doc, `BigH Study Tool · ${cat.name} · Study notes`, cat.color);
   const pages = await finish(doc, file);
   return { title, file, kind: 'notes', category: cat.id, pages, bytes: statSync(join(OUT, file)).size, generatedAt: date };
 }
@@ -367,7 +367,7 @@ async function mockPdf(n: number, qs: Question[], date: string): Promise<Manifes
   write(doc, 'Answer key', 'bold', 18, { x: M.left, width: WIDTH });
   doc.moveDown(0.8);
   qs.forEach((q, i) => answerBlock(doc, i + 1, q, CATEGORY_BY_ID[q.category].name));
-  decorate(doc, `CST Study · Mock exam ${n}`, '#0f766e');
+  decorate(doc, `BigH Study Tool · Mock exam ${n}`, '#0f766e');
   const pages = await finish(doc, file);
   return { title, file, kind: 'mock', category: null, pages, bytes: statSync(join(OUT, file)).size, generatedAt: date };
 }

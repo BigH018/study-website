@@ -117,40 +117,40 @@ export default function MatchGame({ set, onFirstCheck }: Props) {
     <DndContext sensors={sensors} onDragEnd={onDragEnd}>
       <div className="space-y-4 @4xl:grid @4xl:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] @4xl:items-start @4xl:gap-6 @4xl:space-y-0">
         <div className="space-y-2 @4xl:sticky @4xl:top-20">
-        <Drop id={POOL} className="min-h-16 rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50 p-3"
+        <Drop id={POOL} className="min-h-16 rounded-2xl border-2 border-dashed border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-800/60 p-3"
           onTap={() => selected && targetOf(selected) && move(selected, null)}>
           {pool.length ? <div className="flex flex-wrap gap-2">{pool.map(chip)}</div>
-            : <p className="py-2 text-center text-sm text-slate-500">{checked ? '' : 'All placed. Check your answers below.'}</p>}
+            : <p className="py-2 text-center text-sm text-slate-500 dark:text-slate-400">{checked ? '' : 'All placed. Check your answers below.'}</p>}
         </Drop>
-        <p className="text-center text-xs text-slate-500">Drag a card onto its match (mouse, finger or Pencil), or tap a card then tap where it goes.</p>
+        <p className="text-center text-xs text-slate-500 dark:text-slate-400">Drag a card onto its match (mouse, finger or Pencil), or tap a card then tap where it goes.</p>
         </div>
         <div className="space-y-4">
 
         <div className={set.kind === 'sort' ? 'grid gap-3 sm:grid-cols-2' : 'space-y-2'}>
           {targets.map((t) => (
             <Drop key={t.id} id={t.id} onTap={() => selected && move(selected, t.id)}
-              className={`rounded-2xl border-2 bg-white p-3 transition-colors ${selected ? 'border-brand-600 bg-brand-50/40' : 'border-slate-200'}`}
+              className={`rounded-2xl border-2 bg-white dark:bg-slate-900 p-3 transition-colors ${selected ? 'border-brand-600 dark:border-brand-400 bg-brand-50/40 dark:bg-brand-950/30' : 'border-slate-200 dark:border-slate-700'}`}
               style={{ borderLeft: `6px solid ${color(t.id)}` }}>
               <p className="mb-2 font-semibold" style={{ color: set.kind === 'sort' ? color(t.id) : undefined }}>{t.label}</p>
               <div className={`flex flex-wrap content-start gap-2 ${set.kind === 'sort' ? 'min-h-28' : 'min-h-12'}`}>
                 {inTarget(t.id).map(chip)}
-                {!inTarget(t.id).length && <span className="self-center text-sm text-slate-400">{set.kind === 'match' ? 'Drop the match here' : 'Drop items here'}</span>}
+                {!inTarget(t.id).length && <span className="self-center text-sm text-slate-400 dark:text-slate-500">{set.kind === 'match' ? 'Drop the match here' : 'Drop items here'}</span>}
               </div>
             </Drop>
           ))}
         </div>
 
         {checked ? (
-          <div className="rounded-2xl bg-white p-4 text-center ring-1 ring-slate-200">
+          <div className="rounded-2xl bg-white dark:bg-slate-900 p-4 text-center ring-1 ring-slate-200 dark:ring-slate-700">
             <p className="text-lg font-semibold">{right} / {pieces.length} correct{firstScore != null && firstScore !== Math.round((right / pieces.length) * 100) ? ` (first try ${firstScore}%)` : ''}</p>
             <div className="mt-3 flex gap-2">
               {right < pieces.length && <button type="button" onClick={retry} className="min-h-12 flex-1 rounded-xl bg-brand-700 font-semibold text-white">Fix the wrong ones</button>}
-              <button type="button" onClick={reset} className="min-h-12 flex-1 rounded-xl border border-slate-300 bg-white font-semibold text-slate-700">Play again</button>
+              <button type="button" onClick={reset} className="min-h-12 flex-1 rounded-xl border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 font-semibold text-slate-700 dark:text-slate-300">Play again</button>
             </div>
           </div>
         ) : (
           <button type="button" disabled={!allPlaced} onClick={check}
-            className="min-h-12 w-full rounded-xl bg-brand-700 text-lg font-semibold text-white disabled:bg-slate-300">
+            className="min-h-12 w-full rounded-xl bg-brand-700 text-lg font-semibold text-white disabled:bg-slate-300 dark:disabled:bg-slate-700">
             {allPlaced ? 'Check' : `Place ${pool.length} more`}
           </button>
         )}
@@ -163,7 +163,7 @@ export default function MatchGame({ set, onFirstCheck }: Props) {
 function Drop({ id, children, className, style, onTap }: { id: string; children: ReactNode; className?: string; style?: CSSProperties; onTap: () => void }) {
   const { setNodeRef, isOver } = useDroppable({ id });
   return (
-    <div ref={setNodeRef} onClick={onTap} className={`${className} ${isOver ? 'ring-2 ring-brand-600' : ''}`} style={style}>
+    <div ref={setNodeRef} onClick={onTap} className={`${className} ${isOver ? 'ring-2 ring-brand-600 dark:ring-brand-400' : ''}`} style={style}>
       {children}
     </div>
   );
@@ -173,9 +173,9 @@ function PieceChip({ piece, selected, status, disabled, onTap }: {
   piece: Piece; selected: boolean; status?: 'right' | 'wrong'; disabled: boolean; onTap: () => void;
 }) {
   const { attributes, listeners, setNodeRef, transform, isDragging } = useDraggable({ id: piece.id, disabled });
-  const tone = status === 'right' ? 'border-green-600 bg-green-50 text-green-900'
-    : status === 'wrong' ? 'border-red-500 bg-red-50 text-red-800'
-    : selected ? 'border-brand-700 bg-brand-700 text-white' : 'border-slate-300 bg-white text-slate-800';
+  const tone = status === 'right' ? 'border-green-600 dark:border-green-500 bg-green-50 dark:bg-green-950/40 text-green-900 dark:text-green-200'
+    : status === 'wrong' ? 'border-red-500 bg-red-50 dark:bg-red-950/40 text-red-800 dark:text-red-300'
+    : selected ? 'border-brand-700 dark:border-brand-400 bg-brand-700 text-white' : 'border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200';
   return (
     <button ref={setNodeRef} type="button" {...attributes} {...listeners}
       onClick={(e) => { e.stopPropagation(); onTap(); }}

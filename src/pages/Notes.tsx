@@ -17,7 +17,7 @@ const components: Components = {
         {children}
       </Link>
     ) : (
-      <a href={href} target="_blank" rel="noreferrer" className="text-brand-700 underline">{children}</a>
+      <a href={href} target="_blank" rel="noreferrer" className="text-brand-700 dark:text-brand-300 underline">{children}</a>
     ),
   table: ({ children }) => (
     <div className="table-wrap"><table>{children}</table></div>
@@ -33,9 +33,9 @@ export default function Notes() {
       <PageHeader title={mode.title} method={mode.method}>{mode.blurb}</PageHeader>
       <div className="grid gap-3 sm:grid-cols-2 @4xl:grid-cols-3">
         {CATEGORIES.map((c) => (
-          <Link key={c.id} to={`/notes/${c.id}`} className="flex min-h-16 items-center gap-3 rounded-2xl border-l-[6px] bg-white p-4 shadow-sm ring-1 ring-slate-200 hover:shadow-md" style={{ borderLeftColor: c.color }}>
+          <Link key={c.id} to={`/notes/${c.id}`} className="flex min-h-16 items-center gap-3 rounded-2xl border-l-[6px] bg-white dark:bg-slate-900 p-4 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700 hover:shadow-md" style={{ borderLeftColor: c.color }}>
             <span className="flex-1 font-semibold">{c.name}</span>
-            {!hasNotes(c.id) && <span className="text-xs text-slate-400">soon</span>}
+            {!hasNotes(c.id) && <span className="text-xs text-slate-400 dark:text-slate-500">soon</span>}
           </Link>
         ))}
       </div>
@@ -49,7 +49,7 @@ function NotesPage({ cat }: { cat: keyof typeof CATEGORY_BY_ID }) {
   if (loading) return <Loading />;
   return (
     <div className="mx-auto max-w-4xl">
-      <Link to="/notes" className="text-sm font-medium text-brand-700">← All notes</Link>
+      <Link to="/notes" className="text-sm font-medium text-brand-700 dark:text-brand-300">← All notes</Link>
       <div className="mt-2 mb-4 h-1.5 w-16 rounded-full" style={{ backgroundColor: c.color }} />
       {md ? (
         <div className="notes"><ReactMarkdown remarkPlugins={[remarkGfm]} components={components}>{md}</ReactMarkdown></div>

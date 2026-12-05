@@ -62,9 +62,9 @@ export default function ExplainIt() {
     return (
       <div>
         <div className="mb-3 flex items-center gap-3">
-          <button type="button" onClick={() => setRunning(false)} className="min-h-11 shrink-0 rounded-lg px-2 text-sm font-medium text-slate-600 hover:bg-slate-100">Save &amp; exit</button>
+          <button type="button" onClick={() => setRunning(false)} className="min-h-11 shrink-0 rounded-lg px-2 text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">Save &amp; exit</button>
           <ProgressBar value={pos / session.itemIds.length} label="Session progress" />
-          <span className="shrink-0 text-sm text-slate-600">{pos + 1} / {session.itemIds.length}</span>
+          <span className="shrink-0 text-sm text-slate-600 dark:text-slate-300">{pos + 1} / {session.itemIds.length}</span>
         </div>
         {q ? (
           <ExplainItem key={pos} q={q} draft={session.answers[String(pos)]?.text ?? ''}
@@ -85,7 +85,7 @@ export default function ExplainIt() {
         <ContinueBanner label="Unfinished Explain It session" pos={session.index} total={session.itemIds.length}
           onContinue={() => setRunning(true)} onDiscard={() => update((p) => endSession(p, 'explain'))} />
       )}
-      <ol className="mb-5 list-decimal space-y-1 pl-5 text-slate-700">
+      <ol className="mb-5 list-decimal space-y-1 pl-5 text-slate-700 dark:text-slate-300">
         <li>Read the question. The correct answer is highlighted.</li>
         <li>Type <strong>why</strong> it’s right, in your own words.</li>
         <li>Compare with the model explanation and mark yourself honestly.</li>
@@ -93,7 +93,7 @@ export default function ExplainIt() {
       <CategoryPicker value={cat} onChange={setCat} mixedLabel="All categories" />
       <button type="button" disabled={!pool.length}
         onClick={() => { update((p) => startSession(p, 'explain', pick(pool, p).map((q) => q.id))); setRunning(true); }}
-        className="mt-6 min-h-12 w-full rounded-xl bg-brand-700 text-lg font-semibold text-white disabled:bg-slate-300">
+        className="mt-6 min-h-12 w-full rounded-xl bg-brand-700 text-lg font-semibold text-white disabled:bg-slate-300 dark:disabled:bg-slate-700">
         Start {Math.min(SESSION_SIZE, pool.length)} questions
       </button>
     </div>
@@ -116,24 +116,24 @@ function ExplainItem({ q, draft, onDraft, onMark }: {
         <div>
           <label htmlFor="why" className="mb-1 block font-semibold">Why is the highlighted answer correct?</label>
           <textarea id="why" value={text} rows={4} onChange={(e) => setText(e.target.value)} onBlur={() => onDraft(text)}
-            placeholder="Explain it as if teaching a classmate…" className="w-full rounded-xl border border-slate-300 p-3 text-[16px]" />
+            placeholder="Explain it as if teaching a classmate…" className="w-full rounded-xl border border-slate-300 dark:border-slate-600 p-3 text-[16px]" />
           <button type="button" disabled={text.trim().length < MIN_CHARS} onClick={() => { onDraft(text); setRevealed(true); }}
-            className="mt-2 min-h-12 w-full rounded-xl bg-brand-700 font-semibold text-white disabled:bg-slate-300">
+            className="mt-2 min-h-12 w-full rounded-xl bg-brand-700 font-semibold text-white disabled:bg-slate-300 dark:disabled:bg-slate-700">
             {text.trim().length < MIN_CHARS ? `Write a little more (${MIN_CHARS - text.trim().length} more characters)` : 'Compare with the model answer'}
           </button>
         </div>
       ) : (
         <div className="space-y-3">
-          <div className="rounded-xl bg-white p-4 ring-1 ring-slate-200">
-            <p className="text-sm font-semibold text-slate-500">Your explanation</p>
+          <div className="rounded-xl bg-white dark:bg-slate-900 p-4 ring-1 ring-slate-200 dark:ring-slate-700">
+            <p className="text-sm font-semibold text-slate-500 dark:text-slate-400">Your explanation</p>
             <p className="mt-1 whitespace-pre-wrap">{text}</p>
           </div>
           <p className="font-semibold">How did your explanation compare?</p>
           <ShortcutHint items={[['1', 'got it'], ['2', 'partly'], ['3', 'missed it']]} />
           <div className="grid grid-cols-3 gap-2">
-            <button type="button" onClick={() => onMark('got')} className="min-h-12 rounded-xl border-2 border-green-600 bg-white font-semibold text-green-800">Got it</button>
-            <button type="button" onClick={() => onMark('partly')} className="min-h-12 rounded-xl border-2 border-amber-500 bg-white font-semibold text-amber-800">Partly</button>
-            <button type="button" onClick={() => onMark('missed')} className="min-h-12 rounded-xl border-2 border-red-500 bg-white font-semibold text-red-700">Missed it</button>
+            <button type="button" onClick={() => onMark('got')} className="min-h-12 rounded-xl border-2 border-green-600 dark:border-green-500 bg-white dark:bg-slate-900 font-semibold text-green-800 dark:text-green-300">Got it</button>
+            <button type="button" onClick={() => onMark('partly')} className="min-h-12 rounded-xl border-2 border-amber-500 bg-white dark:bg-slate-900 font-semibold text-amber-800 dark:text-amber-300">Partly</button>
+            <button type="button" onClick={() => onMark('missed')} className="min-h-12 rounded-xl border-2 border-red-500 bg-white dark:bg-slate-900 font-semibold text-red-700 dark:text-red-300">Missed it</button>
           </div>
           <div className="flex justify-end"><ReportButton itemId={q.id} itemType="question" /></div>
         </div>

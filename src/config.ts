@@ -2,6 +2,9 @@
 import type { Box, CategoryId, ISODate, MockTimerMode, Settings } from './types';
 
 /** Default exam date. A date chosen in Settings overrides it — always use effectiveExamDate(). */
+/** Site name shown in the app (Harry, 2026-12-05). The exam itself is still the CST. */
+export const SITE_NAME = 'BigH Study Tool';
+
 export const EXAM_DATE: ISODate = '2026-12-23';
 export const STUDY_START_DATE: ISODate = '2026-12-05';
 

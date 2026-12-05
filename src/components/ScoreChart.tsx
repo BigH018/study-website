@@ -16,17 +16,17 @@ export default function ScoreChart({ mocks }: { mocks: MockResult[] }) {
     <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label={`Mock scores: ${pts.map((p) => p.v).join(', ')} out of ${SCORED_QUESTIONS}`}>
       {[0, 50, 100, 150].map((v) => (
         <g key={v}>
-          <line x1={L} x2={W - R} y1={yOf(v)} y2={yOf(v)} stroke="#e2e8f0" />
-          <text x={L - 6} y={yOf(v) + 4} textAnchor="end" fontSize="10" fill="#64748b">{v}</text>
+          <line x1={L} x2={W - R} y1={yOf(v)} y2={yOf(v)} className="stroke-slate-200 dark:stroke-slate-700" />
+          <text x={L - 6} y={yOf(v) + 4} textAnchor="end" fontSize="10" className="fill-slate-500 dark:fill-slate-400">{v}</text>
         </g>
       ))}
-      <line x1={L} x2={W - R} y1={yOf(PASS_MARK)} y2={yOf(PASS_MARK)} stroke="#0f172a" strokeDasharray="4 3" />
-      <text x={W - R} y={yOf(PASS_MARK) - 4} textAnchor="end" fontSize="10" fill="#0f172a">pass {PASS_MARK}</text>
-      {pts.length > 1 && <polyline points={pts.map((p) => `${p.x},${p.y}`).join(' ')} fill="none" stroke="#0f766e" strokeWidth="2.5" />}
+      <line x1={L} x2={W - R} y1={yOf(PASS_MARK)} y2={yOf(PASS_MARK)} className="stroke-slate-900 dark:stroke-slate-200" strokeDasharray="4 3" />
+      <text x={W - R} y={yOf(PASS_MARK) - 4} textAnchor="end" fontSize="10" className="fill-slate-900 dark:fill-slate-200">pass {PASS_MARK}</text>
+      {pts.length > 1 && <polyline points={pts.map((p) => `${p.x},${p.y}`).join(' ')} fill="none" className="stroke-brand-700 dark:stroke-brand-400" strokeWidth="2.5" />}
       {pts.map((p, i) => (
         <g key={i}>
-          <circle cx={p.x} cy={p.y} r="4.5" fill={p.pass ? '#16a34a' : '#dc2626'} stroke="#fff" strokeWidth="1.5" />
-          <text x={p.x} y={H - 8} textAnchor="middle" fontSize="10" fill="#64748b">{p.d}</text>
+          <circle cx={p.x} cy={p.y} r="4.5" fill={p.pass ? '#16a34a' : '#dc2626'} className="stroke-white dark:stroke-slate-900" strokeWidth="1.5" />
+          <text x={p.x} y={H - 8} textAnchor="middle" fontSize="10" className="fill-slate-500 dark:fill-slate-400">{p.d}</text>
         </g>
       ))}
     </svg>

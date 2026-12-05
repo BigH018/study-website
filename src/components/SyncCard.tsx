@@ -32,45 +32,45 @@ export default function SyncCard() {
   const signedIn = !!user && status !== 'signed-out';
 
   return (
-    <section className="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200" aria-labelledby="sync-heading">
+    <section className="rounded-2xl bg-white dark:bg-slate-900 p-5 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700" aria-labelledby="sync-heading">
       <h2 id="sync-heading" className="flex items-center gap-2 text-lg font-semibold">
-        <Icon name="cloud" className="size-6 text-brand-700" /> Sync across devices
+        <Icon name="cloud" className="size-6 text-brand-700 dark:text-brand-300" /> Sync across devices
       </h2>
       {!signedIn ? (
         <>
-          <p className="mt-1 text-slate-600">
+          <p className="mt-1 text-slate-600 dark:text-slate-300">
             Sign in with Google to keep your progress the same on your computer and iPad. Optional: without signing in,
             progress stays on this device.
           </p>
           <button type="button" onClick={() => void signIn()} disabled={status === 'loading'}
-            className={`${btn} mt-3 inline-flex items-center gap-2 border border-slate-300 bg-white text-slate-800 disabled:text-slate-400`}>
+            className={`${btn} mt-3 inline-flex items-center gap-2 border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200 disabled:text-slate-400 dark:disabled:text-slate-500`}>
             <GoogleMark /> Sign in with Google
           </button>
-          <p className="mt-2 text-xs text-slate-500">
+          <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">
             Your progress is stored in your own private space; only your Google account can read it. Sign in with the same
             account on each device.
           </p>
         </>
       ) : (
         <>
-          <p className="mt-1 text-slate-700">
-            Signed in as <strong>{user.name || user.email}</strong>{user.name && user.email ? <span className="text-slate-500"> ({user.email})</span> : null}
+          <p className="mt-1 text-slate-700 dark:text-slate-300">
+            Signed in as <strong>{user.name || user.email}</strong>{user.name && user.email ? <span className="text-slate-500 dark:text-slate-400"> ({user.email})</span> : null}
           </p>
-          <p className="mt-1 flex items-center gap-2 text-sm text-slate-600" role="status">
+          <p className="mt-1 flex items-center gap-2 text-sm text-slate-600 dark:text-slate-300" role="status">
             <SyncDot status={status} /> {STATUS_TEXT[status]}
             {status === 'synced' && lastSyncedAt ? ` · ${timeAgo(lastSyncedAt)}` : ''}
           </p>
           <div className="mt-3 flex flex-wrap gap-2">
             <button type="button" onClick={syncNow} disabled={status === 'syncing'}
-              className={`${btn} border border-slate-300 text-slate-700 disabled:text-slate-400`}>Sync now</button>
-            <button type="button" onClick={() => void signOut()} className={`${btn} border border-slate-300 text-slate-700`}>Sign out</button>
+              className={`${btn} border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-300 disabled:text-slate-400 dark:disabled:text-slate-500`}>Sync now</button>
+            <button type="button" onClick={() => void signOut()} className={`${btn} border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-300`}>Sign out</button>
           </div>
-          <p className="mt-2 text-xs text-slate-500">
+          <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">
             Changes sync automatically a few seconds after you study. Signing out keeps your progress on this device.
           </p>
         </>
       )}
-      {error && <p className="mt-2 text-sm text-red-700" role="alert">{error}</p>}
+      {error && <p className="mt-2 text-sm text-red-700 dark:text-red-300" role="alert">{error}</p>}
     </section>
   );
 }

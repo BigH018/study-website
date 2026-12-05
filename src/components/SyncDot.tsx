@@ -1,9 +1,9 @@
 import type { SyncStatus } from '../hooks/useSync';
 
 const STATUS_DOT: Record<SyncStatus, string> = {
-  unavailable: 'bg-slate-300',
-  loading: 'bg-slate-400',
-  'signed-out': 'bg-slate-300',
+  unavailable: 'bg-slate-300 dark:bg-slate-700',
+  loading: 'bg-slate-400 dark:bg-slate-500',
+  'signed-out': 'bg-slate-300 dark:bg-slate-700',
   syncing: 'bg-sky-500',
   synced: 'bg-green-600',
   offline: 'bg-amber-500',

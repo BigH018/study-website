@@ -67,13 +67,13 @@ export default function StudyRunner({ sessionKey, mode, questions, cards, requeu
   return (
     <div>
       <div className="mb-3 flex items-center gap-3">
-        <button type="button" onClick={onExit} className="min-h-11 shrink-0 rounded-lg px-2 text-sm font-medium text-slate-600 hover:bg-slate-100" title="Your place is saved">
+        <button type="button" onClick={onExit} className="min-h-11 shrink-0 rounded-lg px-2 text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800" title="Your place is saved">
           Save &amp; exit
         </button>
         <ProgressBar value={pos / total} label="Session progress" />
-        <span className="shrink-0 text-sm font-medium text-slate-600">{pos + 1} / {total}</span>
+        <span className="shrink-0 text-sm font-medium text-slate-600 dark:text-slate-300">{pos + 1} / {total}</span>
       </div>
-      {block && <p className="mb-2 text-xs font-semibold tracking-wide text-brand-700 uppercase">{block.label}</p>}
+      {block && <p className="mb-2 text-xs font-semibold tracking-wide text-brand-700 dark:text-brand-300 uppercase">{block.label}</p>}
       {ref.startsWith('f:') ? (
         <CardItem key={`${pos}-${ref}`} card={cards.get(ref.slice(2))} onRate={(r) => update((p) => {
           rateFlashcard(p, ref.slice(2), r);
@@ -137,7 +137,7 @@ function QuestionItem({ q, seed, saved, onSubmit, onNext, isLast }: {
         ) : selected != null ? (
           <ConfidencePicker onPick={(c) => onSubmit(q, selected, c)} />
         ) : (
-          <p className="text-center text-sm text-slate-500">Choose an answer</p>
+          <p className="text-center text-sm text-slate-500 dark:text-slate-400">Choose an answer</p>
         )
       } />
   );

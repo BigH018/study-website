@@ -4,6 +4,7 @@ import { HashRouter } from 'react-router-dom'
 import App from './App.tsx'
 import { ProgressProvider } from './hooks/useProgress.ts'
 import { SyncProvider } from './hooks/useSync.ts'
+import { applyTheme, subscribeTheme } from './lib/theme.ts'
 import './index.css'
 
 // After a redeploy, an already-open tab may request a lazy chunk whose hashed filename no longer
@@ -18,6 +19,10 @@ window.addEventListener('vite:preloadError', (event) => {
     window.location.reload()
   }
 })
+
+// index.html already set the theme before paint; keep it in step with the OS setting and other tabs.
+applyTheme()
+subscribeTheme(() => {})
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

@@ -1,4 +1,4 @@
-# CLAUDE.md — CST Exam Study Site
+# CLAUDE.md — BigH Study Tool (CST exam study site)
 
 > **Resuming?** Read §12 "How to resume" first, then the roadmap in §10.
 > **Rule:** at the end of every roadmap step, and before ending any session, update this file: tick tasks (§10), update the file map (§4), content counts (§10), known issues (§11) and the next step (§12). Never let it go stale.
@@ -8,6 +8,7 @@
 
 ## 1. Project overview
 
+- **Name:** **BigH Study Tool** (Harry, 2026-12-05; was "CST Prep"). `SITE_NAME` in `src/config.ts`; the logo is Harry's chibi artwork (`components/Logo.tsx`). The exam is still referred to as the CST.
 - **What:** a free study website (a personal study tool, not a product) for one person (Harry's friend) preparing for the **NBSTSA Certified Surgical Technologist (CST)** exam.
 - **Exam date:** `src/config.ts` `EXAM_DATE` (default **2026-12-23**) is the default. If the friend picks a date in Settings (`progress.settings.examDate`), that **overrides** it. The **effective exam date** (`getExamDate(progress)` = override ?? default) is what the countdown, Daily Plan and readiness all use. Never read `EXAM_DATE` directly in UI code. The project started on 2026-12-05, leaving about 18 days of study.
 - **Goal:** pass the CST, i.e. **≥ 98 correct of 150 scored questions**. Every feature serves that goal: maximise retention of exam-weighted content in 18 days.
@@ -59,6 +60,7 @@ Yellow is light, so it needs dark text when used as a background. All category c
 | **`base: './'` in vite.config.ts** | Relative asset paths work under any repo name (`user.github.io/<anything>/`) because HashRouter never changes the real path. No repo name is hard-coded. Verify in Stage 5 with `npm run build && npm run preview`. |
 | **localStorage** via the `useProgress` hook | No backend or accounts, works offline once loaded. Wrapped in try/catch (private mode, quota). Schema is versioned with `migrate()`. |
 | **Lazy-loaded content** (`import.meta.glob(..., { import: 'default' })` → dynamic `import()`) | Each category's JSON is its own chunk, so the first paint stays small even with about 1500 questions. |
+| **Dark mode: Tailwind class variant** (`@custom-variant dark (&:where(.dark, .dark *))` in index.css) | `.dark` on `<html>` is set by `lib/theme.ts` (System / Light / Dark, per device in `localStorage['cst-theme']`, not synced) and by an inline script in index.html before first paint (no white flash). Every light colour class has a `dark:` twin next to it (see §9). |
 | **react-markdown + remark-gfm** | Renders `src/notes/*.md`, including comparison tables. |
 | **Charts are hand-rolled SVG** | One small line chart (mock scores) doesn't justify a charting library. |
 | **Drag-and-drop:** `@dnd-kit/core` PointerSensor (mouse, touch **and Apple Pencil**, via pointer events) + KeyboardSensor, plus a **tap-to-select, tap-to-place** fallback | Works the same with mouse, finger and Pencil in Safari. Tapping is always available. |
@@ -81,7 +83,7 @@ README.md                         ✅ public-facing overview (Harry, 2026-12-05)
                                      with screenshots, scheduling, shortcuts, progress/privacy, accuracy process, dev commands. No AI mentions.
                                      **Update the "What's covered" table whenever a category goes live.**
 pictures/                         ✅ Harry's own images (bought from the artist; OK to publish): ico.ico + miraikitsu-chibi-gojo.jpg.
-                                     For the website rebrand (§10 roadmap, last step). Not used by the site yet
+                                     Originals only; the site uses the derived files in public/ (favicon.ico, brand/)
 docs/images/*.png                 ✅ README screenshots, taken from the LIVE site with Playwright (desktop 1440×900 Chromium, iPad WebKit)
 .gitignore                        ✅ node_modules, dist*, .env*, OS files, content-batches/, firebase-config.txt
 .env.example                      ✅ the 4 VITE_FIREBASE_* names (committed, empty)
@@ -102,9 +104,12 @@ tsconfig.json                     ✅ project references → app / node / script
 tsconfig.app.json                 ✅ src/ (bundler resolution, strict-ish linting flags)
 tsconfig.node.json                ✅ vite.config.ts
 tsconfig.scripts.json             ✅ scripts/*.ts (node types, bundler resolution; imports src/config + eco)
-index.html                        ✅ Vite entry (noindex, viewport-fit, theme-color, favicon)
+index.html                        ✅ Vite entry (noindex, viewport-fit, theme-color, favicon, title "BigH Study Tool",
+                                     inline script that applies the saved theme before first paint)
 public/
-  favicon.svg                     ✅ original app icon (teal tick)
+  favicon.ico                     ✅ = pictures/ico.ico (32×32)
+  brand/                          ✅ from pictures/miraikitsu-chibi-gojo.jpg, cropped to the blue square: logo-96.webp,
+                                     logo-256.webp (header logo), apple-touch-icon.png (180, iPad home screen)
   svg/                            🔜 S3 original diagrams (instruments, sterilization flow, etc.)
   pdfs/                           ✅ GENERATED by `npm run pdfs` (gitignored; built in CI): cst-<cat>-questions.pdf and
                                      cst-<cat>-notes.pdf per live category, cst-mock-exam-{1,2,3}.pdf (once all categories are live),
@@ -171,6 +176,8 @@ src/
     answerMatch.ts                ✅ normalize, levenshtein, isClozeMatch (§6.7)
     dailyPlan.ts                  ✅ dueItems, buildDailyPlan (§6.11)
     sync.ts                       ✅ pure: stampChanges, markReplaced, mergeProgress, toSyncPayload, sameSyncedData (§6.17)
+    theme.ts                      ✅ browser-only: ThemePref (system/light/dark), get/set (localStorage 'cst-theme'), applyTheme
+                                     (.dark on <html> + theme-color meta), subscribeTheme (OS change, other tabs)
   sync/                           ✅ browser-only sync (§6.17)
     config.ts                     ✅ firebaseConfig from env, SYNC_AVAILABLE, SYNC_HINT_KEY ('cst-sync')
     client.ts                     ✅ LAZY (dynamic import): Firebase init, Google popup sign-in, pushMerged (transaction),
@@ -186,9 +193,11 @@ src/
     useAsync.ts                   ✅ tiny loader hook (deps must be primitives; loading is derived)
     useStudyTimer.ts              ✅ active study time → studyLog (mounted in Layout; off on /settings)
     useNow.ts                     ✅ ticking clock + formatDuration (mock timer)
+    useTheme.ts                   ✅ { pref, dark, setPref } via useSyncExternalStore
     useHotkeys.ts                 ✅ desktop shortcuts (ignores typing/dialogs/modifiers) + answerKeys() helper
   components/
-    Layout.tsx                    ✅ top bar (countdown + sync status link when signed in), sidebar ≥768px (desktop + iPad), legacy bottom tabs <768px; immersive during a mock
+    Logo.tsx, ThemeToggle.tsx     ✅ round artwork logo (sidebar + phone top bar); top-bar moon/sun light↔dark button
+    Layout.tsx                    ✅ top bar (countdown + sync status link when signed in + theme toggle), sidebar ≥768px (desktop + iPad), legacy bottom tabs <768px; immersive during a mock
     StudyRunner.tsx               ✅ resumable mixed q/f session runner (Practice, Review, Plan, Flashcards), summary screen
     QuestionCard.tsx              ✅ stem + options (display-order mapping), reveal with per-option rationales, showKey mode
     ConfidencePicker.tsx          ✅ Sure / Unsure / Guess (tapping submits)
@@ -216,7 +225,7 @@ src/
     MockExam.tsx                     setup (length, timer) → immersive runner: timer, navigator, flags, submit
     Results.tsx                      history + chart; detail: score vs pass, by-category, review/practice wrong
     Notes.tsx                        index + markdown render; "#/..." links become router buttons; tables scroll
-    Settings.tsx                     exam date, mock timer, daily new cap, sync card, export/import/reset, reports list + export
+    Settings.tsx                     appearance (Match device / Light / Dark), exam date, mock timer, daily new cap, sync card, export/import/reset, reports list + export
     Printables.tsx                   lists the PDFs from pdfs/manifest.json (workbooks, notes, mocks); links open in a new tab
 ```
 
@@ -522,6 +531,7 @@ else:
 - `useProgress()` is a React context provider holding `Progress`. Every mutation saves synchronously to localStorage (try/catch; on failure it shows a banner suggesting export). It also listens for `storage` events so multiple tabs stay in sync.
 - Study time: `useStudyTimer` adds seconds to `studyLog[today].seconds` while a study page is visible **and** there was input in the last 2 min. It flushes every 15 s and on `visibilitychange`.
 - Settings:
+  - Appearance: Match device (default) / Light / Dark. Device-local, never synced; the top-bar moon/sun button switches light↔dark in one tap.
   - Exam date override.
   - Daily new-question cap.
   - Mock timer: "Real pace (206 min)" / "Full 4 hours (240 min)" / "Untimed".
@@ -659,6 +669,7 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
   - Function components with typed props interfaces and Tailwind classes inline.
   - Tap targets are ≥ 44px (`min-h-11`), base text 16px+, max content width `max-w-2xl` on desktop.
   - Category colours come from `config.ts` (never hard-code).
+  - **Dark mode:** every light-theme colour class needs a `dark:` twin, e.g. `bg-white dark:bg-slate-900`, `text-slate-600 dark:text-slate-300`, `border-slate-200 dark:border-slate-700`, `bg-green-50 dark:bg-green-950/40`, `text-brand-700 dark:text-brand-300`. Solid buttons (`bg-brand-700 text-white`) need none. Give every border an explicit colour (Tailwind v4 defaults to currentColor, which glows in dark mode). No hex colours in components: use classes (`fill-*`, `stroke-*`). The 2026-12-05 conversion was done by a scratchpad codemod with this mapping; the rebrand commit shows it.
   - Keep state in pages and use components for presentation.
 - **Dates:** always use `lib/dates.ts` local-date helpers (`todayISO()`), never `toISOString().slice(0,10)` (UTC bug).
 - **How content is authored (used for Micro, reuse for every category):**
@@ -720,7 +731,7 @@ One ordered list. Work top to bottom: tick a step only when it is fully done, th
 5. [x] **Postoperative Procedures** (LIVE 2026-12-05, session 3: Harry said "go live"; independent review by 16 parallel reviewer subagents, all findings applied with `apply-review`, logged in docs/review-log.md, everything stamped `reviewed: 2026-12-05`) (120 Q). **Content written 2026-12-05 (session 3), routine step 1 done:** 120 Q (18/18 tasks; keys 30×4; difficulty 31/65/24), 78 cards, 40 cloze, 5 sets, full notes (6 sections). Generators `scripts/authoring/postop-*.mjs`. Reviewed and live.
 6. [x] **Administrative & Personnel** (LIVE 2026-12-05, session 3: Harry said "go live"; independent review by 16 parallel reviewer subagents, all findings applied with `apply-review`, logged in docs/review-log.md, everything stamped `reviewed: 2026-12-05`) (100 Q). **Content written 2026-12-05 (session 3), routine step 1 done:** 100 Q (13/13 tasks; keys 25×4; difficulty 26/55/19), 71 cards, 40 cloze, 5 sets, full notes (8 sections). Generators `scripts/authoring/admin-*.mjs`. Reviewed and live.
 7. [x] **Surgical Pharmacology** (LIVE 2026-12-05, session 3: Harry said "go live"; independent review by 16 parallel reviewer subagents, all findings applied with `apply-review`, logged in docs/review-log.md, everything stamped `reviewed: 2026-12-05`) (80 Q). **Content written 2026-12-05 (session 3), routine step 1 done:** 80 Q (5/5 codes; keys 20×4; difficulty 18/46/16), 84 cards, 40 cloze, 5 sets, full notes (5 sections). Generators `scripts/authoring/pharm-*.mjs`. Reviewed and live.
-8. [ ] **Website rebrand** (Harry, 2026-12-05): use Harry's images in `pictures/` (`ico.ico` → favicon, `miraikitsu-chibi-gojo.jpg` → branding imagery). Harry bought them from the artist and owns them, so they can be published. Agree the scope (name, colours, where the image appears) with Harry first; keep the category colours and AA contrast.
+8. [x] **Website rebrand** (done 2026-12-05, session 4; scope from Harry: his images as the logo, name **BigH Study Tool**, add dark mode). `ico.ico` → favicon; the artwork, cropped round, is the sidebar/top-bar logo and the iPad home-screen icon; name in the title, sidebar, PDF headers and README. Dark mode: Match device / Light / Dark (Settings → Appearance) plus a one-tap toggle in the top bar, no flash on load. Category colours and teal brand unchanged. Checked by screenshots of every mode in both themes (desktop + iPad portrait); new E2E test (4 projects).
 
 Running alongside the category steps: bring case walkthroughs up to about 10 in total (4 done) and add original SVG diagrams (`public/svg/`), each with the category it belongs to.
 
@@ -743,6 +754,7 @@ The 24 Stage 1 sample questions (and the sample cards, cloze, match sets and cas
 Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` lists questions per ECO task). **Reviewed:** all of Microbiology (80 Q, 84 cards, 43 cloze, 5 sets, notes) and all of Intraop (550 Q, 190 cards, 40 cloze, 6 sets, notes, CASE-001…004). Everything else is unreviewed and hidden on the live site (§6.15).
 
 ### Session log
+- **2026-12-05 (session 4):** **Rebrand done** (roadmap step 8): name BigH Study Tool, Harry's artwork as logo/favicon/home-screen icon, dark mode. Dark variants were added by a codemod (472 + 1 classes; first pass missed `@4xl:`-prefixed classes, caught in screenshots). Build, lint (1 old warning), 36 unit tests, E2E 59 pass / 17 skipped. README: new name/logo, dark-mode section, new dashboard screenshot + dark practice screenshot (the other README screenshots still show the old "CST Prep" sidebar label).
 - **2026-12-05 (session 3, cont.):** After sync, wrote **all remaining content** (unreviewed, hidden on the live site): Preop 200 Q, Anatomy 200, Equipment 180, Postop 120, Admin 100, Pharm 80 (bank now **1510/1510, 139/139 ECO codes**), plus cards, cloze, match/sort sets and full notes for each, one commit per batch. Lessons: drafts drift to key-longest 60–85% per batch, so every batch needs a length pass; shortening keys overshot into a key-shortest bias in Postop/Admin (fixed, and the validator now checks key-shortest too). Five near-duplicates of reviewed Micro questions were caught by `merge-batch` and replaced.
 - **2026-12-05 (session 3, scheduled autonomous run from 12:05):** Harry asked for autonomous work (no check-ins between tasks) through the roadmap. **Google sign-in + sync built** (§6.17) in 4 commits: merge groundwork (lib/sync.ts + 11 unit tests), Firebase client/engine/UI/workflow secrets, retry + emulator E2E suite, docs. Verified the Firebase project over REST before coding. Not pushed to activate: the live build has no secrets yet, so it is unchanged for the friend until Harry does §12 steps. Tooling notes: no system Java, so the emulators ran with a portable JRE in the scratchpad; Playwright WebKit on Windows sometimes drops POSTs to the emulator ("rewinding of the data stream failed"), hence generous sync timeouts (real Safari is unaffected).
 - **2026-12-05 (session 1):** Stage 0 done. ECO fetched (note: the PDF footer says "Effective 1/1/2023" although the file is `2024_CST_ECO.pdf`). Exam facts verified. Harry approved the 4 decisions (see §11) and per-stage commits. Stage 0 committed.
@@ -800,6 +812,8 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 3. **Deploy:** `git push origin main` (or re-run the workflow), `gh run watch`. Then on the live site sign in on the PC, then on the iPad (Safari) with the same account, and check that a question answered on one shows on the other (Settings → "Sync now" forces it). Then tell the friend: Settings → Sync across devices.
 - Optional hardening: restrict the API key to HTTP referrers `bigh018.github.io/*` and `localhost:*` in Google Cloud Console → APIs & Services → Credentials (the key is visible in the built site by design; the Firestore rules protect the data).
 
-**Exact next step for Claude:** roadmap step 1 (sync) is live; only Harry's real sign-in test on PC + iPad remains (if the popup fails on iPad Safari, check Settings → Safari → Block Pop-ups); step 8 **website rebrand** needs Harry to agree scope first. Optional extras: case walkthroughs 6/~10, original SVG diagrams (`public/svg/`). Reviewer notes worth a later look (passed, not fixed): PRE-Q-0139 gonadal shielding (AAPM 2019 moved away from routine shielding), near-duplicates EQP-Q-0002/0039 and ADM-Q-0025/0051, a few weak distractors (billing/appearance options) in Postop/Admin.
+**Rebrand (session 4):** BigH Study Tool name, logo and dark mode are done and committed (roadmap step 8, the last step). Goes live on the next `git push origin main`.
+
+**Exact next step for Claude:** the roadmap is complete. Remaining: Harry's real sign-in test on PC + iPad (if the popup fails on iPad Safari, check Settings → Safari → Block Pop-ups); optionally retake the README screenshots from the live site so they show the new name. Optional extras: case walkthroughs 6/~10, original SVG diagrams (`public/svg/`). Reviewer notes worth a later look (passed, not fixed): PRE-Q-0139 gonadal shielding (AAPM 2019 moved away from routine shielding), near-duplicates EQP-Q-0002/0039 and ADM-Q-0025/0051, a few weak distractors (billing/appearance options) in Postop/Admin.
 
 Useful commands: `npm run validate -- --verbose` (questions per ECO task), `npm run merge-batch`, `npm run apply-review`, and `npm run dev -- --host` (Harry reviews on the iPad). The per-ECO-task targets used for Intraop are in git history (commit ed6d075, §12); plan each new category's targets the same way, weighting the high-yield tasks.

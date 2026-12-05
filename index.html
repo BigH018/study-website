@@ -6,9 +6,20 @@
     <meta name="robots" content="noindex, nofollow" />
     <meta name="theme-color" content="#0f766e" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-title" content="CST Prep" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>CST Exam Prep</title>
+    <meta name="apple-mobile-web-app-title" content="BigH Study" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png" />
+    <title>BigH Study Tool</title>
+    <script>
+      // Apply the saved theme before first paint (same rules as src/lib/theme.ts) so dark mode never flashes white.
+      try {
+        var t = localStorage.getItem('cst-theme');
+        if (t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#020617');
+        }
+      } catch (e) {}
+    </script>
   </head>
   <body>
     <div id="root"></div>

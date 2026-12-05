@@ -80,7 +80,7 @@ function Practice() {
     return (
       <div>
         <PageHeader title="Practice my wrong answers" method={mode.method} />
-        <p className="mb-4 text-slate-600">{qs.length} question{qs.length === 1 ? '' : 's'} from your mock exam.</p>
+        <p className="mb-4 text-slate-600 dark:text-slate-300">{qs.length} question{qs.length === 1 ? '' : 's'} from your mock exam.</p>
         <button type="button" onClick={() => { begin(qs, { source: 'mock-wrong' }); navigate('.', { replace: true, state: null }); }}
           className="min-h-12 w-full rounded-xl bg-brand-700 text-lg font-semibold text-white">Start</button>
       </div>
@@ -114,15 +114,15 @@ function Practice() {
 
       {cat !== 'mixed' && (
         <>
-          <h2 className="mt-5 mb-2 font-semibold">Subtopic <span className="font-normal text-slate-500">(optional)</span></h2>
+          <h2 className="mt-5 mb-2 font-semibold">Subtopic <span className="font-normal text-slate-500 dark:text-slate-400">(optional)</span></h2>
           <select value={sub} onChange={(e) => setSub(e.target.value)} aria-label="Subtopic"
-            className="min-h-11 w-full rounded-xl border border-slate-300 bg-white px-3 text-[16px]">
+            className="min-h-11 w-full rounded-xl border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 px-3 text-[16px]">
             <option value="">All subtopics</option>
             {ECO[cat].map((t) => <option key={t.code} value={t.code}>{t.code} · {t.label}</option>)}
           </select>
         </>
       )}
-      {cat === 'mixed' && sub && <p className="mt-3 text-sm text-slate-600">Subtopic: {sub} · {ecoLabel(sub)} <button type="button" className="ml-1 text-brand-700 underline" onClick={() => setSub('')}>clear</button></p>}
+      {cat === 'mixed' && sub && <p className="mt-3 text-sm text-slate-600 dark:text-slate-300">Subtopic: {sub} · {ecoLabel(sub)} <button type="button" className="ml-1 text-brand-700 dark:text-brand-300 underline" onClick={() => setSub('')}>clear</button></p>}
 
       <h2 className="mt-5 mb-2 font-semibold">Which questions</h2>
       <Chips options={POOLS.map((p) => ({ id: p.id, label: p.label }))} value={pool} onChange={(v) => setPool(v as Pool)} />
@@ -131,11 +131,11 @@ function Practice() {
       <Chips options={COUNTS.map((c) => ({ id: String(c), label: String(c) }))} value={String(count)} onChange={(v) => setCount(Number(v))} />
 
       <button type="button" disabled={!n} onClick={start}
-        className="mt-6 flex min-h-12 w-full items-center justify-center rounded-xl bg-brand-700 px-4 text-lg font-semibold text-white hover:bg-brand-800 disabled:bg-slate-300">
+        className="mt-6 flex min-h-12 w-full items-center justify-center rounded-xl bg-brand-700 px-4 text-lg font-semibold text-white hover:bg-brand-800 disabled:bg-slate-300 dark:disabled:bg-slate-700">
         Start {n} question{n === 1 ? '' : 's'}
       </button>
-      {!n && <p className="mt-3 text-center text-slate-500">No questions match this selection yet.</p>}
-      {session && n > 0 && <p className="mt-2 text-center text-xs text-slate-500">Starting a new session replaces the unfinished one.</p>}
+      {!n && <p className="mt-3 text-center text-slate-500 dark:text-slate-400">No questions match this selection yet.</p>}
+      {session && n > 0 && <p className="mt-2 text-center text-xs text-slate-500 dark:text-slate-400">Starting a new session replaces the unfinished one.</p>}
     </div>
   );
 }

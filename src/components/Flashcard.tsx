@@ -20,7 +20,7 @@ export default function Flashcard({ card, flipped, onFlip, onSwipe }: Props) {
   const swiped = useRef(false);
   const [dx, setDx] = useState(0);
 
-  const face = 'absolute inset-0 flex flex-col items-center justify-center overflow-y-auto rounded-2xl bg-white p-6 text-center shadow-md ring-1 ring-slate-200 backface-hidden';
+  const face = 'absolute inset-0 flex flex-col items-center justify-center overflow-y-auto rounded-2xl bg-white dark:bg-slate-900 p-6 text-center shadow-md ring-1 ring-slate-200 dark:ring-slate-700 backface-hidden';
   const canSwipe = flipped && !!onSwipe;
 
   return (
@@ -58,14 +58,14 @@ export default function Flashcard({ card, flipped, onFlip, onSwipe }: Props) {
         <div className={`relative h-full w-full transition-transform duration-500 transform-3d ${flipped ? 'rotate-y-180' : ''}`}>
           <div className={face} style={{ borderTop: `6px solid ${color}` }}>
             {isUnreviewed(card) && <span className="absolute top-3 left-3"><UnreviewedBadge /></span>}
-            <span className="mb-3 text-xs font-semibold tracking-wide text-slate-400 uppercase">{card.kind}</span>
-            <p className="text-2xl font-semibold text-slate-900 @2xl:text-3xl">{card.front}</p>
-            <span className="absolute bottom-4 text-sm text-slate-400">Tap to flip<span className="hidden pointer-fine:inline"> · Space</span></span>
+            <span className="mb-3 text-xs font-semibold tracking-wide text-slate-400 dark:text-slate-500 uppercase">{card.kind}</span>
+            <p className="text-2xl font-semibold text-slate-900 dark:text-slate-100 @2xl:text-3xl">{card.front}</p>
+            <span className="absolute bottom-4 text-sm text-slate-400 dark:text-slate-500">Tap to flip<span className="hidden pointer-fine:inline"> · Space</span></span>
           </div>
           <div className={`${face} rotate-y-180`} style={{ borderTop: `6px solid ${color}` }}>
-            <p className="text-lg leading-relaxed text-slate-900 @2xl:text-xl">{card.back}</p>
-            {card.extra && <p className="mt-3 rounded-lg bg-slate-50 px-3 py-2 text-sm text-slate-600">{card.extra}</p>}
-            {canSwipe && <span className="absolute bottom-3 text-xs text-slate-400 pointer-fine:hidden">← swipe Again · Good swipe →</span>}
+            <p className="text-lg leading-relaxed text-slate-900 dark:text-slate-100 @2xl:text-xl">{card.back}</p>
+            {card.extra && <p className="mt-3 rounded-lg bg-slate-50 dark:bg-slate-800/60 px-3 py-2 text-sm text-slate-600 dark:text-slate-300">{card.extra}</p>}
+            {canSwipe && <span className="absolute bottom-3 text-xs text-slate-400 dark:text-slate-500 pointer-fine:hidden">← swipe Again · Good swipe →</span>}
           </div>
         </div>
       </div>
