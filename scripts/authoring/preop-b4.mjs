@@ -52,10 +52,10 @@ q(T, 2, 'How does the scrub protect their gloved hands while draping the Mayo st
   ['By placing the hands inside the folded cuff of the Mayo cover', 'By holding the Mayo cover by its outside edges at arm’s length', 'By asking the circulator to pull the cover onto the stand', 'By wearing a third glove that is removed after draping'],
   ['The folded cuff shields the gloves from touching the unsterile stand as the cover slides on.', 'Holding the edges leaves the gloves exposed to the unsterile frame.', 'The circulator does not handle the sterile cover.', 'Extra gloves are not part of standard draping technique.'],
   'The Mayo cover’s cuff protects the gloves as it slides over the unsterile stand.', `${F}, draping the Mayo stand`);
-q(T, 1, 'Once the back table is draped, which part is considered sterile?',
-  ['Only the top surface of the table', 'The top surface and the sides to the floor', 'The whole drape, including the overhang', 'Only the center of the drape, not the corners'],
-  ['Only the tabletop is sterile; the drape hanging below table level is not.', 'The sides below table level cannot be kept sterile.', 'The overhang is below table level and not sterile.', 'The whole top surface is sterile, not only the center.'],
-  'Only the top of a draped table is considered sterile.', `${F}, principles of sterile technique`);
+q(T, 1, 'The scrub is opening the folded drape over the back table. How are the gloved hands protected as the drape unfolds?',
+  ['By cuffing the hands inside the top fold of the drape as it is opened', 'By keeping both hands flat on top of the drape and pushing it outward', 'By dropping the drape onto the table from shoulder height to open it', 'By holding the drape only by its lowest corners as it falls to the floor'],
+  ['Cuffing the hands under the folded edge keeps the gloves covered while the drape is opened over the unsterile table edges.', 'Pushing the drape outward brings the gloves close to the unsterile table edge.', 'Dropping the drape is uncontrolled and can let it touch unsterile areas.', 'The lowest corners hang below table level, which is not sterile.'],
+  'When draping a table, the scrub cuffs the drape over the gloved hands to protect them.', `${F}, draping the back table`);
 q(T, 2, 'Why are towels often placed on top of the draped Mayo tray?',
   ['To add a layer that cushions instruments and absorbs moisture', 'To hide sharp instruments from the surgeon’s view during passing', 'To keep the instruments warm for the duration of the procedure', 'To mark which side of the tray belongs to the scrub and surgeon'],
   ['Towels reinforce the drape, stop instruments sliding, and help absorb moisture that could cause strike-through.', 'Instruments are not hidden; towels are not for concealment.', 'Towels do not meaningfully warm instruments.', 'Towels are not used as markers of ownership.'],

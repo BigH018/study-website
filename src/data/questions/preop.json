@@ -2198,5 +2198,599 @@
       "Incorrect: Extra gloves do not remove the infection risk from the lesion."
     ],
     "reference": "AORN Guidelines for Perioperative Practice, surgical hand antisepsis"
+  },
+  {
+    "id": "PRE-Q-0101",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "difficulty": 1,
+    "stem": "Which part of a sterile gown is considered sterile once it is on?",
+    "options": [
+      "The whole gown, including the back, as long as the wearer stays scrubbed in",
+      "The front from chest to the level of the sterile field, and the sleeves to the cuffs",
+      "Only the sleeves, since the gloved hands and the forearms are what touch the sterile field",
+      "The front from the neck down to the floor, including the shoulders and back"
+    ],
+    "answer": 1,
+    "explanation": "Gowns are sterile in front from chest to field level and on the sleeves from 2 inches above the elbow to the cuff.",
+    "optionRationales": [
+      "Incorrect: The back cannot be watched, so it is never considered sterile, even with a wraparound gown.",
+      "Correct: Only the front from chest to sterile-field level and the sleeves (from about 2 inches above the elbow to the cuff) are considered sterile.",
+      "Incorrect: The front of the gown down to field level is also sterile.",
+      "Incorrect: The neckline, shoulders, back and area below field level are not sterile."
+    ],
+    "reference": "Fuller – Surgical Technology, gowning and gloving"
+  },
+  {
+    "id": "PRE-Q-0102",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "difficulty": 2,
+    "stem": "In closed gloving, where are the scrub’s hands while the gloves are put on?",
+    "options": [
+      "Inside the gown sleeves, so bare skin never touches the outside of the gloves",
+      "Through the cuffs, so the fingers can grip and pull on each glove securely",
+      "Through the cuff of one sleeve only, so that hand can help glove the other",
+      "Behind the back, while the circulator places each glove on the scrub’s hands"
+    ],
+    "answer": 0,
+    "explanation": "In closed gloving the hands stay inside the gown sleeves until they are inside the gloves.",
+    "optionRationales": [
+      "Correct: The hands stay inside the sleeves; the glove is manipulated through the fabric so the skin never touches its outside.",
+      "Incorrect: Pushing the hands through the cuffs before gloving is open gloving and exposes skin.",
+      "Incorrect: Both hands stay inside the sleeves until each is gloved.",
+      "Incorrect: The circulator does not touch sterile gloves, and the hands stay in front."
+    ],
+    "reference": "Fuller – Surgical Technology, closed gloving"
+  },
+  {
+    "id": "PRE-Q-0103",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "difficulty": 2,
+    "stem": "How does the scrub pick up a folded sterile gown to put it on?",
+    "options": [
+      "By grasping the folded gown at the neckline and lifting it clear of the table",
+      "By picking it up from the bottom hem and letting it unfold upward",
+      "By grasping the outside of the sleeve and shaking the gown open over the table",
+      "By asking the circulator to hold it open for the scrub to step into"
+    ],
+    "answer": 0,
+    "explanation": "The gown is lifted from the inside at the neck and allowed to unfold away from the table.",
+    "optionRationales": [
+      "Correct: The gown is folded inside-out; the scrub lifts it by the inside neckline, steps back and lets it unfold away from the table.",
+      "Incorrect: Lifting from the hem lets the gown drag over unsterile areas.",
+      "Incorrect: Touching the outside with damp hands and shaking it over the table risks contamination.",
+      "Incorrect: The circulator does not touch the sterile gown; they pull it on from inside and tie the back."
+    ],
+    "reference": "Fuller – Surgical Technology, gowning and gloving"
+  },
+  {
+    "id": "PRE-Q-0104",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "difficulty": 3,
+    "stem": "During a case, the scrub’s outer glove is torn on a bone edge. Which way of replacing it keeps sterile technique?",
+    "options": [
+      "The scrub tapes the tear closed and finishes the case, then changes gloves",
+      "The scrub pulls the torn glove off with the other gloved hand and drops it on the floor",
+      "The circulator pulls off the glove; another sterile member then gloves the scrub",
+      "The scrub uses closed gloving again, sliding the hand back up inside the sleeve"
+    ],
+    "answer": 2,
+    "explanation": "A torn glove is removed by the circulator, and the scrub is regloved by a sterile member (assisted gloving).",
+    "optionRationales": [
+      "Incorrect: A torn glove is changed immediately; tape is not a fix.",
+      "Incorrect: The scrub’s other hand would touch the unsterile inside of the torn glove.",
+      "Correct: After the cuff has been exposed, closed gloving is no longer possible; the circulator removes the glove and a sterile member assists gloving (or open technique is used).",
+      "Incorrect: Once the hand has passed through the cuff, the cuff is considered contaminated and closed gloving cannot be repeated."
+    ],
+    "reference": "Fuller – Surgical Technology, gowning and gloving – glove change"
+  },
+  {
+    "id": "PRE-Q-0105",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "difficulty": 2,
+    "stem": "Why is the back of a sterile gown never considered sterile, even with a wraparound gown?",
+    "options": [
+      "It is the only part of the gown that is not put through sterilization",
+      "The wearer cannot see it, so its sterility cannot be monitored",
+      "It is made of thinner fabric that lets bacteria pass straight through",
+      "It touches the circulator’s hands when the gown ties are fastened"
+    ],
+    "answer": 1,
+    "explanation": "The back of a gown is considered unsterile because it cannot be observed.",
+    "optionRationales": [
+      "Incorrect: The whole gown is sterilized.",
+      "Correct: Sterility depends on observation; the back cannot be watched by the wearer.",
+      "Incorrect: The fabric of the back is not the reason; the gown is often the same material.",
+      "Incorrect: The circulator ties the inner ties, but that is not the main reason the back is unsterile."
+    ],
+    "reference": "Fuller – Surgical Technology, principles of sterile technique"
+  },
+  {
+    "id": "PRE-Q-0106",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "difficulty": 2,
+    "stem": "How is the outer wraparound tie of a sterile gown secured?",
+    "options": [
+      "The circulator fastens the outer tie with bare hands behind the scrub’s back while the scrub stands still",
+      "The scrub reaches behind the back to find the tie and fastens it without help",
+      "The scrub passes the tie card to a sterile member or circulator, turns and takes the tie back",
+      "The scrub leaves it untied, because the back of the gown is not sterile"
+    ],
+    "answer": 2,
+    "explanation": "The outer tie is passed using the card, the scrub turns, then ties it at the side front.",
+    "optionRationales": [
+      "Incorrect: The circulator may hold the card but must not touch the sterile tie with bare hands.",
+      "Incorrect: Reaching behind risks contaminating the gloves on the unsterile back.",
+      "Correct: The tie card (or a sterile team member) lets the scrub turn while the tie stays sterile, then tie it at the side.",
+      "Incorrect: Untied gowns flap open and can contaminate the field."
+    ],
+    "reference": "Fuller – Surgical Technology, gowning and gloving"
+  },
+  {
+    "id": "PRE-Q-0107",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "difficulty": 1,
+    "stem": "Where should the scrub keep their hands once gowned and gloved?",
+    "options": [
+      "Behind the back, away from the field",
+      "Folded under the arms, in the axillae",
+      "Hanging down at the sides, resting by the thighs",
+      "In front, between chest and waist, and within sight"
+    ],
+    "answer": 3,
+    "explanation": "Gloved hands are kept in front, above waist level and in view.",
+    "optionRationales": [
+      "Incorrect: The back is not sterile.",
+      "Incorrect: The axillae are not sterile and are a friction area.",
+      "Incorrect: Below waist or table level is not sterile.",
+      "Correct: Gloved hands stay in front of the body, above the waist and in view, so they stay in the sterile zone."
+    ],
+    "reference": "Fuller – Surgical Technology, principles of sterile technique"
+  },
+  {
+    "id": "PRE-Q-0108",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "difficulty": 3,
+    "stem": "A gloved and gowned scrub notices a small wet spot on the sleeve of their gown from a splash. What should they do?",
+    "options": [
+      "Wipe the spot dry with a lap sponge from the field so that the wet area does not spread",
+      "Ignore it, because only the front of the gown needs to stay dry during a case",
+      "Have the gown changed, since moisture can wick organisms through to the sleeve",
+      "Cover the spot with a sterile towel and carry on with the procedure as before"
+    ],
+    "answer": 2,
+    "explanation": "Moisture that soaks through a gown can carry organisms (strike-through); the gown is changed.",
+    "optionRationales": [
+      "Incorrect: Wiping does not reverse strike-through.",
+      "Incorrect: The sleeves are part of the sterile zone.",
+      "Correct: A wet area can allow strike-through (wicking of organisms through the fabric), so the area is considered contaminated and changed.",
+      "Incorrect: Covering the spot does not stop organisms that have already wicked through the fabric; the gown is changed."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sterile technique – strike-through"
+  },
+  {
+    "id": "PRE-Q-0109",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "difficulty": 2,
+    "stem": "Why do many scrubs wear a colored inner glove under a standard outer glove?",
+    "options": [
+      "The colored glove is thicker and stops needles from passing through the gloves",
+      "The colored glove keeps latex from the outer glove away from the skin",
+      "Colored gloves let the circulator tell the scrub and the surgeon apart easily during the case",
+      "A puncture in the outer glove shows up as a colored patch, so it is seen quickly"
+    ],
+    "answer": 3,
+    "explanation": "Perforation indicator systems make outer-glove holes easy to see.",
+    "optionRationales": [
+      "Incorrect: Inner gloves are not designed to stop needles.",
+      "Incorrect: Both gloves are usually latex-free in modern ORs; that is not the purpose.",
+      "Incorrect: Role identification is not the reason.",
+      "Correct: A perforation indicator system makes holes visible when fluid enters between the layers."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, double gloving"
+  },
+  {
+    "id": "PRE-Q-0110",
+    "category": "preop",
+    "subtopic": "I.A.15",
+    "difficulty": 2,
+    "stem": "How does the scrub protect their gloved hands while draping the Mayo stand?",
+    "options": [
+      "By wearing a third glove that is removed after draping",
+      "By placing the hands inside the folded cuff of the Mayo cover",
+      "By asking the circulator to pull the cover onto the stand",
+      "By holding the Mayo cover by its outside edges at arm’s length"
+    ],
+    "answer": 1,
+    "explanation": "The Mayo cover’s cuff protects the gloves as it slides over the unsterile stand.",
+    "optionRationales": [
+      "Incorrect: Extra gloves are not part of standard draping technique.",
+      "Correct: The folded cuff shields the gloves from touching the unsterile stand as the cover slides on.",
+      "Incorrect: The circulator does not handle the sterile cover.",
+      "Incorrect: Holding the edges leaves the gloves exposed to the unsterile frame."
+    ],
+    "reference": "Fuller – Surgical Technology, draping the Mayo stand"
+  },
+  {
+    "id": "PRE-Q-0111",
+    "category": "preop",
+    "subtopic": "I.A.15",
+    "difficulty": 1,
+    "stem": "The scrub is opening the folded drape over the back table. How are the gloved hands protected as the drape unfolds?",
+    "options": [
+      "By keeping both hands flat on top of the drape and pushing it outward",
+      "By holding the drape only by its lowest corners as it falls to the floor",
+      "By cuffing the hands inside the top fold of the drape as it is opened",
+      "By dropping the drape onto the table from shoulder height to open it"
+    ],
+    "answer": 2,
+    "explanation": "When draping a table, the scrub cuffs the drape over the gloved hands to protect them.",
+    "optionRationales": [
+      "Incorrect: Pushing the drape outward brings the gloves close to the unsterile table edge.",
+      "Incorrect: The lowest corners hang below table level, which is not sterile.",
+      "Correct: Cuffing the hands under the folded edge keeps the gloves covered while the drape is opened over the unsterile table edges.",
+      "Incorrect: Dropping the drape is uncontrolled and can let it touch unsterile areas."
+    ],
+    "reference": "Fuller – Surgical Technology, draping the back table"
+  },
+  {
+    "id": "PRE-Q-0112",
+    "category": "preop",
+    "subtopic": "I.A.15",
+    "difficulty": 2,
+    "stem": "Why are towels often placed on top of the draped Mayo tray?",
+    "options": [
+      "To hide sharp instruments from the surgeon’s view during passing",
+      "To add a layer that cushions instruments and absorbs moisture",
+      "To mark which side of the tray belongs to the scrub and surgeon",
+      "To keep the instruments warm for the duration of the procedure"
+    ],
+    "answer": 1,
+    "explanation": "Towels reinforce Mayo and table drapes and absorb moisture.",
+    "optionRationales": [
+      "Incorrect: Instruments are not hidden; towels are not for concealment.",
+      "Correct: Towels reinforce the drape, stop instruments sliding, and help absorb moisture that could cause strike-through.",
+      "Incorrect: Towels are not used as markers of ownership.",
+      "Incorrect: Towels do not meaningfully warm instruments."
+    ],
+    "reference": "Fuller – Surgical Technology, draping the Mayo stand"
+  },
+  {
+    "id": "PRE-Q-0113",
+    "category": "preop",
+    "subtopic": "I.A.15",
+    "difficulty": 2,
+    "stem": "While draping the back table, the scrub’s gown touches the unsterile edge of the table. What should happen?",
+    "options": [
+      "Nothing, because the edge of the table is sterile before draping",
+      "The scrub wipes the gown with a sterile towel before going on",
+      "The gown is considered contaminated in that area and is changed",
+      "The scrub reinforces that part of the gown with a sterile sleeve"
+    ],
+    "answer": 2,
+    "explanation": "Any contact between the sterile gown and an unsterile surface contaminates it.",
+    "optionRationales": [
+      "Incorrect: The undraped table is not sterile.",
+      "Incorrect: Wiping does not remove contamination.",
+      "Correct: Contact with an unsterile surface contaminates the gown; the scrub is regowned (and regloved) as needed.",
+      "Incorrect: A sleeve does not fix contamination of the gown itself; the gown is changed."
+    ],
+    "reference": "Fuller – Surgical Technology, principles of sterile technique"
+  },
+  {
+    "id": "PRE-Q-0114",
+    "category": "preop",
+    "subtopic": "I.A.15",
+    "difficulty": 3,
+    "stem": "The Mayo stand has been draped and set up. When should it be moved over the patient?",
+    "options": [
+      "After the patient is draped, at a height just above the patient without touching them",
+      "After the skin incision has been made, once the surgeon asks for the first instrument from it",
+      "Before the patient enters the room, so it is in place for the time out",
+      "Before the patient is draped, so the drapes can be placed over the stand"
+    ],
+    "answer": 0,
+    "explanation": "The Mayo stand comes over the patient after draping, positioned just above without pressure.",
+    "optionRationales": [
+      "Correct: The Mayo stand is moved over the patient after draping, adjusted so it clears the patient and does not press on them.",
+      "Incorrect: It should already be in position, ready for the incision.",
+      "Incorrect: It cannot be over the patient before the patient is on the table and draped.",
+      "Incorrect: Moving it before draping risks contaminating it and gets in the way of draping."
+    ],
+    "reference": "Fuller – Surgical Technology, draping and setup"
+  },
+  {
+    "id": "PRE-Q-0115",
+    "category": "preop",
+    "subtopic": "I.A.15",
+    "difficulty": 1,
+    "stem": "Who usually drapes the Mayo stand during the setup?",
+    "options": [
+      "The surgeon, after scrubbing and gowning",
+      "The scrub, after gowning and gloving",
+      "The anesthesia provider, before induction",
+      "The circulator, using sterile transfer forceps"
+    ],
+    "answer": 1,
+    "explanation": "The gowned and gloved scrub drapes the Mayo stand.",
+    "optionRationales": [
+      "Incorrect: The surgeon is not responsible for the setup.",
+      "Correct: The gowned and gloved scrub drapes the Mayo stand during the sterile setup.",
+      "Incorrect: Anesthesia is not involved in the sterile setup.",
+      "Incorrect: The circulator is not sterile and does not drape sterile equipment."
+    ],
+    "reference": "Fuller – Surgical Technology, draping the Mayo stand"
+  },
+  {
+    "id": "PRE-Q-0116",
+    "category": "preop",
+    "subtopic": "I.A.16",
+    "difficulty": 2,
+    "stem": "What is the purpose of \"bowel technique\" during a bowel resection?",
+    "options": [
+      "To make the bowel anastomosis faster by using two sets of the same instruments",
+      "To make sure the bowel stays moist by keeping a separate basin of saline",
+      "To allow the scrub to reuse contaminated instruments at the end of the case",
+      "To keep instruments that touched the bowel lumen away from the clean closing setup"
+    ],
+    "answer": 3,
+    "explanation": "Bowel technique isolates contaminated instruments so they are not used for closure.",
+    "optionRationales": [
+      "Incorrect: Speed is not the reason for the separate setup.",
+      "Incorrect: Moist packs are used, but that is not what bowel technique means.",
+      "Incorrect: Contaminated instruments are removed, not reused for closure.",
+      "Correct: Instruments used on the open bowel are contaminated; they are kept separate and not used to close, reducing wound infection."
+    ],
+    "reference": "Fuller – Surgical Technology, gastrointestinal surgery – bowel technique"
+  },
+  {
+    "id": "PRE-Q-0117",
+    "category": "preop",
+    "subtopic": "I.A.16",
+    "difficulty": 2,
+    "stem": "At the end of the anastomosis in a colon resection, which action is part of bowel technique?",
+    "options": [
+      "Keep the same instruments, but wipe them with a sterile towel before closing",
+      "Use the contaminated instruments for closing, because they will be resterilized",
+      "Rinse the contaminated instruments in saline and put them back on the Mayo stand",
+      "Remove the contaminated instruments and have the team change gloves before closing"
+    ],
+    "answer": 3,
+    "explanation": "After the anastomosis, contaminated items are removed and the team changes gloves before closing.",
+    "optionRationales": [
+      "Incorrect: Wiping does not remove contamination.",
+      "Incorrect: Using them to close would carry bowel organisms into the wound.",
+      "Incorrect: Rinsing does not decontaminate instruments.",
+      "Correct: Contaminated instruments are taken off the field, and gloves (and sometimes gowns and drapes) are changed before closure."
+    ],
+    "reference": "Fuller – Surgical Technology, gastrointestinal surgery – bowel technique"
+  },
+  {
+    "id": "PRE-Q-0118",
+    "category": "preop",
+    "subtopic": "I.A.16",
+    "difficulty": 3,
+    "stem": "A combined abdominal–perineal resection is planned. Why are two separate setups used?",
+    "options": [
+      "The perineal team uses smaller sutures that are kept on a separate setup",
+      "The perineal part is contaminated, so its instruments must not mix with the abdominal setup",
+      "Two setups mean the scrub never needs to count the instruments during the case",
+      "The abdominal setup is kept unopened as a backup in case the first setup becomes contaminated"
+    ],
+    "answer": 1,
+    "explanation": "Clean and contaminated parts of a combined procedure have separate setups so instruments do not cross over.",
+    "optionRationales": [
+      "Incorrect: Suture size is not the reason for separate setups.",
+      "Correct: The perineal field is contaminated, so its instruments are kept separate to avoid carrying organisms into the abdomen.",
+      "Incorrect: All setups are still counted.",
+      "Incorrect: Both setups are used; neither is just a backup."
+    ],
+    "reference": "Fuller – Surgical Technology, colorectal surgery"
+  },
+  {
+    "id": "PRE-Q-0119",
+    "category": "preop",
+    "subtopic": "I.A.16",
+    "difficulty": 3,
+    "stem": "After a tumor is removed in a cancer resection, the surgeon asks for \"clean instruments\" before closing. What is the reason?",
+    "options": [
+      "To make sure all instruments are counted before the final closing count",
+      "To give the instruments used on the tumor time to cool down before reuse",
+      "To prevent the tumor specimen from being damaged by used instruments",
+      "To avoid carrying tumor cells from the specimen area into other tissues"
+    ],
+    "answer": 3,
+    "explanation": "Changing instruments after tumor removal reduces the risk of seeding tumor cells.",
+    "optionRationales": [
+      "Incorrect: Counting is separate and is not the reason.",
+      "Incorrect: Heat is not the reason.",
+      "Incorrect: The specimen is already removed.",
+      "Correct: Instruments that touched the tumor may carry cells; changing to clean instruments (and gloves) reduces the risk of seeding."
+    ],
+    "reference": "Fuller – Surgical Technology, oncology – tumor isolation technique"
+  },
+  {
+    "id": "PRE-Q-0120",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "difficulty": 1,
+    "stem": "How should a blade be loaded onto a knife handle?",
+    "options": [
+      "With a needle holder, never with the fingers",
+      "With a sponge, to protect the fingers from the edge",
+      "With a hemostat, pointing the blade toward the scrub",
+      "With the fingers, holding the blade by its back"
+    ],
+    "answer": 0,
+    "explanation": "Scalpel blades are loaded and removed with a needle holder, not fingers.",
+    "optionRationales": [
+      "Correct: Loading with a needle holder keeps the fingers away from the edge and gives a secure grip.",
+      "Incorrect: A sponge does not protect the fingers properly.",
+      "Incorrect: The blade should point away from the scrub, and a hemostat grips poorly.",
+      "Incorrect: Using the fingers risks a cut."
+    ],
+    "reference": "Fuller – Surgical Technology, sharps safety"
+  },
+  {
+    "id": "PRE-Q-0121",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "difficulty": 2,
+    "stem": "When is the first (baseline) count of sponges, sharps and instruments done?",
+    "options": [
+      "Before the incision, by the scrub and circulator together",
+      "Whenever the circulator has time during the procedure",
+      "After the incision, once the surgeon has started the case",
+      "At the end of the case, when the wound is being closed"
+    ],
+    "answer": 0,
+    "explanation": "The initial count is done before incision by the scrub and circulator together.",
+    "optionRationales": [
+      "Correct: The baseline count before incision gives the starting numbers for all later counts.",
+      "Incorrect: The baseline count is done at a set time, before incision.",
+      "Incorrect: Counting after the incision may miss items already used.",
+      "Incorrect: A closing count needs a baseline to compare with."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, prevention of retained surgical items"
+  },
+  {
+    "id": "PRE-Q-0122",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "difficulty": 2,
+    "stem": "How are sponges counted during the initial count?",
+    "options": [
+      "The circulator counts them alone from across the room, without the scrub watching the count",
+      "The scrub counts them silently, then tells the circulator the total",
+      "Each sponge is separated and counted aloud as both the scrub and circulator watch",
+      "The package label is read aloud, without separating the sponges inside"
+    ],
+    "answer": 2,
+    "explanation": "Counts are done aloud and seen by both the scrub and circulator, with sponges separated.",
+    "optionRationales": [
+      "Incorrect: Both people must see the items being counted.",
+      "Incorrect: Counts are done aloud together, not by one person.",
+      "Correct: Sponges are separated and counted aloud, with both team members viewing them at the same time.",
+      "Incorrect: Packages can contain the wrong number; each sponge is counted."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, prevention of retained surgical items"
+  },
+  {
+    "id": "PRE-Q-0123",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "difficulty": 3,
+    "stem": "During the initial count, a package labeled \"10 sponges\" has 11. What should be done?",
+    "options": [
+      "Count it as 10, since the extra sponge will simply be found at the end of the case during closing",
+      "Throw away one sponge in the trash and count the other 10 as normal",
+      "Add the extra sponge to the count, so the total for that package becomes 11",
+      "Remove the whole package from the field, bag and label it, and keep it out of the count"
+    ],
+    "answer": 3,
+    "explanation": "A package with the wrong number of items is removed from the field and kept out of the count.",
+    "optionRationales": [
+      "Incorrect: Counting wrongly guarantees a discrepancy at the end.",
+      "Incorrect: Discarding a sponge in the room’s trash creates confusion later.",
+      "Incorrect: The package itself is suspect and should not be used.",
+      "Correct: A package with an incorrect number is removed from the field and isolated so it cannot confuse the count."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, prevention of retained surgical items"
+  },
+  {
+    "id": "PRE-Q-0124",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "difficulty": 2,
+    "stem": "The circulator passes local anesthetic to the field. What must the scrub do next?",
+    "options": [
+      "Label the container with the drug name and strength, confirming it with the circulator",
+      "Label it with the time it was opened, since the drug name is on the vial",
+      "Leave the container unlabeled, since only one drug is on the field at the moment",
+      "Label it only if the surgeon plans to inject it, not if it is used topically"
+    ],
+    "answer": 0,
+    "explanation": "All medications on the sterile field are labeled immediately and verified with the circulator.",
+    "optionRationales": [
+      "Correct: Every medication on the field is labeled with name and strength (and other details per policy) and verified verbally.",
+      "Incorrect: The vial stays with the circulator; the field container needs its own label.",
+      "Incorrect: All medications are labeled, even if only one is on the field.",
+      "Incorrect: Route does not change the need to label."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+  },
+  {
+    "id": "PRE-Q-0125",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "difficulty": 2,
+    "stem": "Why is a neutral zone set up on the field during the setup?",
+    "options": [
+      "So sharps are placed and picked up from a set spot, not passed hand to hand",
+      "So that used sponges are kept separate from clean sponges until the final count",
+      "So the circulator can reach in and add supplies without touching the field",
+      "So the surgeon has somewhere to rest instruments when they are not needed"
+    ],
+    "answer": 0,
+    "explanation": "A neutral zone supports hands-free sharps passing to reduce injuries.",
+    "optionRationales": [
+      "Correct: A neutral zone allows hands-free passing of sharps, reducing injuries from hand-to-hand transfer.",
+      "Incorrect: Used sponges go in a kick bucket or counting system.",
+      "Incorrect: The circulator never reaches into the sterile field.",
+      "Incorrect: Resting instruments is not its purpose."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sharps safety"
+  },
+  {
+    "id": "PRE-Q-0126",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "difficulty": 2,
+    "stem": "How is the back table usually organized during setup?",
+    "options": [
+      "With every item stacked in the middle of the table to save space for the large basins and trays",
+      "In the order the packages were opened, from one side to the other",
+      "With the heaviest instruments placed on the Mayo stand first",
+      "In a consistent, logical order so items can be found quickly during the case"
+    ],
+    "answer": 3,
+    "explanation": "Back tables are set up in a consistent, logical arrangement.",
+    "optionRationales": [
+      "Incorrect: Stacking items makes them hard to find and to count.",
+      "Incorrect: Package order is random and slows the scrub down.",
+      "Incorrect: The Mayo holds only the immediate instruments, not the heaviest ones.",
+      "Correct: A consistent layout (often by order of use) lets the scrub find items fast and helps counts."
+    ],
+    "reference": "Fuller – Surgical Technology, sterile setup"
+  },
+  {
+    "id": "PRE-Q-0127",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "difficulty": 1,
+    "stem": "Which instruments are usually placed on the Mayo stand for the opening of a laparotomy?",
+    "options": [
+      "The self-retaining retractor frame and all of the retractor blades",
+      "The knife, tissue forceps, hemostats, scissors and sponges",
+      "The bowel clamps and anastomosis staplers",
+      "The closing sutures, staplers and wound dressings"
+    ],
+    "answer": 1,
+    "explanation": "The Mayo stand holds the instruments needed for the opening.",
+    "optionRationales": [
+      "Incorrect: Large retractor sets stay on the back table until needed.",
+      "Correct: The Mayo stand holds what is needed immediately: scalpel, forceps, hemostats, scissors and sponges for the incision.",
+      "Incorrect: Bowel instruments are needed later in the case.",
+      "Incorrect: Closing items are prepared later."
+    ],
+    "reference": "Fuller – Surgical Technology, sterile setup"
   }
 ]
