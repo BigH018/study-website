@@ -1,5 +1,5 @@
 // Progress state shared via React context, persisted to localStorage on every change.
-// Stage 1: core state + settings. Stage 2 adds recordAnswer, rateFlashcard, sessions, etc.
+// Domain changes are pure functions in lib/progressOps.ts, applied through update(p => ...).
 import {
   createContext,
   createElement,
@@ -21,6 +21,8 @@ interface ProgressContextValue {
   /** Apply a change. The updater gets a deep copy, so it may mutate it or return a new object. */
   update: (fn: Updater) => void;
   updateSettings: (patch: Partial<Settings>) => void;
+  /** Replace everything (import) or reset to empty. */
+  replace: (next: Progress) => void;
   examDate: ISODate; // effective exam date (Settings override ?? config default)
   saveError: boolean;
 }
@@ -48,6 +50,8 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     [update],
   );
 
+  const replace = useCallback((next: Progress) => update(() => structuredClone(next)), [update]);
+
   // Keep multiple open tabs in sync.
   useEffect(() => {
     const onStorage = (e: StorageEvent) => {
@@ -67,10 +71,11 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
       progress,
       update,
       updateSettings,
+      replace,
       examDate: effectiveExamDate(progress.settings),
       saveError,
     }),
-    [progress, update, updateSettings, saveError],
+    [progress, update, updateSettings, replace, saveError],
   );
 
   return createElement(ProgressContext.Provider, { value }, children);

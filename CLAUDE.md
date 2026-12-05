@@ -95,6 +95,7 @@ scripts/
   validate.ts                     ✅ S1 basic version: schema, IDs, ECO codes, required optionRationales,
                                      duplicate stems, counts vs targets, A–D balance, difficulty mix.
                                      S3 adds near-duplicate stems + stricter coverage gates
+  tests/logic.test.ts             ✅ node:test unit tests for lib logic (`npm test`)
   merge-batch.ts                  🔜 S3 validates a batch file and appends it to a category JSON
   generate-pdfs.ts                🔜 S4.5 GoodNotes PDF workbooks from src/data + src/notes (`npm run pdfs`, §6.14)
   fonts/                          🔜 S4.5 embedded open-licence TTF (e.g. Noto Sans, OFL) for the PDFs (see §11 PDF notes)
@@ -114,46 +115,56 @@ src/
     match/<cat>.json                 MatchSet[]  (1 per category)
     cases/case-00N.json              CaseWalkthrough, one per file (lap chole, C-section)
   notes/<cat>.md                  ✅ S1 stubs (micro has 2 real sections) → S3 full notes
-  lib/
-    content.ts                    ✅ lazy loaders via import.meta.glob + in-memory cache:
+  lib/                            (all Node-safe except content.ts / storage.ts load+save; see §11 PDF notes)
+    content.ts                    ✅ lazy loaders via import.meta.glob + in-memory cache (browser/Vite only):
                                      loadQuestions(cat)/loadAllQuestions(), flashcards, cloze, match, cases, notes
     shuffle.ts                    ✅ Fisher–Yates shuffle, seededRng (mulberry32), permutation, sample, hashString
     dates.ts                      ✅ local-date helpers: todayISO, daysBetween, addDays, parseISODate, isValidISODate
-    storage.ts                    ✅ S1: STORAGE_KEY, emptyProgress, migrate (skeleton), load/save. S2: export/import
-    leitner.ts                    🔜 S2 box transitions and due logic (§6.2)
-    dailyPlan.ts                  🔜 S2 Daily Plan generator (§6.11)
-    scoring.ts                    🔜 S2 mock scoring, readiness estimate, category stats
-    blueprint.ts                  🔜 S2 exam-proportion sampling and interleaving (Mixed + Mock)
-    answerMatch.ts                🔜 S2 forgiving cloze matching
+    storage.ts                    ✅ STORAGE_KEY, emptyProgress, migrate (guards every field), load/save,
+                                     exportProgress / parseImport / summarize
+    progressOps.ts                ✅ pure mutators used inside update(): recordQuestionAttempt, rateFlashcard, recordCloze,
+                                     recordMatch, recordCaseStep, setExplain, toggleFlag, addReport, addStudySeconds,
+                                     startSession / setSessionAnswer / requeue / gotoIndex / endSession
+    leitner.ts                    ✅ applyQuestionResult, applyFlashRating, isDue, compareDue (§6.2)
+    blueprint.ts                  ✅ blueprintCounts (largest remainder), prioritize, interleave, drawBlueprint
+    scoring.ts                    ✅ categoryStats, readiness, scoreMock, scaledPassMark, streak
+    answerMatch.ts                ✅ normalize, levenshtein, isClozeMatch (§6.7)
+    dailyPlan.ts                  ✅ dueItems, buildDailyPlan (§6.11)
   hooks/
-    useProgress.ts                ✅ S1: ProgressProvider context { progress, update, updateSettings, examDate, saveError },
-                                     saves on every change, syncs across tabs. S2 adds recordAnswer, rateFlashcard, sessions...
-    useAsync.ts                   ✅ tiny loader hook for lazy content (deps must be primitives)
-    useStudyTimer.ts              🔜 S2 active-time tracking
+    useProgress.ts                ✅ ProgressProvider { progress, update(fn), updateSettings, replace, examDate, saveError };
+                                     saves on every change, syncs across tabs
+    useContent.ts                 ✅ useAllContent(): all questions + flashcards with id maps
+    useAsync.ts                   ✅ tiny loader hook (deps must be primitives; loading is derived)
+    useStudyTimer.ts              ✅ active study time → studyLog (mounted in Layout; off on /settings)
+    useNow.ts                     ✅ ticking clock + formatDuration (mock timer)
   components/
-    Layout.tsx                    ✅ top bar (countdown pill), phone bottom tabs (Home/Practice/Review/Mock/Notes), desktop sidebar
-    Icon.tsx                      ✅ original 24px stroke icon set (IconName union)
+    Layout.tsx                    ✅ top bar (countdown), phone bottom tabs, desktop sidebar; immersive during a mock
+    StudyRunner.tsx               ✅ resumable mixed q/f session runner (Practice, Review, Plan, Flashcards), summary screen
     QuestionCard.tsx              ✅ stem + options (display-order mapping), reveal with per-option rationales, showKey mode
-    Flashcard.tsx                 ✅ tap-to-flip 3D card (swipe added in S2)
-    CategoryCard.tsx              ✅ dashboard category tile (answered %, correct %, mastered, bank vs target)
-    CategoryPicker.tsx            ✅ Mixed + 8 category buttons with counts (mixedLabel prop)
-    CategoryChip.tsx, ProgressBar.tsx, Countdown.tsx, PageHeader.tsx,
-    Loading.tsx, EmptyState.tsx, ComingSoon.tsx   ✅ small presentational pieces
-                                  🔜 S2: ConfidencePicker, Timer, ReportButton, FlagButton, ReadinessMeter,
-                                     ScoreChart, MatchBoard, SortBoard, SessionHeader
-  pages/                          ✅ all routed. Status per page:
-    Home.tsx                         ✅ countdown, category cards (live stats), modes grid; plan card placeholder
-    Practice.tsx                     ✅ S1 working quiz (category/subtopic via ?cat=&sub=, count) — no saving yet
-    SmartReview.tsx                  placeholder (Leitner table)
-    Flashcards.tsx                   ✅ S1 browse + flip per category — no rating yet
-    ExplainIt.tsx                    placeholder
-    Cases.tsx                        ✅ S1 list + step player (/cases/:id) — no saving yet
-    Cloze.tsx                        ✅ S1 simple check (exact, case-insensitive) — forgiving match in S2
-    MatchSort.tsx                    placeholder listing sets
-    MockExam.tsx                     placeholder (blueprint table, timer setting)
-    Results.tsx                      placeholder (/results, /results/:id)
-    Notes.tsx                        ✅ index + markdown render; "#/..." links become router buttons; tables scroll
-    Settings.tsx                     ✅ exam-date override + mock timer; export/import/reset placeholder
+    ConfidencePicker.tsx          ✅ Sure / Unsure / Guess (tapping submits)
+    Flashcard.tsx                 ✅ tap-to-flip 3D card + swipe (right = Good, left = Again) when flipped
+    RatingButtons.tsx             ✅ Again / Hard / Good / Easy
+    MatchGame.tsx                 ✅ match + sort engine: dnd-kit drag (pointer/keyboard) + tap-to-place, check, retry
+    ReportButton.tsx, FlagButton.tsx  ✅ report dialog → progress.reports; persistent question flag
+    ReadinessMeter.tsx, ScoreChart.tsx ✅ readiness bar vs 98; SVG mock score line with pass line
+    ContinueBanner.tsx, Chips.tsx, Modal.tsx  ✅ resume card; pill radio group; bottom-sheet dialog
+    CategoryCard.tsx, CategoryPicker.tsx, CategoryChip.tsx, ProgressBar.tsx, Countdown.tsx,
+    PageHeader.tsx, Loading.tsx, EmptyState.tsx, ComingSoon.tsx, Icon.tsx   ✅ presentational pieces
+  pages/                          ✅ all routed and functional (S2):
+    Home.tsx                         dashboard: countdown, streak/today/time, continue cards, plan card, readiness,
+                                     category cards, mock chart, modes grid, More
+    TodayPlan.tsx                    /plan: Daily Plan blocks → StudyRunner (sessions.plan)
+    Practice.tsx                     setup (category/subtopic/pool/count; ?cat=&sub=; router state {ids}) → StudyRunner
+    SmartReview.tsx                  due queue → StudyRunner (requeue wrong); Leitner box table
+    Flashcards.tsx                   deck (All/Due/New) → StudyRunner
+    ExplainIt.tsx                    type-why → reveal → Got it / Partly / Missed it (sessions.explain)
+    Cases.tsx                        list with status + step player (sessions['case:ID'])
+    Cloze.tsx                        one-at-a-time typed answers with forgiving match (sessions.cloze)
+    MatchSort.tsx                    set list (best score) → MatchGame
+    MockExam.tsx                     setup (length, timer) → immersive runner: timer, navigator, flags, submit
+    Results.tsx                      history + chart; detail: score vs pass, by-category, review/practice wrong
+    Notes.tsx                        index + markdown render; "#/..." links become router buttons; tables scroll
+    Settings.tsx                     exam date, mock timer, daily new cap, export/import/reset, reports list + export
     Printables.tsx                   placeholder (route /printables; desktop sidebar + Home "More" row). S4.5: list PDFs from manifest
 ```
 
@@ -282,12 +293,17 @@ export interface MockResult {
   answers: { qid: string; chosen: OptionIndex | null; correct: boolean; flagged: boolean }[];
   timeUsedSec: number;
 }
+export interface SessionAnswer { chosen?: OptionIndex; confidence?: Confidence; correct?: boolean;
+  rating?: FlashRating; flagged?: boolean; text?: string; explain?: 'got' | 'partly' | 'missed' }
 export interface ActiveSession {                 // resumable session (one per mode key)
   key: 'practice' | 'review' | 'flashcards' | 'explain' | 'cloze' | 'plan' | `case:${string}` | 'mock';
-  itemIds: string[]; index: number; startedAt: ISODateTime;
-  answers: Record<string, { chosen?: OptionIndex; confidence?: Confidence; flagged?: boolean; text?: string }>;
-  config?: Record<string, unknown>;
-  mock?: { endsAt: number | null; remainingMs: number; paused: boolean };   // mock timer (epoch ms)
+  itemIds: string[];   // StudyRunner sessions (practice/review/plan/flashcards) use 'q:<id>' / 'f:<id>' refs;
+                       // explain/cloze/mock/case use plain ids
+  index: number; startedAt: ISODateTime;
+  answers: Record<string, SessionAnswer>;        // keyed by POSITION (String(i)) — an item can be re-queued
+  config?: Record<string, unknown>;              // e.g. plan: { date, blocks:[{label,start,end}] }; requeued: string[]
+  mock?: { totalMs: number | null; endsAt: number | null; remainingMs: number; paused: boolean };
+       // timed: endsAt = epoch ms deadline while running; paused → endsAt null + remainingMs. untimed: totalMs null
 }
 export interface Report { itemId: string; itemType: 'question' | 'flashcard' | 'cloze' | 'match' | 'case'; note: string; at: ISODateTime; resolved?: boolean }
 
@@ -344,7 +360,7 @@ Intervals (`config.ts` `LEITNER_INTERVALS`), compressed for an 18-day window:
 - Wrong → box 1 (from any box, including 5).
 - Correct + **Sure** → box + 1 (can reach 5).
 - Correct + **Unsure** → box + 1 but **capped at 4**, so it can't become mastered without a Sure.
-- Correct + **Guess** → **no promotion** (stays in its box, box 1 if new); due is recomputed for that box. *Correct-but-guessed is never mastered.*
+- Correct + **Guess** → **no promotion** (stays in its box, box 1 if new, and capped at 4 so a guessed item can't *stay* mastered); due is recomputed for that box. *Correct-but-guessed is never mastered.*
 - Mock answers have no confidence and are treated as **Unsure** when correct.
 
 **Flashcards:** Again → box 1 · Hard → same box (min 1), due at least tomorrow · Good → box + 1 · Easy → box + 2 (cap 5).
@@ -383,7 +399,8 @@ Intervals (`config.ts` `LEITNER_INTERVALS`), compressed for an 18-day window:
 - Check shows ✓/✗ per item and re-sorts wrong ones. Records best score and time. Optional original SVG (`image`) is shown above the board. Category colour accents throughout.
 
 ### 6.9 Mock Exam: `pages/MockExam.tsx`, `pages/Results.tsx`, `lib/scoring.ts`
-- **150 questions** split exactly by blueprint (19/68/10/7/16/18/6/6), drawn preferring questions not used in a previous mock, then least recently seen. Interleaved.
+- **150 questions** (or a half-size 50) split exactly by blueprint (19/68/10/7/16/18/6/6 for 150), drawn preferring questions not used in a previous mock, then least recently seen. Interleaved. If the bank is smaller than the mock, it uses what exists and says so.
+- While a mock is running, the Layout goes **immersive**: no top bar, bottom tabs or sidebar. The category chip is hidden (the real exam doesn't show it).
 - **Timer** (`settings.mockTimer`), chosen in Settings and at mock setup:
   - **Real pace: 206 min (default)**, i.e. the real exam's 240 min / 175 Qs scaled to 150 (240 × 150/175 ≈ 206).
   - **Full 4 hours: 240 min**.
@@ -433,7 +450,13 @@ else:
                  newTarget = clamp(ceil(unseenCount / max(1, studyDaysLeft)), NEW_MIN, NEW_CAP)
                  drawn from unseen questions with blueprintCounts + interleave.
 ```
-"Start today's plan" runs the blocks in sequence as one resumable session (`sessions.plan`). The card shows the block sizes and estimated minutes (about 1 min per question, 15 s per flashcard).
+"Start today's plan" (`pages/TodayPlan.tsx`, route `/plan`) runs the blocks in sequence as one resumable session (`sessions.plan`, with `config.date`; a plan session from an earlier day is ignored and replaced). The plan is computed once per page visit, not on every answer, so it doesn't shift mid-study. The card shows the block sizes and estimated minutes (about 1 min per question, 15 s per flashcard).
+
+**Shared runner:** Practice, Smart Review, Today's Plan and Flashcards all run through `components/StudyRunner.tsx`.
+- Every answer is applied in **one** `update()` together with the session position, via `lib/progressOps.ts`, so a refresh never loses anything.
+- Option order is seeded from `hash(session.startedAt + position)`, so a resumed question shows the same order.
+- Review, Plan and Flashcards re-queue a wrong answer or an "Again" once (`requeue()`).
+- Each page accepts `?resume=1` to jump straight back into its session (used by the Home "Continue" cards).
 
 ### 6.12 Report button: `components/ReportButton.tsx`
 - On every question, flashcard, cloze item, match set and case step. Opens a small dialog with an optional note and saves `{itemId, itemType, note, at}` to `progress.reports`.
@@ -504,10 +527,11 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
 | `npm run lint` | oxlint over the project |
 | `npm run build` | `tsc -b` type-check, then a production build to `dist/` |
 | `npm run preview` | Serves the built `dist/` locally to check the production build |
+| `npm test` | `tsx --test scripts/tests/*.test.ts`: node:test unit tests for the pure logic (Leitner, blueprint, cloze matching, daily plan phases, scoring, streak). Also proves those modules are Node-safe |
 | `npm run validate` | `tsx scripts/validate.ts`: checks all content against schemas and rules (§9) and prints counts vs targets. Exits non-zero on errors (warnings don't fail) |
 | `npm run pdfs` | *(Stage 4.5)* `tsx scripts/generate-pdfs.ts`: builds the GoodNotes PDF workbooks, notes PDFs and 3 mock-exam PDFs from reviewed content into `public/pdfs/` plus `manifest.json` (§6.14). Run before `npm run dev` to see them locally |
 | `npm run merge-batch -- <file>` | Validates a batch JSON array and appends it to the right `src/data/<type>/<cat>.json` (S3) |
-| `npm run deploy` | `validate && build && git push`. The push to `main` triggers the GitHub Actions deploy (S5); this is just a pre-flight check |
+| `npm run deploy` | `validate && test && build && git push`. The push to `main` triggers the GitHub Actions deploy (S5); this is just a pre-flight check |
 
 ## 9. Conventions
 
@@ -556,20 +580,22 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
   - [x] Sample data: 3 questions / 3 flashcards / 3 cloze / 1 match set per category, 2 cases, 8 note files
   - [x] Basic `npm run validate` (0 errors); `npm run build` and `npm run lint` clean
   - [x] Checked in headless Edge with phone emulation (390×844): every page fits with no horizontal overflow, no console errors; quiz, case step, flashcard flip and exam-date override all work
-- [ ] **Stage 2: Progress saving and study modes**
-  - [ ] storage.ts (versioned, migrate, export/import), useProgress, useStudyTimer
-  - [ ] Dashboard (countdown, streak, today, category cards, readiness, plan card, chart, continue cards)
-  - [ ] Practice + Mixed mode with confidence
-  - [ ] Smart Review (leitner.ts)
-  - [ ] Flashcards (flip, rate, swipe)
-  - [ ] Explain It
-  - [ ] Case Walkthroughs
-  - [ ] Cloze (answerMatch.ts)
-  - [ ] Match & Sort (dnd-kit + tap fallback)
-  - [ ] Mock Exam + Results (timer survives refresh, navigator, flags, review wrong)
-  - [ ] Notes (markdown, quiz-me links)
-  - [ ] Daily Plan (dailyPlan.ts)
-  - [ ] Report button + Settings (export/import/reset, reports)
+- [x] **Stage 2: Progress saving and study modes** (2026-12-05)
+  - [x] storage.ts (versioned, migrate, export/import), useProgress (+ replace), progressOps.ts, useStudyTimer
+  - [x] Dashboard (countdown, streak, today, time, category cards, readiness, plan card, chart, continue cards)
+  - [x] Practice + Mixed mode with confidence; pools All/Unseen/Wrong/Flagged; subtopic filter; resume
+  - [x] Smart Review (leitner.ts), re-queue wrong once
+  - [x] Flashcards (flip, rate, swipe)
+  - [x] Explain It
+  - [x] Case Walkthroughs (saving + resume)
+  - [x] Cloze (answerMatch.ts)
+  - [x] Match & Sort (dnd-kit + tap fallback)
+  - [x] Mock Exam + Results (timer survives refresh, pause, navigator, flags, immersive, review/practice wrong)
+  - [x] Notes (markdown, quiz-me links) — done in S1
+  - [x] Daily Plan (dailyPlan.ts, /plan)
+  - [x] Report button + Settings (export/import/reset, reports, daily new cap)
+  - [x] `npm test`: 20 unit tests pass; lint + build clean
+  - [x] Browser E2E (headless Edge, 390×844): 31/31 checks pass, no console errors. Covered answer saving, reload → resume, flashcard rating, cloze, match tap-to-place, Explain It → box 1, case resume, mock timer surviving reload, navigator, submit → results, plan session, report, reset, and no horizontal overflow on any page
 - [ ] **Stage 3: Content generation**
   - [ ] scripts/validate.ts + merge-batch.ts
   - [ ] **Microbiology end-to-end** (questions, flashcards, cloze, match, notes), then **STOP for quality review**
@@ -612,6 +638,7 @@ Counts come from `npm run validate`, which prints this table.
 - **2026-12-05 (session 1):** Stage 0 done. ECO fetched (note: the PDF footer says "Effective 1/1/2023" although the file is `2024_CST_ECO.pdf`). Exam facts verified. Harry approved the 4 decisions (see §11) and per-stage commits. Stage 0 committed.
 - **2026-12-05 (session 1, cont.):** Stage 1 done and committed. Tooling note: headless Edge's `--window-size` can't go below ~500px wide, so phone checks use a DevTools-protocol script with `Emulation.setDeviceMetricsOverride` (390×844, mobile). It lives in the session scratchpad only, so recreate it if needed.
 - **2026-12-05 (session 1, cont.):** Harry added **Stage 4.5, GoodNotes PDF workbooks** (spec in §6.14, constraints in §11). The Printables placeholder page is routed. Stage order is unchanged: Stage 2 is next.
+- **2026-12-05 (session 1, cont.):** Stage 2 done and committed. The E2E script (DevTools protocol, scratchpad only) drives every mode. Gotcha: stopping a backgrounded `vite preview` shell can leave the Vite process alive on :4173, so kill it by PID. Not yet tried on a real phone by Harry.
 
 ## 11. Known issues / reported questions / TODO
 
@@ -637,12 +664,15 @@ Counts come from `npm run validate`, which prints this table.
 
 ## 12. How to resume
 
-**Current state:** Stage 1 complete. The app runs (`npm run dev -- --host`), every page is routed (including the `/printables` placeholder for Stage 4.5), and the sample content validates. Stage order: 2 → 3 → 4 → **4.5 (PDFs)** → 5.
+**Current state:** Stage 2 complete. Every study mode works on the sample content and saves progress, and every session is resumable. Stage order: 3 → 4 → **4.5 (PDFs)** → 5.
 
-**Next step: Stage 2 (progress saving + study modes)**, once Harry approves Stage 1. Suggested order:
-1. `lib/storage.ts` export/import, `useProgress` actions (recordAnswer, rateFlashcard, saveSession/clearSession, addReport, toggleFlag), `useStudyTimer`.
-2. `lib/leitner.ts`, `lib/blueprint.ts`, `lib/scoring.ts`, then Practice with ConfidencePicker + saving + resume, then Smart Review.
-3. Flashcards (rating + swipe), Explain It, Cloze (`answerMatch.ts`), Match & Sort (dnd-kit + tap), Cases (saving + resume).
-4. Mock Exam + Results (timer from `effectiveMockTimer`, survives refresh).
-5. Dashboard (readiness, plan card via `dailyPlan.ts`, score chart, continue cards, streak), Report button, Settings export/import/reset/reports.
-6. Update §4/§10 here, commit, **stop and check in**.
+**Next step: Stage 3 (content), once Harry approves Stage 2.** Start with **Microbiology end-to-end**, then **STOP for a quality review**:
+1. Finish `scripts/validate.ts`:
+   - Near-duplicate stems (token Jaccard ≥ 0.8 → error).
+   - Warn when the key is the longest option in more than 40% of a category.
+   - Difficulty-mix warning (target 30/50/20).
+   - Fail if a leaf ECO code has 0 questions once a category reaches its target.
+2. Write `scripts/merge-batch.ts` and add `"merge-batch"` to package.json; create `content-batches/` (it's already gitignored).
+3. Micro content: about 80 questions across all 6 leaf codes, weighted (wound class, healing, organisms and infection control are heaviest). Also about 80 flashcards, about 40 cloze items, 3–5 match/sort sets, and full `src/notes/micro.md`.
+4. Decide what happens to the `sample` items (keep and untag, or delete). IDs are permanent either way.
+5. Run validate + test + build, update §10 counts, commit, **stop and check in**.

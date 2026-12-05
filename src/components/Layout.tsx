@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { useProgress } from '../hooks/useProgress';
+import { useStudyTimer } from '../hooks/useStudyTimer';
 import { daysBetween, todayISO } from '../lib/dates';
 import { MODES } from '../modes';
 import Icon, { type IconName } from './Icon';
@@ -15,16 +16,17 @@ const TABS: { to: string; label: string; icon: IconName }[] = [
 ];
 
 export default function Layout({ children }: { children: ReactNode }) {
-  const { examDate, saveError } = useProgress();
+  const { examDate, saveError, progress } = useProgress();
   const days = daysBetween(todayISO(), examDate);
   const { pathname } = useLocation();
-  // Full-screen modes (e.g. an in-progress mock) can hide chrome later via this flag.
-  const immersive = false;
+  // An in-progress mock exam hides navigation so it feels like the real exam (and taps can't leave it by accident).
+  const immersive = pathname === '/mock' && !!progress.sessions.mock;
+  useStudyTimer(pathname !== '/settings');
 
   return (
     <div className="min-h-dvh md:flex">
       {/* Desktop sidebar */}
-      <aside className="sticky top-0 hidden h-dvh w-64 shrink-0 flex-col border-r border-slate-200 bg-white md:flex">
+      <aside className={`sticky top-0 hidden h-dvh w-64 shrink-0 flex-col border-r border-slate-200 bg-white ${immersive ? '' : 'md:flex'}`}>
         <Link to="/" className="flex items-center gap-2 px-5 py-5 text-lg font-bold text-brand-800">
           <img src="favicon.svg" alt="" className="size-7" /> CST Prep
         </Link>

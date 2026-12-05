@@ -17,6 +17,7 @@ const Results = lazy(() => import('./pages/Results'))
 const Notes = lazy(() => import('./pages/Notes'))
 const Settings = lazy(() => import('./pages/Settings'))
 const Printables = lazy(() => import('./pages/Printables'))
+const TodayPlan = lazy(() => import('./pages/TodayPlan'))
 
 export default function App() {
   return (
@@ -26,6 +27,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/practice" element={<Practice />} />
           <Route path="/review" element={<SmartReview />} />
+          <Route path="/plan" element={<TodayPlan />} />
           <Route path="/flashcards" element={<Flashcards />} />
           <Route path="/explain" element={<ExplainIt />} />
           <Route path="/cases" element={<Cases />} />

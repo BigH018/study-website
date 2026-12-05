@@ -1,57 +1,135 @@
-import { useMemo, useState } from 'react';
-import CategoryPicker, { type CategoryChoice } from '../components/CategoryPicker';
+import { useMemo, useRef, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import CategoryChip from '../components/CategoryChip';
-import ComingSoon from '../components/ComingSoon';
+import CategoryPicker, { type CategoryChoice } from '../components/CategoryPicker';
+import Chips from '../components/Chips';
+import ContinueBanner from '../components/ContinueBanner';
+import EmptyState from '../components/EmptyState';
 import Loading from '../components/Loading';
 import PageHeader from '../components/PageHeader';
+import ProgressBar from '../components/ProgressBar';
+import ReportButton from '../components/ReportButton';
 import { useAsync } from '../hooks/useAsync';
+import { useProgress } from '../hooks/useProgress';
+import { isClozeMatch } from '../lib/answerMatch';
 import { loadAllCloze } from '../lib/content';
+import { endSession, gotoIndex, recordCloze, setSessionAnswer, startSession } from '../lib/progressOps';
+import { shuffle } from '../lib/shuffle';
 import { MODE_BY_PATH } from '../modes';
-import type { ClozeItem } from '../types';
+import type { ClozeItem, Progress } from '../types';
 
-// Stage 1: simple exact (case-insensitive) check. Stage 2: forgiving matching in lib/answerMatch.ts.
-const simple = (s: string) => s.trim().toLowerCase().replace(/[\s°.,'"-]+/g, '');
+/** Never tried → previously wrong → the rest (least recent first). */
+function order(items: ClozeItem[], p: Progress): ClozeItem[] {
+  const rank = (c: ClozeItem) => {
+    const r = p.cloze[c.id];
+    if (!r) return 0;
+    return r.correct < r.attempts ? 1 : 2;
+  };
+  return shuffle(items).sort((a, b) => rank(a) - rank(b) || (p.cloze[a.id]?.lastAt ?? '').localeCompare(p.cloze[b.id]?.lastAt ?? ''));
+}
 
 export default function Cloze() {
   const mode = MODE_BY_PATH['/cloze'];
+  const [params] = useSearchParams();
+  const { progress, update } = useProgress();
   const { data: all, loading } = useAsync(loadAllCloze, []);
   const [cat, setCat] = useState<CategoryChoice>('mixed');
-  const items = useMemo(() => (all ?? []).filter((c) => cat === 'mixed' || c.category === cat), [all, cat]);
-  if (loading) return <Loading />;
+  const [count, setCount] = useState('10');
+  const [running, setRunning] = useState(() => params.get('resume') === '1');
+  const session = progress.sessions.cloze;
+  const byId = useMemo(() => new Map((all ?? []).map((c) => [c.id, c])), [all]);
+
+  if (loading || !all) return <Loading />;
+
+  if (running && session) {
+    const pos = session.index;
+    if (pos >= session.itemIds.length) {
+      const ans = Object.values(session.answers);
+      const right = ans.filter((a) => a.correct).length;
+      return (
+        <EmptyState title={`${right} / ${ans.length} correct`}>
+          <button type="button" onClick={() => { update((p) => endSession(p, 'cloze')); setRunning(false); }}
+            className="mt-4 min-h-12 rounded-xl bg-brand-700 px-6 font-semibold text-white">Done</button>
+        </EmptyState>
+      );
+    }
+    const item = byId.get(session.itemIds[pos]);
+    const saved = session.answers[String(pos)];
+    return (
+      <div>
+        <div className="mb-3 flex items-center gap-3">
+          <button type="button" onClick={() => setRunning(false)} className="min-h-11 shrink-0 rounded-lg px-2 text-sm font-medium text-slate-600 hover:bg-slate-100">Save &amp; exit</button>
+          <ProgressBar value={pos / session.itemIds.length} label="Session progress" />
+          <span className="shrink-0 text-sm text-slate-600">{pos + 1} / {session.itemIds.length}</span>
+        </div>
+        {item ? (
+          <ClozeCard key={pos} item={item} saved={saved}
+            onCheck={(text, ok) => update((p) => { recordCloze(p, item.id, ok); setSessionAnswer(p, 'cloze', pos, { text, correct: ok }); })}
+            onNext={() => update((p) => gotoIndex(p, 'cloze', pos + 1))} />
+        ) : (
+          <EmptyState title="This item was removed"><button type="button" className="mt-3 min-h-11 rounded-xl bg-brand-700 px-5 font-semibold text-white" onClick={() => update((p) => gotoIndex(p, 'cloze', pos + 1))}>Skip</button></EmptyState>
+        )}
+      </div>
+    );
+  }
+
+  const pool = all.filter((c) => cat === 'mixed' || c.category === cat);
+  const n = count === 'all' ? pool.length : Math.min(Number(count), pool.length);
   return (
     <div>
-      <PageHeader title={mode.title} method={mode.method}>{mode.blurb}</PageHeader>
+      <PageHeader title={mode.title} method={mode.method}>{mode.blurb} Small typos and accepted alternatives are fine; numbers must be exact.</PageHeader>
+      {session && (
+        <ContinueBanner label="Unfinished fill-in-the-blank session" pos={session.index} total={session.itemIds.length}
+          onContinue={() => setRunning(true)} onDiscard={() => update((p) => endSession(p, 'cloze'))} />
+      )}
       <CategoryPicker value={cat} onChange={setCat} mixedLabel="All categories" />
-      <div className="mt-5 space-y-3">
-        {items.map((it) => <ClozeRow key={it.id} item={it} />)}
-      </div>
-      <div className="mt-6"><ComingSoon><p>Forgiving matching (typos, spacing, accepted alternatives) and progress tracking.</p></ComingSoon></div>
+      <h2 className="mt-5 mb-2 font-semibold">How many</h2>
+      <Chips label="How many" value={count} onChange={setCount} options={[{ id: '10', label: '10' }, { id: '20', label: '20' }, { id: 'all', label: 'All' }]} />
+      <button type="button" disabled={!n}
+        onClick={() => { update((p) => startSession(p, 'cloze', order(pool, p).slice(0, n).map((c) => c.id))); setRunning(true); }}
+        className="mt-6 min-h-12 w-full rounded-xl bg-brand-700 text-lg font-semibold text-white disabled:bg-slate-300">
+        Start {n} item{n === 1 ? '' : 's'}
+      </button>
     </div>
   );
 }
 
-function ClozeRow({ item }: { item: ClozeItem }) {
-  const [value, setValue] = useState('');
-  const [result, setResult] = useState<boolean | null>(null);
+function ClozeCard({ item, saved, onCheck, onNext }: {
+  item: ClozeItem;
+  saved: { text?: string; correct?: boolean } | undefined;
+  onCheck: (text: string, ok: boolean) => void;
+  onNext: () => void;
+}) {
+  const [value, setValue] = useState(saved?.text ?? '');
+  const input = useRef<HTMLInputElement>(null);
+  const checked = saved?.correct != null;
   const [before, after] = item.text.split('___');
   return (
-    <form className="rounded-2xl bg-white p-4 shadow-sm ring-1 ring-slate-200"
-      onSubmit={(e) => { e.preventDefault(); setResult(item.answers.some((a) => simple(a) === simple(value))); }}>
+    <form className="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200"
+      onSubmit={(e) => { e.preventDefault(); if (checked) onNext(); else if (value.trim()) onCheck(value, isClozeMatch(value, item.answers)); }}>
       <CategoryChip cat={item.category} />
-      <p className="mt-2 text-[17px] leading-relaxed">
-        {before}<span className="mx-1 inline-block min-w-16 border-b-2 border-slate-400 text-center font-semibold text-brand-800">{result != null ? item.answers[0] : '\u00a0'}</span>{after}
+      <p className="mt-3 text-xl leading-relaxed">
+        {before}
+        <span className={`mx-1 inline-block min-w-20 border-b-2 px-1 text-center font-semibold ${checked ? (saved!.correct ? 'border-green-600 text-green-700' : 'border-red-500 text-red-600') : 'border-slate-400 text-slate-400'}`}>
+          {checked ? item.answers[0] : '?'}
+        </span>
+        {after}
       </p>
-      <div className="mt-3 flex gap-2">
-        <input value={value} onChange={(e) => { setValue(e.target.value); setResult(null); }} aria-label="Your answer"
-          autoCapitalize="off" autoCorrect="off" spellCheck={false}
-          className="min-h-11 flex-1 rounded-xl border border-slate-300 px-3 text-[16px]" placeholder="Type the missing word" />
-        <button className="min-h-11 rounded-xl bg-brand-700 px-4 font-semibold text-white">Check</button>
-      </div>
-      {result != null && (
-        <p className={`mt-2 text-sm ${result ? 'text-green-700' : 'text-red-600'}`}>
-          {result ? 'Correct! ' : `Answer: ${item.answers[0]}. `}<span className="text-slate-600">{item.explanation}</span>
-        </p>
+      <input ref={input} value={value} onChange={(e) => setValue(e.target.value)} readOnly={checked} autoFocus aria-label="Your answer"
+        autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} enterKeyHint={checked ? 'next' : 'done'}
+        className="mt-4 min-h-12 w-full rounded-xl border border-slate-300 px-3 text-[17px]" placeholder="Type the missing word" />
+      {checked && (
+        <div className={`mt-3 rounded-xl p-3 ${saved!.correct ? 'bg-green-50 text-green-800' : 'bg-red-50 text-red-700'}`}>
+          <p className="font-semibold">{saved!.correct ? 'Correct!' : `Answer: ${item.answers[0]}`}</p>
+          {item.answers.length > 1 && <p className="text-sm text-slate-600">Also accepted: {item.answers.slice(1).join(', ')}</p>}
+          {item.explanation && <p className="mt-1 text-sm text-slate-700">{item.explanation}</p>}
+        </div>
       )}
+      <button type="submit" disabled={!checked && !value.trim()}
+        className="mt-4 min-h-12 w-full rounded-xl bg-brand-700 font-semibold text-white disabled:bg-slate-300">
+        {checked ? 'Next' : 'Check'}
+      </button>
+      <div className="mt-2 flex justify-end"><ReportButton itemId={item.id} itemType="cloze" /></div>
     </form>
   );
 }

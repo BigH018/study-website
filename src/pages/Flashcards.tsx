@@ -1,56 +1,71 @@
 import { useMemo, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import CategoryPicker, { type CategoryChoice } from '../components/CategoryPicker';
-import ComingSoon from '../components/ComingSoon';
-import EmptyState from '../components/EmptyState';
-import Flashcard from '../components/Flashcard';
-import Icon from '../components/Icon';
+import Chips from '../components/Chips';
+import ContinueBanner from '../components/ContinueBanner';
 import Loading from '../components/Loading';
 import PageHeader from '../components/PageHeader';
-import { useAsync } from '../hooks/useAsync';
-import { loadAllFlashcards } from '../lib/content';
+import StudyRunner from '../components/StudyRunner';
+import { useAllContent } from '../hooks/useContent';
+import { useProgress } from '../hooks/useProgress';
+import { todayISO } from '../lib/dates';
+import { compareDue, isDue } from '../lib/leitner';
+import { endSession, startSession } from '../lib/progressOps';
+import { shuffle } from '../lib/shuffle';
 import { MODE_BY_PATH } from '../modes';
 import type { CategoryId } from '../types';
 
+type Filter = 'all' | 'due' | 'new';
+
 export default function Flashcards() {
   const mode = MODE_BY_PATH['/flashcards'];
-  const { data: all, loading } = useAsync(loadAllFlashcards, []);
+  const [params] = useSearchParams();
+  const { progress, update } = useProgress();
+  const { data, loading } = useAllContent();
   const [cat, setCat] = useState<CategoryChoice>('mixed');
-  const [i, setI] = useState(0);
-  const [flipped, setFlipped] = useState(false);
+  const [filter, setFilter] = useState<Filter>('all');
+  const [running, setRunning] = useState(() => params.get('resume') === '1');
+  const session = progress.sessions.flashcards;
+  const today = todayISO();
 
-  const deck = useMemo(() => (all ?? []).filter((c) => cat === 'mixed' || c.category === cat), [all, cat]);
+  const deck = useMemo(() => {
+    const cards = (data?.cards ?? []).filter((c) => cat === 'mixed' || c.category === cat);
+    if (filter === 'due') return cards.filter((c) => isDue(progress.flashcards[c.id], today)).sort((a, b) => compareDue(progress.flashcards[a.id], progress.flashcards[b.id]));
+    if (filter === 'new') return shuffle(cards.filter((c) => !progress.flashcards[c.id]));
+    // All: unseen first, then due, then the rest
+    const rank = (id: string) => (!progress.flashcards[id] ? 0 : isDue(progress.flashcards[id], today) ? 1 : 2);
+    return shuffle(cards).sort((a, b) => rank(a.id) - rank(b.id));
+  }, [data, cat, filter, progress.flashcards, today]);
+
   const counts = useMemo(() => {
     const c: Partial<Record<CategoryId, number>> = {};
-    for (const f of all ?? []) c[f.category] = (c[f.category] ?? 0) + 1;
+    for (const f of data?.cards ?? []) c[f.category] = (c[f.category] ?? 0) + 1;
     return c;
-  }, [all]);
+  }, [data]);
 
-  if (loading) return <Loading />;
+  if (loading || !data) return <Loading />;
 
-  const go = (d: number) => {
-    setFlipped(false);
-    setI((n) => (n + d + deck.length) % deck.length);
-  };
+  if (running && session) {
+    return <StudyRunner sessionKey="flashcards" mode="practice" requeueWrong questions={data.qMap} cards={data.fMap}
+      onExit={() => setRunning(false)} onFinish={() => setRunning(false)} />;
+  }
 
   return (
     <div>
-      <PageHeader title={mode.title} method={mode.method}>{mode.blurb}</PageHeader>
-      <CategoryPicker value={cat} onChange={(v) => { setCat(v); setI(0); setFlipped(false); }} counts={counts} mixedLabel="All categories" />
-      <div className="mt-6">
-        {deck.length ? (
-          <>
-            <Flashcard card={deck[i % deck.length]} flipped={flipped} onFlip={() => setFlipped((f) => !f)} />
-            <div className="mt-4 flex items-center justify-between">
-              <button type="button" onClick={() => go(-1)} className="grid size-12 place-items-center rounded-full bg-white shadow-sm ring-1 ring-slate-200" aria-label="Previous card"><Icon name="left" /></button>
-              <span className="text-slate-600">{(i % deck.length) + 1} / {deck.length}</span>
-              <button type="button" onClick={() => go(1)} className="grid size-12 place-items-center rounded-full bg-white shadow-sm ring-1 ring-slate-200" aria-label="Next card"><Icon name="right" /></button>
-            </div>
-          </>
-        ) : (
-          <EmptyState title="No flashcards here yet" />
-        )}
-      </div>
-      <div className="mt-6"><ComingSoon><p>Rate each card Again / Hard / Good / Easy (or swipe) to schedule it with spaced repetition.</p></ComingSoon></div>
+      <PageHeader title={mode.title} method={mode.method}>{mode.blurb} Swipe right for Good, left for Again.</PageHeader>
+      {session && (
+        <ContinueBanner label="Unfinished flashcard deck" pos={session.index} total={session.itemIds.length}
+          onContinue={() => setRunning(true)} onDiscard={() => update((p) => endSession(p, 'flashcards'))} />
+      )}
+      <CategoryPicker value={cat} onChange={setCat} counts={counts} mixedLabel="All categories" />
+      <h2 className="mt-5 mb-2 font-semibold">Cards</h2>
+      <Chips label="Card filter" value={filter} onChange={(v) => setFilter(v as Filter)}
+        options={[{ id: 'all', label: 'All' }, { id: 'due', label: 'Due' }, { id: 'new', label: 'New' }]} />
+      <button type="button" disabled={!deck.length}
+        onClick={() => { update((p) => startSession(p, 'flashcards', deck.map((c) => `f:${c.id}`))); setRunning(true); }}
+        className="mt-6 min-h-12 w-full rounded-xl bg-brand-700 text-lg font-semibold text-white disabled:bg-slate-300">
+        Study {deck.length} card{deck.length === 1 ? '' : 's'}
+      </button>
     </div>
   );
 }

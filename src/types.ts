@@ -157,17 +157,27 @@ export type SessionKey =
   | 'mock'
   | `case:${string}`;
 
+/** Per-position answer inside a session. Keyed by position index (String(i)), because an item can be re-queued. */
+export interface SessionAnswer {
+  chosen?: OptionIndex;
+  confidence?: Confidence;
+  correct?: boolean;
+  rating?: FlashRating;
+  flagged?: boolean;
+  text?: string;
+  explain?: 'got' | 'partly' | 'missed';
+}
+
 export interface ActiveSession {
   key: SessionKey;
+  /** Item refs. Mixed sessions prefix the type: 'q:<id>' (question) or 'f:<id>' (flashcard); others store plain ids. */
   itemIds: string[];
   index: number;
   startedAt: ISODateTime;
-  answers: Record<
-    string,
-    { chosen?: OptionIndex; confidence?: Confidence; flagged?: boolean; text?: string }
-  >;
+  answers: Record<string, SessionAnswer>;
   config?: Record<string, unknown>;
-  mock?: { endsAt: number | null; remainingMs: number; paused: boolean };
+  /** Mock timer. Timed: endsAt (epoch ms) while running; remainingMs while paused. Untimed: totalMs null. */
+  mock?: { totalMs: number | null; endsAt: number | null; remainingMs: number; paused: boolean };
 }
 
 export type ReportItemType = 'question' | 'flashcard' | 'cloze' | 'match' | 'case';
