@@ -2,18 +2,23 @@
 
 > **Resuming?** Read §12 "How to resume" first, then §10 for status.
 > **Rule:** at the end of every stage, and before ending any session, update this file: tick tasks (§10), update the file map (§4), content counts (§10), known issues (§11) and the next step (§12). Never let it go stale.
-> **Working agreement:** build in stages and **stop to check in with Harry after each stage**. Don't start the next stage without the go-ahead. **At the end of every stage:** update this file, then **git commit** (Harry approved per-stage commits on 2026-12-05).
+> **Working agreement:** build in stages (order in §10, changed 2026-12-05) and **stop to check in with Harry after each stage**. Don't start the next stage without the go-ahead. **At the end of every stage:** update this file, then **git commit** (Harry approved per-stage commits on 2026-12-05).
 
 ---
 
 ## 1. Project overview
 
-- **What:** a free, mobile-first study website for one person (Harry's friend) preparing for the **NBSTSA Certified Surgical Technologist (CST)** exam.
+- **What:** a free study website (a personal study tool, not a product) for one person (Harry's friend) preparing for the **NBSTSA Certified Surgical Technologist (CST)** exam.
 - **Exam date:** `src/config.ts` `EXAM_DATE` (default **2026-12-23**) is the default. If the friend picks a date in Settings (`progress.settings.examDate`), that **overrides** it. The **effective exam date** (`getExamDate(progress)` = override ?? default) is what the countdown, Daily Plan and readiness all use. Never read `EXAM_DATE` directly in UI code. The project started on 2026-12-05, leaving about 18 days of study.
 - **Goal:** pass the CST, i.e. **≥ 98 correct of 150 scored questions**. Every feature serves that goal: maximise retention of exam-weighted content in 18 days.
 - **Hosting:** GitHub Pages, a public but unlisted link (no SEO and not linked anywhere; add `<meta name="robots" content="noindex">`). URL: _TBD in Stage 5_.
 - **No backend.** All progress lives in the browser's `localStorage`. Export/import JSON moves it between devices.
-- **Primary device:** a phone. Desktop must work well too.
+- **Devices: in scope (decided 2026-12-05).** It only has to work well on two devices:
+  1. **Desktop PC**, Chrome/Edge, mouse + keyboard. Has keyboard shortcuts (§6.16).
+  2. **One 13" iPad Pro (M5)**, Safari, touch + Apple Pencil, **landscape and portrait** (CSS viewport 1032×1376 / 1376×1032).
+
+  Phones are **out of scope**: don't optimise or test for small screens. The phone bottom-tab layout from Stages 1–2 stays (it's harmless below 768px), but new work targets large screens. Layouts should use the width (e.g. question left, explanation right) rather than a narrow column. Nothing may rely on hover; all gestures use pointer events so touch and Pencil both work.
+- **Release strategy (decided 2026-12-05):** the friend starts studying as soon as Microbiology is reviewed and deployed. Categories then go live **one at a time** after each passes its accuracy review (§6.15). Progress in localStorage must survive every redeploy.
 
 ## 2. Exam facts
 
@@ -49,14 +54,14 @@ Yellow is light, so it needs dark text when used as a background. All category c
 | Choice | Why |
 |---|---|
 | **React + Vite + TypeScript** (`react-ts` template) | Fast dev server, tiny static build, and types guard the content schemas. |
-| **Tailwind CSS** (v4 via `@tailwindcss/vite`) | Quick mobile-first styling with consistent spacing and no CSS files to manage. |
+| **Tailwind CSS** (v4 via `@tailwindcss/vite`) | Quick, consistent styling with no CSS files to manage. **Container queries** (`@container` on `<main>`, variants like `@4xl:`) drive two-column layouts, so they react to the space actually left beside the sidebar (iPad portrait ≈ 776px of content = one column; landscape/desktop = two). |
 | **react-router-dom with `HashRouter`** | GitHub Pages has no SPA fallback. Hash URLs (`/#/practice`) survive refreshes and deep links. |
 | **`base: './'` in vite.config.ts** | Relative asset paths work under any repo name (`user.github.io/<anything>/`) because HashRouter never changes the real path. No repo name is hard-coded. Verify in Stage 5 with `npm run build && npm run preview`. |
 | **localStorage** via the `useProgress` hook | No backend or accounts, works offline once loaded. Wrapped in try/catch (private mode, quota). Schema is versioned with `migrate()`. |
 | **Lazy-loaded content** (`import.meta.glob(..., { import: 'default' })` → dynamic `import()`) | Each category's JSON is its own chunk, so the first paint stays small even with about 1500 questions. |
 | **react-markdown + remark-gfm** | Renders `src/notes/*.md`, including comparison tables. |
 | **Charts are hand-rolled SVG** | One small line chart (mock scores) doesn't justify a charting library. |
-| **Drag-and-drop:** `@dnd-kit/core` (touch, mouse and keyboard sensors) plus a **tap-to-select, tap-to-place** fallback | Drag is fiddly on phones, and tapping is always available. |
+| **Drag-and-drop:** `@dnd-kit/core` PointerSensor (mouse, touch **and Apple Pencil**, via pointer events) + KeyboardSensor, plus a **tap-to-select, tap-to-place** fallback | Works the same with mouse, finger and Pencil in Safari. Tapping is always available. |
 | **Flashcard swipe:** own pointer-event handler | No gesture library needed for left/right swipe. |
 | **`tsx`** runs `scripts/*.ts` | The validation script imports the same `src/types.ts` and `src/config.ts`. |
 | **GitHub Actions → Pages** | Each push to `main` runs validate, then pdfs (from Stage 4.5), then build, then deploys. |
@@ -138,7 +143,7 @@ src/
     useStudyTimer.ts              ✅ active study time → studyLog (mounted in Layout; off on /settings)
     useNow.ts                     ✅ ticking clock + formatDuration (mock timer)
   components/
-    Layout.tsx                    ✅ top bar (countdown), phone bottom tabs, desktop sidebar; immersive during a mock
+    Layout.tsx                    ✅ top bar (countdown), sidebar ≥768px (desktop + iPad), legacy bottom tabs <768px; immersive during a mock
     StudyRunner.tsx               ✅ resumable mixed q/f session runner (Practice, Review, Plan, Flashcards), summary screen
     QuestionCard.tsx              ✅ stem + options (display-order mapping), reveal with per-option rationales, showKey mode
     ConfidencePicker.tsx          ✅ Sure / Unsure / Guess (tapping submits)
@@ -375,7 +380,7 @@ Intervals (`config.ts` `LEITNER_INTERVALS`), compressed for an 18-day window:
 - `interleave()`: order so no two consecutive questions share a category where possible (greedy pick from the largest remaining category that differs from the previous one). Never blocked by topic.
 
 ### 6.4 Flashcards: `pages/Flashcards.tsx`, `components/Flashcard.tsx`
-- Pick a category (or All, or Due only) and a kind filter. Tap to flip. Rate **Again / Hard / Good / Easy** (buttons). On mobile, swipe left = Again and swipe right = Good. Ratings feed the Leitner box (§6.2).
+- Pick a category (or All, or Due only) and a kind filter. Tap/click to flip (Space on desktop). Rate **Again / Hard / Good / Easy** (buttons, or keys 1–4). On iPad, swipe left = Again and swipe right = Good (pointer events with pointer capture, so finger and Pencil both work). Ratings feed the Leitner box (§6.2).
 - Card kinds: term ↔ definition, instrument ↔ use, drug ↔ class/action, fact, procedure.
 
 ### 6.5 Explain It (elaboration): `pages/ExplainIt.tsx`
@@ -505,6 +510,31 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
 - The deploy workflow runs `validate → pdfs → build`, so PDFs regenerate automatically whenever content changes. `public/pdfs/` is copied into `dist/`.
 - **Printables page:** fetches `pdfs/manifest.json` (a relative URL, which works with `base: './'`) and lists the files with size and page count. Links open the PDF in a new tab, so on iPad Safari it's Share → "Open in GoodNotes".
 
+### 6.15 Review gate and live categories (decided 2026-12-05)
+- **Only reviewed content goes live.** Every content item (Question, Flashcard, ClozeItem, MatchSet, CaseWalkthrough) has an optional `reviewed?: ISODate`. It's set during that category's Stage 4 accuracy review, once the item passes. Notes files mark review with a first line `<!-- reviewed: YYYY-MM-DD -->`.
+- **Production builds** (`import.meta.env.PROD`, i.e. GitHub Pages) load **only reviewed items**. The filter lives in `lib/content.ts`, and unreviewed notes show "coming soon".
+- **Dev builds** (`npm run dev`) show everything; unreviewed items carry an amber "Unreviewed" badge so Harry can review them on the iPad. `VITE_SHOW_UNREVIEWED=1` forces dev behaviour in a build (e.g. for local E2E).
+- **A category is "live"** when it has at least one reviewed question. The dashboard shows each category as **Live** or **Coming soon** (and Practice/Mock pickers show what's available), so the friend knows what's covered.
+- **Release loop per category:**
+  1. Generate content.
+  2. Stage 4 review (fix/delete, log in docs/review-log.md, set `reviewed`).
+  3. Generate that category's PDFs (4.5).
+  4. Commit and push (auto-deploy).
+- **Redeploys never touch progress.** localStorage is per-origin and untouched by new files. Progress is keyed by permanent item IDs. Removed items are ignored (stats iterate current content; sessions show "item removed — Skip"). `migrate()` fills any new fields with defaults; bump `STORAGE_VERSION` + add a step only if the *shape* changes. After a redeploy, an open tab may try to lazy-load a chunk that no longer exists; `main.tsx` listens for `vite:preloadError` and reloads once.
+
+### 6.16 Large-screen layout and keyboard shortcuts (desktop + iPad)
+- **Layout:** `<main>` is a container (`@container`, up to `max-w-6xl`). `QuestionCard` puts the question and options on the left and a side panel on the right at container ≥ `@4xl` (56rem), i.e. iPad landscape and desktop. The side panel holds the confidence picker before answering and the explanation, per-option rationales and Next after. Narrower (iPad portrait) stacks the same pieces. The mock shows the question navigator as a permanent side panel when wide.
+- **Keyboard shortcuts** (`hooks/useHotkeys.ts`; ignored while typing in an input or while a dialog is open). Hints appear only on fine-pointer devices (`pointer-fine:`):
+
+  | Where | Keys |
+  |---|---|
+  | Questions (Practice/Review/Plan/Cases) | **1–4** or **A–D** pick an answer · **S / U / G** = Sure / Unsure / Guess (submits) · **Enter** = Next · **F** = flag |
+  | Flashcards | **Space** = flip · **1–4** = Again / Hard / Good / Easy |
+  | Mock exam | **1–4 / A–D** answer · **← / →** previous / next · **Enter** next · **F** flag · **N** navigator |
+  | Explain It | after revealing: **1 / 2 / 3** = Got it / Partly / Missed it |
+  | Cloze | **Enter** = Check, then Next |
+- **iPad:** swipes and drag-and-drop use pointer events (dnd-kit PointerSensor; the flashcard uses `setPointerCapture`), so finger and Apple Pencil both work. Tap targets are ≥ 44px. No hover-only UI.
+
 ## 7. Content rules (non-negotiable)
 
 1. **Original content only.** Never copy, paraphrase closely or "reword" items from commercial banks or prep products (Pocket Prep, BoardVitals, Mometrix, AST/Lange/Kaplan practice books, NBSTSA practice tests, Quizlet sets, etc.), including the 5 sample questions in the ECO PDF. Write from knowledge of standard surgical technology practice.
@@ -523,7 +553,7 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
 | Command | What it does |
 |---|---|
 | `npm run dev` | Vite dev server with HMR (http://localhost:5173/#/) |
-| `npm run dev -- --host` | Same, but reachable from a phone on the same Wi-Fi (use the "Network:" URL it prints) |
+| `npm run dev -- --host` | Same, but reachable from the iPad on the same Wi-Fi (use the "Network:" URL it prints). Dev mode also shows **unreviewed** content, marked with a badge (§6.15) |
 | `npm run lint` | oxlint over the project |
 | `npm run build` | `tsc -b` type-check, then a production build to `dist/` |
 | `npm run preview` | Serves the built `dist/` locally to check the production build |
@@ -596,13 +626,29 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
   - [x] Report button + Settings (export/import/reset, reports, daily new cap)
   - [x] `npm test`: 20 unit tests pass; lint + build clean
   - [x] Browser E2E (headless Edge, 390×844): 31/31 checks pass, no console errors. Covered answer saving, reload → resume, flashcard rating, cloze, match tap-to-place, Explain It → box 1, case resume, mock timer surviving reload, navigator, submit → results, plan session, report, reset, and no horizontal overflow on any page
-- [ ] **Stage 3: Content generation**
+> **Stage order changed 2026-12-05** (exam is close, so ship early):
+> 1. Device-scope changes → validator + merge-batch → **Microbiology end-to-end** → STOP for Harry's quality review.
+> 2. After Micro is approved: Stage 4 review of Micro → **Stage 5 deploy** straight away, so the friend can start.
+> 3. Remaining categories in exam-weight order: **Intraop → Preop → A&P → Equipment/Sterilization → Postop → Admin → Pharm**. Each one goes generate → Stage 4 review → PDFs (4.5) → redeploy. Only reviewed content goes live (§6.15).
+> 4. Case walkthroughs and SVG diagrams are added alongside the categories they belong to.
+
+- [ ] **Step 1: device scope + validator + Microbiology** (in progress)
+  - [ ] Large-screen layouts (container queries, two-column QuestionCard, wider pages, mock side navigator)
+  - [ ] Keyboard shortcuts + on-screen hints (§6.16)
+  - [ ] iPad: pointer capture for swipe, touch/Pencil-safe drag, no hover reliance
+  - [ ] Review gate: `reviewed` field, production filter, dev "Unreviewed" badge, Live / Coming soon on the dashboard (§6.15)
+  - [ ] Redeploy safety: `vite:preloadError` reload; migration test for old and partial progress
+  - [ ] Playwright E2E: desktop 1920×1080 + iPad 1032×1376 portrait/landscape, Chromium + WebKit (`npm run test:e2e`)
+  - [ ] Finish validator (near-dups, key-length bias, difficulty mix, coverage) + `merge-batch.ts`
+  - [ ] Samples kept as real content: untag, validate (delete failures), count toward targets
+  - [ ] Microbiology end-to-end (≈80 Q, ≈80 cards, ≈40 cloze, match sets, full notes) → **STOP for review**
+- [ ] **Stage 3: Content generation** (remaining categories, in the order above)
   - [ ] scripts/validate.ts + merge-batch.ts
   - [ ] **Microbiology end-to-end** (questions, flashcards, cloze, match, notes), then **STOP for quality review**
   - [ ] Remaining 7 categories
   - [ ] ~10 case walkthroughs
   - [ ] Original SVG diagrams
-- [ ] **Stage 4: Accuracy review** (every item; log in docs/review-log.md)
+- [ ] **Stage 4: Accuracy review**: per category, **before** that category deploys. Every item checked; set `reviewed`; log in docs/review-log.md
   - [ ] Add the review marker to content types plus validator support (see §11 PDF notes), and set it on every item that passes
 - [ ] **Stage 4.5: GoodNotes PDF workbooks** (after Stage 4; spec in §6.14)
   - [x] Printables page placeholder routed (`/printables`, sidebar + Home "More") (2026-12-05)
@@ -614,7 +660,7 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
   - [ ] Only reviewed content included; `manifest.json`; `public/pdfs/` gitignored
   - [ ] Printables page lists PDFs from the manifest; check download → GoodNotes flow on iPad
   - [ ] Add the `npm run pdfs` step to the deploy workflow before build
-- [ ] **Stage 5: Deploy to GitHub Pages** (vite base, workflow incl. pdfs step if 4.5 is done, user steps, final URL here)
+- [ ] **Stage 5: Deploy to GitHub Pages**: right after Micro is approved and reviewed (vite base check, workflow with validate + test (+ pdfs once 4.5 exists) + build, user steps, final URL here). Redeploy after each later category
 
 ### Content counts (update after every batch)
 
@@ -631,7 +677,7 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
 | **Total** | **24 / 1510** | **24 / ~1000** | **24 / 320** | **8** | **0 / 8 full** | **30 / 139** |
 
 Case walkthroughs: 2 / ~10 (CASE-001 lap chole, CASE-002 C-section; 5 steps each).
-All current items are Stage 1 **samples** (tag `"sample"` on questions). They were written to the real content rules, with keys balanced 6/6/6/6 across A–D. In Stage 3, decide per item: keep as real content (remove the tag) or delete. IDs are permanent either way.
+The 24 Stage 1 sample questions (and the sample cards, cloze, match sets and cases) **are kept as real content** (Harry, 2026-12-05). They count toward targets, must pass the finished validator (delete any that fail), and go through Stage 4 review like everything else.
 Counts come from `npm run validate`, which prints this table.
 
 ### Session log
@@ -639,6 +685,7 @@ Counts come from `npm run validate`, which prints this table.
 - **2026-12-05 (session 1, cont.):** Stage 1 done and committed. Tooling note: headless Edge's `--window-size` can't go below ~500px wide, so phone checks use a DevTools-protocol script with `Emulation.setDeviceMetricsOverride` (390×844, mobile). It lives in the session scratchpad only, so recreate it if needed.
 - **2026-12-05 (session 1, cont.):** Harry added **Stage 4.5, GoodNotes PDF workbooks** (spec in §6.14, constraints in §11). The Printables placeholder page is routed. Stage order is unchanged: Stage 2 is next.
 - **2026-12-05 (session 1, cont.):** Stage 2 done and committed. The E2E script (DevTools protocol, scratchpad only) drives every mode. Gotcha: stopping a backgrounded `vite preview` shell can leave the Vite process alive on :4173, so kill it by PID. Not yet tried on a real phone by Harry.
+- **2026-12-05 (session 1, cont.):** Harry approved all five Stage 2 decisions. **Scope change:** desktop + 13" iPad Pro only (no phones). **Order change:** Micro first → deploy → remaining categories by exam weight, each reviewed before going live. Samples kept as real content.
 
 ## 11. Known issues / reported questions / TODO
 
@@ -653,7 +700,7 @@ Counts come from `npm run validate`, which prints this table.
   1. **One source of truth.** The PDF script reads `src/data/**` and `src/notes/*.md` directly with `fs`, like `validate.ts`. Never create PDF-only copies of content.
   2. **Keep shared modules Node-safe.** `generate-pdfs.ts` will import `src/config.ts`, `src/eco.ts`, `src/types.ts` and `src/lib/shuffle.ts`. Keep these free of browser- or Vite-only APIs (`import.meta.glob`, `window`, `localStorage`). Those belong only in `lib/content.ts`, `lib/storage.ts`, hooks and components. The same rule applies to any new lib (blueprint.ts should stay pure so the mock PDFs can reuse its blueprint split).
   3. **Stored option order is what prints.** The website shuffles options at display time, but PDFs print the JSON order. That's why A–D key balance in the stored JSON matters (the validator enforces it at 25% ±5).
-  4. **Review gate.** "Only reviewed content" needs a per-item marker. Plan for Stage 4: add an optional `reviewed?: ISODate` field to Question, Flashcard, ClozeItem, MatchSet and CaseWalkthrough. The validator checks its format, the PDFs include only items that have it, and notes get a front-matter or `<!-- reviewed: YYYY-MM-DD -->` line. Not added yet (Stage 1 scope unchanged).
+  4. **Review gate.** Implemented as `reviewed?: ISODate` on every content type, plus `<!-- reviewed: YYYY-MM-DD -->` in notes (§6.15). PDFs include only reviewed items, the same rule production uses.
   5. **Notes markdown subset.** Use only headings (`#` title, `##` sections, which become PDF bookmarks), paragraphs, lists, bold/italic, GFM tables, blockquotes, and images from `public/svg/`. No raw HTML or JSX. In-app links (`#/...`) are fine because the PDF drops them.
   6. **Fonts and Unicode.** Content uses ₂, ≈, →, ×, ¾, curly quotes and en dashes. PDFKit's built-in Helvetica (WinAnsi) can't render several of these, so embed an open-licence TTF with full coverage (e.g. Noto Sans) in `scripts/fonts/`. Validator idea for Stage 4.5: warn on characters the chosen font lacks.
   7. **Generated output.** `public/pdfs/` will be gitignored and built in CI (validate → pdfs → build) to avoid binary churn in git. Not added to .gitignore yet.
@@ -664,15 +711,19 @@ Counts come from `npm run validate`, which prints this table.
 
 ## 12. How to resume
 
-**Current state:** Stage 2 complete. Every study mode works on the sample content and saves progress, and every session is resumable. Stage order: 3 → 4 → **4.5 (PDFs)** → 5.
+**Current state:** Stage 2 complete (all modes work, progress saves and resumes). The device scope and stage order changed on 2026-12-05 (§1, §10). **Step 1 is in progress.**
 
-**Next step: Stage 3 (content), once Harry approves Stage 2.** Start with **Microbiology end-to-end**, then **STOP for a quality review**:
-1. Finish `scripts/validate.ts`:
+**Next step (step 1 of the new order; checklist in §10):**
+1. Large-screen layouts + keyboard shortcuts + iPad pointer fixes (§6.16).
+2. Review gate + Live/Coming soon + redeploy safety (§6.15).
+3. Playwright E2E (desktop + iPad viewports, Chromium + WebKit) replacing the scratchpad CDP script.
+4. Finish `scripts/validate.ts`:
    - Near-duplicate stems (token Jaccard ≥ 0.8 → error).
-   - Warn when the key is the longest option in more than 40% of a category.
+   - Key longest in more than 40% of a category → warning.
    - Difficulty-mix warning (target 30/50/20).
-   - Fail if a leaf ECO code has 0 questions once a category reaches its target.
-2. Write `scripts/merge-batch.ts` and add `"merge-batch"` to package.json; create `content-batches/` (it's already gitignored).
-3. Micro content: about 80 questions across all 6 leaf codes, weighted (wound class, healing, organisms and infection control are heaviest). Also about 80 flashcards, about 40 cloze items, 3–5 match/sort sets, and full `src/notes/micro.md`.
-4. Decide what happens to the `sample` items (keep and untag, or delete). IDs are permanent either way.
-5. Run validate + test + build, update §10 counts, commit, **stop and check in**.
+   - Coverage gate once a category reaches its target.
+   - `reviewed` date format.
+5. Write `scripts/merge-batch.ts` + the npm script.
+6. Untag the samples and validate them.
+7. **Microbiology end-to-end:** about 80 questions over all 6 leaf codes (weighted), about 80 flashcards, about 40 cloze items, 3–5 match/sort sets, and full notes.
+8. Run validate + test + build + e2e, update §10 counts, commit, then **STOP for Harry's quality review of Micro**. After approval: review Micro (Stage 4), then deploy (Stage 5).
