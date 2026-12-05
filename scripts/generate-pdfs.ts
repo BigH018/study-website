@@ -5,7 +5,9 @@ import { createWriteStream, existsSync, mkdirSync, readFileSync, rmSync, statSyn
 import { join } from 'node:path';
 import PDFDocument from 'pdfkit';
 import * as fontkit from 'fontkit';
-import { CATEGORIES, type CategoryConfig } from '../src/config.ts';
+import { CATEGORIES, CATEGORY_BY_ID, type CategoryConfig } from '../src/config.ts';
+import { blueprintCounts, interleave } from '../src/lib/blueprint.ts';
+import { seededRng, shuffle } from '../src/lib/shuffle.ts';
 import { ECO, ecoLabel } from '../src/eco.ts';
 import type { Question } from '../src/types.ts';
 import { unified } from 'unified';
@@ -13,6 +15,10 @@ import remarkParse from 'remark-parse';
 import remarkGfm from 'remark-gfm';
 
 const ROOT = join(import.meta.dirname, '..');
+// Test switches (never used in CI): --include-unreviewed uses all content; --mock-size N builds smaller mocks.
+const ARGS = process.argv.slice(2);
+const INCLUDE_UNREVIEWED = ARGS.includes('--include-unreviewed');
+const MOCK_SIZE = Number(ARGS[ARGS.indexOf('--mock-size') + 1]) || 150;
 const OUT = join(ROOT, 'public', 'pdfs');
 const FONTS = join(ROOT, 'scripts', 'fonts');
 const F = { regular: join(FONTS, 'NotoSans-Regular.ttf'), bold: join(FONTS, 'NotoSans-Bold.ttf'), italic: join(FONTS, 'NotoSans-Italic.ttf'), math: join(FONTS, 'NotoSansMath-Regular.ttf') };
@@ -113,7 +119,7 @@ function readJson<T>(path: string): T { return JSON.parse(readFileSync(path, 'ut
 function reviewedQuestions(cat: CategoryConfig): Question[] {
   const path = join(ROOT, 'src', 'data', 'questions', `${cat.id}.json`);
   if (!existsSync(path)) return [];
-  return readJson<(Question & { reviewed?: string })[]>(path).filter((q) => !!q.reviewed);
+  return readJson<(Question & { reviewed?: string })[]>(path).filter((q) => INCLUDE_UNREVIEWED || !!q.reviewed);
 }
 
 function questionBlock(doc: Doc, n: number, q: Question, showCategory: string | null) {
@@ -139,13 +145,13 @@ function questionBlock(doc: Doc, n: number, q: Question, showCategory: string | 
   doc.moveDown(0.9);
 }
 
-function answerBlock(doc: Doc, n: number, q: Question) {
+function answerBlock(doc: Doc, n: number, q: Question, label?: string) {
   const rat = q.optionRationales.map((r, i) => `${LETTERS[i]}  ${r}`);
   const need = height(doc, q.explanation, 'regular', 10.5, WIDTH) + rat.reduce((h, r) => h + height(doc, r, 'regular', 9.5, WIDTH - 16) + 3, 0) + 50;
   ensureSpace(doc, Math.min(need, 260));
   const top = doc.y;
   doc.fillColor(INK);
-  write(doc, `${n}.  Answer ${LETTERS[q.answer]}`, 'bold', 11.5, { x: M.left, y: top, width: WIDTH, destination: `a-${n}`, goTo: `q-${n}` });
+  write(doc, `${n}.  Answer ${LETTERS[q.answer]}${label ? `   ·   ${label}` : ''}`, 'bold', 11.5, { x: M.left, y: top, width: WIDTH, destination: `a-${n}`, goTo: `q-${n}` });
   doc.fillColor(MUTED); write(doc, '↑ back to question', 'regular', 8, { x: M.left, width: WIDTH, goTo: `q-${n}` }); doc.fillColor(INK);
   doc.moveDown(0.2);
   write(doc, q.explanation, 'regular', 10.5, { x: M.left, width: WIDTH, lineGap: 1.5 });
@@ -327,6 +333,45 @@ async function notesPdf(cat: CategoryConfig, md: string, date: string): Promise<
 }
 const REVIEWED_NOTES = /^\s*<!--\s*reviewed:\s*\d{4}-\d{2}-\d{2}\s*-->/;
 
+// ---------- mock exam PDFs (3 disjoint sets in blueprint proportions, fixed seeds) ----------
+const MOCK_SEEDS = [1, 2, 3];
+/** Returns the 3 mock sets, or a list of shortfalls if some category lacks 3× its blueprint count. */
+function mockSets(pool: Record<string, Question[]>, size: number): { sets: Question[][] } | { short: string[] } {
+  const counts = blueprintCounts(size);
+  const short = CATEGORIES.filter((c) => (pool[c.id]?.length ?? 0) < counts[c.id] * 3).map((c) => `${c.short} ${pool[c.id]?.length ?? 0}/${counts[c.id] * 3}`);
+  if (short.length) return { short };
+  const sets: Question[][] = [[], [], []];
+  for (const c of CATEGORIES) {
+    const drawn = shuffle([...pool[c.id]].sort((a, b) => a.id.localeCompare(b.id)), seededRng(97 + c.num));
+    MOCK_SEEDS.forEach((_, m) => sets[m].push(...drawn.slice(m * counts[c.id], (m + 1) * counts[c.id])));
+  }
+  return { sets: sets.map((s, m) => interleave(s, (q) => q.category, seededRng(MOCK_SEEDS[m]))) };
+}
+
+async function mockPdf(n: number, qs: Question[], date: string): Promise<ManifestEntry> {
+  const file = `cst-mock-exam-${n}.pdf`;
+  const title = `Mock exam ${n}`;
+  const doc = newDoc(title);
+  const minutes = Math.round(240 * (qs.length / 175));
+  coverPage(doc, null, `Mock exam ${n}`, `${qs.length} questions in real exam proportions · about ${minutes} minutes at real pace`, [
+    `Set a timer for about ${minutes} minutes (the real exam gives 4 hours for 175 questions, including 25 unscored). Answer every question before checking the key.`,
+    `Pass mark on the real exam: 98 of 150 scored questions${qs.length !== 150 ? ` (about ${Math.ceil((98 / 150) * qs.length)} of ${qs.length} here)` : ''}.`,
+    'The three mock PDFs share no questions. Categories aren’t shown on the questions, as on the real exam; the answer key shows them.',
+    `Generated ${date}. Original questions written for CST exam practice; not affiliated with the NBSTSA.`,
+  ]);
+  doc.outline.addItem('Questions');
+  doc.addPage();
+  qs.forEach((q, i) => questionBlock(doc, i + 1, q, null));
+  doc.addPage();
+  doc.outline.addItem('Answer key');
+  write(doc, 'Answer key', 'bold', 18, { x: M.left, width: WIDTH });
+  doc.moveDown(0.8);
+  qs.forEach((q, i) => answerBlock(doc, i + 1, q, CATEGORY_BY_ID[q.category].name));
+  decorate(doc, `CST Study · Mock exam ${n}`, '#0f766e');
+  const pages = await finish(doc, file);
+  return { title, file, kind: 'mock', category: null, pages, bytes: statSync(join(OUT, file)).size, generatedAt: date };
+}
+
 // ---------- main ----------
 async function main() {
   rmSync(OUT, { recursive: true, force: true });
@@ -347,6 +392,14 @@ async function main() {
     const e = await notesPdf(cat, md, date);
     manifest.push(e);
     console.log(`✓ ${e.file}: ${e.pages} pages, ${(e.bytes / 1024).toFixed(0)} KB`);
+  }
+  const pool = Object.fromEntries(CATEGORIES.map((c) => [c.id, reviewedQuestions(c)]));
+  const mocks = mockSets(pool, MOCK_SIZE);
+  if ('short' in mocks) console.log(`- mock exams skipped: each category needs 3× its blueprint count of reviewed questions (have/need: ${mocks.short.join(', ')})`);
+  else for (const [i, set] of mocks.sets.entries()) {
+    const e = await mockPdf(i + 1, set, date);
+    manifest.push(e);
+    console.log(`✓ ${e.file}: ${set.length} questions, ${e.pages} pages, ${(e.bytes / 1024).toFixed(0)} KB`);
   }
   writeFileSync(join(OUT, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
   console.log(`manifest.json: ${manifest.length} PDFs → ${OUT}`);
