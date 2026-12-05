@@ -3760,5 +3760,643 @@
       "Incorrect: The wound is not the reason for the vaccines."
     ],
     "reference": "Fuller – Surgical Technology, splenectomy"
+  },
+  {
+    "id": "ANA-Q-0172",
+    "category": "anatomy",
+    "subtopic": "III.A.4.a",
+    "difficulty": 2,
+    "stem": "During an inguinal hernia repair, the surgeon finds a hernia sac passing through the deep (internal) inguinal ring, lateral to the inferior epigastric vessels. What type of hernia is this?",
+    "options": [
+      "An umbilical hernia",
+      "A femoral hernia below the ligament",
+      "A direct inguinal hernia",
+      "An indirect inguinal hernia"
+    ],
+    "answer": 3,
+    "explanation": "Indirect = lateral to the inferior epigastric vessels, through the deep ring; direct = medial, through Hesselbach’s triangle.",
+    "optionRationales": [
+      "Incorrect: Umbilical hernias are at the navel.",
+      "Incorrect: Femoral hernias pass below the inguinal ligament.",
+      "Incorrect: Direct hernias push through Hesselbach’s triangle, medial to the vessels.",
+      "Correct: Indirect hernias follow the spermatic cord through the deep ring, lateral to the inferior epigastric vessels."
+    ],
+    "reference": "Fuller – Surgical Technology, hernia repair"
+  },
+  {
+    "id": "ANA-Q-0173",
+    "category": "anatomy",
+    "subtopic": "III.A.4.a",
+    "difficulty": 2,
+    "stem": "A 4-week-old infant has projectile, non-bilious vomiting and a small olive-shaped mass in the upper abdomen. Which procedure is usually done?",
+    "options": [
+      "Appendectomy",
+      "Partial gastrectomy",
+      "Colostomy",
+      "Pyloromyotomy"
+    ],
+    "answer": 3,
+    "explanation": "Pyloric stenosis: projectile vomiting, \"olive\" mass, pyloromyotomy.",
+    "optionRationales": [
+      "Incorrect: Appendicitis presents differently and is rare at this age.",
+      "Incorrect: Removing the stomach is not needed.",
+      "Incorrect: A colostomy does not treat a gastric outlet blockage.",
+      "Correct: Hypertrophic pyloric stenosis is treated by splitting the thickened pyloric muscle (pyloromyotomy)."
+    ],
+    "reference": "Fuller – Surgical Technology, pediatric surgery"
+  },
+  {
+    "id": "ANA-Q-0174",
+    "category": "anatomy",
+    "subtopic": "III.A.4.a",
+    "difficulty": 1,
+    "stem": "What is cryptorchidism?",
+    "options": [
+      "An undescended testis",
+      "A fluid-filled, swollen scrotum",
+      "An enlarged prostate",
+      "A twisted testis"
+    ],
+    "answer": 0,
+    "explanation": "Cryptorchidism (undescended testis) is repaired with orchiopexy.",
+    "optionRationales": [
+      "Correct: Cryptorchidism means a testis has not descended into the scrotum; it is treated with orchiopexy.",
+      "Incorrect: A fluid-filled scrotum is a hydrocele.",
+      "Incorrect: An enlarged prostate is BPH.",
+      "Incorrect: A twisted testis is testicular torsion."
+    ],
+    "reference": "Fuller – Surgical Technology, pediatric urology"
+  },
+  {
+    "id": "ANA-Q-0175",
+    "category": "anatomy",
+    "subtopic": "III.A.4.a",
+    "difficulty": 1,
+    "stem": "In hypospadias, where is the opening of the urethra?",
+    "options": [
+      "At the normal tip of the glans penis, but narrowed",
+      "On the upper (dorsal) surface of the penis",
+      "Inside the scrotum, beneath the testes",
+      "On the underside (ventral surface) of the penis"
+    ],
+    "answer": 3,
+    "explanation": "Hypospadias: ventral opening; epispadias: dorsal opening.",
+    "optionRationales": [
+      "Incorrect: The normal position is the tip.",
+      "Incorrect: An opening on the dorsal surface is epispadias.",
+      "Incorrect: It is not inside the scrotum.",
+      "Correct: In hypospadias, the urethral opening lies on the ventral (under) surface."
+    ],
+    "reference": "Fuller – Surgical Technology, pediatric urology"
+  },
+  {
+    "id": "ANA-Q-0176",
+    "category": "anatomy",
+    "subtopic": "III.A.4.a",
+    "difficulty": 3,
+    "stem": "A newborn has bowel contents in a sac covered by membrane at the umbilicus. How does this differ from gastroschisis?",
+    "options": [
+      "In omphalocele the bowel is uncovered; in gastroschisis it is inside a sac at the cord",
+      "There is no difference at all; the two names describe the same abdominal wall defect",
+      "Omphalocele affects only the liver, while gastroschisis affects only the bladder",
+      "In omphalocele the bowel is covered by a sac; in gastroschisis it is uncovered beside the cord"
+    ],
+    "answer": 3,
+    "explanation": "Omphalocele: covered sac at the umbilicus; gastroschisis: exposed bowel beside the cord.",
+    "optionRationales": [
+      "Incorrect: This reverses the two conditions.",
+      "Incorrect: They are distinct defects with different care needs.",
+      "Incorrect: Both can involve bowel; organs are not split this way.",
+      "Correct: Omphalocele is a covered herniation through the umbilical ring; gastroschisis is an uncovered defect usually right of the cord."
+    ],
+    "reference": "Fuller – Surgical Technology, pediatric surgery"
+  },
+  {
+    "id": "ANA-Q-0177",
+    "category": "anatomy",
+    "subtopic": "III.A.4.a",
+    "difficulty": 3,
+    "stem": "A child has a long-standing severe constipation, and a biopsy shows no nerve cells in the wall of the distal colon. What is the condition?",
+    "options": [
+      "Hirschsprung disease (congenital aganglionic megacolon)",
+      "Meckel’s diverticulum in the distal ileum",
+      "Intussusception of the ileum into the colon",
+      "Volvulus (twisting) of the sigmoid colon on its mesentery"
+    ],
+    "answer": 0,
+    "explanation": "Hirschsprung disease: absent ganglion cells in the distal bowel; treated by resecting the aganglionic segment.",
+    "optionRationales": [
+      "Correct: Without ganglion cells the affected bowel cannot relax, causing functional obstruction; the aganglionic segment is removed.",
+      "Incorrect: Meckel’s is a remnant in the ileum, often causing bleeding.",
+      "Incorrect: Intussusception is telescoping of bowel.",
+      "Incorrect: Volvulus is twisting of bowel."
+    ],
+    "reference": "Fuller – Surgical Technology, pediatric surgery"
+  },
+  {
+    "id": "ANA-Q-0178",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "difficulty": 1,
+    "stem": "What does \"cholelithiasis\" mean?",
+    "options": [
+      "Cancer of the gallbladder",
+      "Gallstones in the gallbladder",
+      "Inflammation of the gallbladder",
+      "Stones in the common bile duct"
+    ],
+    "answer": 1,
+    "explanation": "Cholelithiasis = gallstones; cholecystitis = inflamed gallbladder; choledocholithiasis = CBD stones.",
+    "optionRationales": [
+      "Incorrect: Cancer would be a carcinoma.",
+      "Correct: Chole- (bile) + lith (stone) + -iasis (condition).",
+      "Incorrect: Inflammation is cholecystitis.",
+      "Incorrect: Stones in the CBD are choledocholithiasis."
+    ],
+    "reference": "Fuller – Surgical Technology, biliary surgery"
+  },
+  {
+    "id": "ANA-Q-0179",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "difficulty": 2,
+    "stem": "Diverticulitis most often affects which part of the colon?",
+    "options": [
+      "The transverse colon",
+      "The rectum",
+      "The sigmoid colon",
+      "The cecum"
+    ],
+    "answer": 2,
+    "explanation": "Diverticulitis usually affects the sigmoid colon; complicated cases may need a sigmoid resection.",
+    "optionRationales": [
+      "Incorrect: The transverse colon is less often affected.",
+      "Incorrect: The rectum rarely forms diverticula.",
+      "Correct: In Western patients, diverticula and diverticulitis occur most often in the sigmoid colon.",
+      "Incorrect: Right-sided disease is less common in Western populations."
+    ],
+    "reference": "Fuller – Surgical Technology, colorectal surgery"
+  },
+  {
+    "id": "ANA-Q-0180",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "difficulty": 2,
+    "stem": "What is an aneurysm?",
+    "options": [
+      "A narrowing of an artery caused by plaque",
+      "A complete blockage of an artery by a clot",
+      "A tear between the layers of a large vein wall",
+      "An abnormal bulging of a weakened artery wall"
+    ],
+    "answer": 3,
+    "explanation": "Aneurysm = dilated, weakened artery; AAA is repaired open or by endovascular graft.",
+    "optionRationales": [
+      "Incorrect: Narrowing by plaque is stenosis.",
+      "Incorrect: A blockage by a clot is a thrombosis or embolism.",
+      "Incorrect: Dissections affect arteries, not veins.",
+      "Correct: An aneurysm is a localized dilation of an artery caused by a weakened wall; it can rupture."
+    ],
+    "reference": "Fuller – Surgical Technology, vascular surgery"
+  },
+  {
+    "id": "ANA-Q-0181",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "difficulty": 3,
+    "stem": "A patient with cirrhosis vomits large amounts of blood. Why are esophageal varices common in cirrhosis?",
+    "options": [
+      "Cirrhosis raises the platelet count, causing clots to form in the esophageal arteries",
+      "Cirrhosis causes stomach acid to erode the esophageal arteries directly",
+      "Portal hypertension diverts blood through fragile veins in the lower esophagus",
+      "The liver stops making bile, so the esophagus is inflamed and bleeds"
+    ],
+    "answer": 2,
+    "explanation": "Cirrhosis → portal hypertension → varices; bleeding is worsened by poor clotting.",
+    "optionRationales": [
+      "Incorrect: Cirrhosis tends to lower platelets, not raise them.",
+      "Incorrect: Varices are veins, not arteries eroded by acid.",
+      "Correct: Scarred liver tissue raises portal venous pressure; blood bypasses through collateral veins that dilate in the esophagus and can rupture.",
+      "Incorrect: Bile production is not the cause of variceal bleeding."
+    ],
+    "reference": "Robbins – Basic Pathology, liver disease"
+  },
+  {
+    "id": "ANA-Q-0182",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "difficulty": 2,
+    "stem": "Which condition causes urinary retention in older men because of non-cancerous growth of the prostate?",
+    "options": [
+      "Testicular torsion",
+      "Prostatitis caused by infection",
+      "Benign prostatic hyperplasia (BPH)",
+      "Hypospadias present from birth"
+    ],
+    "answer": 2,
+    "explanation": "BPH is benign prostate enlargement that obstructs urine flow.",
+    "optionRationales": [
+      "Incorrect: Torsion is a twisted testis.",
+      "Incorrect: Prostatitis is inflammation, often infectious.",
+      "Correct: BPH enlarges the prostate around the urethra, obstructing urine flow; TURP is a common treatment.",
+      "Incorrect: Hypospadias is a congenital urethral defect."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery"
+  },
+  {
+    "id": "ANA-Q-0183",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "difficulty": 2,
+    "stem": "What is endometriosis?",
+    "options": [
+      "Infection of the lining of the uterus",
+      "Endometrial tissue growing outside the uterus",
+      "Overgrowth of the muscle wall of the uterus",
+      "Cancer of the lining of the uterus"
+    ],
+    "answer": 1,
+    "explanation": "Endometriosis is ectopic endometrial tissue, often diagnosed and treated laparoscopically.",
+    "optionRationales": [
+      "Incorrect: Infection of the lining is endometritis.",
+      "Correct: Endometrial tissue implants outside the uterus (ovaries, peritoneum), causing pain and infertility.",
+      "Incorrect: Benign muscle tumors are fibroids (leiomyomas).",
+      "Incorrect: Cancer of the lining is endometrial carcinoma."
+    ],
+    "reference": "Fuller – Surgical Technology, gynecologic surgery"
+  },
+  {
+    "id": "ANA-Q-0184",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "difficulty": 1,
+    "stem": "What is atherosclerosis?",
+    "options": [
+      "Thinning of the bones with age and low estrogen levels",
+      "Inflammation of the veins in the legs",
+      "A clot in the pulmonary artery",
+      "Build-up of fatty plaque in the walls of arteries"
+    ],
+    "answer": 3,
+    "explanation": "Atherosclerosis narrows arteries and underlies coronary, carotid and peripheral arterial disease.",
+    "optionRationales": [
+      "Incorrect: Thinning bones is osteoporosis.",
+      "Incorrect: Vein inflammation is phlebitis.",
+      "Incorrect: A pulmonary clot is a pulmonary embolism.",
+      "Correct: Atherosclerosis is plaque formation in artery walls, narrowing them."
+    ],
+    "reference": "Robbins – Basic Pathology, vascular disease"
+  },
+  {
+    "id": "ANA-Q-0185",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "difficulty": 3,
+    "stem": "Why can a gallstone stuck at the ampulla of Vater cause pancreatitis?",
+    "options": [
+      "It blocks the shared outlet, so pancreatic juice backs up into the pancreas",
+      "It causes the spleen to enlarge and press hard on the tail of the pancreas",
+      "It releases toxins that travel through the blood to the pancreas",
+      "It stops insulin from reaching the bloodstream from the pancreas"
+    ],
+    "answer": 0,
+    "explanation": "Gallstone pancreatitis: a stone at the ampulla blocks pancreatic drainage.",
+    "optionRationales": [
+      "Correct: The CBD and pancreatic duct often share the ampulla; a stone there blocks pancreatic drainage and triggers inflammation.",
+      "Incorrect: The spleen is not involved.",
+      "Incorrect: Gallstones do not release toxins.",
+      "Incorrect: Insulin goes directly into the blood, not through the duct."
+    ],
+    "reference": "Robbins – Basic Pathology, pancreatitis"
+  },
+  {
+    "id": "ANA-Q-0186",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "difficulty": 1,
+    "stem": "Which term describes a sudden, life-threatening blockage of a pulmonary artery, usually by a clot from the legs?",
+    "options": [
+      "Atelectasis",
+      "Pneumothorax",
+      "Pulmonary embolism",
+      "Pleural effusion"
+    ],
+    "answer": 2,
+    "explanation": "DVT can lead to pulmonary embolism; SCDs and early ambulation help prevent it.",
+    "optionRationales": [
+      "Incorrect: Atelectasis is collapse of alveoli.",
+      "Incorrect: Pneumothorax is air in the pleural space.",
+      "Correct: A pulmonary embolism is a clot (usually from a DVT) lodged in the pulmonary arteries.",
+      "Incorrect: Pleural effusion is fluid in the pleural space."
+    ],
+    "reference": "Robbins – Basic Pathology, thromboembolism"
+  },
+  {
+    "id": "ANA-Q-0187",
+    "category": "anatomy",
+    "subtopic": "III.A.4.c",
+    "difficulty": 1,
+    "stem": "What is the main difference between a benign and a malignant tumor?",
+    "options": [
+      "Benign tumors spread through the lymph nodes to other organs, but more slowly",
+      "Malignant tumors invade nearby tissue and can spread to distant sites",
+      "Benign tumors always grow faster than malignant tumors do",
+      "Malignant tumors are always larger than benign tumors are"
+    ],
+    "answer": 1,
+    "explanation": "Malignant = invasive and able to metastasize; benign = local and usually encapsulated.",
+    "optionRationales": [
+      "Incorrect: Benign tumors do not metastasize.",
+      "Correct: Malignant tumors invade and metastasize; benign tumors stay localized.",
+      "Incorrect: Benign tumors usually grow more slowly.",
+      "Incorrect: Size does not define malignancy."
+    ],
+    "reference": "Robbins – Basic Pathology, neoplasia"
+  },
+  {
+    "id": "ANA-Q-0188",
+    "category": "anatomy",
+    "subtopic": "III.A.4.c",
+    "difficulty": 2,
+    "stem": "What is a carcinoma?",
+    "options": [
+      "A malignant tumor arising from epithelial tissue",
+      "A malignant tumor arising from connective tissue",
+      "A benign tumor arising from fat tissue",
+      "A malignant tumor arising from white blood cells"
+    ],
+    "answer": 0,
+    "explanation": "Carcinoma = epithelial; sarcoma = connective tissue; lipoma = benign fat.",
+    "optionRationales": [
+      "Correct: Carcinomas arise from epithelium (skin, lining of organs, glands) and are the most common cancers.",
+      "Incorrect: Connective tissue cancers are sarcomas.",
+      "Incorrect: A benign fatty tumor is a lipoma.",
+      "Incorrect: White blood cell cancers are leukemias and lymphomas."
+    ],
+    "reference": "Robbins – Basic Pathology, neoplasia"
+  },
+  {
+    "id": "ANA-Q-0189",
+    "category": "anatomy",
+    "subtopic": "III.A.4.c",
+    "difficulty": 2,
+    "stem": "During a breast lumpectomy, the surgeon sends tissue for a frozen section. Why?",
+    "options": [
+      "To keep the specimen frozen until the final report is ready next week",
+      "To make the specimen smaller so that it fits into the standard specimen container",
+      "To get a quick diagnosis or margin check while the patient is still in surgery",
+      "To kill any cancer cells before the specimen leaves the room"
+    ],
+    "answer": 2,
+    "explanation": "Frozen sections are sent fresh (no formalin) for a rapid intraoperative diagnosis.",
+    "optionRationales": [
+      "Incorrect: The specimen is not stored frozen for the final report.",
+      "Incorrect: Size is not the reason.",
+      "Correct: Frozen sections give the pathologist a rapid result that can guide the operation (e.g., clear margins).",
+      "Incorrect: Freezing is not a treatment."
+    ],
+    "reference": "Fuller – Surgical Technology, specimen care"
+  },
+  {
+    "id": "ANA-Q-0190",
+    "category": "anatomy",
+    "subtopic": "III.A.4.c",
+    "difficulty": 2,
+    "stem": "In TNM staging, what does the \"N\" describe?",
+    "options": [
+      "How new the tumor is",
+      "The number of tumors present",
+      "The tumor’s nerve involvement",
+      "Spread to regional lymph nodes"
+    ],
+    "answer": 3,
+    "explanation": "TNM: Tumor size and extent, Nodes involved, distant Metastasis.",
+    "optionRationales": [
+      "Incorrect: N is not about the tumor’s age.",
+      "Incorrect: N is not the number of tumors.",
+      "Incorrect: N is not nerve involvement.",
+      "Correct: T = size and extent of the primary tumor; N = lymph node involvement; M = distant metastasis."
+    ],
+    "reference": "Robbins – Basic Pathology, cancer staging"
+  },
+  {
+    "id": "ANA-Q-0191",
+    "category": "anatomy",
+    "subtopic": "III.A.4.c",
+    "difficulty": 3,
+    "stem": "Why does a surgeon change gloves and instruments after removing a tumor before closing?",
+    "options": [
+      "To avoid seeding tumor cells into the wound or other tissues",
+      "To reduce the risk of the patient becoming hypothermic",
+      "To make sure the final sponge and needle count is correct",
+      "To save the clean instruments for the next procedure"
+    ],
+    "answer": 0,
+    "explanation": "Tumor isolation technique reduces the risk of seeding cancer cells.",
+    "optionRationales": [
+      "Correct: Cancer cells can be carried on gloves and instruments and implant in the wound; clean instruments reduce this risk.",
+      "Incorrect: Changing instruments does not affect temperature.",
+      "Incorrect: Counts are separate from this practice.",
+      "Incorrect: Instruments are not saved for other patients."
+    ],
+    "reference": "Fuller – Surgical Technology, oncologic surgery"
+  },
+  {
+    "id": "ANA-Q-0192",
+    "category": "anatomy",
+    "subtopic": "III.A.4.c",
+    "difficulty": 3,
+    "stem": "Which cancer arises from melanocytes and is known for spreading early through the lymph and blood?",
+    "options": [
+      "Basal cell carcinoma",
+      "Squamous cell papilloma",
+      "Malignant melanoma",
+      "Lipoma"
+    ],
+    "answer": 2,
+    "explanation": "Melanoma is an aggressive skin cancer of melanocytes; most -omas are benign, but melanoma and lymphoma are malignant.",
+    "optionRationales": [
+      "Incorrect: Basal cell carcinoma rarely metastasizes.",
+      "Incorrect: A papilloma is benign.",
+      "Correct: Melanoma arises from pigment cells and metastasizes early, so wide excision and sentinel node biopsy are used.",
+      "Incorrect: A lipoma is a benign fatty tumor."
+    ],
+    "reference": "Robbins – Basic Pathology, skin cancer"
+  },
+  {
+    "id": "ANA-Q-0193",
+    "category": "anatomy",
+    "subtopic": "III.A.4.c",
+    "difficulty": 1,
+    "stem": "What is metastasis?",
+    "options": [
+      "Healing of a deep wound by filling it with new granulation tissue from below",
+      "Death of tissue caused by a lack of blood supply",
+      "Spread of cancer from its original site to distant parts of the body",
+      "Growth of a benign tumor inside its own capsule"
+    ],
+    "answer": 2,
+    "explanation": "Metastasis is the distant spread of cancer through lymph, blood or seeding.",
+    "optionRationales": [
+      "Incorrect: Wound filling is granulation.",
+      "Incorrect: Tissue death from lack of blood is necrosis (infarction).",
+      "Correct: Metastasis is the spread of cancer to distant sites via lymph, blood or body cavities.",
+      "Incorrect: Encapsulated growth describes benign tumors."
+    ],
+    "reference": "Robbins – Basic Pathology, neoplasia"
+  },
+  {
+    "id": "ANA-Q-0194",
+    "category": "anatomy",
+    "subtopic": "III.A.4.d",
+    "difficulty": 1,
+    "stem": "What is an open (compound) fracture?",
+    "options": [
+      "A fracture caused by repeated small stresses",
+      "A fracture in which the bone breaks through the skin",
+      "A fracture that only partly breaks the bone",
+      "A fracture in which the bone breaks into many pieces"
+    ],
+    "answer": 1,
+    "explanation": "Open fractures need urgent irrigation, debridement and antibiotics.",
+    "optionRationales": [
+      "Incorrect: Repeated stress causes a stress fracture.",
+      "Correct: An open fracture communicates with the outside, so infection risk is high and urgent debridement is needed.",
+      "Incorrect: A partial break (in children) is a greenstick fracture.",
+      "Incorrect: Many pieces is a comminuted fracture."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic trauma"
+  },
+  {
+    "id": "ANA-Q-0195",
+    "category": "anatomy",
+    "subtopic": "III.A.4.d",
+    "difficulty": 2,
+    "stem": "Which type of fracture is typical in children, where the bone bends and cracks on one side only?",
+    "options": [
+      "Compression fracture",
+      "Greenstick fracture",
+      "Comminuted fracture",
+      "Spiral fracture"
+    ],
+    "answer": 1,
+    "explanation": "Greenstick fractures occur in children’s flexible bones.",
+    "optionRationales": [
+      "Incorrect: Compression fractures crush vertebral bodies.",
+      "Correct: Children’s flexible bones can bend and partly break, like a green twig.",
+      "Incorrect: Comminuted fractures have multiple fragments.",
+      "Incorrect: Spiral fractures come from twisting forces."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic trauma"
+  },
+  {
+    "id": "ANA-Q-0196",
+    "category": "anatomy",
+    "subtopic": "III.A.4.d",
+    "difficulty": 3,
+    "stem": "After a crush injury to the lower leg, the patient has severe pain on passive toe movement and a tense calf. Which emergency procedure may be needed?",
+    "options": [
+      "Fasciotomy to relieve pressure in the muscle compartments",
+      "Above-knee amputation to remove the injured muscle",
+      "Arthroscopy of the knee joint to look for any torn cartilage",
+      "Skin grafting to cover the bruised area of the leg"
+    ],
+    "answer": 0,
+    "explanation": "Compartment syndrome is treated urgently with fasciotomy.",
+    "optionRationales": [
+      "Correct: These are signs of compartment syndrome; fasciotomy opens the fascia to restore blood flow.",
+      "Incorrect: Amputation is not the first treatment.",
+      "Incorrect: The problem is in the leg compartments, not the knee joint.",
+      "Incorrect: Grafting comes later, if at all, after fasciotomy wounds."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic trauma"
+  },
+  {
+    "id": "ANA-Q-0197",
+    "category": "anatomy",
+    "subtopic": "III.A.4.d",
+    "difficulty": 3,
+    "stem": "A trauma patient has left upper quadrant pain, left lower rib fractures and falling blood pressure. Which organ is most likely injured?",
+    "options": [
+      "The spleen",
+      "The sigmoid colon",
+      "The gallbladder",
+      "The appendix"
+    ],
+    "answer": 0,
+    "explanation": "Left lower rib fractures with hypotension suggest splenic injury.",
+    "optionRationales": [
+      "Correct: The spleen lies under the left lower ribs and is the organ most often injured in blunt abdominal trauma.",
+      "Incorrect: The sigmoid colon is in the left lower quadrant.",
+      "Incorrect: The gallbladder is in the right upper quadrant.",
+      "Incorrect: The appendix is in the right lower quadrant."
+    ],
+    "reference": "Fuller – Surgical Technology, trauma surgery"
+  },
+  {
+    "id": "ANA-Q-0198",
+    "category": "anatomy",
+    "subtopic": "III.A.4.d",
+    "difficulty": 2,
+    "stem": "What happens in a tension pneumothorax?",
+    "options": [
+      "The diaphragm ruptures and the bowel and stomach move up into the left side of the chest",
+      "Air builds up in the pleural space, collapsing the lung and shifting the mediastinum",
+      "Fluid builds up in the alveoli and blocks the exchange of gases",
+      "Blood builds up in the pericardium and stops the heart from filling"
+    ],
+    "answer": 1,
+    "explanation": "Tension pneumothorax needs immediate needle decompression and a chest tube.",
+    "optionRationales": [
+      "Incorrect: That is a diaphragmatic rupture.",
+      "Correct: Air enters but cannot leave the pleural space, pressing on the lung, heart and great vessels; it needs immediate decompression.",
+      "Incorrect: That is pulmonary edema.",
+      "Incorrect: That is cardiac tamponade."
+    ],
+    "reference": "Fuller – Surgical Technology, thoracic trauma"
+  },
+  {
+    "id": "ANA-Q-0199",
+    "category": "anatomy",
+    "subtopic": "III.A.4.d",
+    "difficulty": 2,
+    "stem": "Using the \"rule of nines\" for an adult, about what percentage of body surface is one whole arm?",
+    "options": [
+      "36%",
+      "18%",
+      "1%",
+      "9%"
+    ],
+    "answer": 3,
+    "explanation": "Rule of nines (adult): head 9, each arm 9, each leg 18, front trunk 18, back trunk 18, perineum 1.",
+    "optionRationales": [
+      "Incorrect: The whole trunk (front and back) is 36%.",
+      "Incorrect: Each leg, and the front or back of the trunk, is 18%.",
+      "Incorrect: The perineum is about 1%.",
+      "Correct: Each arm is about 9% of total body surface area in an adult."
+    ],
+    "reference": "Fuller – Surgical Technology, burn surgery"
+  },
+  {
+    "id": "ANA-Q-0200",
+    "category": "anatomy",
+    "subtopic": "III.A.4.d",
+    "difficulty": 1,
+    "stem": "Which injury type is caused by a knife or gunshot, as opposed to a car crash or fall?",
+    "options": [
+      "Blunt trauma",
+      "Penetrating trauma",
+      "Crush injury",
+      "Thermal injury"
+    ],
+    "answer": 1,
+    "explanation": "Trauma is penetrating (knife, bullet) or blunt (crash, fall).",
+    "optionRationales": [
+      "Incorrect: Car crashes and falls cause blunt trauma.",
+      "Correct: Penetrating trauma breaks the skin and enters tissue, as with stab and gunshot wounds.",
+      "Incorrect: Crush injuries come from compression.",
+      "Incorrect: Thermal injuries are burns."
+    ],
+    "reference": "Fuller – Surgical Technology, trauma surgery"
   }
 ]
