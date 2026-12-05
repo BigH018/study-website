@@ -1,0 +1,230 @@
+{
+  "id": "CASE-005",
+  "title": "Open inguinal hernia repair with mesh",
+  "specialty": "General surgery",
+  "summary": "A 58-year-old man has a painful bulge in his right groin that gets bigger when he coughs. He is booked for an elective open right inguinal hernia repair with mesh (Lichtenstein) under general anesthesia. He takes aspirin daily and has no known allergies.",
+  "categories": [
+    "preop",
+    "intraop",
+    "anatomy",
+    "postop"
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "phase": "setup",
+      "title": "Checking the chart",
+      "narrative": "In the holding area, the circulator reviews the chart with you before the patient comes into the room.",
+      "subtopic": "I.A.4",
+      "question": {
+        "stem": "The chart shows the patient took aspirin this morning. Why is this worth mentioning to the surgeon?",
+        "options": [
+          "Aspirin is a trigger for malignant hyperthermia",
+          "Aspirin reduces platelet function and may increase bleeding",
+          "Aspirin makes local anesthetics stop working",
+          "Aspirin means the mesh cannot be used at all"
+        ],
+        "answer": 1,
+        "explanation": "Antiplatelet and anticoagulant drugs are flagged before surgery because they increase bleeding risk.",
+        "optionRationales": [
+          "Incorrect: aspirin is not an MH trigger.",
+          "Correct: the surgeon decides whether the bleeding risk changes the plan; it is reported, not ignored.",
+          "Incorrect: aspirin does not block local anesthetics.",
+          "Incorrect: aspirin does not rule out mesh."
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "phase": "positioning-prep",
+      "title": "Site marking and time out",
+      "narrative": "The patient is asleep, supine, with the right groin exposed. The time out is about to start.",
+      "subtopic": "I.A.27",
+      "question": {
+        "stem": "What should the team confirm about the surgical site during the time out?",
+        "options": [
+          "Whichever side the bulge is easier to see on now",
+          "The left side, because hernias are usually on the left",
+          "Nothing, because the side was checked in the holding area",
+          "The right side, matching the consent and the surgeon’s mark"
+        ],
+        "answer": 3,
+        "explanation": "The time out confirms patient, procedure and site/side against the consent and the surgeon’s mark.",
+        "optionRationales": [
+          "Incorrect: sides are confirmed from documents and marking, not appearance under anesthesia.",
+          "Incorrect: side is never assumed.",
+          "Incorrect: the time out repeats the check immediately before incision.",
+          "Correct: the time out confirms the correct side against the consent and the visible site mark."
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "phase": "positioning-prep",
+      "title": "Hair removal and prep",
+      "narrative": "There is groin hair over the planned incision site.",
+      "subtopic": "I.A.22",
+      "question": {
+        "stem": "If hair must be removed, which method is used?",
+        "options": [
+          "Electric clippers",
+          "A disposable razor",
+          "A depilatory cream",
+          "Scissors from the Mayo stand"
+        ],
+        "answer": 0,
+        "explanation": "Hair is removed only if it interferes, with clippers, before the prep.",
+        "optionRationales": [
+          "Correct: clippers remove hair without nicking the skin.",
+          "Incorrect: razors cause small cuts that raise infection risk.",
+          "Incorrect: creams are not the standard OR method and can irritate.",
+          "Incorrect: sterile scissors are not for hair removal."
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "phase": "procedure",
+      "title": "Through the layers",
+      "narrative": "The surgeon makes an oblique groin incision and is dividing tissue down to the inguinal canal.",
+      "subtopic": "III.A.2.g",
+      "question": {
+        "stem": "Which aponeurosis does the surgeon open to enter the inguinal canal?",
+        "options": [
+          "The transversus abdominis aponeurosis",
+          "The rectus abdominis sheath at the midline",
+          "The external oblique aponeurosis",
+          "The internal oblique aponeurosis first"
+        ],
+        "answer": 2,
+        "explanation": "The external oblique aponeurosis forms the anterior wall of the inguinal canal.",
+        "optionRationales": [
+          "Incorrect: the transversus lies deeper.",
+          "Incorrect: the rectus sheath is medial, not the canal’s front wall.",
+          "Correct: the external oblique aponeurosis forms the front wall of the inguinal canal.",
+          "Incorrect: the internal oblique lies deeper than the external oblique."
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "phase": "procedure",
+      "title": "Protecting the cord",
+      "narrative": "The spermatic cord is lifted out of the canal. The surgeon asks for something to hold it gently aside.",
+      "subtopic": "I.B.9",
+      "question": {
+        "stem": "What is commonly passed to encircle and retract the spermatic cord?",
+        "options": [
+          "A Kocher clamp",
+          "A Penrose drain",
+          "A towel clip",
+          "A Babcock on the vas"
+        ],
+        "answer": 1,
+        "explanation": "A Penrose drain is used as a soft sling around the spermatic cord.",
+        "optionRationales": [
+          "Incorrect: a Kocher has teeth and would crush the cord.",
+          "Correct: a soft Penrose drain loops around the cord to retract it without crushing it.",
+          "Incorrect: towel clips are not used on the cord.",
+          "Incorrect: clamping the vas risks injuring it."
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "phase": "procedure",
+      "title": "Finding the sac",
+      "narrative": "The surgeon finds the hernia sac coming through the deep ring, lateral to the inferior epigastric vessels.",
+      "subtopic": "III.A.4.a",
+      "question": {
+        "stem": "What type of hernia is this?",
+        "options": [
+          "A direct inguinal hernia",
+          "A femoral hernia",
+          "An umbilical hernia",
+          "An indirect inguinal hernia"
+        ],
+        "answer": 3,
+        "explanation": "Indirect = lateral to the inferior epigastric vessels, through the deep ring.",
+        "optionRationales": [
+          "Incorrect: a direct hernia is medial, through Hesselbach’s triangle.",
+          "Incorrect: a femoral hernia passes below the inguinal ligament.",
+          "Incorrect: an umbilical hernia is at the navel.",
+          "Correct: an indirect hernia passes through the deep ring, lateral to the inferior epigastric vessels."
+        ]
+      }
+    },
+    {
+      "id": "s7",
+      "phase": "instrument-passing",
+      "title": "Placing the mesh",
+      "narrative": "The surgeon is ready to fix the polypropylene mesh to the inguinal ligament.",
+      "subtopic": "I.B.20",
+      "question": {
+        "stem": "How should the mesh be handled before it is passed?",
+        "options": [
+          "Opened only when needed, kept dry and handled as little as possible",
+          "Opened at the start of the case so it is ready on the field",
+          "Soaked in povidone-iodine, then rinsed in saline",
+          "Cut to shape by the circulator before it is opened"
+        ],
+        "answer": 0,
+        "explanation": "Implants are opened when needed and handled minimally; implant details are recorded.",
+        "optionRationales": [
+          "Correct: implants are opened when needed, with minimal handling, to reduce contamination and waste.",
+          "Incorrect: opening early raises contamination risk and waste if not used.",
+          "Incorrect: mesh is used as the maker directs, not soaked in prep solution.",
+          "Incorrect: the circulator cannot touch sterile mesh; the surgeon trims it on the field."
+        ]
+      }
+    },
+    {
+      "id": "s8",
+      "phase": "closing",
+      "title": "Closing count",
+      "narrative": "The mesh is fixed and the surgeon is closing the external oblique aponeurosis.",
+      "subtopic": "I.B.4",
+      "question": {
+        "stem": "When is the closing count started?",
+        "options": [
+          "After the skin is closed and the dressing is on",
+          "Only if a sponge is known to be missing",
+          "Before the external oblique (fascial) layer is closed",
+          "Only when the surgeon asks for the count"
+        ],
+        "answer": 2,
+        "explanation": "Closing counts start before the wound layers are closed, and again at skin closure.",
+        "optionRationales": [
+          "Incorrect: waiting until after closure means a missing item is already sealed in.",
+          "Incorrect: counts are routine, not only when something is missing.",
+          "Correct: counts are done before closing a layer that would hide an item, and again at skin closure.",
+          "Incorrect: counts follow policy, whether or not the surgeon asks."
+        ]
+      }
+    },
+    {
+      "id": "s9",
+      "phase": "postop",
+      "title": "Before leaving the room",
+      "narrative": "The dressing is on. While removing the drapes you notice the scrotum on the right is swollen and tense.",
+      "subtopic": "I.C.3",
+      "question": {
+        "stem": "What should you do?",
+        "options": [
+          "Say nothing, because swelling is always normal after hernia repair",
+          "Point it out to the surgeon before the patient leaves the room",
+          "Put an ice pack on it and tell recovery later",
+          "Wait until the debrief at the end of the day"
+        ],
+        "answer": 1,
+        "explanation": "Report abnormal findings such as a possible hematoma before the patient leaves the OR.",
+        "optionRationales": [
+          "Incorrect: a tense swelling is not always normal and must be assessed.",
+          "Correct: a tense, growing swelling may be a hematoma; the surgeon needs to know while the patient is still in the OR.",
+          "Incorrect: treatment is the surgeon’s decision, and recovery needs a proper handoff.",
+          "Incorrect: the debrief is too late for an urgent finding."
+        ]
+      }
+    }
+  ]
+}

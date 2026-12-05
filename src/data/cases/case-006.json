@@ -1,0 +1,230 @@
+{
+  "id": "CASE-006",
+  "title": "Total thyroidectomy",
+  "specialty": "Head and neck surgery",
+  "summary": "A 45-year-old woman has a large multinodular goiter that is making it hard to swallow. She is booked for a total thyroidectomy under general anesthesia. The surgeon will use a nerve monitoring endotracheal tube.",
+  "categories": [
+    "intraop",
+    "anatomy",
+    "preop",
+    "postop"
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "phase": "setup",
+      "title": "Special equipment",
+      "narrative": "The preference card lists a nerve integrity monitor and a special endotracheal tube.",
+      "subtopic": "I.A.3",
+      "question": {
+        "stem": "Why is nerve monitoring used in a thyroidectomy?",
+        "options": [
+          "To measure how much thyroid hormone is in the blood",
+          "To check that the parathyroid glands are making hormone",
+          "To help find and protect the recurrent laryngeal nerves",
+          "To control the depth of the general anesthetic"
+        ],
+        "answer": 2,
+        "explanation": "Nerve monitoring helps protect the recurrent laryngeal nerves, which control the vocal cords.",
+        "optionRationales": [
+          "Incorrect: hormone levels are measured by lab tests.",
+          "Incorrect: parathyroid function is checked with calcium or PTH levels.",
+          "Correct: the recurrent laryngeal nerves run close to the thyroid; monitoring helps the surgeon identify and protect them.",
+          "Incorrect: anesthetic depth is monitored differently."
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "phase": "positioning-prep",
+      "title": "Positioning",
+      "narrative": "The patient is asleep and supine. The surgeon wants the neck extended.",
+      "subtopic": "I.A.21",
+      "question": {
+        "stem": "How is neck extension usually achieved?",
+        "options": [
+          "A shoulder roll under the shoulders, with the head supported on a head ring",
+          "A pillow under the head to flex the neck forward",
+          "Turning the head fully to the side and taping it",
+          "Placing the patient prone with the face down"
+        ],
+        "answer": 0,
+        "explanation": "Thyroidectomy: supine, shoulder roll, neck extended, head supported (often slight reverse Trendelenburg).",
+        "optionRationales": [
+          "Correct: a roll under the shoulders extends the neck and brings the thyroid forward, with the head supported.",
+          "Incorrect: flexing the neck hides the thyroid.",
+          "Incorrect: the head stays in the midline for thyroidectomy.",
+          "Incorrect: thyroidectomy is done supine."
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "phase": "positioning-prep",
+      "title": "Prep",
+      "narrative": "The neck is about to be prepped. The eyes are taped closed.",
+      "subtopic": "I.A.22",
+      "question": {
+        "stem": "Why should prep solution not be allowed to run into the patient’s eyes or ears?",
+        "options": [
+          "Prep solution makes the eye tape come off during the case",
+          "Some prep agents (such as chlorhexidine) can injure the eyes and the middle ear",
+          "The solution would dry too slowly near the face to be effective",
+          "It would wash off the surgeon’s marking pen line on the neck"
+        ],
+        "answer": 1,
+        "explanation": "Protect the eyes and ears from prep solutions, especially chlorhexidine.",
+        "optionRationales": [
+          "Incorrect: tape is not the main concern.",
+          "Correct: chlorhexidine can damage the cornea and is ototoxic, so pooling into eyes and ears is prevented.",
+          "Incorrect: drying time is not the reason.",
+          "Incorrect: marking is not the main concern."
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "phase": "procedure",
+      "title": "Strap muscles",
+      "narrative": "Through a low collar incision, the surgeon raises flaps and separates the strap muscles in the midline.",
+      "subtopic": "III.A.2.j",
+      "question": {
+        "stem": "Which gland lies just deep to the strap muscles in the front of the neck?",
+        "options": [
+          "The parotid gland",
+          "The submandibular gland",
+          "The adrenal gland",
+          "The thyroid gland"
+        ],
+        "answer": 3,
+        "explanation": "The thyroid has two lobes joined by an isthmus, lying deep to the strap muscles over the trachea.",
+        "optionRationales": [
+          "Incorrect: the parotid is in front of the ear.",
+          "Incorrect: the submandibular gland is under the jaw.",
+          "Incorrect: the adrenals sit on the kidneys.",
+          "Correct: the thyroid lies deep to the strap muscles, wrapped around the front of the trachea."
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "phase": "instrument-passing",
+      "title": "Superior pole",
+      "narrative": "The surgeon is ready to divide the superior thyroid vessels.",
+      "subtopic": "I.B.17",
+      "question": {
+        "stem": "The surgeon asks for an ultrasonic or advanced bipolar device. What is the scrub’s safety role?",
+        "options": [
+          "Keep it in its holder when not in use and warn about the hot tip",
+          "Leave it on the drapes near the neck so it is close to hand",
+          "Cool the tip by dipping it in the prep solution",
+          "Turn the device to its highest setting before passing it"
+        ],
+        "answer": 0,
+        "explanation": "Energy devices stay hot after activation; holster them and keep them away from the patient’s skin.",
+        "optionRationales": [
+          "Correct: the active tip stays hot after use; holstering it and warning the team prevents burns.",
+          "Incorrect: leaving it on the drapes risks burns and fire.",
+          "Incorrect: prep solution may be flammable and is not a coolant.",
+          "Incorrect: settings are chosen by the surgeon for the tissue."
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "phase": "procedure",
+      "title": "The recurrent laryngeal nerve",
+      "narrative": "The surgeon is dissecting near the tracheoesophageal groove and asks you to watch the nerve monitor.",
+      "subtopic": "III.A.2.h",
+      "question": {
+        "stem": "What can happen if both recurrent laryngeal nerves are injured?",
+        "options": [
+          "The patient will lose their sense of smell",
+          "The patient will be unable to blink their eyes",
+          "Both vocal cords may not open, blocking the airway",
+          "The patient’s heart rate will become very fast"
+        ],
+        "answer": 2,
+        "explanation": "One injured recurrent laryngeal nerve causes hoarseness; both can cause airway obstruction.",
+        "optionRationales": [
+          "Incorrect: smell is the olfactory nerve.",
+          "Incorrect: blinking is the facial nerve.",
+          "Correct: bilateral injury can paralyze both vocal cords near the midline, causing airway obstruction.",
+          "Incorrect: heart rate is not controlled by these nerves."
+        ]
+      }
+    },
+    {
+      "id": "s7",
+      "phase": "specimen",
+      "title": "Two specimens",
+      "narrative": "Both thyroid lobes have been removed. The surgeon also notices a parathyroid gland stuck to the specimen.",
+      "subtopic": "I.B.22",
+      "question": {
+        "stem": "How should the thyroid lobes be handled as specimens?",
+        "options": [
+          "Put together in one container with no side labels",
+          "Each labeled with the correct side, as the surgeon identifies it",
+          "Placed in saline and kept on the field until the end",
+          "Given to the circulator without telling the surgeon"
+        ],
+        "answer": 1,
+        "explanation": "Label each specimen with its site and side as the surgeon identifies it.",
+        "optionRationales": [
+          "Incorrect: mixing specimens loses side information.",
+          "Correct: right and left are labeled separately as the surgeon directs, so pathology results match the correct side.",
+          "Incorrect: specimens are passed off promptly as directed, not kept on the field.",
+          "Incorrect: the surgeon must identify specimens."
+        ]
+      }
+    },
+    {
+      "id": "s8",
+      "phase": "closing",
+      "title": "Saving a parathyroid",
+      "narrative": "The surgeon removes the parathyroid gland from the specimen and asks for it to be minced and reimplanted into a muscle.",
+      "subtopic": "III.A.3.j",
+      "question": {
+        "stem": "Why does the surgeon try to preserve or reimplant parathyroid tissue?",
+        "options": [
+          "The parathyroids control blood calcium",
+          "The parathyroids control the heart rate",
+          "The parathyroids produce thyroid hormone",
+          "The parathyroids help blood to clot"
+        ],
+        "answer": 0,
+        "explanation": "Parathyroid hormone controls blood calcium; reimplanting a gland can preserve its function.",
+        "optionRationales": [
+          "Correct: parathyroid hormone keeps blood calcium normal; losing all the glands causes hypocalcemia.",
+          "Incorrect: they do not control heart rate.",
+          "Incorrect: thyroid hormone comes from the thyroid.",
+          "Incorrect: they are not clotting organs."
+        ]
+      }
+    },
+    {
+      "id": "s9",
+      "phase": "postop",
+      "title": "The next morning",
+      "narrative": "On the ward the next morning, the patient says her lips and fingertips are tingling.",
+      "subtopic": "III.A.4.b",
+      "question": {
+        "stem": "What is the most likely cause?",
+        "options": [
+          "An allergic reaction to the skin closure glue",
+          "Too much thyroid hormone after the surgery",
+          "Normal healing that needs no treatment",
+          "Low blood calcium from parathyroid injury or removal"
+        ],
+        "answer": 3,
+        "explanation": "Perioral and fingertip tingling after thyroidectomy suggests hypocalcemia; it is reported and treated.",
+        "optionRationales": [
+          "Incorrect: an allergy would cause a rash at the site.",
+          "Incorrect: thyroid hormone falls, not rises, after total thyroidectomy.",
+          "Incorrect: hypocalcemia needs treatment with calcium.",
+          "Correct: tingling around the mouth and fingers is a classic sign of hypocalcemia after thyroidectomy."
+        ]
+      }
+    }
+  ]
+}
