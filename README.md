@@ -143,7 +143,7 @@ Step through a real procedure (setup → counts → procedure → specimen → c
 
 High-yield summaries with comparison tables and memory aids. Every section ends with **"Quiz me on this subtopic"**.
 
-### Printables *(coming soon)*
+### Printables
 
 PDF workbooks for GoodNotes: questions with answer bubbles and room to write, the answer key and explanations at the back, and question ↔ answer links. They're generated from the same reviewed content as the site.
 
@@ -191,9 +191,10 @@ The site is designed for a **desktop browser** and a **13" iPad Pro in Safari**,
 
 ## Your progress
 
-- Progress is saved **in your browser on that device**, after every answer. Nothing is sent anywhere, and there's no account.
+- Progress is saved **in your browser on that device**, after every answer. No account is needed.
+- **Optional: sign in with Google** (Settings → Sync across devices) to keep your PC and iPad in step. Progress is still saved on each device first; signed in, it also syncs to a private copy that only your Google account can read. Answers made on two devices are merged, never overwritten, and it catches up after being offline. Unfinished sessions stay on the device where they started.
 - Unfinished sessions and mock exams **resume where you left off**.
-- **Settings → Export progress** downloads a backup file. **Import** loads it on another device, e.g. to move between PC and iPad.
+- **Settings → Export progress** downloads a backup file. **Import** loads it on another device, which is useful if you'd rather not sign in.
 - Updates to the site **never reset your progress**.
 - **Report** any question that looks wrong. Your reports are listed in Settings and can be exported.
 
@@ -220,7 +221,7 @@ The site is designed for a **desktop browser** and a **13" iPad Pro in Safari**,
 - dnd-kit
 - Playwright
 
-There's no backend; progress lives in `localStorage`.
+There's no server of its own. Progress lives in `localStorage`. Optional Google sign-in syncs it through Firebase (Auth + one Firestore document per account, owner-only [rules](firestore.rules)). The Firebase web config comes from `VITE_FIREBASE_*` env vars (see [`.env.example`](.env.example)); without them the build simply has no sign-in.
 
 ```bash
 npm install
@@ -234,8 +235,9 @@ In dev mode, **unreviewed content is visible** with an amber "Unreviewed" badge.
 | `npm run build` | Type-check and production build to `dist/` |
 | `npm run preview` | Serve the production build locally |
 | `npm run validate` | Check all content: schemas, outline coverage, required explanations, A–D balance, near-duplicates, answer-length bias, review stamps |
-| `npm test` | Unit tests for the study logic (scheduling, daily plan, scoring, matching, storage migration) |
+| `npm test` | Unit tests for the study logic (scheduling, daily plan, scoring, matching, storage migration, sync merging) |
 | `npm run test:e2e` | Playwright tests on desktop and iPad viewports in Chromium and WebKit (first run `npx playwright install chromium webkit`) |
+| `npm run test:sync` | Sync tests: two simulated devices against the Firebase emulators (needs Java 11+) |
 | `npm run merge-batch -- <file>` | Add a batch of new content; it's validated against the whole bank first |
 | `npm run apply-review -- --category <cat> <findings.json>` | Apply accuracy-review findings, stamp items as reviewed, and log them |
 
@@ -245,7 +247,8 @@ In dev mode, **unreviewed content is visible** with an amber "Unreviewed" badge.
 src/data/<type>/<category>.json   questions, flashcards, cloze, match sets (one file per category)
 src/data/cases/                   case walkthroughs
 src/notes/<category>.md           study notes
-src/lib/                          scheduling, daily plan, scoring, matching, content loading
+src/lib/                          scheduling, daily plan, scoring, matching, sync merging, content loading
+src/sync/                         Google sign-in + cloud sync (Firebase, loaded only when used)
 src/pages/, src/components/       the app
 scripts/                          validator, batch merge, review tools
 docs/                             content outline summary, review log, screenshots

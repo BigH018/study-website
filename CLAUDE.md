@@ -12,7 +12,7 @@
 - **Exam date:** `src/config.ts` `EXAM_DATE` (default **2026-12-23**) is the default. If the friend picks a date in Settings (`progress.settings.examDate`), that **overrides** it. The **effective exam date** (`getExamDate(progress)` = override ?? default) is what the countdown, Daily Plan and readiness all use. Never read `EXAM_DATE` directly in UI code. The project started on 2026-12-05, leaving about 18 days of study.
 - **Goal:** pass the CST, i.e. **≥ 98 correct of 150 scored questions**. Every feature serves that goal: maximise retention of exam-weighted content in 18 days.
 - **Hosting:** GitHub Pages, a public but unlisted link (no SEO and not linked anywhere; add `<meta name="robots" content="noindex">`). Repo: **github.com/BigH018/study-website** (public; `origin` remote). **Site URL: https://bigh018.github.io/study-website/** (LIVE since 2026-12-05; Microbiology is the first live category).
-- **No backend.** All progress lives in the browser's `localStorage`. Export/import JSON moves it between devices.
+- **No server of our own.** Progress lives in the browser's `localStorage`. **Optional Google sign-in** (Firebase) syncs it between the PC and the iPad (§6.17); Export/import JSON still works as a backup or for people who don't sign in.
 - **Devices: in scope (decided 2026-12-05).** It only has to work well on two devices:
   1. **Desktop PC**, Chrome/Edge, mouse + keyboard. Has keyboard shortcuts (§6.16).
   2. **One 13" iPad Pro (M5)**, Safari, touch + Apple Pencil, **landscape and portrait** (CSS viewport 1032×1376 / 1376×1032).
@@ -64,11 +64,12 @@ Yellow is light, so it needs dark text when used as a background. All category c
 | **Drag-and-drop:** `@dnd-kit/core` PointerSensor (mouse, touch **and Apple Pencil**, via pointer events) + KeyboardSensor, plus a **tap-to-select, tap-to-place** fallback | Works the same with mouse, finger and Pencil in Safari. Tapping is always available. |
 | **Flashcard swipe:** own pointer-event handler | No gesture library needed for left/right swipe. |
 | **`tsx`** runs `scripts/*.ts` | The validation script imports the same `src/types.ts` and `src/config.ts`. |
+| **Firebase (Spark/free): Auth (Google) + Firestore**, SDK v13, lazy-loaded (§6.17) | Sign-in + sync on static hosting with no server. One doc per account, owner-only rules. Only downloaded by devices that signed in (~170 KB gz chunk). |
 | **GitHub Actions → Pages** | Each push to `main` runs validate, then pdfs (from Stage 4.5), then build, then deploys. |
 | **PDF workbooks are generated from the same JSON content** (`scripts/generate-pdfs.ts`, Stage 4.5) | **One source of truth: nothing is written twice.** A fix to a question in `src/data/` fixes the website *and* the PDFs on the next deploy. PDFs are build output, never hand-edited. |
 | **PDF library: `pdfkit`** (planned) | Supports what GoodNotes uses: outline/bookmarks (`doc.outline`), named destinations and internal `goTo` links (question ↔ answer), and embedded TTF fonts. Notes markdown is parsed with `remark-parse` + `remark-gfm` (the same GFM dialect the website renders). |
 
-Non-goals: accounts, a server, analytics, or service-worker/PWA (maybe later, see §11).
+Non-goals: our own server, analytics, or service-worker/PWA (maybe later, see §11). Accounts exist only as the optional Google sign-in for sync (§6.17); nothing requires one.
 
 ## 4. File map
 
@@ -82,7 +83,15 @@ README.md                         ✅ public-facing overview (Harry, 2026-12-05)
 pictures/                         ✅ Harry's own images (bought from the artist; OK to publish): ico.ico + miraikitsu-chibi-gojo.jpg.
                                      For the website rebrand (§10 roadmap, last step). Not used by the site yet
 docs/images/*.png                 ✅ README screenshots, taken from the LIVE site with Playwright (desktop 1440×900 Chromium, iPad WebKit)
-.gitignore                        ✅ node_modules, dist, .env, OS files, content-batches/
+.gitignore                        ✅ node_modules, dist*, .env*, OS files, content-batches/, firebase-config.txt
+.env.example                      ✅ the 4 VITE_FIREBASE_* names (committed, empty)
+.env.local                        ✅ GITIGNORED: Harry's real Firebase web config (never commit). Same 4 names as the
+                                     GitHub Actions secrets
+firebase.json                     ✅ emulator config only (auth 9099, firestore 8080, rules file) for `npm run test:sync`
+firestore.rules                   ✅ copy of the owner-only rules published in the Firebase console (users/{uid})
+playwright.sync.config.ts         ✅ sync E2E: Chromium + WebKit, build on :4176 with VITE_FIREBASE_EMULATOR=1 + demo project
+tests/e2e-sync/sync.spec.ts       ✅ two contexts = two devices: merge on sign-in, live updates, reset propagation,
+                                     sign-out keeps data, separate accounts, sign-in restored on reload
 .oxlintrc.json                    ✅ oxlint config (from the Vite template); `npm run lint`
 docs/
   content-outline.md              ✅ ECO syllabus summary, subtopic codes, exam facts
@@ -101,7 +110,8 @@ public/
                                      cst-<cat>-notes.pdf per live category, cst-mock-exam-{1,2,3}.pdf (once all categories are live),
                                      manifest.json (title, file, kind, category, pages, bytes, generatedAt) read by Printables
 .github/workflows/deploy.yml      ✅ on push to main: npm ci → validate → test → pdfs → build → upload-pages-artifact@v5 → deploy-pages@v5
-                                     (checkout@v7, setup-node@v7 Node 24, configure-pages@v6); `npm run pdfs` runs before build
+                                     (checkout@v7, setup-node@v7 Node 24, configure-pages@v6); `npm run pdfs` runs before build;
+                                     the build step gets VITE_FIREBASE_* from repo secrets (missing → no sync, app unchanged)
 playwright.config.ts              ✅ E2E projects (desktop + iPad, Chromium + WebKit) and the two preview servers
 tests/e2e/app.spec.ts             ✅ E2E: layout/overflow, two-column switch, practice + resume, keyboard, swipe (touch + pen),
                                      match tap/mouse-drag/pen-drag, mock (timer survives reload, navigator), cloze, case resume,
@@ -113,6 +123,7 @@ scripts/
                                      difficulty mix 30/50/20 ±15, `reviewed` date, leftover "sample" tags, notes HTML + quiz links,
                                      coverage gate: every ECO task needs questions once a category reaches its target)
   tests/logic.test.ts             ✅ node:test unit tests for lib logic + storage migration (`npm test`)
+  tests/sync.test.ts              ✅ sync stamping/merge tests (idempotent, order-independent, reset-safe, sessions local)
   apply-review.ts                 ✅ `npm run apply-review -- --category <cat> [--date] [--dry-run] <findings.json>...`: applies the
                                      reviewer's exact fixes/deletes, stamps `reviewed`, adds the notes marker when every section
                                      was reviewed, validates (all-or-nothing), appends every finding to docs/review-log.md
@@ -126,9 +137,10 @@ scripts/
                                      --include-unreviewed, --mock-size N (never in CI)
   fonts/                          ✅ Noto Sans Regular/Bold/Italic + Noto Sans Math (fallback for → ≈ ≥), OFL.txt
 src/
-  main.tsx                        ✅ entry: StrictMode → HashRouter → ProgressProvider → App
+  main.tsx                        ✅ entry: StrictMode → HashRouter → ProgressProvider → SyncProvider → App
   App.tsx                         ✅ routes; every page React.lazy-loaded (own chunk)
   index.css                       ✅ Tailwind import, brand colour tokens, .notes markdown styles
+  env.d.ts                        ✅ typing for VITE_FIREBASE_* (+ VITE_FIREBASE_EMULATOR, test builds only)
   config.ts                       ✅ EXAM_DATE, PASS_MARK, CATEGORIES (+ CATEGORY_BY_ID), MOCK_TIMER_MINUTES,
                                      LEITNER_INTERVALS, PLAN constants, effectiveExamDate(), effectiveMockTimer()
   types.ts                        ✅ all TS types (§5)
@@ -157,16 +169,25 @@ src/
     scoring.ts                    ✅ categoryStats, readiness, scoreMock, scaledPassMark, streak
     answerMatch.ts                ✅ normalize, levenshtein, isClozeMatch (§6.7)
     dailyPlan.ts                  ✅ dueItems, buildDailyPlan (§6.11)
+    sync.ts                       ✅ pure: stampChanges, markReplaced, mergeProgress, toSyncPayload, sameSyncedData (§6.17)
+  sync/                           ✅ browser-only sync (§6.17)
+    config.ts                     ✅ firebaseConfig from env, SYNC_AVAILABLE, SYNC_HINT_KEY ('cst-sync')
+    client.ts                     ✅ LAZY (dynamic import): Firebase init, Google popup sign-in, pushMerged (transaction),
+                                     watchRemote (onSnapshot), gzip encode/decode; emulator mode for tests
+    engine.ts                     ✅ SyncEngine state machine: restore sign-in, debounced/rate-limited upload, flush on hide,
+                                     retry with backoff, online retry; status for the UI
   hooks/
-    useProgress.ts                ✅ ProgressProvider { progress, update(fn), updateSettings, replace, examDate, saveError };
-                                     saves on every change, syncs across tabs
+    useProgress.ts                ✅ ProgressProvider { progress, update(fn), updateSettings, replace, mergeIn, localRevision,
+                                     examDate, saveError }; saves on every change, stamps changed records, syncs across tabs
+    useSync.ts                    ✅ SyncProvider/useSync(): bridges SyncEngine (useSyncExternalStore) {status, user,
+                                     lastSyncedAt, error, prepare, signIn, signOut, syncNow}
     useContent.ts                 ✅ useAllContent(): all questions + flashcards with id maps
     useAsync.ts                   ✅ tiny loader hook (deps must be primitives; loading is derived)
     useStudyTimer.ts              ✅ active study time → studyLog (mounted in Layout; off on /settings)
     useNow.ts                     ✅ ticking clock + formatDuration (mock timer)
     useHotkeys.ts                 ✅ desktop shortcuts (ignores typing/dialogs/modifiers) + answerKeys() helper
   components/
-    Layout.tsx                    ✅ top bar (countdown), sidebar ≥768px (desktop + iPad), legacy bottom tabs <768px; immersive during a mock
+    Layout.tsx                    ✅ top bar (countdown + sync status link when signed in), sidebar ≥768px (desktop + iPad), legacy bottom tabs <768px; immersive during a mock
     StudyRunner.tsx               ✅ resumable mixed q/f session runner (Practice, Review, Plan, Flashcards), summary screen
     QuestionCard.tsx              ✅ stem + options (display-order mapping), reveal with per-option rationales, showKey mode
     ConfidencePicker.tsx          ✅ Sure / Unsure / Guess (tapping submits)
@@ -176,6 +197,7 @@ src/
     ReportButton.tsx, FlagButton.tsx  ✅ report dialog → progress.reports; persistent question flag
     ReadinessMeter.tsx, ScoreChart.tsx ✅ readiness bar vs 98; SVG mock score line with pass line
     ContinueBanner.tsx, Chips.tsx, Modal.tsx  ✅ resume card; pill radio group; bottom-sheet dialog
+    SyncCard.tsx, SyncDot.tsx     ✅ Settings "Sync across devices" card (hidden without config); status dot
     ShortcutHint.tsx, UnreviewedBadge.tsx     ✅ key hints (fine pointers only); dev-only "Unreviewed" chip
     CategoryCard.tsx, CategoryPicker.tsx, CategoryChip.tsx, ProgressBar.tsx, Countdown.tsx,
     PageHeader.tsx, Loading.tsx, EmptyState.tsx, ComingSoon.tsx, Icon.tsx   ✅ presentational pieces
@@ -193,7 +215,7 @@ src/
     MockExam.tsx                     setup (length, timer) → immersive runner: timer, navigator, flags, submit
     Results.tsx                      history + chart; detail: score vs pass, by-category, review/practice wrong
     Notes.tsx                        index + markdown render; "#/..." links become router buttons; tables scroll
-    Settings.tsx                     exam date, mock timer, daily new cap, export/import/reset, reports list + export
+    Settings.tsx                     exam date, mock timer, daily new cap, sync card, export/import/reset, reports list + export
     Printables.tsx                   lists the PDFs from pdfs/manifest.json (workbooks, notes, mocks); links open in a new tab
 ```
 
@@ -348,7 +370,11 @@ export interface Progress {
   studyLog: Record<ISODate, { seconds: number; answered: number }>;  // streak + time come from this
   reports: Report[];
   settings: { examDate?: ISODate; dailyNewCap?: number; mockTimer?: MockTimerMode };
+  sync?: { resetAt?: ISODateTime; settingsAt?: ISODateTime };   // §6.17 bookkeeping (optional)
 }
+// Sync stamps (§6.17, all optional, set by lib/sync.ts stampChanges): every record in questions, flashcards,
+// cloze, match, cases and every Report has `updatedAt?: ISODateTime` = when it last changed on any device.
+// Added 2026-12-05 without a STORAGE_VERSION bump (optional fields; migrate() keeps them and drops a malformed `sync`).
 export type MockTimerMode = 'real' | 'full' | 'untimed';  // 206 / 240 / no limit (config MOCK_TIMER_MINUTES)
 ```
 Example Progress (abbreviated):
@@ -503,6 +529,8 @@ else:
   - **Reset** (type RESET to confirm).
   - Reports export.
 
+- **Sync (§6.17):** Settings has a "Sync across devices" card when the build has Firebase config. Reset and Import also clear/replace the other synced devices (the dialogs say so when signed in).
+
 ### 6.14 Printables: GoodNotes PDF workbooks (Stage 4.5): `scripts/generate-pdfs.ts`, `pages/Printables.tsx`
 The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm run pdfs` writes to `public/pdfs/`, and the Printables page links them for download.
 
@@ -559,6 +587,24 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
   | Cloze | **Enter** = Check, then Next |
 - **iPad:** swipes and drag-and-drop use pointer events (dnd-kit PointerSensor; the flashcard uses `setPointerCapture`), so finger and Apple Pencil both work. Tap targets are ≥ 44px. No hover-only UI.
 
+### 6.17 Google sign-in and progress sync (built 2026-12-05): `lib/sync.ts`, `sync/*`, `hooks/useSync.ts`, `components/SyncCard.tsx`
+- **Optional and additive.** localStorage stays the primary store; the app works offline and without an account. Signed in, progress also lives in Firestore `users/{uid}` (one document per Google account). Rules (`firestore.rules`, published in the console): read/write only if `request.auth.uid == uid`.
+- **Config:** 4 env vars `VITE_FIREBASE_API_KEY / _AUTH_DOMAIN / _PROJECT_ID / _APP_ID`, from `.env.local` locally (gitignored) and GitHub **repo secrets** in CI (deploy.yml passes them to the build step). Any missing → `SYNC_AVAILABLE` false: the card is hidden and the SDK is never loaded. The web API key is still visible in the built JS (unavoidable for web sign-in); the rules protect the data.
+- **Loading:** `sync/client.ts` (Firebase SDK, ~170 KB gz) is a lazy chunk. It loads only if this device signed in before (`localStorage['cst-sync']` hint) or when Settings is opened (prepare, so the popup opens straight from the tap).
+- **Sign-in:** `signInWithPopup` (Google, `prompt=select_account`), auth persisted in IndexedDB. Popup, not redirect: redirect is unreliable on Safari when authDomain (`cst-study.firebaseapp.com`) ≠ site domain. Authorized domains: localhost, bigh018.github.io (+ Firebase defaults). A LAN IP (e.g. `npm run dev -- --host` on the iPad) is **not** authorized: add it in the console to test sign-in that way.
+- **Document:** `{ app:'cst-study', v:1, enc:'gzip'|'json', data: Bytes|string, bytes, device, updatedAt: serverTimestamp }`. `data` = Progress JSON **minus sessions**, gzipped with CompressionStream (Safari 16.4+/Chrome). Refuses > 900 KB (1 MiB doc limit); ~1 MB of JSON gzips to well under that.
+- **When it syncs:** on sign-in/app start (merge both ways); 4 s after a local change but at most every 20 s (the study timer ticks every 15 s); immediately when the tab is hidden with a pending change; on `online`; live via `onSnapshot` from other devices; retries after failure at 5 s / 15 s / 1 min / 5 min. Every upload is a **transaction**: read cloud → `mergeProgress(local, cloud)` → write if different → merge the result into local. So nothing is ever overwritten blindly.
+- **Merge rules** (`lib/sync.ts`, unit-tested: idempotent and order-independent):
+  - `useProgress.update()` runs `stampChanges(prev, next, now)`: every changed record gets `updatedAt`, settings changes set `sync.settingsAt`.
+  - Questions: **attempts are unioned** (key `at|chosen|mode`, sorted), `seen` = max; SR/flag/lastExplain from the newer record.
+  - Flashcards, cloze, match, cases, reports: newest `updatedAt` wins (ties: deterministic content order).
+  - Mocks: union by id. studyLog: max seconds and max answered per day. Settings: newest `settingsAt`.
+  - **Sessions are device-local** (never uploaded, never taken from the cloud): resuming a session on another device isn't supported (avoids double-recording).
+  - **Reset/Import** call `replace()` → `markReplaced` sets `sync.resetAt`. When merging, the copy with the older resetAt only contributes records/attempts/mocks/reports changed after the newer reset, and study days after it. So a reset on one device clears the others and isn't undone by them.
+  - `mergeIn()` applies cloud data without stamping and without bumping `localRevision` (no upload loop).
+- **UI:** Settings card (sign in / signed in as, status, Sync now, Sign out; sign-out keeps local data). Top bar shows a cloud + status dot (text from `lg`) linking to Settings while signed in.
+- **Tests:** `npm test` (merge logic) and `npm run test:sync` (Playwright against the Auth + Firestore emulators, project `demo-cst-study`, real `firestore.rules`; emulator hooks exist only in builds with `VITE_FIREBASE_EMULATOR=1`). The real Google popup can't be automated: test it by hand (§12).
+
 ## 7. Content rules (non-negotiable)
 
 1. **Original content only.** Never copy, paraphrase closely or "reword" items from commercial banks or prep products (Pocket Prep, BoardVitals, Mometrix, AST/Lange/Kaplan practice books, NBSTSA practice tests, Quizlet sets, etc.), including the 5 sample questions in the ECO PDF. Write from knowledge of standard surgical technology practice.
@@ -593,7 +639,8 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
 | `npm run build` | `tsc -b` type-check, then a production build to `dist/` |
 | `npm run preview` | Serves the built `dist/` locally to check the production build |
 | `npm run test:e2e` | Playwright (`playwright.config.ts`, `tests/e2e/app.spec.ts`; runs `npm run pdfs` first). Projects: desktop-chromium, desktop-webkit (1920×1080), ipad-portrait-webkit (1032×1376), ipad-landscape-webkit (1376×1032, touch). It builds twice: `dist-e2e` with `VITE_SHOW_UNREVIEWED=1` on :4174 for the flows, and a real production build in `dist-prodcheck` on :4175 for the review-gate test. Browsers: `npx playwright install chromium webkit` (one-time) |
-| `npm test` | `tsx --test scripts/tests/*.test.ts`: node:test unit tests for the pure logic (Leitner, blueprint, cloze matching, daily plan phases, scoring, streak). Also proves those modules are Node-safe |
+| `npm test` | `tsx --test scripts/tests/*.test.ts`: node:test unit tests for the pure logic (Leitner, blueprint, cloze matching, daily plan phases, scoring, streak, sync merge). Also proves those modules are Node-safe |
+| `npm run test:sync` | Sync E2E against the Firebase emulators (`npx firebase-tools@15 emulators:exec … playwright test -c playwright.sync.config.ts`). **Needs Java 11+** on PATH (none installed system-wide on Harry's PC; the 2026-12-05 run used a portable Temurin JRE 21 in the session scratchpad with `JAVA_HOME` set). ~2 min, 8 tests (Chromium + WebKit) |
 | `npm run validate` | `tsx scripts/validate.ts`: checks all content against schemas and rules (§9) and prints counts vs targets. Exits non-zero on errors (warnings don't fail) |
 | `npm run pdfs` | `tsx scripts/generate-pdfs.ts`: builds the GoodNotes PDF workbooks, notes PDFs and 3 mock-exam PDFs from reviewed content into `public/pdfs/` plus `manifest.json` (§6.14). Run before `npm run dev` to see them locally |
 | `npm run merge-batch -- <file> [--dry-run]` | Validates a batch JSON array against the whole bank and appends it to `src/data/<type>/<cat>.json`. Nothing is written if the batch has errors |
@@ -665,13 +712,7 @@ One ordered list. Work top to bottom: tick a step only when it is fully done, th
 
 #### Next (in order)
 
-1. [ ] **Sign in with Google to sync progress** (Harry's idea, 2026-12-05: export/import between devices isn't user-friendly). Planned design, to confirm with Harry before building:
-   - **Firebase** (free tier): Firebase Auth with Google sign-in + Firestore, one document per user (`users/{uid}`), security rules so users can only read/write their own data. Works with static GitHub Pages; the Firebase web config is public by design (the rules are what protect the data).
-   - **Optional and additive:** localStorage stays the primary store (offline, no account needed). Signed in = automatic sync in the background; Export/Import stay as a backup.
-   - **Merge, don't overwrite**, when two devices both changed: union of question attempts by timestamp, best-of for match scores, newest for SR state/settings, sessions by `startedAt`. Pure merge function in `lib/` with unit tests.
-   - **Harry's setup: DONE and confirmed with screenshots on 2026-12-05** (project `cst-study` on the Spark plan; Google provider Enabled; authorized domains include `bigh018.github.io`; Firestore Standard edition, `(default)` database, production mode, owner-only rules published; web app registered). Details: Firebase project created in the console, Google sign-in enabled, `bigh018.github.io` added to authorized domains, Firestore created in production mode with owner-only rules (`users/{uid}`: read/write only if `request.auth.uid == uid`), and the web app's `firebaseConfig` pasted into **`firebase-config.txt` in the repo root (gitignored)**. **Harry wants the keys kept out of GitHub:** never commit them. Put them in a local `.env.local` as `VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_AUTH_DOMAIN`, `VITE_FIREBASE_PROJECT_ID`, `VITE_FIREBASE_APP_ID` (`.env*` is already gitignored), read them via `import.meta.env`, and have Harry add the same names as **GitHub repo secrets** (Settings → Secrets and variables → Actions) that deploy.yml passes as `env:` to the build step. If the vars are missing (e.g., a fork or CI without secrets), sync is hidden and the app works as before. Then delete firebase-config.txt. Tell Harry that the key is still visible in the built site (unavoidable for any web sign-in; the Firestore rules protect the data), and suggest restricting the key to HTTP referrers `bigh018.github.io/*` and `localhost:*` in Google Cloud Console → APIs & Services → Credentials. Check these are done before coding.
-   - Originally listed as Harry's part: create the Firebase project, enable Google sign-in, add the site domain (bigh018.github.io) to authorized domains, and paste the web config. Update §3 (non-goals currently say "no accounts, no server"), §6.13 and the README privacy section.
-   - Size: about one session.
+1. [x] **Sign in with Google to sync progress** (built and tested 2026-12-05, session 3; design in §6.17). Firebase setup verified against the live project (API key valid, Google provider enabled, authorized domains include bigh018.github.io + localhost, Firestore refuses unauthenticated reads with 403). Config moved to `.env.local` (gitignored) and `firebase-config.txt` deleted. Unit tests 35/35, sync E2E 8/8 (twice), existing E2E 55 pass / 17 skipped, validate 0/0, lint and build clean. **Not yet active on the live site. Harry must do the 3 steps in §12 first** (add the repo secrets, try a real Google sign-in on the PC and the iPad, then redeploy).
 2. [ ] **Preoperative Care** (200 Q target), through the routine above.
 3. [ ] **Anatomy & Physiology** (200 Q).
 4. [ ] **Equipment, Sterilization & Maintenance** (180 Q).
@@ -701,6 +742,7 @@ The 24 Stage 1 sample questions (and the sample cards, cloze, match sets and cas
 Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` lists questions per ECO task). **Reviewed:** all of Microbiology (80 Q, 84 cards, 43 cloze, 5 sets, notes) and all of Intraop (550 Q, 190 cards, 40 cloze, 6 sets, notes, CASE-001…004). Everything else is unreviewed and hidden on the live site (§6.15).
 
 ### Session log
+- **2026-12-05 (session 3, scheduled autonomous run from 12:05):** Harry asked for autonomous work (no check-ins between tasks) through the roadmap. **Google sign-in + sync built** (§6.17) in 4 commits: merge groundwork (lib/sync.ts + 11 unit tests), Firebase client/engine/UI/workflow secrets, retry + emulator E2E suite, docs. Verified the Firebase project over REST before coding. Not pushed to activate: the live build has no secrets yet, so it is unchanged for the friend until Harry does §12 steps. Tooling notes: no system Java, so the emulators ran with a portable JRE in the scratchpad; Playwright WebKit on Windows sometimes drops POSTs to the emulator ("rewinding of the data stream failed"), hence generous sync timeouts (real Safari is unaffected).
 - **2026-12-05 (session 1):** Stage 0 done. ECO fetched (note: the PDF footer says "Effective 1/1/2023" although the file is `2024_CST_ECO.pdf`). Exam facts verified. Harry approved the 4 decisions (see §11) and per-stage commits. Stage 0 committed.
 - **2026-12-05 (session 1, cont.):** Stage 1 done and committed. Tooling note: headless Edge's `--window-size` can't go below ~500px wide, so phone checks use a DevTools-protocol script with `Emulation.setDeviceMetricsOverride` (390×844, mobile). It lives in the session scratchpad only, so recreate it if needed.
 - **2026-12-05 (session 1, cont.):** Harry added **Stage 4.5, GoodNotes PDF workbooks** (spec in §6.14, constraints in §11). The Printables placeholder page is routed. Stage order is unchanged: Stage 2 is next.
@@ -742,12 +784,19 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 - Bundle size: intraop questions (~550) could be about 800 KB of raw JSON (≈200 KB gzipped). That's acceptable when lazy-loaded; split per subtopic if it becomes a problem.
 - Possible later: PWA/offline caching; merge (rather than replace) on import.
 - E2E: one unexplained failure in about 480 runs (2026-12-05, not reproducible). `retries: 1` is set, and Playwright reports a retried pass as **flaky**. Investigate if it shows up again.
+- **Sync (2026-12-05):** the real Google popup sign-in has only been verified up to "provider enabled + domain authorized" (it can't be automated); Harry should do the manual check in §12 on the PC (Chrome/Edge) and the iPad (Safari) before telling the friend. If the popup fails on the iPad, check Safari → Settings → "Block Pop-ups" and the console's authorized domains. `npm audit` reports 4 "high" advisories in `@grpc/grpc-js`, pulled in by Firestore's **Node.js** build only (the browser bundle uses WebChannel/fetch), so they don't affect the site; revisit when Firebase updates the dependency.
 - Reported questions: _none yet_ (they live in the friend's browser; ask for an export).
 
 ## 12. How to resume
 
-**Current state (2026-12-05, session 2):** the site is live at https://bigh018.github.io/study-website/ with **Microbiology** and **Intraoperative Procedures** (both reviewed; 630 questions). The other 6 categories show as "Coming soon". All app features are done, including the PDF workbooks on the Printables page.
+**Current state (2026-12-05, session 3):** the site is live at https://bigh018.github.io/study-website/ with **Microbiology** and **Intraoperative Procedures** (both reviewed; 630 questions). The other 6 categories show as "Coming soon". All app features are done, including the PDF workbooks. **Google sign-in + sync is built and committed locally but not active on the live site yet** (§6.17; local commits not pushed at the time of writing, check `git status`/`git log origin/main..`).
 
-**Exact next step:** the first unticked item in the §10 roadmap ("Next (in order)", step 1: **Sign in with Google to sync progress**; Harry chose to do it before Preop on 2026-12-05). Confirm the design in the roadmap with Harry, then walk him through creating the Firebase project. For the content steps after it, read §7 (content rules and review process) and §9 (authoring workflow) first. Plan Preop's per-ECO-task targets first (27 leaf codes, 200 Q), weighting the high-yield tasks, and reuse `scripts/authoring/lib.mjs` (run batches with `SHOW_LONGEST=1`).
+**Harry's 3 steps to switch sync on** (in order):
+1. **Try it locally on the PC:** `npm run build && npm run preview`, open http://localhost:4173/#/settings → "Sign in with Google" → pick the account → it should say "Up to date". (Uses the real Firebase project via `.env.local`.)
+2. **Add the 4 repo secrets** (GitHub → repo Settings → Secrets and variables → Actions → New repository secret), same names and values as `.env.local`: `VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_AUTH_DOMAIN`, `VITE_FIREBASE_PROJECT_ID`, `VITE_FIREBASE_APP_ID`. Or from this folder, with the gh CLI: `grep ^VITE_ .env.local | while IFS== read k v; do gh secret set "$k" --body "$v"; done`.
+3. **Deploy:** `git push origin main` (or re-run the workflow), `gh run watch`. Then on the live site sign in on the PC, then on the iPad (Safari) with the same account, and check that a question answered on one shows on the other (Settings → "Sync now" forces it). Then tell the friend: Settings → Sync across devices.
+- Optional hardening: restrict the API key to HTTP referrers `bigh018.github.io/*` and `localhost:*` in Google Cloud Console → APIs & Services → Credentials (the key is visible in the built site by design; the Firestore rules protect the data).
+
+**Exact next step for Claude:** roadmap §10 step 2, **Preoperative Care** (200 Q). Read §7 (content rules and review process) and §9 (authoring workflow) first. Plan Preop's per-ECO-task targets first (27 leaf codes, 200 Q), weighting the high-yield tasks, and reuse `scripts/authoring/lib.mjs` (run batches with `SHOW_LONGEST=1`). Content can be written and merged unreviewed (hidden on the live site); it needs Harry's quality review before the independent review and going live.
 
 Useful commands: `npm run validate -- --verbose` (questions per ECO task), `npm run merge-batch`, `npm run apply-review`, and `npm run dev -- --host` (Harry reviews on the iPad). The per-ECO-task targets used for Intraop are in git history (commit ed6d075, §12); plan each new category's targets the same way, weighting the high-yield tasks.
