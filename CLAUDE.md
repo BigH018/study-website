@@ -666,14 +666,20 @@ One ordered list. Work top to bottom: tick a step only when it is fully done, th
 #### Next (in order)
 
 1. [ ] **Preoperative Care** (200 Q target), through the routine above.
-2. [ ] **Anatomy & Physiology** (200 Q).
-3. [ ] **Equipment, Sterilization & Maintenance** (180 Q).
-4. [ ] **Postoperative Procedures** (120 Q).
-5. [ ] **Administrative & Personnel** (100 Q).
-6. [ ] **Surgical Pharmacology** (80 Q).
-7. [ ] **Website rebrand** (Harry, 2026-12-05): use Harry's images in `pictures/` (`ico.ico` → favicon, `miraikitsu-chibi-gojo.jpg` → branding imagery). Harry bought them from the artist and owns them, so they can be published. Agree the scope (name, colours, where the image appears) with Harry first; keep the category colours and AA contrast.
+2. [ ] **Sign in with Google to sync progress** (Harry's idea, 2026-12-05: export/import between devices isn't user-friendly). Planned design, to confirm with Harry before building:
+   - **Firebase** (free tier): Firebase Auth with Google sign-in + Firestore, one document per user (`users/{uid}`), security rules so users can only read/write their own data. Works with static GitHub Pages; the Firebase web config is public by design (the rules are what protect the data).
+   - **Optional and additive:** localStorage stays the primary store (offline, no account needed). Signed in = automatic sync in the background; Export/Import stay as a backup.
+   - **Merge, don't overwrite**, when two devices both changed: union of question attempts by timestamp, best-of for match scores, newest for SR state/settings, sessions by `startedAt`. Pure merge function in `lib/` with unit tests.
+   - Harry's part: create the Firebase project, enable Google sign-in, add the site domain (bigh018.github.io) to authorized domains, and paste the web config. Update §3 (non-goals currently say "no accounts, no server"), §6.13 and the README privacy section.
+   - Size: about one session.
+3. [ ] **Anatomy & Physiology** (200 Q).
+4. [ ] **Equipment, Sterilization & Maintenance** (180 Q).
+5. [ ] **Postoperative Procedures** (120 Q).
+6. [ ] **Administrative & Personnel** (100 Q).
+7. [ ] **Surgical Pharmacology** (80 Q).
+8. [ ] **Website rebrand** (Harry, 2026-12-05): use Harry's images in `pictures/` (`ico.ico` → favicon, `miraikitsu-chibi-gojo.jpg` → branding imagery). Harry bought them from the artist and owns them, so they can be published. Agree the scope (name, colours, where the image appears) with Harry first; keep the category colours and AA contrast.
 
-Running alongside steps 1–6: bring case walkthroughs up to about 10 in total (4 done) and add original SVG diagrams (`public/svg/`), each with the category it belongs to.
+Running alongside the category steps: bring case walkthroughs up to about 10 in total (4 done) and add original SVG diagrams (`public/svg/`), each with the category it belongs to.
 
 ### Content counts (update after every batch)
 
