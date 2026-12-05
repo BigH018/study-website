@@ -764,18 +764,33 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 
 ## 12. How to resume
 
-**Current state:** Step 1 of the new order is complete. The app is tuned for desktop + iPad. **Microbiology content is complete but unreviewed**, so the live site would show nothing yet. Waiting for Harry's quality review of Micro (on the iPad via `npm run dev -- --host`, where unreviewed items show an amber badge).
+**Current state (2026-12-05):** the site is **live** at https://bigh018.github.io/study-website/ with **Microbiology only** (reviewed). The other 7 categories are hidden as "Coming soon". The app features are done except **Printables (PDFs)**. Harry asked to be told the plan before work starts. This is the plan he was given:
 
-**Next steps, after Harry approves Micro:**
-1. **Stage 4 review of Micro.** Go over all 80 questions, 84 cards, 43 cloze items, 5 sets and the notes, as a strict CST instructor:
-   - Is the key correct?
-   - Is there exactly one defensible answer?
-   - Are the rationales accurate?
+1. ✅ Remove build-stage jargon from user-facing text (done, deployed).
+2. **Intraoperative Procedures (IN PROGRESS):**
+   - 550 questions across all 29 ECO tasks (targets below)
+   - ~150 flashcards, ~40 cloze, ~6 match/sort sets, full notes
+   - case walkthroughs: CASE-003 lap appendectomy and CASE-004 total knee arthroplasty, plus a final check of CASE-001/002
 
-   Fix or delete items, and log every change in docs/review-log.md. Then set `"reviewed": "<date>"` on each passing item and add `<!-- reviewed: YYYY-MM-DD -->` as the first line of micro.md (a small script can stamp the dates). Run validate, test and test:e2e.
-2. **Stage 5 deploy:**
-   - Add `.github/workflows/deploy.yml` (validate + test + build, upload-pages-artifact, deploy-pages).
-   - Check that `base: './'` works with `npm run build && npm run preview`.
-   - Walk Harry through creating the repo, pushing, and setting Pages → Source to "GitHub Actions".
-   - Record the URL in §1.
-3. Then **Intraoperative Procedures** (550 Q, the biggest). Use the same authoring workflow (§9), in batches per ECO task. Then review → redeploy, then Preop → A&P → Equipment → Postop → Admin → Pharm.
+   Author in batches per ECO task (§9 workflow, key-longest ≤ 30% from the start), and update §10 counts after each batch. Then **STOP for Harry's quality review**.
+3. After approval: independent review subagents (§7), then apply-review, then redeploy.
+4. Build the PDF generator (Stage 4.5, §6.14) once Intraop is live; the first PDFs are Micro + Intraop.
+5. Remaining categories in order: **Preop → A&P → Equipment → Postop → Admin → Pharm**. Each goes content + notes + cases → Harry's review → independent review → PDFs → redeploy. Original SVG diagrams where useful.
+6. After each category goes live: update the README "What's covered" table and screenshots, and CLAUDE.md.
+
+**Intraop question targets per ECO task (sum 550, including the 3 existing):**
+
+| Task | Target | Task | Target | Task | Target |
+|---|---|---|---|---|---|
+| I.B.1 aseptic/breaks | 25 | I.B.11 retractors | 12 | I.B.21 grafts | 12 |
+| I.B.2 precautions | 15 | I.B.12 2nd scrub | 8 | I.B.22 specimens | 20 |
+| I.B.3 anticipate steps | 67 | I.B.13 passing | 15 | I.B.23 drains/catheters | 18 |
+| I.B.4 counts | 25 | I.B.14 sutures/needles/staplers | 35 | I.B.24 observe status | 10 |
+| I.B.5 hemostatic agents | 15 | I.B.15 prepare/pass/cut suture | 12 | I.B.25 emergencies | 25 |
+| I.B.6 meds/solutions | 20 | I.B.16 staplers | 10 | I.B.26 preventive actions | 12 |
+| I.B.7 intraop assistance | 15 | I.B.17 hemostasis methods | 20 | I.B.27 drains to suction | 8 |
+| I.B.8 incisions | 15 | I.B.18 irrigate/suction/sponge | 10 | I.B.28 dressings | 12 |
+| I.B.9 instruments | 55 | I.B.19 monitor meds | 8 | I.B.29 casts/splints | 8 |
+| I.B.10 specialty equipment | 30 | I.B.20 implants | 10 | | |
+
+Batch progress: see §10 counts and `npm run validate -- --verbose` (questions per ECO task).
