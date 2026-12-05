@@ -10,12 +10,14 @@ function hash(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^=
 export function author(category, { outDir, stateFile, initialKeys = [0, 0, 0, 0] }) {
   mkdirSync(outDir, { recursive: true });
   const Q = [];
+  const short = [];
   const q = (subtopic, difficulty, stem, opts, why, explanation, reference) => {
     if (opts.length !== 4 || why.length !== 4) throw new Error(`4 options/rationales needed: ${stem.slice(0, 60)}`);
-    if (explanation.length < 40) throw new Error(`explanation < 40 chars: ${explanation}`);
+    if (explanation.length < 40) short.push(explanation);
     Q.push({ subtopic, difficulty, stem, opts, why, explanation, reference });
   };
   function write(batchName) {
+    if (short.length) throw new Error(['explanations < 40 chars:', ...short].join('\n  '));
     const state = existsSync(stateFile) ? JSON.parse(readFileSync(stateFile, 'utf8')) : { keys: initialKeys, batches: [], starts: {} };
     state.starts ??= {};
     if (state.batches.includes(batchName)) {

@@ -710,14 +710,14 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
 | Category | Questions (current / target) | Flashcards (current / ~target) | Cloze (current / ~40) | Match sets | Notes | ECO leaf codes covered |
 |---|---|---|---|---|---|---|
 | preop | 3 / 200 | 3 / 120 | 3 / 40 | 1 | stub | 3 / 27 |
-| intraop | 241 / 550 | 3 / 150 | 3 / 40 | 1 | stub | 12 / 29 |
+| intraop | 306 / 550 | 3 / 150 | 3 / 40 | 1 | stub | 16 / 29 |
 | postop | 3 / 120 | 3 / 80 | 3 / 40 | 1 | stub | 3 / 18 |
 | admin | 3 / 100 | 3 / 80 | 3 / 40 | 1 | stub | 3 / 13 |
 | equipment | 3 / 180 | 3 / 120 | 3 / 40 | 1 | stub | 3 / 8 |
 | anatomy | 3 / 200 | 3 / 150 | 3 / 40 | 1 | stub | 3 / 33 |
 | micro | **80 / 80** ✓ reviewed | 84 / 80 ✓ | 43 / 40 ✓ | 5 ✓ | ✓ full, reviewed | **6 / 6** |
 | pharm | 3 / 80 | 3 / 100 | 3 / 40 | 1 | stub | 3 / 5 |
-| **Total** | **339 / 1510** | **105 / ~1000** | **64 / 320** | **12** | **1 / 8 full** | **36 / 139** (question coverage) |
+| **Total** | **404 / 1510** | **105 / ~1000** | **64 / 320** | **12** | **1 / 8 full** | **40 / 139** (question coverage) |
 
 Case walkthroughs: 2 / ~10 (CASE-001 lap chole, CASE-002 C-section; 5 steps each).
 The 24 Stage 1 sample questions (and the sample cards, cloze, match sets and cases) **are kept as real content** (Harry, 2026-12-05). They count toward targets, must pass the finished validator (delete any that fail), and go through Stage 4 review like everything else.
@@ -769,7 +769,7 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 **Current state (2026-12-05):** the site is **live** at https://bigh018.github.io/study-website/ with **Microbiology only** (reviewed). The other 7 categories are hidden as "Coming soon". The app features are done except **Printables (PDFs)**. Harry asked to be told the plan before work starts. This is the plan he was given:
 
 1. ✅ Remove build-stage jargon from user-facing text (done, deployed).
-2. **Intraoperative Procedures (IN PROGRESS). EXACT NEXT STEP:** write the next question batch. Merged so far: **b1** (I.B.1 ×25, I.B.2 ×15, I.B.4 ×24), **b2** (I.B.5 ×15, I.B.17 ×20, I.B.6 ×20, I.B.19 ×8), **b3** (I.B.14 ×34, I.B.15 ×12, I.B.16 ×10), **b4** (I.B.9 ×55); scripts in `scripts/authoring/intraop-bN.mjs`. Each batch is one script in `scripts/authoring/` (same pattern as b1; run with `SHOW_LONGEST=1` to list key-longest offenders), then `npm run merge-batch -- content-batches/intraop-bN.json`, update §10, commit. Keep each batch's key-longest ≈ 25% and its difficulty mix ≈ 30/50/20. Work down the targets table below (`npm run validate -- --verbose` shows questions per ECO task).
+2. **Intraoperative Procedures (IN PROGRESS). EXACT NEXT STEP:** write the next question batch. Merged so far: **b1** (I.B.1 ×25, I.B.2 ×15, I.B.4 ×24), **b2** (I.B.5 ×15, I.B.17 ×20, I.B.6 ×20, I.B.19 ×8), **b3** (I.B.14 ×34, I.B.15 ×12, I.B.16 ×10), **b4** (I.B.9 ×55), **b5** (I.B.10 ×30, I.B.11 ×12, I.B.12 ×8, I.B.13 ×15); scripts in `scripts/authoring/intraop-bN.mjs`. Each batch is one script in `scripts/authoring/` (same pattern as b1; run with `SHOW_LONGEST=1` to list key-longest offenders), then `npm run merge-batch -- content-batches/intraop-bN.json`, update §10, commit. Keep each batch's key-longest ≈ 25% and its difficulty mix ≈ 30/50/20. Work down the targets table below (`npm run validate -- --verbose` shows questions per ECO task).
    Full scope for this step:
    - 550 questions across all 29 ECO tasks (targets below)
    - ~150 flashcards, ~40 cloze, ~6 match/sort sets, full notes
