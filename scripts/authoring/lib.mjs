@@ -12,6 +12,7 @@ export function author(category, { outDir, stateFile, initialKeys = [0, 0, 0, 0]
   const Q = [];
   const q = (subtopic, difficulty, stem, opts, why, explanation, reference) => {
     if (opts.length !== 4 || why.length !== 4) throw new Error(`4 options/rationales needed: ${stem.slice(0, 60)}`);
+    if (explanation.length < 40) throw new Error(`explanation < 40 chars: ${explanation}`);
     Q.push({ subtopic, difficulty, stem, opts, why, explanation, reference });
   };
   function write(batchName) {
