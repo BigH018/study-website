@@ -38,5 +38,193 @@
         "right": "Suturing"
       }
     ]
+  },
+  {
+    "id": "ANA-M-002",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "kind": "match",
+    "title": "Nerves at risk in surgery",
+    "instructions": "Match each nerve to the procedure in which it is most at risk.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "Recurrent laryngeal nerve",
+        "right": "Thyroidectomy"
+      },
+      {
+        "id": "p2",
+        "left": "Facial nerve (CN VII)",
+        "right": "Parotidectomy"
+      },
+      {
+        "id": "p3",
+        "left": "Median nerve",
+        "right": "Carpal tunnel release"
+      },
+      {
+        "id": "p4",
+        "left": "Sciatic nerve",
+        "right": "Posterior approach hip arthroplasty"
+      },
+      {
+        "id": "p5",
+        "left": "Common peroneal nerve",
+        "right": "Lithotomy (lateral knee pressure)"
+      }
+    ]
+  },
+  {
+    "id": "ANA-M-003",
+    "category": "anatomy",
+    "subtopic": "III.A.2.a",
+    "kind": "sort",
+    "title": "Abdominal quadrants",
+    "instructions": "Sort each organ into the quadrant where it mainly lies.",
+    "buckets": [
+      {
+        "id": "ruq",
+        "label": "Right upper"
+      },
+      {
+        "id": "luq",
+        "label": "Left upper"
+      },
+      {
+        "id": "rlq",
+        "label": "Right lower"
+      },
+      {
+        "id": "llq",
+        "label": "Left lower"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "label": "Gallbladder",
+        "bucket": "ruq"
+      },
+      {
+        "id": "i2",
+        "label": "Most of the liver",
+        "bucket": "ruq"
+      },
+      {
+        "id": "i3",
+        "label": "Spleen",
+        "bucket": "luq"
+      },
+      {
+        "id": "i4",
+        "label": "Stomach (most of it)",
+        "bucket": "luq"
+      },
+      {
+        "id": "i5",
+        "label": "Appendix",
+        "bucket": "rlq"
+      },
+      {
+        "id": "i6",
+        "label": "Cecum",
+        "bucket": "rlq"
+      },
+      {
+        "id": "i7",
+        "label": "Sigmoid colon",
+        "bucket": "llq"
+      }
+    ]
+  },
+  {
+    "id": "ANA-M-004",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "match",
+    "title": "Word roots",
+    "instructions": "Match each word root to its meaning.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "hyster-",
+        "right": "Uterus"
+      },
+      {
+        "id": "p2",
+        "left": "oophor-",
+        "right": "Ovary"
+      },
+      {
+        "id": "p3",
+        "left": "salping-",
+        "right": "Fallopian tube"
+      },
+      {
+        "id": "p4",
+        "left": "orchi-",
+        "right": "Testis"
+      },
+      {
+        "id": "p5",
+        "left": "nephr-",
+        "right": "Kidney"
+      },
+      {
+        "id": "p6",
+        "left": "chole-",
+        "right": "Bile"
+      }
+    ]
+  },
+  {
+    "id": "ANA-M-005",
+    "category": "anatomy",
+    "subtopic": "III.A.4.c",
+    "kind": "sort",
+    "title": "Benign or malignant?",
+    "instructions": "Sort each tumor or feature as benign or malignant.",
+    "buckets": [
+      {
+        "id": "b",
+        "label": "Benign"
+      },
+      {
+        "id": "m",
+        "label": "Malignant"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "label": "Lipoma",
+        "bucket": "b"
+      },
+      {
+        "id": "i2",
+        "label": "Leiomyoma (fibroid)",
+        "bucket": "b"
+      },
+      {
+        "id": "i3",
+        "label": "Encapsulated, stays local",
+        "bucket": "b"
+      },
+      {
+        "id": "i4",
+        "label": "Melanoma",
+        "bucket": "m"
+      },
+      {
+        "id": "i5",
+        "label": "Sarcoma",
+        "bucket": "m"
+      },
+      {
+        "id": "i6",
+        "label": "Invades and metastasizes",
+        "bucket": "m"
+      }
+    ]
   }
 ]

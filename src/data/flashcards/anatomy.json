@@ -23,5 +23,1357 @@
     "kind": "fact",
     "front": "Nerve at risk in a posterior hip approach",
     "back": "Sciatic nerve. It passes behind the hip joint, below the piriformis."
+  },
+  {
+    "id": "ANA-F-0004",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "-ectomy",
+    "back": "Surgical removal (appendectomy)."
+  },
+  {
+    "id": "ANA-F-0005",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "-otomy",
+    "back": "Cutting into (laparotomy, craniotomy)."
+  },
+  {
+    "id": "ANA-F-0006",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "-plasty",
+    "back": "Surgical repair or reshaping (arthroplasty, rhinoplasty)."
+  },
+  {
+    "id": "ANA-F-0007",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "-rrhaphy",
+    "back": "Suturing or surgical repair (herniorrhaphy)."
+  },
+  {
+    "id": "ANA-F-0008",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "-pexy",
+    "back": "Surgical fixation (orchiopexy, nephropexy)."
+  },
+  {
+    "id": "ANA-F-0009",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "-scopy",
+    "back": "Visual examination with a scope (laparoscopy, arthroscopy)."
+  },
+  {
+    "id": "ANA-F-0010",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "-centesis",
+    "back": "Puncture to remove fluid (amniocentesis, thoracentesis)."
+  },
+  {
+    "id": "ANA-F-0011",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "-desis",
+    "back": "Binding or fusion (arthrodesis)."
+  },
+  {
+    "id": "ANA-F-0012",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "-lysis",
+    "back": "Loosening, freeing or breaking down (adhesiolysis)."
+  },
+  {
+    "id": "ANA-F-0013",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "-tripsy",
+    "back": "Crushing (lithotripsy)."
+  },
+  {
+    "id": "ANA-F-0014",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "-itis",
+    "back": "Inflammation (appendicitis, cholecystitis)."
+  },
+  {
+    "id": "ANA-F-0015",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "-algia",
+    "back": "Pain (neuralgia, arthralgia)."
+  },
+  {
+    "id": "ANA-F-0016",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "-emia",
+    "back": "Blood condition (anemia, hyperkalemia)."
+  },
+  {
+    "id": "ANA-F-0017",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "-megaly",
+    "back": "Enlargement (splenomegaly, hepatomegaly)."
+  },
+  {
+    "id": "ANA-F-0018",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "-stenosis",
+    "back": "Narrowing (pyloric stenosis, aortic stenosis)."
+  },
+  {
+    "id": "ANA-F-0019",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "-gram / -graphy",
+    "back": "A recorded image / the process of recording it (angiogram, cholangiography)."
+  },
+  {
+    "id": "ANA-F-0020",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "chole- / cholecyst-",
+    "back": "Bile / gallbladder."
+  },
+  {
+    "id": "ANA-F-0021",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "choledocho-",
+    "back": "Common bile duct (choledocholithiasis)."
+  },
+  {
+    "id": "ANA-F-0022",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "hepat-",
+    "back": "Liver."
+  },
+  {
+    "id": "ANA-F-0023",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "nephr- / ren-",
+    "back": "Kidney."
+  },
+  {
+    "id": "ANA-F-0024",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "cyst- / vesic-",
+    "back": "Bladder or sac."
+  },
+  {
+    "id": "ANA-F-0025",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "hyster- / metr-",
+    "back": "Uterus."
+  },
+  {
+    "id": "ANA-F-0026",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "oophor-",
+    "back": "Ovary."
+  },
+  {
+    "id": "ANA-F-0027",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "salping-",
+    "back": "Fallopian tube (or eustachian tube)."
+  },
+  {
+    "id": "ANA-F-0028",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "orchi- / orchid-",
+    "back": "Testis."
+  },
+  {
+    "id": "ANA-F-0029",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "colp-",
+    "back": "Vagina (colporrhaphy)."
+  },
+  {
+    "id": "ANA-F-0030",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "arthr-",
+    "back": "Joint."
+  },
+  {
+    "id": "ANA-F-0031",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "chondr-",
+    "back": "Cartilage."
+  },
+  {
+    "id": "ANA-F-0032",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "oste-",
+    "back": "Bone."
+  },
+  {
+    "id": "ANA-F-0033",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "thorac-",
+    "back": "Chest."
+  },
+  {
+    "id": "ANA-F-0034",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "lapar-",
+    "back": "Abdomen (flank)."
+  },
+  {
+    "id": "ANA-F-0035",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "crani-",
+    "back": "Skull."
+  },
+  {
+    "id": "ANA-F-0036",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "angi- / vas-",
+    "back": "Vessel."
+  },
+  {
+    "id": "ANA-F-0037",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "hemi-",
+    "back": "Half (hemicolectomy). Do not confuse with hem-/hemat- = blood."
+  },
+  {
+    "id": "ANA-F-0038",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "peri-",
+    "back": "Around (pericardium)."
+  },
+  {
+    "id": "ANA-F-0039",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "trans-",
+    "back": "Across or through (transurethral)."
+  },
+  {
+    "id": "ANA-F-0040",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "ORIF",
+    "back": "Open reduction and internal fixation."
+  },
+  {
+    "id": "ANA-F-0041",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "TURP",
+    "back": "Transurethral resection of the prostate."
+  },
+  {
+    "id": "ANA-F-0042",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "CABG",
+    "back": "Coronary artery bypass graft."
+  },
+  {
+    "id": "ANA-F-0043",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "I&D",
+    "back": "Incision and drainage."
+  },
+  {
+    "id": "ANA-F-0044",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "EBL",
+    "back": "Estimated blood loss."
+  },
+  {
+    "id": "ANA-F-0045",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "D&C",
+    "back": "Dilation and curettage."
+  },
+  {
+    "id": "ANA-F-0046",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "TAH-BSO",
+    "back": "Total abdominal hysterectomy with bilateral salpingo-oophorectomy."
+  },
+  {
+    "id": "ANA-F-0047",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "kind": "term",
+    "front": "AAA",
+    "back": "Abdominal aortic aneurysm."
+  },
+  {
+    "id": "ANA-F-0048",
+    "category": "anatomy",
+    "subtopic": "III.A.2.a",
+    "kind": "fact",
+    "front": "Body planes",
+    "back": "Sagittal = right/left; frontal (coronal) = front/back; transverse = top/bottom."
+  },
+  {
+    "id": "ANA-F-0049",
+    "category": "anatomy",
+    "subtopic": "III.A.2.a",
+    "kind": "term",
+    "front": "Proximal / distal",
+    "back": "Closer to / farther from the trunk or point of origin."
+  },
+  {
+    "id": "ANA-F-0050",
+    "category": "anatomy",
+    "subtopic": "III.A.2.a",
+    "kind": "term",
+    "front": "Medial / lateral",
+    "back": "Toward / away from the midline."
+  },
+  {
+    "id": "ANA-F-0051",
+    "category": "anatomy",
+    "subtopic": "III.A.2.a",
+    "kind": "term",
+    "front": "Anterior (ventral) / posterior (dorsal)",
+    "back": "Front / back of the body."
+  },
+  {
+    "id": "ANA-F-0052",
+    "category": "anatomy",
+    "subtopic": "III.A.2.a",
+    "kind": "fact",
+    "front": "Abdominal quadrants",
+    "back": "RUQ liver, gallbladder · LUQ spleen, stomach · RLQ appendix, cecum · LLQ sigmoid colon."
+  },
+  {
+    "id": "ANA-F-0053",
+    "category": "anatomy",
+    "subtopic": "III.A.2.a",
+    "kind": "fact",
+    "front": "Midline laparotomy layers",
+    "back": "Skin → subcutaneous tissue → linea alba → preperitoneal fat → peritoneum."
+  },
+  {
+    "id": "ANA-F-0054",
+    "category": "anatomy",
+    "subtopic": "III.A.2.a",
+    "kind": "term",
+    "front": "Retroperitoneal organs",
+    "back": "Kidneys, ureters, adrenals, pancreas (mostly), most of the duodenum, aorta, IVC."
+  },
+  {
+    "id": "ANA-F-0055",
+    "category": "anatomy",
+    "subtopic": "III.A.2.a",
+    "kind": "term",
+    "front": "Parietal / visceral",
+    "back": "Serous layer lining the cavity wall / covering the organs."
+  },
+  {
+    "id": "ANA-F-0056",
+    "category": "anatomy",
+    "subtopic": "III.A.3.a",
+    "kind": "term",
+    "front": "Homeostasis",
+    "back": "Keeping the internal environment stable, mostly by negative feedback."
+  },
+  {
+    "id": "ANA-F-0057",
+    "category": "anatomy",
+    "subtopic": "III.A.3.a",
+    "kind": "fact",
+    "front": "Four tissue types",
+    "back": "Epithelial, connective, muscle, nervous."
+  },
+  {
+    "id": "ANA-F-0058",
+    "category": "anatomy",
+    "subtopic": "III.A.2.b",
+    "kind": "fact",
+    "front": "Blood flow through the heart",
+    "back": "RA → tricuspid → RV → pulmonary valve → lungs → pulmonary veins → LA → mitral → LV → aortic valve → aorta."
+  },
+  {
+    "id": "ANA-F-0059",
+    "category": "anatomy",
+    "subtopic": "III.A.2.b",
+    "kind": "fact",
+    "front": "Coronary arteries",
+    "back": "Left main → LAD + circumflex. RCA → (usually) posterior descending. Coronary sinus drains to the RA."
+  },
+  {
+    "id": "ANA-F-0060",
+    "category": "anatomy",
+    "subtopic": "III.A.2.b",
+    "kind": "fact",
+    "front": "Common CABG conduits",
+    "back": "Left internal mammary (thoracic) artery to the LAD; great saphenous vein; radial artery."
+  },
+  {
+    "id": "ANA-F-0061",
+    "category": "anatomy",
+    "subtopic": "III.A.2.b",
+    "kind": "fact",
+    "front": "Conduction system",
+    "back": "SA node → AV node → bundle of His → bundle branches → Purkinje fibers."
+  },
+  {
+    "id": "ANA-F-0062",
+    "category": "anatomy",
+    "subtopic": "III.A.2.b",
+    "kind": "term",
+    "front": "Chordae tendineae",
+    "back": "Cords tying AV valve leaflets to papillary muscles; rupture → mitral regurgitation."
+  },
+  {
+    "id": "ANA-F-0063",
+    "category": "anatomy",
+    "subtopic": "III.A.2.b",
+    "kind": "fact",
+    "front": "Heart wall layers",
+    "back": "Endocardium → myocardium → epicardium; pericardial sac around it."
+  },
+  {
+    "id": "ANA-F-0064",
+    "category": "anatomy",
+    "subtopic": "III.A.3.b",
+    "kind": "fact",
+    "front": "Cardiac output",
+    "back": "HR × stroke volume ≈ 5 L/min at rest."
+  },
+  {
+    "id": "ANA-F-0065",
+    "category": "anatomy",
+    "subtopic": "III.A.3.b",
+    "kind": "fact",
+    "front": "ECG waves",
+    "back": "P = atrial depolarization; QRS = ventricular depolarization; T = ventricular repolarization."
+  },
+  {
+    "id": "ANA-F-0066",
+    "category": "anatomy",
+    "subtopic": "III.A.3.b",
+    "kind": "term",
+    "front": "Preload / afterload",
+    "back": "Ventricular stretch from filling / resistance the ventricle pumps against."
+  },
+  {
+    "id": "ANA-F-0067",
+    "category": "anatomy",
+    "subtopic": "III.A.3.b",
+    "kind": "term",
+    "front": "Cardioplegia",
+    "back": "Cold, potassium-rich solution that arrests the heart in diastole during bypass."
+  },
+  {
+    "id": "ANA-F-0068",
+    "category": "anatomy",
+    "subtopic": "III.A.2.k",
+    "kind": "fact",
+    "front": "Aortic bifurcation",
+    "back": "About L4 → common iliacs → internal and external iliacs."
+  },
+  {
+    "id": "ANA-F-0069",
+    "category": "anatomy",
+    "subtopic": "III.A.2.k",
+    "kind": "fact",
+    "front": "Leg arteries",
+    "back": "External iliac → common femoral (below inguinal ligament) → superficial femoral → popliteal → anterior tibial, posterior tibial, peroneal."
+  },
+  {
+    "id": "ANA-F-0070",
+    "category": "anatomy",
+    "subtopic": "III.A.2.k",
+    "kind": "fact",
+    "front": "Carotid arteries",
+    "back": "Common carotid → internal (brain, no neck branches) + external (face, neck)."
+  },
+  {
+    "id": "ANA-F-0071",
+    "category": "anatomy",
+    "subtopic": "III.A.2.k",
+    "kind": "fact",
+    "front": "Great saphenous vein",
+    "back": "Longest vein; runs up the medial leg from in front of the medial malleolus."
+  },
+  {
+    "id": "ANA-F-0072",
+    "category": "anatomy",
+    "subtopic": "III.A.2.k",
+    "kind": "fact",
+    "front": "Artery wall layers",
+    "back": "Tunica intima (plaque here) → media (muscle) → adventitia (outer)."
+  },
+  {
+    "id": "ANA-F-0073",
+    "category": "anatomy",
+    "subtopic": "III.A.3.k",
+    "kind": "fact",
+    "front": "Venous return from the legs",
+    "back": "Valves + calf muscle pump; immobility → stasis → DVT."
+  },
+  {
+    "id": "ANA-F-0074",
+    "category": "anatomy",
+    "subtopic": "III.A.3.k",
+    "kind": "fact",
+    "front": "Acute limb ischemia – 6 Ps",
+    "back": "Pain, pallor, pulselessness, paresthesia, paralysis, poikilothermia (cold)."
+  },
+  {
+    "id": "ANA-F-0075",
+    "category": "anatomy",
+    "subtopic": "III.A.2.l",
+    "kind": "fact",
+    "front": "Lung lobes",
+    "back": "Right 3 (upper, middle, lower); left 2 (upper with lingula, lower)."
+  },
+  {
+    "id": "ANA-F-0076",
+    "category": "anatomy",
+    "subtopic": "III.A.2.l",
+    "kind": "fact",
+    "front": "Right main bronchus",
+    "back": "Shorter, wider, more vertical → aspirated objects usually go right."
+  },
+  {
+    "id": "ANA-F-0077",
+    "category": "anatomy",
+    "subtopic": "III.A.2.l",
+    "kind": "term",
+    "front": "Carina",
+    "back": "Ridge at the tracheal bifurcation (≈ T4–T5, sternal angle)."
+  },
+  {
+    "id": "ANA-F-0078",
+    "category": "anatomy",
+    "subtopic": "III.A.2.l",
+    "kind": "fact",
+    "front": "Phrenic nerve",
+    "back": "C3, 4, 5 keeps the diaphragm alive."
+  },
+  {
+    "id": "ANA-F-0079",
+    "category": "anatomy",
+    "subtopic": "III.A.3.l",
+    "kind": "term",
+    "front": "Surfactant",
+    "back": "Lowers alveolar surface tension so alveoli do not collapse."
+  },
+  {
+    "id": "ANA-F-0080",
+    "category": "anatomy",
+    "subtopic": "III.A.3.l",
+    "kind": "fact",
+    "front": "Drive to breathe",
+    "back": "Mainly rising CO₂ (and falling pH), sensed by chemoreceptors."
+  },
+  {
+    "id": "ANA-F-0081",
+    "category": "anatomy",
+    "subtopic": "III.A.3.l",
+    "kind": "fact",
+    "front": "Chest tube with water seal",
+    "back": "Removes air and fluid, restores negative pleural pressure; the water seal stops air returning."
+  },
+  {
+    "id": "ANA-F-0082",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "kind": "fact",
+    "front": "Biliary tree",
+    "back": "R + L hepatic ducts → common hepatic duct; + cystic duct → CBD → ampulla of Vater (2nd part of duodenum)."
+  },
+  {
+    "id": "ANA-F-0083",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "kind": "term",
+    "front": "Portal triad",
+    "back": "Hepatic artery, portal vein, common bile duct (in the hepatoduodenal ligament; Pringle clamp)."
+  },
+  {
+    "id": "ANA-F-0084",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "kind": "term",
+    "front": "Ligament of Treitz",
+    "back": "Marks the duodenojejunal junction."
+  },
+  {
+    "id": "ANA-F-0085",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "kind": "fact",
+    "front": "Finding the appendix",
+    "back": "Follow the taeniae coli: they meet at the appendix base on the cecum."
+  },
+  {
+    "id": "ANA-F-0086",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "kind": "term",
+    "front": "McBurney’s point",
+    "back": "1/3 of the way from the right ASIS to the umbilicus."
+  },
+  {
+    "id": "ANA-F-0087",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "kind": "fact",
+    "front": "Gut arteries",
+    "back": "Celiac = foregut (stomach, liver, spleen); SMA = midgut; IMA = hindgut."
+  },
+  {
+    "id": "ANA-F-0088",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "kind": "fact",
+    "front": "Colon order",
+    "back": "Cecum → ascending → hepatic flexure → transverse → splenic flexure → descending → sigmoid → rectum."
+  },
+  {
+    "id": "ANA-F-0089",
+    "category": "anatomy",
+    "subtopic": "III.A.3.c",
+    "kind": "fact",
+    "front": "Bile",
+    "back": "Made in the liver, stored in the gallbladder; emulsifies fat. CCK makes the gallbladder contract."
+  },
+  {
+    "id": "ANA-F-0090",
+    "category": "anatomy",
+    "subtopic": "III.A.3.c",
+    "kind": "fact",
+    "front": "Vitamin B12",
+    "back": "Needs intrinsic factor (stomach parietal cells); absorbed in the terminal ileum."
+  },
+  {
+    "id": "ANA-F-0091",
+    "category": "anatomy",
+    "subtopic": "III.A.3.c",
+    "kind": "fact",
+    "front": "Pancreatic islets",
+    "back": "Beta cells → insulin; alpha cells → glucagon. Acinar cells → digestive enzymes."
+  },
+  {
+    "id": "ANA-F-0092",
+    "category": "anatomy",
+    "subtopic": "III.A.2.d",
+    "kind": "fact",
+    "front": "Ureter and uterine artery",
+    "back": "\"Water under the bridge\": the ureter passes under the uterine artery."
+  },
+  {
+    "id": "ANA-F-0093",
+    "category": "anatomy",
+    "subtopic": "III.A.2.d",
+    "kind": "fact",
+    "front": "Renal hilum (front to back)",
+    "back": "Vein, Artery, Pelvis (VAP)."
+  },
+  {
+    "id": "ANA-F-0094",
+    "category": "anatomy",
+    "subtopic": "III.A.2.d",
+    "kind": "term",
+    "front": "Trigone",
+    "back": "Bladder triangle between the 2 ureteral orifices and the urethral opening."
+  },
+  {
+    "id": "ANA-F-0095",
+    "category": "anatomy",
+    "subtopic": "III.A.2.d",
+    "kind": "fact",
+    "front": "Male urethra",
+    "back": "Prostatic → membranous → spongy (penile)."
+  },
+  {
+    "id": "ANA-F-0096",
+    "category": "anatomy",
+    "subtopic": "III.A.2.d",
+    "kind": "fact",
+    "front": "Kidney position",
+    "back": "Retroperitoneal, T12–L3; right a little lower (liver). Adrenals on top."
+  },
+  {
+    "id": "ANA-F-0097",
+    "category": "anatomy",
+    "subtopic": "III.A.3.d",
+    "kind": "fact",
+    "front": "Minimum urine output",
+    "back": "≈ 0.5 mL/kg/hr (about 30 mL/hr in an adult)."
+  },
+  {
+    "id": "ANA-F-0098",
+    "category": "anatomy",
+    "subtopic": "III.A.3.d",
+    "kind": "term",
+    "front": "ADH",
+    "back": "Antidiuretic hormone: kidneys reabsorb more water → less, more concentrated urine."
+  },
+  {
+    "id": "ANA-F-0099",
+    "category": "anatomy",
+    "subtopic": "III.A.3.d",
+    "kind": "term",
+    "front": "Renin–angiotensin–aldosterone",
+    "back": "Low renal perfusion → vasoconstriction + salt/water retention → BP rises."
+  },
+  {
+    "id": "ANA-F-0100",
+    "category": "anatomy",
+    "subtopic": "III.A.2.m",
+    "kind": "fact",
+    "front": "Fallopian tube parts",
+    "back": "Fimbriae/infundibulum → ampulla (fertilization; most ectopics) → isthmus → interstitial."
+  },
+  {
+    "id": "ANA-F-0101",
+    "category": "anatomy",
+    "subtopic": "III.A.2.m",
+    "kind": "term",
+    "front": "Infundibulopelvic ligament",
+    "back": "Carries the ovarian vessels."
+  },
+  {
+    "id": "ANA-F-0102",
+    "category": "anatomy",
+    "subtopic": "III.A.2.m",
+    "kind": "term",
+    "front": "Pouch of Douglas",
+    "back": "Rectouterine pouch: lowest point of the female peritoneal cavity."
+  },
+  {
+    "id": "ANA-F-0103",
+    "category": "anatomy",
+    "subtopic": "III.A.2.m",
+    "kind": "fact",
+    "front": "Spermatic cord contents",
+    "back": "Vas deferens, testicular artery, pampiniform plexus, nerves, lymphatics."
+  },
+  {
+    "id": "ANA-F-0104",
+    "category": "anatomy",
+    "subtopic": "III.A.3.m",
+    "kind": "term",
+    "front": "hCG",
+    "back": "Made by the placenta; detected by pregnancy tests."
+  },
+  {
+    "id": "ANA-F-0105",
+    "category": "anatomy",
+    "subtopic": "III.A.3.m",
+    "kind": "term",
+    "front": "Oxytocin",
+    "back": "Contracts the uterus (labor, after delivery); positive feedback."
+  },
+  {
+    "id": "ANA-F-0106",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "kind": "fact",
+    "front": "Meninges",
+    "back": "Dura → arachnoid → pia (\"DAP\"); CSF in the subarachnoid space."
+  },
+  {
+    "id": "ANA-F-0107",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "kind": "fact",
+    "front": "Epidural vs subdural hematoma",
+    "back": "Epidural: middle meningeal artery, lucid interval. Subdural: bridging veins, slower."
+  },
+  {
+    "id": "ANA-F-0108",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "kind": "fact",
+    "front": "End of the spinal cord",
+    "back": "About L1–L2 (conus); cauda equina below; LP at L3–L4 / L4–L5."
+  },
+  {
+    "id": "ANA-F-0109",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "kind": "fact",
+    "front": "Nerve counts",
+    "back": "12 pairs of cranial nerves; 31 pairs of spinal nerves."
+  },
+  {
+    "id": "ANA-F-0110",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "kind": "fact",
+    "front": "Nerves at risk",
+    "back": "Thyroidectomy: recurrent laryngeal. Parotidectomy: facial (VII). Carpal tunnel: median."
+  },
+  {
+    "id": "ANA-F-0111",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "kind": "term",
+    "front": "Cerebellum",
+    "back": "Coordination, balance, smooth movement."
+  },
+  {
+    "id": "ANA-F-0112",
+    "category": "anatomy",
+    "subtopic": "III.A.3.h",
+    "kind": "term",
+    "front": "Medulla oblongata",
+    "back": "Vital centers: breathing, heart rate, blood pressure."
+  },
+  {
+    "id": "ANA-F-0113",
+    "category": "anatomy",
+    "subtopic": "III.A.3.h",
+    "kind": "fact",
+    "front": "Autonomic nervous system",
+    "back": "Sympathetic = fight or flight. Parasympathetic (vagus) = rest and digest, slows the heart."
+  },
+  {
+    "id": "ANA-F-0114",
+    "category": "anatomy",
+    "subtopic": "III.A.3.h",
+    "kind": "fact",
+    "front": "Raised intracranial pressure",
+    "back": "Rigid skull → less cerebral perfusion → herniation risk."
+  },
+  {
+    "id": "ANA-F-0115",
+    "category": "anatomy",
+    "subtopic": "III.A.2.i",
+    "kind": "fact",
+    "front": "Eye layers",
+    "back": "Outer: cornea, sclera. Middle (uvea): choroid, ciliary body, iris. Inner: retina."
+  },
+  {
+    "id": "ANA-F-0116",
+    "category": "anatomy",
+    "subtopic": "III.A.2.i",
+    "kind": "fact",
+    "front": "Aqueous humor",
+    "back": "Made by the ciliary body; drains through the canal of Schlemm."
+  },
+  {
+    "id": "ANA-F-0117",
+    "category": "anatomy",
+    "subtopic": "III.A.2.i",
+    "kind": "fact",
+    "front": "Extraocular muscles",
+    "back": "6 per eye: 4 recti + 2 obliques."
+  },
+  {
+    "id": "ANA-F-0118",
+    "category": "anatomy",
+    "subtopic": "III.A.2.i",
+    "kind": "term",
+    "front": "Cataract",
+    "back": "Clouded lens; removed and replaced with an intraocular lens."
+  },
+  {
+    "id": "ANA-F-0119",
+    "category": "anatomy",
+    "subtopic": "III.A.3.i",
+    "kind": "term",
+    "front": "Oculocardiac reflex",
+    "back": "Traction on eye muscles or pressure on the globe → vagal bradycardia."
+  },
+  {
+    "id": "ANA-F-0120",
+    "category": "anatomy",
+    "subtopic": "III.A.3.i",
+    "kind": "term",
+    "front": "Glaucoma",
+    "back": "Raised intraocular pressure damaging the optic nerve."
+  },
+  {
+    "id": "ANA-F-0121",
+    "category": "anatomy",
+    "subtopic": "III.A.2.j",
+    "kind": "fact",
+    "front": "Ossicles",
+    "back": "Malleus, incus, stapes."
+  },
+  {
+    "id": "ANA-F-0122",
+    "category": "anatomy",
+    "subtopic": "III.A.2.j",
+    "kind": "term",
+    "front": "Eustachian tube",
+    "back": "Connects the middle ear to the nasopharynx; equalizes pressure."
+  },
+  {
+    "id": "ANA-F-0123",
+    "category": "anatomy",
+    "subtopic": "III.A.2.j",
+    "kind": "term",
+    "front": "Cricoid cartilage",
+    "back": "Only complete cartilage ring in the airway."
+  },
+  {
+    "id": "ANA-F-0124",
+    "category": "anatomy",
+    "subtopic": "III.A.2.j",
+    "kind": "fact",
+    "front": "Tonsils",
+    "back": "Palatine (tonsillectomy), pharyngeal = adenoids, lingual (tongue base)."
+  },
+  {
+    "id": "ANA-F-0125",
+    "category": "anatomy",
+    "subtopic": "III.A.2.j",
+    "kind": "fact",
+    "front": "Paranasal sinuses",
+    "back": "Maxillary (largest), frontal, ethmoid, sphenoid."
+  },
+  {
+    "id": "ANA-F-0126",
+    "category": "anatomy",
+    "subtopic": "III.A.2.j",
+    "kind": "fact",
+    "front": "Inner ear",
+    "back": "Cochlea = hearing; vestibule and semicircular canals = balance."
+  },
+  {
+    "id": "ANA-F-0127",
+    "category": "anatomy",
+    "subtopic": "III.A.3.j",
+    "kind": "fact",
+    "front": "After thyroidectomy: tingling, cramps",
+    "back": "Hypocalcemia from parathyroid injury."
+  },
+  {
+    "id": "ANA-F-0128",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "kind": "fact",
+    "front": "Bones in the adult",
+    "back": "206."
+  },
+  {
+    "id": "ANA-F-0129",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "kind": "fact",
+    "front": "Vertebrae",
+    "back": "7 cervical, 12 thoracic, 5 lumbar, sacrum, coccyx."
+  },
+  {
+    "id": "ANA-F-0130",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "kind": "term",
+    "front": "Atlas / axis",
+    "back": "C1 holds the skull / C2 has the dens for rotation."
+  },
+  {
+    "id": "ANA-F-0131",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "kind": "fact",
+    "front": "Long bone parts",
+    "back": "Diaphysis (shaft), epiphyses (ends), metaphysis, periosteum, medullary cavity."
+  },
+  {
+    "id": "ANA-F-0132",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "kind": "term",
+    "front": "Acetabulum",
+    "back": "Hip socket (ilium + ischium + pubis)."
+  },
+  {
+    "id": "ANA-F-0133",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "kind": "term",
+    "front": "ACL / PCL",
+    "back": "Stops the tibia sliding forward / backward on the femur."
+  },
+  {
+    "id": "ANA-F-0134",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "kind": "term",
+    "front": "Scaphoid fracture",
+    "back": "Snuffbox pain; risk of avascular necrosis and nonunion."
+  },
+  {
+    "id": "ANA-F-0135",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "kind": "term",
+    "front": "Patella",
+    "back": "Largest sesamoid bone, in the quadriceps tendon."
+  },
+  {
+    "id": "ANA-F-0136",
+    "category": "anatomy",
+    "subtopic": "III.A.3.n",
+    "kind": "fact",
+    "front": "Bone cells",
+    "back": "Osteoblasts build; osteoclasts resorb."
+  },
+  {
+    "id": "ANA-F-0137",
+    "category": "anatomy",
+    "subtopic": "III.A.3.n",
+    "kind": "fact",
+    "front": "Fracture healing",
+    "back": "Hematoma → soft callus → hard callus → remodeling."
+  },
+  {
+    "id": "ANA-F-0138",
+    "category": "anatomy",
+    "subtopic": "III.A.2.g",
+    "kind": "fact",
+    "front": "Rotator cuff (SITS)",
+    "back": "Supraspinatus, infraspinatus, teres minor, subscapularis."
+  },
+  {
+    "id": "ANA-F-0139",
+    "category": "anatomy",
+    "subtopic": "III.A.2.g",
+    "kind": "fact",
+    "front": "Tendon vs ligament",
+    "back": "Tendon: muscle to bone. Ligament: bone to bone."
+  },
+  {
+    "id": "ANA-F-0140",
+    "category": "anatomy",
+    "subtopic": "III.A.2.g",
+    "kind": "fact",
+    "front": "Knee movers",
+    "back": "Quadriceps extend; hamstrings flex."
+  },
+  {
+    "id": "ANA-F-0141",
+    "category": "anatomy",
+    "subtopic": "III.A.2.g",
+    "kind": "fact",
+    "front": "Lateral abdominal wall (outside in)",
+    "back": "External oblique → internal oblique → transversus abdominis."
+  },
+  {
+    "id": "ANA-F-0142",
+    "category": "anatomy",
+    "subtopic": "III.A.3.g",
+    "kind": "fact",
+    "front": "Neuromuscular junction",
+    "back": "Acetylcholine triggers contraction; paralytics block it."
+  },
+  {
+    "id": "ANA-F-0143",
+    "category": "anatomy",
+    "subtopic": "III.A.3.g",
+    "kind": "fact",
+    "front": "Muscle contraction trigger",
+    "back": "Calcium from the sarcoplasmic reticulum (uncontrolled in MH)."
+  },
+  {
+    "id": "ANA-F-0144",
+    "category": "anatomy",
+    "subtopic": "III.A.2.e",
+    "kind": "fact",
+    "front": "Skin layers",
+    "back": "Epidermis → dermis → hypodermis (subcutaneous)."
+  },
+  {
+    "id": "ANA-F-0145",
+    "category": "anatomy",
+    "subtopic": "III.A.2.e",
+    "kind": "fact",
+    "front": "Skin graft thickness",
+    "back": "Split: epidermis + part of dermis. Full: epidermis + all dermis."
+  },
+  {
+    "id": "ANA-F-0146",
+    "category": "anatomy",
+    "subtopic": "III.A.2.e",
+    "kind": "term",
+    "front": "Langer’s lines",
+    "back": "Cleavage lines; incisions along them scar less."
+  },
+  {
+    "id": "ANA-F-0147",
+    "category": "anatomy",
+    "subtopic": "III.A.2.e",
+    "kind": "fact",
+    "front": "Burn depth",
+    "back": "Superficial: epidermis. Partial-thickness: into dermis. Full-thickness: through dermis."
+  },
+  {
+    "id": "ANA-F-0148",
+    "category": "anatomy",
+    "subtopic": "III.A.3.e",
+    "kind": "fact",
+    "front": "Wound healing phases",
+    "back": "Inflammatory → proliferative → maturation (remodeling)."
+  },
+  {
+    "id": "ANA-F-0149",
+    "category": "anatomy",
+    "subtopic": "III.A.3.e",
+    "kind": "fact",
+    "front": "Healing by intention",
+    "back": "1st: closed at once. 2nd: left open to granulate. 3rd: delayed primary closure."
+  },
+  {
+    "id": "ANA-F-0150",
+    "category": "anatomy",
+    "subtopic": "III.A.2.f",
+    "kind": "term",
+    "front": "Sentinel lymph node",
+    "back": "First node(s) a tumor drains to; found with dye or tracer."
+  },
+  {
+    "id": "ANA-F-0151",
+    "category": "anatomy",
+    "subtopic": "III.A.2.f",
+    "kind": "term",
+    "front": "Thoracic duct",
+    "back": "From the cisterna chyli to the left subclavian vein."
+  },
+  {
+    "id": "ANA-F-0152",
+    "category": "anatomy",
+    "subtopic": "III.A.3.f",
+    "kind": "term",
+    "front": "Lymphedema",
+    "back": "Swelling after lymph drainage is disrupted (e.g. axillary dissection)."
+  },
+  {
+    "id": "ANA-F-0153",
+    "category": "anatomy",
+    "subtopic": "III.A.3.f",
+    "kind": "fact",
+    "front": "After splenectomy",
+    "back": "Vaccinate against pneumococcus, meningococcus, H. influenzae (encapsulated bacteria)."
+  },
+  {
+    "id": "ANA-F-0154",
+    "category": "anatomy",
+    "subtopic": "III.A.4.a",
+    "kind": "fact",
+    "front": "Indirect vs direct inguinal hernia",
+    "back": "Indirect: lateral to inferior epigastric vessels, through the deep ring. Direct: medial, Hesselbach’s triangle."
+  },
+  {
+    "id": "ANA-F-0155",
+    "category": "anatomy",
+    "subtopic": "III.A.4.a",
+    "kind": "term",
+    "front": "Pyloric stenosis",
+    "back": "Infant, projectile vomiting, olive mass → pyloromyotomy."
+  },
+  {
+    "id": "ANA-F-0156",
+    "category": "anatomy",
+    "subtopic": "III.A.4.a",
+    "kind": "term",
+    "front": "Hypospadias / epispadias",
+    "back": "Urethral opening on the ventral / dorsal penis."
+  },
+  {
+    "id": "ANA-F-0157",
+    "category": "anatomy",
+    "subtopic": "III.A.4.a",
+    "kind": "term",
+    "front": "Omphalocele vs gastroschisis",
+    "back": "Covered sac at the umbilicus vs uncovered bowel beside the cord."
+  },
+  {
+    "id": "ANA-F-0158",
+    "category": "anatomy",
+    "subtopic": "III.A.4.a",
+    "kind": "term",
+    "front": "Hirschsprung disease",
+    "back": "No ganglion cells in distal colon → functional obstruction."
+  },
+  {
+    "id": "ANA-F-0159",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "kind": "term",
+    "front": "Cholelithiasis / cholecystitis / choledocholithiasis",
+    "back": "Gallstones / inflamed gallbladder / stones in the CBD."
+  },
+  {
+    "id": "ANA-F-0160",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "kind": "term",
+    "front": "Aneurysm",
+    "back": "Bulging of a weakened artery wall."
+  },
+  {
+    "id": "ANA-F-0161",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "kind": "term",
+    "front": "BPH",
+    "back": "Benign prostatic hyperplasia → urinary obstruction; TURP."
+  },
+  {
+    "id": "ANA-F-0162",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "kind": "term",
+    "front": "Endometriosis",
+    "back": "Endometrial tissue outside the uterus."
+  },
+  {
+    "id": "ANA-F-0163",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "kind": "fact",
+    "front": "Esophageal varices",
+    "back": "Cirrhosis → portal hypertension → dilated esophageal veins that can bleed."
+  },
+  {
+    "id": "ANA-F-0164",
+    "category": "anatomy",
+    "subtopic": "III.A.4.c",
+    "kind": "fact",
+    "front": "Benign vs malignant",
+    "back": "Malignant: invades and metastasizes. Benign: local, often encapsulated."
+  },
+  {
+    "id": "ANA-F-0165",
+    "category": "anatomy",
+    "subtopic": "III.A.4.c",
+    "kind": "fact",
+    "front": "Carcinoma vs sarcoma",
+    "back": "Epithelial origin vs connective-tissue origin."
+  },
+  {
+    "id": "ANA-F-0166",
+    "category": "anatomy",
+    "subtopic": "III.A.4.c",
+    "kind": "term",
+    "front": "TNM",
+    "back": "Tumor size/extent, Nodes, Metastasis."
+  },
+  {
+    "id": "ANA-F-0167",
+    "category": "anatomy",
+    "subtopic": "III.A.4.c",
+    "kind": "term",
+    "front": "Frozen section",
+    "back": "Fresh tissue (no formalin) for a rapid diagnosis during surgery."
+  },
+  {
+    "id": "ANA-F-0168",
+    "category": "anatomy",
+    "subtopic": "III.A.4.d",
+    "kind": "term",
+    "front": "Open (compound) fracture",
+    "back": "Bone communicates with the outside; urgent debridement and antibiotics."
+  },
+  {
+    "id": "ANA-F-0169",
+    "category": "anatomy",
+    "subtopic": "III.A.4.d",
+    "kind": "term",
+    "front": "Greenstick fracture",
+    "back": "Incomplete fracture in a child’s flexible bone."
+  },
+  {
+    "id": "ANA-F-0170",
+    "category": "anatomy",
+    "subtopic": "III.A.4.d",
+    "kind": "term",
+    "front": "Compartment syndrome",
+    "back": "Rising pressure in a muscle compartment → fasciotomy."
+  },
+  {
+    "id": "ANA-F-0171",
+    "category": "anatomy",
+    "subtopic": "III.A.4.d",
+    "kind": "fact",
+    "front": "Rule of nines (adult)",
+    "back": "Head 9, each arm 9, each leg 18, front trunk 18, back trunk 18, perineum 1."
+  },
+  {
+    "id": "ANA-F-0172",
+    "category": "anatomy",
+    "subtopic": "III.A.4.d",
+    "kind": "term",
+    "front": "Tension pneumothorax",
+    "back": "Trapped pleural air shifts the mediastinum → needle decompression, chest tube."
   }
 ]

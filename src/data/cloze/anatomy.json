@@ -29,5 +29,388 @@
       "ectomy"
     ],
     "explanation": "e.g. appendectomy, cholecystectomy."
+  },
+  {
+    "id": "ANA-C-0004",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "text": "The suffix ___ means surgical fixation, as in orchiopexy.",
+    "answers": [
+      "-pexy",
+      "pexy"
+    ],
+    "explanation": "-plasty is repair or reshaping; -rrhaphy is suturing."
+  },
+  {
+    "id": "ANA-C-0005",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "text": "The suffix ___ means puncture to remove fluid.",
+    "answers": [
+      "-centesis",
+      "centesis"
+    ],
+    "explanation": "As in thoracentesis and amniocentesis."
+  },
+  {
+    "id": "ANA-C-0006",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "text": "Surgical fusion of a joint is called arthro___.",
+    "answers": [
+      "desis",
+      "-desis"
+    ],
+    "explanation": "Arthroplasty is joint replacement or repair."
+  },
+  {
+    "id": "ANA-C-0007",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "text": "The root ___ refers to the ovary.",
+    "answers": [
+      "oophor",
+      "oophor-",
+      "oophoro"
+    ],
+    "explanation": "Salping- is the fallopian tube."
+  },
+  {
+    "id": "ANA-C-0008",
+    "category": "anatomy",
+    "subtopic": "III.A.1",
+    "text": "ORIF stands for open reduction and internal ___.",
+    "answers": [
+      "fixation"
+    ],
+    "explanation": "Plates, screws or rods hold the reduced fracture."
+  },
+  {
+    "id": "ANA-C-0009",
+    "category": "anatomy",
+    "subtopic": "III.A.2.a",
+    "text": "The ___ plane divides the body into right and left parts.",
+    "answers": [
+      "sagittal",
+      "midsagittal"
+    ],
+    "explanation": "Frontal = front/back; transverse = top/bottom."
+  },
+  {
+    "id": "ANA-C-0010",
+    "category": "anatomy",
+    "subtopic": "III.A.2.a",
+    "text": "Organs that lie behind the peritoneum, such as the kidneys, are called ___.",
+    "answers": [
+      "retroperitoneal"
+    ],
+    "explanation": "The pancreas, aorta and IVC are also retroperitoneal."
+  },
+  {
+    "id": "ANA-C-0011",
+    "category": "anatomy",
+    "subtopic": "III.A.2.a",
+    "text": "In a midline laparotomy the surgeon divides the linea ___.",
+    "answers": [
+      "alba"
+    ],
+    "explanation": "The fascia of both sides meets there."
+  },
+  {
+    "id": "ANA-C-0012",
+    "category": "anatomy",
+    "subtopic": "III.A.2.b",
+    "text": "The ___ valve lies between the left atrium and the left ventricle.",
+    "answers": [
+      "mitral",
+      "bicuspid"
+    ],
+    "explanation": "The tricuspid is on the right side."
+  },
+  {
+    "id": "ANA-C-0013",
+    "category": "anatomy",
+    "subtopic": "III.A.2.b",
+    "text": "The natural pacemaker of the heart is the ___ node.",
+    "answers": [
+      "SA",
+      "sinoatrial",
+      "sinus"
+    ],
+    "explanation": "Then AV node, bundle of His, Purkinje fibers."
+  },
+  {
+    "id": "ANA-C-0014",
+    "category": "anatomy",
+    "subtopic": "III.A.2.b",
+    "text": "The coronary sinus drains into the right ___.",
+    "answers": [
+      "atrium"
+    ],
+    "explanation": "It collects venous blood from the heart wall."
+  },
+  {
+    "id": "ANA-C-0015",
+    "category": "anatomy",
+    "subtopic": "III.A.3.b",
+    "text": "Cardiac output equals heart rate times ___ volume.",
+    "answers": [
+      "stroke"
+    ],
+    "explanation": "About 5 L/min at rest."
+  },
+  {
+    "id": "ANA-C-0016",
+    "category": "anatomy",
+    "subtopic": "III.A.2.k",
+    "text": "Below the inguinal ligament, the external iliac artery becomes the common ___ artery.",
+    "answers": [
+      "femoral"
+    ],
+    "explanation": "Then superficial femoral, then popliteal."
+  },
+  {
+    "id": "ANA-C-0017",
+    "category": "anatomy",
+    "subtopic": "III.A.2.k",
+    "text": "The vein most often harvested for CABG is the great ___ vein.",
+    "answers": [
+      "saphenous"
+    ],
+    "explanation": "It runs up the medial side of the leg."
+  },
+  {
+    "id": "ANA-C-0018",
+    "category": "anatomy",
+    "subtopic": "III.A.2.l",
+    "text": "The right lung has ___ lobes.",
+    "answers": [
+      "3",
+      "three"
+    ],
+    "explanation": "The left has two, with the lingula."
+  },
+  {
+    "id": "ANA-C-0019",
+    "category": "anatomy",
+    "subtopic": "III.A.2.l",
+    "text": "The diaphragm is supplied by the ___ nerve.",
+    "answers": [
+      "phrenic"
+    ],
+    "explanation": "C3, 4, 5 keeps the diaphragm alive."
+  },
+  {
+    "id": "ANA-C-0020",
+    "category": "anatomy",
+    "subtopic": "III.A.3.l",
+    "text": "___ lowers surface tension so the alveoli do not collapse.",
+    "answers": [
+      "surfactant"
+    ],
+    "explanation": "Premature infants may lack it."
+  },
+  {
+    "id": "ANA-C-0021",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "text": "The common bile duct empties into the duodenum at the ampulla of ___.",
+    "answers": [
+      "Vater"
+    ],
+    "explanation": "Guarded by the sphincter of Oddi."
+  },
+  {
+    "id": "ANA-C-0022",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "text": "The ligament of ___ marks the junction of the duodenum and jejunum.",
+    "answers": [
+      "Treitz"
+    ],
+    "explanation": "It is the duodenojejunal flexure."
+  },
+  {
+    "id": "ANA-C-0023",
+    "category": "anatomy",
+    "subtopic": "III.A.2.c",
+    "text": "Clamping the hepatoduodenal ligament to stop liver inflow is the ___ maneuver.",
+    "answers": [
+      "Pringle"
+    ],
+    "explanation": "It compresses the hepatic artery, portal vein and CBD."
+  },
+  {
+    "id": "ANA-C-0024",
+    "category": "anatomy",
+    "subtopic": "III.A.3.c",
+    "text": "Bile is made in the liver and stored in the ___.",
+    "answers": [
+      "gallbladder"
+    ],
+    "explanation": "CCK makes the gallbladder contract."
+  },
+  {
+    "id": "ANA-C-0025",
+    "category": "anatomy",
+    "subtopic": "III.A.3.c",
+    "text": "Vitamin B12 is absorbed in the terminal ___.",
+    "answers": [
+      "ileum"
+    ],
+    "explanation": "It needs intrinsic factor from the stomach."
+  },
+  {
+    "id": "ANA-C-0026",
+    "category": "anatomy",
+    "subtopic": "III.A.2.d",
+    "text": "During hysterectomy the ureter passes under the ___ artery.",
+    "answers": [
+      "uterine"
+    ],
+    "explanation": "\"Water under the bridge\"."
+  },
+  {
+    "id": "ANA-C-0027",
+    "category": "anatomy",
+    "subtopic": "III.A.2.d",
+    "text": "The functional unit of the kidney is the ___.",
+    "answers": [
+      "nephron"
+    ],
+    "explanation": "Glomerulus plus tubules."
+  },
+  {
+    "id": "ANA-C-0028",
+    "category": "anatomy",
+    "subtopic": "III.A.3.d",
+    "text": "Adult urine output should be at least ___ mL/kg per hour.",
+    "answers": [
+      "0.5",
+      ".5"
+    ],
+    "explanation": "About 30 mL per hour."
+  },
+  {
+    "id": "ANA-C-0029",
+    "category": "anatomy",
+    "subtopic": "III.A.2.m",
+    "text": "Most ectopic pregnancies implant in the ___ of the fallopian tube.",
+    "answers": [
+      "ampulla"
+    ],
+    "explanation": "Where fertilization usually occurs."
+  },
+  {
+    "id": "ANA-C-0030",
+    "category": "anatomy",
+    "subtopic": "III.A.2.m",
+    "text": "The rectouterine pouch is also called the pouch of ___.",
+    "answers": [
+      "Douglas"
+    ],
+    "explanation": "Lowest point of the female peritoneal cavity."
+  },
+  {
+    "id": "ANA-C-0031",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "text": "From outside in, the meninges are the dura, arachnoid and ___ mater.",
+    "answers": [
+      "pia"
+    ],
+    "explanation": "\"DAP\"."
+  },
+  {
+    "id": "ANA-C-0032",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "text": "The ___ laryngeal nerve is at risk during thyroidectomy.",
+    "answers": [
+      "recurrent"
+    ],
+    "explanation": "Injury causes hoarseness."
+  },
+  {
+    "id": "ANA-C-0033",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "text": "An epidural hematoma is usually caused by a torn middle ___ artery.",
+    "answers": [
+      "meningeal"
+    ],
+    "explanation": "Often after a temporal skull fracture."
+  },
+  {
+    "id": "ANA-C-0034",
+    "category": "anatomy",
+    "subtopic": "III.A.2.i",
+    "text": "Aqueous humor is produced by the ___ body.",
+    "answers": [
+      "ciliary"
+    ],
+    "explanation": "It drains through the canal of Schlemm."
+  },
+  {
+    "id": "ANA-C-0035",
+    "category": "anatomy",
+    "subtopic": "III.A.3.i",
+    "text": "Traction on eye muscles causing bradycardia is the ___ reflex.",
+    "answers": [
+      "oculocardiac"
+    ],
+    "explanation": "The surgeon releases traction."
+  },
+  {
+    "id": "ANA-C-0036",
+    "category": "anatomy",
+    "subtopic": "III.A.2.j",
+    "text": "The ___ tube connects the middle ear to the nasopharynx.",
+    "answers": [
+      "eustachian",
+      "auditory"
+    ],
+    "explanation": "It equalizes middle-ear pressure."
+  },
+  {
+    "id": "ANA-C-0037",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "text": "The shaft of a long bone is the ___.",
+    "answers": [
+      "diaphysis"
+    ],
+    "explanation": "The ends are the epiphyses."
+  },
+  {
+    "id": "ANA-C-0038",
+    "category": "anatomy",
+    "subtopic": "III.A.3.n",
+    "text": "Osteo___ build new bone.",
+    "answers": [
+      "blasts",
+      "blast"
+    ],
+    "explanation": "Osteoclasts resorb bone."
+  },
+  {
+    "id": "ANA-C-0039",
+    "category": "anatomy",
+    "subtopic": "III.A.2.g",
+    "text": "A ___ attaches muscle to bone.",
+    "answers": [
+      "tendon"
+    ],
+    "explanation": "A ligament joins bone to bone."
+  },
+  {
+    "id": "ANA-C-0040",
+    "category": "anatomy",
+    "subtopic": "III.A.4.d",
+    "text": "Compartment syndrome is treated with an emergency ___.",
+    "answers": [
+      "fasciotomy"
+    ],
+    "explanation": "It relieves pressure in the muscle compartment."
   }
 ]
