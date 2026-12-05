@@ -622,5 +622,21 @@
     "kind": "fact",
     "front": "Why everyone speaks at debrief",
     "back": "Each person may have seen a risk the others missed."
+  },
+  {
+    "id": "POS-F-0079",
+    "category": "postop",
+    "subtopic": "I.C.2",
+    "kind": "fact",
+    "front": "Postop warming",
+    "back": "Clean gown and warm blankets before transfer; hypothermia raises bleeding, infection and cardiac risk."
+  },
+  {
+    "id": "POS-F-0080",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "kind": "fact",
+    "front": "Heparinized saline on the field",
+    "back": "Still a drug: the amount used is reported and recorded."
   }
 ]

@@ -566,5 +566,77 @@
     "kind": "fact",
     "front": "Good mentor",
     "back": "Approachable, patient, models safe practice."
+  },
+  {
+    "id": "ADM-F-0072",
+    "category": "admin",
+    "subtopic": "II.A.2",
+    "kind": "fact",
+    "front": "Instrument care and cost",
+    "back": "Correct use and cleaning extend instrument life and cut repair costs."
+  },
+  {
+    "id": "ADM-F-0073",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "kind": "fact",
+    "front": "Disaster plan: what each person knows",
+    "back": "Their role, evacuation routes and how they will be called in."
+  },
+  {
+    "id": "ADM-F-0074",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "kind": "fact",
+    "front": "Lifting injuries",
+    "back": "Use lift devices and good body mechanics."
+  },
+  {
+    "id": "ADM-F-0075",
+    "category": "admin",
+    "subtopic": "II.A.6",
+    "kind": "term",
+    "front": "Watt",
+    "back": "Unit of electrical power (volts × amperes)."
+  },
+  {
+    "id": "ADM-F-0076",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "kind": "term",
+    "front": "Res ipsa loquitur example",
+    "back": "A sponge left in a patient: the injury itself shows negligence."
+  },
+  {
+    "id": "ADM-F-0077",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "kind": "term",
+    "front": "Veracity / fidelity",
+    "back": "Telling the truth / keeping promises."
+  },
+  {
+    "id": "ADM-F-0078",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "kind": "term",
+    "front": "Active listening",
+    "back": "Full attention plus checking you understood (e.g. summarizing)."
+  },
+  {
+    "id": "ADM-F-0079",
+    "category": "admin",
+    "subtopic": "II.A.9",
+    "kind": "fact",
+    "front": "Modesty requests",
+    "back": "Accommodate same-gender care when possible; keep the patient covered."
+  },
+  {
+    "id": "ADM-F-0080",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "kind": "fact",
+    "front": "Postmortem care (non-ME case)",
+    "back": "Prepare the body with respect; keep identification on."
   }
 ]

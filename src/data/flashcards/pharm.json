@@ -670,5 +670,133 @@
     "kind": "term",
     "front": "Six rights of medication administration",
     "back": "Right patient, drug, dose, route, time and documentation."
+  },
+  {
+    "id": "PHA-F-0085",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "kind": "fact",
+    "front": "Masseter rigidity after succinylcholine",
+    "back": "Possible early sign of MH: alert anesthesia at once."
+  },
+  {
+    "id": "PHA-F-0086",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "kind": "drug",
+    "front": "Dantrolene mixing",
+    "back": "Each 20 mg vial (Dantrium/Revonto) is mixed with 60 mL preservative-free sterile water."
+  },
+  {
+    "id": "PHA-F-0087",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "kind": "fact",
+    "front": "Stages of light anesthesia",
+    "back": "Induction and emergence: stimulation can cause laryngospasm, movement or vomiting."
+  },
+  {
+    "id": "PHA-F-0088",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "kind": "fact",
+    "front": "Spinal vs epidural onset",
+    "back": "Spinal works faster; epidural is slower and can be topped up through a catheter."
+  },
+  {
+    "id": "PHA-F-0089",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "kind": "fact",
+    "front": "Endotracheal tube",
+    "back": "Through the vocal cords into the trachea; secures the airway."
+  },
+  {
+    "id": "PHA-F-0090",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "kind": "drug",
+    "front": "Clindamycin / vancomycin",
+    "back": "Prophylaxis alternatives for severe penicillin allergy (vancomycin within 120 min)."
+  },
+  {
+    "id": "PHA-F-0091",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "kind": "drug",
+    "front": "Vitamin K (phytonadione)",
+    "back": "Reverses warfarin by restoring clotting factor production."
+  },
+  {
+    "id": "PHA-F-0092",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "kind": "drug",
+    "front": "Diphenhydramine (Benadryl)",
+    "back": "Antihistamine; second-line after epinephrine in anaphylaxis."
+  },
+  {
+    "id": "PHA-F-0093",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "kind": "drug",
+    "front": "Tropicamide / phenylephrine eye drops",
+    "back": "Mydriatics: dilate the pupil before eye surgery."
+  },
+  {
+    "id": "PHA-F-0094",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "kind": "drug",
+    "front": "Acetylcholine intraocular (Miochol)",
+    "back": "Miotic: constricts the pupil during eye surgery."
+  },
+  {
+    "id": "PHA-F-0095",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "kind": "fact",
+    "front": "Sterile water vs saline",
+    "back": "Sterile water is hypotonic and can lyse cells; saline is the standard irrigant."
+  },
+  {
+    "id": "PHA-F-0096",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "kind": "fact",
+    "front": "Pounds to kilograms example",
+    "back": "154 lb ÷ 2.2 = 70 kg."
+  },
+  {
+    "id": "PHA-F-0097",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "kind": "fact",
+    "front": "mcg from mg",
+    "back": "Multiply by 1,000 (0.5 mg = 500 mcg)."
+  },
+  {
+    "id": "PHA-F-0098",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "kind": "fact",
+    "front": "Local anesthetic example",
+    "back": "60 kg × 4.5 mg/kg = 270 mg of plain lidocaine = 27 mL of 1%."
+  },
+  {
+    "id": "PHA-F-0099",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "kind": "fact",
+    "front": "Early LAST signs",
+    "back": "Perioral numbness, metallic taste, tinnitus, dizziness."
+  },
+  {
+    "id": "PHA-F-0100",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "kind": "fact",
+    "front": "Epinephrine in local anesthetics",
+    "back": "Prolongs the block and reduces bleeding by vasoconstriction."
   }
 ]

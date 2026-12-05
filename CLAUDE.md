@@ -729,13 +729,13 @@ Running alongside the category steps: bring case walkthroughs up to about 10 in 
 |---|---|---|---|---|---|---|
 | preop | **200 / 200** (unreviewed) | 138 / 120 ✓ | 40 / 40 ✓ | 5 ✓ | ✓ full (11 sections), unreviewed | **27 / 27** |
 | intraop | **550 / 550** ✓ reviewed | 190 / 150 ✓ | 40 / 40 ✓ | 6 ✓ | ✓ full, reviewed | 29 / 29 |
-| postop | **120 / 120** (unreviewed) | 78 / 80 | 40 / 40 ✓ | 5 ✓ | ✓ full (6 sections), unreviewed | **18 / 18** |
-| admin | **100 / 100** (unreviewed) | 71 / 80 | 40 / 40 ✓ | 5 ✓ | ✓ full (8 sections), unreviewed | **13 / 13** |
+| postop | **120 / 120** (unreviewed) | 80 / 80 ✓ | 40 / 40 ✓ | 5 ✓ | ✓ full (6 sections), unreviewed | **18 / 18** |
+| admin | **100 / 100** (unreviewed) | 80 / 80 ✓ | 40 / 40 ✓ | 5 ✓ | ✓ full (8 sections), unreviewed | **13 / 13** |
 | equipment | **180 / 180** (unreviewed) | 120 / 120 ✓ | 40 / 40 ✓ | 5 ✓ | ✓ full (7 sections), unreviewed | **8 / 8** |
 | anatomy | **200 / 200** (unreviewed) | 172 / 150 ✓ | 40 / 40 ✓ | 5 ✓ | ✓ full (9 sections), unreviewed | **33 / 33** |
 | micro | **80 / 80** ✓ reviewed | 84 / 80 ✓ | 43 / 40 ✓ | 5 ✓ | ✓ full, reviewed | **6 / 6** |
-| pharm | **80 / 80** (unreviewed) | 84 / 100 | 40 / 40 ✓ | 5 ✓ | ✓ full (5 sections), unreviewed | **5 / 5** |
-| **Total** | **1510 / 1510** | **937 / ~1000** | **323 / 320** | **41** | **8 / 8 full** | **139 / 139** (question coverage) |
+| pharm | **80 / 80** (unreviewed) | 100 / 100 ✓ | 40 / 40 ✓ | 5 ✓ | ✓ full (5 sections), unreviewed | **5 / 5** |
+| **Total** | **1510 / 1510** | **964 / ~1000** | **323 / 320** | **41** | **8 / 8 full** | **139 / 139** (question coverage) |
 
 Case walkthroughs: 4 / ~10 (CASE-001 lap chole, CASE-002 C-section: 5 steps each, re-checked 2026-12-05, no changes; CASE-003 lap appendectomy, CASE-004 TKA: 9 steps each, from `scripts/authoring/intraop-cases.mjs`).
 The 24 Stage 1 sample questions (and the sample cards, cloze, match sets and cases) **are kept as real content** (Harry, 2026-12-05). They count toward targets, must pass the finished validator (delete any that fail), and go through Stage 4 review like everything else.
@@ -799,6 +799,6 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 3. **Deploy:** `git push origin main` (or re-run the workflow), `gh run watch`. Then on the live site sign in on the PC, then on the iPad (Safari) with the same account, and check that a question answered on one shows on the other (Settings → "Sync now" forces it). Then tell the friend: Settings → Sync across devices.
 - Optional hardening: restrict the API key to HTTP referrers `bigh018.github.io/*` and `localhost:*` in Google Cloud Console → APIs & Services → Credentials (the key is visible in the built site by design; the Firestore rules protect the data).
 
-**Exact next step for Claude:** all content is written. **Six categories (Preop, Anatomy, Equipment, Postop, Admin, Pharm) wait for Harry's quality review** (`npm run dev -- --host`, iPad; unreviewed items show an amber badge). For each category Harry approves: run the **independent review** (§7 review process: separate reviewer subagents given only CLAUDE.md, docs/content-outline.md and the item files; split large categories by ID range, e.g. 200 Q → 3 reviewers + 1 for cards/cloze/sets/notes; ask them to also flag answer-length giveaways), then `npm run apply-review -- --category <cat> <findings.json>...`, update the README "What's covered" table, commit and push (goes live; PDFs build automatically; the 3 mock-exam PDFs appear once every category has 3× its blueprint reviewed). Other open items: sync activation steps above; cards a little under target for Postop (78/80), Admin (71/80), Pharm (84/100); case walkthroughs 4/~10; original SVG diagrams; website rebrand (roadmap step 8).
+**Exact next step for Claude:** all content is written. **Six categories (Preop, Anatomy, Equipment, Postop, Admin, Pharm) wait for Harry's quality review** (`npm run dev -- --host`, iPad; unreviewed items show an amber badge). For each category Harry approves: run the **independent review** (§7 review process: separate reviewer subagents given only CLAUDE.md, docs/content-outline.md and the item files; split large categories by ID range, e.g. 200 Q → 3 reviewers + 1 for cards/cloze/sets/notes; ask them to also flag answer-length giveaways), then `npm run apply-review -- --category <cat> <findings.json>...`, update the README "What's covered" table, commit and push (goes live; PDFs build automatically; the 3 mock-exam PDFs appear once every category has 3× its blueprint reviewed). Other open items: sync activation steps above; case walkthroughs 4/~10; original SVG diagrams; website rebrand (roadmap step 8).
 
 Useful commands: `npm run validate -- --verbose` (questions per ECO task), `npm run merge-batch`, `npm run apply-review`, and `npm run dev -- --host` (Harry reviews on the iPad). The per-ECO-task targets used for Intraop are in git history (commit ed6d075, §12); plan each new category's targets the same way, weighting the high-yield tasks.
