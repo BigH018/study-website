@@ -812,5 +812,775 @@
       "Correct: Fasting with insulin therapy can cause low blood sugar; glucose is checked and managed, and diabetics are often scheduled early."
     ],
     "reference": "Fuller – Surgical Technology, diabetic patient considerations"
+  },
+  {
+    "id": "PRE-Q-0038",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "difficulty": 1,
+    "stem": "According to AORN guidance, what temperature range is generally kept in the operating room?",
+    "options": [
+      "60–65 °F (16–18 °C)",
+      "78–85 °F (26–29 °C)",
+      "68–75 °F (20–24 °C)",
+      "55–60 °F (13–16 °C)"
+    ],
+    "answer": 2,
+    "explanation": "OR temperature is kept around 68–75 °F (20–24 °C) and raised for patients at risk of hypothermia.",
+    "optionRationales": [
+      "Incorrect: This is below the recommended range.",
+      "Incorrect: This is too warm for routine cases and supports bacterial growth and staff discomfort.",
+      "Correct: AORN cites about 68–75 °F (20–24 °C), adjusted for patient needs such as infants or burn patients.",
+      "Incorrect: This is far too cold and would cause patient hypothermia."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environment of care"
+  },
+  {
+    "id": "PRE-Q-0039",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "difficulty": 1,
+    "stem": "What relative humidity range is recommended in the OR?",
+    "options": [
+      "90–100%",
+      "70–85%",
+      "5–15%",
+      "20–60%"
+    ],
+    "answer": 3,
+    "explanation": "OR humidity is kept at 20–60%, balancing static risk against microbial growth.",
+    "optionRationales": [
+      "Incorrect: Near-saturated air would wet packages and promote microbial growth.",
+      "Incorrect: High humidity encourages microbial growth and can dampen sterile packages.",
+      "Incorrect: Very dry air increases static electricity, a fire risk around oxygen and flammable agents.",
+      "Correct: Humidity of 20–60% limits static electricity at the low end and microbial growth at the high end."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environment of care"
+  },
+  {
+    "id": "PRE-Q-0040",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "difficulty": 2,
+    "stem": "Why is the operating room kept at positive air pressure compared with the corridors?",
+    "options": [
+      "So surgical smoke is pushed down toward the floor and away from the field",
+      "So air flows out of the room, keeping corridor contaminants from drifting in",
+      "So air flows into the room, drawing anesthetic gases out into the corridor",
+      "So the doors swing closed by themselves after staff and equipment pass through them"
+    ],
+    "answer": 1,
+    "explanation": "Positive pressure keeps cleaner OR air flowing outward; doors are kept closed to maintain it.",
+    "optionRationales": [
+      "Incorrect: Smoke is handled by smoke evacuation, not by room pressure.",
+      "Correct: Positive pressure pushes air out when doors open, so less-clean corridor air does not enter the sterile environment.",
+      "Incorrect: That describes negative pressure, which is used for airborne isolation rooms, not routine ORs.",
+      "Incorrect: Positive pressure is not a door-closing mechanism."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environment of care – ventilation"
+  },
+  {
+    "id": "PRE-Q-0041",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "difficulty": 2,
+    "stem": "Before the first case of the day, what should be damp-dusted with a hospital-grade disinfectant?",
+    "options": [
+      "The ceiling vents and all of the walls of the room",
+      "Horizontal surfaces, furniture and the surgical lights",
+      "Only the inside of the sterile supply cabinets",
+      "Only the floor around the operating table"
+    ],
+    "answer": 1,
+    "explanation": "Damp dusting of horizontal surfaces, lights and furniture is done before the first case of the day.",
+    "optionRationales": [
+      "Incorrect: Ceilings and walls are part of terminal cleaning, not the daily pre-case damp dust.",
+      "Correct: Dust settles overnight on horizontal surfaces, lights and furniture; damp dusting removes it before sterile supplies are opened.",
+      "Incorrect: Sterile storage is not wiped down before each first case.",
+      "Incorrect: The floor is part of cleaning, but it is not the only surface dust settles on."
+    ],
+    "reference": "Fuller – Surgical Technology, OR environment – cleaning"
+  },
+  {
+    "id": "PRE-Q-0042",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "difficulty": 2,
+    "stem": "In which area of the surgical suite must masks be worn when sterile supplies are open?",
+    "options": [
+      "The semi-restricted corridors outside the rooms",
+      "The restricted area, which includes the operating rooms",
+      "The front desk and the patient reception and waiting area",
+      "The unrestricted area, such as the staff lounge"
+    ],
+    "answer": 1,
+    "explanation": "Restricted areas (ORs, procedure rooms with open sterile supplies) require masks in addition to surgical attire.",
+    "optionRationales": [
+      "Incorrect: Semi-restricted areas need surgical attire and head covers, but masks are required in restricted areas.",
+      "Correct: Masks are required in restricted areas where sterile supplies are open or scrubbed staff are present.",
+      "Incorrect: Reception is an unrestricted area.",
+      "Incorrect: Street clothes are allowed in unrestricted areas; masks are not required there."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, surgical attire and traffic patterns"
+  },
+  {
+    "id": "PRE-Q-0043",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "difficulty": 2,
+    "stem": "Why should the OR doors stay closed during a procedure?",
+    "options": [
+      "To keep positive pressure and air exchanges and reduce airborne contamination",
+      "To keep the anesthesia gases inside the room for the patient to breathe",
+      "To stop the circulator from leaving the room during the procedure for supplies",
+      "To keep the noise of the surgery from disturbing patients in the corridor"
+    ],
+    "answer": 0,
+    "explanation": "Closed doors maintain positive pressure and air exchanges; door openings increase airborne contamination.",
+    "optionRationales": [
+      "Correct: Open doors disrupt the pressure difference and air flow, letting contaminated air in; traffic and door openings are kept to a minimum.",
+      "Incorrect: Anesthesia gases are delivered through the circuit, and waste gas is scavenged.",
+      "Incorrect: The circulator must be free to leave to get supplies.",
+      "Incorrect: Noise is not the reason doors are closed."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environment of care – traffic"
+  },
+  {
+    "id": "PRE-Q-0044",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "difficulty": 3,
+    "stem": "An infant is scheduled for a repair of a congenital defect. How should the room temperature be managed?",
+    "options": [
+      "Raise it only after the procedure is over, when the infant is waking up from anesthesia",
+      "Keep it at the usual setting, because warming blankets do all the work",
+      "Raise the room temperature before the infant arrives and keep it up until draped",
+      "Lower it to the bottom of the range, because infants overheat quickly"
+    ],
+    "answer": 2,
+    "explanation": "For infants, the OR is warmed before arrival, because most heat is lost during induction and prep.",
+    "optionRationales": [
+      "Incorrect: Waiting until the end allows heat loss during induction, prep and surgery.",
+      "Incorrect: Warming devices help, but a cold room still drains heat quickly from an infant.",
+      "Correct: Infants lose heat fast, so the room is warmed in advance (often to the upper end or above the usual range) along with other warming measures.",
+      "Incorrect: Infants are at risk of hypothermia, not overheating, in the OR."
+    ],
+    "reference": "Fuller – Surgical Technology, pediatric surgery – thermoregulation"
+  },
+  {
+    "id": "PRE-Q-0045",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "difficulty": 2,
+    "stem": "You are preparing a room for the next case. Which check of the surgical lights is correct?",
+    "options": [
+      "Turn them on, check the bulbs and that they move freely and stay where positioned",
+      "Check only the light handles, because the lights are serviced by biomedical",
+      "Leave them off and untested until the incision to save the bulbs from wear",
+      "Point them at the doorway, because the surgeon will position them during the prep"
+    ],
+    "answer": 0,
+    "explanation": "Surgical lights are tested and positioned during room setup.",
+    "optionRationales": [
+      "Correct: Lights are tested before the patient arrives (bulbs working, movement and positioning) so they work when needed.",
+      "Incorrect: Biomedical services them, but the team checks function before each case.",
+      "Incorrect: Testing lights is part of room preparation; waiting risks finding a failure during the case.",
+      "Incorrect: Lights are checked and roughly positioned, not left pointing at the door."
+    ],
+    "reference": "Fuller – Surgical Technology, OR preparation"
+  },
+  {
+    "id": "PRE-Q-0046",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "difficulty": 3,
+    "stem": "Halfway through a case, the circulator notices that the room thermometer reads 82 °F (28 °C) and staff are sweating. What is the main risk to the sterile field?",
+    "options": [
+      "Sterile packages becoming too hot to handle on the back table",
+      "The patient becoming hypothermic because warm air rises away from the OR table",
+      "Sweat dripping onto the sterile field from the scrubbed team members",
+      "Electrical equipment shutting down because the room is overheated"
+    ],
+    "answer": 2,
+    "explanation": "A room that is too warm risks perspiration contaminating the sterile field.",
+    "optionRationales": [
+      "Incorrect: Packages do not become unsafe at this temperature.",
+      "Incorrect: A warm room does not cause hypothermia.",
+      "Correct: Perspiration can drip from the face or soak through gowns (strike-through), contaminating the field; the temperature should be corrected.",
+      "Incorrect: This temperature does not shut down OR equipment."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environment of care"
+  },
+  {
+    "id": "PRE-Q-0047",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "difficulty": 1,
+    "stem": "What does a negative-pressure room help to contain?",
+    "options": [
+      "Airborne infectious organisms, such as tuberculosis",
+      "Sterile supplies, by stopping dust from settling",
+      "Body heat, by keeping warm air near the patient",
+      "Anesthetic gases, by pulling them into the room"
+    ],
+    "answer": 0,
+    "explanation": "Negative pressure contains airborne pathogens; routine ORs are positive pressure.",
+    "optionRationales": [
+      "Correct: Negative pressure draws air into the room and exhausts it safely, containing airborne pathogens such as TB.",
+      "Incorrect: Negative pressure is not used to protect sterile supplies.",
+      "Incorrect: Room pressure does not keep heat near the patient.",
+      "Incorrect: Waste anesthetic gases are removed by the scavenging system."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, transmission-based precautions"
+  },
+  {
+    "id": "PRE-Q-0048",
+    "category": "preop",
+    "subtopic": "I.A.7",
+    "difficulty": 2,
+    "stem": "A case cart arrives from central supply for a total knee arthroplasty. What should the surgical technologist do first?",
+    "options": [
+      "Assume the cart is complete, since central supply has already checked it",
+      "Send the cart back unopened, since only the circulator is allowed to check case carts",
+      "Open every package on the cart onto the back table straight away",
+      "Check the cart against the preference card and pick list, and get any missing items"
+    ],
+    "answer": 3,
+    "explanation": "Case carts are checked against the pick list and preference card before the case.",
+    "optionRationales": [
+      "Incorrect: Errors happen; checking prevents delays during the case.",
+      "Incorrect: The scrub routinely checks the cart as part of case preparation.",
+      "Incorrect: Items are opened when needed for the setup, not all at once without checking.",
+      "Correct: Checking the cart before the case allows missing or wrong items to be replaced before the patient arrives."
+    ],
+    "reference": "Fuller – Surgical Technology, case carts and supply"
+  },
+  {
+    "id": "PRE-Q-0049",
+    "category": "preop",
+    "subtopic": "I.A.7",
+    "difficulty": 2,
+    "stem": "A patient’s legs are large, and the SCD sleeves on the cart are standard size. What should you do?",
+    "options": [
+      "Get correctly sized sleeves from central supply before the patient is positioned",
+      "Leave the sleeves off, since SCDs are optional for most surgical patients",
+      "Apply the standard sleeves loosely, since the fit does not affect function",
+      "Cut the standard sleeves lengthwise to open them up so they fit around the larger calves"
+    ],
+    "answer": 0,
+    "explanation": "SCD sleeves are sized to the patient; the right size is obtained before positioning.",
+    "optionRationales": [
+      "Correct: SCD sleeves must fit to compress the legs properly and safely; the correct size is obtained before induction.",
+      "Incorrect: SCDs are ordered for DVT prevention and are not skipped for convenience.",
+      "Incorrect: A sleeve that does not fit compresses poorly or unevenly.",
+      "Incorrect: Cutting the sleeves destroys them and prevents proper inflation."
+    ],
+    "reference": "Fuller – Surgical Technology, DVT prevention – sequential compression"
+  },
+  {
+    "id": "PRE-Q-0050",
+    "category": "preop",
+    "subtopic": "I.A.7",
+    "difficulty": 3,
+    "stem": "A labor and delivery unit has a patient who may need an emergency cesarean. Which preparation best reduces delay?",
+    "options": [
+      "The scrub waits to see the surgeon’s preference card before getting any supplies at all",
+      "A cesarean pack and instrument set are kept ready in the OB OR for immediate use",
+      "The case cart is ordered from central supply after the patient is in the room",
+      "The instruments are sent for sterilization only once the decision is made"
+    ],
+    "answer": 1,
+    "explanation": "Emergency cesarean supplies are kept ready in the OB suite so the case can start immediately.",
+    "optionRationales": [
+      "Incorrect: In an emergency, a standard emergency setup is used rather than waiting.",
+      "Correct: Emergency cesareans must start within minutes, so OB packs and sets are kept ready in the OB suite.",
+      "Incorrect: Ordering a cart after arrival wastes critical time.",
+      "Incorrect: Sterilizing after the decision would cause a dangerous delay."
+    ],
+    "reference": "Fuller – Surgical Technology, obstetric surgery – cesarean section"
+  },
+  {
+    "id": "PRE-Q-0051",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "difficulty": 2,
+    "stem": "Where is the best place for an electrosurgical dispersive (return) pad?",
+    "options": [
+      "Over a bony prominence such as the hip, where the pad will stay firmly in place",
+      "On the opposite side of the body from the incision, as far away from the site as possible",
+      "Over a metal hip implant, because metal conducts the current back safely",
+      "On clean, dry skin over a large, well-vascularized muscle close to the operative site"
+    ],
+    "answer": 3,
+    "explanation": "The dispersive pad goes on clean, dry skin over well-perfused muscle near the operative site.",
+    "optionRationales": [
+      "Incorrect: Bony prominences have poor tissue contact and blood flow, which concentrates heat and causes burns.",
+      "Incorrect: The pad should be close to the site to shorten the current path.",
+      "Incorrect: Metal implants concentrate current and should be avoided under or between the pad and site.",
+      "Correct: A large, well-perfused muscle mass near the site spreads the current safely; the skin must be clean, dry and hairless."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery – dispersive electrode"
+  },
+  {
+    "id": "PRE-Q-0052",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "difficulty": 2,
+    "stem": "When should the dispersive pad be applied?",
+    "options": [
+      "Before induction, while the patient is awake to help",
+      "After the patient is in the final surgical position",
+      "After the skin prep and draping are completed",
+      "Before the patient is moved from the stretcher"
+    ],
+    "answer": 1,
+    "explanation": "The dispersive pad is applied after final positioning and before prep and draping.",
+    "optionRationales": [
+      "Incorrect: Repositioning after induction can disturb the pad.",
+      "Correct: Moving the patient after placement can loosen or wrinkle the pad, so it is placed once the final position is set.",
+      "Incorrect: After draping, the site is covered and cannot be checked properly.",
+      "Incorrect: Pads placed before transfer and positioning can shift and lose contact."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery – dispersive electrode"
+  },
+  {
+    "id": "PRE-Q-0053",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "difficulty": 3,
+    "stem": "The dispersive pad is slightly too large for an infant’s thigh. What should the surgical technologist do?",
+    "options": [
+      "Get a pad made for the patient’s size, rather than altering the adult one",
+      "Fold one edge of the adult pad underneath itself so that it fits the small thigh",
+      "Trim the edges of the adult pad with scissors so it fits the thigh",
+      "Place the pad over the infant’s buttocks and lower back instead"
+    ],
+    "answer": 0,
+    "explanation": "Dispersive pads are never cut or folded; the correct size for the patient is used.",
+    "optionRationales": [
+      "Correct: Pads are sized for patient weight; an appropriately sized (neonatal/infant) pad keeps full contact.",
+      "Incorrect: Folding causes uneven contact and hot spots.",
+      "Incorrect: Cutting a pad changes its surface area and conductive gel and can cause burns.",
+      "Incorrect: Moving to a poorly suited area does not solve the size problem and may reduce contact."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery – dispersive electrode"
+  },
+  {
+    "id": "PRE-Q-0054",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "difficulty": 2,
+    "stem": "A pneumatic tourniquet will be used on the upper arm. How is the cuff applied?",
+    "options": [
+      "Over a loose layer of gauze, after draping",
+      "Over smooth, wrinkle-free padding, before the skin prep",
+      "Directly on bare skin, after the skin prep",
+      "Over the elbow joint, so that the forearm and hand are free for the surgical prep"
+    ],
+    "answer": 1,
+    "explanation": "Tourniquet cuffs go over smooth padding on the proximal limb before prep.",
+    "optionRationales": [
+      "Incorrect: Loose gauze wrinkles under pressure, and applying after draping is impractical.",
+      "Correct: Smooth padding protects the skin from pinching, and placing the cuff before prep keeps it from being soaked by prep solution.",
+      "Incorrect: Bare skin can be pinched, and applying it after prep means it can sit in pooled solution.",
+      "Incorrect: Cuffs go on the upper arm, away from joints and superficial nerves at the elbow."
+    ],
+    "reference": "Fuller – Surgical Technology, pneumatic tourniquet"
+  },
+  {
+    "id": "PRE-Q-0055",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "difficulty": 3,
+    "stem": "During prep of a leg with a pneumatic tourniquet in place, why must prep solution not run under the cuff?",
+    "options": [
+      "The solution makes the cuff deflate by dissolving the inflation bladder",
+      "The solution makes the tourniquet pressure reading falsely high",
+      "Prep solution under the cuff makes the cuff contaminated and unsterile",
+      "Trapped solution under pressure can cause a chemical burn to the skin"
+    ],
+    "answer": 3,
+    "explanation": "Prep solution pooling under a tourniquet causes chemical burns; the cuff edge is protected.",
+    "optionRationales": [
+      "Incorrect: Prep solution does not dissolve the cuff.",
+      "Incorrect: It does not alter the pressure reading.",
+      "Incorrect: The cuff is not sterile anyway; the problem is the skin injury.",
+      "Correct: Prep solution pooled under the cuff and padding stays in contact with compressed skin and can cause chemical burns; a barrier is used."
+    ],
+    "reference": "Fuller – Surgical Technology, pneumatic tourniquet"
+  },
+  {
+    "id": "PRE-Q-0056",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "difficulty": 2,
+    "stem": "What is the scrub’s role when the tourniquet has been inflated for one hour?",
+    "options": [
+      "Increase the pressure so the tourniquet stays effective for longer",
+      "Deflate the tourniquet straight away without telling the surgeon",
+      "Wait until the case ends, because tourniquet time does not matter while the limb is draped",
+      "Make sure the surgeon is told the tourniquet time, as is routine practice"
+    ],
+    "answer": 3,
+    "explanation": "Tourniquet time is monitored and reported to the surgeon at regular intervals.",
+    "optionRationales": [
+      "Incorrect: Raising pressure increases nerve and tissue injury.",
+      "Incorrect: Deflation is the surgeon’s decision and must be coordinated with the team.",
+      "Incorrect: Prolonged ischemia injures nerves and muscle, so time matters.",
+      "Correct: Tourniquet time is tracked and the surgeon informed at intervals (commonly every hour) so they can decide whether to deflate."
+    ],
+    "reference": "Fuller – Surgical Technology, pneumatic tourniquet"
+  },
+  {
+    "id": "PRE-Q-0057",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "difficulty": 2,
+    "stem": "A forced-air warming unit is set up for a long abdominal case. Which use is safe?",
+    "options": [
+      "Use the hose alone to warm the patient’s feet when the blanket runs out",
+      "Set it to its highest heat and leave the blanket bunched under the patient",
+      "Connect the hose to a warming blanket placed as the maker directs",
+      "Slide the hose under the sheets to blow warm air directly at the patient"
+    ],
+    "answer": 2,
+    "explanation": "Forced-air warming is always used with its blanket; free hosing causes burns.",
+    "optionRationales": [
+      "Incorrect: Using the hose without a blanket is free hosing, a burn hazard.",
+      "Incorrect: Bunched blankets and maximum heat concentrate warmth and can burn.",
+      "Correct: Forced-air warmers must be used with their blanket, as directed, to spread the heat safely.",
+      "Incorrect: \"Free hosing\" (blowing air directly from the hose) causes serious burns."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, hypothermia prevention"
+  },
+  {
+    "id": "PRE-Q-0058",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "difficulty": 1,
+    "stem": "Which device is used to prevent deep vein thrombosis during surgery?",
+    "options": [
+      "Pneumatic tourniquet cuff",
+      "Forced-air warming blanket",
+      "Sequential compression device (SCD)",
+      "Electrosurgical dispersive pad"
+    ],
+    "answer": 2,
+    "explanation": "SCDs reduce venous stasis and help prevent DVT.",
+    "optionRationales": [
+      "Incorrect: A tourniquet stops blood flow to a limb for a bloodless field.",
+      "Incorrect: Warming prevents hypothermia, not DVT.",
+      "Correct: SCDs squeeze the legs in cycles, moving venous blood and reducing stasis.",
+      "Incorrect: The dispersive pad completes the electrosurgical circuit."
+    ],
+    "reference": "Fuller – Surgical Technology, DVT prevention"
+  },
+  {
+    "id": "PRE-Q-0059",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "difficulty": 3,
+    "stem": "A patient needs a pneumatic tourniquet on the right thigh and also a sequential compression device. Where should the SCD sleeve go?",
+    "options": [
+      "On both legs, under the tourniquet cuff on the right",
+      "On the right leg, just below the tourniquet cuff",
+      "On neither leg, because the two devices cannot be combined",
+      "On the left leg only, the limb that has no tourniquet"
+    ],
+    "answer": 3,
+    "explanation": "With a limb tourniquet, the SCD goes on the opposite leg.",
+    "optionRationales": [
+      "Incorrect: Placing an SCD under a tourniquet cuff causes uneven pressure and skin injury.",
+      "Incorrect: The tourniquet stops flow to the operative limb, so a sleeve there is useless and in the field.",
+      "Incorrect: The non-operative leg can still have an SCD.",
+      "Correct: A sleeve is not placed on the operative limb with a tourniquet; the opposite leg can still have compression."
+    ],
+    "reference": "Fuller – Surgical Technology, pneumatic tourniquet and DVT prevention"
+  },
+  {
+    "id": "PRE-Q-0060",
+    "category": "preop",
+    "subtopic": "I.A.9",
+    "difficulty": 2,
+    "stem": "When opening an instrument set, you find dried blood on a hemostat inside. What should you do?",
+    "options": [
+      "Wipe the blood off with a sterile sponge and continue setting up the set",
+      "Use the set as it is, because sterilization will have killed any organisms in the dried blood",
+      "Remove that hemostat only and use the rest of the instruments in the set",
+      "Consider the whole set contaminated, replace it and report it to sterile processing"
+    ],
+    "answer": 3,
+    "explanation": "Visible bioburden in a set means the whole set is treated as not sterile and is replaced.",
+    "optionRationales": [
+      "Incorrect: Wiping does not make a set sterile.",
+      "Incorrect: Soil shields organisms from the sterilant; sterilization cannot be relied on.",
+      "Incorrect: The rest of the set was processed together and is equally in doubt.",
+      "Correct: Bioburden means the set was not properly cleaned, so sterilization cannot be assumed; the whole set is replaced and the issue reported."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument processing"
+  },
+  {
+    "id": "PRE-Q-0061",
+    "category": "preop",
+    "subtopic": "I.A.9",
+    "difficulty": 2,
+    "stem": "Which check of laparoscopic instruments matters most before use?",
+    "options": [
+      "Inspect the insulation for cracks or breaks along the shaft",
+      "Polish the instruments so that they reflect the light",
+      "Confirm the instruments are cold to the touch",
+      "Check that the shaft is long enough to reach the ceiling"
+    ],
+    "answer": 0,
+    "explanation": "Insulated laparoscopic instruments are inspected for insulation damage before use.",
+    "optionRationales": [
+      "Correct: Damaged insulation lets electrosurgical current escape and burn tissue out of the camera’s view.",
+      "Incorrect: Polish has no clinical value.",
+      "Incorrect: Temperature is not a meaningful safety check.",
+      "Incorrect: Shaft length is set by the instrument model."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive instruments – electrosurgical safety"
+  },
+  {
+    "id": "PRE-Q-0062",
+    "category": "preop",
+    "subtopic": "I.A.9",
+    "difficulty": 1,
+    "stem": "How should a needle holder be inspected for correct function?",
+    "options": [
+      "Check that the jaws meet evenly and the ratchet holds and releases",
+      "Check the handles flex freely, with no tension when the jaws close",
+      "Check that the tips touch only when fully closed past the last ratchet",
+      "Check that the box lock is tight enough to stop it opening fully"
+    ],
+    "answer": 0,
+    "explanation": "Ratcheted instruments are checked for jaw alignment and a working ratchet.",
+    "optionRationales": [
+      "Correct: Even jaw closure and a working ratchet are needed to hold needles securely.",
+      "Incorrect: Spring tension in the handles is part of how ratchets work.",
+      "Incorrect: Jaws should meet properly when closed normally, not only past the ratchet.",
+      "Incorrect: A box lock that stops full opening is faulty."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection"
+  },
+  {
+    "id": "PRE-Q-0063",
+    "category": "preop",
+    "subtopic": "I.A.9",
+    "difficulty": 2,
+    "stem": "You find a pair of Metzenbaum scissors that do not cut cleanly. What should you do?",
+    "options": [
+      "Sharpen them on the back table using a sterile emery board or file",
+      "Keep them on the Mayo stand and warn the surgeon that they are dull",
+      "Remove them from the set, tag them for repair and use a working pair",
+      "Use them only for cutting sutures, since tissue scissors are expensive"
+    ],
+    "answer": 2,
+    "explanation": "Damaged or dull instruments are taken out of service and replaced.",
+    "optionRationales": [
+      "Incorrect: Instruments are repaired by trained services, not sharpened in the field.",
+      "Incorrect: Dull tissue scissors crush tissue and should not be used.",
+      "Correct: Faulty instruments are removed from use and tagged for repair; a working replacement is opened.",
+      "Incorrect: Using tissue scissors on suture dulls them further."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument care"
+  },
+  {
+    "id": "PRE-Q-0064",
+    "category": "preop",
+    "subtopic": "I.A.9",
+    "difficulty": 2,
+    "stem": "What does the count sheet inside an instrument set help the team do?",
+    "options": [
+      "Show the date the set expires so that it can be returned to stock",
+      "Record which surgeon used the set last and which procedure was performed with it",
+      "List the sterilization cycle time used by sterile processing",
+      "Confirm all instruments are present for the initial and closing counts"
+    ],
+    "answer": 3,
+    "explanation": "The instrument count sheet lists the set’s contents for counting and checking.",
+    "optionRationales": [
+      "Incorrect: Expiration or event-related sterility is shown on the outside label, not the count sheet.",
+      "Incorrect: Surgeon history is not recorded on the count sheet.",
+      "Incorrect: Cycle data are kept by sterile processing records.",
+      "Correct: The set list shows what should be in the tray; the scrub and circulator use it to count and check for missing items."
+    ],
+    "reference": "Fuller – Surgical Technology, counts"
+  },
+  {
+    "id": "PRE-Q-0065",
+    "category": "preop",
+    "subtopic": "I.A.9",
+    "difficulty": 3,
+    "stem": "A retractor in the orthopedic set has a small crack at its hinge. What is the main risk if it is used?",
+    "options": [
+      "It could become magnetized and attract the other instruments",
+      "It could leak sterilant into the wound from inside the crack",
+      "It could make the electrosurgical unit stop working entirely",
+      "It could break during use and leave a fragment in the patient"
+    ],
+    "answer": 3,
+    "explanation": "Cracked instruments can break in the patient; they are removed from service.",
+    "optionRationales": [
+      "Incorrect: Cracks do not magnetize instruments.",
+      "Incorrect: Sterilant is not stored in cracks.",
+      "Incorrect: A cracked retractor does not stop the ESU.",
+      "Correct: Cracked instruments can fracture under load, leaving fragments in the wound or causing injury."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection"
+  },
+  {
+    "id": "PRE-Q-0066",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "difficulty": 1,
+    "stem": "How should a surgical mask be worn in the OR?",
+    "options": [
+      "Kept on all day, because a mask keeps protecting while it looks clean",
+      "Covering the nose and mouth fully, tied securely, and changed when wet or soiled",
+      "Hanging around the neck between cases so it is ready for the next procedure",
+      "Covering the mouth only, so the wearer can breathe more easily through the nose"
+    ],
+    "answer": 1,
+    "explanation": "Masks cover the nose and mouth, are tied securely and are changed when wet, soiled or between cases.",
+    "optionRationales": [
+      "Incorrect: A damp mask loses its filtering ability and must be changed.",
+      "Correct: A mask works only if it fits over the nose and mouth; it is discarded when wet, soiled or between cases.",
+      "Incorrect: Dangling masks are contaminated and must be discarded, not reused.",
+      "Incorrect: Leaving the nose uncovered lets droplets escape."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, surgical attire"
+  },
+  {
+    "id": "PRE-Q-0067",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "difficulty": 2,
+    "stem": "Which team members need eye protection during a total hip arthroplasty?",
+    "options": [
+      "All scrubbed team members, since splashes and debris are likely",
+      "Only the surgeon, because the surgeon is closest to the wound",
+      "Only the circulator, who handles specimens and fluids",
+      "Only staff who wear contact lenses, since lenses trap fluid"
+    ],
+    "answer": 0,
+    "explanation": "Eye protection is worn by everyone at risk of splashes, including the whole scrubbed team.",
+    "optionRationales": [
+      "Correct: Eye protection is required whenever splashes, sprays or debris are possible, which applies to the whole scrubbed team.",
+      "Incorrect: Everyone near the field is at risk, not just the surgeon.",
+      "Incorrect: Scrubbed team members are closest to the splash risk.",
+      "Incorrect: Normal glasses and lenses are not protective; anyone can be splashed."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, standard precautions – PPE"
+  },
+  {
+    "id": "PRE-Q-0068",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "difficulty": 2,
+    "stem": "A patient with active pulmonary tuberculosis needs emergency surgery. Which respiratory protection should staff wear?",
+    "options": [
+      "A laser mask worn over the surgical cap",
+      "A face shield without any mask beneath",
+      "A fit-tested N95 respirator (or higher)",
+      "A standard surgical mask tied loosely"
+    ],
+    "answer": 2,
+    "explanation": "Airborne precautions for TB require a fit-tested N95 respirator or higher.",
+    "optionRationales": [
+      "Incorrect: Laser masks filter plume particles but are not respirators for TB.",
+      "Incorrect: Face shields block splashes, not airborne particles.",
+      "Correct: TB spreads by airborne droplet nuclei; staff need a fit-tested N95 or higher respirator.",
+      "Incorrect: Surgical masks do not protect the wearer from airborne particles."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, transmission-based precautions"
+  },
+  {
+    "id": "PRE-Q-0069",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "difficulty": 2,
+    "stem": "Fluoroscopy will be used during an ORIF. Which PPE protects the scrubbed staff?",
+    "options": [
+      "Two pairs of sterile gloves worn with a perforation indicator system",
+      "A face shield and an N95 respirator worn together",
+      "A lead apron and thyroid shield worn under the sterile gown",
+      "A second sterile gown worn over the usual gown"
+    ],
+    "answer": 2,
+    "explanation": "Lead aprons and thyroid shields are worn under the gown when radiation is used.",
+    "optionRationales": [
+      "Incorrect: Gloves do not protect against radiation.",
+      "Incorrect: Face shields and respirators do not protect against x-rays.",
+      "Correct: Lead aprons and thyroid shields block scatter radiation; they are put on before scrubbing, under the gown.",
+      "Incorrect: Gowns do not stop radiation."
+    ],
+    "reference": "Fuller – Surgical Technology, radiation safety"
+  },
+  {
+    "id": "PRE-Q-0070",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "difficulty": 1,
+    "stem": "What is the purpose of a head cover in the OR?",
+    "options": [
+      "To keep the head warm in the cool OR during long surgical procedures",
+      "To contain hair and scalp skin cells so they do not fall onto the sterile field",
+      "To identify team roles by color so that staff can be found quickly in an emergency",
+      "To protect the wearer from radiation during fluoroscopy procedures"
+    ],
+    "answer": 1,
+    "explanation": "Head covers contain hair and skin particles that carry microorganisms.",
+    "optionRationales": [
+      "Incorrect: Warmth is not the purpose.",
+      "Correct: Hair and skin shed microorganisms, so head covers contain them and keep them off the field.",
+      "Incorrect: Color coding is a local practice, not the reason for wearing one.",
+      "Incorrect: Fabric caps do not stop radiation."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, surgical attire"
+  },
+  {
+    "id": "PRE-Q-0071",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "difficulty": 3,
+    "stem": "A team member is removing PPE after a case with heavy blood splashing. In what order is PPE usually removed to limit self-contamination?",
+    "options": [
+      "Mask first, then gown, then gloves, then eye protection, then hand hygiene",
+      "Gloves first, then eye protection, then gown, then mask, then hand hygiene",
+      "Eye protection first, then mask, then gloves, then gown, then hand hygiene",
+      "Gown first, then mask, then gloves, then eye protection, then hand hygiene"
+    ],
+    "answer": 1,
+    "explanation": "PPE is removed from most to least contaminated, mask last, followed by hand hygiene.",
+    "optionRationales": [
+      "Incorrect: Removing the mask first means touching the face with contaminated gloves.",
+      "Correct: The most contaminated items (gloves) come off first; the mask, touched only by its ties, comes off last, then hand hygiene.",
+      "Incorrect: Touching the eyes and face first with contaminated gloves risks self-contamination.",
+      "Incorrect: Removing the gown first spreads contamination with soiled gloves still on."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, standard precautions – PPE removal"
+  },
+  {
+    "id": "PRE-Q-0072",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "difficulty": 2,
+    "stem": "Why are scrubbed team members encouraged to wear two pairs of sterile gloves?",
+    "options": [
+      "It keeps the hands warmer during long cases in a cold OR",
+      "It means the scrub never needs to change gloves during a case",
+      "It reduces exposure to blood when the outer glove is punctured",
+      "It replaces the need for a surgical scrub before gowning"
+    ],
+    "answer": 2,
+    "explanation": "Double gloving reduces blood exposure from glove perforations.",
+    "optionRationales": [
+      "Incorrect: Warmth is not the reason for double gloving.",
+      "Incorrect: Gloves are still changed when contaminated or torn.",
+      "Correct: Double gloving lowers the risk of blood reaching the skin through perforations; indicator systems make holes easier to see.",
+      "Incorrect: Gloves never replace surgical hand antisepsis."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sharps safety and double gloving"
   }
 ]
