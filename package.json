@@ -13,7 +13,8 @@
     "deploy": "npm run validate && npm test && npm run build && git push",
     "test:e2e": "playwright test",
     "merge-batch": "tsx scripts/merge-batch.ts",
-    "apply-review": "tsx scripts/apply-review.ts"
+    "apply-review": "tsx scripts/apply-review.ts",
+    "pdfs": "tsx scripts/generate-pdfs.ts"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",
