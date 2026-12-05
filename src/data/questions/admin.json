@@ -64,5 +64,863 @@
       "Incorrect: this describes a battery-powered thermal cautery. Bipolar electrosurgery does pass current through the grasped tissue."
     ],
     "reference": "Fuller – Surgical Technology, electrosurgery – monopolar vs bipolar"
+  },
+  {
+    "id": "ADM-Q-0004",
+    "category": "admin",
+    "subtopic": "II.A.1",
+    "difficulty": 2,
+    "stem": "A surgeon now uses a different suture for skin closure than the one on the card. What should happen?",
+    "options": [
+      "The card is updated through the facility’s process",
+      "The old suture is kept on the card in case",
+      "The scrub crosses it out by hand on the paper card",
+      "Nothing, as long as the scrub remembers the change"
+    ],
+    "answer": 0,
+    "explanation": "Keep preference cards current through the approved revision process.",
+    "optionRationales": [
+      "Correct: Cards are revised through the approved process so everyone sees the current preference.",
+      "Incorrect: Outdated items waste supplies and cause confusion.",
+      "Incorrect: Informal changes may not be approved or seen by others.",
+      "Incorrect: Memory does not help the next team."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "ADM-Q-0005",
+    "category": "admin",
+    "subtopic": "II.A.1",
+    "difficulty": 1,
+    "stem": "Why are preference cards reviewed and revised regularly?",
+    "options": [
+      "To keep them accurate and avoid waste",
+      "To give the OR staff extra work",
+      "To make the surgeon’s list much longer",
+      "To change the surgeon’s technique"
+    ],
+    "answer": 0,
+    "explanation": "Regular review keeps preference cards accurate and cuts waste.",
+    "optionRationales": [
+      "Correct: Accurate cards help setup and reduce opened-but-unused supplies.",
+      "Incorrect: Workload is not the aim.",
+      "Incorrect: Length is not the aim.",
+      "Incorrect: Cards follow the surgeon’s technique, not the reverse."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "ADM-Q-0006",
+    "category": "admin",
+    "subtopic": "II.A.1",
+    "difficulty": 2,
+    "stem": "Items on a preference card are opened for every case but never used. What should be done?",
+    "options": [
+      "Open them after the case to empty the stock",
+      "Keep opening them, because the card lists them",
+      "Raise it so the card is changed to \"hold\"",
+      "Stop opening them without telling anyone"
+    ],
+    "answer": 2,
+    "explanation": "Move routinely unused items to \"hold\" or remove them, with agreement.",
+    "optionRationales": [
+      "Incorrect: Opening items after the case is pure waste.",
+      "Incorrect: Opening unused items wastes money.",
+      "Correct: Unused items can be moved to \"hold\" (available but unopened) or removed, with the surgeon’s agreement.",
+      "Incorrect: Silent changes cause confusion."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "ADM-Q-0007",
+    "category": "admin",
+    "subtopic": "II.A.1",
+    "difficulty": 3,
+    "stem": "Who usually approves a change to a surgeon’s preference card?",
+    "options": [
+      "The surgeon, through the facility’s process",
+      "The supply company representative alone",
+      "Any member of staff who notices a problem",
+      "The patient, during the consent discussion with the surgeon"
+    ],
+    "answer": 0,
+    "explanation": "The surgeon approves preference card changes via the facility process.",
+    "optionRationales": [
+      "Correct: The surgeon approves their preferences; staff may suggest and enter changes per policy.",
+      "Incorrect: Company representatives do not control preference cards.",
+      "Incorrect: Staff can suggest but do not decide alone.",
+      "Incorrect: Patients do not approve preference cards."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "ADM-Q-0008",
+    "category": "admin",
+    "subtopic": "II.A.1",
+    "difficulty": 2,
+    "stem": "After a new instrument set is introduced, what should happen to the preference cards that use the old set?",
+    "options": [
+      "Delete the cards for those surgeons",
+      "Add both sets so either can be used",
+      "Update them so they list the new set",
+      "Leave them, since sets rarely change"
+    ],
+    "answer": 2,
+    "explanation": "Update preference cards when equipment changes.",
+    "optionRationales": [
+      "Incorrect: Cards are updated, not deleted.",
+      "Incorrect: Listing both causes confusion and waste.",
+      "Correct: Cards must reflect the current equipment so the right set is pulled.",
+      "Incorrect: Outdated cards cause the wrong set to be pulled."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "ADM-Q-0009",
+    "category": "admin",
+    "subtopic": "II.A.2",
+    "difficulty": 1,
+    "stem": "Which practice helps control costs without risking patient safety?",
+    "options": [
+      "Skipping counts to finish cases faster",
+      "Reusing single-use items between patients",
+      "Opening every item on the card at the start",
+      "Opening expensive items only when needed"
+    ],
+    "answer": 3,
+    "explanation": "Open costly items when needed, never at the expense of safety.",
+    "optionRationales": [
+      "Incorrect: Skipping counts endangers patients.",
+      "Incorrect: Reusing single-use items between patients is unsafe.",
+      "Incorrect: Opening everything wastes unused items.",
+      "Correct: Holding costly items until they are needed avoids waste."
+    ],
+    "reference": "Fuller – Surgical Technology, cost containment"
+  },
+  {
+    "id": "ADM-Q-0010",
+    "category": "admin",
+    "subtopic": "II.A.2",
+    "difficulty": 2,
+    "stem": "A surgeon asks for a costly hemostatic agent \"just in case\". What is a sensible approach?",
+    "options": [
+      "Open it at the start, so it is ready on the field",
+      "Open two, in case the first one is not enough",
+      "Have it in the room unopened, and open it if needed",
+      "Refuse to bring it, because it costs too much money"
+    ],
+    "answer": 2,
+    "explanation": "Keep \"just in case\" items available but unopened.",
+    "optionRationales": [
+      "Incorrect: Opened unused items are wasted.",
+      "Incorrect: Opening two doubles the waste.",
+      "Correct: Keeping it available but unopened avoids waste while keeping it ready.",
+      "Incorrect: Refusing could harm the patient if it is needed."
+    ],
+    "reference": "Fuller – Surgical Technology, cost containment"
+  },
+  {
+    "id": "ADM-Q-0011",
+    "category": "admin",
+    "subtopic": "II.A.2",
+    "difficulty": 2,
+    "stem": "How does good instrument care help contain costs?",
+    "options": [
+      "It lets instruments skip cleaning",
+      "It makes instruments sterile for longer",
+      "It allows more instruments per tray",
+      "It reduces repairs and replacements"
+    ],
+    "answer": 3,
+    "explanation": "Proper instrument care cuts repair and replacement costs.",
+    "optionRationales": [
+      "Incorrect: Cleaning is never skipped.",
+      "Incorrect: Sterility is event-related, not affected this way.",
+      "Incorrect: Tray contents are standardized.",
+      "Correct: Correct handling, cleaning and use extend instrument life and cut repair costs."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument care"
+  },
+  {
+    "id": "ADM-Q-0012",
+    "category": "admin",
+    "subtopic": "II.A.2",
+    "difficulty": 3,
+    "stem": "A hospital wants to reprocess some single-use devices to save money. What is the acceptable way?",
+    "options": [
+      "Have the OR staff resterilize them in-house",
+      "Wipe them with alcohol and then reuse them",
+      "Use an FDA-regulated third-party reprocessor",
+      "Reuse them only on the same patient later"
+    ],
+    "answer": 2,
+    "explanation": "Single-use devices may be reprocessed only by FDA-regulated reprocessors.",
+    "optionRationales": [
+      "Incorrect: In-house reprocessing of single-use devices is not allowed.",
+      "Incorrect: Wiping does not reprocess a device.",
+      "Correct: Single-use devices may only be reprocessed by an FDA-regulated reprocessor.",
+      "Incorrect: Reuse without regulated reprocessing is not acceptable."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, single-use devices"
+  },
+  {
+    "id": "ADM-Q-0013",
+    "category": "admin",
+    "subtopic": "II.A.2",
+    "difficulty": 1,
+    "stem": "Which practice reduces waste when the case is finished?",
+    "options": [
+      "Leaving leftover items in the room for later",
+      "Opening unused items to check their quality",
+      "Returning unopened, intact supplies to stock",
+      "Throwing away every item that entered the room"
+    ],
+    "answer": 2,
+    "explanation": "Return unopened, intact supplies to stock.",
+    "optionRationales": [
+      "Incorrect: Items are returned to proper storage.",
+      "Incorrect: Opening them makes them waste.",
+      "Correct: Unopened supplies can go back to stock after checking.",
+      "Incorrect: Discarding intact items is wasteful (unless isolation policy applies)."
+    ],
+    "reference": "Fuller – Surgical Technology, cost containment"
+  },
+  {
+    "id": "ADM-Q-0014",
+    "category": "admin",
+    "subtopic": "II.A.2",
+    "difficulty": 2,
+    "stem": "How does standardizing supplies across surgeons help control costs?",
+    "options": [
+      "It lets each surgeon use completely different items",
+      "Buying fewer product types lowers prices and stock",
+      "It makes all procedures take the same length of time",
+      "It removes the need for any preference cards"
+    ],
+    "answer": 1,
+    "explanation": "Standardizing supplies lowers cost and inventory.",
+    "optionRationales": [
+      "Incorrect: Standardization reduces, not increases, variety.",
+      "Correct: Standardization allows bulk pricing and less inventory.",
+      "Incorrect: Procedure time varies.",
+      "Incorrect: Preference cards are still used."
+    ],
+    "reference": "Fuller – Surgical Technology, cost containment"
+  },
+  {
+    "id": "ADM-Q-0015",
+    "category": "admin",
+    "subtopic": "II.A.2",
+    "difficulty": 2,
+    "stem": "Why should OR staff avoid opening items \"just in case\" before the patient is in the room?",
+    "options": [
+      "Items opened early cannot be counted later",
+      "Items opened early become heavier to lift",
+      "Items must be opened only by the surgeon",
+      "Opened items that are not used are wasted"
+    ],
+    "answer": 3,
+    "explanation": "Avoid opening items \"just in case\": unused opened items are waste.",
+    "optionRationales": [
+      "Incorrect: Opened items can still be counted.",
+      "Incorrect: Weight does not change.",
+      "Incorrect: Circulators open items, not only the surgeon.",
+      "Correct: Unused opened items cannot be returned and are wasted."
+    ],
+    "reference": "Fuller – Surgical Technology, cost containment"
+  },
+  {
+    "id": "ADM-Q-0016",
+    "category": "admin",
+    "subtopic": "II.A.2",
+    "difficulty": 3,
+    "stem": "Which cost-saving idea is NOT acceptable?",
+    "options": [
+      "Using an expired sterile item to avoid waste",
+      "Keeping all the preference cards up to date",
+      "Returning unopened supplies to stock",
+      "Turning off equipment that is not in use"
+    ],
+    "answer": 0,
+    "explanation": "Cost containment never overrides patient safety.",
+    "optionRationales": [
+      "Correct: Expired items may not be safe or sterile and must not be used.",
+      "Incorrect: Accurate cards reduce waste.",
+      "Incorrect: Returning unopened supplies is appropriate.",
+      "Incorrect: Turning off unused equipment is a sensible saving."
+    ],
+    "reference": "Fuller – Surgical Technology, cost containment"
+  },
+  {
+    "id": "ADM-Q-0017",
+    "category": "admin",
+    "subtopic": "II.A.3",
+    "difficulty": 1,
+    "stem": "Which information belongs on a preference card?",
+    "options": [
+      "The patient’s allergies and lab results",
+      "The patient’s insurance and billing details",
+      "The anesthesia drugs for every case",
+      "Gloves, instruments, supplies and sutures"
+    ],
+    "answer": 3,
+    "explanation": "Preference cards list the surgeon’s setup: gloves, instruments, supplies, sutures, equipment.",
+    "optionRationales": [
+      "Incorrect: Allergies and labs are in the patient’s record.",
+      "Incorrect: Billing details are not on the card.",
+      "Incorrect: Anesthesia plans its own drugs.",
+      "Correct: Cards list the surgeon’s setup needs for the procedure."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "ADM-Q-0018",
+    "category": "admin",
+    "subtopic": "II.A.3",
+    "difficulty": 2,
+    "stem": "How should a new preference card be created for a new surgeon?",
+    "options": [
+      "By copying another surgeon’s card without asking anyone",
+      "By the supply company, without involving the surgeon",
+      "From the surgeon’s input, refined after cases",
+      "By guessing from the procedure name on the OR schedule"
+    ],
+    "answer": 2,
+    "explanation": "Build new preference cards with the surgeon’s input and refine them.",
+    "optionRationales": [
+      "Incorrect: Surgeons differ; copying may be wrong.",
+      "Incorrect: The surgeon must be involved.",
+      "Correct: New cards are built with the surgeon’s input and refined as cases are done.",
+      "Incorrect: Guessing leads to errors."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "ADM-Q-0019",
+    "category": "admin",
+    "subtopic": "II.A.3",
+    "difficulty": 2,
+    "stem": "Why are preference cards often kept electronically?",
+    "options": [
+      "Electronic cards never need to be reviewed again",
+      "Paper cards are against the law in most states",
+      "Electronic cards order the supplies by themselves",
+      "They are easy to update and share"
+    ],
+    "answer": 3,
+    "explanation": "Electronic preference cards are easy to update and share.",
+    "optionRationales": [
+      "Incorrect: They still need regular review.",
+      "Incorrect: Paper cards are not illegal.",
+      "Incorrect: Ordering is a separate process (though systems may link).",
+      "Correct: Electronic cards are easy to update and everyone sees the same version."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "ADM-Q-0020",
+    "category": "admin",
+    "subtopic": "II.A.3",
+    "difficulty": 3,
+    "stem": "Two surgeons do the same procedure very differently. How should preference cards handle this?",
+    "options": [
+      "No card is used, and the scrub asks on the day",
+      "The card lists every possible item for both surgeons",
+      "Each surgeon has their own card for the procedure",
+      "One card is used, and the surgeons must agree on it"
+    ],
+    "answer": 2,
+    "explanation": "Preference cards are surgeon-specific and procedure-specific.",
+    "optionRationales": [
+      "Incorrect: Cards exist so the team can prepare in advance.",
+      "Incorrect: Listing everything causes waste.",
+      "Correct: Preference cards are surgeon- and procedure-specific.",
+      "Incorrect: Surgeons do not have to share one card."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "ADM-Q-0021",
+    "category": "admin",
+    "subtopic": "II.A.3",
+    "difficulty": 1,
+    "stem": "Who uses the preference card to pull supplies for a case?",
+    "options": [
+      "The patient before admission",
+      "The OR team or case cart staff",
+      "The billing office after surgery",
+      "The surgeon during the case"
+    ],
+    "answer": 1,
+    "explanation": "The OR and supply teams use preference cards to prepare cases.",
+    "optionRationales": [
+      "Incorrect: Patients do not use preference cards.",
+      "Correct: OR staff and supply staff use cards to prepare the case.",
+      "Incorrect: Billing does not pull supplies.",
+      "Incorrect: The surgeon does not pull supplies during the case."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "ADM-Q-0022",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "difficulty": 1,
+    "stem": "What is an \"internal\" disaster for a hospital?",
+    "options": [
+      "A mass-casualty event in the community",
+      "A train crash several miles away",
+      "A storm that floods the town’s roads",
+      "A fire or power failure inside the hospital"
+    ],
+    "answer": 3,
+    "explanation": "Internal disasters happen within the facility; external ones bring many casualties from outside.",
+    "optionRationales": [
+      "Incorrect: Community events are external disasters.",
+      "Incorrect: A distant crash is an external disaster.",
+      "Incorrect: A storm outside is external unless it affects the building.",
+      "Correct: Internal disasters affect the facility itself (fire, flood, utility failure)."
+    ],
+    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness"
+  },
+  {
+    "id": "ADM-Q-0023",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "difficulty": 2,
+    "stem": "The hospital declares a mass-casualty event. What usually happens to elective surgery?",
+    "options": [
+      "It is postponed to free rooms and staff",
+      "It is moved to the emergency department",
+      "It continues, with trauma added at night",
+      "It is done faster to clear the schedule"
+    ],
+    "answer": 0,
+    "explanation": "In a mass-casualty event, elective surgery is postponed.",
+    "optionRationales": [
+      "Correct: Elective cases are postponed so ORs and staff are available for casualties.",
+      "Incorrect: Elective surgery is not done in the ED.",
+      "Incorrect: Elective cases are usually stopped.",
+      "Incorrect: Rushing elective cases is unsafe."
+    ],
+    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness"
+  },
+  {
+    "id": "ADM-Q-0024",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "difficulty": 2,
+    "stem": "In START triage, which color tag means \"immediate\" care is needed?",
+    "options": [
+      "Black",
+      "Red",
+      "Yellow",
+      "Green"
+    ],
+    "answer": 1,
+    "explanation": "START triage: red immediate, yellow delayed, green minor, black expectant/deceased.",
+    "optionRationales": [
+      "Incorrect: Black = expectant or deceased.",
+      "Correct: Red = immediate (life-threatening but salvageable).",
+      "Incorrect: Yellow = delayed.",
+      "Incorrect: Green = minor (\"walking wounded\")."
+    ],
+    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness"
+  },
+  {
+    "id": "ADM-Q-0025",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "difficulty": 3,
+    "stem": "During a power failure mid-case, which outlets keep working from the emergency generator?",
+    "options": [
+      "None until the power returns",
+      "The red emergency-power outlets",
+      "Only the outlets in the hallway",
+      "Every outlet in the building"
+    ],
+    "answer": 1,
+    "explanation": "Critical OR equipment goes into red emergency-power outlets.",
+    "optionRationales": [
+      "Incorrect: Generators start within seconds for emergency circuits.",
+      "Correct: Red outlets are on emergency power; critical equipment should be plugged into them.",
+      "Incorrect: Hallway outlets are not specifically backed up.",
+      "Incorrect: Not all outlets are on the generator."
+    ],
+    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness"
+  },
+  {
+    "id": "ADM-Q-0026",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "difficulty": 2,
+    "stem": "What should each OR staff member know about the facility disaster plan?",
+    "options": [
+      "Nothing, because only managers need to know the plan",
+      "Only the phone number of the local news station",
+      "Their role, the exits and how they are contacted",
+      "The names of every patient in the hospital"
+    ],
+    "answer": 2,
+    "explanation": "Know your disaster role, evacuation routes and call-back process.",
+    "optionRationales": [
+      "Incorrect: Everyone has a role in a disaster.",
+      "Incorrect: News stations are not part of the plan.",
+      "Correct: Staff need to know their role, evacuation routes and call-back procedures.",
+      "Incorrect: Knowing every patient is not expected."
+    ],
+    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness"
+  },
+  {
+    "id": "ADM-Q-0027",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "difficulty": 2,
+    "stem": "Why are patients exposed to hazardous chemicals decontaminated before entering the hospital?",
+    "options": [
+      "To keep the emergency department floor dry",
+      "To make the patients feel more comfortable",
+      "To speed up the registration process",
+      "To protect staff and other patients"
+    ],
+    "answer": 3,
+    "explanation": "HAZMAT victims are decontaminated before entry to protect others.",
+    "optionRationales": [
+      "Incorrect: Floor dryness is not the reason.",
+      "Incorrect: Comfort is not the main reason.",
+      "Incorrect: Registration speed is not the reason.",
+      "Correct: Decontamination outside prevents the chemical spreading inside the hospital."
+    ],
+    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness"
+  },
+  {
+    "id": "ADM-Q-0028",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "difficulty": 1,
+    "stem": "In a disaster, which system organizes the hospital’s command and roles?",
+    "options": [
+      "The sterile processing log",
+      "The incident command system",
+      "The surgical safety checklist",
+      "The preference card system"
+    ],
+    "answer": 1,
+    "explanation": "Hospitals use an incident command system to organize disaster response.",
+    "optionRationales": [
+      "Incorrect: The sterile processing log tracks loads.",
+      "Correct: An incident command system sets clear roles and communication lines in emergencies.",
+      "Incorrect: The checklist is for each surgical case.",
+      "Incorrect: Preference cards are for setups."
+    ],
+    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness"
+  },
+  {
+    "id": "ADM-Q-0029",
+    "category": "admin",
+    "subtopic": "II.A.4",
+    "difficulty": 3,
+    "stem": "An evacuation of the OR suite is ordered during an operation. What is the priority for the scrub?",
+    "options": [
+      "Finish closing the wound fully before anyone moves the patient",
+      "Leave the room immediately and wait outside for further instructions",
+      "Help make the patient safe to move, as the surgeon directs",
+      "Count every instrument before leaving, as for a routine case"
+    ],
+    "answer": 2,
+    "explanation": "In an OR evacuation, the team stabilizes the patient as directed and evacuates together.",
+    "optionRationales": [
+      "Incorrect: Full closure may not be possible if there is immediate danger.",
+      "Incorrect: The patient cannot be abandoned.",
+      "Correct: The team stabilizes the patient (e.g., packing, quick closure, covering the wound) as directed and moves together.",
+      "Incorrect: Counting may be impossible; safety comes first and is documented later."
+    ],
+    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness"
+  },
+  {
+    "id": "ADM-Q-0030",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "difficulty": 1,
+    "stem": "Where can staff find information about a chemical’s hazards and first aid?",
+    "options": [
+      "The sterilizer printout",
+      "The patient’s chart",
+      "Its Safety Data Sheet (SDS)",
+      "The surgeon’s preference card"
+    ],
+    "answer": 2,
+    "explanation": "Safety Data Sheets (SDS) describe chemical hazards and first aid.",
+    "optionRationales": [
+      "Incorrect: Printouts show cycle data.",
+      "Incorrect: Charts are about the patient.",
+      "Correct: Safety Data Sheets give hazards, handling, PPE and first aid for each chemical (OSHA Hazard Communication).",
+      "Incorrect: Preference cards list setup items."
+    ],
+    "reference": "OSHA Hazard Communication Standard"
+  },
+  {
+    "id": "ADM-Q-0031",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "difficulty": 2,
+    "stem": "A splash of chemical gets in a staff member’s eye. What should be done first?",
+    "options": [
+      "Wait to see whether the eye becomes painful first",
+      "Flush the eye at an eyewash for about 15 minutes",
+      "Cover the eye and finish the task before reporting it",
+      "Rub the eye with a dry towel to remove the chemical"
+    ],
+    "answer": 1,
+    "explanation": "Chemical in the eye: flush for about 15 minutes, then report.",
+    "optionRationales": [
+      "Incorrect: Delay increases injury.",
+      "Correct: Immediate prolonged flushing (about 15 minutes) reduces injury, then the exposure is reported.",
+      "Incorrect: Flushing comes first.",
+      "Incorrect: Rubbing spreads the chemical and causes damage."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental hazards"
+  },
+  {
+    "id": "ADM-Q-0032",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "difficulty": 2,
+    "stem": "Why is ventilation or a closed mixing system used when preparing methyl methacrylate bone cement?",
+    "options": [
+      "It must be cooled by moving air",
+      "It sets far too fast without fresh air",
+      "It is radioactive while setting",
+      "Its fumes irritate the eyes and airways"
+    ],
+    "answer": 3,
+    "explanation": "Bone cement fumes are controlled with closed mixing systems or evacuation.",
+    "optionRationales": [
+      "Incorrect: Cooling is not the purpose.",
+      "Incorrect: Air does not control setting speed this way.",
+      "Incorrect: It is not radioactive.",
+      "Correct: Methyl methacrylate vapor is irritating; closed systems or evacuation reduce staff exposure."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental hazards"
+  },
+  {
+    "id": "ADM-Q-0033",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "difficulty": 2,
+    "stem": "What does surgical smoke (plume) from electrosurgery or lasers contain?",
+    "options": [
+      "Only harmless water vapor and steam",
+      "Pure oxygen released from the tissue",
+      "Clean air from the room ventilation",
+      "Toxic gases, particles and even organisms"
+    ],
+    "answer": 3,
+    "explanation": "Surgical smoke is hazardous and should be captured with a smoke evacuator.",
+    "optionRationales": [
+      "Incorrect: It is not just water vapor.",
+      "Incorrect: It is not oxygen.",
+      "Incorrect: It is generated from tissue, not room air.",
+      "Correct: Plume contains chemicals, fine particles and possibly viruses or bacteria, so it is evacuated."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, surgical smoke safety"
+  },
+  {
+    "id": "ADM-Q-0034",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "difficulty": 3,
+    "stem": "How should a smoke evacuator be used to capture surgical plume effectively?",
+    "options": [
+      "With the capture device close to the source",
+      "Placed in the corner of the room, away from the field",
+      "Used only during laser cases, never with an ESU",
+      "Switched on only at the end of the procedure"
+    ],
+    "answer": 0,
+    "explanation": "Capture smoke at the source with a smoke evacuator for laser and ESU.",
+    "optionRationales": [
+      "Correct: Capture is most effective at the source, so the device is held close to the plume.",
+      "Incorrect: Far away, the plume escapes into the room.",
+      "Incorrect: ESU smoke is hazardous too.",
+      "Incorrect: Smoke is made throughout the case."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, surgical smoke safety"
+  },
+  {
+    "id": "ADM-Q-0035",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "difficulty": 2,
+    "stem": "During a laser procedure, what eye protection is required?",
+    "options": [
+      "Regular prescription glasses",
+      "Eyewear rated for that laser’s wavelength",
+      "Any sunglasses with dark lenses",
+      "No protection if you do not look at the beam"
+    ],
+    "answer": 1,
+    "explanation": "Laser eyewear must be rated for the laser’s wavelength.",
+    "optionRationales": [
+      "Incorrect: Prescription glasses do not protect.",
+      "Correct: Laser eyewear must match the specific wavelength (and optical density).",
+      "Incorrect: Sunglasses are not rated for lasers.",
+      "Incorrect: Reflected beams can injure eyes without looking directly."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, laser safety"
+  },
+  {
+    "id": "ADM-Q-0036",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "difficulty": 1,
+    "stem": "What is placed on the OR doors when a laser is in use?",
+    "options": [
+      "No sign is needed",
+      "A laser warning sign",
+      "A sterile field sign",
+      "A radiation sign only"
+    ],
+    "answer": 1,
+    "explanation": "Post laser warning signs on the OR doors.",
+    "optionRationales": [
+      "Incorrect: Signs are required.",
+      "Correct: Warning signs alert people entering that a laser is in use and eyewear is needed.",
+      "Incorrect: There is no sterile field sign for this purpose.",
+      "Incorrect: Radiation signs are for x-ray."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, laser safety"
+  },
+  {
+    "id": "ADM-Q-0037",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "difficulty": 2,
+    "stem": "Why are wet towels or sponges placed around the laser treatment area?",
+    "options": [
+      "To absorb stray energy and reduce fire risk",
+      "To keep the laser fiber cool between uses",
+      "To stop the patient from feeling the heat",
+      "To clean the laser beam as it passes"
+    ],
+    "answer": 0,
+    "explanation": "Keep wet towels or sponges around the laser site to reduce fire risk.",
+    "optionRationales": [
+      "Correct: Wet materials absorb stray energy and are less likely to ignite.",
+      "Incorrect: The fiber is managed separately.",
+      "Incorrect: The purpose is fire and tissue protection, not sensation.",
+      "Incorrect: A beam cannot be \"cleaned\"."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, laser safety"
+  },
+  {
+    "id": "ADM-Q-0038",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "difficulty": 3,
+    "stem": "Which principle reduces staff exposure to ionizing radiation during fluoroscopy?",
+    "options": [
+      "Time, distance and shielding (ALARA)",
+      "Standing as close to the tube as possible",
+      "Wearing the dosimeter under the lead apron only",
+      "Taking off the thyroid shield to see better"
+    ],
+    "answer": 0,
+    "explanation": "ALARA: minimize time, maximize distance, use shielding.",
+    "optionRationales": [
+      "Correct: Less time, more distance and proper shielding keep exposure As Low As Reasonably Achievable.",
+      "Incorrect: Closeness increases exposure.",
+      "Incorrect: Dosimeter placement follows policy (often at the collar outside the apron).",
+      "Incorrect: The thyroid shield protects a sensitive gland."
+    ],
+    "reference": "Fuller – Surgical Technology, radiation safety"
+  },
+  {
+    "id": "ADM-Q-0039",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "difficulty": 2,
+    "stem": "How far should staff stand from the x-ray source if they are not shielded?",
+    "options": [
+      "At least 2 inches (about 5 cm)",
+      "At least 6 feet (about 2 meters)",
+      "At least 1 foot (about 30 cm)",
+      "Distance makes no difference at all"
+    ],
+    "answer": 1,
+    "explanation": "Stand at least 6 feet from the source if not shielded.",
+    "optionRationales": [
+      "Incorrect: Two inches is far too close.",
+      "Correct: Radiation falls off sharply with distance; 6 feet is a common minimum.",
+      "Incorrect: One foot is too close.",
+      "Incorrect: Distance greatly reduces dose (inverse square law)."
+    ],
+    "reference": "Fuller – Surgical Technology, radiation safety"
+  },
+  {
+    "id": "ADM-Q-0040",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "difficulty": 2,
+    "stem": "What removes waste anesthetic gases from the OR?",
+    "options": [
+      "The smoke evacuator on the field",
+      "The anesthesia scavenging system",
+      "The suction canister on the wall",
+      "Opening the OR doors during the case"
+    ],
+    "answer": 1,
+    "explanation": "Scavenging systems remove waste anesthetic gases.",
+    "optionRationales": [
+      "Incorrect: Smoke evacuators capture plume, not anesthetic gas.",
+      "Correct: Scavenging systems remove waste anesthetic gases, protecting staff.",
+      "Incorrect: Suction is for fluids.",
+      "Incorrect: Opening doors disturbs pressure and is not a gas control."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental hazards"
+  },
+  {
+    "id": "ADM-Q-0041",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "difficulty": 1,
+    "stem": "Which staff hazard is reduced by using lift devices and good body mechanics?",
+    "options": [
+      "Back and musculoskeletal injuries",
+      "Exposure to radiation during x-rays",
+      "Needlestick injuries",
+      "Exposure to surgical smoke"
+    ],
+    "answer": 0,
+    "explanation": "Lift devices and good body mechanics prevent musculoskeletal injuries.",
+    "optionRationales": [
+      "Correct: Lifting and moving patients and equipment cause many staff injuries; lift devices reduce them.",
+      "Incorrect: Radiation needs shielding.",
+      "Incorrect: Needlesticks need sharps safety.",
+      "Incorrect: Smoke needs evacuation."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, safe patient handling"
+  },
+  {
+    "id": "ADM-Q-0042",
+    "category": "admin",
+    "subtopic": "II.A.5",
+    "difficulty": 3,
+    "stem": "A container of formalin spills in the OR. What is the best first response?",
+    "options": [
+      "Wipe it up quickly with paper towels without gloves to stop it spreading",
+      "Open the OR doors and leave it to evaporate on its own",
+      "Clear the area; follow the SDS, with a spill kit and PPE",
+      "Pour water over it to dilute it and wash it into the floor drain"
+    ],
+    "answer": 2,
+    "explanation": "Chemical spills: isolate, PPE, spill kit, follow the SDS, report.",
+    "optionRationales": [
+      "Incorrect: Bare-handed cleanup causes exposure.",
+      "Incorrect: Evaporation spreads fumes.",
+      "Correct: Formalin is toxic and irritating; isolate the area, use PPE and the spill kit, and follow the SDS.",
+      "Incorrect: Water does not neutralize it and can spread it."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental hazards"
   }
 ]
