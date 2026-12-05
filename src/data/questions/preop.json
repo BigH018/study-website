@@ -2792,5 +2792,775 @@
       "Incorrect: Closing items are prepared later."
     ],
     "reference": "Fuller – Surgical Technology, sterile setup"
+  },
+  {
+    "id": "PRE-Q-0128",
+    "category": "preop",
+    "subtopic": "I.A.18",
+    "difficulty": 1,
+    "stem": "What must be done before an awake patient moves from the stretcher to the OR table?",
+    "options": [
+      "Raise the stretcher higher than the OR table for a downhill slide",
+      "Lower the side rails on both sides of the stretcher at the same time",
+      "Lock the wheels of both the stretcher and the OR table",
+      "Remove the patient’s IV line so it cannot catch during the move"
+    ],
+    "answer": 2,
+    "explanation": "Before any transfer, the stretcher and OR table wheels are locked and the surfaces are level.",
+    "optionRationales": [
+      "Incorrect: The surfaces should be level, so the patient does not slide or fall.",
+      "Incorrect: Only the rail next to the table is lowered; the far rail protects the patient.",
+      "Correct: Locked wheels stop the stretcher or table from moving apart and the patient from falling between them.",
+      "Incorrect: IV lines are protected and moved with the patient, not removed."
+    ],
+    "reference": "Fuller – Surgical Technology, patient transfer"
+  },
+  {
+    "id": "PRE-Q-0129",
+    "category": "preop",
+    "subtopic": "I.A.18",
+    "difficulty": 2,
+    "stem": "An anesthetized patient is being moved from the OR table to the stretcher. Who controls the head and airway and gives the signal to move?",
+    "options": [
+      "The circulator, standing at the stretcher side",
+      "The anesthesia provider at the head of the table",
+      "The surgeon, standing at the patient’s right side",
+      "The surgical technologist at the patient’s feet"
+    ],
+    "answer": 1,
+    "explanation": "During transfer of an anesthetized patient, anesthesia controls the head and airway and calls the move.",
+    "optionRationales": [
+      "Incorrect: The circulator helps move the patient but does not control the airway.",
+      "Correct: The anesthesia provider protects the head, neck and airway and coordinates the move.",
+      "Incorrect: The surgeon may help but does not usually control the head and airway.",
+      "Incorrect: The person at the feet supports the legs."
+    ],
+    "reference": "Fuller – Surgical Technology, patient transfer"
+  },
+  {
+    "id": "PRE-Q-0130",
+    "category": "preop",
+    "subtopic": "I.A.18",
+    "difficulty": 2,
+    "stem": "How many people are generally needed to move an anesthetized adult from the OR table to a stretcher safely?",
+    "options": [
+      "At least four: head, feet and one on each side",
+      "One, using a sliding board under the patient",
+      "Six, all standing together on the stretcher side only",
+      "Two, one at the head and one at the feet"
+    ],
+    "answer": 0,
+    "explanation": "Moving an unconscious adult usually needs at least four people and a lateral transfer device.",
+    "optionRationales": [
+      "Correct: At least four people (head, feet, each side), with a lateral transfer device, protect the patient and staff.",
+      "Incorrect: One person cannot safely control an unconscious patient.",
+      "Incorrect: Team members are needed on both sides, not only one side.",
+      "Incorrect: Two people cannot support the trunk and protect lines."
+    ],
+    "reference": "Fuller – Surgical Technology, patient transfer"
+  },
+  {
+    "id": "PRE-Q-0131",
+    "category": "preop",
+    "subtopic": "I.A.18",
+    "difficulty": 2,
+    "stem": "Why is a lateral transfer device (slider board or air-assisted mattress) used to move an anesthetized patient?",
+    "options": [
+      "It warms the patient during the move from the OR table to the stretcher",
+      "It reduces friction, protecting the patient’s skin and the staff’s backs",
+      "It lets a single person move the patient without anyone else in the room",
+      "It removes the need to lock the stretcher and OR table before the move"
+    ],
+    "answer": 1,
+    "explanation": "Lateral transfer devices reduce friction, skin shear and staff injury.",
+    "optionRationales": [
+      "Incorrect: Transfer devices do not provide warmth.",
+      "Correct: Low-friction devices reduce shearing of skin and the force needed, lowering injury risk for patients and staff.",
+      "Incorrect: Several people are still needed.",
+      "Incorrect: Wheels must still be locked."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, safe patient handling"
+  },
+  {
+    "id": "PRE-Q-0132",
+    "category": "preop",
+    "subtopic": "I.A.18",
+    "difficulty": 3,
+    "stem": "A trauma patient with a suspected cervical spine injury is being moved to the OR table. What is the priority?",
+    "options": [
+      "Turn the head toward the anesthesia provider to make airway care easier",
+      "Keep the head, neck and spine aligned and move the body as one unit",
+      "Let the patient move across to the table to show the spine is stable",
+      "Remove the cervical collar first so that the table straps can be applied"
+    ],
+    "answer": 1,
+    "explanation": "Patients with possible spinal injury are moved with the spine kept aligned as one unit.",
+    "optionRationales": [
+      "Incorrect: Turning the head could worsen a cervical injury.",
+      "Correct: Spinal alignment is maintained (log-roll principles, collar in place) to prevent further injury.",
+      "Incorrect: The patient should not move themselves with a possible spinal injury.",
+      "Incorrect: The collar stays on until the spine is cleared or the team directs otherwise."
+    ],
+    "reference": "Fuller – Surgical Technology, trauma surgery – patient transfer"
+  },
+  {
+    "id": "PRE-Q-0133",
+    "category": "preop",
+    "subtopic": "I.A.18",
+    "difficulty": 1,
+    "stem": "What should be done straight after the patient is moved onto the OR table?",
+    "options": [
+      "Apply the safety strap and stay beside the patient",
+      "Raise the table to its highest level for prep",
+      "Remove the patient’s gown to begin the skin prep",
+      "Leave the patient briefly to get warm blankets"
+    ],
+    "answer": 0,
+    "explanation": "After transfer, the safety strap is applied and the patient is never left alone.",
+    "optionRationales": [
+      "Correct: The safety strap is applied at once and a team member stays with the patient to prevent falls.",
+      "Incorrect: Table height is adjusted later for the surgical team.",
+      "Incorrect: Exposure is limited until the prep, to preserve dignity and warmth.",
+      "Incorrect: The patient is never left alone on the narrow table."
+    ],
+    "reference": "Fuller – Surgical Technology, patient safety"
+  },
+  {
+    "id": "PRE-Q-0134",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "difficulty": 1,
+    "stem": "Where is the safety strap usually placed on a supine patient?",
+    "options": [
+      "Around both ankles, to hold the feet still on the table",
+      "Directly across the knees, on the bare skin",
+      "Across the chest, just below the armpits",
+      "About 2 inches above the knees, over a blanket"
+    ],
+    "answer": 3,
+    "explanation": "The safety strap goes about 2 inches above the knees, over a blanket.",
+    "optionRationales": [
+      "Incorrect: Ankle straps do not stop a fall and press on nerves.",
+      "Incorrect: Directly over the knees presses on the patella and nerves.",
+      "Incorrect: A chest strap restricts breathing.",
+      "Correct: About 2 inches above the knees, over a blanket, holds the patient without pressing on nerves or the kneecaps."
+    ],
+    "reference": "Fuller – Surgical Technology, patient safety"
+  },
+  {
+    "id": "PRE-Q-0135",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "difficulty": 2,
+    "stem": "How tight should the safety strap be?",
+    "options": [
+      "Loose enough that it hangs off the side of the table",
+      "As tight as possible, so the patient cannot move at all",
+      "Only fastened once the patient is fully under general anesthesia, never before induction",
+      "Snug enough to secure the patient without restricting circulation"
+    ],
+    "answer": 3,
+    "explanation": "The safety strap is snug but not tight enough to impair circulation.",
+    "optionRationales": [
+      "Incorrect: A loose strap cannot stop a fall.",
+      "Incorrect: Over-tightening injures skin, vessels and nerves.",
+      "Incorrect: The strap is applied straight after transfer, before induction.",
+      "Correct: The strap secures without compressing; excessive tightness reduces circulation and causes nerve or skin injury."
+    ],
+    "reference": "Fuller – Surgical Technology, patient safety"
+  },
+  {
+    "id": "PRE-Q-0136",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "difficulty": 2,
+    "stem": "Which areas need padding in a supine patient to prevent pressure injury?",
+    "options": [
+      "Palms, knees, abdomen and the front of the shins",
+      "Chest, cheeks, forearms and the backs of the knees",
+      "Heels, elbows, sacrum and the back of the head",
+      "Toes, wrists, thighs and the backs of the ankles"
+    ],
+    "answer": 2,
+    "explanation": "Supine pressure points include the occiput, elbows, sacrum and heels.",
+    "optionRationales": [
+      "Incorrect: These areas do not bear weight in the supine position.",
+      "Incorrect: These are not the main weight-bearing points when supine.",
+      "Correct: In the supine position the heels, elbows, sacrum and occiput bear weight over bone and need padding.",
+      "Incorrect: These are not the usual pressure points when supine."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0137",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "difficulty": 2,
+    "stem": "Why are the patient’s arms on arm boards kept at less than 90 degrees from the body?",
+    "options": [
+      "To keep the IV lines from kinking",
+      "To give the surgeon more room to stand",
+      "To avoid stretching the brachial plexus",
+      "To stop the arms from getting cold"
+    ],
+    "answer": 2,
+    "explanation": "Arm boards are kept below 90 degrees of abduction to protect the brachial plexus.",
+    "optionRationales": [
+      "Incorrect: Lines can be managed at any angle; nerve injury is the concern.",
+      "Incorrect: Team space is not the reason for the limit.",
+      "Correct: Abduction over 90 degrees stretches the brachial plexus and can cause nerve injury.",
+      "Incorrect: Arm angle does not affect warmth."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0138",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "difficulty": 2,
+    "stem": "How should the arms be placed on arm boards to protect the ulnar nerve?",
+    "options": [
+      "Wrists strapped tightly to the board end",
+      "Palms up (supinated) with the elbow padded",
+      "Elbows bent sharply over the board edge",
+      "Palms down (pronated) with the elbow bare"
+    ],
+    "answer": 1,
+    "explanation": "Supinated arms with padded elbows protect the ulnar nerve.",
+    "optionRationales": [
+      "Incorrect: Tight straps can injure the wrist and nerves.",
+      "Correct: Supination keeps pressure off the ulnar groove, and padding protects the elbow.",
+      "Incorrect: Bending over the edge presses on the nerve.",
+      "Incorrect: Pronation puts pressure on the ulnar nerve at the elbow."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0139",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "difficulty": 2,
+    "stem": "During fluoroscopy, how can a patient’s reproductive organs be protected when they are not in the imaging field?",
+    "options": [
+      "With a folded sterile towel placed over the area before the scan",
+      "With a thicker drape over the area, placed after the prep is done",
+      "With a lead shield placed over the area, outside the beam path",
+      "With an ice pack placed under the area to reduce absorbed radiation"
+    ],
+    "answer": 2,
+    "explanation": "Lead shields protect radiosensitive areas outside the imaging field.",
+    "optionRationales": [
+      "Incorrect: Cloth towels do not block radiation.",
+      "Incorrect: Drapes do not stop x-rays.",
+      "Correct: A lead shield over areas outside the imaging field reduces unnecessary radiation exposure.",
+      "Incorrect: Cooling has no effect on radiation dose."
+    ],
+    "reference": "Fuller – Surgical Technology, radiation safety"
+  },
+  {
+    "id": "PRE-Q-0140",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "difficulty": 3,
+    "stem": "After the patient is positioned and the safety devices are in place, the table is tilted into steep Trendelenburg. What should the team do?",
+    "options": [
+      "Recheck the patient’s position, padding and devices after the change",
+      "Remove the arm boards, since they are no longer needed",
+      "Nothing, because all devices were checked before the table moved",
+      "Loosen the safety strap a little so the patient can slide into the new position"
+    ],
+    "answer": 0,
+    "explanation": "Positioning and safety devices are reassessed after any change in table or patient position.",
+    "optionRationales": [
+      "Correct: Any change in table position can shift the patient and devices, so positioning and padding are checked again.",
+      "Incorrect: The arms still need support.",
+      "Incorrect: Positions shift with tilting; earlier checks are not enough.",
+      "Incorrect: Loosening the strap increases the risk of sliding off the table."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0141",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "difficulty": 1,
+    "stem": "Which item helps stop the patient’s legs from crossing on the OR table?",
+    "options": [
+      "The dispersive pad on the thigh",
+      "The safety strap above the knees",
+      "The arm board on the right side",
+      "The lead apron worn by the scrub"
+    ],
+    "answer": 1,
+    "explanation": "The safety strap helps keep the legs parallel and uncrossed.",
+    "optionRationales": [
+      "Incorrect: The dispersive pad completes the ESU circuit.",
+      "Correct: The strap helps keep the legs uncrossed and still; crossed legs press on nerves and vessels.",
+      "Incorrect: The arm board supports the arm.",
+      "Incorrect: The lead apron protects staff, not the patient’s legs."
+    ],
+    "reference": "Fuller – Surgical Technology, patient safety"
+  },
+  {
+    "id": "PRE-Q-0142",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "difficulty": 3,
+    "stem": "Why should the patient’s legs not be crossed at the ankles during a long supine case?",
+    "options": [
+      "It raises the patient’s blood pressure to dangerous levels",
+      "It presses on nerves and vessels and can cause injury or clots",
+      "It makes it harder to place the dispersive pad on the thigh",
+      "It causes the patient to slide toward the foot of the table"
+    ],
+    "answer": 1,
+    "explanation": "Uncrossed legs prevent nerve compression and venous stasis.",
+    "optionRationales": [
+      "Incorrect: Crossing the legs does not cause dangerous hypertension.",
+      "Correct: Crossed legs create pressure points on the peroneal nerve and impede venous return, raising the risk of injury and DVT.",
+      "Incorrect: Pad placement is not the main issue.",
+      "Incorrect: Crossing does not cause sliding."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0143",
+    "category": "preop",
+    "subtopic": "I.A.20",
+    "difficulty": 2,
+    "stem": "When should sequential compression devices be applied and started?",
+    "options": [
+      "Only at the end of the procedure",
+      "Once the patient reaches recovery",
+      "Before induction of anesthesia",
+      "After the incision has been made"
+    ],
+    "answer": 2,
+    "explanation": "SCDs are applied and turned on before induction.",
+    "optionRationales": [
+      "Incorrect: Starting at the end leaves the whole procedure unprotected.",
+      "Incorrect: Recovery is too late to protect the patient during surgery.",
+      "Correct: Venous stasis starts with anesthesia and immobility, so compression begins before induction.",
+      "Incorrect: Waiting until after incision misses the start of the risk period."
+    ],
+    "reference": "Fuller – Surgical Technology, DVT prevention"
+  },
+  {
+    "id": "PRE-Q-0144",
+    "category": "preop",
+    "subtopic": "I.A.20",
+    "difficulty": 2,
+    "stem": "How should SCD sleeves fit on the patient’s legs?",
+    "options": [
+      "Over the bandages, wrinkled to give extra cushioning",
+      "Loose enough to slide around freely when the leg is moved",
+      "As tight as possible, so the sleeves cannot slip down the leg",
+      "Snug, with room for about two fingers between sleeve and leg"
+    ],
+    "answer": 3,
+    "explanation": "SCD sleeves fit snugly with about two fingers of space.",
+    "optionRationales": [
+      "Incorrect: Wrinkles create pressure points.",
+      "Incorrect: Loose sleeves do not compress effectively.",
+      "Incorrect: Overly tight sleeves impair circulation and injure skin.",
+      "Correct: A snug fit with about two fingers of space lets the device compress properly without injuring skin or nerves."
+    ],
+    "reference": "Fuller – Surgical Technology, DVT prevention"
+  },
+  {
+    "id": "PRE-Q-0145",
+    "category": "preop",
+    "subtopic": "I.A.20",
+    "difficulty": 3,
+    "stem": "Which patient condition is a reason NOT to apply an SCD sleeve to a leg?",
+    "options": [
+      "Obesity with a BMI over 30",
+      "A known deep vein thrombosis in that leg",
+      "An age older than 60 years",
+      "A planned laparoscopic procedure on the abdomen"
+    ],
+    "answer": 1,
+    "explanation": "SCDs are not applied over a leg with a known DVT; other contraindications include severe arterial disease and leg infection.",
+    "optionRationales": [
+      "Incorrect: Obesity raises DVT risk; it is not a contraindication.",
+      "Correct: Compression over an existing DVT could dislodge the clot and cause a pulmonary embolism.",
+      "Incorrect: Older age raises DVT risk, which is a reason to use SCDs.",
+      "Incorrect: Laparoscopy is not a contraindication; it often increases DVT risk."
+    ],
+    "reference": "Fuller – Surgical Technology, DVT prevention"
+  },
+  {
+    "id": "PRE-Q-0146",
+    "category": "preop",
+    "subtopic": "I.A.20",
+    "difficulty": 1,
+    "stem": "Which three factors (Virchow’s triad) increase the risk of DVT?",
+    "options": [
+      "Venous stasis, vessel wall injury and increased clotting",
+      "Anemia, dehydration and low blood sugar levels after fasting",
+      "Infection, bleeding and electrolyte loss",
+      "Fever, low blood pressure and a fast heart rate"
+    ],
+    "answer": 0,
+    "explanation": "Virchow’s triad: stasis, vessel injury and hypercoagulability.",
+    "optionRationales": [
+      "Correct: Stasis, endothelial injury and hypercoagulability make up Virchow’s triad.",
+      "Incorrect: These are not the triad components.",
+      "Incorrect: These are not the triad components.",
+      "Incorrect: These are vital-sign changes, not Virchow’s triad."
+    ],
+    "reference": "Fuller – Surgical Technology, DVT prevention"
+  },
+  {
+    "id": "PRE-Q-0147",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 1,
+    "stem": "Which position is used most often in surgery?",
+    "options": [
+      "Supine",
+      "Prone",
+      "Lateral",
+      "Lithotomy"
+    ],
+    "answer": 0,
+    "explanation": "Supine is the most common surgical position.",
+    "optionRationales": [
+      "Correct: Supine (lying on the back) is used for most abdominal, thoracic, head and limb procedures.",
+      "Incorrect: Prone is used for back and spine procedures.",
+      "Incorrect: Lateral is used for kidney, chest and hip procedures.",
+      "Incorrect: Lithotomy is used for perineal and gynecologic procedures."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0148",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 1,
+    "stem": "In which position is the patient’s head lowered and feet raised?",
+    "options": [
+      "Fowler",
+      "Trendelenburg",
+      "Reverse Trendelenburg",
+      "Jackknife"
+    ],
+    "answer": 1,
+    "explanation": "Trendelenburg is head down; reverse Trendelenburg is head up.",
+    "optionRationales": [
+      "Incorrect: Fowler is a sitting position.",
+      "Correct: Trendelenburg tilts the patient head down, moving abdominal organs toward the head.",
+      "Incorrect: Reverse Trendelenburg tilts the head up.",
+      "Incorrect: Jackknife is prone with the hips flexed."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0149",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "Why is a laparoscopic cholecystectomy often done in reverse Trendelenburg with the table tilted left?",
+    "options": [
+      "It keeps blood from collecting in the legs during the procedure",
+      "It lets the surgeon stand closer to the patient’s feet and the camera monitor",
+      "It lowers the patient’s blood pressure to reduce bleeding",
+      "Gravity moves the bowel away from the gallbladder, improving the view"
+    ],
+    "answer": 3,
+    "explanation": "Reverse Trendelenburg with left tilt exposes the gallbladder by letting the bowel move away.",
+    "optionRationales": [
+      "Incorrect: Head-up actually increases pooling in the legs, which is why SCDs matter.",
+      "Incorrect: Team position is not the reason.",
+      "Incorrect: Lowering blood pressure is not the purpose.",
+      "Correct: Head up and left tilt let the intestines fall away from the right upper quadrant, exposing the gallbladder."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0150",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "What is a risk of steep Trendelenburg position?",
+    "options": [
+      "Lower pressure inside the skull and better lung expansion",
+      "Pressure injury to the knees and to the front of both shins, from the weight of the legs",
+      "Pooling of blood in the legs and low blood pressure",
+      "Increased intracranial and intraocular pressure and reduced lung expansion"
+    ],
+    "answer": 3,
+    "explanation": "Trendelenburg raises intracranial and intraocular pressure and limits lung expansion.",
+    "optionRationales": [
+      "Incorrect: Pressures in the head rise, and lung expansion falls.",
+      "Incorrect: Knees and shins are pressure points in prone, not Trendelenburg.",
+      "Incorrect: Pooling in the legs is a risk of head-up positions.",
+      "Correct: Head-down tilt raises pressure in the head and eyes, and the abdominal organs push on the diaphragm, reducing lung expansion."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0151",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "A patient is placed prone for a lumbar spine procedure. What is the purpose of chest rolls?",
+    "options": [
+      "To keep the arms close to the body so they do not slide off the table",
+      "To raise the hips so that the spine curves forward for easier access",
+      "To lift the head so that the anesthesia provider can reach the airway",
+      "To let the chest and abdomen expand, aiding breathing and venous return"
+    ],
+    "answer": 3,
+    "explanation": "Chest rolls in prone position allow chest and abdominal expansion.",
+    "optionRationales": [
+      "Incorrect: They do not hold the arms in place.",
+      "Incorrect: Raising the hips is not their purpose.",
+      "Incorrect: Chest rolls do not lift the head.",
+      "Correct: Rolls from the clavicles to the iliac crests free the chest and abdomen, helping ventilation and reducing venous pressure and bleeding."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0152",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 3,
+    "stem": "In the prone position, which area needs the most careful protection to avoid blindness?",
+    "options": [
+      "The eyes, which must be free of any pressure",
+      "The knees, which rest on the table padding",
+      "The toes, which hang over the end of the table",
+      "The ears, which can be folded under the head"
+    ],
+    "answer": 0,
+    "explanation": "In prone position, the eyes are kept free of pressure to prevent vision loss.",
+    "optionRationales": [
+      "Correct: Pressure on the eyes can cause retinal ischemia and permanent vision loss, so a headrest keeps them free.",
+      "Incorrect: Knees need padding, but they are not linked to blindness.",
+      "Incorrect: Toes are kept off the table, but this is not linked to blindness.",
+      "Incorrect: Ears are protected too, but they are not linked to blindness."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0153",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "In the lateral position, where is the axillary roll placed?",
+    "options": [
+      "Directly in the down-side armpit, to lift the shoulder",
+      "Under the upper (non-dependent) arm, to support its weight",
+      "Under the upper chest wall, just below the down-side axilla",
+      "Under the hip, to raise the flank for the incision"
+    ],
+    "answer": 2,
+    "explanation": "The axillary roll goes under the chest just below the dependent axilla to protect the brachial plexus.",
+    "optionRationales": [
+      "Incorrect: A roll placed in the armpit compresses the nerves and vessels it is meant to protect.",
+      "Incorrect: The upper arm is supported on an arm board or pillows, not the roll.",
+      "Correct: A roll just caudal to the dependent axilla takes body weight off the shoulder and protects the brachial plexus.",
+      "Incorrect: The kidney rest or table flex raises the flank, not the axillary roll."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0154",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "For a lateral position, how are the legs usually placed?",
+    "options": [
+      "Both legs straight and crossed at the ankles for stability",
+      "Upper leg flexed over the lower leg without any padding",
+      "Both legs flexed and tied together at the knees with adhesive tape for stability",
+      "Lower leg flexed, upper leg straight, with a pillow between them"
+    ],
+    "answer": 3,
+    "explanation": "In lateral position, the lower leg is flexed, the upper leg straight, with a pillow between them.",
+    "optionRationales": [
+      "Incorrect: Crossed legs press on nerves and vessels.",
+      "Incorrect: Without padding, the knees and ankles press on each other.",
+      "Incorrect: Taping legs together is not standard practice.",
+      "Correct: A flexed lower leg stabilises the body, and a pillow between the legs prevents pressure on bony areas and nerves."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0155",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 1,
+    "stem": "In a \"left lateral\" position, which side is the patient lying on?",
+    "options": [
+      "The left side, with the right side up",
+      "The back, tilted slightly to the left",
+      "The right side, with the left side up",
+      "The front, with the head turned left"
+    ],
+    "answer": 0,
+    "explanation": "Lateral positions are named for the dependent (down) side.",
+    "optionRationales": [
+      "Correct: Lateral positions are named for the side lying down; left lateral means the left side is down.",
+      "Incorrect: This describes a tilt, not lateral position.",
+      "Incorrect: Right side down is right lateral.",
+      "Incorrect: This is prone."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0156",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "Which procedure is commonly done in the jackknife (Kraske) position?",
+    "options": [
+      "Total knee arthroplasty",
+      "Thyroidectomy",
+      "Excision of a pilonidal cyst",
+      "Laparoscopic cholecystectomy"
+    ],
+    "answer": 2,
+    "explanation": "Jackknife position is used for rectal and pilonidal procedures.",
+    "optionRationales": [
+      "Incorrect: TKA is done supine.",
+      "Incorrect: Thyroidectomy is done supine with the neck extended.",
+      "Correct: Jackknife (prone with hips flexed) gives access to the sacrococcygeal and rectal areas.",
+      "Incorrect: Lap chole is done supine in reverse Trendelenburg."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0157",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "Which position is used for a shoulder arthroscopy in which the patient is semi-sitting?",
+    "options": [
+      "Beach chair (modified Fowler)",
+      "Trendelenburg (head down)",
+      "Lithotomy with the legs raised",
+      "Kraske (jackknife), prone"
+    ],
+    "answer": 0,
+    "explanation": "Beach chair (modified Fowler) is used for shoulder surgery.",
+    "optionRationales": [
+      "Correct: Beach chair raises the back so the shoulder is free for access.",
+      "Incorrect: Trendelenburg tilts the head down.",
+      "Incorrect: Lithotomy is for perineal procedures.",
+      "Incorrect: Kraske is prone with flexed hips."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0158",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 3,
+    "stem": "A patient in the sitting (Fowler) position for a posterior fossa craniotomy is at risk of which serious complication?",
+    "options": [
+      "Brachial plexus stretching",
+      "Compartment syndrome of the legs",
+      "Venous air embolism",
+      "Increased intraocular pressure"
+    ],
+    "answer": 2,
+    "explanation": "The sitting position for cranial surgery carries a risk of venous air embolism.",
+    "optionRationales": [
+      "Incorrect: This is a risk of arm abduction over 90 degrees, not sitting position.",
+      "Incorrect: This is linked to prolonged lithotomy, not sitting.",
+      "Correct: With the head above the heart, open veins can draw in air, which is a classic risk of sitting craniotomies.",
+      "Incorrect: This is a risk of head-down positions."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0159",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "At the end of a lithotomy case, the foot of the table is raised back into place. What must be checked first?",
+    "options": [
+      "That the safety strap is fastened tightly across the knees",
+      "That the patient’s hands and fingers are clear of the table break",
+      "That the arms have been tucked tightly under the patient’s body and buttocks",
+      "That the stirrups have been cleaned before the legs come down"
+    ],
+    "answer": 1,
+    "explanation": "Fingers are kept clear of the table break before the foot section is raised.",
+    "optionRationales": [
+      "Incorrect: The strap goes above the knees, not tightly across them.",
+      "Correct: Fingers resting near the table break can be crushed when the foot section is raised.",
+      "Incorrect: Arms are not tucked under the body; that causes nerve injury.",
+      "Incorrect: Cleaning comes after the patient leaves."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0160",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 3,
+    "stem": "A patient has been in lithotomy for a long gynecologic procedure. Which complication is the team watching for?",
+    "options": [
+      "Venous air embolism through open neck veins",
+      "Corneal abrasion from pressure on the face",
+      "Compartment syndrome and nerve injury in the legs",
+      "Brachial plexus injury from the raised arms on boards"
+    ],
+    "answer": 2,
+    "explanation": "Prolonged lithotomy risks compartment syndrome and leg nerve injury.",
+    "optionRationales": [
+      "Incorrect: Air embolism is linked to sitting craniotomy.",
+      "Incorrect: Face pressure is a prone-position risk.",
+      "Correct: Long periods with the legs raised reduce leg perfusion and press on nerves, risking compartment syndrome and peroneal injury.",
+      "Incorrect: Arm position is not the specific lithotomy risk."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0161",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "Which nerve is injured when the outer side of the knee presses against a stirrup post?",
+    "options": [
+      "The ulnar nerve, causing weakness of the hand",
+      "The sciatic nerve, causing loss of knee flexion and hip extension",
+      "The common peroneal (fibular) nerve, causing foot drop",
+      "The femoral nerve, causing loss of hip flexion"
+    ],
+    "answer": 2,
+    "explanation": "Pressure at the lateral knee injures the common peroneal nerve and causes foot drop.",
+    "optionRationales": [
+      "Incorrect: The ulnar nerve is at the elbow.",
+      "Incorrect: The sciatic nerve is deep in the buttock and thigh.",
+      "Correct: The common peroneal nerve runs around the fibular head near the lateral knee; compression causes foot drop.",
+      "Incorrect: The femoral nerve is at risk from extreme hip flexion, not stirrup posts."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
+  },
+  {
+    "id": "PRE-Q-0162",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 3,
+    "stem": "Who is responsible for confirming that the patient’s head and neck are safely positioned before the procedure starts?",
+    "options": [
+      "The patient, who confirms comfort before the anesthetic is given",
+      "The surgeon alone, since only the surgeon knows the approach used",
+      "The surgical technologist, who is scrubbed and ready at the field",
+      "The anesthesia provider, with the team checking the whole position"
+    ],
+    "answer": 3,
+    "explanation": "Anesthesia is responsible for the head, neck and airway during positioning.",
+    "optionRationales": [
+      "Incorrect: The patient may help check comfort before induction, but cannot confirm safety under anesthesia.",
+      "Incorrect: The surgeon sets the needs of the approach, but anesthesia protects the head and airway.",
+      "Incorrect: The scrub helps but does not have this responsibility.",
+      "Correct: Anesthesia controls and protects the head, neck and airway, while the whole team checks the full position."
+    ],
+    "reference": "Fuller – Surgical Technology, patient positioning"
   }
 ]
