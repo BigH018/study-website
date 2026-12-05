@@ -11,7 +11,7 @@
 - **What:** a free study website (a personal study tool, not a product) for one person (Harry's friend) preparing for the **NBSTSA Certified Surgical Technologist (CST)** exam.
 - **Exam date:** `src/config.ts` `EXAM_DATE` (default **2026-12-23**) is the default. If the friend picks a date in Settings (`progress.settings.examDate`), that **overrides** it. The **effective exam date** (`getExamDate(progress)` = override ?? default) is what the countdown, Daily Plan and readiness all use. Never read `EXAM_DATE` directly in UI code. The project started on 2026-12-05, leaving about 18 days of study.
 - **Goal:** pass the CST, i.e. **≥ 98 correct of 150 scored questions**. Every feature serves that goal: maximise retention of exam-weighted content in 18 days.
-- **Hosting:** GitHub Pages, a public but unlisted link (no SEO and not linked anywhere; add `<meta name="robots" content="noindex">`). URL: _TBD in Stage 5_.
+- **Hosting:** GitHub Pages, a public but unlisted link (no SEO and not linked anywhere; add `<meta name="robots" content="noindex">`). Repo: **github.com/BigH018/study-website** (public; `origin` remote). **Site URL: https://bigh018.github.io/study-website/** (live once Harry finishes the Stage 5 steps below).
 - **No backend.** All progress lives in the browser's `localStorage`. Export/import JSON moves it between devices.
 - **Devices: in scope (decided 2026-12-05).** It only has to work well on two devices:
   1. **Desktop PC**, Chrome/Edge, mouse + keyboard. Has keyboard shortcuts (§6.16).
@@ -695,7 +695,11 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
   - [ ] Only reviewed content included; `manifest.json`; `public/pdfs/` gitignored
   - [ ] Printables page lists PDFs from the manifest; check download → GoodNotes flow on iPad
   - [ ] Add the `npm run pdfs` step to the deploy workflow before build
-- [ ] **Stage 5: Deploy to GitHub Pages**: right after Micro is approved and reviewed (vite base check, workflow with validate + test (+ pdfs once 4.5 exists) + build, user steps, final URL here). Redeploy after each later category
+- [ ] **Stage 5: Deploy to GitHub Pages** (workflow ready and committed; **waiting for Harry's steps**):
+  1. GitHub → repo **Settings → Pages → Build and deployment → Source: "GitHub Actions"**. On 2026-12-05 it was "Deploy from a branch" (legacy, main /), which serves the old template and makes `deploy-pages` fail.
+  2. `git push origin main` (fast-forward; GitHub only had the initial template commit).
+  3. Watch **Actions → "Deploy to GitHub Pages"** (about 2 min), then open the URL on the PC and the iPad.
+- Original Stage 5 notes: right after Micro is approved and reviewed (vite base check, workflow with validate + test (+ pdfs once 4.5 exists) + build, user steps, final URL here). Redeploy after each later category
 
 ### Content counts (update after every batch)
 
