@@ -76,10 +76,15 @@ test.describe('layout', () => {
     else expect(side.y).toBeGreaterThan(opt.y + opt.height - 5);
   });
 
-  test('dashboard shows which categories are live / coming soon', async ({ page }) => {
+  test('dashboard coverage banner shows only while some category is coming soon', async ({ page }) => {
     await page.goto('/#/');
-    await expect(page.getByText('What’s covered so far')).toBeVisible();
-    await expect(page.getByText('Coming soon').first()).toBeVisible();
+    await expect(page.getByText(/^(Live|Coming soon)$/).first()).toBeVisible(); // category cards loaded
+    // Badges can briefly read "Coming soon" while content loads, so poll until the page settles.
+    await expect.poll(async () => {
+      const soon = await page.getByText(/^Coming soon$/).count();
+      const banner = await page.getByText('What’s covered so far').count();
+      return soon > 0 ? banner > 0 : banner === 0;
+    }, { timeout: 10_000 }).toBe(true);
   });
 });
 

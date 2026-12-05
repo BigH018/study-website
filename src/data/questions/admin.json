@@ -19,7 +19,8 @@
       "Incorrect: oxygen feeds the fire. During an airway fire the oxygen is stopped, not increased.",
       "Incorrect: a small fire can be put out with fluid on the field straight away. Waiting lets it spread and burn the patient."
     ],
-    "reference": "AORN Guideline for a safe environment of care – fire safety; Fuller – Surgical Technology, fire"
+    "reference": "AORN Guideline for a safe environment of care – fire safety; Fuller – Surgical Technology, fire",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0002",
@@ -41,7 +42,8 @@
       "Incorrect: primum non nocere (\"first, do no harm\") is an ethical principle, not a legal doctrine for proving negligence.",
       "Correct: res ipsa loquitur lets negligence be inferred from an injury like a retained sponge, which does not happen without negligence."
     ],
-    "reference": "Fuller – Surgical Technology, legal concepts and the surgical technologist"
+    "reference": "Fuller – Surgical Technology, legal concepts and the surgical technologist",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0003",
@@ -63,7 +65,8 @@
       "Incorrect: this describes monopolar electrosurgery. Bipolar needs no dispersive pad.",
       "Incorrect: this describes a battery-powered thermal cautery. Bipolar electrosurgery does pass current through the grasped tissue."
     ],
-    "reference": "Fuller – Surgical Technology, electrosurgery – monopolar vs bipolar"
+    "reference": "Fuller – Surgical Technology, electrosurgery – monopolar vs bipolar",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0004",
@@ -85,7 +88,8 @@
       "Incorrect: Informal changes may not be approved or seen by others.",
       "Incorrect: Memory does not help the next team."
     ],
-    "reference": "Fuller – Surgical Technology, preference cards"
+    "reference": "Fuller – Surgical Technology, preference cards",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0005",
@@ -107,7 +111,8 @@
       "Incorrect: Length is not the aim.",
       "Incorrect: Cards follow the surgeon’s technique, not the reverse."
     ],
-    "reference": "Fuller – Surgical Technology, preference cards"
+    "reference": "Fuller – Surgical Technology, preference cards",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0006",
@@ -129,7 +134,8 @@
       "Correct: Unused items can be moved to \"hold\" (available but unopened) or removed, with the surgeon’s agreement.",
       "Incorrect: Silent changes cause confusion."
     ],
-    "reference": "Fuller – Surgical Technology, preference cards"
+    "reference": "Fuller – Surgical Technology, preference cards",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0007",
@@ -151,7 +157,8 @@
       "Incorrect: Staff can suggest but do not decide alone.",
       "Incorrect: Patients do not approve preference cards."
     ],
-    "reference": "Fuller – Surgical Technology, preference cards"
+    "reference": "Fuller – Surgical Technology, preference cards",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0008",
@@ -173,7 +180,8 @@
       "Correct: Cards must reflect the current equipment so the right set is pulled.",
       "Incorrect: Outdated cards cause the wrong set to be pulled."
     ],
-    "reference": "Fuller – Surgical Technology, preference cards"
+    "reference": "Fuller – Surgical Technology, preference cards",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0009",
@@ -195,7 +203,8 @@
       "Incorrect: Opening everything wastes unused items.",
       "Correct: Holding costly items until they are needed avoids waste."
     ],
-    "reference": "Fuller – Surgical Technology, cost containment"
+    "reference": "Fuller – Surgical Technology, cost containment",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0010",
@@ -217,7 +226,8 @@
       "Correct: Keeping it available but unopened avoids waste while keeping it ready.",
       "Incorrect: Refusing could harm the patient if it is needed."
     ],
-    "reference": "Fuller – Surgical Technology, cost containment"
+    "reference": "Fuller – Surgical Technology, cost containment",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0011",
@@ -239,7 +249,8 @@
       "Incorrect: Tray contents are standardized.",
       "Correct: Correct handling, cleaning and use extend instrument life and cut repair costs."
     ],
-    "reference": "Fuller – Surgical Technology, instrument care"
+    "reference": "Fuller – Surgical Technology, instrument care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0012",
@@ -256,12 +267,13 @@
     "answer": 2,
     "explanation": "Single-use devices may be reprocessed only by FDA-regulated reprocessors.",
     "optionRationales": [
-      "Incorrect: In-house reprocessing of single-use devices is not allowed.",
+      "Incorrect: OR staff resterilizing single-use devices is not an approved process. A hospital that reprocesses must meet the same FDA requirements as a manufacturer.",
       "Incorrect: Wiping does not reprocess a device.",
       "Correct: Single-use devices may only be reprocessed by an FDA-regulated reprocessor.",
       "Incorrect: Reuse without regulated reprocessing is not acceptable."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, single-use devices"
+    "reference": "AORN Guidelines for Perioperative Practice, single-use devices",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0013",
@@ -283,7 +295,8 @@
       "Correct: Unopened supplies can go back to stock after checking.",
       "Incorrect: Discarding intact items is wasteful (unless isolation policy applies)."
     ],
-    "reference": "Fuller – Surgical Technology, cost containment"
+    "reference": "Fuller – Surgical Technology, cost containment",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0014",
@@ -305,7 +318,8 @@
       "Incorrect: Procedure time varies.",
       "Incorrect: Preference cards are still used."
     ],
-    "reference": "Fuller – Surgical Technology, cost containment"
+    "reference": "Fuller – Surgical Technology, cost containment",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0015",
@@ -327,7 +341,8 @@
       "Incorrect: Circulators open items, not only the surgeon.",
       "Correct: Unused opened items cannot be returned and are wasted."
     ],
-    "reference": "Fuller – Surgical Technology, cost containment"
+    "reference": "Fuller – Surgical Technology, cost containment",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0016",
@@ -349,7 +364,8 @@
       "Incorrect: Returning unopened supplies is appropriate.",
       "Incorrect: Turning off unused equipment is a sensible saving."
     ],
-    "reference": "Fuller – Surgical Technology, cost containment"
+    "reference": "Fuller – Surgical Technology, cost containment",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0017",
@@ -371,7 +387,8 @@
       "Incorrect: Anesthesia plans its own drugs.",
       "Correct: Cards list the surgeon’s setup needs for the procedure."
     ],
-    "reference": "Fuller – Surgical Technology, preference cards"
+    "reference": "Fuller – Surgical Technology, preference cards",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0018",
@@ -393,7 +410,8 @@
       "Correct: New cards are built with the surgeon’s input and refined as cases are done.",
       "Incorrect: Guessing leads to errors."
     ],
-    "reference": "Fuller – Surgical Technology, preference cards"
+    "reference": "Fuller – Surgical Technology, preference cards",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0019",
@@ -415,7 +433,8 @@
       "Incorrect: Ordering is a separate process (though systems may link).",
       "Correct: Electronic cards are easy to update and everyone sees the same version."
     ],
-    "reference": "Fuller – Surgical Technology, preference cards"
+    "reference": "Fuller – Surgical Technology, preference cards",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0020",
@@ -437,7 +456,8 @@
       "Correct: Preference cards are surgeon- and procedure-specific.",
       "Incorrect: Surgeons do not have to share one card."
     ],
-    "reference": "Fuller – Surgical Technology, preference cards"
+    "reference": "Fuller – Surgical Technology, preference cards",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0021",
@@ -459,7 +479,8 @@
       "Incorrect: Billing does not pull supplies.",
       "Incorrect: The surgeon does not pull supplies during the case."
     ],
-    "reference": "Fuller – Surgical Technology, preference cards"
+    "reference": "Fuller – Surgical Technology, preference cards",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0022",
@@ -481,7 +502,8 @@
       "Incorrect: A storm outside is external unless it affects the building.",
       "Correct: Internal disasters affect the facility itself (fire, flood, utility failure)."
     ],
-    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness"
+    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0023",
@@ -503,7 +525,8 @@
       "Incorrect: Elective cases are usually stopped.",
       "Incorrect: Rushing elective cases is unsafe."
     ],
-    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness"
+    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0024",
@@ -525,7 +548,8 @@
       "Incorrect: Yellow = delayed.",
       "Incorrect: Green = minor (\"walking wounded\")."
     ],
-    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness"
+    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0025",
@@ -547,7 +571,8 @@
       "Incorrect: Hallway outlets are not specifically backed up.",
       "Incorrect: Not all outlets are on the generator."
     ],
-    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness"
+    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0026",
@@ -569,7 +594,8 @@
       "Correct: Staff need to know their role, evacuation routes and call-back procedures.",
       "Incorrect: Knowing every patient is not expected."
     ],
-    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness"
+    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0027",
@@ -591,7 +617,8 @@
       "Incorrect: Registration speed is not the reason.",
       "Correct: Decontamination outside prevents the chemical spreading inside the hospital."
     ],
-    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness"
+    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0028",
@@ -613,7 +640,8 @@
       "Incorrect: The checklist is for each surgical case.",
       "Incorrect: Preference cards are for setups."
     ],
-    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness"
+    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0029",
@@ -635,7 +663,8 @@
       "Correct: The team stabilizes the patient (e.g., packing, quick closure, covering the wound) as directed and moves together.",
       "Incorrect: Counting may be impossible; safety comes first and is documented later."
     ],
-    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness"
+    "reference": "Fuller – Surgical Technology, emergency and disaster preparedness",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0030",
@@ -657,7 +686,8 @@
       "Correct: Safety Data Sheets give hazards, handling, PPE and first aid for each chemical (OSHA Hazard Communication).",
       "Incorrect: Preference cards list setup items."
     ],
-    "reference": "OSHA Hazard Communication Standard"
+    "reference": "OSHA Hazard Communication Standard",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0031",
@@ -679,7 +709,8 @@
       "Incorrect: Flushing comes first.",
       "Incorrect: Rubbing spreads the chemical and causes damage."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental hazards"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental hazards",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0032",
@@ -701,7 +732,8 @@
       "Incorrect: It is not radioactive.",
       "Correct: Methyl methacrylate vapor is irritating; closed systems or evacuation reduce staff exposure."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental hazards"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental hazards",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0033",
@@ -723,7 +755,8 @@
       "Incorrect: It is generated from tissue, not room air.",
       "Correct: Plume contains chemicals, fine particles and possibly viruses or bacteria, so it is evacuated."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, surgical smoke safety"
+    "reference": "AORN Guidelines for Perioperative Practice, surgical smoke safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0034",
@@ -745,7 +778,8 @@
       "Incorrect: ESU smoke is hazardous too.",
       "Incorrect: Smoke is made throughout the case."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, surgical smoke safety"
+    "reference": "AORN Guidelines for Perioperative Practice, surgical smoke safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0035",
@@ -767,7 +801,8 @@
       "Incorrect: Sunglasses are not rated for lasers.",
       "Incorrect: Reflected beams can injure eyes without looking directly."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, laser safety"
+    "reference": "AORN Guidelines for Perioperative Practice, laser safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0036",
@@ -789,7 +824,8 @@
       "Incorrect: There is no sterile field sign for this purpose.",
       "Incorrect: Radiation signs are for x-ray."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, laser safety"
+    "reference": "AORN Guidelines for Perioperative Practice, laser safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0037",
@@ -811,7 +847,8 @@
       "Incorrect: The purpose is fire and tissue protection, not sensation.",
       "Incorrect: A beam cannot be \"cleaned\"."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, laser safety"
+    "reference": "AORN Guidelines for Perioperative Practice, laser safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0038",
@@ -833,7 +870,8 @@
       "Incorrect: Dosimeter placement follows policy (often at the collar outside the apron).",
       "Incorrect: The thyroid shield protects a sensitive gland."
     ],
-    "reference": "Fuller – Surgical Technology, radiation safety"
+    "reference": "Fuller – Surgical Technology, radiation safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0039",
@@ -855,7 +893,8 @@
       "Incorrect: One foot is too close.",
       "Incorrect: Distance greatly reduces dose (inverse square law)."
     ],
-    "reference": "Fuller – Surgical Technology, radiation safety"
+    "reference": "Fuller – Surgical Technology, radiation safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0040",
@@ -877,7 +916,8 @@
       "Incorrect: Suction is for fluids.",
       "Incorrect: Opening doors disturbs pressure and is not a gas control."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental hazards"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental hazards",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0041",
@@ -899,7 +939,8 @@
       "Incorrect: Needlesticks need sharps safety.",
       "Incorrect: Smoke needs evacuation."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, safe patient handling"
+    "reference": "AORN Guidelines for Perioperative Practice, safe patient handling",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0042",
@@ -921,7 +962,8 @@
       "Correct: Formalin is toxic and irritating; isolate the area, use PPE and the spill kit, and follow the SDS.",
       "Incorrect: Water does not neutralize it and can spread it."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental hazards"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental hazards",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0043",
@@ -943,7 +985,8 @@
       "Incorrect: Ohms measure resistance.",
       "Correct: Voltage is the electrical \"pressure\" that drives current."
     ],
-    "reference": "Fuller – Surgical Technology, electricity and electrical safety"
+    "reference": "Fuller – Surgical Technology, electricity and electrical safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0044",
@@ -965,7 +1008,8 @@
       "Incorrect: It does not increase power.",
       "Incorrect: It is not about international use."
     ],
-    "reference": "Fuller – Surgical Technology, electricity and electrical safety"
+    "reference": "Fuller – Surgical Technology, electricity and electrical safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0045",
@@ -987,7 +1031,8 @@
       "Correct: Damaged cords and plugs are shock and fire hazards; the device is removed and repaired.",
       "Incorrect: Tape does not make it safe."
     ],
-    "reference": "Fuller – Surgical Technology, electricity and electrical safety"
+    "reference": "Fuller – Surgical Technology, electricity and electrical safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0046",
@@ -1009,7 +1054,8 @@
       "Incorrect: Water conducts electricity and can cause shock.",
       "Correct: CO₂ or other Class C-rated agents do not conduct electricity."
     ],
-    "reference": "Fuller – Surgical Technology, electricity and electrical safety"
+    "reference": "Fuller – Surgical Technology, electricity and electrical safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0047",
@@ -1031,7 +1077,8 @@
       "Incorrect: Blood pressure is not the mechanism.",
       "Incorrect: Microshock involves small currents, not large ones through the skin."
     ],
-    "reference": "Fuller – Surgical Technology, electricity and electrical safety"
+    "reference": "Fuller – Surgical Technology, electricity and electrical safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0048",
@@ -1053,7 +1100,8 @@
       "Incorrect: They do not absorb current that way.",
       "Incorrect: Length is not the main issue."
     ],
-    "reference": "Fuller – Surgical Technology, electricity and electrical safety"
+    "reference": "Fuller – Surgical Technology, electricity and electrical safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0049",
@@ -1075,7 +1123,8 @@
       "Incorrect: Inspection does not make equipment waterproof.",
       "Incorrect: Stickers do not mean new."
     ],
-    "reference": "Fuller – Surgical Technology, electricity and electrical safety"
+    "reference": "Fuller – Surgical Technology, electricity and electrical safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0050",
@@ -1097,7 +1146,8 @@
       "Incorrect: Grounding is a safety path, not a stray-current mechanism.",
       "Correct: Current can transfer through intact insulation into nearby conductors such as metal cannulas (capacitive coupling)."
     ],
-    "reference": "Fuller – Surgical Technology, laparoscopic electrosurgery"
+    "reference": "Fuller – Surgical Technology, laparoscopic electrosurgery",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0051",
@@ -1119,7 +1169,8 @@
       "Incorrect: Location does not define emergency power.",
       "Correct: Red outlets are on emergency power in most US hospitals."
     ],
-    "reference": "Fuller – Surgical Technology, electricity and electrical safety"
+    "reference": "Fuller – Surgical Technology, electricity and electrical safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0052",
@@ -1141,7 +1192,8 @@
       "Incorrect: Intent is about intentional torts, not negligence.",
       "Correct: Negligence requires a duty of care, a breach of that duty, injury caused by the breach, and damages."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0053",
@@ -1163,7 +1215,8 @@
       "Incorrect: Threatening harm is assault.",
       "Correct: Battery is unconsented touching, such as operating without consent."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0054",
@@ -1185,7 +1238,8 @@
       "Incorrect: Surgeon choice is unrelated.",
       "Incorrect: Refusal of treatment is unrelated."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0055",
@@ -1207,7 +1261,8 @@
       "Correct: A single line keeps the original readable; initials and date show who changed it and when.",
       "Incorrect: Erasing destroys the record."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0056",
@@ -1227,9 +1282,10 @@
       "Correct: Incident reports support quality improvement and risk management.",
       "Incorrect: They are not mainly disciplinary tools.",
       "Incorrect: The medical record still documents the facts of care.",
-      "Incorrect: They are internal documents, not for lawyers."
+      "Incorrect: incident reports are internal quality and risk-management documents. They are not written to inform the patient’s lawyer, and they are not referred to in the chart."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0057",
@@ -1251,7 +1307,8 @@
       "Incorrect: It is not the highest possible level of expertise.",
       "Incorrect: Following orders does not excuse breaking standards."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0058",
@@ -1273,7 +1330,8 @@
       "Incorrect: Justice is fairness in care.",
       "Incorrect: Autonomy is respecting the patient’s choices."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0059",
@@ -1295,7 +1353,8 @@
       "Incorrect: Waiting for infection is unethical.",
       "Incorrect: Delaying lets contamination affect the case."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0060",
@@ -1317,7 +1376,8 @@
       "Incorrect: Setting up the field is a core ST task.",
       "Incorrect: Counting with the circulator is a core ST task."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0061",
@@ -1339,7 +1399,8 @@
       "Incorrect: Metal instruments can scratch it; formalin is not used for bullets.",
       "Incorrect: Cleaning removes evidence."
     ],
-    "reference": "Fuller – Surgical Technology, forensic evidence"
+    "reference": "Fuller – Surgical Technology, forensic evidence",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0062",
@@ -1361,7 +1422,8 @@
       "Correct: Respondeat superior makes employers liable for employees acting within their duties; the employee remains responsible too.",
       "Incorrect: The patient is the injured party, not the liable one."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0063",
@@ -1383,7 +1445,8 @@
       "Incorrect: Parking complaints are not patient safety events.",
       "Correct: Sentinel events (e.g., wrong-site surgery, retained items) need investigation and root cause analysis."
     ],
-    "reference": "The Joint Commission, sentinel events"
+    "reference": "The Joint Commission, sentinel events",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0064",
@@ -1405,7 +1468,8 @@
       "Incorrect: Written defamation is libel.",
       "Incorrect: Touching without consent is battery."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0065",
@@ -1427,7 +1491,8 @@
       "Correct: Leaving without a proper handoff can be abandonment and puts the patient at risk.",
       "Incorrect: It does not speed up the case."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0066",
@@ -1449,7 +1514,8 @@
       "Correct: Autonomy is the patient’s right to make decisions about their own care.",
       "Incorrect: Fidelity is keeping promises."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0067",
@@ -1471,7 +1537,8 @@
       "Incorrect: It supports, but does not replace, hospital policies.",
       "Incorrect: It does not set prices."
     ],
-    "reference": "AST Code of Ethics"
+    "reference": "AST Code of Ethics",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0068",
@@ -1493,7 +1560,8 @@
       "Correct: Each professional is responsible for their own actions, even when others may also be liable.",
       "Incorrect: The surgeon is not solely responsible for the ST’s acts."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0069",
@@ -1515,7 +1583,8 @@
       "Incorrect: Passing the wrong item is unsafe.",
       "Incorrect: Closed-loop is a spoken confirmation between sender and receiver."
     ],
-    "reference": "Fuller – Surgical Technology, communication and teamwork"
+    "reference": "Fuller – Surgical Technology, communication and teamwork",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0070",
@@ -1537,7 +1606,8 @@
       "Correct: SBAR is a structured format for clear, concise communication.",
       "Incorrect: These are not the SBAR terms."
     ],
-    "reference": "Fuller – Surgical Technology, communication and teamwork"
+    "reference": "Fuller – Surgical Technology, communication and teamwork",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0071",
@@ -1559,7 +1629,8 @@
       "Incorrect: Avoidance harms teamwork and safety.",
       "Incorrect: Involving families is inappropriate."
     ],
-    "reference": "Fuller – Surgical Technology, communication and teamwork"
+    "reference": "Fuller – Surgical Technology, communication and teamwork",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0072",
@@ -1581,7 +1652,8 @@
       "Incorrect: Waiting lets harm happen.",
       "Incorrect: Rank does not override patient safety."
     ],
-    "reference": "TeamSTEPPS, mutual support"
+    "reference": "TeamSTEPPS, mutual support",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0073",
@@ -1603,7 +1675,8 @@
       "Incorrect: Avoidance is passive, not assertive.",
       "Incorrect: That is passive communication."
     ],
-    "reference": "Fuller – Surgical Technology, communication and teamwork"
+    "reference": "Fuller – Surgical Technology, communication and teamwork",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0074",
@@ -1625,7 +1698,8 @@
       "Incorrect: Team members do communicate.",
       "Incorrect: Lights do not affect hearing."
     ],
-    "reference": "Fuller – Surgical Technology, communication and teamwork"
+    "reference": "Fuller – Surgical Technology, communication and teamwork",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0075",
@@ -1647,7 +1721,8 @@
       "Correct: Disruptive behavior threatens safety and teamwork and is reported through proper channels.",
       "Incorrect: It should not be accepted as normal."
     ],
-    "reference": "The Joint Commission, behaviors that undermine a culture of safety"
+    "reference": "The Joint Commission, behaviors that undermine a culture of safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0076",
@@ -1669,7 +1744,8 @@
       "Incorrect: Interrupting is not active listening.",
       "Incorrect: Planning while listening means not truly listening."
     ],
-    "reference": "Fuller – Surgical Technology, communication and teamwork"
+    "reference": "Fuller – Surgical Technology, communication and teamwork",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0077",
@@ -1691,7 +1767,8 @@
       "Incorrect: The plan is discussed with the patient, not cancelled unilaterally.",
       "Correct: A competent adult’s documented refusal is respected; alternatives (e.g., some may accept cell salvage) are discussed in advance."
     ],
-    "reference": "Fuller – Surgical Technology, cultural and religious considerations"
+    "reference": "Fuller – Surgical Technology, cultural and religious considerations",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0078",
@@ -1713,7 +1790,8 @@
       "Incorrect: Personal items are never placed on the sterile field.",
       "Incorrect: Removing it secretly is disrespectful."
     ],
-    "reference": "Fuller – Surgical Technology, cultural considerations"
+    "reference": "Fuller – Surgical Technology, cultural considerations",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0079",
@@ -1735,7 +1813,8 @@
       "Incorrect: Dignity matters under anesthesia too.",
       "Incorrect: Dismissing the request is disrespectful."
     ],
-    "reference": "Fuller – Surgical Technology, cultural considerations"
+    "reference": "Fuller – Surgical Technology, cultural considerations",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0080",
@@ -1757,7 +1836,8 @@
       "Incorrect: Stereotyping is not competence.",
       "Incorrect: Identical care can ignore important needs."
     ],
-    "reference": "Fuller – Surgical Technology, cultural considerations"
+    "reference": "Fuller – Surgical Technology, cultural considerations",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0081",
@@ -1779,7 +1859,8 @@
       "Incorrect: Calm appearance does not mean no pain.",
       "Correct: Cultural norms affect how pain is shown, so it is assessed directly, not assumed."
     ],
-    "reference": "Fuller – Surgical Technology, cultural considerations"
+    "reference": "Fuller – Surgical Technology, cultural considerations",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0082",
@@ -1801,7 +1882,8 @@
       "Incorrect: Stereotyping is a problem anywhere.",
       "Incorrect: Cost is not the issue."
     ],
-    "reference": "Fuller – Surgical Technology, cultural considerations"
+    "reference": "Fuller – Surgical Technology, cultural considerations",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0083",
@@ -1810,10 +1892,10 @@
     "difficulty": 1,
     "stem": "What are the five stages of grief described by Kübler-Ross?",
     "options": [
-      "Shock, fear, sadness, relief, recovery and growth",
-      "Anger, guilt, blame, sorrow, peace and closure",
+      "Shock, fear, sadness, relief, recovery",
+      "Anger, guilt, blame, sorrow, closure",
       "Denial, anger, bargaining, depression, acceptance",
-      "Denial, panic, hope, despair, closure and healing"
+      "Denial, panic, hope, despair, healing"
     ],
     "answer": 2,
     "explanation": "Kübler-Ross stages: denial, anger, bargaining, depression, acceptance (DABDA).",
@@ -1823,7 +1905,8 @@
       "Correct: Kübler-Ross described denial, anger, bargaining, depression and acceptance (DABDA).",
       "Incorrect: These are not her stages."
     ],
-    "reference": "Fuller – Surgical Technology, death and dying"
+    "reference": "Fuller – Surgical Technology, death and dying",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0084",
@@ -1845,7 +1928,8 @@
       "Incorrect: Cutting and discarding alters evidence.",
       "Correct: In medical examiner cases, tubes and lines are left in place as evidence."
     ],
-    "reference": "Fuller – Surgical Technology, death and dying"
+    "reference": "Fuller – Surgical Technology, death and dying",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0085",
@@ -1867,7 +1951,8 @@
       "Incorrect: The scrub does not pronounce death.",
       "Incorrect: The family does not pronounce death."
     ],
-    "reference": "Fuller – Surgical Technology, death and dying"
+    "reference": "Fuller – Surgical Technology, death and dying",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0086",
@@ -1889,7 +1974,8 @@
       "Correct: Ventilation and circulation are maintained so organs stay oxygenated until procurement.",
       "Incorrect: Support is about organ viability, not a legal rule for all procedures."
     ],
-    "reference": "Fuller – Surgical Technology, organ procurement"
+    "reference": "Fuller – Surgical Technology, organ procurement",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0087",
@@ -1911,7 +1997,8 @@
       "Correct: Hospitals must refer possible donors to the OPO, which manages donation.",
       "Incorrect: The press is not involved."
     ],
-    "reference": "Fuller – Surgical Technology, organ procurement"
+    "reference": "Fuller – Surgical Technology, organ procurement",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0088",
@@ -1933,7 +2020,8 @@
       "Incorrect: Ignoring the event can harm staff wellbeing.",
       "Incorrect: Silence does not help."
     ],
-    "reference": "Fuller – Surgical Technology, death and dying"
+    "reference": "Fuller – Surgical Technology, death and dying",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0089",
@@ -1955,7 +2043,8 @@
       "Incorrect: Identification is kept on the body.",
       "Correct: Postmortem care cleans and positions the body respectfully and keeps identification, following policy."
     ],
-    "reference": "Fuller – Surgical Technology, death and dying"
+    "reference": "Fuller – Surgical Technology, death and dying",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0090",
@@ -1977,7 +2066,8 @@
       "Correct: Patient safety comes first; the preceptor intervenes immediately and teaches afterward.",
       "Incorrect: Teaching and correction come before formal reports."
     ],
-    "reference": "Fuller – Surgical Technology, the surgical technologist as educator"
+    "reference": "Fuller – Surgical Technology, the surgical technologist as educator",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0091",
@@ -1999,7 +2089,8 @@
       "Incorrect: Feedback is given directly.",
       "Correct: Prompt, private, specific feedback helps learning and respects the student."
     ],
-    "reference": "Fuller – Surgical Technology, the surgical technologist as educator"
+    "reference": "Fuller – Surgical Technology, the surgical technologist as educator",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0092",
@@ -2021,7 +2112,8 @@
       "Incorrect: Doing their work prevents learning.",
       "Incorrect: Evaluation needs observation."
     ],
-    "reference": "Fuller – Surgical Technology, the surgical technologist as educator"
+    "reference": "Fuller – Surgical Technology, the surgical technologist as educator",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0093",
@@ -2043,7 +2135,8 @@
       "Incorrect: Too much too soon risks errors.",
       "Incorrect: Students must practice to learn."
     ],
-    "reference": "Fuller – Surgical Technology, the surgical technologist as educator"
+    "reference": "Fuller – Surgical Technology, the surgical technologist as educator",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0094",
@@ -2065,7 +2158,8 @@
       "Correct: A structured handoff (counts, meds, specimens, plans) keeps the case safe during relief.",
       "Incorrect: The case usually continues during a handoff."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, patient handoffs"
+    "reference": "AORN Guidelines for Perioperative Practice, patient handoffs",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0095",
@@ -2087,7 +2181,8 @@
       "Incorrect: Leaving without telling anyone is unprofessional.",
       "Incorrect: Opening supplies for unbooked cases is waste."
     ],
-    "reference": "Fuller – Surgical Technology, communication and teamwork"
+    "reference": "Fuller – Surgical Technology, communication and teamwork",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0096",
@@ -2109,7 +2204,8 @@
       "Incorrect: Closed doors do not keep the field monitored.",
       "Incorrect: An unattended field is considered contaminated."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile technique"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile technique",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0097",
@@ -2131,7 +2227,8 @@
       "Incorrect: This is not enough for safe practice.",
       "Correct: Orientation covers the layout, emergency equipment (crash cart, fire extinguishers), policies and procedures."
     ],
-    "reference": "Fuller – Surgical Technology, the surgical technologist as educator"
+    "reference": "Fuller – Surgical Technology, the surgical technologist as educator",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0098",
@@ -2153,7 +2250,8 @@
       "Incorrect: The aim is support, not rejection.",
       "Correct: Competency checks confirm safe practice and show where support is needed."
     ],
-    "reference": "Fuller – Surgical Technology, the surgical technologist as educator"
+    "reference": "Fuller – Surgical Technology, the surgical technologist as educator",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0099",
@@ -2175,7 +2273,8 @@
       "Incorrect: Searching during an emergency wastes critical time.",
       "Correct: Every staff member needs to know where emergency carts are before an emergency happens."
     ],
-    "reference": "Fuller – Surgical Technology, the surgical technologist as educator"
+    "reference": "Fuller – Surgical Technology, the surgical technologist as educator",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-Q-0100",
@@ -2197,6 +2296,7 @@
       "Correct: Approachability, patience and role-modeling help new staff become safe and confident.",
       "Incorrect: Unrealistic expectations create stress and errors."
     ],
-    "reference": "Fuller – Surgical Technology, the surgical technologist as educator"
+    "reference": "Fuller – Surgical Technology, the surgical technologist as educator",
+    "reviewed": "2026-12-05"
   }
 ]

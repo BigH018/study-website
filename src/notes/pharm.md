@@ -1,3 +1,4 @@
+<!-- reviewed: 2026-12-05 -->
 # Surgical Pharmacology
 
 > **On the exam:** about **6 of 150** scored questions (ECO III.C). Expect anesthesia drugs and their reversal agents, malignant hyperthermia, types of anesthesia, common OR drugs and solutions, dose calculations and the maximum doses of local anesthetics.

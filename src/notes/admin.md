@@ -1,3 +1,4 @@
+<!-- reviewed: 2026-12-05 -->
 # Administrative & Personnel
 
 > **On the exam:** about **7 of 150** scored questions (ECO II.A). Expect legal and ethical scenarios, workplace hazards, electrical safety, disaster plans, teamwork and communication, cultural care, death and dying, and teaching or mentoring others.
@@ -10,7 +11,7 @@
 - **Cost containment** (never at the expense of safety):
   - Open costly items **on demand**; keep "just in case" items in the room **unopened**.
   - Return **unopened** supplies; **standardize** products; care for instruments; turn off unused equipment.
-  - **Single-use devices** may only be reprocessed by an **FDA-regulated third-party reprocessor**.
+  - **Single-use devices** may only be reprocessed by an **FDA-regulated reprocessor** (in practice a third-party company); OR staff never resterilize them.
   - **Never** use expired items or skip counts to save money.
 
 [Quiz me on revising cards](#/practice?cat=admin&sub=II.A.1) · [Cost containment](#/practice?cat=admin&sub=II.A.2) · [Using preference cards](#/practice?cat=admin&sub=II.A.3)
@@ -68,7 +69,7 @@
 | **Res ipsa loquitur** | "The thing speaks for itself" (e.g., retained sponge) |
 | **Sentinel event** | Unexpected death or serious harm → root cause analysis |
 
-- **Documentation:** correct errors with a **single line, initials and date**; never erase. **Incident reports** are for quality improvement.
+- **Documentation:** correct errors with a **single line** through them, the correction, **initials and date**; never erase or obliterate. **Incident reports** are for quality improvement.
 - **HIPAA:** share patient information only with those who need it for care.
 - **Scope of practice:** STs do not, for example, order medications. Each person is accountable for their own actions.
 - **Surgical conscience:** admit and fix any break in technique, seen or unseen.

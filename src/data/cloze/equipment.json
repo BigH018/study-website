@@ -7,7 +7,8 @@
     "answers": [
       "stearothermophilus"
     ],
-    "explanation": "Its heat-resistant spores make it the challenge organism for steam."
+    "explanation": "Its heat-resistant spores make it the challenge organism for steam.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0002",
@@ -19,7 +20,8 @@
       "Bowie Dick",
       "BowieDick"
     ],
-    "explanation": "It is run in an empty chamber before the first load of the day."
+    "explanation": "It is run in an empty chamber before the first load of the day.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0003",
@@ -29,7 +31,8 @@
     "answers": [
       "water"
     ],
-    "explanation": "Saline’s salt corrodes stainless steel."
+    "explanation": "Saline’s salt corrodes stainless steel.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0004",
@@ -40,7 +43,8 @@
       "pad",
       "electrode"
     ],
-    "explanation": "Never raise the power to override the alarm."
+    "explanation": "Never raise the power to override the alarm.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0005",
@@ -50,7 +54,8 @@
     "answers": [
       "white"
     ],
-    "explanation": "This makes the colors accurate."
+    "explanation": "This makes the colors accurate.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0006",
@@ -60,7 +65,8 @@
     "answers": [
       "Devices"
     ],
-    "explanation": "Keep the device for investigation."
+    "explanation": "Keep the device for investigation.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0007",
@@ -70,7 +76,8 @@
     "answers": [
       "wet"
     ],
-    "explanation": "Moisture allows strike-through."
+    "explanation": "Moisture allows strike-through.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0008",
@@ -81,7 +88,8 @@
       "saline",
       "normal saline"
     ],
-    "explanation": "Use sterile water."
+    "explanation": "Use sterile water.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0009",
@@ -92,7 +100,8 @@
       "semicritical",
       "semi-critical"
     ],
-    "explanation": "They need at least high-level disinfection."
+    "explanation": "They need at least high-level disinfection.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0010",
@@ -102,7 +111,8 @@
     "answers": [
       "tuberculocidal"
     ],
-    "explanation": "That makes it at least intermediate-level."
+    "explanation": "That makes it at least intermediate-level.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0011",
@@ -112,7 +122,8 @@
     "answers": [
       "concentration"
     ],
-    "explanation": "Use the matching test strip."
+    "explanation": "Use the matching test strip.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0012",
@@ -122,7 +133,8 @@
     "answers": [
       "cavitation"
     ],
-    "explanation": "Tiny bubbles implode and dislodge soil."
+    "explanation": "Tiny bubbles implode and dislodge soil.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0013",
@@ -132,7 +144,8 @@
     "answers": [
       "negative"
     ],
-    "explanation": "Contaminated air stays in the room."
+    "explanation": "Contaminated air stays in the room.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0014",
@@ -142,7 +155,8 @@
     "answers": [
       "leak"
     ],
-    "explanation": "Leaks let fluid in and damage the scope."
+    "explanation": "Leaks let fluid in and damage the scope.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0015",
@@ -152,7 +166,8 @@
     "answers": [
       "sporicidal"
     ],
-    "explanation": "Often bleach-based."
+    "explanation": "Often bleach-based.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0016",
@@ -162,7 +177,8 @@
     "answers": [
       "protease"
     ],
-    "explanation": "Lipase breaks down fats; amylase starches."
+    "explanation": "Lipase breaks down fats; amylase starches.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0017",
@@ -175,7 +191,8 @@
       "fixes",
       "bakes"
     ],
-    "explanation": "Use cool to lukewarm water first."
+    "explanation": "Use cool to lukewarm water first.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0018",
@@ -185,7 +202,8 @@
     "answers": [
       "loosely"
     ],
-    "explanation": "Tight coils and kinks break fibers."
+    "explanation": "Tight coils and kinks break fibers.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0019",
@@ -195,7 +213,8 @@
     "answers": [
       "biohazard"
     ],
-    "explanation": "They travel by the soiled route."
+    "explanation": "They travel by the soiled route.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0020",
@@ -205,7 +224,8 @@
     "answers": [
       "stringer"
     ],
-    "explanation": "Locked box locks block steam."
+    "explanation": "Locked box locks block steam.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0021",
@@ -216,7 +236,8 @@
       "25",
       "twenty-five"
     ],
-    "explanation": "About 11.3 kg."
+    "explanation": "About 11.3 kg.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0022",
@@ -227,7 +248,8 @@
       "passivation",
       "passive"
     ],
-    "explanation": "Abrasives damage it."
+    "explanation": "Abrasives damage it.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0023",
@@ -237,7 +259,8 @@
     "answers": [
       "paper"
     ],
-    "explanation": "And the inner pouch is not folded."
+    "explanation": "And the inner pouch is not folded.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0024",
@@ -248,7 +271,8 @@
       "milk",
       "lubricant"
     ],
-    "explanation": "Oil or silicone would block steam."
+    "explanation": "Oil or silicone would block steam.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0025",
@@ -259,7 +283,8 @@
       "coagulates",
       "denatures"
     ],
-    "explanation": "Saturated steam is essential."
+    "explanation": "Saturated steam is essential.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0026",
@@ -270,7 +295,8 @@
       "4",
       "four"
     ],
-    "explanation": "Follow the device IFU."
+    "explanation": "Follow the device IFU.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0027",
@@ -280,7 +306,8 @@
     "answers": [
       "drain"
     ],
-    "explanation": "Air is heavier than steam."
+    "explanation": "Air is heavier than steam.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0028",
@@ -290,7 +317,8 @@
     "answers": [
       "steam"
     ],
-    "explanation": "For urgent need only."
+    "explanation": "For urgent need only.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0029",
@@ -300,7 +328,8 @@
     "answers": [
       "negative"
     ],
-    "explanation": "Except documented emergencies."
+    "explanation": "Except documented emergencies.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0030",
@@ -310,7 +339,8 @@
     "answers": [
       "alkylation"
     ],
-    "explanation": "It works at low temperature."
+    "explanation": "It works at low temperature.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0031",
@@ -320,7 +350,8 @@
     "answers": [
       "aerated"
     ],
-    "explanation": "To remove toxic residues."
+    "explanation": "To remove toxic residues.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0032",
@@ -330,7 +361,8 @@
     "answers": [
       "atrophaeus"
     ],
-    "explanation": "Also used for dry heat."
+    "explanation": "Also used for dry heat.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0033",
@@ -340,7 +372,8 @@
     "answers": [
       "cellulose"
     ],
-    "explanation": "Cellulose absorbs the peroxide."
+    "explanation": "Cellulose absorbs the peroxide.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0034",
@@ -350,7 +383,8 @@
     "answers": [
       "oxygen"
     ],
-    "explanation": "So no aeration is needed."
+    "explanation": "So no aeration is needed.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0035",
@@ -360,7 +394,8 @@
     "answers": [
       "dry"
     ],
-    "explanation": "About 160 °C for 2 hours."
+    "explanation": "About 160 °C for 2 hours.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0036",
@@ -371,7 +406,8 @@
       "1",
       "one"
     ],
-    "explanation": "It shows the item was processed."
+    "explanation": "It shows the item was processed.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0037",
@@ -382,7 +418,8 @@
       "5",
       "five"
     ],
-    "explanation": "Its performance is matched to a BI."
+    "explanation": "Its performance is matched to a BI.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0038",
@@ -392,7 +429,8 @@
     "answers": [
       "device"
     ],
-    "explanation": "Abbreviated PCD."
+    "explanation": "Abbreviated PCD.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0039",
@@ -402,7 +440,8 @@
     "answers": [
       "out"
     ],
-    "explanation": "Older items are used first."
+    "explanation": "Older items are used first.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-C-0040",
@@ -414,6 +453,7 @@
       "re-sterilized",
       "reprocessed"
     ],
-    "explanation": "They are discarded or sent to an approved reprocessor."
+    "explanation": "They are discarded or sent to an FDA-registered third-party reprocessor.",
+    "reviewed": "2026-12-05"
   }
 ]

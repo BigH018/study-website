@@ -28,7 +28,7 @@
         "explanation": "Antiplatelet and anticoagulant drugs are flagged before surgery because they increase bleeding risk.",
         "optionRationales": [
           "Incorrect: aspirin is not an MH trigger.",
-          "Correct: the surgeon decides whether the bleeding risk changes the plan; it is reported, not ignored.",
+          "Correct: aspirin irreversibly inhibits platelet aggregation, so bleeding can increase; the surgeon and anesthesia provider decide whether it changes the plan.",
           "Incorrect: aspirin does not block local anesthetics.",
           "Incorrect: aspirin does not rule out mesh."
         ]
@@ -65,7 +65,7 @@
       "narrative": "There is groin hair over the planned incision site.",
       "subtopic": "I.A.22",
       "question": {
-        "stem": "If hair must be removed, which method is used?",
+        "stem": "If hair must be removed at the time of surgery, which method is preferred?",
         "options": [
           "Electric clippers",
           "A disposable razor",
@@ -73,11 +73,11 @@
           "Scissors from the Mayo stand"
         ],
         "answer": 0,
-        "explanation": "Hair is removed only if it interferes, with clippers, before the prep.",
+        "explanation": "Hair is removed only if it interferes, with clippers, as close to surgery as possible and ideally outside the OR room, before the prep.",
         "optionRationales": [
-          "Correct: clippers remove hair without nicking the skin.",
+          "Correct: clippers cut hair close to the skin with less skin trauma than a razor, lowering the SSI risk.",
           "Incorrect: razors cause small cuts that raise infection risk.",
-          "Incorrect: creams are not the standard OR method and can irritate.",
+          "Incorrect: depilatories are an accepted alternative before arrival but need a patch test and long contact time, so they are not used at the time of surgery.",
           "Incorrect: sterile scissors are not for hair removal."
         ]
       }
@@ -158,20 +158,20 @@
       "id": "s7",
       "phase": "instrument-passing",
       "title": "Placing the mesh",
-      "narrative": "The surgeon is ready to fix the polypropylene mesh to the inguinal ligament.",
+      "narrative": "The surgeon is ready for the polypropylene mesh, which will be sutured along the inguinal ligament.",
       "subtopic": "I.B.20",
       "question": {
         "stem": "How should the mesh be handled before it is passed?",
         "options": [
-          "Opened only when needed, kept dry and handled as little as possible",
+          "Type and size confirmed with the surgeon, then opened and handled minimally",
           "Opened at the start of the case so it is ready on the field",
           "Soaked in povidone-iodine, then rinsed in saline",
           "Cut to shape by the circulator before it is opened"
         ],
         "answer": 0,
-        "explanation": "Implants are opened when needed and handled minimally; implant details are recorded.",
+        "explanation": "Implants are verified with the surgeon (type, size, expiration) before they are opened, opened only when needed and handled minimally; implant details are recorded.",
         "optionRationales": [
-          "Correct: implants are opened when needed, with minimal handling, to reduce contamination and waste.",
+          "Correct: the implant type and size are verified with the surgeon before opening, then it is handled as little as possible; implant details are recorded.",
           "Incorrect: opening early raises contamination risk and waste if not used.",
           "Incorrect: mesh is used as the maker directs, not soaked in prep solution.",
           "Incorrect: the circulator cannot touch sterile mesh; the surgeon trims it on the field."
@@ -182,7 +182,7 @@
       "id": "s8",
       "phase": "closing",
       "title": "Closing count",
-      "narrative": "The mesh is fixed and the surgeon is closing the external oblique aponeurosis.",
+      "narrative": "The mesh is fixed and the surgeon is about to close the external oblique aponeurosis over the cord.",
       "subtopic": "I.B.4",
       "question": {
         "stem": "When is the closing count started?",
@@ -226,5 +226,6 @@
         ]
       }
     }
-  ]
+  ],
+  "reviewed": "2026-12-05"
 }

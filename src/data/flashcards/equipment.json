@@ -5,7 +5,8 @@
     "subtopic": "II.B.7",
     "kind": "term",
     "front": "Bowie-Dick test",
-    "back": "Daily air-removal test run in an empty pre-vacuum steam sterilizer before the first load."
+    "back": "Daily air-removal test run in an empty pre-vacuum steam sterilizer before the first load.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0002",
@@ -13,7 +14,8 @@
     "subtopic": "II.B.7",
     "kind": "term",
     "front": "Geobacillus stearothermophilus",
-    "back": "Spore used in biological indicators for steam and hydrogen peroxide gas plasma sterilization."
+    "back": "Spore used in biological indicators for steam and hydrogen peroxide gas plasma sterilization.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0003",
@@ -21,7 +23,8 @@
     "subtopic": "II.B.2",
     "kind": "term",
     "front": "Spaulding: critical item",
-    "back": "Enters sterile tissue or the vascular system, so it must be sterile (e.g. surgical instruments, implants)."
+    "back": "Enters sterile tissue or the vascular system, so it must be sterile (e.g. surgical instruments, implants).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0004",
@@ -29,7 +32,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "ESU return-electrode (REM) alarm",
-    "back": "Check pad contact and cord connection. Never raise the power to override it."
+    "back": "Check pad contact and cord connection. Never raise the power to override it.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0005",
@@ -37,7 +41,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "Surgeon keeps asking for more ESU power",
-    "back": "Check the active tip for eschar, the pad and cords before raising power."
+    "back": "Check the active tip for eschar, the pad and cords before raising power.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0006",
@@ -45,7 +50,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "Cleaning a coated ESU tip",
-    "back": "Moist sponge. Scratch pads only on uncoated tips."
+    "back": "Moist sponge. Scratch pads only on uncoated tips.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0007",
@@ -53,7 +59,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "ESU pencil activates by itself",
-    "back": "Remove from the field, replace, keep and report the faulty pencil."
+    "back": "Remove from the field, replace, keep and report the faulty pencil.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0008",
@@ -61,7 +68,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "Suction not working",
-    "back": "Full canister (shut-off valve), kinked tubing, loose connection, regulator off."
+    "back": "Full canister (shut-off valve), kinked tubing, loose connection, regulator off.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0009",
@@ -69,7 +77,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "Dark or yellow laparoscopic image",
-    "back": "Check the light cable connection and light source; test the cable for broken fibers."
+    "back": "Check the light cable connection and light source; test the cable for broken fibers.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0010",
@@ -77,7 +86,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "Testing a fiberoptic light cable",
-    "back": "Shine light through one end: dark spots at the other end = broken fibers."
+    "back": "Shine light through one end: dark spots at the other end = broken fibers.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0011",
@@ -85,7 +95,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "Fogged laparoscope",
-    "back": "Warm the scope; use anti-fog solution."
+    "back": "Warm the scope; use anti-fog solution.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0012",
@@ -93,7 +104,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "Wrong colors on the monitor",
-    "back": "White-balance the camera on a white surface."
+    "back": "White-balance the camera on a white surface.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0013",
@@ -101,7 +113,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "Insufflator: high pressure, low flow at start",
-    "back": "Veress not free in the peritoneum, closed stopcock or kinked tubing."
+    "back": "Veress not free in the peritoneum, closed stopcock or kinked tubing.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0014",
@@ -109,7 +122,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "Insufflator: constant flow, pressure falling",
-    "back": "Leak at a port, open stopcock or loose connection."
+    "back": "Leak at a port, open stopcock or loose connection.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0015",
@@ -117,7 +131,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "Power drill won’t run",
-    "back": "Battery charged and seated? Safety switch off? Attachment seated?"
+    "back": "Battery charged and seated? Safety switch off? Attachment seated?",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0016",
@@ -125,7 +140,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "Tourniquet losing pressure",
-    "back": "Check cuff, tubing and connections for leaks; tell the surgeon."
+    "back": "Check cuff, tubing and connections for leaks; tell the surgeon.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0017",
@@ -133,7 +149,8 @@
     "subtopic": "II.B.1",
     "kind": "term",
     "front": "Safe Medical Devices Act (SMDA)",
-    "back": "Device-related deaths and serious injuries must be reported; keep the device for investigation."
+    "back": "Device-related deaths and serious injuries must be reported; keep the device for investigation.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0018",
@@ -141,7 +158,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "Defective equipment",
-    "back": "Replace with a working unit; tag the faulty one; report to biomedical engineering."
+    "back": "Replace with a working unit; tag the faulty one; report to biomedical engineering.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0019",
@@ -149,7 +167,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "Failed or aborted sterilizer cycle",
-    "back": "Load is not sterile: do not use; reprocess; check the sterilizer."
+    "back": "Load is not sterile: do not use; reprocess; check the sterilizer.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0020",
@@ -157,7 +176,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "Wet packs",
-    "back": "Contaminated. Causes: overloading, heavy metal sets, poor drying, sterilizer faults."
+    "back": "Contaminated. Causes: overloading, heavy metal sets, poor drying, sterilizer faults.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0021",
@@ -165,7 +185,8 @@
     "subtopic": "II.B.2",
     "kind": "term",
     "front": "Spaulding: semicritical item",
-    "back": "Contacts mucous membranes or non-intact skin → at least high-level disinfection (e.g. flexible endoscopes)."
+    "back": "Contacts mucous membranes or non-intact skin → at least high-level disinfection (e.g. flexible endoscopes).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0022",
@@ -173,7 +194,8 @@
     "subtopic": "II.B.2",
     "kind": "term",
     "front": "Spaulding: noncritical item",
-    "back": "Contacts intact skin only → low- or intermediate-level disinfection (BP cuffs, positioning devices)."
+    "back": "Contacts intact skin only → low- or intermediate-level disinfection (BP cuffs, positioning devices).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0023",
@@ -181,7 +203,8 @@
     "subtopic": "II.B.2",
     "kind": "term",
     "front": "High-level disinfection (HLD)",
-    "back": "Kills all microorganisms except high numbers of bacterial spores."
+    "back": "Kills all microorganisms except high numbers of bacterial spores.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0024",
@@ -189,7 +212,8 @@
     "subtopic": "II.B.2",
     "kind": "term",
     "front": "Intermediate-level disinfectant",
-    "back": "Tuberculocidal: kills mycobacteria, vegetative bacteria, most viruses and fungi."
+    "back": "Tuberculocidal: kills mycobacteria, vegetative bacteria, most viruses and fungi.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0025",
@@ -197,7 +221,8 @@
     "subtopic": "II.B.2",
     "kind": "term",
     "front": "Low-level disinfectant",
-    "back": "Kills vegetative bacteria and some viruses and fungi; not mycobacteria or spores."
+    "back": "Kills vegetative bacteria and some viruses and fungi; not mycobacteria or spores.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0026",
@@ -205,7 +230,8 @@
     "subtopic": "II.B.2",
     "kind": "drug",
     "front": "Glutaraldehyde",
-    "back": "HLD (sterilant only with ~10 h immersion). Irritating fumes: covered container, ventilation, PPE; test MEC before each use."
+    "back": "HLD (sterilant only with ~10 h immersion). Irritating fumes: covered container, ventilation, PPE; test MEC before each use.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0027",
@@ -213,7 +239,8 @@
     "subtopic": "II.B.2",
     "kind": "drug",
     "front": "Ortho-phthalaldehyde (OPA)",
-    "back": "HLD that stains skin and protein gray; rinse devices thoroughly."
+    "back": "HLD that stains skin and protein gray; rinse devices thoroughly.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0028",
@@ -221,7 +248,8 @@
     "subtopic": "II.B.2",
     "kind": "term",
     "front": "Minimum effective concentration (MEC)",
-    "back": "Test-strip check of a reusable HLD before each use; discard if it fails."
+    "back": "Test-strip check of a reusable HLD before each use; discard if it fails.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0029",
@@ -229,7 +257,8 @@
     "subtopic": "II.B.2",
     "kind": "fact",
     "front": "Point-of-use care",
-    "back": "Wipe instruments with sterile water (not saline); flush lumens; keep soil moist."
+    "back": "Wipe instruments with sterile water (not saline); flush lumens; keep soil moist.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0030",
@@ -237,7 +266,8 @@
     "subtopic": "II.B.2",
     "kind": "fact",
     "front": "Saline and instruments",
-    "back": "Saline corrodes and pits stainless steel."
+    "back": "Saline corrodes and pits stainless steel.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0031",
@@ -245,7 +275,8 @@
     "subtopic": "II.B.2",
     "kind": "fact",
     "front": "Decontamination PPE",
-    "back": "Fluid-resistant gown, heavy-duty gloves, face and eye protection."
+    "back": "Fluid-resistant gown, heavy-duty gloves, face and eye protection.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0032",
@@ -253,7 +284,8 @@
     "subtopic": "II.B.2",
     "kind": "fact",
     "front": "Decontamination room pressure",
-    "back": "Negative pressure; one-way flow dirty → clean → sterile."
+    "back": "Negative pressure; one-way flow dirty → clean → sterile.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0033",
@@ -261,7 +293,8 @@
     "subtopic": "II.B.2",
     "kind": "fact",
     "front": "Manual cleaning",
-    "back": "Brush below the water surface (no aerosols); soft brushes; never steel wool."
+    "back": "Brush below the water surface (no aerosols); soft brushes; never steel wool.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0034",
@@ -269,7 +302,8 @@
     "subtopic": "II.B.2",
     "kind": "term",
     "front": "Ultrasonic cleaner",
-    "back": "Cavitation removes fine debris from serrations and box locks; after gross cleaning; lid closed; don’t mix dissimilar metals."
+    "back": "Cavitation removes fine debris from serrations and box locks; after gross cleaning; lid closed; don’t mix dissimilar metals.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0035",
@@ -277,7 +311,8 @@
     "subtopic": "II.B.2",
     "kind": "term",
     "front": "Washer-disinfector",
-    "back": "Automated cleaning + thermal disinfection; does not sterilize."
+    "back": "Automated cleaning + thermal disinfection; does not sterilize.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0036",
@@ -285,7 +320,8 @@
     "subtopic": "II.B.2",
     "kind": "term",
     "front": "Instrument milk",
-    "back": "Water-soluble lubricant for hinges; never oil or silicone (blocks steam)."
+    "back": "Water-soluble lubricant for hinges; never oil or silicone (blocks steam).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0037",
@@ -293,7 +329,8 @@
     "subtopic": "II.B.2",
     "kind": "fact",
     "front": "Flexible endoscope before immersion",
-    "back": "Leak test."
+    "back": "Leak test.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0038",
@@ -301,7 +338,8 @@
     "subtopic": "II.B.2",
     "kind": "fact",
     "front": "Prions (CJD)",
-    "back": "Resist standard processing; follow the facility CJD protocol (disposables or special cycles)."
+    "back": "Resist standard processing; follow the facility CJD protocol (disposables or special cycles).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0039",
@@ -309,7 +347,8 @@
     "subtopic": "II.B.2",
     "kind": "fact",
     "front": "Disinfectant contact time",
-    "back": "Surface must stay wet for the label time to kill the listed organisms."
+    "back": "Surface must stay wet for the label time to kill the listed organisms.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0040",
@@ -317,7 +356,8 @@
     "subtopic": "II.B.2",
     "kind": "fact",
     "front": "C. difficile room cleaning",
-    "back": "Sporicidal disinfectant (often bleach-based)."
+    "back": "Sporicidal disinfectant (often bleach-based).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0041",
@@ -325,7 +365,8 @@
     "subtopic": "II.B.2",
     "kind": "fact",
     "front": "Terminal cleaning",
-    "back": "At the end of each day the room is used."
+    "back": "At the end of each day the room is used.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0042",
@@ -333,7 +374,8 @@
     "subtopic": "II.B.2",
     "kind": "fact",
     "front": "Between-case cleaning",
-    "back": "Same for every patient (standard precautions): patient-zone surfaces and spills with a registered disinfectant."
+    "back": "Same for every patient (standard precautions): patient-zone surfaces and spills with a registered disinfectant.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0043",
@@ -341,7 +383,8 @@
     "subtopic": "II.B.3",
     "kind": "term",
     "front": "Enzymatic cleaner",
-    "back": "Breaks down organic soil: protease (protein, blood), lipase (fat), amylase (starch). Does not disinfect."
+    "back": "Breaks down organic soil: protease (protein, blood), lipase (fat), amylase (starch). Does not disinfect.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0044",
@@ -349,7 +392,8 @@
     "subtopic": "II.B.3",
     "kind": "fact",
     "front": "Water temperature for the first rinse",
-    "back": "Cool to lukewarm: hot water coagulates protein onto instruments."
+    "back": "Cool to lukewarm: hot water coagulates protein onto instruments.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0045",
@@ -357,7 +401,8 @@
     "subtopic": "II.B.3",
     "kind": "fact",
     "front": "Enzymatic solution",
-    "back": "Dilution, temperature and soak time per IFU; changed after each use."
+    "back": "Dilution, temperature and soak time per IFU; changed after each use.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0046",
@@ -365,7 +410,8 @@
     "subtopic": "II.B.3",
     "kind": "fact",
     "front": "Order of processing",
-    "back": "Clean → inspect → package → sterilize → store."
+    "back": "Clean → inspect → package → sterilize → store.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0047",
@@ -373,7 +419,8 @@
     "subtopic": "II.B.4",
     "kind": "fact",
     "front": "Instruments into a basin at the end of a case",
-    "back": "Sterile water or enzymatic product, never saline; heavy on the bottom, delicate separate."
+    "back": "Sterile water or enzymatic product, never saline; heavy on the bottom, delicate separate.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0048",
@@ -381,7 +428,8 @@
     "subtopic": "II.B.4",
     "kind": "fact",
     "front": "Light cables after a case",
-    "back": "Coil loosely in large loops."
+    "back": "Coil loosely in large loops.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0049",
@@ -389,7 +437,8 @@
     "subtopic": "II.B.4",
     "kind": "fact",
     "front": "Disposable sharps",
-    "back": "Removed into a sharps container by the user at point of use."
+    "back": "Removed into a sharps container by the user at point of use.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0050",
@@ -397,7 +446,8 @@
     "subtopic": "II.B.5",
     "kind": "fact",
     "front": "Transporting contaminated items",
-    "back": "Closed, leak-proof, puncture-resistant container with a biohazard label; soiled route."
+    "back": "Closed, leak-proof, puncture-resistant container with a biohazard label; soiled route.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0051",
@@ -405,7 +455,8 @@
     "subtopic": "II.B.5",
     "kind": "fact",
     "front": "Keeping soil moist in transport",
-    "back": "Towel moistened with water or an enzymatic foam or spray."
+    "back": "Towel moistened with water or an enzymatic foam or spray.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0052",
@@ -413,7 +464,8 @@
     "subtopic": "II.B.5",
     "kind": "fact",
     "front": "Soiled case carts",
-    "back": "Cleaned and disinfected before reuse for clean supplies."
+    "back": "Cleaned and disinfected before reuse for clean supplies.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0053",
@@ -421,7 +473,8 @@
     "subtopic": "II.B.6",
     "kind": "fact",
     "front": "Inspecting instruments",
-    "back": "Lighted magnification; check serrations, box locks, lumens, tips, alignment, ratchets."
+    "back": "Lighted magnification; check serrations, box locks, lumens, tips, alignment, ratchets.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0054",
@@ -429,7 +482,8 @@
     "subtopic": "II.B.6",
     "kind": "fact",
     "front": "Testing scissors",
-    "back": "Cut the maker’s recommended test material with the tips."
+    "back": "Cut the maker’s recommended test material with the tips.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0055",
@@ -437,7 +491,8 @@
     "subtopic": "II.B.6",
     "kind": "fact",
     "front": "Testing a needle holder",
-    "back": "Clamp a suitable needle: it must not rotate."
+    "back": "Clamp a suitable needle: it must not rotate.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0056",
@@ -445,7 +500,8 @@
     "subtopic": "II.B.6",
     "kind": "fact",
     "front": "Stain or corrosion?",
-    "back": "Rub with an eraser: a stain rubs off; a remaining pit = corrosion (repair or replace)."
+    "back": "Rub with an eraser: a stain rubs off; a remaining pit = corrosion (repair or replace).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0057",
@@ -453,7 +509,8 @@
     "subtopic": "II.B.6",
     "kind": "term",
     "front": "Passivation layer",
-    "back": "Protective chromium-oxide film on stainless steel; damaged by abrasives and harsh chemicals."
+    "back": "Protective chromium-oxide film on stainless steel; damaged by abrasives and harsh chemicals.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0058",
@@ -461,7 +518,8 @@
     "subtopic": "II.B.6",
     "kind": "fact",
     "front": "Assembling ringed instruments",
-    "back": "Open and unlocked on a stringer."
+    "back": "Open and unlocked on a stringer.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0059",
@@ -469,7 +527,8 @@
     "subtopic": "II.B.6",
     "kind": "fact",
     "front": "Tray weight limit",
-    "back": "≤ 25 lb (11.3 kg) including the container."
+    "back": "≤ 25 lb (11.3 kg) including the container.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0060",
@@ -477,7 +536,8 @@
     "subtopic": "II.B.6",
     "kind": "fact",
     "front": "Internal chemical indicator placement",
-    "back": "Where the sterilant has most trouble reaching, usually the center of the tray."
+    "back": "Where the sterilant has most trouble reaching, usually the center of the tray.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0061",
@@ -485,7 +545,8 @@
     "subtopic": "II.B.6",
     "kind": "fact",
     "front": "Nesting basins",
-    "back": "Absorbent material between them, all facing the same way."
+    "back": "Absorbent material between them, all facing the same way.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0062",
@@ -493,7 +554,8 @@
     "subtopic": "II.B.6",
     "kind": "fact",
     "front": "Labeling packages",
-    "back": "On tape or a label with a felt-tip marker: contents, load number, date, initials. Never on the wrap."
+    "back": "On tape or a label with a felt-tip marker: contents, load number, date, initials. Never on the wrap.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0063",
@@ -501,7 +563,8 @@
     "subtopic": "II.B.6",
     "kind": "fact",
     "front": "Double peel pouch",
-    "back": "Inner pouch unfolded; paper faces paper."
+    "back": "Inner pouch unfolded; paper faces paper.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0064",
@@ -509,7 +572,8 @@
     "subtopic": "II.B.6",
     "kind": "fact",
     "front": "Sequential (double) wrap",
-    "back": "Barrier + aseptic opening: circulator opens the outer wrap, the inner stays sterile."
+    "back": "Barrier + aseptic opening: circulator opens the outer wrap, the inner stays sterile.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0065",
@@ -517,7 +581,8 @@
     "subtopic": "II.B.6",
     "kind": "fact",
     "front": "Rigid container checks",
-    "back": "Filters or valves, gaskets, latches, tamper-evident locks."
+    "back": "Filters or valves, gaskets, latches, tamper-evident locks.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0066",
@@ -525,7 +590,8 @@
     "subtopic": "II.B.6",
     "kind": "fact",
     "front": "Laparoscopic insulation damage",
-    "back": "Stray monopolar current burns outside the view; test insulation and remove damaged items."
+    "back": "Stray monopolar current burns outside the view; test insulation and remove damaged items.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0067",
@@ -533,7 +599,8 @@
     "subtopic": "II.B.7",
     "kind": "fact",
     "front": "Steam parameters",
-    "back": "Time, temperature, pressure, saturated steam (plus air removal)."
+    "back": "Time, temperature, pressure, saturated steam (plus air removal).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0068",
@@ -541,7 +608,8 @@
     "subtopic": "II.B.7",
     "kind": "term",
     "front": "Gravity-displacement sterilizer",
-    "back": "Steam enters at the top and pushes air down and out the drain."
+    "back": "Steam enters at the top and pushes air down and out the drain.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0069",
@@ -549,7 +617,8 @@
     "subtopic": "II.B.7",
     "kind": "term",
     "front": "Prevacuum (dynamic air removal) sterilizer",
-    "back": "Vacuum pump removes air → faster, better steam penetration."
+    "back": "Vacuum pump removes air → faster, better steam penetration.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0070",
@@ -557,7 +626,8 @@
     "subtopic": "II.B.7",
     "kind": "fact",
     "front": "Common prevacuum cycle",
-    "back": "132 °C (270 °F) for 4 minutes for wrapped instruments, plus drying (follow the IFU)."
+    "back": "132 °C (270 °F) for 4 minutes for wrapped instruments, plus drying (follow the IFU).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0071",
@@ -565,7 +635,8 @@
     "subtopic": "II.B.7",
     "kind": "fact",
     "front": "Steam cycle phases",
-    "back": "Conditioning (air removal) → exposure → exhaust → drying."
+    "back": "Conditioning (air removal) → exposure → exhaust → drying.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0072",
@@ -573,7 +644,8 @@
     "subtopic": "II.B.7",
     "kind": "term",
     "front": "IUSS",
-    "back": "Immediate-use steam sterilization: urgent need only; closed IUSS container; used at once; not for implants (except documented emergency)."
+    "back": "Immediate-use steam sterilization: urgent need only; closed IUSS container; used at once; not for implants (except documented emergency).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0073",
@@ -581,7 +653,8 @@
     "subtopic": "II.B.7",
     "kind": "fact",
     "front": "Loading a steam sterilizer",
-    "back": "Heavy trays low, linen above; peel pouches on edge, paper-to-plastic; basins tilted; no overloading."
+    "back": "Heavy trays low, linen above; peel pouches on edge, paper-to-plastic; basins tilted; no overloading.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0074",
@@ -589,7 +662,8 @@
     "subtopic": "II.B.7",
     "kind": "fact",
     "front": "After a steam cycle",
-    "back": "Let packs cool on racks away from cold surfaces and vents before handling."
+    "back": "Let packs cool on racks away from cold surfaces and vents before handling.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0075",
@@ -597,7 +671,8 @@
     "subtopic": "II.B.7",
     "kind": "fact",
     "front": "Biological indicator frequency (steam)",
-    "back": "At least weekly (preferably daily) and in every implant load."
+    "back": "At least weekly (preferably daily) and in every implant load.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0076",
@@ -605,7 +680,8 @@
     "subtopic": "II.B.7",
     "kind": "fact",
     "front": "Implant loads",
-    "back": "Quarantined until the BI is negative (early release only in a documented emergency with a Class 5 integrator)."
+    "back": "Quarantined until the BI is negative (early release only in a documented emergency with a Class 5 integrator).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0077",
@@ -613,7 +689,8 @@
     "subtopic": "II.B.7",
     "kind": "fact",
     "front": "Positive BI",
-    "back": "Recall items back to the last negative BI; take the sterilizer out of service; investigate."
+    "back": "Recall items back to the last negative BI; take the sterilizer out of service; investigate.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0078",
@@ -621,7 +698,8 @@
     "subtopic": "II.B.7",
     "kind": "term",
     "front": "Control BI",
-    "back": "Unexposed BI from the same lot: must grow, proving spores and incubation were valid."
+    "back": "Unexposed BI from the same lot: must grow, proving spores and incubation were valid.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0079",
@@ -629,7 +707,8 @@
     "subtopic": "II.B.7",
     "kind": "term",
     "front": "Process challenge device (PCD)",
-    "back": "Test pack that challenges the cycle and holds the indicator."
+    "back": "Test pack that challenges the cycle and holds the indicator.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0080",
@@ -637,7 +716,8 @@
     "subtopic": "II.B.7",
     "kind": "term",
     "front": "Physical monitors",
-    "back": "Printouts and gauges: time, temperature, pressure for every cycle."
+    "back": "Printouts and gauges: time, temperature, pressure for every cycle.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0081",
@@ -645,7 +725,8 @@
     "subtopic": "II.B.7",
     "kind": "fact",
     "front": "Chemical indicator classes",
-    "back": "1 process · 2 specific test (Bowie-Dick) · 3 single-variable · 4 multivariable · 5 integrating · 6 emulating."
+    "back": "1 process · 2 specific test (Bowie-Dick) · 3 single-variable · 4 multivariable · 5 integrating · 6 emulating.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0082",
@@ -653,7 +734,8 @@
     "subtopic": "II.B.7",
     "kind": "fact",
     "front": "Internal indicator not changed",
-    "back": "Do not use the tray; report it; return for reprocessing."
+    "back": "Do not use the tray; report it; return for reprocessing.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0083",
@@ -661,7 +743,8 @@
     "subtopic": "II.B.7",
     "kind": "term",
     "front": "Bacillus atrophaeus",
-    "back": "BI organism for ethylene oxide and dry heat."
+    "back": "BI organism for ethylene oxide and dry heat.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0084",
@@ -669,7 +752,8 @@
     "subtopic": "II.B.7",
     "kind": "term",
     "front": "Ethylene oxide (EtO)",
-    "back": "Low-temp alkylating gas for heat/moisture-sensitive items. Toxic, carcinogenic, flammable. Needs aeration."
+    "back": "Low-temp alkylating gas for heat/moisture-sensitive items. Toxic, carcinogenic, flammable. Needs aeration.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0085",
@@ -677,7 +761,8 @@
     "subtopic": "II.B.7",
     "kind": "term",
     "front": "Hydrogen peroxide gas plasma",
-    "back": "Low temp, short cycle, leaves water and oxygen. No cellulose, no liquids; lumen limits; items dry."
+    "back": "Low temp, short cycle, leaves water and oxygen. No cellulose, no liquids; lumen limits; items dry.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0086",
@@ -685,7 +770,8 @@
     "subtopic": "II.B.7",
     "kind": "term",
     "front": "Peracetic acid system",
-    "back": "Low-temp liquid sterilant for immersible devices; used immediately, not stored."
+    "back": "Low-temp liquid sterilant for immersible devices; used immediately, not stored.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0087",
@@ -693,7 +779,8 @@
     "subtopic": "II.B.7",
     "kind": "term",
     "front": "Dry heat",
-    "back": "About 160 °C (320 °F) for 2 h; oils, powders, glass. Slow heat transfer."
+    "back": "About 160 °C (320 °F) for 2 h; oils, powders, glass. Slow heat transfer.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0088",
@@ -701,7 +788,8 @@
     "subtopic": "II.B.7",
     "kind": "fact",
     "front": "Load records",
-    "back": "Sterilizer, cycle number, date, contents, operator: allow recalls."
+    "back": "Sterilizer, cycle number, date, contents, operator: allow recalls.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0089",
@@ -709,7 +797,8 @@
     "subtopic": "II.B.8",
     "kind": "fact",
     "front": "Unopened, intact supplies after a case",
-    "back": "Inspect and return to stock (unless isolation policy says discard)."
+    "back": "Inspect and return to stock (unless isolation policy says discard).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0090",
@@ -717,7 +806,8 @@
     "subtopic": "II.B.8",
     "kind": "fact",
     "front": "Opened but unused single-use item",
-    "back": "Discard or send to an FDA-approved reprocessor; never resterilize in-house."
+    "back": "Discard or send to an FDA-registered third-party reprocessor; never resterilize in-house.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0091",
@@ -725,7 +815,8 @@
     "subtopic": "II.B.8",
     "kind": "fact",
     "front": "Opened but unused instrument set",
-    "back": "Fully reprocessed before reuse."
+    "back": "Fully reprocessed before reuse.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0092",
@@ -733,7 +824,8 @@
     "subtopic": "II.B.8",
     "kind": "term",
     "front": "Par level",
-    "back": "Set quantity of each supply kept on hand without overstocking."
+    "back": "Set quantity of each supply kept on hand without overstocking.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0093",
@@ -741,7 +833,8 @@
     "subtopic": "II.B.8",
     "kind": "fact",
     "front": "Where not to store sterile supplies",
-    "back": "Under sinks or near water pipes."
+    "back": "Under sinks or near water pipes.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0094",
@@ -749,7 +842,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "Insufflator low gas-supply alarm",
-    "back": "CO₂ cylinder nearly empty: change to the full spare."
+    "back": "CO₂ cylinder nearly empty: change to the full spare.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0095",
@@ -757,7 +851,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "Microscope light fails mid-case",
-    "back": "Switch to the built-in backup lamp."
+    "back": "Switch to the built-in backup lamp.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0096",
@@ -765,7 +860,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "Forced-air warmer blowing cold",
-    "back": "Check settings and connections; replace if still faulty. Never free-hose."
+    "back": "Check settings and connections; replace if still faulty. Never free-hose.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0097",
@@ -773,7 +869,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "Fluid warmer reading too hot",
-    "back": "Stop using it, remove the fluids, replace the unit."
+    "back": "Stop using it, remove the fluids, replace the unit.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0098",
@@ -781,7 +878,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "Smoke evacuator not clearing plume",
-    "back": "Saturated filter or blocked/disconnected tubing."
+    "back": "Saturated filter or blocked/disconnected tubing.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0099",
@@ -789,7 +887,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "Suction tip clogging with clots",
-    "back": "Clear with the stylet or by suctioning saline."
+    "back": "Clear with the stylet or by suctioning saline.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0100",
@@ -797,7 +896,8 @@
     "subtopic": "II.B.1",
     "kind": "fact",
     "front": "OR table won’t move",
-    "back": "Power or battery, and lock settings."
+    "back": "Power or battery, and lock settings.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0101",
@@ -805,7 +905,8 @@
     "subtopic": "II.B.2",
     "kind": "fact",
     "front": "After HLD of an endoscope",
-    "back": "Rinse thoroughly as directed: residue can cause chemical injury (e.g. colitis)."
+    "back": "Rinse thoroughly as directed: residue can cause chemical injury (e.g. colitis).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0102",
@@ -813,7 +914,8 @@
     "subtopic": "II.B.2",
     "kind": "fact",
     "front": "Hinged instruments at the end of a case",
-    "back": "Open box locks, disassemble, keep moist."
+    "back": "Open box locks, disassemble, keep moist.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0103",
@@ -821,7 +923,8 @@
     "subtopic": "II.B.2",
     "kind": "fact",
     "front": "Powered handpieces",
-    "back": "Clean per IFU; most must not be immersed or put in ultrasonic cleaners."
+    "back": "Clean per IFU; most must not be immersed or put in ultrasonic cleaners.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0104",
@@ -829,7 +932,8 @@
     "subtopic": "II.B.2",
     "kind": "fact",
     "front": "Blood-saturated linen",
-    "back": "Leak-proof bag labeled or colored for biohazard."
+    "back": "Leak-proof bag labeled or colored for biohazard.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0105",
@@ -837,7 +941,8 @@
     "subtopic": "II.B.3",
     "kind": "term",
     "front": "Lipase / amylase",
-    "back": "Enzymes that break down fats / starches."
+    "back": "Enzymes that break down fats / starches.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0106",
@@ -845,7 +950,8 @@
     "subtopic": "II.B.3",
     "kind": "fact",
     "front": "Over-soaking in enzymatic solution",
-    "back": "Soil may redeposit and finishes can be damaged; follow the label time."
+    "back": "Soil may redeposit and finishes can be damaged; follow the label time.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0107",
@@ -853,7 +959,8 @@
     "subtopic": "II.B.3",
     "kind": "fact",
     "front": "Lumened instruments in pre-cleaning",
-    "back": "Fill and flush the lumen so solution reaches inner surfaces."
+    "back": "Fill and flush the lumen so solution reaches inner surfaces.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0108",
@@ -861,7 +968,8 @@
     "subtopic": "II.B.4",
     "kind": "fact",
     "front": "Microsurgical instruments after use",
-    "back": "Kept separate in their own tray or holder; tips easily damaged."
+    "back": "Kept separate in their own tray or holder; tips easily damaged.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0109",
@@ -869,7 +977,8 @@
     "subtopic": "II.B.4",
     "kind": "fact",
     "front": "Laparoscope after the case",
-    "back": "Kept apart and protected; never under heavy instruments."
+    "back": "Kept apart and protected; never under heavy instruments.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0110",
@@ -877,7 +986,8 @@
     "subtopic": "II.B.5",
     "kind": "fact",
     "front": "Basin of bloody instruments, no container",
-    "back": "Get a proper closed container first; never carry open basins."
+    "back": "Get a proper closed container first; never carry open basins.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0111",
@@ -885,7 +995,8 @@
     "subtopic": "II.B.5",
     "kind": "fact",
     "front": "Soiled vs clean traffic",
-    "back": "Separate routes and elevators."
+    "back": "Separate routes and elevators.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0112",
@@ -893,7 +1004,8 @@
     "subtopic": "II.B.6",
     "kind": "fact",
     "front": "Sharp tips in a tray",
-    "back": "Tip protectors approved for the sterilization method."
+    "back": "Tip protectors approved for the sterilization method.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0113",
@@ -901,7 +1013,8 @@
     "subtopic": "II.B.6",
     "kind": "fact",
     "front": "Instruments that come apart",
-    "back": "Disassemble per IFU so sterilant reaches all surfaces."
+    "back": "Disassemble per IFU so sterilant reaches all surfaces.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0114",
@@ -909,7 +1022,8 @@
     "subtopic": "II.B.6",
     "kind": "fact",
     "front": "Power equipment check",
-    "back": "Run it; inspect cord or battery and attachments."
+    "back": "Run it; inspect cord or battery and attachments.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0115",
@@ -917,7 +1031,8 @@
     "subtopic": "II.B.6",
     "kind": "fact",
     "front": "Delicate scope in a mixed tray",
-    "back": "Secure in its own holder away from heavy instruments."
+    "back": "Secure in its own holder away from heavy instruments.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0116",
@@ -925,7 +1040,8 @@
     "subtopic": "II.B.7",
     "kind": "fact",
     "front": "Bowie-Dick failure",
-    "back": "Non-uniform color (pale center) = trapped air; sterilizer out of service."
+    "back": "Non-uniform color (pale center) = trapped air; sterilizer out of service.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0117",
@@ -933,7 +1049,8 @@
     "subtopic": "II.B.7",
     "kind": "fact",
     "front": "Superheated steam",
-    "back": "Too dry: transfers heat poorly, sterilizes less well."
+    "back": "Too dry: transfers heat poorly, sterilizes less well.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0118",
@@ -941,7 +1058,8 @@
     "subtopic": "II.B.7",
     "kind": "fact",
     "front": "Basins in a steam load",
-    "back": "Sterilized empty, with absorbent material between nested basins."
+    "back": "Sterilized empty, with absorbent material between nested basins.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0119",
@@ -949,7 +1067,8 @@
     "subtopic": "II.B.7",
     "kind": "fact",
     "front": "Device IFU vs department cycle",
-    "back": "Always use a cycle that meets the device maker’s validated parameters."
+    "back": "Always use a cycle that meets the device maker’s validated parameters.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-F-0120",
@@ -957,6 +1076,7 @@
     "subtopic": "II.B.7",
     "kind": "fact",
     "front": "Glutaraldehyde as a sterilant",
-    "back": "Only with prolonged immersion (about 10 h per label)."
+    "back": "Only with prolonged immersion (about 10 h per label).",
+    "reviewed": "2026-12-05"
   }
 ]

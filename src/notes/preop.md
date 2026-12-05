@@ -1,3 +1,4 @@
+<!-- reviewed: 2026-12-05 -->
 # Preoperative Care
 
 > **On the exam:** about **19 of 150** scored questions (ECO I.A). Expect "what do you do first / next" scenarios about getting the room, the patient and the sterile field ready: package checks, scrubbing, gowning and gloving, positioning, prep and draping, and the time out.
@@ -57,7 +58,7 @@
 | Air exchanges | **≥ 20 per hour**, ≥ 4 of fresh air |
 | Before the first case | **Damp dust** horizontal surfaces, lights and furniture |
 
-- **Traffic areas:** **unrestricted** (street clothes: locker room, desk) → **semi-restricted** (scrubs and head cover: corridors, sterile core) → **restricted** (scrubs, head cover **and mask**: ORs with open sterile supplies).
+- **Traffic areas:** **unrestricted** (street clothes: locker room, desk) → **semi-restricted** (scrubs and head cover: corridors, clean and sterile supply storerooms) → **restricted** (scrubs, head cover **and mask**: ORs with open sterile supplies).
 - **Negative-pressure** rooms contain **airborne** infections (TB).
 - A room that is **too warm** makes staff sweat onto the field.
 - **Case cart:** check it against the pick list and preference card **before** the case. **Emergency C-section** packs stay ready in the OB OR.
@@ -78,7 +79,7 @@
 - Cuff on the **proximal limb over smooth, wrinkle-free padding**, applied **before the prep**.
 - Exsanguinate with an **Esmarch** bandage (distal → proximal).
 - Keep **prep solution from pooling under the cuff** (chemical burn).
-- **Tourniquet time** is tracked and the surgeon told at intervals (often **every hour**).
+- **Tourniquet time** is tracked by the circulator; the surgeon is told at about **1 hour** and at regular intervals after that (commonly every 15–30 minutes).
 
 ### Warming and DVT prevention
 

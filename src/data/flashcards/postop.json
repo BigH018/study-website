@@ -5,7 +5,8 @@
     "subtopic": "I.C.5",
     "kind": "term",
     "front": "Quantitative blood loss (QBL)",
-    "back": "Measured blood loss: weigh sponges (1 g ≈ 1 mL after subtracting dry weight), plus suction volume minus irrigation (and amniotic fluid in OB)."
+    "back": "Measured blood loss: weigh sponges (1 g ≈ 1 mL after subtracting dry weight), plus suction volume minus irrigation (and amniotic fluid in OB).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0002",
@@ -13,7 +14,8 @@
     "subtopic": "I.C.1",
     "kind": "procedure",
     "front": "Removing drapes",
-    "back": "Roll the soiled side inward and away from the incision while the dressing is held in place."
+    "back": "Roll the soiled side inward and away from the incision while the dressing is held in place.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0003",
@@ -21,7 +23,8 @@
     "subtopic": "I.C.8",
     "kind": "fact",
     "front": "Where do used blades and needles go?",
-    "back": "Into a puncture-resistant, labelled sharps container at point of use. Never into red bags or regular trash."
+    "back": "Into a puncture-resistant, labelled sharps container at point of use. Never into red bags or regular trash.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0004",
@@ -29,7 +32,8 @@
     "subtopic": "I.C.1",
     "kind": "fact",
     "front": "When drapes come off",
-    "back": "After the dressing is applied and the final count is correct."
+    "back": "After the dressing is applied and the final count is correct.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0005",
@@ -37,7 +41,8 @@
     "subtopic": "I.C.1",
     "kind": "fact",
     "front": "Protecting the dressing",
-    "back": "Hold it in place and peel the drapes away from it."
+    "back": "Hold it in place and peel the drapes away from it.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0006",
@@ -45,7 +50,8 @@
     "subtopic": "I.C.1",
     "kind": "fact",
     "front": "Sterile setup at the end of a case",
-    "back": "Kept intact until the patient leaves the room (emergency re-entry)."
+    "back": "Kept intact until the patient leaves the room (emergency re-entry).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0007",
@@ -53,7 +59,8 @@
     "subtopic": "I.C.1",
     "kind": "fact",
     "front": "Adhesive incise drape removal",
-    "back": "Slowly, low to the skin, supporting the skin."
+    "back": "Slowly, low to the skin, supporting the skin.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0008",
@@ -61,7 +68,8 @@
     "subtopic": "I.C.1",
     "kind": "fact",
     "front": "Before removing drapes",
-    "back": "Clear sharps and devices attached to the drapes (ESU pencil, suction)."
+    "back": "Clear sharps and devices attached to the drapes (ESU pencil, suction).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0009",
@@ -69,7 +77,8 @@
     "subtopic": "I.C.2",
     "kind": "fact",
     "front": "Cleaning the patient after surgery",
-    "back": "Warm, moist cloths to remove blood and prep; pat dry; clean gown and warm blankets."
+    "back": "Warm, moist cloths to remove blood and prep; pat dry; clean gown and warm blankets.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0010",
@@ -77,7 +86,8 @@
     "subtopic": "I.C.2",
     "kind": "fact",
     "front": "Skin check during postop cleaning",
-    "back": "Look for ESU burns, pressure injuries, blisters, rashes, prep burns."
+    "back": "Look for ESU burns, pressure injuries, blisters, rashes, prep burns.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0011",
@@ -85,7 +95,8 @@
     "subtopic": "I.C.2",
     "kind": "fact",
     "front": "Tape on fragile skin",
-    "back": "Peel slowly and low with skin support, or use an adhesive remover."
+    "back": "Peel slowly and low with skin support, or use an adhesive remover.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0012",
@@ -93,7 +104,8 @@
     "subtopic": "I.C.2",
     "kind": "fact",
     "front": "After lithotomy",
-    "back": "Clean and dry the perineum; pad if needed; protect dignity."
+    "back": "Clean and dry the perineum; pad if needed; protect dignity.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0013",
@@ -101,7 +113,8 @@
     "subtopic": "I.C.3",
     "kind": "fact",
     "front": "Bleeding through the dressing",
-    "back": "Tell the surgeon at once, before the patient leaves the OR."
+    "back": "Tell the surgeon at once, before the patient leaves the OR.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0014",
@@ -109,7 +122,8 @@
     "subtopic": "I.C.3",
     "kind": "term",
     "front": "Hematoma",
-    "back": "Collection of blood under the skin: a growing, tense swelling. Report it."
+    "back": "Collection of blood under the skin: a growing, tense swelling. Report it.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0015",
@@ -117,7 +131,8 @@
     "subtopic": "I.C.3",
     "kind": "fact",
     "front": "Hives + falling BP at the end of a case",
-    "back": "Possible anaphylaxis (latex, drug): emergency."
+    "back": "Possible anaphylaxis (latex, drug): emergency.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0016",
@@ -125,7 +140,8 @@
     "subtopic": "I.C.3",
     "kind": "fact",
     "front": "After tourniquet release",
-    "back": "Report a limb that stays pale, cold or pulseless."
+    "back": "Report a limb that stays pale, cold or pulseless.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0017",
@@ -133,7 +149,8 @@
     "subtopic": "I.C.3",
     "kind": "fact",
     "front": "Blister under pooled prep solution",
-    "back": "Chemical burn: report and document."
+    "back": "Chemical burn: report and document.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0018",
@@ -141,7 +158,8 @@
     "subtopic": "I.C.3",
     "kind": "fact",
     "front": "Bloody urine after pelvic surgery",
-    "back": "Possible bladder or ureter injury: report."
+    "back": "Possible bladder or ureter injury: report.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0019",
@@ -149,7 +167,8 @@
     "subtopic": "I.C.3",
     "kind": "term",
     "front": "Postop hypothermia",
-    "back": "Core temperature < 36 °C (96.8 °F): report and actively warm."
+    "back": "Core temperature < 36 °C (96.8 °F): report and actively warm.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0020",
@@ -157,7 +176,8 @@
     "subtopic": "I.C.3",
     "kind": "fact",
     "front": "Who to report abnormal findings to",
-    "back": "The surgeon and the circulator; findings are documented."
+    "back": "The surgeon and the circulator; findings are documented.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0021",
@@ -165,7 +185,8 @@
     "subtopic": "I.C.4",
     "kind": "fact",
     "front": "Local anesthetic total",
-    "back": "Reported and recorded: maximum safe doses (toxicity)."
+    "back": "Reported and recorded, because local anesthetics have maximum safe doses (risk of systemic toxicity).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0022",
@@ -173,7 +194,8 @@
     "subtopic": "I.C.4",
     "kind": "fact",
     "front": "Irrigation total",
-    "back": "Reported so it can be subtracted from suction when calculating blood loss."
+    "back": "Reported so it can be subtracted from suction when calculating blood loss.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0023",
@@ -181,7 +203,8 @@
     "subtopic": "I.C.4",
     "kind": "term",
     "front": "Hysteroscopy fluid deficit",
-    "back": "Fluid in minus fluid out; absorption can cause overload and low sodium."
+    "back": "Fluid in minus fluid out; absorption can cause overload and low sodium.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0024",
@@ -189,7 +212,8 @@
     "subtopic": "I.C.4",
     "kind": "term",
     "front": "TURP syndrome",
-    "back": "Absorbed irrigation → fluid overload and electrolyte problems."
+    "back": "Absorbed irrigation → fluid overload and electrolyte problems.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0025",
@@ -197,7 +221,8 @@
     "subtopic": "I.C.4",
     "kind": "fact",
     "front": "Drug used on the field",
-    "back": "Amount received − amount left = amount used; the circulator documents it."
+    "back": "Amount received − amount left = amount used; the circulator documents it.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0026",
@@ -205,7 +230,8 @@
     "subtopic": "I.C.4",
     "kind": "fact",
     "front": "Contrast media",
-    "back": "Total recorded: kidney effects and allergic reactions."
+    "back": "Total recorded: kidney effects and allergic reactions.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0027",
@@ -213,7 +239,8 @@
     "subtopic": "I.C.5",
     "kind": "fact",
     "front": "QBL from sponges",
-    "back": "Wet weight − dry weight (g) ≈ mL of blood."
+    "back": "Wet weight − dry weight (g) ≈ mL of blood.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0028",
@@ -221,7 +248,8 @@
     "subtopic": "I.C.5",
     "kind": "fact",
     "front": "QBL from suction",
-    "back": "Canister volume − irrigation used."
+    "back": "Canister volume − irrigation used.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0029",
@@ -229,7 +257,8 @@
     "subtopic": "I.C.5",
     "kind": "fact",
     "front": "QBL in cesarean delivery",
-    "back": "Suction amniotic fluid separately before the placenta."
+    "back": "Suction amniotic fluid separately before the placenta.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0030",
@@ -237,7 +266,8 @@
     "subtopic": "I.C.5",
     "kind": "fact",
     "front": "Why QBL, not visual estimate",
-    "back": "Measuring is more accurate; eyeballing often underestimates large losses."
+    "back": "Measuring is more accurate; eyeballing often underestimates large losses.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0031",
@@ -245,7 +275,8 @@
     "subtopic": "I.C.6",
     "kind": "fact",
     "front": "Returning a patient to supine",
-    "back": "Slowly, to avoid hypotension and joint or nerve strain."
+    "back": "Slowly, to avoid hypotension and joint or nerve strain.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0032",
@@ -253,7 +284,8 @@
     "subtopic": "I.C.6",
     "kind": "fact",
     "front": "Removing positioning devices",
-    "back": "Inspect the skin underneath; enough staff to turn safely."
+    "back": "Inspect the skin underneath; enough staff to turn safely.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0033",
@@ -261,7 +293,8 @@
     "subtopic": "I.C.6",
     "kind": "term",
     "front": "Abduction pillow",
-    "back": "Between the legs after posterior hip arthroplasty to help prevent dislocation."
+    "back": "Between the legs after posterior hip arthroplasty to help prevent dislocation.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0034",
@@ -269,7 +302,8 @@
     "subtopic": "I.C.6",
     "kind": "fact",
     "front": "Safety strap at the end of a case",
-    "back": "Removed just before transfer to the stretcher."
+    "back": "Removed just before transfer to the stretcher.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0035",
@@ -277,7 +311,8 @@
     "subtopic": "I.C.7",
     "kind": "fact",
     "front": "Lines and drains in transfer",
-    "back": "Gather and protect them; move them with the patient."
+    "back": "Gather and protect them; move them with the patient.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0036",
@@ -285,7 +320,8 @@
     "subtopic": "I.C.7",
     "kind": "fact",
     "front": "Urinary drainage bag",
-    "back": "Below bladder level."
+    "back": "Below bladder level.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0037",
@@ -293,7 +329,8 @@
     "subtopic": "I.C.7",
     "kind": "fact",
     "front": "After moving to the stretcher",
-    "back": "Side rails up, warm blankets, never left alone."
+    "back": "Side rails up, warm blankets, never left alone.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0038",
@@ -301,7 +338,8 @@
     "subtopic": "I.C.7",
     "kind": "fact",
     "front": "Prone patient to stretcher",
-    "back": "Log-roll supine onto the stretcher with the spine aligned."
+    "back": "Log-roll supine onto the stretcher with the spine aligned.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0039",
@@ -309,7 +347,8 @@
     "subtopic": "I.C.7",
     "kind": "fact",
     "front": "External fixator",
-    "back": "Support the limb and frame together; never lift by the frame."
+    "back": "Support the limb and frame together; never lift by the frame.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0040",
@@ -317,7 +356,8 @@
     "subtopic": "I.C.7",
     "kind": "fact",
     "front": "PACU handoff",
-    "back": "Given by anesthesia and the circulator."
+    "back": "Given by anesthesia and the circulator.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0041",
@@ -325,7 +365,8 @@
     "subtopic": "I.C.8",
     "kind": "fact",
     "front": "Sharps container fill level",
-    "back": "Replace at the fill line (about three-quarters full)."
+    "back": "Replace at the fill line (about three-quarters full).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0042",
@@ -333,7 +374,8 @@
     "subtopic": "I.C.8",
     "kind": "fact",
     "front": "Recapping needles",
-    "back": "Never two-handed: one-handed scoop or a safety device."
+    "back": "Never two-handed: one-handed scoop or a safety device.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0043",
@@ -341,7 +383,8 @@
     "subtopic": "I.C.8",
     "kind": "fact",
     "front": "Needlestick",
-    "back": "Wash with soap and water; report immediately."
+    "back": "Wash with soap and water; report immediately.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0044",
@@ -349,7 +392,8 @@
     "subtopic": "I.C.8",
     "kind": "fact",
     "front": "Broken ampules",
-    "back": "Sharps container."
+    "back": "Sharps container.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0045",
@@ -357,7 +401,8 @@
     "subtopic": "I.C.9",
     "kind": "term",
     "front": "Regulated medical waste (red bag)",
-    "back": "Items that would release blood or OPIM if squeezed."
+    "back": "Items that would release blood or OPIM if squeezed.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0046",
@@ -365,7 +410,8 @@
     "subtopic": "I.C.9",
     "kind": "fact",
     "front": "Clean paper wrappers",
-    "back": "Regular waste or recycling."
+    "back": "Regular waste or recycling.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0047",
@@ -373,7 +419,8 @@
     "subtopic": "I.C.9",
     "kind": "fact",
     "front": "Soiled linen",
-    "back": "Bag at the point of use; minimal handling; no shaking."
+    "back": "Bag at the point of use; minimal handling; no shaking.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0048",
@@ -381,7 +428,8 @@
     "subtopic": "I.C.9",
     "kind": "fact",
     "front": "Chemotherapy waste",
-    "back": "Designated hazardous drug containers."
+    "back": "Designated hazardous drug containers.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0049",
@@ -389,7 +437,8 @@
     "subtopic": "I.C.9",
     "kind": "fact",
     "front": "Suction fluid disposal",
-    "back": "Closed system or solidifier per policy."
+    "back": "Closed system or solidifier per policy.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0050",
@@ -397,7 +446,8 @@
     "subtopic": "I.C.10",
     "kind": "term",
     "front": "Debrief / sign-out",
-    "back": "End of case, before the patient leaves: procedure, counts, specimen labels, equipment problems, recovery concerns."
+    "back": "End of case, before the patient leaves: procedure, counts, specimen labels, equipment problems, recovery concerns.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0051",
@@ -405,7 +455,8 @@
     "subtopic": "I.C.10",
     "kind": "fact",
     "front": "Equipment problem noticed in a case",
-    "back": "Raise it at the debrief so it is fixed."
+    "back": "Raise it at the debrief so it is fixed.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0052",
@@ -413,7 +464,8 @@
     "subtopic": "I.C.10",
     "kind": "fact",
     "front": "Preference card differences",
-    "back": "Raise them at the debrief so the card is updated."
+    "back": "Raise them at the debrief so the card is updated.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0053",
@@ -421,7 +473,8 @@
     "subtopic": "I.C.10",
     "kind": "fact",
     "front": "Specimen labels at sign-out",
-    "back": "Read aloud: patient, specimen, side."
+    "back": "Read aloud: patient, specimen, side.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0054",
@@ -429,7 +482,8 @@
     "subtopic": "I.C.11",
     "kind": "fact",
     "front": "When turnover cleaning starts",
-    "back": "After the patient leaves the room."
+    "back": "After the patient leaves the room.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0055",
@@ -437,7 +491,8 @@
     "subtopic": "I.C.11",
     "kind": "fact",
     "front": "Turnover cleaning",
-    "back": "Patient-zone surfaces, floor around the table, spills, kick buckets; contact times kept."
+    "back": "Patient-zone surfaces, floor around the table, spills, kick buckets; contact times kept.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0056",
@@ -445,7 +500,8 @@
     "subtopic": "I.C.11",
     "kind": "fact",
     "front": "Turnover in a hurry",
-    "back": "Work fast but never skip steps or contact times."
+    "back": "Work fast but never skip steps or contact times.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0057",
@@ -453,7 +509,8 @@
     "subtopic": "I.C.12",
     "kind": "fact",
     "front": "Closed suction system",
-    "back": "Drained and rinsed at its docking station; less splash exposure."
+    "back": "Drained and rinsed at its docking station; less splash exposure.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0058",
@@ -461,7 +518,8 @@
     "subtopic": "I.C.12",
     "kind": "fact",
     "front": "Docking error",
-    "back": "Follow the IFU troubleshooting; report; never pour out by hand."
+    "back": "Follow the IFU troubleshooting; report; never pour out by hand.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0059",
@@ -469,7 +527,8 @@
     "subtopic": "I.C.13",
     "kind": "fact",
     "front": "Unopened, intact supplies",
-    "back": "Checked and returned to storage (unless isolation policy says no)."
+    "back": "Checked and returned to storage (unless isolation policy says no).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0060",
@@ -477,7 +536,8 @@
     "subtopic": "I.C.13",
     "kind": "fact",
     "front": "Dropped package",
-    "back": "Follow policy; if in doubt, not returned as sterile."
+    "back": "Follow policy; if in doubt, not returned as sterile.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0061",
@@ -485,7 +545,8 @@
     "subtopic": "I.C.14",
     "kind": "fact",
     "front": "Equipment OR staff wipe",
-    "back": "ESU, warmers, monitors, keyboards, cords near the patient."
+    "back": "ESU, warmers, monitors, keyboards, cords near the patient.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0062",
@@ -493,7 +554,8 @@
     "subtopic": "I.C.14",
     "kind": "fact",
     "front": "Electronics",
-    "back": "Approved disinfectant wipes; never spray liquid into them."
+    "back": "Approved disinfectant wipes; never spray liquid into them.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0063",
@@ -501,7 +563,8 @@
     "subtopic": "I.C.14",
     "kind": "fact",
     "front": "Anesthesia machine",
-    "back": "Cleaned between cases, usually by anesthesia staff per policy."
+    "back": "Cleaned between cases, usually by anesthesia staff per policy.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0064",
@@ -509,7 +572,8 @@
     "subtopic": "I.C.15",
     "kind": "fact",
     "front": "Robot console and video tower",
-    "back": "Wipe high-touch areas with products approved in the IFU."
+    "back": "Wipe high-touch areas with products approved in the IFU.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0065",
@@ -517,7 +581,8 @@
     "subtopic": "I.C.16",
     "kind": "fact",
     "front": "Resetting the room",
-    "back": "Clean linen, standard positioning items, new suction canister and tubing, standard layout."
+    "back": "Clean linen, standard positioning items, new suction canister and tubing, standard layout.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0066",
@@ -525,7 +590,8 @@
     "subtopic": "I.C.16",
     "kind": "fact",
     "front": "Before the next patient enters",
-    "back": "Cleaning complete and surfaces dry."
+    "back": "Cleaning complete and surfaces dry.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0067",
@@ -533,7 +599,8 @@
     "subtopic": "I.C.16",
     "kind": "fact",
     "front": "Next case needs special positioning",
-    "back": "Set out its positioning devices during reset."
+    "back": "Set out its positioning devices during reset.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0068",
@@ -541,7 +608,8 @@
     "subtopic": "I.C.17",
     "kind": "fact",
     "front": "Expired sterile item",
-    "back": "Removed from stock for reprocessing or disposal."
+    "back": "Removed from stock for reprocessing or disposal.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0069",
@@ -549,7 +617,8 @@
     "subtopic": "I.C.17",
     "kind": "fact",
     "front": "Torn wrapper in storage",
-    "back": "Reprocess and report the cause."
+    "back": "Reprocess and report the cause.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0070",
@@ -557,7 +626,8 @@
     "subtopic": "I.C.17",
     "kind": "fact",
     "front": "New stock",
-    "back": "Placed behind older stock (first in, first out)."
+    "back": "Placed behind older stock (first in, first out).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0071",
@@ -565,7 +635,8 @@
     "subtopic": "I.C.17",
     "kind": "fact",
     "front": "Low stock found",
-    "back": "Report early so it is reordered."
+    "back": "Report early so it is reordered.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0072",
@@ -573,7 +644,8 @@
     "subtopic": "I.C.18",
     "kind": "fact",
     "front": "End of the day",
-    "back": "Terminal cleaning, then restock and organize every room to par."
+    "back": "Terminal cleaning, then restock and organize every room to par.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0073",
@@ -581,7 +653,8 @@
     "subtopic": "I.C.18",
     "kind": "fact",
     "front": "Repeated midday shortage",
-    "back": "Report it so the par level is reviewed."
+    "back": "Report it so the par level is reviewed.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0074",
@@ -589,7 +662,8 @@
     "subtopic": "I.C.18",
     "kind": "fact",
     "front": "Heavy supplies",
-    "back": "Lower shelves."
+    "back": "Lower shelves.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0075",
@@ -597,7 +671,8 @@
     "subtopic": "I.C.5",
     "kind": "fact",
     "front": "Who totals QBL",
-    "back": "The circulator, using the scrub’s irrigation and sponge information."
+    "back": "The circulator, using the scrub’s irrigation and sponge information.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0076",
@@ -605,7 +680,8 @@
     "subtopic": "I.C.8",
     "kind": "fact",
     "front": "Disposable sharps from trays",
-    "back": "Removed by the user at the point of use, before decontamination."
+    "back": "Removed by the user at the point of use, before decontamination.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0077",
@@ -613,7 +689,8 @@
     "subtopic": "I.C.9",
     "kind": "fact",
     "front": "Waste bags",
-    "back": "Don’t overfill: they split and leak."
+    "back": "Don’t overfill: they split and leak.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0078",
@@ -621,7 +698,8 @@
     "subtopic": "I.C.10",
     "kind": "fact",
     "front": "Why everyone speaks at debrief",
-    "back": "Each person may have seen a risk the others missed."
+    "back": "Each person may have seen a risk the others missed.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0079",
@@ -629,7 +707,8 @@
     "subtopic": "I.C.2",
     "kind": "fact",
     "front": "Postop warming",
-    "back": "Clean gown and warm blankets before transfer; hypothermia raises bleeding, infection and cardiac risk."
+    "back": "Clean gown and warm blankets before transfer; hypothermia raises bleeding, infection and cardiac risk.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-F-0080",
@@ -637,6 +716,7 @@
     "subtopic": "I.C.4",
     "kind": "fact",
     "front": "Heparinized saline on the field",
-    "back": "Still a drug: the amount used is reported and recorded."
+    "back": "Still a drug: the amount used is reported and recorded.",
+    "reviewed": "2026-12-05"
   }
 ]

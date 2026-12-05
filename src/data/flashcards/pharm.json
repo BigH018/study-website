@@ -5,7 +5,8 @@
     "subtopic": "III.C.1.a",
     "kind": "drug",
     "front": "Dantrolene (Dantrium, Ryanodex)",
-    "back": "Skeletal muscle relaxant. The drug of choice for malignant hyperthermia."
+    "back": "Skeletal muscle relaxant. The drug of choice for malignant hyperthermia.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0002",
@@ -13,7 +14,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Protamine sulfate",
-    "back": "Heparin antagonist. Reverses heparin’s anticoagulant effect."
+    "back": "Heparin antagonist. Reverses heparin’s anticoagulant effect.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0003",
@@ -21,7 +23,8 @@
     "subtopic": "III.C.1.d",
     "kind": "fact",
     "front": "What does a 1% solution contain?",
-    "back": "1 g per 100 mL = 10 mg per mL."
+    "back": "1 g per 100 mL = 10 mg per mL.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0004",
@@ -29,7 +32,8 @@
     "subtopic": "III.C.1.a",
     "kind": "drug",
     "front": "Propofol (Diprivan)",
-    "back": "Milky-white IV induction and sedation agent; rapid onset; can lower BP."
+    "back": "Milky-white IV induction and sedation agent; rapid onset; can lower BP.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0005",
@@ -37,7 +41,8 @@
     "subtopic": "III.C.1.a",
     "kind": "drug",
     "front": "Etomidate (Amidate)",
-    "back": "IV induction agent chosen for cardiovascular stability."
+    "back": "IV induction agent chosen for cardiovascular stability.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0006",
@@ -45,7 +50,8 @@
     "subtopic": "III.C.1.a",
     "kind": "drug",
     "front": "Ketamine (Ketalar)",
-    "back": "Dissociative anesthetic; keeps airway reflexes; emergence hallucinations (quiet room)."
+    "back": "Dissociative anesthetic; keeps airway reflexes; emergence hallucinations (quiet room).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0007",
@@ -53,7 +59,8 @@
     "subtopic": "III.C.1.a",
     "kind": "drug",
     "front": "Midazolam (Versed)",
-    "back": "Benzodiazepine: anxiety relief, sedation, amnesia. Reversed by flumazenil."
+    "back": "Benzodiazepine: anxiety relief, sedation, amnesia. Reversed by flumazenil.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0008",
@@ -61,7 +68,8 @@
     "subtopic": "III.C.1.a",
     "kind": "drug",
     "front": "Fentanyl / morphine / hydromorphone",
-    "back": "Opioid analgesics. Reversed by naloxone."
+    "back": "Opioid analgesics. Reversed by naloxone.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0009",
@@ -69,7 +77,8 @@
     "subtopic": "III.C.1.a",
     "kind": "drug",
     "front": "Succinylcholine (Anectine)",
-    "back": "Depolarizing muscle relaxant: fast, fasciculations, MH trigger, raises K⁺."
+    "back": "Depolarizing muscle relaxant: fast, fasciculations, MH trigger, raises K⁺.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0010",
@@ -77,7 +86,8 @@
     "subtopic": "III.C.1.a",
     "kind": "drug",
     "front": "Rocuronium / vecuronium",
-    "back": "Nondepolarizing muscle relaxants. Reversed by sugammadex or neostigmine (+ glycopyrrolate)."
+    "back": "Nondepolarizing muscle relaxants. Reversed by sugammadex or neostigmine (+ glycopyrrolate).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0011",
@@ -85,7 +95,8 @@
     "subtopic": "III.C.1.a",
     "kind": "drug",
     "front": "Sugammadex (Bridion)",
-    "back": "Binds and reverses rocuronium and vecuronium."
+    "back": "Binds and reverses rocuronium and vecuronium.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0012",
@@ -93,7 +104,8 @@
     "subtopic": "III.C.1.a",
     "kind": "drug",
     "front": "Neostigmine",
-    "back": "Reverses nondepolarizing block; given with glycopyrrolate to prevent bradycardia."
+    "back": "Reverses nondepolarizing block; given with glycopyrrolate to prevent bradycardia.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0013",
@@ -101,7 +113,8 @@
     "subtopic": "III.C.1.a",
     "kind": "drug",
     "front": "Naloxone (Narcan)",
-    "back": "Opioid antagonist."
+    "back": "Opioid antagonist.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0014",
@@ -109,7 +122,8 @@
     "subtopic": "III.C.1.a",
     "kind": "drug",
     "front": "Flumazenil (Romazicon)",
-    "back": "Benzodiazepine antagonist."
+    "back": "Benzodiazepine antagonist.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0015",
@@ -117,7 +131,8 @@
     "subtopic": "III.C.1.a",
     "kind": "drug",
     "front": "Sevoflurane",
-    "back": "Volatile inhaled agent; used for mask induction (children); MH trigger."
+    "back": "Volatile inhaled agent; used for mask induction (children); MH trigger.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0016",
@@ -125,7 +140,8 @@
     "subtopic": "III.C.1.a",
     "kind": "drug",
     "front": "Desflurane / isoflurane",
-    "back": "Volatile inhaled agents for maintenance; MH triggers."
+    "back": "Volatile inhaled agents for maintenance; MH triggers.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0017",
@@ -133,7 +149,8 @@
     "subtopic": "III.C.1.a",
     "kind": "drug",
     "front": "Nitrous oxide",
-    "back": "Weak inhaled agent; supports combustion (fire risk); expands air spaces."
+    "back": "Weak inhaled agent; supports combustion (fire risk); expands air spaces.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0018",
@@ -141,7 +158,8 @@
     "subtopic": "III.C.1.a",
     "kind": "fact",
     "front": "Malignant hyperthermia triggers",
-    "back": "Volatile agents and succinylcholine."
+    "back": "Volatile agents and succinylcholine.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0019",
@@ -149,7 +167,8 @@
     "subtopic": "III.C.1.a",
     "kind": "fact",
     "front": "Early signs of MH",
-    "back": "Rising ETCO₂, tachycardia, masseter or general rigidity; high temperature is often late."
+    "back": "Rising ETCO₂, tachycardia, masseter or general rigidity; high temperature is often late.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0020",
@@ -157,7 +176,8 @@
     "subtopic": "III.C.1.a",
     "kind": "fact",
     "front": "MH response",
-    "back": "Stop triggers, call for help, 100% O₂, dantrolene, cool, treat acidosis and K⁺."
+    "back": "Stop triggers, call for help, 100% O₂, dantrolene, cool, treat acidosis and K⁺.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0021",
@@ -165,7 +185,8 @@
     "subtopic": "III.C.1.a",
     "kind": "drug",
     "front": "Atropine / glycopyrrolate",
-    "back": "Anticholinergics: treat bradycardia, reduce secretions."
+    "back": "Anticholinergics: treat bradycardia, reduce secretions.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0022",
@@ -173,7 +194,8 @@
     "subtopic": "III.C.1.a",
     "kind": "drug",
     "front": "Ondansetron (Zofran)",
-    "back": "Antiemetic for postoperative nausea and vomiting."
+    "back": "Antiemetic for postoperative nausea and vomiting.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0023",
@@ -181,7 +203,8 @@
     "subtopic": "III.C.1.a",
     "kind": "term",
     "front": "Phases of general anesthesia",
-    "back": "Induction → maintenance → emergence (quiet room at induction and emergence)."
+    "back": "Induction → maintenance → emergence (quiet room at induction and emergence).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0024",
@@ -189,7 +212,8 @@
     "subtopic": "III.C.1.a",
     "kind": "term",
     "front": "Cricoid (Sellick) pressure",
-    "back": "Pressure on the cricoid during rapid-sequence induction to reduce aspiration."
+    "back": "Pressure on the cricoid during rapid-sequence induction to reduce aspiration.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0025",
@@ -197,7 +221,8 @@
     "subtopic": "III.C.1.a",
     "kind": "term",
     "front": "Pseudocholinesterase deficiency",
-    "back": "Inherited; prolongs paralysis after succinylcholine."
+    "back": "Inherited; prolongs paralysis after succinylcholine.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0026",
@@ -205,7 +230,8 @@
     "subtopic": "III.C.1.b",
     "kind": "term",
     "front": "General anesthesia",
-    "back": "Unconscious, reflexes lost; airway managed (ETT or LMA)."
+    "back": "Unconscious, reflexes lost; airway managed (ETT or LMA).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0027",
@@ -213,7 +239,8 @@
     "subtopic": "III.C.1.b",
     "kind": "term",
     "front": "Spinal anesthesia",
-    "back": "Local anesthetic into the subarachnoid space (CSF), below L2. Fast onset."
+    "back": "Local anesthetic into the subarachnoid space (CSF), below L2. Fast onset.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0028",
@@ -221,7 +248,8 @@
     "subtopic": "III.C.1.b",
     "kind": "term",
     "front": "Epidural anesthesia",
-    "back": "Into the epidural space outside the dura; catheter for continuous dosing (labor)."
+    "back": "Into the epidural space outside the dura; catheter for continuous dosing (labor).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0029",
@@ -229,7 +257,8 @@
     "subtopic": "III.C.1.b",
     "kind": "fact",
     "front": "Post-spinal headache",
-    "back": "CSF leak through the dural puncture; worse upright; epidural blood patch."
+    "back": "CSF leak through the dural puncture; worse upright; epidural blood patch.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0030",
@@ -237,7 +266,8 @@
     "subtopic": "III.C.1.b",
     "kind": "fact",
     "front": "Hypotension after spinal",
-    "back": "Sympathetic block → vasodilation; fluids and vasopressors."
+    "back": "Sympathetic block → vasodilation; fluids and vasopressors.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0031",
@@ -245,7 +275,8 @@
     "subtopic": "III.C.1.b",
     "kind": "term",
     "front": "Peripheral nerve block",
-    "back": "Local anesthetic around nerves supplying a region (e.g. interscalene for the shoulder)."
+    "back": "Local anesthetic around nerves supplying a region (e.g. interscalene for the shoulder).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0032",
@@ -253,7 +284,8 @@
     "subtopic": "III.C.1.b",
     "kind": "term",
     "front": "Bier block (IV regional)",
-    "back": "Local anesthetic into a vein of an exsanguinated limb under a tourniquet; early release → toxicity."
+    "back": "Local anesthetic into a vein of an exsanguinated limb under a tourniquet; early release → toxicity.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0033",
@@ -261,7 +293,8 @@
     "subtopic": "III.C.1.b",
     "kind": "term",
     "front": "MAC",
-    "back": "Monitored anesthesia care: sedation and monitoring by anesthesia, usually with local."
+    "back": "Monitored anesthesia care: sedation and monitoring by anesthesia, usually with local.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0034",
@@ -269,7 +302,8 @@
     "subtopic": "III.C.1.b",
     "kind": "term",
     "front": "Moderate (conscious) sedation",
-    "back": "Patient responds to voice; given by credentialed staff (often an RN) under a physician, with monitoring."
+    "back": "Patient responds to voice; given by credentialed staff (often an RN) under a physician, with monitoring.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0035",
@@ -277,7 +311,8 @@
     "subtopic": "III.C.1.b",
     "kind": "term",
     "front": "Topical anesthesia",
-    "back": "Applied to surfaces (cornea, throat, mucosa)."
+    "back": "Applied to surfaces (cornea, throat, mucosa).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0036",
@@ -285,7 +320,8 @@
     "subtopic": "III.C.1.b",
     "kind": "term",
     "front": "Laryngeal mask airway (LMA)",
-    "back": "Supraglottic airway that sits above the larynx."
+    "back": "Supraglottic airway that sits above the larynx.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0037",
@@ -293,7 +329,8 @@
     "subtopic": "III.C.1.b",
     "kind": "fact",
     "front": "Position for spinal/epidural",
-    "back": "Sitting or lateral with the back curved forward."
+    "back": "Sitting or lateral with the back curved forward.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0038",
@@ -301,7 +338,8 @@
     "subtopic": "III.C.1.c",
     "kind": "fact",
     "front": "Antibiotic prophylaxis timing",
-    "back": "Within 60 min before incision (vancomycin within 120 min)."
+    "back": "Within 60 min before incision (vancomycin within 120 min).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0039",
@@ -309,7 +347,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Cefazolin (Ancef)",
-    "back": "First-generation cephalosporin; common surgical prophylaxis."
+    "back": "First-generation cephalosporin; common surgical prophylaxis.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0040",
@@ -317,7 +356,8 @@
     "subtopic": "III.C.1.c",
     "kind": "fact",
     "front": "Severe penicillin allergy prophylaxis",
-    "back": "Clindamycin or vancomycin, as ordered."
+    "back": "Clindamycin or vancomycin, as ordered.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0041",
@@ -325,7 +365,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Lactated Ringer’s",
-    "back": "Isotonic balanced electrolyte IV fluid."
+    "back": "Isotonic balanced electrolyte IV fluid.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0042",
@@ -333,7 +374,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Normal saline (0.9% NaCl)",
-    "back": "Isotonic; standard irrigant and IV fluid."
+    "back": "Isotonic; standard irrigant and IV fluid.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0043",
@@ -341,7 +383,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Heparin",
-    "back": "Anticoagulant, dosed in units. Reversed by protamine."
+    "back": "Anticoagulant, dosed in units. Reversed by protamine.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0044",
@@ -349,7 +392,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Warfarin (Coumadin)",
-    "back": "Oral anticoagulant monitored by PT/INR. Reversed by vitamin K."
+    "back": "Oral anticoagulant monitored by PT/INR. Reversed by vitamin K.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0045",
@@ -357,7 +401,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Enoxaparin (Lovenox)",
-    "back": "Low-molecular-weight heparin for DVT prevention."
+    "back": "Low-molecular-weight heparin for DVT prevention.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0046",
@@ -365,7 +410,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Aspirin",
-    "back": "Irreversible antiplatelet; often stopped before elective surgery."
+    "back": "Irreversible antiplatelet; often stopped before elective surgery.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0047",
@@ -373,7 +419,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Isosulfan blue (Lymphazurin)",
-    "back": "Sentinel node dye; risk of anaphylaxis."
+    "back": "Sentinel node dye; risk of anaphylaxis.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0048",
@@ -381,7 +428,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Methylene blue / indigo carmine",
-    "back": "Blue dyes excreted in urine to check ureters and bladder."
+    "back": "Blue dyes excreted in urine to check ureters and bladder.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0049",
@@ -389,7 +437,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Indocyanine green (ICG)",
-    "back": "Fluorescent dye for perfusion and biliary imaging (near-infrared)."
+    "back": "Fluorescent dye for perfusion and biliary imaging (near-infrared).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0050",
@@ -397,7 +446,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Gentian violet",
-    "back": "Skin-marking dye."
+    "back": "Skin-marking dye.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0051",
@@ -405,7 +455,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Oxytocin (Pitocin)",
-    "back": "Uterotonic; given after delivery of the baby."
+    "back": "Uterotonic; given after delivery of the baby.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0052",
@@ -413,7 +464,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Methylergonovine (Methergine)",
-    "back": "Uterotonic; avoid in hypertension."
+    "back": "Uterotonic; avoid in hypertension.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0053",
@@ -421,7 +473,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Carboprost (Hemabate)",
-    "back": "Uterotonic; caution in asthma."
+    "back": "Uterotonic; caution in asthma.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0054",
@@ -429,7 +482,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Mannitol",
-    "back": "Osmotic diuretic; lowers intracranial pressure."
+    "back": "Osmotic diuretic; lowers intracranial pressure.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0055",
@@ -437,7 +491,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Furosemide (Lasix)",
-    "back": "Loop diuretic."
+    "back": "Loop diuretic.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0056",
@@ -445,7 +500,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Phenylephrine / ephedrine",
-    "back": "Vasopressors used to raise blood pressure."
+    "back": "Vasopressors used to raise blood pressure.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0057",
@@ -453,7 +509,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Epinephrine",
-    "back": "First-line for anaphylaxis; vasoconstrictor in local anesthetics; 1:1,000 topical = 1 mg/mL."
+    "back": "First-line for anaphylaxis; vasoconstrictor in local anesthetics; 1:1,000 topical = 1 mg/mL.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0058",
@@ -461,7 +518,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Hydrocortisone (stress dose)",
-    "back": "For patients on long-term steroids, to prevent adrenal crisis."
+    "back": "For patients on long-term steroids, to prevent adrenal crisis.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0059",
@@ -469,7 +527,8 @@
     "subtopic": "III.C.1.c",
     "kind": "term",
     "front": "Mydriatic / miotic",
-    "back": "Drops that dilate / constrict the pupil."
+    "back": "Drops that dilate / constrict the pupil.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0060",
@@ -477,7 +536,8 @@
     "subtopic": "III.C.1.c",
     "kind": "term",
     "front": "Viscoelastic (e.g. Healon)",
-    "back": "Keeps the anterior chamber formed; protects the corneal endothelium."
+    "back": "Keeps the anterior chamber formed; protects the corneal endothelium.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0061",
@@ -485,7 +545,8 @@
     "subtopic": "III.C.1.c",
     "kind": "term",
     "front": "BSS",
-    "back": "Balanced salt solution: intraocular irrigant."
+    "back": "Balanced salt solution: intraocular irrigant.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0062",
@@ -493,7 +554,8 @@
     "subtopic": "III.C.1.c",
     "kind": "fact",
     "front": "Contrast in surgery",
-    "back": "Water-soluble iodinated contrast; never barium in an open abdomen. Check allergy and kidney function."
+    "back": "Water-soluble iodinated contrast; never barium in an open abdomen. Check allergy and kidney function.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0063",
@@ -501,7 +563,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Dexamethasone (Decadron)",
-    "back": "Corticosteroid; reduces swelling (e.g. cerebral edema) and PONV."
+    "back": "Corticosteroid; reduces swelling (e.g. cerebral edema) and PONV.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0064",
@@ -509,7 +572,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Ketorolac (Toradol)",
-    "back": "IV NSAID for pain; bleeding and kidney cautions."
+    "back": "IV NSAID for pain; bleeding and kidney cautions.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0065",
@@ -517,7 +581,8 @@
     "subtopic": "III.C.1.d",
     "kind": "fact",
     "front": "1 mL",
-    "back": "= 1 cc."
+    "back": "= 1 cc.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0066",
@@ -525,7 +590,8 @@
     "subtopic": "III.C.1.d",
     "kind": "fact",
     "front": "kg ↔ lb",
-    "back": "1 kg = 2.2 lb (divide lb by 2.2)."
+    "back": "1 kg = 2.2 lb (divide lb by 2.2).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0067",
@@ -533,7 +599,8 @@
     "subtopic": "III.C.1.d",
     "kind": "fact",
     "front": "g / mg / mcg",
-    "back": "1 g = 1,000 mg; 1 mg = 1,000 mcg."
+    "back": "1 g = 1,000 mg; 1 mg = 1,000 mcg.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0068",
@@ -541,7 +608,8 @@
     "subtopic": "III.C.1.d",
     "kind": "fact",
     "front": "1 L",
-    "back": "= 1,000 mL."
+    "back": "= 1,000 mL.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0069",
@@ -549,7 +617,8 @@
     "subtopic": "III.C.1.d",
     "kind": "fact",
     "front": "°F ↔ °C",
-    "back": "°C = (°F − 32) × 5/9; °F = °C × 9/5 + 32. 98.6 °F = 37 °C."
+    "back": "°C = (°F − 32) × 5/9; °F = °C × 9/5 + 32. 98.6 °F = 37 °C.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0070",
@@ -557,7 +626,8 @@
     "subtopic": "III.C.1.d",
     "kind": "fact",
     "front": "Household measures",
-    "back": "1 oz ≈ 30 mL; 1 tbsp = 15 mL; 1 tsp = 5 mL."
+    "back": "1 oz ≈ 30 mL; 1 tbsp = 15 mL; 1 tsp = 5 mL.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0071",
@@ -565,7 +635,8 @@
     "subtopic": "III.C.1.d",
     "kind": "fact",
     "front": "1 inch",
-    "back": "= 2.54 cm."
+    "back": "= 2.54 cm.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0072",
@@ -573,7 +644,8 @@
     "subtopic": "III.C.1.d",
     "kind": "fact",
     "front": "Percent solutions",
-    "back": "1% = 10 mg/mL; 2% = 20 mg/mL; 0.5% = 5 mg/mL; 0.25% = 2.5 mg/mL."
+    "back": "1% = 10 mg/mL; 2% = 20 mg/mL; 0.5% = 5 mg/mL; 0.25% = 2.5 mg/mL.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0073",
@@ -581,7 +653,8 @@
     "subtopic": "III.C.1.d",
     "kind": "fact",
     "front": "Epinephrine ratios",
-    "back": "1:1,000 = 1 mg/mL · 1:10,000 = 0.1 mg/mL · 1:100,000 = 0.01 mg/mL · 1:200,000 = 0.005 mg/mL."
+    "back": "1:1,000 = 1 mg/mL · 1:10,000 = 0.1 mg/mL · 1:100,000 = 0.01 mg/mL · 1:200,000 = 0.005 mg/mL.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0074",
@@ -589,7 +662,8 @@
     "subtopic": "III.C.1.d",
     "kind": "fact",
     "front": "mg given from a % solution",
-    "back": "mL × (percent × 10)."
+    "back": "mL × (percent × 10).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0075",
@@ -597,7 +671,8 @@
     "subtopic": "III.C.2",
     "kind": "fact",
     "front": "Lidocaine plain: max dose",
-    "back": "≈ 4.5 mg/kg, up to 300 mg."
+    "back": "≈ 4.5 mg/kg, up to 300 mg.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0076",
@@ -605,7 +680,8 @@
     "subtopic": "III.C.2",
     "kind": "fact",
     "front": "Lidocaine with epinephrine: max dose",
-    "back": "≈ 7 mg/kg, up to 500 mg."
+    "back": "≈ 7 mg/kg, up to 500 mg.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0077",
@@ -613,7 +689,8 @@
     "subtopic": "III.C.2",
     "kind": "fact",
     "front": "Bupivacaine plain: max dose",
-    "back": "≈ 2.5 mg/kg, up to 175 mg."
+    "back": "≈ 2.5 mg/kg, up to 175 mg.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0078",
@@ -621,7 +698,8 @@
     "subtopic": "III.C.2",
     "kind": "fact",
     "front": "Bupivacaine with epinephrine: max dose",
-    "back": "≈ 3 mg/kg, up to 225 mg."
+    "back": "≈ 3 mg/kg, up to 225 mg.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0079",
@@ -629,7 +707,8 @@
     "subtopic": "III.C.2",
     "kind": "fact",
     "front": "Why epinephrine raises the limit",
-    "back": "Vasoconstriction slows absorption, so blood levels peak lower and the block lasts longer."
+    "back": "Vasoconstriction slows absorption, so blood levels peak lower and the block lasts longer.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0080",
@@ -637,7 +716,8 @@
     "subtopic": "III.C.2",
     "kind": "fact",
     "front": "Bupivacaine vs lidocaine",
-    "back": "Bupivacaine: longer acting, more cardiotoxic, lower max dose."
+    "back": "Bupivacaine: longer acting, more cardiotoxic, lower max dose.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0081",
@@ -645,7 +725,8 @@
     "subtopic": "III.C.2",
     "kind": "term",
     "front": "LAST",
-    "back": "Local anesthetic systemic toxicity: perioral numbness, metallic taste, tinnitus → seizures, arrhythmias. Treat with lipid emulsion 20%."
+    "back": "Local anesthetic systemic toxicity: perioral numbness, metallic taste, tinnitus → seizures, arrhythmias. Treat with lipid emulsion 20%.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0082",
@@ -653,7 +734,8 @@
     "subtopic": "III.C.2",
     "kind": "fact",
     "front": "Heparin labeling",
-    "back": "Dosed in units; write \"units\", never \"U\"."
+    "back": "Dosed in units; write \"units\", never \"U\".",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0083",
@@ -661,7 +743,8 @@
     "subtopic": "III.C.2",
     "kind": "fact",
     "front": "Maximum mL calculation",
-    "back": "(kg × mg/kg) ÷ (percent × 10), never above the absolute maximum."
+    "back": "(kg × mg/kg) ÷ (percent × 10), never above the absolute maximum.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0084",
@@ -669,7 +752,8 @@
     "subtopic": "III.C.2",
     "kind": "term",
     "front": "Six rights of medication administration",
-    "back": "Right patient, drug, dose, route, time and documentation."
+    "back": "Right patient, drug, dose, route, time and documentation.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0085",
@@ -677,7 +761,8 @@
     "subtopic": "III.C.1.a",
     "kind": "fact",
     "front": "Masseter rigidity after succinylcholine",
-    "back": "Possible early sign of MH: alert anesthesia at once."
+    "back": "Possible early sign of MH: alert anesthesia at once.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0086",
@@ -685,7 +770,8 @@
     "subtopic": "III.C.1.a",
     "kind": "drug",
     "front": "Dantrolene mixing",
-    "back": "Each 20 mg vial (Dantrium/Revonto) is mixed with 60 mL preservative-free sterile water."
+    "back": "Each 20 mg vial (Dantrium/Revonto) is mixed with 60 mL preservative-free sterile water.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0087",
@@ -693,7 +779,8 @@
     "subtopic": "III.C.1.a",
     "kind": "fact",
     "front": "Stages of light anesthesia",
-    "back": "Induction and emergence: stimulation can cause laryngospasm, movement or vomiting."
+    "back": "Induction and emergence: stimulation can cause laryngospasm, movement or vomiting.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0088",
@@ -701,7 +788,8 @@
     "subtopic": "III.C.1.b",
     "kind": "fact",
     "front": "Spinal vs epidural onset",
-    "back": "Spinal works faster; epidural is slower and can be topped up through a catheter."
+    "back": "Spinal works faster; epidural is slower and can be topped up through a catheter.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0089",
@@ -709,7 +797,8 @@
     "subtopic": "III.C.1.b",
     "kind": "fact",
     "front": "Endotracheal tube",
-    "back": "Through the vocal cords into the trachea; secures the airway."
+    "back": "Through the vocal cords into the trachea; secures the airway.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0090",
@@ -717,7 +806,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Clindamycin / vancomycin",
-    "back": "Prophylaxis alternatives for severe penicillin allergy (vancomycin within 120 min)."
+    "back": "Prophylaxis alternatives for severe penicillin allergy (vancomycin within 120 min).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0091",
@@ -725,7 +815,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Vitamin K (phytonadione)",
-    "back": "Reverses warfarin by restoring clotting factor production."
+    "back": "Reverses warfarin by restoring clotting factor production.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0092",
@@ -733,7 +824,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Diphenhydramine (Benadryl)",
-    "back": "Antihistamine; second-line after epinephrine in anaphylaxis."
+    "back": "Antihistamine; second-line after epinephrine in anaphylaxis.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0093",
@@ -741,7 +833,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Tropicamide / phenylephrine eye drops",
-    "back": "Mydriatics: dilate the pupil before eye surgery."
+    "back": "Mydriatics: dilate the pupil before eye surgery.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0094",
@@ -749,7 +842,8 @@
     "subtopic": "III.C.1.c",
     "kind": "drug",
     "front": "Acetylcholine intraocular (Miochol)",
-    "back": "Miotic: constricts the pupil during eye surgery."
+    "back": "Miotic: constricts the pupil during eye surgery.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0095",
@@ -757,7 +851,8 @@
     "subtopic": "III.C.1.c",
     "kind": "fact",
     "front": "Sterile water vs saline",
-    "back": "Sterile water is hypotonic and can lyse cells; saline is the standard irrigant."
+    "back": "Sterile water is hypotonic and can lyse cells; saline is the standard irrigant.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0096",
@@ -765,7 +860,8 @@
     "subtopic": "III.C.1.d",
     "kind": "fact",
     "front": "Pounds to kilograms example",
-    "back": "154 lb ÷ 2.2 = 70 kg."
+    "back": "154 lb ÷ 2.2 = 70 kg.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0097",
@@ -773,7 +869,8 @@
     "subtopic": "III.C.1.d",
     "kind": "fact",
     "front": "mcg from mg",
-    "back": "Multiply by 1,000 (0.5 mg = 500 mcg)."
+    "back": "Multiply by 1,000 (0.5 mg = 500 mcg).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0098",
@@ -781,7 +878,8 @@
     "subtopic": "III.C.2",
     "kind": "fact",
     "front": "Local anesthetic example",
-    "back": "60 kg × 4.5 mg/kg = 270 mg of plain lidocaine = 27 mL of 1%."
+    "back": "60 kg × 4.5 mg/kg = 270 mg of plain lidocaine = 27 mL of 1%.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0099",
@@ -789,7 +887,8 @@
     "subtopic": "III.C.2",
     "kind": "fact",
     "front": "Early LAST signs",
-    "back": "Perioral numbness, metallic taste, tinnitus, dizziness."
+    "back": "Perioral numbness, metallic taste, tinnitus, dizziness.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-F-0100",
@@ -797,6 +896,7 @@
     "subtopic": "III.C.2",
     "kind": "fact",
     "front": "Epinephrine in local anesthetics",
-    "back": "Prolongs the block and reduces bleeding by vasoconstriction."
+    "back": "Prolongs the block and reduces bleeding by vasoconstriction.",
+    "reviewed": "2026-12-05"
   }
 ]

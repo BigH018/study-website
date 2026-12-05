@@ -1,3 +1,4 @@
+<!-- reviewed: 2026-12-05 -->
 # Anatomy & Physiology
 
 > **On the exam:** about **18 of 150** scored questions (ECO III.A). The focus is anatomy **as it matters in surgery**: what the surgeon is cutting through, which nerve or vessel is at risk, word parts in procedure names, and the disease or injury that brought the patient to the OR.
@@ -42,7 +43,7 @@ ORIF (open reduction, internal fixation) · TURP · CABG · I&D (incision and dr
 - **Cavities:** the **mediastinum** holds the heart, great vessels, trachea and esophagus; each lung has its own pleural cavity.
 - **Serous membranes:** **parietal** lines the wall; **visceral** covers the organ.
 - **Retroperitoneal:** kidneys, ureters, adrenals, pancreas, most of the duodenum, aorta, IVC.
-- **Midline laparotomy layers:** skin → subcutaneous tissue → **linea alba** → preperitoneal fat → peritoneum.
+- **Midline laparotomy layers:** skin → subcutaneous tissue → **linea alba** → transversalis fascia → preperitoneal fat → peritoneum.
 - **Physiology:** **homeostasis** keeps the internal environment stable, mostly by **negative feedback**. Four tissue types: epithelial, connective, muscle, nervous. Open body cavities lose heat by **evaporation and convection**.
 
 [Quiz me on general anatomy](#/practice?cat=anatomy&sub=III.A.2.a) · [General physiology](#/practice?cat=anatomy&sub=III.A.3.a)
@@ -183,7 +184,7 @@ ORIF (open reduction, internal fixation) · TURP · CABG · I&D (incision and dr
 
 ## 9. Surgical pathology
 
-### Abnormal anatomy (congenital)
+### Abnormal anatomy (congenital and structural defects)
 
 | Condition | Key fact | Surgery |
 |---|---|---|

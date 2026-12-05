@@ -8,7 +8,8 @@
       "ignition",
       "heat"
     ],
-    "explanation": "In the OR: oxidizers (O₂, N₂O), fuels (drapes, alcohol preps), ignition (ESU, laser, fiberoptic light)."
+    "explanation": "In the OR: oxidizers (O₂, N₂O), fuels (drapes, alcohol preps), ignition (ESU, laser, fiberoptic light).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0002",
@@ -18,7 +19,8 @@
     "answers": [
       "superior"
     ],
-    "explanation": "\"Let the master answer.\""
+    "explanation": "\"Let the master answer.\"",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0003",
@@ -28,7 +30,8 @@
     "answers": [
       "rescue"
     ],
-    "explanation": "Rescue, Alarm, Contain, Extinguish/Evacuate."
+    "explanation": "Rescue, Alarm, Contain, Extinguish/Evacuate.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0004",
@@ -38,17 +41,19 @@
     "answers": [
       "surgeon"
     ],
-    "explanation": "Through the facility’s process."
+    "explanation": "Through the facility’s process.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0005",
     "category": "admin",
     "subtopic": "II.A.2",
-    "text": "Single-use devices may be reprocessed only by an FDA-regulated third-party ___.",
+    "text": "Single-use devices may be reprocessed only by an FDA-regulated ___ (in practice a third-party company).",
     "answers": [
       "reprocessor"
     ],
-    "explanation": "Never resterilized in-house."
+    "explanation": "OR staff never resterilize single-use devices themselves.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0006",
@@ -58,7 +63,8 @@
     "answers": [
       "unopened"
     ],
-    "explanation": "They are opened only if needed."
+    "explanation": "They are opened only if needed.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0007",
@@ -68,7 +74,8 @@
     "answers": [
       "red"
     ],
-    "explanation": "Yellow delayed, green minor, black expectant."
+    "explanation": "Yellow delayed, green minor, black expectant.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0008",
@@ -78,7 +85,8 @@
     "answers": [
       "red"
     ],
-    "explanation": "They run on the emergency generator."
+    "explanation": "They run on the emergency generator.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0009",
@@ -88,7 +96,8 @@
     "answers": [
       "internal"
     ],
-    "explanation": "Mass casualties from outside are external."
+    "explanation": "Mass casualties from outside are external.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0010",
@@ -98,7 +107,8 @@
     "answers": [
       "decontaminated"
     ],
-    "explanation": "To protect staff and other patients."
+    "explanation": "To protect staff and other patients.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0011",
@@ -108,7 +118,8 @@
     "answers": [
       "Data"
     ],
-    "explanation": "SDS."
+    "explanation": "SDS.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0012",
@@ -119,7 +130,8 @@
       "15",
       "fifteen"
     ],
-    "explanation": "Then the exposure is reported."
+    "explanation": "Then the exposure is reported.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0013",
@@ -129,7 +141,8 @@
     "answers": [
       "source"
     ],
-    "explanation": "Close to where it is made."
+    "explanation": "Close to where it is made.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0014",
@@ -139,7 +152,8 @@
     "answers": [
       "wavelength"
     ],
-    "explanation": "Ordinary glasses do not protect."
+    "explanation": "Ordinary glasses do not protect.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0015",
@@ -149,7 +163,8 @@
     "answers": [
       "Reasonably"
     ],
-    "explanation": "Time, distance and shielding."
+    "explanation": "Time, distance and shielding.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0016",
@@ -160,7 +175,8 @@
       "6",
       "six"
     ],
-    "explanation": "About 2 meters."
+    "explanation": "About 2 meters.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0017",
@@ -170,7 +186,8 @@
     "answers": [
       "scavenging"
     ],
-    "explanation": "Protecting staff."
+    "explanation": "Protecting staff.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0018",
@@ -181,7 +198,8 @@
       "ohms",
       "ohm"
     ],
-    "explanation": "Volts = pressure; amperes = current."
+    "explanation": "Volts = pressure; amperes = current.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0019",
@@ -191,7 +209,8 @@
     "answers": [
       "C"
     ],
-    "explanation": "Never water."
+    "explanation": "Never water.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0020",
@@ -203,7 +222,8 @@
       "fibrillation",
       "ventricular fibrillation"
     ],
-    "explanation": "Microshock."
+    "explanation": "Microshock.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0021",
@@ -213,7 +233,8 @@
     "answers": [
       "coupling"
     ],
-    "explanation": "All-metal or all-plastic trocars reduce the risk."
+    "explanation": "All-metal or all-plastic trocars reduce the risk.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0022",
@@ -223,9 +244,11 @@
     "answers": [
       "damages",
       "damage",
-      "harm"
+      "harm",
+      "injury"
     ],
-    "explanation": "All four must be shown."
+    "explanation": "All four must be shown.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0023",
@@ -235,7 +258,8 @@
     "answers": [
       "battery"
     ],
-    "explanation": "A threat of harm is assault."
+    "explanation": "A threat of harm is assault.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0024",
@@ -245,7 +269,8 @@
     "answers": [
       "libel"
     ],
-    "explanation": "Spoken ones are slander."
+    "explanation": "Spoken ones are slander.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0025",
@@ -255,7 +280,8 @@
     "answers": [
       "line"
     ],
-    "explanation": "Plus the correction, initials and date."
+    "explanation": "Plus the correction, initials and date.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0026",
@@ -265,7 +291,8 @@
     "answers": [
       "conscience"
     ],
-    "explanation": "A core professional value."
+    "explanation": "A core professional value.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0027",
@@ -276,7 +303,8 @@
       "nonmaleficence",
       "non-maleficence"
     ],
-    "explanation": "Beneficence is doing good."
+    "explanation": "Beneficence is doing good.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0028",
@@ -286,7 +314,8 @@
     "answers": [
       "custody"
     ],
-    "explanation": "Documented every time it changes hands."
+    "explanation": "Documented every time it changes hands.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0029",
@@ -296,7 +325,8 @@
     "answers": [
       "sentinel"
     ],
-    "explanation": "It needs root cause analysis."
+    "explanation": "It needs root cause analysis.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0030",
@@ -306,7 +336,8 @@
     "answers": [
       "closed"
     ],
-    "explanation": "It prevents misunderstandings."
+    "explanation": "It prevents misunderstandings.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0031",
@@ -316,7 +347,8 @@
     "answers": [
       "Recommendation"
     ],
-    "explanation": "A structured communication tool."
+    "explanation": "A structured communication tool.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0032",
@@ -326,7 +358,8 @@
     "answers": [
       "autonomy"
     ],
-    "explanation": "Alternatives are planned in advance."
+    "explanation": "Alternatives are planned in advance.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0033",
@@ -336,7 +369,8 @@
     "answers": [
       "denial"
     ],
-    "explanation": "Then anger, bargaining, depression, acceptance."
+    "explanation": "Then anger, bargaining, depression, acceptance.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0034",
@@ -346,7 +380,8 @@
     "answers": [
       "place"
     ],
-    "explanation": "They are evidence."
+    "explanation": "They are evidence.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0035",
@@ -356,7 +391,8 @@
     "answers": [
       "organization"
     ],
-    "explanation": "OPO."
+    "explanation": "OPO.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0036",
@@ -364,9 +400,11 @@
     "subtopic": "II.A.11",
     "text": "Feedback to a student is given promptly and ___.",
     "answers": [
-      "privately"
+      "privately",
+      "specifically"
     ],
-    "explanation": "And specifically."
+    "explanation": "And specifically.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0037",
@@ -376,7 +414,8 @@
     "answers": [
       "gradually"
     ],
-    "explanation": "Patient safety comes first."
+    "explanation": "Patient safety comes first.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0038",
@@ -387,7 +426,8 @@
       "handoff",
       "hand-off"
     ],
-    "explanation": "To keep the case safe."
+    "explanation": "To keep the case safe.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0039",
@@ -398,7 +438,8 @@
       "carts",
       "cart"
     ],
-    "explanation": "Crash cart and MH cart."
+    "explanation": "Crash cart and MH cart.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-C-0040",
@@ -408,6 +449,7 @@
     "answers": [
       "procedure"
     ],
-    "explanation": "Two surgeons may have different cards for the same procedure."
+    "explanation": "Two surgeons may have different cards for the same procedure.",
+    "reviewed": "2026-12-05"
   }
 ]

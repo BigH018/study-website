@@ -38,7 +38,7 @@
       },
       {
         "id": "i4",
-        "label": "Drapes soaked with blood",
+        "label": "Disposable drapes soaked with blood",
         "bucket": "bio"
       },
       {
@@ -51,7 +51,8 @@
         "label": "Paper glove wrappers",
         "bucket": "reg"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-M-002",
@@ -86,7 +87,8 @@
         "left": "Bloody urine after pelvic surgery",
         "right": "Possible bladder injury"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-M-003",
@@ -136,7 +138,8 @@
         "label": "Amniotic fluid suctioned first",
         "bucket": "sub"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-M-004",
@@ -186,7 +189,8 @@
         "label": "The patient’s home address",
         "bucket": "no"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-M-005",
@@ -221,6 +225,7 @@
         "left": "Patient on the stretcher",
         "right": "Rails up, warm, never alone"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   }
 ]

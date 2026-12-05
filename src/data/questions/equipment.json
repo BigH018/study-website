@@ -19,7 +19,8 @@
       "Correct: G. stearothermophilus is the standard biological indicator for steam (and hydrogen peroxide gas plasma).",
       "Incorrect: C. tetani forms spores, but it is a pathogen and is not used in commercial biological indicators."
     ],
-    "reference": "Fuller – Surgical Technology, sterilization monitoring – biological indicators"
+    "reference": "Fuller – Surgical Technology, sterilization monitoring – biological indicators",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0002",
@@ -41,7 +42,8 @@
       "Incorrect: hydrogen peroxide is not the standard point-of-use solution and can damage instrument finishes.",
       "Incorrect: povidone-iodine is a skin antiseptic. It stains and corrodes instruments."
     ],
-    "reference": "Fuller – Surgical Technology, care and handling of instruments"
+    "reference": "Fuller – Surgical Technology, care and handling of instruments",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0003",
@@ -63,7 +65,8 @@
       "Incorrect: this checks that the jaws meet (approximation), not ratchet security.",
       "Incorrect: lubrication is part of reprocessing and is done with instrument milk, not oil. It does not test whether the ratchet holds."
     ],
-    "reference": "Fuller – Surgical Technology, instrument inspection"
+    "reference": "Fuller – Surgical Technology, instrument inspection",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0004",
@@ -85,7 +88,8 @@
       "Incorrect: Changing mode does not address the pad fault and may not suit the task.",
       "Incorrect: The alarm protects the patient from burns; it is never ignored."
     ],
-    "reference": "Fuller – Surgical Technology, electrosurgery"
+    "reference": "Fuller – Surgical Technology, electrosurgery",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0005",
@@ -107,7 +111,8 @@
       "Incorrect: Moving the pad blindly may not be the problem and wastes time.",
       "Incorrect: Alarms are not switched off."
     ],
-    "reference": "Fuller – Surgical Technology, electrosurgery"
+    "reference": "Fuller – Surgical Technology, electrosurgery",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0006",
@@ -129,7 +134,8 @@
       "Correct: Coated tips are wiped with a moist sponge; abrasives damage the coating.",
       "Incorrect: Scraping with a blade damages the tip and is a sharps hazard."
     ],
-    "reference": "Fuller – Surgical Technology, electrosurgery"
+    "reference": "Fuller – Surgical Technology, electrosurgery",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0007",
@@ -151,7 +157,8 @@
       "Correct: A pencil that activates by itself can burn the patient or start a fire; it is replaced and reported as defective.",
       "Incorrect: Tape does not fix an internal fault."
     ],
-    "reference": "Fuller – Surgical Technology, electrosurgery"
+    "reference": "Fuller – Surgical Technology, electrosurgery",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0008",
@@ -170,10 +177,11 @@
     "optionRationales": [
       "Correct: Footswitch faults are usually connection or mode problems at the generator.",
       "Incorrect: Blood pressure does not affect the ESU.",
-      "Incorrect: Pencil settings are not set on the pencil.",
+      "Incorrect: Power settings are chosen on the generator, not the pencil, and power does not affect whether the pedal works.",
       "Incorrect: Pad position does not affect whether the pedal connects."
     ],
-    "reference": "Fuller – Surgical Technology, electrosurgery"
+    "reference": "Fuller – Surgical Technology, electrosurgery",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0009",
@@ -184,7 +192,7 @@
     "options": [
       "A low battery in the suction tip on the field",
       "A full canister, a kinked tube or a loose connection",
-      "A blocked line from too much irrigation fluid",
+      "Irrigation fluid that is cooler than room temperature",
       "The canister lid is labeled with the wrong date or time"
     ],
     "answer": 1,
@@ -192,10 +200,11 @@
     "optionRationales": [
       "Incorrect: Standard suction tips have no battery.",
       "Correct: Full canisters (shut-off valve), kinks and loose connections are the most common causes.",
-      "Incorrect: Irrigation does not block suction unless the tip clogs with tissue.",
+      "Incorrect: The temperature of the irrigation fluid has no effect on suction flow.",
       "Incorrect: Labels do not affect suction."
     ],
-    "reference": "Fuller – Surgical Technology, suction"
+    "reference": "Fuller – Surgical Technology, suction",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0010",
@@ -217,7 +226,8 @@
       "Correct: Frazier tips come with a stylet, and suctioning saline keeps the lumen clear.",
       "Incorrect: Higher suction can damage brain tissue and does not clear a clot."
     ],
-    "reference": "Fuller – Surgical Technology, neurosurgery – suction"
+    "reference": "Fuller – Surgical Technology, neurosurgery – suction",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0011",
@@ -239,7 +249,8 @@
       "Incorrect: The ESU pad does not affect the image.",
       "Incorrect: Insufflation affects the working space, not image brightness."
     ],
-    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment"
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0012",
@@ -261,7 +272,8 @@
       "Incorrect: Soaking can damage it and does not show fiber breaks.",
       "Incorrect: Light cables do not plug into the ESU."
     ],
-    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment"
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0013",
@@ -283,7 +295,8 @@
       "Incorrect: More light does not clear fog.",
       "Incorrect: Cooling makes fogging worse."
     ],
-    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment"
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0014",
@@ -305,7 +318,8 @@
       "Correct: White balancing calibrates the camera so colors display accurately.",
       "Incorrect: Restarting the monitor does not calibrate the camera."
     ],
-    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment"
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0015",
@@ -327,7 +341,8 @@
       "Incorrect: Light settings do not affect insufflation.",
       "Incorrect: An empty tank causes low or no pressure and a supply alarm, not high pressure."
     ],
-    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment"
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0016",
@@ -349,7 +364,8 @@
       "Incorrect: White balance concerns the camera.",
       "Correct: Continuous flow with falling pressure points to a leak: ports, stopcocks, seals or connections."
     ],
-    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment"
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0017",
@@ -371,7 +387,8 @@
       "Incorrect: The camera is unrelated.",
       "Incorrect: Light does not supply gas."
     ],
-    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment"
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery equipment",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0018",
@@ -393,7 +410,8 @@
       "Incorrect: Drills do not use a dispersive pad.",
       "Incorrect: Cooling in water does not help and can damage the drill."
     ],
-    "reference": "Fuller – Surgical Technology, power equipment"
+    "reference": "Fuller – Surgical Technology, power equipment",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0019",
@@ -415,7 +433,8 @@
       "Incorrect: Tourniquet alarms are never ignored.",
       "Correct: A falling pressure means a leak or connection problem; it is found and the surgeon is informed so they can decide."
     ],
-    "reference": "Fuller – Surgical Technology, pneumatic tourniquet"
+    "reference": "Fuller – Surgical Technology, pneumatic tourniquet",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0020",
@@ -424,7 +443,7 @@
     "difficulty": 2,
     "stem": "An electric OR table will not move when the controls are used. What should be checked?",
     "options": [
-      "That it is plugged in or charged and that the brakes or locks are not engaged",
+      "That it is plugged in or charged and the hand control is connected and unlocked",
       "That the patient’s safety strap has been loosened completely",
       "That the ESU generator is switched on in the same room",
       "That the surgical lights are pointed directly down at the center of the table top"
@@ -432,12 +451,13 @@
     "answer": 0,
     "explanation": "Check the power and control settings first when equipment does not respond.",
     "optionRationales": [
-      "Correct: Table movement depends on power and the control or lock settings.",
+      "Correct: Table movement depends on power and a connected hand control that is not locked out.",
       "Incorrect: The safety strap does not stop the table moving.",
       "Incorrect: The ESU is unrelated to table controls.",
       "Incorrect: Lights do not affect the table."
     ],
-    "reference": "Fuller – Surgical Technology, OR equipment"
+    "reference": "Fuller – Surgical Technology, OR equipment",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0021",
@@ -459,7 +479,8 @@
       "Incorrect: Discarding it destroys evidence for the investigation.",
       "Correct: Device-related serious injuries must be reported (Safe Medical Devices Act); the device is kept for investigation."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, equipment safety"
+    "reference": "AORN Guidelines for Perioperative Practice, equipment safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0022",
@@ -481,7 +502,8 @@
       "Incorrect: Using faulty equipment endangers the patient.",
       "Incorrect: Faulty equipment is removed from service."
     ],
-    "reference": "Fuller – Surgical Technology, equipment safety"
+    "reference": "Fuller – Surgical Technology, equipment safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0023",
@@ -503,7 +525,8 @@
       "Incorrect: Room temperature does not control the device.",
       "Correct: An overheating warmer can deliver dangerously hot fluid; it is taken out of use."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, equipment safety"
+    "reference": "AORN Guidelines for Perioperative Practice, equipment safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0024",
@@ -525,7 +548,8 @@
       "Incorrect: The ESU pad is unrelated to the evacuator.",
       "Correct: Saturated filters and blocked or disconnected tubing are common causes of poor evacuation."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, surgical smoke safety"
+    "reference": "AORN Guidelines for Perioperative Practice, surgical smoke safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0025",
@@ -547,7 +571,8 @@
       "Correct: A failed cycle means sterilization cannot be assured; the load is reprocessed and the sterilizer checked.",
       "Incorrect: Drying does not make the load sterile."
     ],
-    "reference": "Fuller – Surgical Technology, sterilization"
+    "reference": "Fuller – Surgical Technology, sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0026",
@@ -569,7 +594,8 @@
       "Incorrect: Wet packs are not used.",
       "Correct: Moisture can wick organisms through the wrap, so wet packs are not sterile."
     ],
-    "reference": "Fuller – Surgical Technology, sterilization"
+    "reference": "Fuller – Surgical Technology, sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0027",
@@ -591,7 +617,8 @@
       "Incorrect: Biological indicators do not cause wet packs.",
       "Correct: Poor loading, dense metal mass and short or skipped drying commonly cause wet packs; the sterilizer may also need service."
     ],
-    "reference": "Fuller – Surgical Technology, sterilization"
+    "reference": "Fuller – Surgical Technology, sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0028",
@@ -613,7 +640,8 @@
       "Correct: Many microscopes have a backup lamp that can be switched in quickly.",
       "Incorrect: Distance does not fix a failed bulb."
     ],
-    "reference": "Fuller – Surgical Technology, operating microscope"
+    "reference": "Fuller – Surgical Technology, operating microscope",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0029",
@@ -635,7 +663,8 @@
       "Incorrect: A colder room makes hypothermia worse.",
       "Incorrect: Free hosing causes burns."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, hypothermia prevention"
+    "reference": "AORN Guidelines for Perioperative Practice, hypothermia prevention",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0030",
@@ -657,7 +686,8 @@
       "Incorrect: Items that never touch the patient are environmental surfaces.",
       "Correct: Semicritical items (e.g., flexible endoscopes, laryngoscope blades) contact mucous membranes and need at least high-level disinfection."
     ],
-    "reference": "Fuller – Surgical Technology, Spaulding classification"
+    "reference": "Fuller – Surgical Technology, Spaulding classification",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0031",
@@ -679,7 +709,8 @@
       "Incorrect: Soap cleaning alone is not enough.",
       "Incorrect: Low-level disinfection is for noncritical items."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection"
+    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0032",
@@ -701,7 +732,8 @@
       "Incorrect: Disinfection does not meet the standard for critical items.",
       "Incorrect: Rinsing does not disinfect or sterilize."
     ],
-    "reference": "Fuller – Surgical Technology, Spaulding classification"
+    "reference": "Fuller – Surgical Technology, Spaulding classification",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0033",
@@ -721,9 +753,10 @@
       "Incorrect: HLD kills bacteria and fungi too.",
       "Correct: HLD destroys all vegetative organisms, mycobacteria, viruses and fungi, but not large numbers of spores.",
       "Incorrect: Killing all spores is sterilization.",
-      "Incorrect: That describes low-level disinfection."
+      "Incorrect: HLD also kills viruses, fungi and mycobacteria; even low-level disinfectants kill some viruses and fungi."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection"
+    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0034",
@@ -745,7 +778,8 @@
       "Incorrect: Spore killing is a property of sterilants, not tuberculocidal agents.",
       "Incorrect: The label describes what it kills, not when to use it."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0035",
@@ -767,7 +801,8 @@
       "Incorrect: Rinsing is for removing chemical, not lubrication.",
       "Incorrect: Rinsing does not kill spores."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection"
+    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0036",
@@ -789,7 +824,8 @@
       "Incorrect: Temperature must follow the label, not \"as hot as possible\".",
       "Incorrect: Smell does not show effectiveness."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection"
+    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0037",
@@ -811,7 +847,8 @@
       "Incorrect: Hydrogen peroxide does not stain.",
       "Incorrect: Alcohol is a low/intermediate disinfectant and does not stain."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection"
+    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0038",
@@ -833,7 +870,8 @@
       "Correct: Glutaraldehyde vapors irritate eyes and airways; covered containers, ventilation and PPE limit exposure.",
       "Incorrect: Heating increases vapor."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection"
+    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0039",
@@ -855,7 +893,8 @@
       "Incorrect: Prep solutions are not for instrument care and can damage them.",
       "Incorrect: Saline causes corrosion and pitting of stainless steel."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0040",
@@ -877,7 +916,8 @@
       "Incorrect: Dried debris in lumens is very hard to remove.",
       "Correct: Flushing during the case keeps blood and tissue from drying in the lumen."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0041",
@@ -899,7 +939,8 @@
       "Correct: Bioburden that dries is difficult to remove, and any left behind can protect organisms.",
       "Incorrect: Weight is not the issue."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0042",
@@ -921,7 +962,8 @@
       "Incorrect: Saline corrodes instruments.",
       "Incorrect: Closed box locks trap soil."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0043",
@@ -943,7 +985,8 @@
       "Incorrect: These are handled by processing staff.",
       "Correct: The scrub removes disposable sharps into a sharps container so decontamination staff are not injured."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sharps safety"
+    "reference": "AORN Guidelines for Perioperative Practice, sharps safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0044",
@@ -965,7 +1008,8 @@
       "Incorrect: Cleaning solutions do not make soiled instruments safe.",
       "Incorrect: Masks alone do not protect against splashes."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0045",
@@ -987,7 +1031,8 @@
       "Incorrect: Airflow direction matters for infection control.",
       "Correct: Decontamination is kept at negative pressure so airborne contamination stays in the room."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile processing environment"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile processing environment",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0046",
@@ -1009,7 +1054,8 @@
       "Incorrect: Foaming is not the aim.",
       "Correct: Brushing under the water line prevents contaminated aerosols and splashes."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0047",
@@ -1031,7 +1077,8 @@
       "Incorrect: Lint-free cloths are appropriate.",
       "Incorrect: Soft brushes are appropriate."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0048",
@@ -1053,7 +1100,8 @@
       "Correct: Cavitation dislodges fine debris from serrations, box locks and crevices.",
       "Incorrect: Ultrasonic cleaners do not work by heat."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0049",
@@ -1075,7 +1123,8 @@
       "Correct: Ultrasonic cleaning follows gross cleaning; mixing metals can cause electrolytic transfer (etching).",
       "Incorrect: It cleans but does not sterilize."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0050",
@@ -1097,7 +1146,8 @@
       "Incorrect: Wet packs are reprocessed, not dried in a washer.",
       "Correct: Washer-disinfectors clean and then disinfect instruments, making them safe to handle for inspection and packaging."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0051",
@@ -1119,7 +1169,8 @@
       "Incorrect: Cart traffic is not the reason.",
       "Incorrect: Speed and talking are not the reasons."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile processing"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile processing",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0052",
@@ -1141,7 +1192,8 @@
       "Incorrect: It is not a polish.",
       "Correct: A water-soluble lubricant keeps hinges working without blocking the sterilant; oils and silicone are not used because they block steam."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0053",
@@ -1163,7 +1215,8 @@
       "Incorrect: Ultrasonic cleaning can damage powered handpieces.",
       "Incorrect: HLD soaking is not the standard method and can damage the device."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination and cleaning"
+    "reference": "Fuller – Surgical Technology, decontamination and cleaning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0054",
@@ -1185,7 +1238,8 @@
       "Incorrect: Light function is checked separately.",
       "Incorrect: Leak tests do not clean."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection"
+    "reference": "AORN Guidelines for Perioperative Practice, high-level disinfection",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0055",
@@ -1207,7 +1261,8 @@
       "Correct: Prions resist routine sterilization; facilities use special protocols (often disposable items or extended cycles with chemical treatment).",
       "Incorrect: HLD does not inactivate prions."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, prion disease"
+    "reference": "AORN Guidelines for Perioperative Practice, prion disease",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0056",
@@ -1229,7 +1284,8 @@
       "Correct: Between cases, high-touch and patient-zone surfaces and any soiled areas are cleaned with a registered disinfectant.",
       "Incorrect: Every patient is treated as potentially infectious (standard precautions)."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0057",
@@ -1251,7 +1307,8 @@
       "Incorrect: Contact time is about killing organisms, not room booking.",
       "Incorrect: Visibility is not the reason."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0058",
@@ -1273,7 +1330,8 @@
       "Correct: C. difficile spores resist many disinfectants; a sporicidal product (often bleach) is used.",
       "Incorrect: Routine quaternary disinfectants do not reliably kill spores."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0059",
@@ -1295,7 +1353,8 @@
       "Correct: Terminal cleaning is done at the end of each day of use (every 24 hours when in use).",
       "Incorrect: All rooms used that day are terminally cleaned."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0060",
@@ -1317,7 +1376,8 @@
       "Incorrect: Regular trash is not for blood-saturated items.",
       "Correct: Blood-soaked linen goes in leak-proof, labeled bags per OSHA and facility policy."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, standard precautions"
+    "reference": "AORN Guidelines for Perioperative Practice, standard precautions",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0061",
@@ -1339,7 +1399,8 @@
       "Incorrect: Cleaning is a standard practice, not a surgeon preference.",
       "Correct: Under standard precautions, all patients are treated as potentially infectious, so cleaning is consistent."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0062",
@@ -1361,7 +1422,8 @@
       "Incorrect: They do not disinfect; they clean.",
       "Incorrect: They are not polishes or rust inhibitors."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0063",
@@ -1383,7 +1445,8 @@
       "Incorrect: Instruments are still contaminated and handled with PPE.",
       "Correct: Pretreatment keeps soil from drying and begins breaking it down during transport."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0064",
@@ -1405,7 +1468,8 @@
       "Incorrect: Lactase breaks down milk sugar and is not used in instrument cleaners.",
       "Incorrect: Lipases break down fats."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0065",
@@ -1427,7 +1491,8 @@
       "Incorrect: Heat above the label range destroys enzymes rather than speeding them safely.",
       "Incorrect: This does not happen at sink temperatures."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0066",
@@ -1449,7 +1514,8 @@
       "Incorrect: Boiling water destroys enzymes.",
       "Incorrect: Too strong wastes product and may leave residue."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0067",
@@ -1471,7 +1537,8 @@
       "Correct: Used solution is full of soil and spent enzymes; it is usually single-use or changed as directed.",
       "Incorrect: Clear-looking solution may still be spent and contaminated."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0068",
@@ -1493,7 +1560,8 @@
       "Correct: Enzymatic soaking is a pre-clean; instruments are rinsed and cleaned before inspection and sterilization.",
       "Incorrect: They are not sterile or clean enough for the OR."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0069",
@@ -1515,7 +1583,8 @@
       "Incorrect: Soaking does not sterilize.",
       "Incorrect: Enzymes do not become disinfectants."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0070",
@@ -1537,7 +1606,8 @@
       "Incorrect: Enzymes can irritate and sensitize skin and airways.",
       "Incorrect: Enzymes do not give off radiation."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0071",
@@ -1559,7 +1629,8 @@
       "Incorrect: Channels must be open to the sterilant, not sealed.",
       "Incorrect: Warmth is not the purpose."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0072",
@@ -1581,12 +1652,13 @@
       "Incorrect: They are not high-level disinfectants.",
       "Incorrect: They are not registered disinfectants."
     ],
-    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners"
+    "reference": "Fuller – Surgical Technology, decontamination – enzymatic cleaners",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0073",
     "category": "equipment",
-    "subtopic": "II.B.3",
+    "subtopic": "II.B.2",
     "difficulty": 2,
     "stem": "What is the correct order of instrument processing?",
     "options": [
@@ -1603,7 +1675,8 @@
       "Incorrect: Sterilizing dirty instruments does not work, because soil shields organisms.",
       "Incorrect: Inspection is done after cleaning, and cleaning comes before sterilization."
     ],
-    "reference": "Fuller – Surgical Technology, instrument processing"
+    "reference": "Fuller – Surgical Technology, instrument processing",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0074",
@@ -1625,7 +1698,8 @@
       "Incorrect: Saline causes pitting and corrosion.",
       "Incorrect: Prep solutions are not for instrument soaking."
     ],
-    "reference": "Fuller – Surgical Technology, instrument care"
+    "reference": "Fuller – Surgical Technology, instrument care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0075",
@@ -1647,7 +1721,8 @@
       "Incorrect: Tangling causes damage and injuries.",
       "Correct: Heavy instruments on the bottom protect delicate ones from damage; delicate items may be kept separate."
     ],
-    "reference": "Fuller – Surgical Technology, instrument care"
+    "reference": "Fuller – Surgical Technology, instrument care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0076",
@@ -1669,7 +1744,8 @@
       "Correct: Delicate tips are protected by keeping them in their own tray or holder.",
       "Incorrect: Most are steam-sterilized normally; this is not the reason."
     ],
-    "reference": "Fuller – Surgical Technology, instrument care"
+    "reference": "Fuller – Surgical Technology, instrument care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0077",
@@ -1691,7 +1767,8 @@
       "Correct: Chloride in saline attacks stainless steel, causing pitting and rust.",
       "Incorrect: Slipperiness is not the issue."
     ],
-    "reference": "Fuller – Surgical Technology, instrument care"
+    "reference": "Fuller – Surgical Technology, instrument care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0078",
@@ -1713,7 +1790,8 @@
       "Correct: Scopes are fragile; they are kept separate and protected to prevent damage to optics.",
       "Incorrect: Tightly coiling cables damages fibers; cables are coiled loosely."
     ],
-    "reference": "Fuller – Surgical Technology, minimally invasive equipment care"
+    "reference": "Fuller – Surgical Technology, minimally invasive equipment care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0079",
@@ -1735,7 +1813,8 @@
       "Incorrect: Knots break fibers.",
       "Correct: Loose coils protect the glass fibers inside."
     ],
-    "reference": "Fuller – Surgical Technology, minimally invasive equipment care"
+    "reference": "Fuller – Surgical Technology, minimally invasive equipment care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0080",
@@ -1757,7 +1836,8 @@
       "Incorrect: Wet instruments are not lighter.",
       "Incorrect: Counting is unrelated."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, instrument cleaning"
+    "reference": "AORN Guidelines for Perioperative Practice, instrument cleaning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0081",
@@ -1779,7 +1859,8 @@
       "Incorrect: Blades left on handles injure processing staff.",
       "Correct: Disposable blades and needles go into a sharps container at point of use."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sharps safety"
+    "reference": "AORN Guidelines for Perioperative Practice, sharps safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0082",
@@ -1801,7 +1882,8 @@
       "Incorrect: Open basins can spill and expose others.",
       "Incorrect: Uncovered transport exposes others and lets soil dry."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items"
+    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0083",
@@ -1823,7 +1905,8 @@
       "Incorrect: The goal is effective cleaning, not a fixed deadline.",
       "Correct: Prompt transport limits drying of soil, making cleaning effective."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items"
+    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0084",
@@ -1845,7 +1928,8 @@
       "Correct: Separating soiled and clean traffic prevents cross-contamination.",
       "Incorrect: Speed does not replace separation."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items"
+    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0085",
@@ -1867,7 +1951,8 @@
       "Incorrect: Counting is not the concern.",
       "Incorrect: Blades are disposable and not reused."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sharps safety"
+    "reference": "AORN Guidelines for Perioperative Practice, sharps safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0086",
@@ -1889,7 +1974,8 @@
       "Correct: All used reusable items are contained and sent for processing, with components kept together.",
       "Incorrect: Linen hampers are for linen only."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items"
+    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0087",
@@ -1911,7 +1997,8 @@
       "Incorrect: Fragile labels may be added but are not the required label.",
       "Correct: OSHA requires a biohazard label (or red container) for contaminated items."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items"
+    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0088",
@@ -1933,7 +2020,8 @@
       "Incorrect: Closed containers already shield them.",
       "Incorrect: It does not sterilize."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items"
+    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0089",
@@ -1955,7 +2043,8 @@
       "Incorrect: A towel is not leak-proof containment.",
       "Incorrect: Speed does not stop spills."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items"
+    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0090",
@@ -1977,7 +2066,8 @@
       "Incorrect: An uncleaned cart would contaminate clean supplies.",
       "Incorrect: Dry wiping does not disinfect."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items"
+    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0091",
@@ -1999,7 +2089,8 @@
       "Incorrect: The surgeon is not responsible for this.",
       "Correct: The OR team prepares and sends used instruments, usually the scrub with the circulator."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items"
+    "reference": "AORN Guidelines for Perioperative Practice, transport of contaminated items",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0092",
@@ -2021,7 +2112,8 @@
       "Incorrect: Smell is not an inspection method.",
       "Incorrect: Washers can miss soil; every instrument is inspected."
     ],
-    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0093",
@@ -2043,7 +2135,8 @@
       "Correct: Scissors are tested on the recommended test material (e.g., a special test sheet) using the tips, where cutting matters most.",
       "Incorrect: Closing on a needle damages the blades."
     ],
-    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0094",
@@ -2065,7 +2158,8 @@
       "Incorrect: A faulty instrument must not go back into a set.",
       "Incorrect: Tape is not a repair."
     ],
-    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0095",
@@ -2087,7 +2181,8 @@
       "Incorrect: A stain would rub off completely.",
       "Incorrect: Enzyme residue is not the explanation."
     ],
-    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0096",
@@ -2109,7 +2204,8 @@
       "Correct: Opened box locks allow sterilant to contact all surfaces; a stringer keeps them organized.",
       "Incorrect: Locked ratchets block steam from the box lock and stress the instrument."
     ],
-    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0097",
@@ -2131,7 +2227,8 @@
       "Incorrect: Placement is by weight, bottom first.",
       "Correct: Heavy instruments go on the bottom so they do not damage lighter, delicate instruments."
     ],
-    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0098",
@@ -2153,7 +2250,8 @@
       "Incorrect: Counting is not the reason.",
       "Incorrect: Cycle time is not shortened."
     ],
-    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0099",
@@ -2175,7 +2273,8 @@
       "Incorrect: External indicators go on the outside; the internal one shows conditions inside.",
       "Incorrect: Under the tray is not the hardest-to-reach area inside."
     ],
-    "reference": "Fuller – Surgical Technology, sterilization monitoring"
+    "reference": "Fuller – Surgical Technology, sterilization monitoring",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0100",
@@ -2197,7 +2296,8 @@
       "Incorrect: There is no 10 lb limit; many sets weigh more.",
       "Correct: Sets up to 25 lb help steam penetrate and dry properly and reduce lifting injuries."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, packaging systems"
+    "reference": "AORN Guidelines for Perioperative Practice, packaging systems",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0101",
@@ -2219,7 +2319,8 @@
       "Incorrect: Tape blocks sterilant and leaves residue.",
       "Incorrect: Cotton can shed lint and block sterilant."
     ],
-    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0102",
@@ -2241,7 +2342,8 @@
       "Incorrect: Heavy items on top do not help steam contact.",
       "Correct: A towel between nested basins allows steam contact and drainage, preventing wet packs."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, packaging systems"
+    "reference": "AORN Guidelines for Perioperative Practice, packaging systems",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0103",
@@ -2263,7 +2365,8 @@
       "Correct: Labels go on the tape or a label; writing on the wrap can puncture or mark through it.",
       "Incorrect: Notes inside the package are not visible and add unprocessed material."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, packaging systems"
+    "reference": "AORN Guidelines for Perioperative Practice, packaging systems",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0104",
@@ -2285,7 +2388,8 @@
       "Correct: Labels allow tracking: contents, load information (sterilizer, cycle), date and who packed it.",
       "Incorrect: Cycle data are recorded on the load record, and weather is irrelevant."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, packaging systems"
+    "reference": "AORN Guidelines for Perioperative Practice, packaging systems",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0105",
@@ -2307,7 +2411,8 @@
       "Incorrect: Folding blocks sterilant and can break the seal.",
       "Correct: The inner pouch must fit without folding, and paper faces paper so steam can pass through."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, packaging systems"
+    "reference": "AORN Guidelines for Perioperative Practice, packaging systems",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0106",
@@ -2329,7 +2434,8 @@
       "Incorrect: Internal indicators are still needed.",
       "Incorrect: Weight is not the reason."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, packaging systems"
+    "reference": "AORN Guidelines for Perioperative Practice, packaging systems",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0107",
@@ -2351,7 +2457,8 @@
       "Incorrect: Weight is not the key check.",
       "Correct: Damaged filters, valves, gaskets or latches can stop sterilization or break the barrier."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, packaging systems"
+    "reference": "AORN Guidelines for Perioperative Practice, packaging systems",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0108",
@@ -2373,7 +2480,8 @@
       "Incorrect: The camera is not affected.",
       "Incorrect: Grip is not affected by insulation."
     ],
-    "reference": "Fuller – Surgical Technology, laparoscopic instrument care"
+    "reference": "Fuller – Surgical Technology, laparoscopic instrument care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0109",
@@ -2395,7 +2503,8 @@
       "Incorrect: Faulty instruments do not go into sets.",
       "Incorrect: Repairs are done by qualified services."
     ],
-    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0110",
@@ -2417,7 +2526,8 @@
       "Incorrect: Dropping damages instruments.",
       "Incorrect: Needle holders are not for cutting."
     ],
-    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0111",
@@ -2439,7 +2549,8 @@
       "Incorrect: Open lumens dry faster, not slower.",
       "Incorrect: Weight is not the reason."
     ],
-    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0112",
@@ -2461,7 +2572,8 @@
       "Correct: Power equipment is function-tested and its cords, batteries and attachments are inspected.",
       "Incorrect: Safety guards are never removed."
     ],
-    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0113",
@@ -2483,7 +2595,8 @@
       "Incorrect: The printout records cycle data.",
       "Incorrect: Preference cards list case needs, not set contents."
     ],
-    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0114",
@@ -2505,7 +2618,8 @@
       "Incorrect: It does not sterilize.",
       "Correct: The thin chromium oxide layer protects stainless steel; abrasives and harsh chemicals damage it."
     ],
-    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0115",
@@ -2527,7 +2641,8 @@
       "Correct: Delicate optics are protected in a dedicated holder or tray to prevent damage.",
       "Incorrect: Heavy instruments can crack the scope."
     ],
-    "reference": "Fuller – Surgical Technology, instrument inspection and assembly"
+    "reference": "Fuller – Surgical Technology, instrument inspection and assembly",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0116",
@@ -2549,7 +2664,8 @@
       "Correct: Unopened, intact, uncontaminated items can be returned to stock per policy.",
       "Incorrect: Supplies go back to stock, not to a specific patient."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, supply management"
+    "reference": "AORN Guidelines for Perioperative Practice, supply management",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0117",
@@ -2559,19 +2675,20 @@
     "stem": "A single-use item was opened onto the field but not used. What should happen to it?",
     "options": [
       "Put it back in its package and return it to the shelf",
-      "Discard it, or send it to an FDA-approved reprocessor if policy allows",
+      "Discard it, or send it to an FDA-regulated reprocessor if policy allows",
       "Resterilize it in the department steam sterilizer for the next case",
       "Keep it on the back table, covered, for the next patient’s case"
     ],
     "answer": 1,
-    "explanation": "Opened single-use items are discarded or sent to an approved reprocessor, not resterilized in-house.",
+    "explanation": "Opened single-use items are discarded or sent to an FDA-regulated third-party reprocessor, never resterilized in-house.",
     "optionRationales": [
       "Incorrect: An opened item is no longer sterile.",
-      "Correct: Opened single-use items cannot be resterilized in-house; they are discarded or reprocessed by an approved third party.",
+      "Correct: Opened single-use items cannot be resterilized in-house; they are discarded or sent to an FDA-regulated third-party reprocessor.",
       "Incorrect: In-house resterilization of single-use devices is not allowed.",
       "Incorrect: Items from one case are not used for the next."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, single-use devices"
+    "reference": "AORN Guidelines for Perioperative Practice, single-use devices",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0118",
@@ -2593,7 +2710,8 @@
       "Incorrect: Sets are not carried over between cases.",
       "Correct: Once opened, a set is considered used and must go through full reprocessing."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, instrument processing"
+    "reference": "AORN Guidelines for Perioperative Practice, instrument processing",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0119",
@@ -2615,7 +2733,8 @@
       "Incorrect: Size does not decide rotation.",
       "Incorrect: Putting new items in front leaves older stock unused."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile storage"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile storage",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0120",
@@ -2637,7 +2756,8 @@
       "Correct: Packages are checked for damage and expiration (if dated) before they go on the shelf.",
       "Incorrect: Internal indicators are checked by the scrub when opened."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile storage"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile storage",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0121",
@@ -2659,7 +2779,8 @@
       "Incorrect: Saline does not disinfect.",
       "Correct: Items exposed in isolation settings may be contaminated on the outside; facility infection-control policy decides, often discard."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, transmission-based precautions"
+    "reference": "AORN Guidelines for Perioperative Practice, transmission-based precautions",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0122",
@@ -2681,7 +2802,8 @@
       "Incorrect: Cost is controlled, not maximized.",
       "Incorrect: They are not about surgeon priority."
     ],
-    "reference": "Fuller – Surgical Technology, supply management"
+    "reference": "Fuller – Surgical Technology, supply management",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0123",
@@ -2703,7 +2825,8 @@
       "Correct: Moisture from sinks and pipes can wet packages (strike-through).",
       "Incorrect: Closed shelves away from traffic are appropriate."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile storage"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile storage",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0124",
@@ -2725,7 +2848,8 @@
       "Incorrect: Opened packets are not sterile and cannot go back to stock.",
       "Incorrect: Items opened for one case are never used for the next patient."
     ],
-    "reference": "Fuller – Surgical Technology, suture handling"
+    "reference": "Fuller – Surgical Technology, suture handling",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0125",
@@ -2747,7 +2871,8 @@
       "Incorrect: Alkylation is how ethylene oxide works.",
       "Incorrect: Oxidation by dry heat is how dry-heat sterilizers work."
     ],
-    "reference": "Fuller – Surgical Technology, steam sterilization"
+    "reference": "Fuller – Surgical Technology, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0126",
@@ -2769,7 +2894,8 @@
       "Incorrect: Radiation and pH are not steam parameters.",
       "Correct: Steam sterilization needs the right time at the right temperature, with pressure and good-quality saturated steam."
     ],
-    "reference": "Fuller – Surgical Technology, steam sterilization"
+    "reference": "Fuller – Surgical Technology, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0127",
@@ -2791,7 +2917,8 @@
       "Incorrect: The problem is lack of steam contact, not airborne spores.",
       "Correct: Air pockets block steam contact, so those surfaces may not be sterilized."
     ],
-    "reference": "Fuller – Surgical Technology, steam sterilization"
+    "reference": "Fuller – Surgical Technology, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0128",
@@ -2813,7 +2940,8 @@
       "Correct: Prevacuum sterilizers remove air with a vacuum pump, giving faster, more reliable steam penetration.",
       "Incorrect: Both use steam."
     ],
-    "reference": "AAMI ST79, steam sterilization"
+    "reference": "AAMI ST79, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0129",
@@ -2835,7 +2963,8 @@
       "Incorrect: That describes a prevacuum sterilizer.",
       "Incorrect: Air is not burned off."
     ],
-    "reference": "Fuller – Surgical Technology, steam sterilization"
+    "reference": "Fuller – Surgical Technology, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0130",
@@ -2857,7 +2986,8 @@
       "Incorrect: 121 °C needs much longer exposure (about 30 minutes in gravity).",
       "Correct: Prevacuum cycles commonly run at 132 °C (270 °F) for 4 minutes for wrapped instruments, plus drying time."
     ],
-    "reference": "AAMI ST79, steam sterilization"
+    "reference": "AAMI ST79, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0131",
@@ -2879,7 +3009,8 @@
       "Incorrect: Sterilization happens during exposure, not drying.",
       "Incorrect: Indicator color change happens during exposure."
     ],
-    "reference": "Fuller – Surgical Technology, steam sterilization"
+    "reference": "Fuller – Surgical Technology, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0132",
@@ -2901,7 +3032,8 @@
       "Incorrect: Indicator tape does not melt.",
       "Incorrect: Sterilization ended with the exposure time."
     ],
-    "reference": "AAMI ST79, steam sterilization"
+    "reference": "AAMI ST79, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0133",
@@ -2923,7 +3055,8 @@
       "Incorrect: Lying under or on heavy trays traps condensation, and plastic-down blocks steam.",
       "Incorrect: Tight stacking prevents steam contact and drying."
     ],
-    "reference": "AAMI ST79, steam sterilization"
+    "reference": "AAMI ST79, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0134",
@@ -2945,7 +3078,8 @@
       "Incorrect: Trays are kept flat so instruments stay in place.",
       "Incorrect: Trays on top drip condensation onto items below."
     ],
-    "reference": "AAMI ST79, steam sterilization"
+    "reference": "AAMI ST79, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0135",
@@ -2967,7 +3101,8 @@
       "Incorrect: IUSS uses steam, not low-temperature methods.",
       "Incorrect: IUSS is not a substitute for adequate inventory."
     ],
-    "reference": "Fuller – Surgical Technology, immediate-use steam sterilization"
+    "reference": "Fuller – Surgical Technology, immediate-use steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0136",
@@ -2989,7 +3124,8 @@
       "Incorrect: Open trays risk contamination during transport.",
       "Incorrect: IUSS items are never stored."
     ],
-    "reference": "Fuller – Surgical Technology, immediate-use steam sterilization"
+    "reference": "Fuller – Surgical Technology, immediate-use steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0137",
@@ -3011,7 +3147,8 @@
       "Incorrect: Temperature is shown by physical monitors.",
       "Correct: The Bowie-Dick (air-removal) test checks that the vacuum removes air so steam can penetrate."
     ],
-    "reference": "Fuller – Surgical Technology, steam sterilization"
+    "reference": "Fuller – Surgical Technology, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0138",
@@ -3033,7 +3170,8 @@
       "Incorrect: A pass needs uniform color across the sheet.",
       "Correct: A uniform color change is a pass; an unchanged center shows trapped air (failed air removal)."
     ],
-    "reference": "Fuller – Surgical Technology, steam sterilization"
+    "reference": "Fuller – Surgical Technology, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0139",
@@ -3055,7 +3193,8 @@
       "Incorrect: It is a routine daily test, not only after problems.",
       "Correct: It is run daily, before the first processed load, in an empty chamber."
     ],
-    "reference": "AAMI ST79, steam sterilization"
+    "reference": "AAMI ST79, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0140",
@@ -3077,7 +3216,8 @@
       "Correct: Printouts and gauges record cycle time, temperature and pressure; they are checked after every cycle.",
       "Incorrect: Spore kill is shown by biological indicators."
     ],
-    "reference": "Fuller – Surgical Technology, steam sterilization"
+    "reference": "Fuller – Surgical Technology, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0141",
@@ -3099,7 +3239,8 @@
       "Incorrect: Faults must be reported so the sterilizer can be repaired.",
       "Incorrect: Tape change does not prove the cycle met the parameters."
     ],
-    "reference": "Fuller – Surgical Technology, steam sterilization"
+    "reference": "Fuller – Surgical Technology, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0142",
@@ -3121,7 +3262,8 @@
       "Incorrect: B. atrophaeus is used for EtO and dry heat.",
       "Incorrect: C. difficile is a pathogen, not a BI organism."
     ],
-    "reference": "Fuller – Surgical Technology, steam sterilization"
+    "reference": "Fuller – Surgical Technology, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0143",
@@ -3143,7 +3285,8 @@
       "Incorrect: BIs are routine monitoring, not only after failures.",
       "Incorrect: Staff changes do not set BI frequency."
     ],
-    "reference": "AAMI ST79, steam sterilization"
+    "reference": "AAMI ST79, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0144",
@@ -3165,7 +3308,8 @@
       "Incorrect: Physical monitors alone are not enough for implants.",
       "Correct: Implant loads are quarantined until the BI result is negative; emergency early release needs a Class 5 integrator and documentation."
     ],
-    "reference": "AAMI ST79, steam sterilization"
+    "reference": "AAMI ST79, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0145",
@@ -3187,7 +3331,8 @@
       "Correct: A positive BI means the sterilizer may have failed; items back to the last negative BI are recalled and the sterilizer is investigated per policy.",
       "Incorrect: A positive result is acted on, not ignored."
     ],
-    "reference": "AAMI ST79, steam sterilization"
+    "reference": "AAMI ST79, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0146",
@@ -3209,7 +3354,8 @@
       "Incorrect: Sterilizers do not use records to choose cycles.",
       "Incorrect: Preference cards handle surgeon preferences."
     ],
-    "reference": "AAMI ST79, steam sterilization"
+    "reference": "AAMI ST79, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0147",
@@ -3231,7 +3377,8 @@
       "Correct: A PCD (test pack) creates a challenge at least as hard as the load, with a BI and/or chemical indicator inside.",
       "Incorrect: Pouch sealers are separate equipment."
     ],
-    "reference": "AAMI ST79, steam sterilization"
+    "reference": "AAMI ST79, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0148",
@@ -3253,7 +3400,8 @@
       "Incorrect: Water purity is not the issue here.",
       "Incorrect: Saline does not become a damaging gas."
     ],
-    "reference": "AAMI ST79, steam sterilization"
+    "reference": "AAMI ST79, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0149",
@@ -3275,7 +3423,8 @@
       "Correct: Steam is the first choice for items that tolerate heat and moisture.",
       "Incorrect: Powders and oils need dry heat."
     ],
-    "reference": "Fuller – Surgical Technology, steam sterilization"
+    "reference": "Fuller – Surgical Technology, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0150",
@@ -3297,7 +3446,8 @@
       "Incorrect: Steam quality is one of the critical parameters.",
       "Incorrect: Hotter but drier steam is less effective, not faster."
     ],
-    "reference": "Fuller – Surgical Technology, steam sterilization"
+    "reference": "Fuller – Surgical Technology, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0151",
@@ -3319,7 +3469,8 @@
       "Correct: The device IFU defines the validated cycle; the department must use a cycle that meets it.",
       "Incorrect: A shorter cycle than validated may not sterilize the device."
     ],
-    "reference": "AAMI ST79, steam sterilization"
+    "reference": "AAMI ST79, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0152",
@@ -3341,7 +3492,8 @@
       "Correct: Exhaust removes steam and returns the chamber toward atmospheric pressure, followed by drying.",
       "Incorrect: Sterilization occurs during exposure."
     ],
-    "reference": "Fuller – Surgical Technology, steam sterilization"
+    "reference": "Fuller – Surgical Technology, steam sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0153",
@@ -3363,7 +3515,8 @@
       "Incorrect: Class 5 integrators respond to all critical variables and go inside packs.",
       "Incorrect: Class 6 emulators are matched to specific cycles."
     ],
-    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+    "reference": "AAMI ST79 / ST58, sterilization monitoring",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0154",
@@ -3385,7 +3538,8 @@
       "Incorrect: Class 6 is an emulating indicator.",
       "Correct: Bowie-Dick sheets are Class 2 indicators, made for a specific test (air removal)."
     ],
-    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+    "reference": "AAMI ST79 / ST58, sterilization monitoring",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0155",
@@ -3407,7 +3561,8 @@
       "Correct: Integrators respond to all critical variables (time, temperature, steam) with performance matched to a BI.",
       "Incorrect: Live spores are in biological indicators, not chemical ones."
     ],
-    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+    "reference": "AAMI ST79 / ST58, sterilization monitoring",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0156",
@@ -3429,7 +3584,8 @@
       "Correct: Internal indicators show the sterilant reached the inside of the pack under the right conditions.",
       "Incorrect: Expiration is shown on the label."
     ],
-    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+    "reference": "AAMI ST79 / ST58, sterilization monitoring",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0157",
@@ -3451,7 +3607,8 @@
       "Correct: The scrub checks the internal indicator on opening, before any instrument is used.",
       "Incorrect: The internal indicator cannot be seen until the tray is opened."
     ],
-    "reference": "Fuller – Surgical Technology, sterile setup"
+    "reference": "Fuller – Surgical Technology, sterile setup",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0158",
@@ -3473,7 +3630,8 @@
       "Incorrect: Class 3 reacts to one variable only.",
       "Incorrect: Class 2 is for specific tests."
     ],
-    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+    "reference": "AAMI ST79 / ST58, sterilization monitoring",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0159",
@@ -3495,7 +3653,8 @@
       "Incorrect: No part of the tray can be considered sterile.",
       "Correct: An unchanged internal indicator means conditions inside may not have been met; the tray is not used and is reported."
     ],
-    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+    "reference": "AAMI ST79 / ST58, sterilization monitoring",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0160",
@@ -3517,7 +3676,8 @@
       "Incorrect: The control does not sterilize the incubator.",
       "Correct: The control should turn positive; if it does, the spores were viable and incubation worked, so a negative test BI is meaningful."
     ],
-    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+    "reference": "AAMI ST79 / ST58, sterilization monitoring",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0161",
@@ -3539,7 +3699,8 @@
       "Correct: A negative (no growth) BI means the challenge spores were killed.",
       "Incorrect: Placement is not what the result shows."
     ],
-    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+    "reference": "AAMI ST79 / ST58, sterilization monitoring",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0162",
@@ -3561,7 +3722,8 @@
       "Correct: B. atrophaeus spores are the challenge organism for EtO and dry heat.",
       "Incorrect: G. stearothermophilus is used for steam and hydrogen peroxide."
     ],
-    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+    "reference": "AAMI ST79 / ST58, sterilization monitoring",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0163",
@@ -3583,7 +3745,8 @@
       "Incorrect: UV light is not used for this.",
       "Correct: EtO alkylates proteins and nucleic acids, preventing cell function and reproduction."
     ],
-    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0164",
@@ -3605,7 +3768,8 @@
       "Incorrect: EtO does not leave items wet.",
       "Incorrect: Sterilization ended with the cycle."
     ],
-    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0165",
@@ -3627,7 +3791,8 @@
       "Incorrect: EtO works at low temperatures and suits heat-sensitive plastics.",
       "Correct: EtO is toxic, carcinogenic, mutagenic and flammable, so exposure is monitored and controlled."
     ],
-    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0166",
@@ -3649,7 +3814,8 @@
       "Incorrect: Powders and oils are sterilized with dry heat.",
       "Incorrect: EtO cycles plus aeration are long, not fast."
     ],
-    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0167",
@@ -3671,7 +3837,8 @@
       "Incorrect: Validated trays are compatible.",
       "Incorrect: Polypropylene wrap is compatible."
     ],
-    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0168",
@@ -3693,7 +3860,8 @@
       "Incorrect: These are not its by-products.",
       "Incorrect: These are not its by-products."
     ],
-    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0169",
@@ -3715,7 +3883,8 @@
       "Incorrect: Cotton is cellulose and absorbs the sterilant.",
       "Incorrect: Items must be dry; moisture can cancel the cycle."
     ],
-    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0170",
@@ -3737,7 +3906,8 @@
       "Incorrect: Water does not create a toxic gas here.",
       "Incorrect: Cost is not the reason."
     ],
-    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0171",
@@ -3759,7 +3929,8 @@
       "Incorrect: S. epidermidis is not a BI organism.",
       "Incorrect: B. atrophaeus is used for EtO and dry heat."
     ],
-    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0172",
@@ -3781,7 +3952,8 @@
       "Incorrect: It leaves no toxic residue needing aeration; it breaks down into acetic acid, water and oxygen.",
       "Correct: Peracetic acid systems process immersible devices just in time; items are wet and used immediately."
     ],
-    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0173",
@@ -3803,7 +3975,8 @@
       "Incorrect: Linen is steam sterilized and can scorch in dry heat.",
       "Incorrect: Dry heat temperatures damage rubber and plastics."
     ],
-    "reference": "Fuller – Surgical Technology, dry heat sterilization"
+    "reference": "Fuller – Surgical Technology, dry heat sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0174",
@@ -3825,7 +3998,8 @@
       "Incorrect: No gas is used in dry heat.",
       "Incorrect: Dry heat leaves no toxic residues."
     ],
-    "reference": "Fuller – Surgical Technology, dry heat sterilization"
+    "reference": "Fuller – Surgical Technology, dry heat sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0175",
@@ -3847,7 +4021,8 @@
       "Incorrect: Glutaraldehyde is mainly an HLD.",
       "Incorrect: IUSS is a hospital method for urgent items."
     ],
-    "reference": "Fuller – Surgical Technology, sterilization methods"
+    "reference": "Fuller – Surgical Technology, sterilization methods",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0176",
@@ -3869,7 +4044,8 @@
       "Incorrect: With long enough contact it is a sterilant.",
       "Correct: Glutaraldehyde can sterilize with prolonged immersion (about 10 hours, per label); shorter times give HLD."
     ],
-    "reference": "Fuller – Surgical Technology, chemical sterilization"
+    "reference": "Fuller – Surgical Technology, chemical sterilization",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0177",
@@ -3891,7 +4067,8 @@
       "Correct: Devices are processed only by methods their manufacturer has validated; steam can destroy heat-sensitive electronics.",
       "Incorrect: Shortened cycles do not sterilize reliably."
     ],
-    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+    "reference": "AAMI ST79 / ST58, sterilization monitoring",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0178",
@@ -3913,7 +4090,8 @@
       "Correct: Packaging must let the specific sterilant penetrate (e.g., no cellulose in H₂O₂ systems; steam-permeable wraps for steam).",
       "Incorrect: Color is not how methods are chosen."
     ],
-    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+    "reference": "AAMI ST79 / ST58, sterilization monitoring",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0179",
@@ -3935,7 +4113,8 @@
       "Incorrect: Some items carry dates, but sterility is event-related.",
       "Incorrect: Light is not the deciding factor."
     ],
-    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+    "reference": "AAMI ST79 / ST58, sterilization monitoring",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-Q-0180",
@@ -3957,6 +4136,7 @@
       "Incorrect: Peracetic acid items are used wet, immediately.",
       "Incorrect: H₂O₂ plasma cycles are short (under about 75 minutes)."
     ],
-    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization",
+    "reviewed": "2026-12-05"
   }
 ]

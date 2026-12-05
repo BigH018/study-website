@@ -115,7 +115,7 @@
       "question": {
         "stem": "The surgeon asks for an ultrasonic or advanced bipolar device. What is the scrub’s safety role?",
         "options": [
-          "Keep it in its holder when not in use and warn about the hot tip",
+          "Rest it in a holster or safe place when idle and warn about the hot tip",
           "Leave it on the drapes near the neck so it is close to hand",
           "Cool the tip by dipping it in the prep solution",
           "Turn the device to its highest setting before passing it"
@@ -123,7 +123,7 @@
         "answer": 0,
         "explanation": "Energy devices stay hot after activation; holster them and keep them away from the patient’s skin.",
         "optionRationales": [
-          "Correct: the active tip stays hot after use; holstering it and warning the team prevents burns.",
+          "Correct: the active blade stays hot after activation; resting it in a holster or safe place away from the patient and warning the team prevents burns.",
           "Incorrect: leaving it on the drapes risks burns and fire.",
           "Incorrect: prep solution may be flammable and is not a coolant.",
           "Incorrect: settings are chosen by the surgeon for the tissue."
@@ -134,7 +134,7 @@
       "id": "s6",
       "phase": "procedure",
       "title": "The recurrent laryngeal nerve",
-      "narrative": "The surgeon is dissecting near the tracheoesophageal groove and asks you to watch the nerve monitor.",
+      "narrative": "The surgeon is dissecting near the tracheoesophageal groove, stimulating with the nerve-monitor probe to confirm the nerve's position.",
       "subtopic": "III.A.2.h",
       "question": {
         "stem": "What can happen if both recurrent laryngeal nerves are injured?",
@@ -158,7 +158,7 @@
       "id": "s7",
       "phase": "specimen",
       "title": "Two specimens",
-      "narrative": "Both thyroid lobes have been removed. The surgeon also notices a parathyroid gland stuck to the specimen.",
+      "narrative": "The surgeon removed the gland in two parts: the right lobe first, then the left lobe with the isthmus.",
       "subtopic": "I.B.22",
       "question": {
         "stem": "How should the thyroid lobes be handled as specimens?",
@@ -226,5 +226,6 @@
         ]
       }
     }
-  ]
+  ],
+  "reviewed": "2026-12-05"
 }

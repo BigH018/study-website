@@ -10,7 +10,8 @@
       "Dantrium",
       "Ryanodex"
     ],
-    "explanation": "It reduces calcium release from the sarcoplasmic reticulum."
+    "explanation": "It reduces calcium release from the sarcoplasmic reticulum.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0002",
@@ -20,7 +21,8 @@
     "answers": [
       "protamine"
     ],
-    "explanation": "The anesthesia provider gives it slowly IV."
+    "explanation": "The anesthesia provider gives it slowly IV.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0003",
@@ -31,7 +33,8 @@
       "10",
       "ten"
     ],
-    "explanation": "1 g / 100 mL = 1000 mg / 100 mL = 10 mg/mL."
+    "explanation": "1 g / 100 mL = 1000 mg / 100 mL = 10 mg/mL.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0004",
@@ -42,7 +45,8 @@
       "propofol",
       "Diprivan"
     ],
-    "explanation": "Rapid onset; can lower blood pressure."
+    "explanation": "Rapid onset; can lower blood pressure.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0005",
@@ -53,7 +57,8 @@
       "succinylcholine",
       "Anectine"
     ],
-    "explanation": "It causes fasciculations."
+    "explanation": "It causes fasciculations.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0006",
@@ -64,7 +69,8 @@
       "naloxone",
       "Narcan"
     ],
-    "explanation": "Benzodiazepines are reversed with flumazenil."
+    "explanation": "Benzodiazepines are reversed with flumazenil.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0007",
@@ -75,7 +81,8 @@
       "flumazenil",
       "Romazicon"
     ],
-    "explanation": "Opioids are reversed with naloxone."
+    "explanation": "Opioids are reversed with naloxone.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0008",
@@ -86,7 +93,8 @@
       "sugammadex",
       "Bridion"
     ],
-    "explanation": "Neostigmine is another reversal agent."
+    "explanation": "Neostigmine is another reversal agent.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0009",
@@ -98,7 +106,8 @@
       "CO₂",
       "carbon dioxide"
     ],
-    "explanation": "Fever often comes later."
+    "explanation": "Fever often comes later.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0010",
@@ -109,7 +118,8 @@
       "atropine",
       "glycopyrrolate"
     ],
-    "explanation": "Both are anticholinergics."
+    "explanation": "Both are anticholinergics.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0011",
@@ -120,7 +130,8 @@
       "ketamine",
       "Ketalar"
     ],
-    "explanation": "It can cause emergence hallucinations."
+    "explanation": "It can cause emergence hallucinations.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0012",
@@ -130,7 +141,8 @@
     "answers": [
       "emergence"
     ],
-    "explanation": "Keep the room quiet at induction and emergence."
+    "explanation": "Keep the room quiet at induction and emergence.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0013",
@@ -138,9 +150,11 @@
     "subtopic": "III.C.1.b",
     "text": "Spinal anesthesia is injected into the ___ space.",
     "answers": [
-      "subarachnoid"
+      "subarachnoid",
+      "intrathecal"
     ],
-    "explanation": "Into the CSF."
+    "explanation": "Into the CSF.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0014",
@@ -151,7 +165,8 @@
       "CSF",
       "cerebrospinal fluid"
     ],
-    "explanation": "It may be treated with a blood patch."
+    "explanation": "It may be treated with a blood patch.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0015",
@@ -161,7 +176,8 @@
     "answers": [
       "care"
     ],
-    "explanation": "Sedation plus monitoring, usually with local."
+    "explanation": "Sedation plus monitoring, usually with local.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0016",
@@ -171,7 +187,8 @@
     "answers": [
       "tourniquet"
     ],
-    "explanation": "Early release risks toxicity."
+    "explanation": "Early release risks toxicity.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0017",
@@ -181,7 +198,8 @@
     "answers": [
       "dura"
     ],
-    "explanation": "Often through a catheter."
+    "explanation": "Often through a catheter.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0018",
@@ -193,7 +211,8 @@
       "vocal cords",
       "glottis"
     ],
-    "explanation": "It is a supraglottic airway."
+    "explanation": "It is a supraglottic airway.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0019",
@@ -203,7 +222,8 @@
     "answers": [
       "K"
     ],
-    "explanation": "Heparin is reversed with protamine."
+    "explanation": "Heparin is reversed with protamine.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0020",
@@ -211,9 +231,12 @@
     "subtopic": "III.C.1.c",
     "text": "Isosulfan blue can cause ___, so the team watches the patient closely.",
     "answers": [
-      "anaphylaxis"
+      "anaphylaxis",
+      "anaphylactic reaction",
+      "allergic reaction"
     ],
-    "explanation": "It is used for sentinel node mapping."
+    "explanation": "It is used for sentinel node mapping.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0021",
@@ -223,7 +246,8 @@
     "answers": [
       "green"
     ],
-    "explanation": "ICG shows perfusion and bile ducts."
+    "explanation": "ICG shows perfusion and bile ducts.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0022",
@@ -233,7 +257,8 @@
     "answers": [
       "osmotic"
     ],
-    "explanation": "Furosemide is a loop diuretic."
+    "explanation": "Furosemide is a loop diuretic.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0023",
@@ -244,7 +269,8 @@
       "hypertension",
       "high blood pressure"
     ],
-    "explanation": "It causes vasoconstriction."
+    "explanation": "It causes vasoconstriction.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0024",
@@ -256,7 +282,8 @@
       "enlarge",
       "widen"
     ],
-    "explanation": "Miotics constrict it."
+    "explanation": "Miotics constrict it.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0025",
@@ -266,7 +293,8 @@
     "answers": [
       "salt"
     ],
-    "explanation": "BSS."
+    "explanation": "BSS.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0026",
@@ -277,7 +305,8 @@
       "epinephrine",
       "adrenaline"
     ],
-    "explanation": "Antihistamines are second-line."
+    "explanation": "Antihistamines are second-line.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0027",
@@ -287,7 +316,8 @@
     "answers": [
       "isotonic"
     ],
-    "explanation": "Like 0.9% saline."
+    "explanation": "Like 0.9% saline.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0028",
@@ -297,7 +327,8 @@
     "answers": [
       "Barium"
     ],
-    "explanation": "Water-soluble iodinated contrast is used instead."
+    "explanation": "Water-soluble iodinated contrast is used instead.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0029",
@@ -307,7 +338,8 @@
     "answers": [
       "2.2"
     ],
-    "explanation": "Divide pounds by 2.2 to get kilograms."
+    "explanation": "Divide pounds by 2.2 to get kilograms.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0030",
@@ -318,7 +350,8 @@
       "1000",
       "1,000"
     ],
-    "explanation": "1 g = 1,000 mg."
+    "explanation": "1 g = 1,000 mg.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0031",
@@ -328,7 +361,8 @@
     "answers": [
       "37"
     ],
-    "explanation": "°C = (°F − 32) × 5/9."
+    "explanation": "°C = (°F − 32) × 5/9.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0032",
@@ -339,7 +373,8 @@
       "5",
       "five"
     ],
-    "explanation": "Percent × 10 = mg/mL."
+    "explanation": "Percent × 10 = mg/mL.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0033",
@@ -350,7 +385,8 @@
       "0.01",
       ".01"
     ],
-    "explanation": "That is 10 mcg per mL."
+    "explanation": "That is 10 mcg per mL.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0034",
@@ -361,7 +397,8 @@
       "30",
       "thirty"
     ],
-    "explanation": "One teaspoon is 5 mL."
+    "explanation": "One teaspoon is 5 mL.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0035",
@@ -371,7 +408,8 @@
     "answers": [
       "4.5"
     ],
-    "explanation": "Up to about 300 mg."
+    "explanation": "Up to about 300 mg.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0036",
@@ -382,7 +420,8 @@
       "7",
       "seven"
     ],
-    "explanation": "Up to about 500 mg."
+    "explanation": "Up to about 500 mg.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0037",
@@ -392,7 +431,8 @@
     "answers": [
       "2.5"
     ],
-    "explanation": "Up to about 175 mg."
+    "explanation": "Up to about 175 mg.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0038",
@@ -403,7 +443,8 @@
       "lipid",
       "fat"
     ],
-    "explanation": "20% Intralipid."
+    "explanation": "20% Intralipid.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0039",
@@ -413,7 +454,8 @@
     "answers": [
       "units"
     ],
-    "explanation": "Write \"units\", never \"U\"."
+    "explanation": "Write \"units\", never \"U\".",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-C-0040",
@@ -421,8 +463,11 @@
     "subtopic": "III.C.2",
     "text": "Bupivacaine is more toxic to the ___ than lidocaine.",
     "answers": [
-      "heart"
+      "heart",
+      "myocardium",
+      "cardiovascular system"
     ],
-    "explanation": "So its maximum dose is lower."
+    "explanation": "So its maximum dose is lower.",
+    "reviewed": "2026-12-05"
   }
 ]

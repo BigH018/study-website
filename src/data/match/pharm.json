@@ -37,7 +37,8 @@
         "left": "Bupivacaine (Marcaine)",
         "right": "Long-acting local anesthetic"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-M-002",
@@ -72,7 +73,8 @@
         "left": "Warfarin",
         "right": "Vitamin K"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-M-003",
@@ -107,7 +109,8 @@
         "left": "General",
         "right": "Unconscious, airway managed"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-M-004",
@@ -142,7 +145,8 @@
         "left": "1 fluid ounce",
         "right": "About 30 mL"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-M-005",
@@ -196,6 +200,7 @@
         "label": "Methylergonovine",
         "bucket": "ut"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   }
 ]

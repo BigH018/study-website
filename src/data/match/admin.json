@@ -32,7 +32,8 @@
         "left": "Sentinel event",
         "right": "Unexpected occurrence causing death or serious harm"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-M-002",
@@ -67,7 +68,8 @@
         "left": "Veracity",
         "right": "Telling the truth"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-M-003",
@@ -103,7 +105,7 @@
       },
       {
         "id": "i3",
-        "label": "Cannot walk, but breathing and alert",
+        "label": "Cannot walk; breathing under 30, good pulse, follows commands",
         "bucket": "yellow"
       },
       {
@@ -121,7 +123,8 @@
         "label": "Sprained wrist, able to walk",
         "bucket": "green"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-M-004",
@@ -156,7 +159,8 @@
         "left": "Chemical in the eye",
         "right": "Eyewash for 15 minutes"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-M-005",
@@ -186,6 +190,7 @@
         "left": "Debrief",
         "right": "Team review at the end of the case"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   }
 ]

@@ -1,3 +1,4 @@
+<!-- reviewed: 2026-12-05 -->
 # Equipment, Sterilization & Maintenance
 
 > **On the exam:** about **16 of 150** scored questions (ECO II.B). Expect "what do you check first" equipment problems, the order of instrument processing, Spaulding levels, steam cycles, and what each indicator really tells you.
@@ -120,7 +121,7 @@
 ## 7. Restocking
 
 - **Unopened, intact** items: inspect and return to stock (unless isolation policy says discard).
-- **Opened single-use** items: discard or send to an **FDA-approved reprocessor**; never resterilize in-house. **Opened suture** is discarded.
+- **Opened single-use** items: discard or send to an **FDA-registered third-party reprocessor**; never resterilize in-house. **Opened suture** is discarded.
 - **Opened instrument sets**, used or not: full reprocessing.
 - Check **integrity and expiration**; rotate **first in, first out**; keep **par levels**; never store sterile items under sinks.
 

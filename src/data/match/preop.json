@@ -47,7 +47,8 @@
         "label": "Table drape hanging below the table edge",
         "bucket": "u"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-M-002",
@@ -87,7 +88,8 @@
         "left": "Lateral (kidney)",
         "right": "Open nephrectomy"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-M-003",
@@ -122,7 +124,8 @@
         "left": "Fingers",
         "right": "Caught in the table break as the foot is raised"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-M-004",
@@ -163,7 +166,7 @@
       },
       {
         "id": "i4",
-        "label": "Sterile storage (sterile core)",
+        "label": "Clean and sterile supply storeroom off the corridor",
         "bucket": "semi"
       },
       {
@@ -176,7 +179,8 @@
         "label": "Procedure room during a sterile procedure",
         "bucket": "res"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-M-005",
@@ -226,6 +230,7 @@
         "label": "Open, draining wound",
         "bucket": "last"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   }
 ]

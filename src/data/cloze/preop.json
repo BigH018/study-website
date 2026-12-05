@@ -9,7 +9,8 @@
       "clipper",
       "electric clippers"
     ],
-    "explanation": "Razors cause micro-cuts that raise the risk of surgical site infection."
+    "explanation": "Razors cause micro-cuts that raise the risk of surgical site infection.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0002",
@@ -22,7 +23,8 @@
       "non-sterile",
       "not sterile"
     ],
-    "explanation": "Only the front, from chest to sterile-field level, and the sleeves are considered sterile."
+    "explanation": "Only the front, from chest to sterile-field level, and the sleeves are considered sterile.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0003",
@@ -34,7 +36,8 @@
       "timeout",
       "time-out"
     ],
-    "explanation": "It is part of the Universal Protocol."
+    "explanation": "It is part of the Universal Protocol.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0004",
@@ -45,7 +48,8 @@
       "water",
       "running water"
     ],
-    "explanation": "Alcohol does not remove visible soil or C. difficile spores."
+    "explanation": "Alcohol does not remove visible soil or C. difficile spores.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0005",
@@ -57,7 +61,8 @@
       "fake",
       "acrylic"
     ],
-    "explanation": "Artificial nails harbour more bacteria and fungi."
+    "explanation": "Artificial nails harbour more bacteria and fungi.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0006",
@@ -67,7 +72,8 @@
     "answers": [
       "preference"
     ],
-    "explanation": "It is reviewed before pulling the case."
+    "explanation": "It is reviewed before pulling the case.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0007",
@@ -79,7 +85,8 @@
       "labeled",
       "labelled"
     ],
-    "explanation": "It is never used \"for now\"."
+    "explanation": "It is never used \"for now\".",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0008",
@@ -89,7 +96,8 @@
     "answers": [
       "surgeon"
     ],
-    "explanation": "The circulator may witness the signature."
+    "explanation": "The circulator may witness the signature.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0009",
@@ -99,7 +107,8 @@
     "answers": [
       "INR"
     ],
-    "explanation": "A high INR means a higher bleeding risk."
+    "explanation": "A high INR means a higher bleeding risk.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0010",
@@ -109,7 +118,8 @@
     "answers": [
       "mouth"
     ],
-    "explanation": "Fasting lowers the risk of aspiration."
+    "explanation": "Fasting lowers the risk of aspiration.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0011",
@@ -119,7 +129,8 @@
     "answers": [
       "advance"
     ],
-    "explanation": "It states care wishes for when the patient cannot speak for themselves."
+    "explanation": "It states care wishes for when the patient cannot speak for themselves.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0012",
@@ -130,7 +141,8 @@
       "first",
       "1st"
     ],
-    "explanation": "Airborne latex is lowest after the room has been empty."
+    "explanation": "Airborne latex is lowest after the room has been empty.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0013",
@@ -140,7 +152,8 @@
     "answers": [
       "surface"
     ],
-    "explanation": "The room is warmed before they arrive."
+    "explanation": "The room is warmed before they arrive.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0014",
@@ -150,7 +163,8 @@
     "answers": [
       "60"
     ],
-    "explanation": "Low humidity raises static; high humidity encourages microbial growth."
+    "explanation": "Low humidity raises static; high humidity encourages microbial growth.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0015",
@@ -160,7 +174,8 @@
     "answers": [
       "positive"
     ],
-    "explanation": "Air flows out of the room when the door opens."
+    "explanation": "Air flows out of the room when the door opens.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0016",
@@ -170,7 +185,8 @@
     "answers": [
       "damp"
     ],
-    "explanation": "Dust settles overnight."
+    "explanation": "Dust settles overnight.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0017",
@@ -180,7 +196,8 @@
     "answers": [
       "restricted"
     ],
-    "explanation": "Semi-restricted areas need surgical attire and head covers."
+    "explanation": "Semi-restricted areas need surgical attire and head covers.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0018",
@@ -190,7 +207,8 @@
     "answers": [
       "muscle"
     ],
-    "explanation": "Avoid bony prominences, scars and metal implants."
+    "explanation": "Avoid bony prominences, scars and metal implants.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0019",
@@ -200,7 +218,8 @@
     "answers": [
       "hosing"
     ],
-    "explanation": "It causes burns."
+    "explanation": "It causes burns.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0020",
@@ -210,7 +229,8 @@
     "answers": [
       "Esmarch"
     ],
-    "explanation": "Wrapped from distal to proximal."
+    "explanation": "Wrapped from distal to proximal.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0021",
@@ -220,7 +240,8 @@
     "answers": [
       "insulation"
     ],
-    "explanation": "Damaged insulation lets current escape and burn tissue out of view."
+    "explanation": "Damaged insulation lets current escape and burn tissue out of view.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0022",
@@ -231,7 +252,8 @@
       "N95",
       "N-95"
     ],
-    "explanation": "Surgical masks do not protect against airborne particles."
+    "explanation": "Surgical masks do not protect against airborne particles.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0023",
@@ -241,7 +263,8 @@
     "answers": [
       "gloves"
     ],
-    "explanation": "The mask comes off last, then hand hygiene."
+    "explanation": "The mask comes off last, then hand hygiene.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0024",
@@ -253,7 +276,8 @@
       "strikethrough",
       "strike through"
     ],
-    "explanation": "Wet or stained packages are considered contaminated."
+    "explanation": "Wet or stained packages are considered contaminated.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0025",
@@ -263,7 +287,8 @@
     "answers": [
       "out"
     ],
-    "explanation": "Older items are used first."
+    "explanation": "Older items are used first.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0026",
@@ -274,7 +299,8 @@
       "12",
       "twelve"
     ],
-    "explanation": "About 30 cm."
+    "explanation": "About 30 cm.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0027",
@@ -286,7 +312,8 @@
       "furthest",
       "away"
     ],
-    "explanation": "The near flap is opened last so the circulator never reaches over the contents."
+    "explanation": "The near flap is opened last so the circulator never reaches over the contents.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0028",
@@ -298,7 +325,8 @@
       "unwatched",
       "unobserved"
     ],
-    "explanation": "Sterility depends on continuous observation."
+    "explanation": "Sterility depends on continuous observation.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0029",
@@ -309,7 +337,8 @@
       "above",
       "higher than"
     ],
-    "explanation": "Water runs from the hands toward the elbows."
+    "explanation": "Water runs from the hands toward the elbows.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0030",
@@ -320,7 +349,8 @@
       "2",
       "two"
     ],
-    "explanation": "All surfaces are cleaned."
+    "explanation": "All surfaces are cleaned.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0031",
@@ -330,7 +360,8 @@
     "answers": [
       "closed"
     ],
-    "explanation": "Open gloving is used for glove changes."
+    "explanation": "Open gloving is used for glove changes.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0032",
@@ -340,7 +371,8 @@
     "answers": [
       "back"
     ],
-    "explanation": "It cannot be watched by the wearer."
+    "explanation": "It cannot be watched by the wearer.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0033",
@@ -349,10 +381,10 @@
     "text": "Keeping instruments that touched the open bowel on a separate setup is called ___ technique.",
     "answers": [
       "bowel",
-      "contamination",
       "isolation"
     ],
-    "explanation": "They are removed before closure."
+    "explanation": "They are removed before closure.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0034",
@@ -363,7 +395,8 @@
       "needle holder",
       "needle driver"
     ],
-    "explanation": "Never with the fingers."
+    "explanation": "Never with the fingers.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0035",
@@ -373,7 +406,8 @@
     "answers": [
       "neutral"
     ],
-    "explanation": "This reduces sharps injuries."
+    "explanation": "This reduces sharps injuries.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0036",
@@ -384,7 +418,8 @@
       "2",
       "two"
     ],
-    "explanation": "Over a blanket, snug but not tight."
+    "explanation": "Over a blanket, snug but not tight.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0037",
@@ -395,7 +430,8 @@
       "90",
       "ninety"
     ],
-    "explanation": "This protects the brachial plexus."
+    "explanation": "This protects the brachial plexus.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0038",
@@ -406,7 +442,8 @@
       "rolls",
       "bolsters"
     ],
-    "explanation": "They let the chest and abdomen expand."
+    "explanation": "They let the chest and abdomen expand.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0039",
@@ -417,7 +454,8 @@
       "embolism",
       "embolus"
     ],
-    "explanation": "Open veins above the heart can draw in air."
+    "explanation": "Open veins above the heart can draw in air.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PRE-C-0040",
@@ -428,6 +466,7 @@
       "perform",
       "do"
     ],
-    "explanation": "The mark must be visible after prep and draping."
+    "explanation": "The mark must be visible after prep and draping.",
+    "reviewed": "2026-12-05"
   }
 ]

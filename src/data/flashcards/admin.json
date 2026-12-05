@@ -5,7 +5,8 @@
     "subtopic": "II.A.7",
     "kind": "term",
     "front": "Res ipsa loquitur",
-    "back": "\"The thing speaks for itself.\" Negligence is inferred because the injury could not happen without it (e.g. a retained sponge)."
+    "back": "\"The thing speaks for itself.\" Negligence is inferred because the injury could not happen without it (e.g. a retained sponge).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0002",
@@ -13,7 +14,8 @@
     "subtopic": "II.A.5",
     "kind": "fact",
     "front": "RACE",
-    "back": "Fire response: Rescue, Alarm, Contain (confine), Extinguish/Evacuate."
+    "back": "Fire response: Rescue, Alarm, Contain (confine), Extinguish/Evacuate.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0003",
@@ -21,7 +23,8 @@
     "subtopic": "II.A.5",
     "kind": "fact",
     "front": "PASS",
-    "back": "Using an extinguisher: Pull the pin, Aim at the base, Squeeze the handle, Sweep side to side."
+    "back": "Using an extinguisher: Pull the pin, Aim at the base, Squeeze the handle, Sweep side to side.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0004",
@@ -29,7 +32,8 @@
     "subtopic": "II.A.1",
     "kind": "fact",
     "front": "Revising a preference card",
-    "back": "Through the facility’s process, with the surgeon’s approval."
+    "back": "Through the facility’s process, with the surgeon’s approval.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0005",
@@ -37,7 +41,8 @@
     "subtopic": "II.A.1",
     "kind": "fact",
     "front": "Items opened every case but never used",
-    "back": "Move to \"hold\" (available, unopened) or remove, with agreement."
+    "back": "Move to \"hold\" (available, unopened) or remove, with agreement.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0006",
@@ -45,7 +50,8 @@
     "subtopic": "II.A.3",
     "kind": "fact",
     "front": "What a preference card lists",
-    "back": "Gloves, instruments, supplies, sutures, equipment, positioning, drugs for one surgeon and procedure."
+    "back": "Gloves, instruments, supplies, sutures, equipment, positioning, drugs for one surgeon and procedure.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0007",
@@ -53,7 +59,8 @@
     "subtopic": "II.A.3",
     "kind": "fact",
     "front": "New surgeon’s card",
-    "back": "Built from the surgeon’s input; refined after the first cases."
+    "back": "Built from the surgeon’s input; refined after the first cases.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0008",
@@ -61,7 +68,8 @@
     "subtopic": "II.A.2",
     "kind": "fact",
     "front": "\"Just in case\" items",
-    "back": "Keep them in the room unopened; open only when needed."
+    "back": "Keep them in the room unopened; open only when needed.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0009",
@@ -69,7 +77,8 @@
     "subtopic": "II.A.2",
     "kind": "fact",
     "front": "Reprocessing single-use devices",
-    "back": "Only by an FDA-regulated third-party reprocessor."
+    "back": "Only by an FDA-regulated reprocessor (in practice a third-party company). OR staff never resterilize them.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0010",
@@ -77,7 +86,8 @@
     "subtopic": "II.A.2",
     "kind": "fact",
     "front": "Cost containment and safety",
-    "back": "Savings never override safety (no expired items, no skipped counts)."
+    "back": "Savings never override safety (no expired items, no skipped counts).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0011",
@@ -85,7 +95,8 @@
     "subtopic": "II.A.2",
     "kind": "fact",
     "front": "Ways to save",
-    "back": "Accurate cards, open on demand, return unopened items, standardize supplies, good instrument care, turn off unused equipment."
+    "back": "Accurate cards, open on demand, return unopened items, standardize supplies, good instrument care, turn off unused equipment.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0012",
@@ -93,7 +104,8 @@
     "subtopic": "II.A.4",
     "kind": "term",
     "front": "Internal vs external disaster",
-    "back": "Internal: fire, power or utility failure in the facility. External: mass casualties from outside."
+    "back": "Internal: fire, power or utility failure in the facility. External: mass casualties from outside.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0013",
@@ -101,7 +113,8 @@
     "subtopic": "II.A.4",
     "kind": "fact",
     "front": "START triage colors",
-    "back": "Red immediate · yellow delayed · green minor · black expectant/deceased."
+    "back": "Red immediate · yellow delayed · green minor · black expectant/deceased.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0014",
@@ -109,7 +122,8 @@
     "subtopic": "II.A.4",
     "kind": "fact",
     "front": "Mass-casualty event and elective surgery",
-    "back": "Elective cases are postponed."
+    "back": "Elective cases are postponed.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0015",
@@ -117,7 +131,8 @@
     "subtopic": "II.A.4",
     "kind": "fact",
     "front": "Power failure",
-    "back": "Red outlets run on the emergency generator; plug critical equipment into them."
+    "back": "Red outlets run on the emergency generator; plug critical equipment into them.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0016",
@@ -125,7 +140,8 @@
     "subtopic": "II.A.4",
     "kind": "term",
     "front": "Incident command system",
-    "back": "Organizes roles and communication in a disaster."
+    "back": "Organizes roles and communication in a disaster.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0017",
@@ -133,7 +149,8 @@
     "subtopic": "II.A.4",
     "kind": "fact",
     "front": "HAZMAT victims",
-    "back": "Decontaminated before they enter the hospital."
+    "back": "Decontaminated before they enter the hospital.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0018",
@@ -141,7 +158,8 @@
     "subtopic": "II.A.4",
     "kind": "fact",
     "front": "OR evacuation during surgery",
-    "back": "Stabilize the patient as directed (pack, cover) and move together."
+    "back": "Stabilize the patient as directed (pack, cover) and move together.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0019",
@@ -149,7 +167,8 @@
     "subtopic": "II.A.5",
     "kind": "term",
     "front": "Safety Data Sheet (SDS)",
-    "back": "Hazards, handling, PPE, spill and first-aid information for a chemical (OSHA Hazard Communication)."
+    "back": "Hazards, handling, PPE, spill and first-aid information for a chemical (OSHA Hazard Communication).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0020",
@@ -157,7 +176,8 @@
     "subtopic": "II.A.5",
     "kind": "fact",
     "front": "Chemical in the eye",
-    "back": "Eyewash for about 15 minutes, then report."
+    "back": "Eyewash for about 15 minutes, then report.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0021",
@@ -165,7 +185,8 @@
     "subtopic": "II.A.5",
     "kind": "fact",
     "front": "Methyl methacrylate (bone cement)",
-    "back": "Irritating fumes: closed mixing system or evacuation."
+    "back": "Irritating fumes: closed mixing system or evacuation.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0022",
@@ -173,7 +194,8 @@
     "subtopic": "II.A.5",
     "kind": "term",
     "front": "Surgical smoke (plume)",
-    "back": "Toxic gases, particles, possibly viable organisms; capture at the source with a smoke evacuator."
+    "back": "Toxic gases, particles, possibly viable organisms; capture at the source with a smoke evacuator.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0023",
@@ -181,7 +203,8 @@
     "subtopic": "II.A.5",
     "kind": "fact",
     "front": "Laser safety",
-    "back": "Wavelength-specific eyewear, door signs, wet towels around the site, standby mode when not firing."
+    "back": "Wavelength-specific eyewear, door signs, wet towels around the site, standby mode when not firing.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0024",
@@ -189,7 +212,8 @@
     "subtopic": "II.A.5",
     "kind": "term",
     "front": "ALARA",
-    "back": "Radiation: As Low As Reasonably Achievable: time, distance, shielding."
+    "back": "Radiation: As Low As Reasonably Achievable: time, distance, shielding.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0025",
@@ -197,7 +221,8 @@
     "subtopic": "II.A.5",
     "kind": "fact",
     "front": "Distance from an x-ray source",
-    "back": "At least 6 feet if not shielded."
+    "back": "At least 6 feet if not shielded.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0026",
@@ -205,7 +230,8 @@
     "subtopic": "II.A.5",
     "kind": "term",
     "front": "Scavenging system",
-    "back": "Removes waste anesthetic gases."
+    "back": "Removes waste anesthetic gases.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0027",
@@ -213,7 +239,8 @@
     "subtopic": "II.A.5",
     "kind": "fact",
     "front": "Formalin spill",
-    "back": "Clear the area, PPE, spill kit, follow the SDS, report."
+    "back": "Clear the area, PPE, spill kit, follow the SDS, report.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0028",
@@ -221,7 +248,8 @@
     "subtopic": "II.A.6",
     "kind": "term",
     "front": "Volt / ampere / ohm",
-    "back": "Pressure / current flow / resistance (V = I × R)."
+    "back": "Pressure / current flow / resistance (V = I × R).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0029",
@@ -229,7 +257,8 @@
     "subtopic": "II.A.6",
     "kind": "fact",
     "front": "Ground prong",
-    "back": "Carries fault current safely to ground."
+    "back": "Carries fault current safely to ground.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0030",
@@ -237,7 +266,8 @@
     "subtopic": "II.A.6",
     "kind": "fact",
     "front": "Electrical fire extinguisher",
-    "back": "CO₂ or Class C-rated. Never water."
+    "back": "CO₂ or Class C-rated. Never water.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0031",
@@ -245,7 +275,8 @@
     "subtopic": "II.A.6",
     "kind": "term",
     "front": "Microshock",
-    "back": "Tiny current reaching the heart directly (catheter, pacing wire) can cause fibrillation."
+    "back": "Tiny current reaching the heart directly (catheter, pacing wire) can cause fibrillation.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0032",
@@ -253,7 +284,8 @@
     "subtopic": "II.A.6",
     "kind": "fact",
     "front": "Extension cords in the OR",
-    "back": "Avoided: overload, broken grounding, trip hazards."
+    "back": "Avoided: overload, broken grounding, trip hazards.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0033",
@@ -261,7 +293,8 @@
     "subtopic": "II.A.6",
     "kind": "term",
     "front": "Capacitive coupling",
-    "back": "Monopolar current transfers through intact insulation into nearby metal (e.g. a metal trocar)."
+    "back": "Monopolar current transfers through intact insulation into nearby metal (e.g. a metal trocar).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0034",
@@ -269,7 +302,8 @@
     "subtopic": "II.A.6",
     "kind": "fact",
     "front": "Damaged cord or plug",
-    "back": "Out of service; send to biomedical engineering."
+    "back": "Out of service; send to biomedical engineering.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0035",
@@ -277,7 +311,8 @@
     "subtopic": "II.A.7",
     "kind": "fact",
     "front": "Negligence: four elements",
-    "back": "Duty, breach, causation, damages."
+    "back": "Duty, breach, causation, damages.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0036",
@@ -285,7 +320,8 @@
     "subtopic": "II.A.7",
     "kind": "term",
     "front": "Battery / assault",
-    "back": "Touching without consent / threat of harm."
+    "back": "Touching without consent / threat of harm.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0037",
@@ -293,7 +329,8 @@
     "subtopic": "II.A.7",
     "kind": "term",
     "front": "Slander / libel",
-    "back": "Spoken / written false statements that damage reputation."
+    "back": "Spoken / written false statements that damage reputation.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0038",
@@ -301,7 +338,8 @@
     "subtopic": "II.A.7",
     "kind": "term",
     "front": "False imprisonment",
-    "back": "Restraining or detaining a patient without justification."
+    "back": "Restraining or detaining a patient without justification.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0039",
@@ -309,7 +347,8 @@
     "subtopic": "II.A.7",
     "kind": "term",
     "front": "Abandonment",
-    "back": "Leaving a patient in your care without a proper handoff."
+    "back": "Leaving a patient in your care without a proper handoff.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0040",
@@ -317,7 +356,8 @@
     "subtopic": "II.A.7",
     "kind": "term",
     "front": "Standard of care",
-    "back": "What a reasonable, prudent ST with similar training would do."
+    "back": "What a reasonable, prudent ST with similar training would do.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0041",
@@ -325,7 +365,8 @@
     "subtopic": "II.A.7",
     "kind": "fact",
     "front": "Correcting a paper record",
-    "back": "Single line through, correction, initials, date. Never erase or obliterate."
+    "back": "Single line through, correction, initials, date. Never erase or obliterate.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0042",
@@ -333,7 +374,8 @@
     "subtopic": "II.A.7",
     "kind": "term",
     "front": "Incident report",
-    "back": "Records an unusual event for quality improvement; not a disciplinary tool."
+    "back": "Records an unusual event for quality improvement; not a disciplinary tool.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0043",
@@ -341,7 +383,8 @@
     "subtopic": "II.A.7",
     "kind": "term",
     "front": "Sentinel event",
-    "back": "Unexpected death or serious harm (e.g. wrong-site surgery, retained item) → root cause analysis."
+    "back": "Unexpected death or serious harm (e.g. wrong-site surgery, retained item) → root cause analysis.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0044",
@@ -349,7 +392,8 @@
     "subtopic": "II.A.7",
     "kind": "term",
     "front": "Surgical conscience",
-    "back": "Admit and correct any break in technique, seen or unseen."
+    "back": "Admit and correct any break in technique, seen or unseen.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0045",
@@ -357,7 +401,8 @@
     "subtopic": "II.A.7",
     "kind": "fact",
     "front": "Ethical principles",
-    "back": "Autonomy, beneficence (do good), nonmaleficence (do no harm), justice, veracity, fidelity."
+    "back": "Autonomy, beneficence (do good), nonmaleficence (do no harm), justice, veracity, fidelity.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0046",
@@ -365,7 +410,8 @@
     "subtopic": "II.A.7",
     "kind": "fact",
     "front": "Forensic evidence (e.g. a bullet)",
-    "back": "Don’t mark it; keep it dry and labeled; document the chain of custody."
+    "back": "Don’t mark it; keep it dry and labeled; document the chain of custody.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0047",
@@ -373,7 +419,8 @@
     "subtopic": "II.A.7",
     "kind": "term",
     "front": "HIPAA",
-    "back": "Protects patient health information; share only with those who need it for care."
+    "back": "Protects patient health information; share only with those who need it for care.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0048",
@@ -381,7 +428,8 @@
     "subtopic": "II.A.8",
     "kind": "term",
     "front": "Closed-loop communication",
-    "back": "The receiver repeats the message back to confirm it."
+    "back": "The receiver repeats the message back to confirm it.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0049",
@@ -389,7 +437,8 @@
     "subtopic": "II.A.8",
     "kind": "term",
     "front": "SBAR",
-    "back": "Situation, Background, Assessment, Recommendation."
+    "back": "Situation, Background, Assessment, Recommendation.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0050",
@@ -397,7 +446,8 @@
     "subtopic": "II.A.8",
     "kind": "term",
     "front": "CUS words (TeamSTEPPS)",
-    "back": "\"I’m Concerned… I’m Uncomfortable… This is a Safety issue.\""
+    "back": "\"I’m Concerned… I’m Uncomfortable… This is a Safety issue.\"",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0051",
@@ -405,7 +455,8 @@
     "subtopic": "II.A.8",
     "kind": "fact",
     "front": "Conflict with a colleague",
-    "back": "Discuss privately and respectfully; escalate through the chain of command if needed."
+    "back": "Discuss privately and respectfully; escalate through the chain of command if needed.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0052",
@@ -413,7 +464,8 @@
     "subtopic": "II.A.8",
     "kind": "fact",
     "front": "Disruptive behavior",
-    "back": "Report it through the facility’s process."
+    "back": "Report it through the facility’s process.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0053",
@@ -421,7 +473,8 @@
     "subtopic": "II.A.8",
     "kind": "term",
     "front": "Assertive vs aggressive",
-    "back": "Clear and respectful vs hostile; assertive supports teamwork."
+    "back": "Clear and respectful vs hostile; assertive supports teamwork.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0054",
@@ -429,7 +482,8 @@
     "subtopic": "II.A.9",
     "kind": "fact",
     "front": "Jehovah’s Witness refusing blood",
-    "back": "Respect a competent adult’s documented refusal; plan alternatives in advance."
+    "back": "Respect a competent adult’s documented refusal; plan alternatives in advance.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0055",
@@ -437,7 +491,8 @@
     "subtopic": "II.A.9",
     "kind": "fact",
     "front": "Religious items",
-    "back": "Allowed when safe, secured per policy; never on the sterile field."
+    "back": "Allowed when safe, secured per policy; never on the sterile field.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0056",
@@ -445,7 +500,8 @@
     "subtopic": "II.A.9",
     "kind": "term",
     "front": "Cultural competence",
-    "back": "Respecting and adapting care to each patient’s beliefs, without stereotyping."
+    "back": "Respecting and adapting care to each patient’s beliefs, without stereotyping.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0057",
@@ -453,7 +509,8 @@
     "subtopic": "II.A.9",
     "kind": "fact",
     "front": "Pain and culture",
-    "back": "Expression varies; assess pain directly."
+    "back": "Expression varies; assess pain directly.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0058",
@@ -461,7 +518,8 @@
     "subtopic": "II.A.10",
     "kind": "term",
     "front": "Kübler-Ross stages",
-    "back": "Denial, anger, bargaining, depression, acceptance (DABDA)."
+    "back": "Denial, anger, bargaining, depression, acceptance (DABDA).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0059",
@@ -469,7 +527,8 @@
     "subtopic": "II.A.10",
     "kind": "fact",
     "front": "Medical examiner case",
-    "back": "Leave all tubes, lines and drains in place."
+    "back": "Leave all tubes, lines and drains in place.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0060",
@@ -477,7 +536,8 @@
     "subtopic": "II.A.10",
     "kind": "fact",
     "front": "Time of death",
-    "back": "Pronounced and documented by a physician or authorized provider."
+    "back": "Pronounced and documented by a physician or authorized provider.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0061",
@@ -485,7 +545,8 @@
     "subtopic": "II.A.10",
     "kind": "term",
     "front": "OPO",
-    "back": "Organ procurement organization: notified about every possible donor."
+    "back": "Organ procurement organization: notified about every possible donor.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0062",
@@ -493,7 +554,8 @@
     "subtopic": "II.A.10",
     "kind": "fact",
     "front": "Brain-dead donor in the OR",
-    "back": "Ventilation and circulation are supported to keep organs perfused."
+    "back": "Ventilation and circulation are supported to keep organs perfused.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0063",
@@ -501,7 +563,8 @@
     "subtopic": "II.A.10",
     "kind": "fact",
     "front": "After a death in the OR",
-    "back": "Debrief and offer staff support services."
+    "back": "Debrief and offer staff support services.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0064",
@@ -509,7 +572,8 @@
     "subtopic": "II.A.11",
     "kind": "fact",
     "front": "Student about to contaminate the field",
-    "back": "Stop them at once; teach afterward."
+    "back": "Stop them at once; teach afterward.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0065",
@@ -517,7 +581,8 @@
     "subtopic": "II.A.11",
     "kind": "fact",
     "front": "Giving feedback",
-    "back": "Prompt, private, specific, with ways to improve."
+    "back": "Prompt, private, specific, with ways to improve.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0066",
@@ -525,7 +590,8 @@
     "subtopic": "II.A.11",
     "kind": "fact",
     "front": "Increasing a student’s responsibility",
-    "back": "Gradually, as competence is shown."
+    "back": "Gradually, as competence is shown.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0067",
@@ -533,7 +599,8 @@
     "subtopic": "II.A.12",
     "kind": "fact",
     "front": "Relief for breaks",
-    "back": "Handoff of counts, field medications, specimens and case progress."
+    "back": "Handoff of counts, field medications, specimens and case progress.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0068",
@@ -541,7 +608,8 @@
     "subtopic": "II.A.12",
     "kind": "fact",
     "front": "Helping another room",
-    "back": "Never leave your own open sterile field unattended."
+    "back": "Never leave your own open sterile field unattended.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0069",
@@ -549,7 +617,8 @@
     "subtopic": "II.A.13",
     "kind": "fact",
     "front": "Orienting traveling staff",
-    "back": "Layout, emergency equipment (crash cart, MH cart, extinguishers), policies, introductions."
+    "back": "Layout, emergency equipment (crash cart, MH cart, extinguishers), policies, introductions.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0070",
@@ -557,7 +626,8 @@
     "subtopic": "II.A.13",
     "kind": "fact",
     "front": "Competency checks for new staff",
-    "back": "Confirm they can do assigned tasks safely; target support."
+    "back": "Confirm they can do assigned tasks safely; target support.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0071",
@@ -565,7 +635,8 @@
     "subtopic": "II.A.13",
     "kind": "fact",
     "front": "Good mentor",
-    "back": "Approachable, patient, models safe practice."
+    "back": "Approachable, patient, models safe practice.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0072",
@@ -573,7 +644,8 @@
     "subtopic": "II.A.2",
     "kind": "fact",
     "front": "Instrument care and cost",
-    "back": "Correct use and cleaning extend instrument life and cut repair costs."
+    "back": "Correct use and cleaning extend instrument life and cut repair costs.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0073",
@@ -581,7 +653,8 @@
     "subtopic": "II.A.4",
     "kind": "fact",
     "front": "Disaster plan: what each person knows",
-    "back": "Their role, evacuation routes and how they will be called in."
+    "back": "Their role, evacuation routes and how they will be called in.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0074",
@@ -589,7 +662,8 @@
     "subtopic": "II.A.5",
     "kind": "fact",
     "front": "Lifting injuries",
-    "back": "Use lift devices and good body mechanics."
+    "back": "Use lift devices and good body mechanics.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0075",
@@ -597,7 +671,8 @@
     "subtopic": "II.A.6",
     "kind": "term",
     "front": "Watt",
-    "back": "Unit of electrical power (volts × amperes)."
+    "back": "Unit of electrical power (volts × amperes).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0076",
@@ -605,7 +680,8 @@
     "subtopic": "II.A.7",
     "kind": "term",
     "front": "Res ipsa loquitur example",
-    "back": "A sponge left in a patient: the injury itself shows negligence."
+    "back": "A sponge left in a patient: the injury itself shows negligence.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0077",
@@ -613,7 +689,8 @@
     "subtopic": "II.A.7",
     "kind": "term",
     "front": "Veracity / fidelity",
-    "back": "Telling the truth / keeping promises."
+    "back": "Telling the truth / keeping promises.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0078",
@@ -621,7 +698,8 @@
     "subtopic": "II.A.8",
     "kind": "term",
     "front": "Active listening",
-    "back": "Full attention plus checking you understood (e.g. summarizing)."
+    "back": "Full attention plus checking you understood (e.g. summarizing).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0079",
@@ -629,7 +707,8 @@
     "subtopic": "II.A.9",
     "kind": "fact",
     "front": "Modesty requests",
-    "back": "Accommodate same-gender care when possible; keep the patient covered."
+    "back": "Accommodate same-gender care when possible; keep the patient covered.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ADM-F-0080",
@@ -637,6 +716,7 @@
     "subtopic": "II.A.10",
     "kind": "fact",
     "front": "Postmortem care (non-ME case)",
-    "back": "Prepare the body with respect; keep identification on."
+    "back": "Prepare the body with respect; keep identification on.",
+    "reviewed": "2026-12-05"
   }
 ]

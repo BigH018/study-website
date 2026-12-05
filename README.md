@@ -54,9 +54,16 @@ The site follows the **8 content areas of the official outline**, weighted the w
 |---|---|
 | Microbiology | **Live**: 80 questions, 84 flashcards, 43 fill-in-the-blank, 5 match/sort games, full study notes |
 | Intraoperative Procedures | **Live**: 550 questions, 190 flashcards, 40 fill-in-the-blank, 6 match/sort games, full study notes, 4 case walkthroughs (lap chole, C-section, lap appendectomy, total knee) |
-| Preoperative · A&P · Sterilization · Postoperative · Administrative · Pharmacology | Coming soon, in that order (highest exam weight first) |
+| Preoperative Care | **Live**: 200 questions, 138 flashcards, 40 fill-in-the-blank, 5 match/sort games, full study notes |
+| Anatomy & Physiology | **Live**: 200 questions, 172 flashcards, 40 fill-in-the-blank, 5 match/sort games, full study notes |
+| Equipment, Sterilization & Maintenance | **Live**: 180 questions, 120 flashcards, 40 fill-in-the-blank, 5 match/sort games, full study notes |
+| Postoperative Procedures | **Live**: 120 questions, 80 flashcards, 40 fill-in-the-blank, 5 match/sort games, full study notes |
+| Administrative & Personnel | **Live**: 100 questions, 80 flashcards, 40 fill-in-the-blank, 5 match/sort games, full study notes |
+| Surgical Pharmacology | **Live**: 80 questions, 100 flashcards, 40 fill-in-the-blank, 5 match/sort games, full study notes |
+| Case walkthroughs | 6: lap chole, C-section, lap appendectomy, total knee, inguinal hernia repair, thyroidectomy |
 
-Every live question covers a numbered task from the official outline, and every task in a live category is covered.
+All 1,510 questions are live and every task in the official outline is covered. Three full 150-question mock exams are available as PDFs.
+
 
 ---
 

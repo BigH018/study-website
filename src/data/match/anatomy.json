@@ -37,7 +37,8 @@
         "left": "-rrhaphy",
         "right": "Suturing"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-M-002",
@@ -72,7 +73,8 @@
         "left": "Common peroneal nerve",
         "right": "Lithotomy (lateral knee pressure)"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-M-003",
@@ -135,7 +137,8 @@
         "label": "Sigmoid colon",
         "bucket": "llq"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-M-004",
@@ -175,7 +178,8 @@
         "left": "chole-",
         "right": "Bile"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-M-005",
@@ -225,6 +229,7 @@
         "label": "Invades and metastasizes",
         "bucket": "m"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   }
 ]

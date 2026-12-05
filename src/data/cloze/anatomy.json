@@ -7,7 +7,8 @@
     "answers": [
       "sciatic"
     ],
-    "explanation": "It exits the pelvis below the piriformis."
+    "explanation": "It exits the pelvis below the piriformis.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0002",
@@ -17,7 +18,8 @@
     "answers": [
       "bile"
     ],
-    "explanation": "The common bile duct drains into the duodenum at the ampulla of Vater."
+    "explanation": "The common bile duct drains into the duodenum at the ampulla of Vater.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0003",
@@ -28,7 +30,8 @@
       "-ectomy",
       "ectomy"
     ],
-    "explanation": "e.g. appendectomy, cholecystectomy."
+    "explanation": "e.g. appendectomy, cholecystectomy.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0004",
@@ -39,7 +42,8 @@
       "-pexy",
       "pexy"
     ],
-    "explanation": "-plasty is repair or reshaping; -rrhaphy is suturing."
+    "explanation": "-plasty is repair or reshaping; -rrhaphy is suturing.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0005",
@@ -50,7 +54,8 @@
       "-centesis",
       "centesis"
     ],
-    "explanation": "As in thoracentesis and amniocentesis."
+    "explanation": "As in thoracentesis and amniocentesis.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0006",
@@ -61,7 +66,8 @@
       "desis",
       "-desis"
     ],
-    "explanation": "Arthroplasty is joint replacement or repair."
+    "explanation": "Arthroplasty is joint replacement or repair.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0007",
@@ -73,7 +79,8 @@
       "oophor-",
       "oophoro"
     ],
-    "explanation": "Salping- is the fallopian tube."
+    "explanation": "Salping- is the fallopian tube.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0008",
@@ -83,7 +90,8 @@
     "answers": [
       "fixation"
     ],
-    "explanation": "Plates, screws or rods hold the reduced fracture."
+    "explanation": "Plates, screws or rods hold the reduced fracture.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0009",
@@ -94,7 +102,8 @@
       "sagittal",
       "midsagittal"
     ],
-    "explanation": "Frontal = front/back; transverse = top/bottom."
+    "explanation": "Frontal = front/back; transverse = top/bottom.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0010",
@@ -104,7 +113,8 @@
     "answers": [
       "retroperitoneal"
     ],
-    "explanation": "The pancreas, aorta and IVC are also retroperitoneal."
+    "explanation": "The pancreas, aorta and IVC are also retroperitoneal.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0011",
@@ -114,7 +124,8 @@
     "answers": [
       "alba"
     ],
-    "explanation": "The fascia of both sides meets there."
+    "explanation": "The fascia of both sides meets there.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0012",
@@ -125,7 +136,8 @@
       "mitral",
       "bicuspid"
     ],
-    "explanation": "The tricuspid is on the right side."
+    "explanation": "The tricuspid is on the right side.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0013",
@@ -137,7 +149,8 @@
       "sinoatrial",
       "sinus"
     ],
-    "explanation": "Then AV node, bundle of His, Purkinje fibers."
+    "explanation": "Then AV node, bundle of His, Purkinje fibers.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0014",
@@ -147,7 +160,8 @@
     "answers": [
       "atrium"
     ],
-    "explanation": "It collects venous blood from the heart wall."
+    "explanation": "It collects venous blood from the heart wall.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0015",
@@ -157,7 +171,8 @@
     "answers": [
       "stroke"
     ],
-    "explanation": "About 5 L/min at rest."
+    "explanation": "About 5 L/min at rest.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0016",
@@ -167,7 +182,8 @@
     "answers": [
       "femoral"
     ],
-    "explanation": "Then superficial femoral, then popliteal."
+    "explanation": "Then superficial femoral, then popliteal.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0017",
@@ -177,7 +193,8 @@
     "answers": [
       "saphenous"
     ],
-    "explanation": "It runs up the medial side of the leg."
+    "explanation": "It runs up the medial side of the leg.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0018",
@@ -188,7 +205,8 @@
       "3",
       "three"
     ],
-    "explanation": "The left has two, with the lingula."
+    "explanation": "The left has two, with the lingula.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0019",
@@ -198,7 +216,8 @@
     "answers": [
       "phrenic"
     ],
-    "explanation": "C3, 4, 5 keeps the diaphragm alive."
+    "explanation": "C3, 4, 5 keeps the diaphragm alive.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0020",
@@ -208,7 +227,8 @@
     "answers": [
       "surfactant"
     ],
-    "explanation": "Premature infants may lack it."
+    "explanation": "Premature infants may lack it.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0021",
@@ -218,7 +238,8 @@
     "answers": [
       "Vater"
     ],
-    "explanation": "Guarded by the sphincter of Oddi."
+    "explanation": "Guarded by the sphincter of Oddi.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0022",
@@ -228,7 +249,8 @@
     "answers": [
       "Treitz"
     ],
-    "explanation": "It is the duodenojejunal flexure."
+    "explanation": "It is the duodenojejunal flexure.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0023",
@@ -238,7 +260,8 @@
     "answers": [
       "Pringle"
     ],
-    "explanation": "It compresses the hepatic artery, portal vein and CBD."
+    "explanation": "It compresses the hepatic artery, portal vein and CBD.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0024",
@@ -248,7 +271,8 @@
     "answers": [
       "gallbladder"
     ],
-    "explanation": "CCK makes the gallbladder contract."
+    "explanation": "CCK makes the gallbladder contract.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0025",
@@ -258,7 +282,8 @@
     "answers": [
       "ileum"
     ],
-    "explanation": "It needs intrinsic factor from the stomach."
+    "explanation": "It needs intrinsic factor from the stomach.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0026",
@@ -268,7 +293,8 @@
     "answers": [
       "uterine"
     ],
-    "explanation": "\"Water under the bridge\"."
+    "explanation": "\"Water under the bridge\".",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0027",
@@ -278,7 +304,8 @@
     "answers": [
       "nephron"
     ],
-    "explanation": "Glomerulus plus tubules."
+    "explanation": "Glomerulus plus tubules.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0028",
@@ -289,7 +316,8 @@
       "0.5",
       ".5"
     ],
-    "explanation": "About 30 mL per hour."
+    "explanation": "About 30 mL per hour.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0029",
@@ -299,7 +327,8 @@
     "answers": [
       "ampulla"
     ],
-    "explanation": "Where fertilization usually occurs."
+    "explanation": "Where fertilization usually occurs.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0030",
@@ -309,7 +338,8 @@
     "answers": [
       "Douglas"
     ],
-    "explanation": "Lowest point of the female peritoneal cavity."
+    "explanation": "Lowest point of the female peritoneal cavity.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0031",
@@ -319,17 +349,19 @@
     "answers": [
       "pia"
     ],
-    "explanation": "\"DAP\"."
+    "explanation": "\"DAP\".",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0032",
     "category": "anatomy",
     "subtopic": "III.A.2.h",
-    "text": "The ___ laryngeal nerve is at risk during thyroidectomy.",
+    "text": "Injury to the ___ laryngeal nerve during thyroidectomy paralyzes a vocal cord and causes hoarseness.",
     "answers": [
       "recurrent"
     ],
-    "explanation": "Injury causes hoarseness."
+    "explanation": "The recurrent laryngeal nerve supplies most intrinsic laryngeal muscles; the external branch of the superior laryngeal nerve (also at risk) affects voice pitch instead.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0033",
@@ -339,7 +371,8 @@
     "answers": [
       "meningeal"
     ],
-    "explanation": "Often after a temporal skull fracture."
+    "explanation": "Often after a temporal skull fracture.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0034",
@@ -349,7 +382,8 @@
     "answers": [
       "ciliary"
     ],
-    "explanation": "It drains through the canal of Schlemm."
+    "explanation": "It drains through the canal of Schlemm.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0035",
@@ -359,7 +393,8 @@
     "answers": [
       "oculocardiac"
     ],
-    "explanation": "The surgeon releases traction."
+    "explanation": "The surgeon releases traction.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0036",
@@ -368,9 +403,11 @@
     "text": "The ___ tube connects the middle ear to the nasopharynx.",
     "answers": [
       "eustachian",
-      "auditory"
+      "auditory",
+      "pharyngotympanic"
     ],
-    "explanation": "It equalizes middle-ear pressure."
+    "explanation": "It equalizes middle-ear pressure.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0037",
@@ -380,7 +417,8 @@
     "answers": [
       "diaphysis"
     ],
-    "explanation": "The ends are the epiphyses."
+    "explanation": "The ends are the epiphyses.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0038",
@@ -391,7 +429,8 @@
       "blasts",
       "blast"
     ],
-    "explanation": "Osteoclasts resorb bone."
+    "explanation": "Osteoclasts resorb bone.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0039",
@@ -401,7 +440,8 @@
     "answers": [
       "tendon"
     ],
-    "explanation": "A ligament joins bone to bone."
+    "explanation": "A ligament joins bone to bone.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ANA-C-0040",
@@ -411,6 +451,7 @@
     "answers": [
       "fasciotomy"
     ],
-    "explanation": "It relieves pressure in the muscle compartment."
+    "explanation": "It relieves pressure in the muscle compartment.",
+    "reviewed": "2026-12-05"
   }
 ]

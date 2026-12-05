@@ -1,3 +1,4 @@
+<!-- reviewed: 2026-12-05 -->
 # Postoperative Procedures
 
 > **On the exam:** about **10 of 150** scored questions (ECO I.C). Expect end-of-case scenarios: removing drapes safely, spotting and reporting problems, measuring blood loss, getting the patient to the stretcher, and turning the room over.

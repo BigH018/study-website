@@ -19,7 +19,8 @@
       "Incorrect: naloxone reverses opioids, which are not the trigger here.",
       "Incorrect: neostigmine reverses non-depolarizing neuromuscular blockers. It does not treat a hypermetabolic crisis."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia complications – malignant hyperthermia"
+    "reference": "Fuller – Surgical Technology, anesthesia complications – malignant hyperthermia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0002",
@@ -41,7 +42,8 @@
       "Incorrect: epinephrine does not speed up excretion of lidocaine by the kidneys.",
       "Correct: slower absorption keeps blood levels lower, so more drug can be used safely."
     ],
-    "reference": "Fuller – Surgical Technology, local anesthetics"
+    "reference": "Fuller – Surgical Technology, local anesthetics",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0003",
@@ -63,7 +65,8 @@
       "Correct: 1% = 10 mg/mL, and 30 × 10 = 300 mg.",
       "Incorrect: this treats 1% as 100 mg/mL."
     ],
-    "reference": "Fuller – Surgical Technology, pharmacology – drug calculations"
+    "reference": "Fuller – Surgical Technology, pharmacology – drug calculations",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0004",
@@ -85,7 +88,8 @@
       "Correct: Propofol is a white lipid emulsion used for rapid induction and sedation.",
       "Incorrect: Rocuronium is a clear neuromuscular blocker."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0005",
@@ -107,7 +111,8 @@
       "Incorrect: Cisatracurium is nondepolarizing.",
       "Incorrect: Vecuronium is nondepolarizing."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0006",
@@ -129,7 +134,8 @@
       "Incorrect: Naloxone reverses opioids.",
       "Incorrect: Protamine reverses heparin."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0007",
@@ -151,7 +157,8 @@
       "Incorrect: Neostigmine reverses nondepolarizing blockers.",
       "Incorrect: Dantrolene treats MH."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0008",
@@ -173,7 +180,8 @@
       "Incorrect: Sugammadex reverses rocuronium/vecuronium.",
       "Incorrect: Atropine treats bradycardia."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0009",
@@ -195,7 +203,8 @@
       "Correct: Midazolam is a benzodiazepine that calms the patient and causes amnesia.",
       "Incorrect: Paralysis needs a neuromuscular blocker."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0010",
@@ -214,10 +223,11 @@
     "optionRationales": [
       "Correct: Ketamine produces dissociative anesthesia, keeps airway reflexes, and can cause emergence reactions.",
       "Incorrect: Propofol is not dissociative.",
-      "Incorrect: Etomidate is chosen for cardiovascular stability.",
+      "Incorrect: Etomidate is a hypnotic chosen for cardiovascular stability; it does not produce a dissociative state or emergence hallucinations.",
       "Incorrect: Midazolam is a sedative benzodiazepine."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0011",
@@ -239,7 +249,8 @@
       "Correct: Nitrous oxide, like oxygen, is an oxidizer that supports combustion.",
       "Incorrect: It is not an MH trigger."
     ],
-    "reference": "Fuller – Surgical Technology, fire safety"
+    "reference": "Fuller – Surgical Technology, fire safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0012",
@@ -261,7 +272,8 @@
       "Incorrect: Halothane is largely no longer used in the US.",
       "Correct: Sevoflurane has a pleasant smell and is well tolerated for mask induction."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0013",
@@ -283,7 +295,8 @@
       "Incorrect: ETCO₂ rises, and the patient becomes hot.",
       "Correct: Rising ETCO₂ (with tachycardia, rigidity) is an early sign; high temperature often comes later."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0014",
@@ -302,10 +315,11 @@
     "optionRationales": [
       "Correct: Triggers are stopped, help is called, 100% oxygen given and dantrolene mixed and given.",
       "Incorrect: The patient needs cooling, not warming.",
-      "Incorrect: The procedure is stopped or finished quickly only once treatment starts.",
+      "Incorrect: Treatment starts at once; the surgery is stopped or finished as quickly as possible while the crisis is being treated.",
       "Incorrect: More succinylcholine worsens MH."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0015",
@@ -327,7 +341,8 @@
       "Incorrect: Heparin is an anticoagulant.",
       "Correct: Atropine blocks vagal effects and raises the heart rate."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0016",
@@ -349,7 +364,8 @@
       "Incorrect: Induction comes first.",
       "Correct: Anesthesia is induced, maintained during surgery, then the patient emerges."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0017",
@@ -371,7 +387,8 @@
       "Incorrect: Monitors are unaffected by noise.",
       "Incorrect: Drugs do not depend on silence."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0018",
@@ -393,7 +410,8 @@
       "Incorrect: It does not speed sleep.",
       "Correct: Pressure on the cricoid cartilage is used to compress the esophagus and reduce passive regurgitation."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0019",
@@ -415,7 +433,8 @@
       "Correct: These are opioids used for pain.",
       "Incorrect: Local anesthetics include lidocaine."
     ],
-    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+    "reference": "Fuller – Surgical Technology, surgical pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0020",
@@ -437,7 +456,8 @@
       "Correct: Ondansetron (Zofran) is an antiemetic used to prevent PONV.",
       "Incorrect: Succinylcholine is a muscle relaxant."
     ],
-    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+    "reference": "Fuller – Surgical Technology, surgical pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0021",
@@ -459,7 +479,8 @@
       "Incorrect: This does not prolong succinylcholine block.",
       "Incorrect: Latex allergy causes anaphylaxis, not prolonged paralysis."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0022",
@@ -481,7 +502,8 @@
       "Incorrect: Propofol often lowers blood pressure.",
       "Incorrect: Desflurane is an inhaled agent."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0023",
@@ -503,7 +525,8 @@
       "Incorrect: That is a nerve block (around, not into, the nerve).",
       "Correct: Spinal anesthesia places the drug into the CSF in the subarachnoid space."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0024",
@@ -525,7 +548,8 @@
       "Incorrect: Drug spread depends on many factors; this is not the reason.",
       "Incorrect: CSF surrounds the whole cord and brain."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0025",
@@ -547,7 +571,8 @@
       "Incorrect: Skin prep allergy does not cause this headache.",
       "Correct: A post-dural puncture headache comes from CSF leaking through the dural hole; it may be treated with a blood patch."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0026",
@@ -569,7 +594,8 @@
       "Correct: Epidurals are given into the epidural space and often use a catheter for continuous pain relief (e.g., labor).",
       "Incorrect: Mask induction is general anesthesia."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0027",
@@ -586,12 +612,13 @@
     "answer": 2,
     "explanation": "MAC: monitored anesthesia care, usually sedation plus local anesthesia.",
     "optionRationales": [
-      "Incorrect: This is not what MAC means here.",
-      "Incorrect: This is not what MAC means.",
+      "Incorrect: There is no such term; the other anesthesia \"MAC\" is minimum alveolar concentration, a measure of inhaled agent potency.",
+      "Incorrect: This is not a recognized term; airway control is part of general anesthesia, not what MAC stands for.",
       "Correct: MAC is monitored anesthesia care: sedation and monitoring by an anesthesia provider, often with local anesthesia.",
-      "Incorrect: This is not what MAC means."
+      "Incorrect: This is not a recognized term; combining techniques is called balanced or combined anesthesia."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0028",
@@ -613,7 +640,8 @@
       "Incorrect: Releasing the tourniquet restores flow, not stops it.",
       "Incorrect: A Bier block is not general anesthesia."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0029",
@@ -635,7 +663,8 @@
       "Incorrect: Inhalation anesthesia is general anesthesia.",
       "Incorrect: Infiltration numbs only the local tissue."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0030",
@@ -657,7 +686,8 @@
       "Correct: General anesthesia produces unconsciousness and loss of reflexes, so the airway is managed.",
       "Incorrect: Local infiltration leaves the patient awake."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0031",
@@ -679,7 +709,8 @@
       "Incorrect: Arching closes these spaces.",
       "Correct: Curving the back opens the spaces between the vertebrae."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0032",
@@ -701,7 +732,8 @@
       "Incorrect: The scrub has sterile duties and is not credentialed for sedation.",
       "Incorrect: Only trained, credentialed staff may give it."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0033",
@@ -723,7 +755,8 @@
       "Incorrect: Heart rate may actually slow.",
       "Incorrect: Hypotension soon after the injection is from the block, not blood loss."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0034",
@@ -745,7 +778,8 @@
       "Incorrect: A chest tube drains the pleural space.",
       "Incorrect: A nasogastric tube goes to the stomach."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0035",
@@ -767,7 +801,8 @@
       "Incorrect: Epidural anesthesia is an injection outside the dura.",
       "Incorrect: Spinal anesthesia is an injection into the CSF."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0036",
@@ -789,7 +824,8 @@
       "Incorrect: That is a gastric tube.",
       "Incorrect: That is an endotracheal tube."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia"
+    "reference": "Fuller – Surgical Technology, anesthesia",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0037",
@@ -811,7 +847,8 @@
       "Incorrect: Penicillin G is a penicillin.",
       "Incorrect: Amoxicillin is a penicillin."
     ],
-    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+    "reference": "Fuller – Surgical Technology, surgical pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0038",
@@ -833,7 +870,8 @@
       "Incorrect: 3% saline is hypertonic.",
       "Incorrect: D5W has no electrolytes and acts as free water once the glucose is used."
     ],
-    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+    "reference": "Fuller – Surgical Technology, surgical pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0039",
@@ -855,7 +893,8 @@
       "Incorrect: Dantrolene treats MH.",
       "Correct: Protamine binds heparin and neutralizes it."
     ],
-    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+    "reference": "Fuller – Surgical Technology, surgical pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0040",
@@ -877,7 +916,8 @@
       "Incorrect: Flumazenil reverses benzodiazepines.",
       "Incorrect: Protamine reverses heparin."
     ],
-    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+    "reference": "Fuller – Surgical Technology, surgical pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0041",
@@ -899,7 +939,8 @@
       "Incorrect: It does not cause hypoglycemia.",
       "Correct: Isosulfan blue can cause anaphylaxis, so the team watches for it."
     ],
-    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+    "reference": "Fuller – Surgical Technology, surgical pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0042",
@@ -921,7 +962,8 @@
       "Incorrect: Povidone-iodine is an antiseptic.",
       "Incorrect: Gentian violet is used for skin marking."
     ],
-    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+    "reference": "Fuller – Surgical Technology, surgical pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0043",
@@ -943,7 +985,8 @@
       "Incorrect: It is not an anesthetic.",
       "Incorrect: It is not an anticoagulant."
     ],
-    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+    "reference": "Fuller – Surgical Technology, surgical pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0044",
@@ -965,7 +1008,8 @@
       "Correct: Gentian violet is a marking dye for the skin.",
       "Incorrect: It is not an irrigant."
     ],
-    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+    "reference": "Fuller – Surgical Technology, surgical pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0045",
@@ -984,10 +1028,11 @@
     "optionRationales": [
       "Correct: Methylergonovine causes vasoconstriction and can dangerously raise blood pressure.",
       "Incorrect: Carboprost is used with caution in asthma, not mainly hypertension.",
-      "Incorrect: Oxytocin is the first-line uterotonic.",
+      "Incorrect: Oxytocin is the first-line uterotonic and is not contraindicated in hypertension; rapid IV boluses tend to lower blood pressure.",
       "Incorrect: Misoprostol is not the classic hypertension concern."
     ],
-    "reference": "Fuller – Surgical Technology, obstetric pharmacology"
+    "reference": "Fuller – Surgical Technology, obstetric pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0046",
@@ -1009,7 +1054,8 @@
       "Incorrect: Oxytocin contracts the uterus.",
       "Correct: Mannitol is an osmotic diuretic that reduces brain swelling and ICP."
     ],
-    "reference": "Fuller – Surgical Technology, neurosurgical pharmacology"
+    "reference": "Fuller – Surgical Technology, neurosurgical pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0047",
@@ -1031,7 +1077,8 @@
       "Correct: Viscoelastics maintain space in the eye and protect delicate tissue.",
       "Incorrect: Pupils are dilated with mydriatic drops."
     ],
-    "reference": "Fuller – Surgical Technology, ophthalmic pharmacology"
+    "reference": "Fuller – Surgical Technology, ophthalmic pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0048",
@@ -1053,7 +1100,8 @@
       "Correct: Mydriatics (e.g., phenylephrine, tropicamide) dilate the pupil.",
       "Incorrect: Topical anesthetics numb the cornea."
     ],
-    "reference": "Fuller – Surgical Technology, ophthalmic pharmacology"
+    "reference": "Fuller – Surgical Technology, ophthalmic pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0049",
@@ -1075,7 +1123,8 @@
       "Incorrect: Concentrated iodine is not an intraocular irrigant.",
       "Incorrect: Sterile water damages eye tissues."
     ],
-    "reference": "Fuller – Surgical Technology, ophthalmic pharmacology"
+    "reference": "Fuller – Surgical Technology, ophthalmic pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0050",
@@ -1097,7 +1146,8 @@
       "Correct: Barium is not absorbed and causes severe peritoneal reaction; water-soluble iodinated contrast is used instead.",
       "Incorrect: Barium is radiopaque."
     ],
-    "reference": "Fuller – Surgical Technology, radiology in surgery"
+    "reference": "Fuller – Surgical Technology, radiology in surgery",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0051",
@@ -1119,7 +1169,8 @@
       "Incorrect: Blood type is unrelated.",
       "Incorrect: Pain preferences are unrelated."
     ],
-    "reference": "Fuller – Surgical Technology, radiology in surgery"
+    "reference": "Fuller – Surgical Technology, radiology in surgery",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0052",
@@ -1141,7 +1192,8 @@
       "Incorrect: It is not an antibiotic.",
       "Correct: Enoxaparin is an LMWH used to prevent and treat clots."
     ],
-    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+    "reference": "Fuller – Surgical Technology, surgical pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0053",
@@ -1163,7 +1215,8 @@
       "Incorrect: Ondansetron is an antiemetic.",
       "Correct: Epinephrine reverses airway swelling and hypotension in anaphylaxis."
     ],
-    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+    "reference": "Fuller – Surgical Technology, surgical pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0054",
@@ -1185,7 +1238,8 @@
       "Incorrect: It is not an anticoagulant.",
       "Incorrect: It is not an anesthetic."
     ],
-    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+    "reference": "Fuller – Surgical Technology, surgical pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0055",
@@ -1207,7 +1261,8 @@
       "Correct: Long-term steroids suppress the adrenal response, so a stress dose prevents adrenal crisis.",
       "Incorrect: They do not speed emergence."
     ],
-    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+    "reference": "Fuller – Surgical Technology, surgical pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0056",
@@ -1229,7 +1284,8 @@
       "Correct: Phenylephrine is a vasopressor that raises blood pressure.",
       "Incorrect: Furosemide is a diuretic."
     ],
-    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+    "reference": "Fuller – Surgical Technology, surgical pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0057",
@@ -1251,7 +1307,8 @@
       "Incorrect: Ketorolac is an NSAID.",
       "Incorrect: Oxytocin contracts the uterus."
     ],
-    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+    "reference": "Fuller – Surgical Technology, surgical pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0058",
@@ -1273,7 +1330,8 @@
       "Incorrect: Aspirin is not an MH trigger.",
       "Incorrect: It does not block local anesthetics."
     ],
-    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+    "reference": "Fuller – Surgical Technology, surgical pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0059",
@@ -1295,7 +1353,8 @@
       "Incorrect: Peroxide damages tissue.",
       "Incorrect: Alcohol damages tissue and is flammable."
     ],
-    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+    "reference": "Fuller – Surgical Technology, surgical pharmacology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0060",
@@ -1317,7 +1376,8 @@
       "Incorrect: Storage temperature is not the reason.",
       "Incorrect: It does not form a gas with saline."
     ],
-    "reference": "Fuller – Surgical Technology, medication safety"
+    "reference": "Fuller – Surgical Technology, medication safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0061",
@@ -1339,7 +1399,8 @@
       "Incorrect: 0.1 mL would be 0.1 cc.",
       "Incorrect: 100 mL would be 100 cc."
     ],
-    "reference": "Fuller – Surgical Technology, pharmacology math"
+    "reference": "Fuller – Surgical Technology, pharmacology math",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0062",
@@ -1361,7 +1422,8 @@
       "Incorrect: 60 kg is too low.",
       "Correct: 154 ÷ 2.2 = 70 kg."
     ],
-    "reference": "Fuller – Surgical Technology, pharmacology math"
+    "reference": "Fuller – Surgical Technology, pharmacology math",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0063",
@@ -1383,7 +1445,8 @@
       "Incorrect: 10,000 mg would be 10 grams.",
       "Incorrect: 10 mg is only one-hundredth of a gram."
     ],
-    "reference": "Fuller – Surgical Technology, pharmacology math"
+    "reference": "Fuller – Surgical Technology, pharmacology math",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0064",
@@ -1405,7 +1468,8 @@
       "Correct: 0.5 mg × 1,000 = 500 mcg.",
       "Incorrect: 50 mcg is 0.05 mg, ten times too small."
     ],
-    "reference": "Fuller – Surgical Technology, pharmacology math"
+    "reference": "Fuller – Surgical Technology, pharmacology math",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0065",
@@ -1427,7 +1491,8 @@
       "Incorrect: 38 °C is 100.4 °F.",
       "Incorrect: 42 °C is 107.6 °F."
     ],
-    "reference": "Fuller – Surgical Technology, pharmacology math"
+    "reference": "Fuller – Surgical Technology, pharmacology math",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0066",
@@ -1449,7 +1514,8 @@
       "Correct: A 1% solution is 10 mg/mL, so 2% is 20 mg/mL.",
       "Incorrect: This forgets that 1% = 10 mg/mL."
     ],
-    "reference": "Fuller – Surgical Technology, pharmacology math"
+    "reference": "Fuller – Surgical Technology, pharmacology math",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0067",
@@ -1471,7 +1537,8 @@
       "Incorrect: That is 1:1,000,000.",
       "Incorrect: That is 1:10,000."
     ],
-    "reference": "Fuller – Surgical Technology, pharmacology math"
+    "reference": "Fuller – Surgical Technology, pharmacology math",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0068",
@@ -1493,7 +1560,8 @@
       "Incorrect: 10,000 mL would be 10 liters.",
       "Incorrect: 100 mL is one-tenth of a liter (a deciliter)."
     ],
-    "reference": "Fuller – Surgical Technology, pharmacology math"
+    "reference": "Fuller – Surgical Technology, pharmacology math",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0069",
@@ -1515,7 +1583,8 @@
       "Correct: 1 fl oz ≈ 30 mL.",
       "Incorrect: 100 mL is far too much."
     ],
-    "reference": "Fuller – Surgical Technology, pharmacology math"
+    "reference": "Fuller – Surgical Technology, pharmacology math",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0070",
@@ -1537,7 +1606,8 @@
       "Incorrect: 750 mg treats 0.5% as 50 mg/mL, ten times too much.",
       "Correct: 0.5% = 5 mg/mL; 15 mL × 5 mg/mL = 75 mg."
     ],
-    "reference": "Fuller – Surgical Technology, pharmacology math"
+    "reference": "Fuller – Surgical Technology, pharmacology math",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0071",
@@ -1559,7 +1629,8 @@
       "Incorrect: 10 cm is about 4 inches.",
       "Incorrect: 1.5 cm is only about 0.6 inch."
     ],
-    "reference": "Fuller – Surgical Technology, pharmacology math"
+    "reference": "Fuller – Surgical Technology, pharmacology math",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0072",
@@ -1581,7 +1652,8 @@
       "Incorrect: That is far above safe limits.",
       "Correct: Plain lidocaine is commonly limited to about 4.5 mg/kg (max about 300 mg)."
     ],
-    "reference": "Fuller – Surgical Technology, local anesthetics"
+    "reference": "Fuller – Surgical Technology, local anesthetics",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0073",
@@ -1603,7 +1675,8 @@
       "Incorrect: That is plain lidocaine.",
       "Correct: Epinephrine slows absorption, so the limit rises to about 7 mg/kg (max about 500 mg)."
     ],
-    "reference": "Fuller – Surgical Technology, local anesthetics"
+    "reference": "Fuller – Surgical Technology, local anesthetics",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0074",
@@ -1625,7 +1698,8 @@
       "Incorrect: That is far too high.",
       "Incorrect: That is plain lidocaine."
     ],
-    "reference": "Fuller – Surgical Technology, local anesthetics"
+    "reference": "Fuller – Surgical Technology, local anesthetics",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0075",
@@ -1644,10 +1718,11 @@
     "optionRationales": [
       "Incorrect: This would be 600 mg, far over the limit.",
       "Correct: 60 × 4.5 = 270 mg; 1% = 10 mg/mL; 270 ÷ 10 = 27 mL.",
-      "Incorrect: This is too low a calculation.",
+      "Incorrect: 18 mL is only 180 mg (3 mg/kg), which underestimates the 4.5 mg/kg limit.",
       "Incorrect: This would be 450 mg, over the limit."
     ],
-    "reference": "Fuller – Surgical Technology, pharmacology math"
+    "reference": "Fuller – Surgical Technology, pharmacology math",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0076",
@@ -1669,7 +1744,8 @@
       "Correct: Bupivacaine is long-acting and more cardiotoxic, so overdose is especially dangerous.",
       "Incorrect: It lasts longer, not shorter."
     ],
-    "reference": "Fuller – Surgical Technology, local anesthetics"
+    "reference": "Fuller – Surgical Technology, local anesthetics",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0077",
@@ -1691,7 +1767,8 @@
       "Incorrect: Ordering is not the safety reason.",
       "Correct: Exceeding the maximum dose risks local anesthetic systemic toxicity."
     ],
-    "reference": "Fuller – Surgical Technology, local anesthetics"
+    "reference": "Fuller – Surgical Technology, local anesthetics",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0078",
@@ -1713,7 +1790,8 @@
       "Incorrect: Naloxone reverses opioids.",
       "Incorrect: Dantrolene treats MH."
     ],
-    "reference": "Fuller – Surgical Technology, local anesthetics"
+    "reference": "Fuller – Surgical Technology, local anesthetics",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0079",
@@ -1735,28 +1813,30 @@
       "Correct: Heparin is dosed in units; \"U\" is on the do-not-use list because it can be misread as 0 or 4.",
       "Incorrect: Heparin is not dosed in mg in practice."
     ],
-    "reference": "Fuller – Surgical Technology, medication safety"
+    "reference": "Fuller – Surgical Technology, medication safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "PHA-Q-0080",
     "category": "pharm",
     "subtopic": "III.C.2",
     "difficulty": 2,
-    "stem": "Why does adding epinephrine to lidocaine allow a larger maximum dose?",
+    "stem": "A 70 kg patient is receiving local infiltration with 1% lidocaine with epinephrine. Using 7 mg/kg, about how many mL is the maximum?",
     "options": [
-      "It blocks the lidocaine from reaching the heart at all",
-      "It makes the lidocaine wear off more quickly in tissue",
-      "It speeds up how fast the liver breaks down the lidocaine",
-      "It constricts vessels, slowing absorption into the blood"
+      "31.5 mL",
+      "70 mL",
+      "4.9 mL",
+      "49 mL"
     ],
     "answer": 3,
-    "explanation": "Epinephrine slows absorption, prolonging the block and reducing peak blood levels.",
+    "explanation": "With epinephrine, lidocaine is commonly limited to about 7 mg/kg (max about 500 mg). Maximum mL = (kg × mg/kg) ÷ (percent × 10).",
     "optionRationales": [
-      "Incorrect: It does not block the drug from the heart.",
-      "Incorrect: It makes the block last longer, not shorter.",
-      "Incorrect: It does not change liver metabolism this way.",
-      "Correct: Vasoconstriction keeps the drug in the tissue longer, lowering peak blood levels."
+      "Incorrect: 31.5 mL uses the plain-lidocaine limit of 4.5 mg/kg; epinephrine raises the limit to 7 mg/kg.",
+      "Incorrect: 70 mL is 700 mg, above both 7 mg/kg and the 500 mg absolute maximum.",
+      "Incorrect: 4.9 mL treats 1% as 100 mg/mL; a 1% solution is 10 mg/mL.",
+      "Correct: 70 × 7 = 490 mg (under the 500 mg cap); 490 mg ÷ 10 mg/mL = 49 mL."
     ],
-    "reference": "Fuller – Surgical Technology, local anesthetics"
+    "reference": "Fuller – Surgical Technology, pharmacology math – local anesthetic maximum doses",
+    "reviewed": "2026-12-05"
   }
 ]

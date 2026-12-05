@@ -19,7 +19,8 @@
       "Incorrect: drapes are removed in the OR. Soiled drapes are not transferred with the patient.",
       "Incorrect: the dressing is applied while the field is still sterile, before the drapes come off."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative care – drape removal"
+    "reference": "Fuller – Surgical Technology, postoperative care – drape removal",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0002",
@@ -41,7 +42,8 @@
       "Correct: wet weight minus dry weight gives the blood weight, and 1 g ≈ 1 mL.",
       "Incorrect: this adds the dry weight to the wet weight instead of subtracting it."
     ],
-    "reference": "AWHONN/ACOG quantitative blood loss guidance; Fuller – Surgical Technology, blood loss measurement"
+    "reference": "AWHONN/ACOG quantitative blood loss guidance; Fuller – Surgical Technology, blood loss measurement",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0003",
@@ -63,7 +65,8 @@
       "Incorrect: an attached blade can injure decontamination staff. Sharps are removed at point of use.",
       "Incorrect: re-wrapping a blade risks injury, and contaminated sharps never go in regular trash."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard; Fuller – Surgical Technology, sharps safety"
+    "reference": "OSHA Bloodborne Pathogens Standard; Fuller – Surgical Technology, sharps safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0004",
@@ -85,7 +88,8 @@
       "Incorrect: Counts are completed before drapes are removed, so nothing is lost in them.",
       "Correct: Drapes stay until the wound is closed, dressed and counts are reconciled, so the field stays protected."
     ],
-    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+    "reference": "Fuller – Surgical Technology, end-of-procedure care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0005",
@@ -107,7 +111,8 @@
       "Incorrect: Cutting over the dressing risks injuring the patient or cutting the dressing.",
       "Incorrect: Pulling toward the incision can dislodge the dressing and contaminate the wound."
     ],
-    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+    "reference": "Fuller – Surgical Technology, end-of-procedure care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0006",
@@ -129,7 +134,8 @@
       "Incorrect: Counts are completed before the drapes come off.",
       "Incorrect: Each case gets a new sterile setup."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile technique"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile technique",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0007",
@@ -151,7 +157,8 @@
       "Incorrect: Alcohol is flammable, and pulling upward tears skin.",
       "Incorrect: Using a blade near skin is a cutting hazard."
     ],
-    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+    "reference": "Fuller – Surgical Technology, end-of-procedure care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0008",
@@ -173,7 +180,8 @@
       "Incorrect: The dressing stays on.",
       "Incorrect: The catheter stays in place."
     ],
-    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+    "reference": "Fuller – Surgical Technology, end-of-procedure care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0009",
@@ -195,7 +203,8 @@
       "Correct: Rolling them soiled side in contains contamination; they go straight into the right container.",
       "Incorrect: Soiled drapes are not left on the patient."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, standard precautions"
+    "reference": "AORN Guidelines for Perioperative Practice, standard precautions",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0010",
@@ -217,7 +226,8 @@
       "Incorrect: Alcohol dries and irritates skin.",
       "Incorrect: Pouring water soaks the linen and chills the patient."
     ],
-    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+    "reference": "Fuller – Surgical Technology, end-of-procedure care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0011",
@@ -239,7 +249,8 @@
       "Incorrect: Skin cannot be sterilized.",
       "Correct: Prep residue and blood can irritate skin; wet skin loses heat; cleaning also supports dignity and comfort."
     ],
-    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+    "reference": "Fuller – Surgical Technology, end-of-procedure care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0012",
@@ -261,7 +272,8 @@
       "Incorrect: The dressing is not removed to inspect the incision.",
       "Correct: Postop cleaning is a chance to inspect the skin for injuries such as ESU burns, pressure areas or reactions."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, positioning and skin safety"
+    "reference": "AORN Guidelines for Perioperative Practice, positioning and skin safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0013",
@@ -283,7 +295,8 @@
       "Correct: Cleaning and drying protects skin and dignity, with a pad for drainage if needed.",
       "Incorrect: Used drapes are contaminated."
     ],
-    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+    "reference": "Fuller – Surgical Technology, end-of-procedure care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0014",
@@ -305,7 +318,8 @@
       "Incorrect: The patient should be covered and kept warm for transport.",
       "Incorrect: A sterile drape is not needed after surgery."
     ],
-    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+    "reference": "Fuller – Surgical Technology, end-of-procedure care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0015",
@@ -327,7 +341,8 @@
       "Incorrect: Fast upward pulling tears fragile skin.",
       "Incorrect: Tape is removed carefully now, not left."
     ],
-    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+    "reference": "Fuller – Surgical Technology, end-of-procedure care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0016",
@@ -349,7 +364,8 @@
       "Correct: Active bleeding may need immediate surgical attention, possibly with the sterile setup still available.",
       "Incorrect: The surgeon needs to know now, in the OR."
     ],
-    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+    "reference": "Fuller – Surgical Technology, end-of-procedure care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0017",
@@ -371,7 +387,8 @@
       "Incorrect: Alcohol irritates and delays reporting.",
       "Incorrect: Hiding an injury is unsafe and unethical."
     ],
-    "reference": "Fuller – Surgical Technology, electrosurgical safety"
+    "reference": "Fuller – Surgical Technology, electrosurgical safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0018",
@@ -388,12 +405,13 @@
     "answer": 3,
     "explanation": "A growing swelling near the wound may be a hematoma; report it.",
     "optionRationales": [
-      "Incorrect: A rash is flat and different.",
+      "Incorrect: a rash is a skin eruption on the surface, not a tense, expanding swelling beside the wound.",
       "Incorrect: Expanding swelling is not normal.",
       "Incorrect: Prep solution does not cause air under the skin.",
       "Correct: A growing, tense swelling suggests a collection of blood (hematoma) that may need treatment."
     ],
-    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+    "reference": "Fuller – Surgical Technology, end-of-procedure care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0019",
@@ -415,7 +433,8 @@
       "Incorrect: Low blood sugar does not cause hives.",
       "Incorrect: Hives and falling pressure are not normal emergence."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, latex allergy"
+    "reference": "AORN Guidelines for Perioperative Practice, latex allergy",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0020",
@@ -437,7 +456,8 @@
       "Correct: A limb that does not reperfuse may have a vascular problem and needs urgent assessment.",
       "Incorrect: Small heart-rate changes after release are common."
     ],
-    "reference": "Fuller – Surgical Technology, pneumatic tourniquet"
+    "reference": "Fuller – Surgical Technology, pneumatic tourniquet",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0021",
@@ -459,7 +479,8 @@
       "Incorrect: The switchboard is not involved.",
       "Incorrect: Family are informed by the surgeon or team, not by the scrub first."
     ],
-    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+    "reference": "Fuller – Surgical Technology, end-of-procedure care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0022",
@@ -481,7 +502,8 @@
       "Incorrect: Massaging a pressure area can cause more damage.",
       "Incorrect: Pressure marks still need assessment."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, positioning"
+    "reference": "AORN Guidelines for Perioperative Practice, positioning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0023",
@@ -503,7 +525,8 @@
       "Incorrect: The purpose is safety and accuracy, not avoiding complaints.",
       "Correct: Documentation supports continuity of care, follow-up and safety improvement."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, documentation"
+    "reference": "AORN Guidelines for Perioperative Practice, documentation",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0024",
@@ -523,9 +546,10 @@
       "Correct: Pooled prep solution held against skin can cause chemical burns; this is reported and documented.",
       "Incorrect: Blankets do not cause localized blisters.",
       "Incorrect: Sweating does not cause blisters.",
-      "Incorrect: The pad site would be on the thigh, not where solution pooled."
+      "Incorrect: a dispersive pad problem causes an electrosurgical burn at the pad site, not a blister where prep solution pooled."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, patient skin antisepsis"
+    "reference": "AORN Guidelines for Perioperative Practice, patient skin antisepsis",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0025",
@@ -547,7 +571,8 @@
       "Incorrect: Warm, pink fingers show good circulation.",
       "Correct: A spreading rash may signal an allergic reaction."
     ],
-    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+    "reference": "Fuller – Surgical Technology, end-of-procedure care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0026",
@@ -569,7 +594,8 @@
       "Incorrect: Emptying the bag hides a finding.",
       "Incorrect: Catheter management is done on the surgeon’s order, not by the scrub alone."
     ],
-    "reference": "Fuller – Surgical Technology, end-of-procedure care"
+    "reference": "Fuller – Surgical Technology, end-of-procedure care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0027",
@@ -591,7 +617,8 @@
       "Correct: A core temperature below 36 °C is hypothermia; it raises bleeding, infection and cardiac risk and is treated with warming.",
       "Incorrect: Shivering with a low temperature is not an allergy sign."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, hypothermia prevention"
+    "reference": "AORN Guidelines for Perioperative Practice, hypothermia prevention",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0028",
@@ -613,7 +640,8 @@
       "Correct: Local anesthetics have maximum doses; the amount used is recorded for safety (toxicity risk) and the record.",
       "Incorrect: Recovery dosing is a separate decision."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0029",
@@ -635,7 +663,8 @@
       "Incorrect: Charges are not the safety reason.",
       "Incorrect: Irrigation is never reused between patients."
     ],
-    "reference": "Fuller – Surgical Technology, blood loss measurement"
+    "reference": "Fuller – Surgical Technology, blood loss measurement",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0030",
@@ -657,7 +686,8 @@
       "Incorrect: The deficit measures fluid absorbed, not blood loss.",
       "Correct: Absorbed distension fluid can cause overload and, with hypotonic fluids, dangerous hyponatremia; limits guide stopping the procedure."
     ],
-    "reference": "Fuller – Surgical Technology, hysteroscopy"
+    "reference": "Fuller – Surgical Technology, hysteroscopy",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0031",
@@ -679,7 +709,8 @@
       "Incorrect: Families do not record medications.",
       "Incorrect: The surgeon may mention them, but the circulator records them."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, documentation"
+    "reference": "AORN Guidelines for Perioperative Practice, documentation",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0032",
@@ -701,7 +732,8 @@
       "Incorrect: The patient cannot know this.",
       "Incorrect: Guessing is unsafe."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0033",
@@ -723,7 +755,8 @@
       "Correct: Irrigation absorbed through open prostatic veins can cause fluid overload and electrolyte problems (TURP syndrome).",
       "Incorrect: Instrument wiping uses sterile water and is not tracked this way."
     ],
-    "reference": "Fuller – Surgical Technology, genitourinary surgery – TURP"
+    "reference": "Fuller – Surgical Technology, genitourinary surgery – TURP",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0034",
@@ -745,7 +778,8 @@
       "Incorrect: Color does not tell the amount.",
       "Incorrect: All drugs on the field are tracked."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, medication safety"
+    "reference": "AORN Guidelines for Perioperative Practice, medication safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0035",
@@ -767,7 +801,8 @@
       "Incorrect: Iodinated contrast is not radioactive.",
       "Incorrect: Recovery time depends on the patient, not contrast volume."
     ],
-    "reference": "Fuller – Surgical Technology, radiology in surgery"
+    "reference": "Fuller – Surgical Technology, radiology in surgery",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0036",
@@ -789,7 +824,8 @@
       "Correct: Blood weighs about the same as water, so 1 g of added weight ≈ 1 mL.",
       "Incorrect: This would greatly underestimate."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss"
+    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0037",
@@ -811,7 +847,8 @@
       "Incorrect: Irrigation is subtracted, not added.",
       "Correct: Subtract irrigation from the canister total: 1,200 − 700 = 500 mL."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss"
+    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0038",
@@ -833,7 +870,8 @@
       "Incorrect: Visual estimates often underestimate, especially large losses.",
       "Incorrect: They are recorded but are less accurate."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss"
+    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0039",
@@ -855,7 +893,8 @@
       "Incorrect: Amniotic fluid is not returned.",
       "Correct: Amniotic fluid would falsely raise the blood loss figure; it is separated or measured first."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, obstetric hemorrhage"
+    "reference": "AORN Guidelines for Perioperative Practice, obstetric hemorrhage",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0040",
@@ -877,7 +916,8 @@
       "Incorrect: Dry weight is subtracted, not added.",
       "Incorrect: That is the dry weight."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss"
+    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0041",
@@ -899,7 +939,8 @@
       "Correct: QBL adds blood from suction (minus irrigation), weighed sponges and soaked materials.",
       "Incorrect: Blood pressure is not a volume measure."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss"
+    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0042",
@@ -921,7 +962,8 @@
       "Correct: The circulator calculates QBL using measurements and the scrub’s information on irrigation and sponges.",
       "Incorrect: Blood pressure does not measure blood loss."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss"
+    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0043",
@@ -943,7 +985,8 @@
       "Incorrect: Billing is not the reason.",
       "Correct: Timely blood loss figures guide fluid and blood replacement and surgical decisions."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss"
+    "reference": "AORN Guidelines for Perioperative Practice, quantitative blood loss",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0044",
@@ -965,7 +1008,8 @@
       "Incorrect: The dressing is not the main reason.",
       "Incorrect: Drapes are already off; drying is not the reason."
     ],
-    "reference": "Fuller – Surgical Technology, patient positioning"
+    "reference": "Fuller – Surgical Technology, patient positioning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0045",
@@ -987,7 +1031,8 @@
       "Incorrect: Weight is not relevant.",
       "Correct: Removing devices is a chance to inspect the skin over pressure points."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, positioning"
+    "reference": "AORN Guidelines for Perioperative Practice, positioning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0046",
@@ -1009,7 +1054,8 @@
       "Correct: Removing lateral supports involves turning the patient, which needs enough staff to keep them safe and aligned.",
       "Incorrect: The patient may still be sedated."
     ],
-    "reference": "Fuller – Surgical Technology, patient positioning"
+    "reference": "Fuller – Surgical Technology, patient positioning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0047",
@@ -1031,7 +1077,8 @@
       "Incorrect: Tourniquets are not used for hip arthroplasty this way.",
       "Incorrect: Pressing the knees together (adduction) increases dislocation risk."
     ],
-    "reference": "Fuller – Surgical Technology, orthopedic surgery – hip arthroplasty"
+    "reference": "Fuller – Surgical Technology, orthopedic surgery – hip arthroplasty",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0048",
@@ -1053,7 +1100,8 @@
       "Incorrect: The strap stays on while drapes are removed.",
       "Incorrect: Removing it early risks a fall while the patient is still on the narrow table."
     ],
-    "reference": "Fuller – Surgical Technology, patient safety"
+    "reference": "Fuller – Surgical Technology, patient safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0049",
@@ -1075,7 +1123,8 @@
       "Incorrect: Disconnecting lines risks losing access and contamination.",
       "Incorrect: Tight lines can be pulled out."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative transfer"
+    "reference": "Fuller – Surgical Technology, postoperative transfer",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0050",
@@ -1097,7 +1146,8 @@
       "Incorrect: On the chest is above the bladder, causing backflow.",
       "Incorrect: Above the head causes backflow."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative transfer"
+    "reference": "Fuller – Surgical Technology, postoperative transfer",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0051",
@@ -1119,7 +1169,8 @@
       "Incorrect: Rails down risks a fall.",
       "Correct: Raised rails prevent falls, and blankets keep the patient warm."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative transfer"
+    "reference": "Fuller – Surgical Technology, postoperative transfer",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0052",
@@ -1141,7 +1192,8 @@
       "Incorrect: Patients are not asked to move themselves after spine surgery.",
       "Correct: The patient is log-rolled as a unit onto the stretcher, keeping the spine aligned, with anesthesia controlling the head and airway."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative transfer"
+    "reference": "Fuller – Surgical Technology, postoperative transfer",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0053",
@@ -1163,7 +1215,8 @@
       "Incorrect: Blankets are not the reason.",
       "Incorrect: Supervision is about safety, not leaving."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative transfer"
+    "reference": "Fuller – Surgical Technology, postoperative transfer",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0054",
@@ -1185,7 +1238,8 @@
       "Correct: Locked wheels and level surfaces stop a gap opening during transfer.",
       "Incorrect: Direction is not a safety check."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative transfer"
+    "reference": "Fuller – Surgical Technology, postoperative transfer",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0055",
@@ -1207,7 +1261,8 @@
       "Correct: Anesthesia decides whether oxygen and monitoring are needed during transport.",
       "Incorrect: Lights stay in the OR."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative transfer"
+    "reference": "Fuller – Surgical Technology, postoperative transfer",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0056",
@@ -1229,7 +1284,8 @@
       "Incorrect: Families do not give clinical handoffs.",
       "Incorrect: Housekeeping staff do not give clinical reports."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, patient handoff"
+    "reference": "AORN Guidelines for Perioperative Practice, patient handoff",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0057",
@@ -1251,7 +1307,8 @@
       "Incorrect: Lifting by the frame stresses the pins and fracture.",
       "Incorrect: The fixator is part of the treatment and stays on."
     ],
-    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+    "reference": "Fuller – Surgical Technology, orthopedic surgery",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0058",
@@ -1273,7 +1330,8 @@
       "Incorrect: Instruments are not the focus during transfer.",
       "Correct: Movement can disturb breathing and blood pressure, so the airway and vital signs are watched."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative transfer"
+    "reference": "Fuller – Surgical Technology, postoperative transfer",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0059",
@@ -1295,7 +1353,8 @@
       "Correct: Slider boards and air-assisted mattresses reduce friction and injury.",
       "Incorrect: A tourniquet is not a transfer device."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, safe patient handling"
+    "reference": "AORN Guidelines for Perioperative Practice, safe patient handling",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0060",
@@ -1317,7 +1376,8 @@
       "Incorrect: Overflowing is a serious hazard.",
       "Correct: Containers are closed and replaced at the fill line (about ¾ full) to prevent injuries."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard, sharps disposal"
+    "reference": "OSHA Bloodborne Pathogens Standard, sharps disposal",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0061",
@@ -1339,7 +1399,8 @@
       "Incorrect: Packets in regular trash can be punctured.",
       "Incorrect: Loose needles injure staff."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard, sharps disposal"
+    "reference": "OSHA Bloodborne Pathogens Standard, sharps disposal",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0062",
@@ -1361,7 +1422,8 @@
       "Incorrect: One-handed disposal is safe.",
       "Incorrect: Closing before moving is correct."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard, sharps disposal"
+    "reference": "OSHA Bloodborne Pathogens Standard, sharps disposal",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0063",
@@ -1383,7 +1445,8 @@
       "Correct: Immediate washing and prompt reporting allow evaluation and post-exposure treatment if needed.",
       "Incorrect: Bleach damages tissue and is not recommended."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard, exposure incidents"
+    "reference": "OSHA Bloodborne Pathogens Standard, exposure incidents",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0064",
@@ -1405,7 +1468,8 @@
       "Incorrect: Canisters are not for sharps.",
       "Incorrect: Linen bags can be punctured."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard, sharps disposal"
+    "reference": "OSHA Bloodborne Pathogens Standard, sharps disposal",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0065",
@@ -1427,7 +1491,8 @@
       "Incorrect: Cost is not the reason.",
       "Incorrect: Needles are not reused."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard, sharps safety"
+    "reference": "OSHA Bloodborne Pathogens Standard, sharps safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0066",
@@ -1449,7 +1514,8 @@
       "Incorrect: Sharps are removed in the OR, not later.",
       "Incorrect: Leaving sharps for decontamination staff causes injuries."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sharps safety"
+    "reference": "AORN Guidelines for Perioperative Practice, sharps safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0067",
@@ -1471,7 +1537,8 @@
       "Incorrect: Putting everything in red bags is wasteful and costly.",
       "Incorrect: Clean wrappers go in regular waste or recycling."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard, regulated waste"
+    "reference": "OSHA Bloodborne Pathogens Standard, regulated waste",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0068",
@@ -1493,7 +1560,8 @@
       "Correct: Unsoiled wrappers are not biohazardous and go in regular waste or recycling.",
       "Incorrect: Red bags are for blood-saturated items."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, waste management"
+    "reference": "AORN Guidelines for Perioperative Practice, waste management",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0069",
@@ -1515,7 +1583,8 @@
       "Incorrect: Rinsing in the OR spreads contamination.",
       "Correct: Soiled linen is handled as little as possible and bagged where it is used."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard, contaminated laundry"
+    "reference": "OSHA Bloodborne Pathogens Standard, contaminated laundry",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0070",
@@ -1537,7 +1606,8 @@
       "Incorrect: Diluted chemo is still hazardous.",
       "Correct: Chemotherapy waste is hazardous drug waste and goes in designated (often yellow or black) containers per policy."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, hazardous drugs"
+    "reference": "AORN Guidelines for Perioperative Practice, hazardous drugs",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0071",
@@ -1559,7 +1629,8 @@
       "Incorrect: Pouring fluid in a scrub sink risks splashes and is not standard.",
       "Incorrect: Linen bags are not for fluids."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, waste management"
+    "reference": "AORN Guidelines for Perioperative Practice, waste management",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0072",
@@ -1570,7 +1641,7 @@
     "options": [
       "Full bags make the room look too clean",
       "Overfilled bags are cheaper to replace",
-      "Overfilled bags weigh too little to move",
+      "Overfilled bags slow down room turnover",
       "They can split, leak or be hard to close"
     ],
     "answer": 3,
@@ -1578,10 +1649,11 @@
     "optionRationales": [
       "Incorrect: Appearance is not the reason.",
       "Incorrect: Cost is not the reason.",
-      "Incorrect: Weight is not the issue in that way.",
+      "Incorrect: turnover time is not the reason; the risk is a bag splitting and exposing staff to blood.",
       "Correct: Overfilled bags can tear and leak, exposing staff."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, waste management"
+    "reference": "AORN Guidelines for Perioperative Practice, waste management",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0073",
@@ -1603,7 +1675,8 @@
       "Incorrect: Sorting mixed waste later is unsafe.",
       "Correct: Waste is separated correctly where it is generated, by the people who used it."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, waste management"
+    "reference": "AORN Guidelines for Perioperative Practice, waste management",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0074",
@@ -1625,7 +1698,8 @@
       "Incorrect: Gloves and correct cleaning are always needed.",
       "Incorrect: Adding fluid does not fix the leak or the spill."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard, spill cleanup"
+    "reference": "OSHA Bloodborne Pathogens Standard, spill cleanup",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0075",
@@ -1647,7 +1721,8 @@
       "Incorrect: Debrief happens at the end of each case.",
       "Incorrect: Before the case is the briefing and time out."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, team communication"
+    "reference": "AORN Guidelines for Perioperative Practice, team communication",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0076",
@@ -1669,7 +1744,8 @@
       "Correct: Sign-out confirms the procedure performed, count status, specimen labeling and equipment issues.",
       "Incorrect: Cost is not part of sign-out."
     ],
-    "reference": "WHO Surgical Safety Checklist, sign-out"
+    "reference": "WHO Surgical Safety Checklist, sign-out",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0077",
@@ -1691,7 +1767,8 @@
       "Incorrect: Debriefs are about improvement, not blame.",
       "Correct: Reporting equipment problems at debrief gets them fixed and prevents repeat problems."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, team communication"
+    "reference": "AORN Guidelines for Perioperative Practice, team communication",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0078",
@@ -1713,7 +1790,8 @@
       "Incorrect: Interrupting closure is a distraction.",
       "Incorrect: Preference cards are updated when needs change."
     ],
-    "reference": "Fuller – Surgical Technology, preference cards"
+    "reference": "Fuller – Surgical Technology, preference cards",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0079",
@@ -1735,7 +1813,8 @@
       "Correct: Team-wide input captures safety issues and improvements that one person may not see.",
       "Incorrect: Length is not the goal."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, team communication"
+    "reference": "AORN Guidelines for Perioperative Practice, team communication",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0080",
@@ -1757,7 +1836,8 @@
       "Correct: Reading labels aloud catches mislabeling, a major cause of errors.",
       "Incorrect: Handwriting is not the check."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, specimen management"
+    "reference": "AORN Guidelines for Perioperative Practice, specimen management",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0081",
@@ -1779,7 +1859,8 @@
       "Incorrect: The surgeon’s schedule is unrelated.",
       "Incorrect: Room cleaning is not a recovery concern."
     ],
-    "reference": "WHO Surgical Safety Checklist, sign-out"
+    "reference": "WHO Surgical Safety Checklist, sign-out",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0082",
@@ -1801,7 +1882,8 @@
       "Correct: The team confirms and documents that the final count was reconciled.",
       "Incorrect: Reopening is only if the count is unresolved and imaging suggests it."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, prevention of retained surgical items"
+    "reference": "AORN Guidelines for Perioperative Practice, prevention of retained surgical items",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0083",
@@ -1823,7 +1905,8 @@
       "Correct: Cleaning begins after the patient leaves, so the patient is not exposed and the field is not disturbed.",
       "Incorrect: The procedure is not finished."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0084",
@@ -1845,7 +1928,8 @@
       "Incorrect: The doorway alone is not enough.",
       "Correct: The floor near the table (the most likely to be soiled) and any spills are cleaned between cases."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0085",
@@ -1867,7 +1951,8 @@
       "Correct: Kick buckets are emptied, disinfected and relined between cases.",
       "Incorrect: Waste is not left in the corridor."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0086",
@@ -1889,7 +1974,8 @@
       "Incorrect: Looking clean does not mean decontaminated.",
       "Correct: Turnover can be fast, but required steps and contact times are not skipped."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0087",
@@ -1911,7 +1997,8 @@
       "Incorrect: Surgeons are not usually responsible for cleaning.",
       "Correct: Turnover is a team task shared by OR staff and environmental services."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0088",
@@ -1933,7 +2020,8 @@
       "Incorrect: Rooms are kept to standard stock, not single requests.",
       "Incorrect: Overstocking wastes space and money."
     ],
-    "reference": "Fuller – Surgical Technology, OR supplies"
+    "reference": "Fuller – Surgical Technology, OR supplies",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0089",
@@ -1945,7 +2033,7 @@
       "It is drained and rinsed at its docking station",
       "Its canister is opened and poured into the scrub sink",
       "It is unplugged and wiped, and the fluid is left inside",
-      "It is left full until it is completely full of fluid"
+      "It is left in place until its reservoir is full"
     ],
     "answer": 0,
     "explanation": "Closed suction systems are emptied at their docking station.",
@@ -1953,9 +2041,10 @@
       "Correct: Closed systems are docked so the fluid is drained and the unit rinsed without exposing staff.",
       "Incorrect: Opening and pouring exposes staff to splashes.",
       "Incorrect: The fluid must be emptied.",
-      "Incorrect: It is emptied after each case, not left full."
+      "Incorrect: the unit is emptied at its docking station after each case, not left until it is full."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, waste management"
+    "reference": "AORN Guidelines for Perioperative Practice, waste management",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0090",
@@ -1977,7 +2066,8 @@
       "Incorrect: Cost is not the safety reason.",
       "Correct: Closed systems limit contact with blood and body fluids."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, waste management"
+    "reference": "AORN Guidelines for Perioperative Practice, waste management",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0091",
@@ -1999,7 +2089,8 @@
       "Correct: Gloves and eye/face protection protect against splashes of blood and fluids.",
       "Incorrect: Sterile attire is not needed for waste handling."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, standard precautions"
+    "reference": "AORN Guidelines for Perioperative Practice, standard precautions",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0092",
@@ -2021,7 +2112,8 @@
       "Correct: Device errors are managed per the IFU and reported; staff are not exposed by improvising.",
       "Incorrect: Repeated power cycling ignores the cause and may damage the equipment."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, equipment safety"
+    "reference": "AORN Guidelines for Perioperative Practice, equipment safety",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0093",
@@ -2043,7 +2135,8 @@
       "Incorrect: Discarding intact supplies is wasteful.",
       "Incorrect: Supplies are not given to patients."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, supply management"
+    "reference": "AORN Guidelines for Perioperative Practice, supply management",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0094",
@@ -2065,7 +2158,8 @@
       "Incorrect: Surgeons do not sign packages.",
       "Incorrect: Temperature is not a check."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile storage"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile storage",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0095",
@@ -2087,7 +2181,8 @@
       "Incorrect: Saline does not restore sterility.",
       "Correct: A dropped item is an event; policy decides, and any doubt means it is not returned as sterile."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, event-related sterility"
+    "reference": "AORN Guidelines for Perioperative Practice, event-related sterility",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0096",
@@ -2109,7 +2204,8 @@
       "Correct: Infection-control policy sets the rules for items exposed in isolation cases.",
       "Incorrect: Cost does not decide infection risk."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, transmission-based precautions"
+    "reference": "AORN Guidelines for Perioperative Practice, transmission-based precautions",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0097",
@@ -2131,7 +2227,8 @@
       "Incorrect: Sinks and corridors are cleaned by environmental services.",
       "Correct: Clinical equipment such as the ESU, warmers and keyboards is often cleaned by OR staff."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0098",
@@ -2153,7 +2250,8 @@
       "Correct: Approved wipes clean without damaging electronics; liquid sprays can short them.",
       "Incorrect: Keyboards are high-touch and carry organisms."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0099",
@@ -2175,7 +2273,8 @@
       "Incorrect: Terminal cleaning is still required.",
       "Incorrect: It does not affect overheating."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0100",
@@ -2197,7 +2296,8 @@
       "Incorrect: Sterile water does not disinfect.",
       "Incorrect: Anesthesia machines are high-touch and must be cleaned."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0101",
@@ -2219,7 +2319,8 @@
       "Incorrect: Cords can carry organisms.",
       "Incorrect: Plug location does not decide cleaning."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0102",
@@ -2241,7 +2342,8 @@
       "Incorrect: High-touch surfaces need cleaning even outside the field.",
       "Incorrect: Pouring liquid can damage electronics."
     ],
-    "reference": "Fuller – Surgical Technology, robotic surgery"
+    "reference": "Fuller – Surgical Technology, robotic surgery",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0103",
@@ -2263,7 +2365,8 @@
       "Incorrect: Wiping the housing does not change the image.",
       "Correct: High-touch equipment can transfer organisms between patients and staff."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0104",
@@ -2285,7 +2388,8 @@
       "Incorrect: Mixing products and water is not a validated approach.",
       "Incorrect: Disinfectants differ in compatibility."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0105",
@@ -2297,7 +2401,7 @@
       "The used drapes from the last case",
       "Clean linen and standard positioning items",
       "Nothing until the patient arrives",
-      "The previous patient’s safety strap"
+      "The last patient’s used blankets"
     ],
     "answer": 1,
     "explanation": "Reset the table with clean linen and standard positioning items.",
@@ -2305,9 +2409,10 @@
       "Incorrect: Used drapes are never reused.",
       "Correct: The table is made up with clean linen and standard items such as the safety strap and arm boards.",
       "Incorrect: The table is prepared before the patient arrives.",
-      "Incorrect: Straps are cleaned before reuse, and the bed is made up fresh."
+      "Incorrect: used linen goes to the laundry; the table is made up with fresh linen for every patient."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0106",
@@ -2329,7 +2434,8 @@
       "Correct: Fresh canisters and tubing are set up and suction is tested before the next patient.",
       "Incorrect: Tubing is single-patient use."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0107",
@@ -2351,7 +2457,8 @@
       "Incorrect: It is about the clinical team, not housekeeping.",
       "Correct: A consistent layout speeds work and helps in emergencies."
     ],
-    "reference": "Fuller – Surgical Technology, OR preparation"
+    "reference": "Fuller – Surgical Technology, OR preparation",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0108",
@@ -2373,7 +2480,8 @@
       "Incorrect: Stirrups are not used for a nephrectomy.",
       "Incorrect: Prone equipment does not suit a lateral case."
     ],
-    "reference": "Fuller – Surgical Technology, patient positioning"
+    "reference": "Fuller – Surgical Technology, patient positioning",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0109",
@@ -2395,7 +2503,8 @@
       "Incorrect: Previous charts must not stay in the room.",
       "Incorrect: Doors are kept closed to maintain pressure."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover"
+    "reference": "AORN Guidelines for Perioperative Practice, environmental cleaning – room turnover",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0110",
@@ -2417,7 +2526,8 @@
       "Incorrect: Moving it does not make it usable.",
       "Correct: Expired items are removed and reprocessed or discarded per policy."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile storage"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile storage",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0111",
@@ -2439,7 +2549,8 @@
       "Incorrect: This is far too infrequent.",
       "Incorrect: Checking only at the point of need risks delays."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile storage"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile storage",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0112",
@@ -2461,7 +2572,8 @@
       "Incorrect: The receipt date is not the expiration date.",
       "Incorrect: Cleaning dates are unrelated."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile storage"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile storage",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0113",
@@ -2483,7 +2595,8 @@
       "Incorrect: In front, the older items would expire.",
       "Incorrect: Sterile items are never stored on the floor."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile storage"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile storage",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0114",
@@ -2505,7 +2618,8 @@
       "Incorrect: Torn packages must not be used.",
       "Incorrect: Tape does not restore sterility."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile storage"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile storage",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0115",
@@ -2515,7 +2629,7 @@
     "stem": "Why is it important to report low stock of an item during an inventory check?",
     "options": [
       "So the item can be removed from the catalog",
-      "So the surgeon can choose a different career",
+      "So the surgeon can change the planned procedure",
       "So it can be ordered before a case needs it",
       "So staff can stop using that item at all"
     ],
@@ -2523,11 +2637,12 @@
     "explanation": "Report low stock early so supplies are reordered in time.",
     "optionRationales": [
       "Incorrect: Removing items from the catalog is not the aim.",
-      "Incorrect: This option is unrelated.",
+      "Incorrect: shortages are solved by reordering stock, not by changing the surgical plan.",
       "Correct: Reporting shortages early prevents case delays.",
       "Incorrect: The goal is to keep the item available."
     ],
-    "reference": "Fuller – Surgical Technology, supply management"
+    "reference": "Fuller – Surgical Technology, supply management",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0116",
@@ -2549,7 +2664,8 @@
       "Incorrect: Standard equipment stays in the room.",
       "Incorrect: Preparing in advance avoids delays."
     ],
-    "reference": "Fuller – Surgical Technology, OR preparation"
+    "reference": "Fuller – Surgical Technology, OR preparation",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0117",
@@ -2571,7 +2687,8 @@
       "Incorrect: Instruments are set per case, not per room par.",
       "Incorrect: Workload is not the reason."
     ],
-    "reference": "Fuller – Surgical Technology, supply management"
+    "reference": "Fuller – Surgical Technology, supply management",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0118",
@@ -2593,7 +2710,8 @@
       "Correct: Expired items are removed and replaced.",
       "Incorrect: Hiding dates is unsafe."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile storage"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile storage",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0119",
@@ -2615,7 +2733,8 @@
       "Incorrect: Clinical use should not be limited to fit stock levels.",
       "Incorrect: Hidden stock is not tracked and causes waste."
     ],
-    "reference": "Fuller – Surgical Technology, supply management"
+    "reference": "Fuller – Surgical Technology, supply management",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-Q-0120",
@@ -2637,6 +2756,7 @@
       "Incorrect: High shelves increase lifting risk.",
       "Correct: Heavy items on lower shelves reduce lifting injuries and falling hazards."
     ],
-    "reference": "Fuller – Surgical Technology, safe work practices"
+    "reference": "Fuller – Surgical Technology, safe work practices",
+    "reviewed": "2026-12-05"
   }
 ]

@@ -51,7 +51,8 @@
         "label": "OR bed surface",
         "bucket": "n"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-M-002",
@@ -86,7 +87,8 @@
         "left": "Peracetic acid (liquid)",
         "right": "Immersible devices, used immediately"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-M-003",
@@ -121,7 +123,8 @@
         "left": "Class 6",
         "right": "Emulating (specific cycle)"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-M-004",
@@ -156,7 +159,8 @@
         "left": "Drill won’t run",
         "right": "Battery and safety switch"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "EQP-M-005",
@@ -206,6 +210,7 @@
         "label": "Very hot first rinse of bloody instruments",
         "bucket": "bad"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   }
 ]

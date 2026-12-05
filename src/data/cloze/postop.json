@@ -10,7 +10,8 @@
       "millilitre",
       "cc"
     ],
-    "explanation": "Subtract the dry sponge weight first."
+    "explanation": "Subtract the dry sponge weight first.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0002",
@@ -20,7 +21,8 @@
     "answers": [
       "sharps"
     ],
-    "explanation": "Close it when it is about ¾ full."
+    "explanation": "Close it when it is about ¾ full.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0003",
@@ -32,7 +34,8 @@
       "in",
       "inwards"
     ],
-    "explanation": "This contains contamination and protects the dressing."
+    "explanation": "This contains contamination and protects the dressing.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0004",
@@ -42,7 +45,8 @@
     "answers": [
       "count"
     ],
-    "explanation": "Nothing can be lost in the drapes."
+    "explanation": "Nothing can be lost in the drapes.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0005",
@@ -53,7 +57,8 @@
       "room",
       "OR"
     ],
-    "explanation": "In case of emergency re-entry."
+    "explanation": "In case of emergency re-entry.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0006",
@@ -65,7 +70,8 @@
       "damp",
       "wet"
     ],
-    "explanation": "Then the skin is patted dry."
+    "explanation": "Then the skin is patted dry.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0007",
@@ -75,7 +81,8 @@
     "answers": [
       "hematoma"
     ],
-    "explanation": "Report it to the surgeon."
+    "explanation": "Report it to the surgeon.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0008",
@@ -83,9 +90,12 @@
     "subtopic": "I.C.3",
     "text": "Hives with a falling blood pressure suggest ___.",
     "answers": [
-      "anaphylaxis"
+      "anaphylaxis",
+      "anaphylactic shock",
+      "anaphylactic reaction"
     ],
-    "explanation": "An emergency; latex or drugs are common causes."
+    "explanation": "An emergency; latex or drugs are common causes.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0009",
@@ -95,7 +105,8 @@
     "answers": [
       "hypothermia"
     ],
-    "explanation": "Report it and actively warm the patient."
+    "explanation": "Report it and actively warm the patient.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0010",
@@ -106,7 +117,8 @@
       "suction",
       "canister"
     ],
-    "explanation": "Otherwise blood loss is overestimated."
+    "explanation": "Otherwise blood loss is overestimated.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0011",
@@ -116,7 +128,8 @@
     "answers": [
       "overload"
     ],
-    "explanation": "And electrolyte problems (TURP syndrome)."
+    "explanation": "And electrolyte problems (TURP syndrome).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0012",
@@ -126,7 +139,8 @@
     "answers": [
       "deficit"
     ],
-    "explanation": "It is monitored and reported."
+    "explanation": "It is monitored and reported.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0013",
@@ -136,7 +150,8 @@
     "answers": [
       "dry"
     ],
-    "explanation": "1 g ≈ 1 mL."
+    "explanation": "1 g ≈ 1 mL.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0014",
@@ -146,7 +161,8 @@
     "answers": [
       "amniotic"
     ],
-    "explanation": "So it is not counted as blood."
+    "explanation": "So it is not counted as blood.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0015",
@@ -156,7 +172,8 @@
     "answers": [
       "quantitative"
     ],
-    "explanation": "QBL is more accurate than visual estimation."
+    "explanation": "QBL is more accurate than visual estimation.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0016",
@@ -166,7 +183,8 @@
     "answers": [
       "abduction"
     ],
-    "explanation": "It helps prevent dislocation."
+    "explanation": "It helps prevent dislocation.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0017",
@@ -174,9 +192,11 @@
     "subtopic": "I.C.6",
     "text": "Patients are returned to supine ___ to avoid a drop in blood pressure.",
     "answers": [
-      "slowly"
+      "slowly",
+      "gradually"
     ],
-    "explanation": "Rapid repositioning shifts blood volume."
+    "explanation": "Rapid repositioning shifts blood volume.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0018",
@@ -186,7 +206,8 @@
     "answers": [
       "bladder"
     ],
-    "explanation": "To prevent backflow."
+    "explanation": "To prevent backflow.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0019",
@@ -196,7 +217,8 @@
     "answers": [
       "log"
     ],
-    "explanation": "Keeping the spine aligned."
+    "explanation": "Keeping the spine aligned.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0020",
@@ -206,7 +228,8 @@
     "answers": [
       "rails"
     ],
-    "explanation": "To prevent falls."
+    "explanation": "To prevent falls.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0021",
@@ -217,7 +240,8 @@
       "circulator",
       "circulating nurse"
     ],
-    "explanation": "The scrub may add information."
+    "explanation": "The scrub may add information.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0022",
@@ -228,7 +252,8 @@
       "quarters",
       "quarter"
     ],
-    "explanation": "At the fill line."
+    "explanation": "At the fill line.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0023",
@@ -239,7 +264,8 @@
       "two",
       "both"
     ],
-    "explanation": "Use a one-handed scoop or a safety device."
+    "explanation": "Use a one-handed scoop or a safety device.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0024",
@@ -249,7 +275,8 @@
     "answers": [
       "water"
     ],
-    "explanation": "Prompt reporting allows prophylaxis if needed."
+    "explanation": "Prompt reporting allows prophylaxis if needed.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0025",
@@ -260,7 +287,8 @@
       "red",
       "biohazard"
     ],
-    "explanation": "Regulated medical waste."
+    "explanation": "Regulated medical waste.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0026",
@@ -268,9 +296,12 @@
     "subtopic": "I.C.9",
     "text": "Chemotherapy waste goes in designated hazardous ___ containers.",
     "answers": [
-      "drug"
+      "drug",
+      "waste",
+      "chemotherapy"
     ],
-    "explanation": "Not regular red bags."
+    "explanation": "Not regular red bags.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0027",
@@ -280,7 +311,8 @@
     "answers": [
       "use"
     ],
-    "explanation": "With minimal handling."
+    "explanation": "With minimal handling.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0028",
@@ -290,7 +322,8 @@
     "answers": [
       "sign"
     ],
-    "explanation": "From the WHO Surgical Safety Checklist."
+    "explanation": "From the WHO Surgical Safety Checklist.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0029",
@@ -301,7 +334,8 @@
       "aloud",
       "out loud"
     ],
-    "explanation": "To catch labeling errors."
+    "explanation": "To catch labeling errors.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0030",
@@ -311,7 +345,8 @@
     "answers": [
       "left"
     ],
-    "explanation": "Never around the patient."
+    "explanation": "Never around the patient.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0031",
@@ -321,7 +356,8 @@
     "answers": [
       "time"
     ],
-    "explanation": "Even when the turnover is rushed."
+    "explanation": "Even when the turnover is rushed.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0032",
@@ -331,7 +367,8 @@
     "answers": [
       "docking"
     ],
-    "explanation": "This limits splash exposure."
+    "explanation": "This limits splash exposure.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0033",
@@ -342,7 +379,8 @@
       "storage",
       "stock"
     ],
-    "explanation": "After checking their integrity."
+    "explanation": "After checking their integrity.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0034",
@@ -353,7 +391,8 @@
       "spraying",
       "pouring"
     ],
-    "explanation": "Liquid can damage electronics."
+    "explanation": "Liquid can damage electronics.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0035",
@@ -364,7 +403,8 @@
       "IFU",
       "instructions"
     ],
-    "explanation": "Instructions for use."
+    "explanation": "Instructions for use.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0036",
@@ -374,7 +414,8 @@
     "answers": [
       "tubing"
     ],
-    "explanation": "And suction is tested."
+    "explanation": "And suction is tested.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0037",
@@ -384,7 +425,8 @@
     "answers": [
       "behind"
     ],
-    "explanation": "First in, first out."
+    "explanation": "First in, first out.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0038",
@@ -392,9 +434,12 @@
     "subtopic": "I.C.17",
     "text": "A sterile package with a torn wrapper is sent for ___.",
     "answers": [
-      "reprocessing"
+      "reprocessing",
+      "resterilization",
+      "re-sterilization"
     ],
-    "explanation": "And the cause is reported."
+    "explanation": "And the cause is reported.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0039",
@@ -404,7 +449,8 @@
     "answers": [
       "par"
     ],
-    "explanation": "So the next day starts ready."
+    "explanation": "So the next day starts ready.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "POS-C-0040",
@@ -416,6 +462,7 @@
       "low",
       "bottom"
     ],
-    "explanation": "To prevent lifting injuries."
+    "explanation": "To prevent lifting injuries.",
+    "reviewed": "2026-12-05"
   }
 ]
