@@ -1,10 +1,12 @@
 import type { ReactNode } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { useProgress } from '../hooks/useProgress';
+import { useSync } from '../hooks/useSync';
 import { useStudyTimer } from '../hooks/useStudyTimer';
 import { daysBetween, todayISO } from '../lib/dates';
 import { MODES } from '../modes';
 import Icon, { type IconName } from './Icon';
+import SyncDot from './SyncDot';
 
 // Bottom tab bar on phones: the 5 most-used destinations. Everything else is on Home.
 const TABS: { to: string; label: string; icon: IconName }[] = [
@@ -17,6 +19,9 @@ const TABS: { to: string; label: string; icon: IconName }[] = [
 
 export default function Layout({ children }: { children: ReactNode }) {
   const { examDate, saveError, progress } = useProgress();
+  const sync = useSync();
+  const showSync = !!sync.user && sync.status !== 'signed-out' && sync.status !== 'unavailable';
+  const syncLabel = { loading: 'Connecting', syncing: 'Syncing', synced: 'Synced', offline: 'Offline', error: 'Not synced' }[sync.status as string] ?? '';
   const days = daysBetween(todayISO(), examDate);
   const { pathname } = useLocation();
   // An in-progress mock exam hides navigation so it feels like the real exam (and taps can't leave it by accident).
@@ -49,6 +54,14 @@ export default function Layout({ children }: { children: ReactNode }) {
               <img src="favicon.svg" alt="" className="size-6" /> CST Prep
             </Link>
             <div className="ml-auto flex items-center gap-2">
+              {showSync && (
+                <Link to="/settings" title={`Progress sync: ${syncLabel}`} aria-label={`Progress sync: ${syncLabel}. Open settings`}
+                  className="flex min-h-11 items-center gap-1.5 rounded-full px-2 text-sm text-slate-600 hover:bg-slate-100">
+                  <Icon name="cloud" className="size-5" />
+                  <SyncDot status={sync.status} />
+                  <span className="hidden lg:inline">{syncLabel}</span>
+                </Link>
+              )}
               <span className="rounded-full bg-brand-50 px-3 py-1 text-sm font-semibold text-brand-800" title={`Exam date ${examDate}`}>
                 {days > 1 ? `${days} days to exam` : days === 1 ? 'Exam tomorrow' : days === 0 ? 'Exam day!' : 'Exam done'}
               </span>

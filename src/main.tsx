@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client'
 import { HashRouter } from 'react-router-dom'
 import App from './App.tsx'
 import { ProgressProvider } from './hooks/useProgress.ts'
+import { SyncProvider } from './hooks/useSync.ts'
 import './index.css'
 
 // After a redeploy, an already-open tab may request a lazy chunk whose hashed filename no longer
@@ -22,7 +23,9 @@ createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <HashRouter>
       <ProgressProvider>
-        <App />
+        <SyncProvider>
+          <App />
+        </SyncProvider>
       </ProgressProvider>
     </HashRouter>
   </StrictMode>,

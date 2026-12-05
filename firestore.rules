@@ -1,0 +1,11 @@
+rules_version = '2';
+// Firestore security rules for progress sync (CLAUDE.md §6.17).
+// Published by hand in the Firebase console (project cst-study); this copy documents them and is
+// used by the local emulator test. Each Google account can read/write only its own document.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+  }
+}

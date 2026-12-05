@@ -1,8 +1,10 @@
 import { useRef, useState } from 'react';
 import Modal from '../components/Modal';
 import PageHeader from '../components/PageHeader';
+import SyncCard from '../components/SyncCard';
 import { EXAM_DATE, effectiveMockTimer, MOCK_TIMER_LABELS, PLAN } from '../config';
 import { useProgress } from '../hooks/useProgress';
+import { useSync } from '../hooks/useSync';
 import { formatLongDate, isValidISODate, todayISO } from '../lib/dates';
 import { emptyProgress, exportProgress, parseImport, summarize, type ImportSummary } from '../lib/storage';
 import type { MockTimerMode, Progress } from '../types';
@@ -23,6 +25,8 @@ const btn = 'min-h-11 rounded-xl px-4 font-semibold';
 
 export default function Settings() {
   const { progress, update, updateSettings, replace, examDate } = useProgress();
+  const { user, status: syncStatus } = useSync();
+  const syncing = !!user && syncStatus !== 'signed-out' && syncStatus !== 'unavailable';
   const [dateInput, setDateInput] = useState(examDate);
   const [pendingImport, setPendingImport] = useState<{ progress: Progress; summary: ImportSummary } | null>(null);
   const [importError, setImportError] = useState('');
@@ -96,11 +100,15 @@ export default function Settings() {
         </label>
       </section>
 
+      <SyncCard />
+
       <section className={card}>
         <h2 className="text-lg font-semibold">Your progress</h2>
         <p className="mt-1 text-sm text-slate-600">
           {mine.questionsAttempted} questions tried · {mine.attempts} answers · {mine.flashcards} cards · {mine.mocks} mocks · {mine.studyDays} study days.
-          Saved only on this device; export it to move it to another device or keep a backup.
+          {syncing
+            ? 'Saved on this device and synced to your Google account. Export a file any time as an extra backup.'
+            : 'Saved only on this device; export it to move it to another device or keep a backup.'}
         </p>
         <div className="mt-3 flex flex-wrap gap-2">
           <button type="button" onClick={() => download(`cst-progress-${todayISO()}.json`, exportProgress(progress))}
@@ -144,7 +152,7 @@ export default function Settings() {
         {pendingImport && (
           <>
             <p className="text-slate-700">The file contains {pendingImport.summary.questionsAttempted} questions tried ({pendingImport.summary.attempts} answers), {pendingImport.summary.flashcards} cards, {pendingImport.summary.mocks} mock exams and {pendingImport.summary.studyDays} study days{pendingImport.summary.exportedAt ? `, exported ${new Date(pendingImport.summary.exportedAt).toLocaleString()}` : ''}.</p>
-            <p className="mt-2 text-sm text-amber-800">This replaces everything currently on this device ({mine.attempts} answers). Export first if you want a backup.</p>
+            <p className="mt-2 text-sm text-amber-800">This replaces everything currently on this device ({mine.attempts} answers){syncing ? ' and on your other synced devices' : ''}. Export first if you want a backup.</p>
             <div className="mt-4 flex gap-2">
               <button type="button" onClick={() => setPendingImport(null)} className={`${btn} flex-1 border border-slate-300`}>Cancel</button>
               <button type="button" onClick={() => { replace(pendingImport.progress); setPendingImport(null); say('Progress imported'); }}
@@ -155,7 +163,7 @@ export default function Settings() {
       </Modal>
 
       <Modal open={resetOpen} title="Reset all progress?" onClose={() => setResetOpen(false)}>
-        <p className="text-slate-700">This deletes every answer, card rating, mock result and report on this device. It can’t be undone.</p>
+        <p className="text-slate-700">This deletes every answer, card rating, mock result and report on this device{syncing ? ' and on your other synced devices' : ''}. It can’t be undone.</p>
         <label className="mt-3 block text-sm font-medium">Type RESET to confirm
           <input value={resetText} onChange={(e) => setResetText(e.target.value)} autoCapitalize="characters"
             className="mt-1 min-h-11 w-full rounded-xl border border-slate-300 px-3 text-[16px]" />
