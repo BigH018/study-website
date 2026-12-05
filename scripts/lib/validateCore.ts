@@ -51,6 +51,8 @@ export function jaccard(a: Set<string>, b: Set<string>): number {
   return inter / (a.size + b.size - inter);
 }
 export const NEAR_DUP = 0.8;
+/** Max % of a category's questions where the key is the single longest option (Harry, 2026-12-05). */
+export const KEY_LONGEST_MAX = 30;
 
 export function validateAll(root: string, overrides: Overrides = {}): ValidationResult {
   const DATA = join(root, 'src', 'data');
@@ -261,7 +263,7 @@ export function validateAll(root: string, overrides: Overrides = {}): Validation
         if (Math.abs(pct - 25) > 5) warn(`questions/${cat}`, `answer ${'ABCD'[i]} is keyed ${pct.toFixed(0)}% (target 25% ±5)`);
       });
       const lp = (R.keyLongest / n) * 100;
-      if (lp > 40) warn(`questions/${cat}`, `the key is the single longest option in ${lp.toFixed(0)}% of questions (aim < 40%); test-wise students will spot it`);
+      if (lp > KEY_LONGEST_MAX) warn(`questions/${cat}`, `the key is the single longest option in ${lp.toFixed(0)}% of questions (max ${KEY_LONGEST_MAX}%); test-wise students will spot it`);
       const target = [30, 50, 20];
       R.difficulty.forEach((d, i) => {
         const pct = (d / n) * 100;

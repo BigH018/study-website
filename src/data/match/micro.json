@@ -47,7 +47,8 @@
         "label": "Klebsiella pneumoniae",
         "bucket": "neg"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-M-002",
@@ -115,7 +116,8 @@
         "label": "Debridement of a 3-day-old crush wound with dead tissue",
         "bucket": "c4"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-M-003",
@@ -155,7 +157,8 @@
         "left": "Granulation tissue",
         "right": "Red, beefy tissue filling an open wound"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-M-004",
@@ -218,7 +221,8 @@
         "label": "Agent of Creutzfeldt-Jakob disease",
         "bucket": "p"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-M-005",
@@ -277,6 +281,7 @@
         "label": "Measles (rubeola)",
         "bucket": "a"
       }
-    ]
+    ],
+    "reviewed": "2026-12-05"
   }
 ]

@@ -19,7 +19,8 @@
       "Incorrect: Class III needs gross spillage from the GI tract, a major break in sterile technique, or an open fresh traumatic wound.",
       "Incorrect: Class IV involves existing infection, a perforated viscus or an old traumatic wound with dead (devitalised) tissue."
     ],
-    "reference": "Fuller – Surgical Technology, surgical wound classification"
+    "reference": "Fuller – Surgical Technology, surgical wound classification",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0002",
@@ -29,7 +30,7 @@
     "stem": "A farm worker with a deep crush injury to the leg, contaminated with soil, develops crepitus (a crackling feel under the skin) and foul-smelling, brownish drainage. Which organism is most likely responsible?",
     "options": [
       "Staphylococcus aureus",
-      "Streptococcus pyogenes",
+      "Streptococcus pyogenes (group A strep)",
       "Escherichia coli",
       "Clostridium perfringens"
     ],
@@ -41,7 +42,8 @@
       "Incorrect: E. coli is a gut organism linked to GI and urinary sources, not to soil-contaminated crush wounds with crepitus.",
       "Correct: anaerobic, spore-forming, found in soil, and gas-producing: the classic cause of gas gangrene."
     ],
-    "reference": "Fuller – Surgical Technology, microbiology – pathogenic bacteria"
+    "reference": "Fuller – Surgical Technology, microbiology – pathogenic bacteria",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0003",
@@ -51,7 +53,7 @@
     "stem": "A heavily contaminated traumatic wound is left open and packed for several days. Once there is no sign of infection, the surgeon closes it. What is this type of healing called?",
     "options": [
       "First intention (primary union)",
-      "Second intention (granulation)",
+      "Second intention (granulation tissue fills the wound)",
       "Third intention (delayed primary closure)",
       "First intention with retention sutures"
     ],
@@ -63,7 +65,8 @@
       "Correct: the wound is closed after a delay, once the risk of infection has dropped.",
       "Incorrect: retention sutures add support to a primary closure. They do not describe a planned delay before closing."
     ],
-    "reference": "Fuller – Surgical Technology, wound healing"
+    "reference": "Fuller – Surgical Technology, wound healing",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0004",
@@ -85,7 +88,8 @@
       "Incorrect: E. coli is a Gram-negative rod (bacillus), so it would stain pink and look rod-shaped.",
       "Correct: Staphylococci are Gram-positive cocci that grow in grape-like clusters, and S. aureus is the leading cause of surgical wound abscesses."
     ],
-    "reference": "Fuller – Surgical Technology, microbiology – bacterial morphology"
+    "reference": "Fuller – Surgical Technology, microbiology – bacterial morphology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0005",
@@ -107,7 +111,8 @@
       "Incorrect: Alcohol does not kill spores, which is why soap and water is used for C. difficile.",
       "Incorrect: Spores are dormant and do not reproduce; their danger is survival, not rapid multiplication."
     ],
-    "reference": "Fuller – Surgical Technology, microbiology – bacterial spores"
+    "reference": "Fuller – Surgical Technology, microbiology – bacterial spores",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0006",
@@ -129,7 +134,8 @@
       "Incorrect: Formalin kills organisms; it is a fixative for pathology, never used for cultures.",
       "Incorrect: Drying and delay kill fragile organisms and expose the sample to air, which gives false-negative cultures."
     ],
-    "reference": "Fuller – Surgical Technology, specimen care – cultures"
+    "reference": "Fuller – Surgical Technology, specimen care – cultures",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0007",
@@ -151,14 +157,15 @@
       "Correct: Pelvic (peritoneal) washings are sent for cytology; finding cancer cells in the fluid affects staging and treatment.",
       "Incorrect: Washings are a cytology specimen, not a routine bacterial culture."
     ],
-    "reference": "Fuller – Surgical Technology, gynecologic surgery – specimen care"
+    "reference": "Fuller – Surgical Technology, gynecologic surgery – specimen care",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0008",
     "category": "micro",
     "subtopic": "III.B.1.a",
     "difficulty": 2,
-    "stem": "A surgical technologist who has NOT been vaccinated against hepatitis B gets a needlestick from an infected source. Which bloodborne virus carries the highest risk of transmission from this type of exposure?",
+    "stem": "A surgical technologist who has NOT been vaccinated against hepatitis B gets a needlestick injury. If the source patient is infected, which bloodborne virus carries the highest risk of transmission from this type of exposure?",
     "options": [
       "Hepatitis B virus (HBV)",
       "Hepatitis C virus (HCV)",
@@ -173,7 +180,8 @@
       "Incorrect: HSV is spread mainly by direct contact with lesions, not as a classic bloodborne needlestick risk.",
       "Incorrect: HIV transmission after a needlestick is about 0.3%, the lowest of the three main bloodborne viruses."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard; CDC occupational exposure guidance"
+    "reference": "OSHA Bloodborne Pathogens Standard; CDC occupational exposure guidance",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0009",
@@ -195,7 +203,8 @@
       "Correct: Prions are abnormal infectious proteins that survive standard steam sterilization, so facilities follow special protocols (extended cycles, chemical treatment, or disposable instruments).",
       "Incorrect: CJD is not bacterial, and alcohol does not inactivate prions."
     ],
-    "reference": "Fuller – Surgical Technology, microbiology – prions"
+    "reference": "Fuller – Surgical Technology, microbiology – prions",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0010",
@@ -214,10 +223,11 @@
     "optionRationales": [
       "Incorrect: MRSA remains treatable with several antibiotics (e.g., vancomycin, linezolid).",
       "Incorrect: MRSA is a bacterium, not a fungus.",
-      "Correct: MRSA is resistant to beta-lactam antibiotics (methicillin, oxacillin, most penicillins and cephalosporins); vancomycin is a common treatment.",
+      "Correct: MRSA is resistant to beta-lactam antibiotics (methicillin, oxacillin, all penicillins and most cephalosporins); vancomycin is a common treatment.",
       "Incorrect: Vancomycin is a usual treatment for MRSA; penicillin does not work against it."
     ],
-    "reference": "Fuller – Surgical Technology, microbiology – drug-resistant organisms"
+    "reference": "Fuller – Surgical Technology, microbiology – drug-resistant organisms",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0011",
@@ -239,7 +249,8 @@
       "Correct: Broad-spectrum antibiotics disrupt the protective normal flora of the colon, allowing toxin-producing C. difficile to multiply.",
       "Incorrect: C. difficile is spread by the fecal–oral route via contaminated hands and surfaces, not by inhalation."
     ],
-    "reference": "Fuller – Surgical Technology, microbiology – normal flora and opportunistic infection"
+    "reference": "Fuller – Surgical Technology, microbiology – normal flora and opportunistic infection",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0012",
@@ -261,7 +272,8 @@
       "Correct: Mycobacteria have a waxy, lipid-rich (mycolic acid) cell wall that holds the dye in the acid-fast stain; they are called acid-fast bacilli (AFB).",
       "Incorrect: A simple stain colors cells but does not identify the acid-fast property that defines mycobacteria."
     ],
-    "reference": "Fuller – Surgical Technology, microbiology – staining"
+    "reference": "Fuller – Surgical Technology, microbiology – staining",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0013",
@@ -283,7 +295,8 @@
       "Correct: P. aeruginosa is a Gram-negative rod that thrives in moist environments and burns, and produces a blue-green pigment with a characteristic fruity odor.",
       "Incorrect: S. aureus typically produces thick yellow pus, not blue-green drainage."
     ],
-    "reference": "Fuller – Surgical Technology, microbiology – pathogenic bacteria"
+    "reference": "Fuller – Surgical Technology, microbiology – pathogenic bacteria",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0014",
@@ -305,7 +318,8 @@
       "Incorrect: S. pneumoniae is a Gram-positive bacterium (diplococcus).",
       "Correct: Candida albicans is a yeast that is part of normal flora but causes opportunistic infections when immunity or normal flora is disrupted."
     ],
-    "reference": "Fuller – Surgical Technology, microbiology – fungi"
+    "reference": "Fuller – Surgical Technology, microbiology – fungi",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0015",
@@ -327,7 +341,8 @@
       "Correct: Group A beta-hemolytic Streptococcus produces enzymes and toxins that spread rapidly along fascial planes, requiring urgent surgical debridement.",
       "Incorrect: Candida causes superficial or opportunistic yeast infections, not rapidly spreading fasciitis."
     ],
-    "reference": "Fuller – Surgical Technology, microbiology – pathogenic bacteria"
+    "reference": "Fuller – Surgical Technology, microbiology – pathogenic bacteria",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0016",
@@ -349,7 +364,8 @@
       "Incorrect: E. coli comes from the intestine and is not the classic soil puncture-wound concern.",
       "Correct: C. tetani spores live in soil and germinate in deep, low-oxygen puncture wounds, producing the neurotoxin that causes tetanus. Tetanus immunization status is checked."
     ],
-    "reference": "Fuller – Surgical Technology, microbiology – pathogenic bacteria"
+    "reference": "Fuller – Surgical Technology, microbiology – pathogenic bacteria",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0017",
@@ -371,7 +387,8 @@
       "Correct: Viruses are obligate intracellular parasites: they use the host cell’s machinery to replicate.",
       "Incorrect: Antibiotics act on bacteria; they have no effect on viruses."
     ],
-    "reference": "Fuller – Surgical Technology, microbiology – viruses"
+    "reference": "Fuller – Surgical Technology, microbiology – viruses",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0018",
@@ -393,7 +410,8 @@
       "Incorrect: Spiral bacteria are spirilla or spirochetes.",
       "Correct: Bacilli are rods (e.g., E. coli, Clostridium)."
     ],
-    "reference": "Fuller – Surgical Technology, microbiology – bacterial morphology"
+    "reference": "Fuller – Surgical Technology, microbiology – bacterial morphology",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0019",
@@ -415,7 +433,8 @@
       "Incorrect: Tetanospasmin is the C. tetani neurotoxin that causes muscle spasm.",
       "Incorrect: Coagulase is a Staphylococcus aureus enzyme that clots plasma; it does not cause Gram-negative shock."
     ],
-    "reference": "Fuller – Surgical Technology, microbiology – pathogenesis"
+    "reference": "Fuller – Surgical Technology, microbiology – pathogenesis",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0020",
@@ -437,7 +456,8 @@
       "Correct: Gram-negatives have a thin peptidoglycan layer plus an outer membrane; alcohol decolorizing washes out crystal violet, and safranin stains them pink.",
       "Incorrect: Spore formation is not what determines the Gram reaction."
     ],
-    "reference": "Fuller – Surgical Technology, microbiology – staining"
+    "reference": "Fuller – Surgical Technology, microbiology – staining",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0021",
@@ -459,7 +479,8 @@
       "Incorrect: Alcohol does not make a torn glove sterile, and waiting continues the break in technique.",
       "Incorrect: Any puncture is a break in sterile technique regardless of size or visible blood."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile technique"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile technique",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0022",
@@ -481,7 +502,8 @@
       "Incorrect: The whole tabletop surface is sterile, not just the center (apart from the edge where the drape falls).",
       "Incorrect: Drape below table level is out of sight and considered unsterile."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile technique"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile technique",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0023",
@@ -491,7 +513,7 @@
     "stem": "Two scrubbed team members need to pass each other near the sterile field. How should they pass?",
     "options": [
       "Back to front, so the sterile front of one faces the other’s back",
-      "Front to back, with the person passing behind turned away from the field",
+      "Back to back only, since two sterile gown fronts should never face each other",
       "Face to face or back to back",
       "Sideways, with both keeping their gloved hands raised above their heads"
     ],
@@ -499,11 +521,12 @@
     "explanation": "Sterile meets sterile, unsterile meets unsterile: pass face to face or back to back.",
     "optionRationales": [
       "Incorrect: A sterile front facing an unsterile back risks contamination.",
-      "Incorrect: Front to back would bring one person’s sterile front close to the other’s unsterile back.",
+      "Incorrect: back to back is safe, but face to face is also correct because both gown fronts are sterile; the rule is sterile to sterile and unsterile to unsterile.",
       "Correct: Passing face to face (sterile to sterile) or back to back (unsterile to unsterile) prevents a sterile surface from touching an unsterile one.",
       "Incorrect: Hands must stay between waist and chest level; raising them above the head takes them out of view and the sterile zone."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile technique"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile technique",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0024",
@@ -525,7 +548,8 @@
       "Incorrect: A mask does not prevent physical contact with the sterile field.",
       "Incorrect: Three inches is too close; accidental contact is likely."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile technique"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile technique",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0025",
@@ -547,7 +571,8 @@
       "Incorrect: The side flaps are opened after the far flap, and the near flap last.",
       "Correct: Opening the far flap first means you never reach over the exposed sterile contents; the nearest flap is opened last."
     ],
-    "reference": "Fuller – Surgical Technology, opening sterile supplies"
+    "reference": "Fuller – Surgical Technology, opening sterile supplies",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0026",
@@ -569,7 +594,8 @@
       "Incorrect: Recapping does not restore sterility of an opened bottle.",
       "Correct: Once the seal is broken and the lip has been poured over, the contents can no longer be considered sterile; the remainder is discarded."
     ],
-    "reference": "Fuller – Surgical Technology, aseptic technique – solutions"
+    "reference": "Fuller – Surgical Technology, aseptic technique – solutions",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0027",
@@ -591,7 +617,8 @@
       "Incorrect: The sterile area of the gown is chest to table level; it doesn’t make hands below that level sterile.",
       "Correct: Anything below waist or table level is out of sight and considered unsterile, so the gloves must be changed."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile technique"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile technique",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0028",
@@ -613,7 +640,8 @@
       "Incorrect: An item cannot be reprocessed while it is on the sterile field; it must be removed and replaced.",
       "Incorrect: Visual cleanliness does not show sterility."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile technique"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile technique",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0029",
@@ -635,7 +663,8 @@
       "Incorrect: Intubation, extubation and coughing can still release airborne particles; precautions are still needed.",
       "Correct: TB spreads by airborne droplet nuclei, so staff need fit-tested N95 respirators and the patient is managed under airborne precautions."
     ],
-    "reference": "CDC Guidelines for Isolation Precautions; Fuller – Surgical Technology, infection control"
+    "reference": "CDC Guidelines for Isolation Precautions; Fuller – Surgical Technology, infection control",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0030",
@@ -657,7 +686,8 @@
       "Correct: Alcohol does not kill C. difficile spores; the mechanical action of soap and water removes them.",
       "Incorrect: Hand hygiene is always required after glove removal; gloves can have unseen holes."
     ],
-    "reference": "CDC Guideline for Hand Hygiene in Health-Care Settings"
+    "reference": "CDC Guideline for Hand Hygiene in Health-Care Settings",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0031",
@@ -679,7 +709,8 @@
       "Incorrect: Hands at the sides risk touching unsterile surfaces and let water run onto the hands.",
       "Incorrect: Folding the arms against the scrub top would contaminate the scrubbed skin."
     ],
-    "reference": "Fuller – Surgical Technology, surgical scrub"
+    "reference": "Fuller – Surgical Technology, surgical scrub",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0032",
@@ -698,10 +729,11 @@
     "optionRationales": [
       "Correct: The knitted stockinette cuff collects moisture and skin organisms; it is considered unsterile once the hands go through, so the glove must cover it fully.",
       "Incorrect: Gowns do not have an indicator hidden in the cuff.",
-      "Incorrect: The front of the gown (chest to table level) and the sleeves above the cuff are sterile; the cuff itself is not considered sterile.",
+      "Incorrect: The front of the gown (chest to the level of the sterile field) and the sleeves from 2 inches above the elbow to the cuff are sterile; the cuff itself is not considered sterile once the hands pass through.",
       "Incorrect: Visibility is not the reason; the reason is contamination from the cuff."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile technique – gowning and gloving"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile technique – gowning and gloving",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0033",
@@ -723,7 +755,8 @@
       "Incorrect: Rinsing does not decontaminate instruments that touched the bowel lumen.",
       "Incorrect: Clean closure instruments must be kept separate; mixing them spreads contamination to the abdominal wall."
     ],
-    "reference": "Fuller – Surgical Technology, general surgery – bowel technique"
+    "reference": "Fuller – Surgical Technology, general surgery – bowel technique",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0034",
@@ -745,7 +778,8 @@
       "Correct: Sterility can’t be confirmed for a field no one has watched, so a sterile field must be continuously observed.",
       "Incorrect: There is no fixed \"safe time\"; contamination is event-related and must be observed for."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, sterile technique"
+    "reference": "AORN Guidelines for Perioperative Practice, sterile technique",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0035",
@@ -767,7 +801,8 @@
       "Incorrect: A hanging mask contaminates the scrub top and is not worn again.",
       "Incorrect: A mask is changed between cases and whenever it becomes wet."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, surgical attire"
+    "reference": "AORN Guidelines for Perioperative Practice, surgical attire",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0036",
@@ -779,17 +814,18 @@
       "The circulator flips it onto the back table from a distance",
       "The circulator reaches over the back table and drops it in the center",
       "The scrub reaches outside the sterile field to pick it up from the circulator’s cart",
-      "The circulator opens it and presents it directly to the scrubbed person, who lifts it off"
+      "The circulator opens it on a separate surface or presents it, and the scrub lifts it off"
     ],
     "answer": 3,
-    "explanation": "Small items may be flipped carefully; heavy, sharp or bulky items are presented directly to the scrub.",
+    "explanation": "Small items may be flipped carefully onto the field; heavy, sharp or bulky items are presented directly to the scrub or opened on a separate clean, flat surface for the scrub to lift off.",
     "optionRationales": [
       "Incorrect: Flipping heavy or sharp items risks puncturing the drape or falling off the table.",
       "Incorrect: An unscrubbed person must never reach over a sterile field.",
       "Incorrect: The scrub never reaches outside the sterile field to an unsterile area.",
-      "Correct: Heavy or sharp items can tear drapes or roll off if tossed, so they are presented directly to the scrub."
+      "Correct: Heavy or sharp items can tear drapes or roll off if tossed, so they are presented to the scrub or opened on a separate clean, flat surface, and the scrub lifts them onto the field."
     ],
-    "reference": "Fuller – Surgical Technology, opening sterile supplies"
+    "reference": "Fuller – Surgical Technology, opening sterile supplies",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0037",
@@ -811,7 +847,8 @@
       "Incorrect: Tension reduces blood flow and causes necrosis and dehiscence; Halsted taught avoiding it.",
       "Incorrect: Halsted favored careful, precise ligation of individual vessels with fine ligatures, not mass ligation."
     ],
-    "reference": "Fuller – Surgical Technology, wound healing – Halsted’s principles"
+    "reference": "Fuller – Surgical Technology, wound healing – Halsted’s principles",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0038",
@@ -833,7 +870,8 @@
       "Incorrect: Closing dead space doesn’t reduce the number of skin sutures needed.",
       "Correct: Dead space fills with serum or blood (seroma or hematoma), which is an ideal medium for bacterial growth and delays healing."
     ],
-    "reference": "Fuller – Surgical Technology, wound healing – Halsted’s principles"
+    "reference": "Fuller – Surgical Technology, wound healing – Halsted’s principles",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0039",
@@ -855,7 +893,8 @@
       "Incorrect: Excess tension slows healing; it doesn’t speed it up.",
       "Incorrect: Tension usually widens scars and causes more scarring."
     ],
-    "reference": "Fuller – Surgical Technology, wound healing – Halsted’s principles"
+    "reference": "Fuller – Surgical Technology, wound healing – Halsted’s principles",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0040",
@@ -877,7 +916,8 @@
       "Incorrect: Compression controls bleeding, but that isn’t the purpose of countertraction.",
       "Incorrect: Moisture comes from irrigation or moist sponges, not countertraction."
     ],
-    "reference": "Fuller – Surgical Technology, intraoperative assisting – tissue handling"
+    "reference": "Fuller – Surgical Technology, intraoperative assisting – tissue handling",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0041",
@@ -899,7 +939,8 @@
       "Correct: Dry sponges can abrade and dry out the serosa; warm, moist sponges protect the tissue and help keep the patient warm.",
       "Incorrect: Weight is not the purpose."
     ],
-    "reference": "Fuller – Surgical Technology, general surgery – tissue handling"
+    "reference": "Fuller – Surgical Technology, general surgery – tissue handling",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0042",
@@ -921,7 +962,8 @@
       "Correct: Pooled blood feeds bacteria and keeps tissue layers apart, preventing healing; careful hemostasis prevents this.",
       "Incorrect: Local warmth from a hematoma is not the mechanism; the blood itself is the problem."
     ],
-    "reference": "Fuller – Surgical Technology, wound healing – Halsted’s principles"
+    "reference": "Fuller – Surgical Technology, wound healing – Halsted’s principles",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0043",
@@ -943,7 +985,8 @@
       "Correct: Prolonged pressure causes ischemia and tissue damage; periodic release preserves the blood supply.",
       "Incorrect: Instrument breakage is not the reason; tissue perfusion is."
     ],
-    "reference": "Fuller – Surgical Technology, intraoperative assisting – retraction"
+    "reference": "Fuller – Surgical Technology, intraoperative assisting – retraction",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0044",
@@ -965,7 +1008,8 @@
       "Incorrect: Cautery doesn’t \"sterilize\" tissue in a way that blocks healing; the damage comes from tissue death.",
       "Incorrect: Electrosurgery coagulates vessels; it doesn’t dilate them."
     ],
-    "reference": "Fuller – Surgical Technology, electrosurgery and wound healing"
+    "reference": "Fuller – Surgical Technology, electrosurgery and wound healing",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0045",
@@ -987,7 +1031,8 @@
       "Correct: Every suture is foreign material that provokes inflammation and can harbor bacteria; using the smallest adequate size minimizes this.",
       "Incorrect: Cost isn’t the surgical principle involved."
     ],
-    "reference": "Fuller – Surgical Technology, sutures and wound healing"
+    "reference": "Fuller – Surgical Technology, sutures and wound healing",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0046",
@@ -1009,7 +1054,8 @@
       "Incorrect: a tenaculum has sharp, pointed teeth for gripping firm tissue such as the cervix and would puncture bowel.",
       "Incorrect: Towel clips have sharp points designed to secure drapes, not to hold bowel."
     ],
-    "reference": "Fuller – Surgical Technology, instrumentation – grasping clamps"
+    "reference": "Fuller – Surgical Technology, instrumentation – grasping clamps",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0047",
@@ -1031,7 +1077,8 @@
       "Incorrect: Maturation (remodeling) is the final phase and can last up to 1–2 years.",
       "Incorrect: Proliferation (new tissue) comes before maturation (remodeling)."
     ],
-    "reference": "Fuller – Surgical Technology, wound healing – phases"
+    "reference": "Fuller – Surgical Technology, wound healing – phases",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0048",
@@ -1053,7 +1100,8 @@
       "Correct: Mild redness, warmth and swelling in the first few days are the normal inflammatory response.",
       "Incorrect: Maturation starts weeks later."
     ],
-    "reference": "Fuller – Surgical Technology, wound healing – phases"
+    "reference": "Fuller – Surgical Technology, wound healing – phases",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0049",
@@ -1063,7 +1111,7 @@
     "stem": "During which phase of wound healing do fibroblasts lay down collagen and granulation tissue form?",
     "options": [
       "Hemostatic phase",
-      "Maturation phase",
+      "Maturation (remodeling) phase",
       "Proliferative phase",
       "Inflammatory phase"
     ],
@@ -1075,7 +1123,8 @@
       "Correct: In the proliferative phase, fibroblasts produce collagen, new capillaries form (granulation tissue) and the wound fills and epithelializes.",
       "Incorrect: The inflammatory phase is dominated by hemostasis and white cells clearing debris."
     ],
-    "reference": "Fuller – Surgical Technology, wound healing – phases"
+    "reference": "Fuller – Surgical Technology, wound healing – phases",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0050",
@@ -1097,7 +1146,8 @@
       "Incorrect: Scar never fully regains the original strength.",
       "Correct: Even after remodeling (up to 1–2 years), scar tissue reaches only about 70–80% of the original tensile strength."
     ],
-    "reference": "Fuller – Surgical Technology, wound healing – maturation"
+    "reference": "Fuller – Surgical Technology, wound healing – maturation",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0051",
@@ -1119,7 +1169,8 @@
       "Incorrect: The wound is left open, not closed with sutures.",
       "Incorrect: First intention requires the edges to be brought together at surgery."
     ],
-    "reference": "Fuller – Surgical Technology, wound healing – types of healing"
+    "reference": "Fuller – Surgical Technology, wound healing – types of healing",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0052",
@@ -1137,11 +1188,12 @@
     "explanation": "First intention = edges approximated at surgery; fastest healing, least scarring.",
     "optionRationales": [
       "Correct: Edges brought together at the time of surgery heal by first intention, with minimal granulation and a thin scar.",
-      "Incorrect: All healing wounds lay down collagen; contraction alone describes open wounds.",
+      "Incorrect: All healing wounds lay down collagen; contraction is part of second-intention healing of open wounds and always occurs together with granulation and collagen deposition.",
       "Incorrect: Second intention is for wounds left open.",
       "Incorrect: Third intention is a delayed closure, done days later."
     ],
-    "reference": "Fuller – Surgical Technology, wound healing – types of healing"
+    "reference": "Fuller – Surgical Technology, wound healing – types of healing",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0053",
@@ -1163,7 +1215,8 @@
       "Incorrect: Not smoking and a normal weight support healing.",
       "Correct: High glucose impairs white cell function, blood flow and collagen formation, delaying healing and raising infection risk."
     ],
-    "reference": "Fuller – Surgical Technology, wound healing – influencing factors"
+    "reference": "Fuller – Surgical Technology, wound healing – influencing factors",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0054",
@@ -1185,7 +1238,8 @@
       "Incorrect: Smoke doesn’t reach the wound directly; the effect is through circulation and oxygen.",
       "Incorrect: Smoking doesn’t raise body temperature to break down collagen."
     ],
-    "reference": "Fuller – Surgical Technology, wound healing – influencing factors"
+    "reference": "Fuller – Surgical Technology, wound healing – influencing factors",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0055",
@@ -1207,7 +1261,8 @@
       "Incorrect: Calcium absorption depends on vitamin D.",
       "Incorrect: Blood clotting depends mainly on vitamin K and clotting factors."
     ],
-    "reference": "Fuller – Surgical Technology, wound healing – nutrition"
+    "reference": "Fuller – Surgical Technology, wound healing – nutrition",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0056",
@@ -1229,7 +1284,8 @@
       "Incorrect: Steroids affect healing throughout the process.",
       "Incorrect: Steroids don’t cause keloids in every incision; injected steroids are actually used to treat keloids."
     ],
-    "reference": "Fuller – Surgical Technology, wound healing – influencing factors"
+    "reference": "Fuller – Surgical Technology, wound healing – influencing factors",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0057",
@@ -1251,7 +1307,8 @@
       "Correct: Evisceration is protrusion of abdominal organs through a separated (dehisced) wound; it is a surgical emergency.",
       "Incorrect: A hematoma is a collection of blood."
     ],
-    "reference": "Fuller – Surgical Technology, wound healing – complications"
+    "reference": "Fuller – Surgical Technology, wound healing – complications",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0058",
@@ -1273,7 +1330,8 @@
       "Incorrect: An incisional hernia is a fascial defect with tissue bulging through, not excess scar tissue.",
       "Incorrect: A hypertrophic scar is raised but stays within the original wound boundaries and often improves over time."
     ],
-    "reference": "Fuller – Surgical Technology, wound healing – complications"
+    "reference": "Fuller – Surgical Technology, wound healing – complications",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0059",
@@ -1295,7 +1353,8 @@
       "Incorrect: Class III requires gross spillage, a major break in technique, or a fresh traumatic wound.",
       "Incorrect: Class II requires one of those tracts to be entered under controlled conditions."
     ],
-    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); Fuller – Surgical Technology, wound classification"
+    "reference": "CDC Guideline for Prevention of Surgical Site Infection (1999); Fuller – Surgical Technology, wound classification",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0060",
@@ -1317,7 +1376,8 @@
       "Incorrect: Class I would mean no tract was entered at all.",
       "Incorrect: Class IV requires infection or perforation present before the operation (e.g., pus, a perforated viscus)."
     ],
-    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); Fuller – Surgical Technology, wound classification"
+    "reference": "CDC Guideline for Prevention of Surgical Site Infection (1999); Fuller – Surgical Technology, wound classification",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0061",
@@ -1339,7 +1399,8 @@
       "Incorrect: Class I excludes entry into the GI tract and infection.",
       "Correct: Existing infection with pus and a perforated viscus define Class IV."
     ],
-    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); Fuller – Surgical Technology, wound classification"
+    "reference": "CDC Guideline for Prevention of Surgical Site Infection (1999); Fuller – Surgical Technology, wound classification",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0062",
@@ -1359,9 +1420,10 @@
       "Correct: Open, fresh, accidental (traumatic) wounds are Class III.",
       "Incorrect: Class II describes controlled surgical entry into a hollow tract.",
       "Incorrect: Class IV applies to OLD traumatic wounds with devitalized tissue or established infection, not a 2-hour-old wound.",
-      "Incorrect: Traumatic wounds are never Class I, because they were contaminated at the time of injury."
+      "Incorrect: An open, accidental wound is contaminated at the moment of injury, so it cannot be Class I; only operations following non-penetrating (blunt) trauma can qualify as clean."
     ],
-    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); Fuller – Surgical Technology, wound classification"
+    "reference": "CDC Guideline for Prevention of Surgical Site Infection (1999); Fuller – Surgical Technology, wound classification",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0063",
@@ -1379,11 +1441,12 @@
     "explanation": "Old traumatic wounds with retained dead (devitalized) tissue are Class IV (dirty/infected); a FRESH traumatic wound would be Class III.",
     "optionRationales": [
       "Incorrect: Class III applies to FRESH traumatic wounds.",
-      "Incorrect: Class I excludes traumatic wounds.",
+      "Incorrect: An open traumatic wound can never be Class I; only operations after non-penetrating (blunt) trauma that meet the clean criteria are Class I.",
       "Incorrect: Class II is a controlled entry into a hollow tract.",
       "Correct: Old traumatic wounds with retained devitalized tissue are Class IV."
     ],
-    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); Fuller – Surgical Technology, wound classification"
+    "reference": "CDC Guideline for Prevention of Surgical Site Infection (1999); Fuller – Surgical Technology, wound classification",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0064",
@@ -1405,7 +1468,8 @@
       "Incorrect: Class I would mean no genital, urinary, respiratory or GI tract was entered.",
       "Correct: The genital tract is entered under controlled conditions without unusual contamination: Class II."
     ],
-    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); Fuller – Surgical Technology, wound classification"
+    "reference": "CDC Guideline for Prevention of Surgical Site Infection (1999); Fuller – Surgical Technology, wound classification",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0065",
@@ -1427,7 +1491,8 @@
       "Incorrect: Class I excludes entry into the urinary tract.",
       "Incorrect: Class IV involves pus or perforation; infected urine without purulence is classified Class III."
     ],
-    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); Fuller – Surgical Technology, wound classification"
+    "reference": "CDC Guideline for Prevention of Surgical Site Infection (1999); Fuller – Surgical Technology, wound classification",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0066",
@@ -1449,7 +1514,8 @@
       "Incorrect: Closure technique is a surgical decision; it may be influenced by class but isn’t the purpose of classification.",
       "Incorrect: Anesthesia type is decided by the anesthesia provider for other reasons."
     ],
-    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); Fuller – Surgical Technology, wound classification"
+    "reference": "CDC Guideline for Prevention of Surgical Site Infection (1999); Fuller – Surgical Technology, wound classification",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0067",
@@ -1471,7 +1537,8 @@
       "Incorrect: Duration affects infection risk, but not the wound class itself.",
       "Incorrect: Closed drainage does not change the wound class."
     ],
-    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); Fuller – Surgical Technology, wound classification"
+    "reference": "CDC Guideline for Prevention of Surgical Site Infection (1999); Fuller – Surgical Technology, wound classification",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0068",
@@ -1493,7 +1560,8 @@
       "Incorrect: A closed drain doesn’t change the wound class.",
       "Correct: Clean wounds remain Class I when a closed drain is used; no hollow tract was entered."
     ],
-    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); Fuller – Surgical Technology, wound classification"
+    "reference": "CDC Guideline for Prevention of Surgical Site Infection (1999); Fuller – Surgical Technology, wound classification",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0069",
@@ -1505,7 +1573,7 @@
       "Reservoir",
       "Mode of transmission",
       "Infectious agent",
-      "Susceptible host"
+      "Susceptible host (the patient)"
     ],
     "answer": 1,
     "explanation": "Chain of infection: agent → reservoir → portal of exit → mode of transmission → portal of entry → susceptible host.",
@@ -1515,7 +1583,8 @@
       "Incorrect: The agent itself is targeted by sterilization, disinfection and antimicrobials.",
       "Incorrect: Host susceptibility is reduced by things like vaccination, nutrition and glucose control."
     ],
-    "reference": "Fuller – Surgical Technology, infection control – chain of infection"
+    "reference": "Fuller – Surgical Technology, infection control – chain of infection",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0070",
@@ -1537,7 +1606,8 @@
       "Incorrect: Visitors are not the main source of SSIs.",
       "Incorrect: Properly processed instruments are sterile; this is an uncommon source."
     ],
-    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); Fuller – Surgical Technology, surgical site infection"
+    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); Fuller – Surgical Technology, surgical site infection",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0071",
@@ -1559,7 +1629,8 @@
       "Incorrect: Speed is not the reason razors are avoided.",
       "Incorrect: Razors can be used anywhere physically; they are avoided because of infection risk."
     ],
-    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); AORN Guidelines for Perioperative Practice, patient skin antisepsis"
+    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (1999); AORN Guidelines for Perioperative Practice, patient skin antisepsis",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0072",
@@ -1581,7 +1652,8 @@
       "Incorrect: Normal body temperature does not kill bacteria.",
       "Correct: Even mild hypothermia causes vasoconstriction, lowering oxygen delivery to the wound and impairing neutrophil function, so infection risk rises."
     ],
-    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); Fuller – Surgical Technology, perioperative patient care – thermoregulation"
+    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); Fuller – Surgical Technology, perioperative patient care – thermoregulation",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0073",
@@ -1603,7 +1675,8 @@
       "Incorrect: A dose the night before would no longer give adequate levels at incision time.",
       "Correct: Giving the dose within 60 minutes before incision ensures adequate tissue levels when the incision is made. Some drugs, such as vancomycin, need up to 120 minutes."
     ],
-    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); Fuller – Surgical Technology, surgical pharmacology – antibiotics"
+    "reference": "ASHP/IDSA/SIS/SHEA Clinical Practice Guidelines for Antimicrobial Prophylaxis in Surgery (2013); Fuller – Surgical Technology, surgical pharmacology – antibiotics",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0074",
@@ -1625,7 +1698,8 @@
       "Incorrect: A short, clean case in a healthy young patient is low risk.",
       "Incorrect: A short clean procedure in a healthy patient is low risk."
     ],
-    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); Fuller – Surgical Technology, surgical site infection"
+    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); Fuller – Surgical Technology, surgical site infection",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0075",
@@ -1647,7 +1721,8 @@
       "Incorrect: Temperature changes to instruments aren’t the reason; airborne contamination is.",
       "Correct: People shed skin particles carrying bacteria, and door openings disrupt the positive-pressure airflow designed to keep the field clean."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environment of care – traffic patterns"
+    "reference": "AORN Guidelines for Perioperative Practice, environment of care – traffic patterns",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0076",
@@ -1669,7 +1744,8 @@
       "Incorrect: Waste anesthetic gases are removed by scavenging systems, not kept in the room.",
       "Incorrect: Pressure isn’t about temperature, and cold air doesn’t kill airborne bacteria."
     ],
-    "reference": "AORN Guidelines for Perioperative Practice, environment of care – ventilation"
+    "reference": "AORN Guidelines for Perioperative Practice, environment of care – ventilation",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0077",
@@ -1691,7 +1767,8 @@
       "Incorrect: Longer surgery doesn’t lower infection risk.",
       "Incorrect: Duration is a recognized independent risk factor."
     ],
-    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); Fuller – Surgical Technology, surgical site infection"
+    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); Fuller – Surgical Technology, surgical site infection",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0078",
@@ -1713,7 +1790,8 @@
       "Incorrect: An open wound is a portal of entry.",
       "Incorrect: Hands are a mode of transmission."
     ],
-    "reference": "Fuller – Surgical Technology, infection control – chain of infection"
+    "reference": "Fuller – Surgical Technology, infection control – chain of infection",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0079",
@@ -1735,7 +1813,8 @@
       "Incorrect: All three factors favor the patient, so this is the lowest risk.",
       "Incorrect: A healthy host with a small inoculum can usually clear even a virulent organism."
     ],
-    "reference": "Fuller – Surgical Technology, microbiology – pathogenesis and host factors"
+    "reference": "Fuller – Surgical Technology, microbiology – pathogenesis and host factors",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-Q-0080",
@@ -1757,6 +1836,7 @@
       "Incorrect: CHG is not an iodine allergy test.",
       "Incorrect: CHG doesn’t remove hair."
     ],
-    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); AORN Guidelines for Perioperative Practice, patient skin antisepsis"
+    "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); AORN Guidelines for Perioperative Practice, patient skin antisepsis",
+    "reviewed": "2026-12-05"
   }
 ]

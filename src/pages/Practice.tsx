@@ -24,7 +24,13 @@ const POOLS: { id: Pool; label: string }[] = [
   { id: 'flagged', label: 'Flagged' },
 ];
 
-export default function Practice() {
+/** Re-mount when ?cat= / ?sub= change, so links that only change the query (e.g. from Notes) apply. */
+export default function PracticeRoute() {
+  const [params] = useSearchParams();
+  return <Practice key={`${params.get('cat') ?? ''}|${params.get('sub') ?? ''}`} />;
+}
+
+function Practice() {
   const mode = MODE_BY_PATH['/practice'];
   const [params] = useSearchParams();
   const location = useLocation();

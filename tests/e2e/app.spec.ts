@@ -1,6 +1,8 @@
 // End-to-end checks on the two target devices (CLAUDE.md §1): desktop 1920×1080 and 13" iPad Pro
 // (1032×1376 portrait, 1376×1032 landscape), in Chromium and WebKit. Run: npm run test:e2e
 import { expect, test, type Locator, type Page, type TestInfo } from '@playwright/test';
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
 
 const PROD = 'http://localhost:4175/';
 const ROUTES = ['/', '/practice', '/review', '/plan', '/flashcards', '/explain', '/cases', '/cases/CASE-001', '/cloze', '/match', '/mock', '/results', '/notes', '/notes/micro', '/settings', '/printables'];
@@ -250,14 +252,28 @@ test.describe('other modes', () => {
 });
 
 test.describe('review gate (production build)', () => {
-  test('the live site hides unreviewed content', async ({ page }, t) => {
+  // Data-driven: works whatever has been reviewed so far (CLAUDE.md §6.15).
+  const reviewedCount = (cat: string) => {
+    const file = join(process.cwd(), 'src', 'data', 'questions', `${cat}.json`);
+    return existsSync(file) ? (JSON.parse(readFileSync(file, 'utf8')) as { reviewed?: string }[]).filter((q) => q.reviewed).length : 0;
+  };
+  const CATS = ['preop', 'intraop', 'postop', 'admin', 'equipment', 'anatomy', 'micro', 'pharm'];
+
+  test('the live site shows only reviewed content', async ({ page }, t) => {
     test.skip(t.project.name !== 'desktop-chromium', 'one browser is enough');
+    const live = CATS.filter((c) => reviewedCount(c) > 0);
+    const hidden = CATS.filter((c) => reviewedCount(c) === 0);
     await page.goto(`${PROD}#/`);
-    await expect(page.getByText('No categories are live yet')).toBeVisible();
     await expect(page.getByText('Unreviewed')).toHaveCount(0);
-    await page.goto(`${PROD}#/practice`);
-    await expect(page.getByText('No questions match this selection yet.')).toBeVisible();
-    await page.goto(`${PROD}#/notes/micro`);
-    await expect(page.getByText(/coming soon/i)).toBeVisible();
+    if (!live.length) await expect(page.getByText('No categories are live yet')).toBeVisible();
+    await expect(page.getByText('Live', { exact: true })).toHaveCount(live.length);
+    for (const cat of hidden.slice(0, 2)) {
+      await page.goto(`${PROD}#/practice?cat=${cat}`);
+      await expect(page.getByText('No questions match this selection yet.')).toBeVisible();
+    }
+    for (const cat of live) {
+      await page.goto(`${PROD}#/practice?cat=${cat}`);
+      await expect(page.getByRole('button', { name: new RegExp(`^Start ${Math.min(10, reviewedCount(cat))} question`) })).toBeVisible();
+    }
   });
 });

@@ -6,7 +6,8 @@
     "kind": "term",
     "front": "Obligate anaerobe",
     "back": "Organism that cannot survive in the presence of oxygen (e.g. Clostridium species).",
-    "extra": "Clostridium: gas gangrene, tetanus, C. diff"
+    "extra": "Clostridium: gas gangrene, tetanus, C. diff",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0002",
@@ -15,7 +16,8 @@
     "kind": "term",
     "front": "Gram-positive",
     "back": "Bacteria with a thick peptidoglycan cell wall that keeps the crystal violet dye, so they stain purple.",
-    "extra": "Gram-negative: thin wall plus outer membrane, stain pink/red"
+    "extra": "Gram-negative: thin wall plus outer membrane, stain pink/red",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0003",
@@ -23,7 +25,8 @@
     "subtopic": "III.B.1.e",
     "kind": "term",
     "front": "Class II wound",
-    "back": "Clean-contaminated: the respiratory, alimentary, genital or urinary tract is entered under controlled conditions."
+    "back": "Clean-contaminated: the respiratory, alimentary, genital or urinary tract is entered under controlled conditions without unusual contamination.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0004",
@@ -31,7 +34,8 @@
     "subtopic": "III.B.1.a",
     "kind": "term",
     "front": "Aerobe",
-    "back": "An organism that needs oxygen to grow."
+    "back": "An organism that needs oxygen to grow.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0005",
@@ -39,7 +43,8 @@
     "subtopic": "III.B.1.a",
     "kind": "term",
     "front": "Facultative anaerobe",
-    "back": "An organism that grows with or without oxygen (e.g., E. coli, S. aureus)."
+    "back": "An organism that grows with or without oxygen (e.g., E. coli, S. aureus).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0006",
@@ -48,7 +53,8 @@
     "kind": "term",
     "front": "Endospore",
     "back": "A dormant, highly resistant bacterial form (Bacillus, Clostridium). Only sterilization reliably destroys it.",
-    "extra": "Biological indicators use spores because they are the hardest to kill."
+    "extra": "Biological indicators use spores because they are the hardest to kill.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0007",
@@ -57,7 +63,8 @@
     "kind": "term",
     "front": "Cocci",
     "back": "Spherical (round) bacteria.",
-    "extra": "Clusters = staphylococci · chains = streptococci · pairs = diplococci"
+    "extra": "Clusters = staphylococci · chains = streptococci · pairs = diplococci",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0008",
@@ -65,7 +72,8 @@
     "subtopic": "III.B.1.a",
     "kind": "term",
     "front": "Bacilli",
-    "back": "Rod-shaped bacteria (e.g., E. coli, Clostridium)."
+    "back": "Rod-shaped bacteria (e.g., E. coli, Clostridium).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0009",
@@ -73,7 +81,8 @@
     "subtopic": "III.B.1.a",
     "kind": "term",
     "front": "Spirochetes",
-    "back": "Spiral-shaped bacteria (e.g., Treponema pallidum, the cause of syphilis)."
+    "back": "Spiral-shaped bacteria (e.g., Treponema pallidum, the cause of syphilis).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0010",
@@ -81,7 +90,8 @@
     "subtopic": "III.B.1.a",
     "kind": "term",
     "front": "Diplococci",
-    "back": "Cocci that occur in pairs (e.g., Neisseria species)."
+    "back": "Cocci that occur in pairs (e.g., Neisseria species).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0011",
@@ -89,7 +99,8 @@
     "subtopic": "III.B.1.a",
     "kind": "term",
     "front": "Streptococci",
-    "back": "Gram-positive cocci that grow in chains."
+    "back": "Gram-positive cocci that grow in chains.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0012",
@@ -97,7 +108,8 @@
     "subtopic": "III.B.1.a",
     "kind": "term",
     "front": "Staphylococci",
-    "back": "Gram-positive cocci that grow in grape-like clusters."
+    "back": "Gram-positive cocci that grow in grape-like clusters.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0013",
@@ -105,7 +117,8 @@
     "subtopic": "III.B.1.a",
     "kind": "fact",
     "front": "Staphylococcus aureus",
-    "back": "Gram-positive cocci in clusters; coagulase-positive; the most common cause of surgical site infection. Resistant strains = MRSA."
+    "back": "Gram-positive cocci in clusters; coagulase-positive; the most common cause of surgical site infection. Resistant strains = MRSA.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0014",
@@ -113,7 +126,8 @@
     "subtopic": "III.B.1.a",
     "kind": "fact",
     "front": "Staphylococcus epidermidis",
-    "back": "Gram-positive normal skin flora. Causes infections of implants and catheters by forming biofilm."
+    "back": "Gram-positive normal skin flora. Causes infections of implants and catheters by forming biofilm.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0015",
@@ -121,7 +135,8 @@
     "subtopic": "III.B.1.a",
     "kind": "fact",
     "front": "Streptococcus pyogenes (group A strep)",
-    "back": "Gram-positive cocci in chains. Causes strep throat and rapidly spreading necrotizing fasciitis."
+    "back": "Gram-positive cocci in chains. Causes strep throat and rapidly spreading necrotizing fasciitis.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0016",
@@ -129,7 +144,8 @@
     "subtopic": "III.B.1.a",
     "kind": "fact",
     "front": "Escherichia coli",
-    "back": "Gram-negative rod; normal colon flora. Common cause of UTIs and of wound infection after GI surgery."
+    "back": "Gram-negative rod; normal colon flora. Common cause of UTIs and of wound infection after GI surgery.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0017",
@@ -137,7 +153,8 @@
     "subtopic": "III.B.1.a",
     "kind": "fact",
     "front": "Pseudomonas aeruginosa",
-    "back": "Gram-negative rod that thrives in moist places and burns. Blue-green pus with a fruity odor; often antibiotic-resistant."
+    "back": "Gram-negative rod that thrives in moist places and burns. Blue-green pus with a fruity odor; often antibiotic-resistant.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0018",
@@ -145,7 +162,8 @@
     "subtopic": "III.B.1.a",
     "kind": "fact",
     "front": "Clostridium perfringens",
-    "back": "Gram-positive, anaerobic, spore-forming rod found in soil. Causes gas gangrene (crepitus, foul drainage)."
+    "back": "Gram-positive, anaerobic, spore-forming rod found in soil. Causes gas gangrene (crepitus, foul drainage).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0019",
@@ -153,7 +171,8 @@
     "subtopic": "III.B.1.a",
     "kind": "fact",
     "front": "Clostridium tetani",
-    "back": "Anaerobic spore-former in soil. Its neurotoxin causes tetanus after deep puncture wounds."
+    "back": "Anaerobic spore-former in soil. Its neurotoxin causes tetanus after deep puncture wounds.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0020",
@@ -161,7 +180,8 @@
     "subtopic": "III.B.1.a",
     "kind": "fact",
     "front": "Clostridioides (Clostridium) difficile",
-    "back": "Spore-forming cause of antibiotic-associated colitis. Spread by hands and surfaces; wash hands with soap and water."
+    "back": "Spore-forming cause of antibiotic-associated colitis. Spread by hands and surfaces; wash hands with soap and water.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0021",
@@ -169,7 +189,8 @@
     "subtopic": "III.B.1.a",
     "kind": "fact",
     "front": "Mycobacterium tuberculosis",
-    "back": "Acid-fast bacillus spread by airborne droplet nuclei. Requires airborne precautions and N95 respirators."
+    "back": "Acid-fast bacillus spread by airborne droplet nuclei. Requires airborne precautions and N95 respirators.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0022",
@@ -177,7 +198,8 @@
     "subtopic": "III.B.1.a",
     "kind": "fact",
     "front": "Candida albicans",
-    "back": "A yeast (fungus) and part of normal flora; causes opportunistic infections in immunocompromised patients."
+    "back": "A yeast (fungus) and part of normal flora; causes opportunistic infections in immunocompromised patients.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0023",
@@ -185,7 +207,8 @@
     "subtopic": "III.B.1.a",
     "kind": "term",
     "front": "Prion",
-    "back": "An abnormal infectious protein (causes Creutzfeldt-Jakob disease). Resists routine sterilization, so special protocols are needed."
+    "back": "An abnormal infectious protein (causes Creutzfeldt-Jakob disease). Resists routine sterilization, so special protocols are needed.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0024",
@@ -193,7 +216,8 @@
     "subtopic": "III.B.1.a",
     "kind": "term",
     "front": "Virus",
-    "back": "A tiny, non-cellular agent that replicates only inside host cells. Not affected by antibiotics."
+    "back": "A tiny, non-cellular agent that replicates only inside host cells. Not affected by antibiotics.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0025",
@@ -201,7 +225,8 @@
     "subtopic": "III.B.1.a",
     "kind": "fact",
     "front": "Hepatitis B virus (HBV)",
-    "back": "Bloodborne. Highest needlestick transmission risk (up to ~30% if unvaccinated). A vaccine is available and offered to OR staff."
+    "back": "Bloodborne. Highest needlestick transmission risk (up to ~30% if unvaccinated). A vaccine is available and offered to OR staff.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0026",
@@ -209,7 +234,8 @@
     "subtopic": "III.B.1.a",
     "kind": "fact",
     "front": "Hepatitis C virus (HCV)",
-    "back": "Bloodborne; about 2% transmission risk after a needlestick. No vaccine."
+    "back": "Bloodborne; about 2% transmission risk after a needlestick. No vaccine.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0027",
@@ -217,7 +243,8 @@
     "subtopic": "III.B.1.a",
     "kind": "fact",
     "front": "Human immunodeficiency virus (HIV)",
-    "back": "Bloodborne retrovirus; about 0.3% needlestick transmission risk. Report exposures at once so post-exposure prophylaxis can start within hours."
+    "back": "Bloodborne retrovirus; about 0.3% needlestick transmission risk. Report exposures at once so post-exposure prophylaxis can start within hours.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0028",
@@ -225,7 +252,8 @@
     "subtopic": "III.B.1.a",
     "kind": "term",
     "front": "MRSA",
-    "back": "Methicillin-resistant Staphylococcus aureus: resists beta-lactam antibiotics (penicillins, most cephalosporins). Often treated with vancomycin."
+    "back": "Methicillin-resistant Staphylococcus aureus: resists beta-lactam antibiotics (penicillins, most cephalosporins). Often treated with vancomycin.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0029",
@@ -233,7 +261,8 @@
     "subtopic": "III.B.1.a",
     "kind": "term",
     "front": "VRE",
-    "back": "Vancomycin-resistant Enterococcus: a drug-resistant gut organism managed with contact precautions."
+    "back": "Vancomycin-resistant Enterococcus: a drug-resistant gut organism managed with contact precautions.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0030",
@@ -241,7 +270,8 @@
     "subtopic": "III.B.1.a",
     "kind": "term",
     "front": "Endotoxin",
-    "back": "Lipopolysaccharide in the outer membrane of Gram-negative bacteria; triggers fever and septic shock."
+    "back": "Lipopolysaccharide in the outer membrane of Gram-negative bacteria; triggers fever and septic shock.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0031",
@@ -249,7 +279,8 @@
     "subtopic": "III.B.1.a",
     "kind": "term",
     "front": "Exotoxin",
-    "back": "A toxin secreted by living bacteria (e.g., tetanus and botulinum toxins)."
+    "back": "A toxin secreted by living bacteria (e.g., tetanus and botulinum toxins).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0032",
@@ -257,7 +288,8 @@
     "subtopic": "III.B.1.a",
     "kind": "term",
     "front": "Biofilm",
-    "back": "A protective slime layer of bacteria on implants and catheters that resists antibiotics and immune defenses."
+    "back": "A protective slime layer of bacteria on implants and catheters that resists antibiotics and immune defenses.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0033",
@@ -266,7 +298,8 @@
     "kind": "fact",
     "front": "Gram stain sequence",
     "back": "Crystal violet → iodine → alcohol decolorizer → safranin counterstain.",
-    "extra": "Gram-positive stays purple; Gram-negative turns pink."
+    "extra": "Gram-positive stays purple; Gram-negative turns pink.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0034",
@@ -274,7 +307,8 @@
     "subtopic": "III.B.1.a",
     "kind": "term",
     "front": "Culture and sensitivity (C&S)",
-    "back": "A lab test that grows the organism and shows which antibiotics it is sensitive to."
+    "back": "A lab test that grows the organism and shows which antibiotics it is sensitive to.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0035",
@@ -282,7 +316,8 @@
     "subtopic": "III.B.1.a",
     "kind": "term",
     "front": "Pathogen",
-    "back": "A microorganism capable of causing disease."
+    "back": "A microorganism capable of causing disease.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0036",
@@ -290,7 +325,8 @@
     "subtopic": "III.B.1.a",
     "kind": "term",
     "front": "Virulence",
-    "back": "The degree to which an organism can cause disease (its strength as a pathogen)."
+    "back": "The degree to which an organism can cause disease (its strength as a pathogen).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0037",
@@ -298,7 +334,8 @@
     "subtopic": "III.B.1.a",
     "kind": "term",
     "front": "Normal (resident) flora",
-    "back": "Microorganisms that normally live on or in the body without causing disease."
+    "back": "Microorganisms that normally live on or in the body without causing disease.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0038",
@@ -306,7 +343,8 @@
     "subtopic": "III.B.1.a",
     "kind": "term",
     "front": "Opportunistic infection",
-    "back": "An infection caused by a normally harmless organism when the host’s defenses are weakened."
+    "back": "An infection caused by a normally harmless organism when the host’s defenses are weakened.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0039",
@@ -314,7 +352,8 @@
     "subtopic": "III.B.1.a",
     "kind": "term",
     "front": "Healthcare-associated infection (HAI)",
-    "back": "An infection acquired while receiving healthcare that was not present on admission (formerly \"nosocomial\")."
+    "back": "An infection acquired while receiving healthcare that was not present on admission (formerly \"nosocomial\").",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0040",
@@ -322,7 +361,8 @@
     "subtopic": "III.B.1.b",
     "kind": "term",
     "front": "Asepsis",
-    "back": "The absence of pathogenic microorganisms."
+    "back": "The absence of pathogenic microorganisms.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0041",
@@ -330,7 +370,8 @@
     "subtopic": "III.B.1.b",
     "kind": "term",
     "front": "Sterile",
-    "back": "Free of ALL living microorganisms, including spores."
+    "back": "Free of ALL living microorganisms, including spores.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0042",
@@ -338,7 +379,8 @@
     "subtopic": "III.B.1.b",
     "kind": "term",
     "front": "Disinfection",
-    "back": "A process that destroys most pathogens on objects, but not necessarily spores."
+    "back": "A process that destroys most pathogens on objects, but not necessarily spores.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0043",
@@ -346,7 +388,8 @@
     "subtopic": "III.B.1.b",
     "kind": "term",
     "front": "Antiseptic",
-    "back": "An antimicrobial agent used on living tissue such as skin (e.g., chlorhexidine, povidone-iodine)."
+    "back": "An antimicrobial agent used on living tissue such as skin (e.g., chlorhexidine, povidone-iodine).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0044",
@@ -354,7 +397,8 @@
     "subtopic": "III.B.1.b",
     "kind": "term",
     "front": "Surgical conscience",
-    "back": "Honestly recognizing, admitting and correcting any break in sterile technique, even if no one else saw it."
+    "back": "Honestly recognizing, admitting and correcting any break in sterile technique, even if no one else saw it.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0045",
@@ -362,7 +406,8 @@
     "subtopic": "III.B.1.b",
     "kind": "term",
     "front": "Standard Precautions",
-    "back": "Treat all blood, body fluids, non-intact skin and mucous membranes as potentially infectious, for every patient."
+    "back": "Treat all blood, body fluids, non-intact skin and mucous membranes as potentially infectious, for every patient.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0046",
@@ -370,7 +415,8 @@
     "subtopic": "III.B.1.b",
     "kind": "fact",
     "front": "Contact precautions",
-    "back": "Gown and gloves for patient and environment contact (e.g., MRSA, VRE, C. difficile)."
+    "back": "Gown and gloves for patient and environment contact (e.g., MRSA, VRE, C. difficile).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0047",
@@ -378,7 +424,8 @@
     "subtopic": "III.B.1.b",
     "kind": "fact",
     "front": "Droplet precautions",
-    "back": "Surgical mask for close contact (e.g., influenza, Neisseria meningitidis)."
+    "back": "Surgical mask for close contact (e.g., influenza, Neisseria meningitidis).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0048",
@@ -386,7 +433,8 @@
     "subtopic": "III.B.1.b",
     "kind": "fact",
     "front": "Airborne precautions",
-    "back": "Fit-tested N95 respirator and a negative-pressure room (e.g., tuberculosis, measles)."
+    "back": "Fit-tested N95 respirator and a negative-pressure room (e.g., tuberculosis, measles).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0049",
@@ -394,7 +442,8 @@
     "subtopic": "III.B.1.b",
     "kind": "fact",
     "front": "Which part of a draped table is sterile?",
-    "back": "Only the tabletop. Drape hanging below the table edge is unsterile."
+    "back": "Only the tabletop. Drape hanging below the table edge is unsterile.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0050",
@@ -402,7 +451,8 @@
     "subtopic": "III.B.1.b",
     "kind": "fact",
     "front": "Sterile areas of a surgical gown",
-    "back": "Front from chest to table level, and sleeves from 2 inches above the elbow to the cuff. Back, neckline, underarms and stockinette cuffs are not sterile."
+    "back": "Front from chest to table level, and sleeves from 2 inches above the elbow to the cuff. Back, neckline, underarms and stockinette cuffs are not sterile.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0051",
@@ -410,7 +460,8 @@
     "subtopic": "III.B.1.b",
     "kind": "fact",
     "front": "Minimum distance for unscrubbed staff from the sterile field",
-    "back": "At least 12 inches (1 foot)."
+    "back": "At least 12 inches (1 foot).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0052",
@@ -418,7 +469,8 @@
     "subtopic": "III.B.1.b",
     "kind": "fact",
     "front": "If sterility is in doubt…",
-    "back": "…consider the item unsterile (\"If in doubt, throw it out\")."
+    "back": "…consider the item unsterile (\"If in doubt, throw it out\").",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0053",
@@ -426,7 +478,8 @@
     "subtopic": "III.B.1.b",
     "kind": "procedure",
     "front": "Bowel (isolation) technique",
-    "back": "Instruments that touch the open bowel are kept separate; the team changes gloves (and gowns if soiled) before closure with clean instruments."
+    "back": "Instruments that touch the open bowel are kept separate; the team changes gloves (and gowns if soiled) before closure with clean instruments.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0054",
@@ -434,7 +487,8 @@
     "subtopic": "III.B.1.b",
     "kind": "procedure",
     "front": "Order for opening a wrapped sterile package",
-    "back": "Far flap first, then the side flaps, then the near flap last, so you never reach over sterile contents."
+    "back": "Far flap first, then the side flaps, then the near flap last, so you never reach over sterile contents.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0055",
@@ -442,7 +496,8 @@
     "subtopic": "III.B.1.c",
     "kind": "fact",
     "front": "Halsted’s principles",
-    "back": "Gentle tissue handling · strict asepsis · careful hemostasis · preserve blood supply · remove devitalized tissue · obliterate dead space · avoid tension."
+    "back": "Gentle tissue handling · strict asepsis · careful hemostasis · preserve blood supply · accurate tissue approximation · obliterate dead space · avoid tension · remove devitalized tissue.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0056",
@@ -450,7 +505,8 @@
     "subtopic": "III.B.1.c",
     "kind": "term",
     "front": "Dead space",
-    "back": "A potential space in a closed wound where serum or blood can collect; closed to prevent seroma, hematoma and infection."
+    "back": "A potential space in a closed wound where serum or blood can collect; closed to prevent seroma, hematoma and infection.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0057",
@@ -458,7 +514,8 @@
     "subtopic": "III.B.1.c",
     "kind": "term",
     "front": "Seroma",
-    "back": "A collection of serous (clear, watery) fluid in a wound."
+    "back": "A collection of serous (clear, watery) fluid in a wound.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0058",
@@ -466,7 +523,8 @@
     "subtopic": "III.B.1.c",
     "kind": "term",
     "front": "Hematoma",
-    "back": "A collection of blood in a wound; a good medium for bacterial growth."
+    "back": "A collection of blood in a wound; a good medium for bacterial growth.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0059",
@@ -474,7 +532,8 @@
     "subtopic": "III.B.1.c",
     "kind": "term",
     "front": "Traction / countertraction",
-    "back": "Pulling tissue in opposite directions to put it under tension and expose the plane for dissection."
+    "back": "Pulling tissue in opposite directions to put it under tension and expose the plane for dissection.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0060",
@@ -482,7 +541,8 @@
     "subtopic": "III.B.1.c",
     "kind": "term",
     "front": "Devitalized tissue",
-    "back": "Dead tissue without blood supply; delays healing and supports infection."
+    "back": "Dead tissue without blood supply; delays healing and supports infection.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0061",
@@ -490,7 +550,8 @@
     "subtopic": "III.B.1.c",
     "kind": "term",
     "front": "Debridement",
-    "back": "Surgical removal of dead or infected tissue and foreign material from a wound."
+    "back": "Surgical removal of dead or infected tissue and foreign material from a wound.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0062",
@@ -498,7 +559,8 @@
     "subtopic": "III.B.1.c",
     "kind": "fact",
     "front": "Atraumatic grasping instruments for delicate tissue",
-    "back": "e.g., Babcock clamp (bowel, fallopian tube) and DeBakey forceps (vessels)."
+    "back": "e.g., Babcock clamp (bowel, fallopian tube) and DeBakey forceps (vessels).",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0063",
@@ -506,7 +568,8 @@
     "subtopic": "III.B.1.d",
     "kind": "fact",
     "front": "Inflammatory phase",
-    "back": "About days 1–5: hemostasis, white cells clear debris; redness, warmth and swelling are normal."
+    "back": "About days 1–5: hemostasis, white cells clear debris; redness, warmth and swelling are normal.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0064",
@@ -514,7 +577,8 @@
     "subtopic": "III.B.1.d",
     "kind": "fact",
     "front": "Proliferative phase",
-    "back": "About day 5 to week 3: fibroblasts lay down collagen, granulation tissue forms, epithelium covers the wound."
+    "back": "About day 5 to week 3: fibroblasts lay down collagen, granulation tissue forms, epithelium covers the wound.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0065",
@@ -522,7 +586,8 @@
     "subtopic": "III.B.1.d",
     "kind": "fact",
     "front": "Maturation (remodeling) phase",
-    "back": "About week 3 to 1–2 years: collagen reorganizes; the scar reaches only about 70–80% of original strength."
+    "back": "About week 3 to 1–2 years: collagen reorganizes; the scar reaches only about 70–80% of original strength.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0066",
@@ -530,7 +595,8 @@
     "subtopic": "III.B.1.d",
     "kind": "term",
     "front": "First intention (primary union)",
-    "back": "Healing of a wound whose edges are brought together at surgery: fastest healing, least scarring."
+    "back": "Healing of a wound whose edges are brought together at surgery: fastest healing, least scarring.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0067",
@@ -538,7 +604,8 @@
     "subtopic": "III.B.1.d",
     "kind": "term",
     "front": "Second intention (granulation)",
-    "back": "Healing of a wound left open to fill in with granulation tissue: slower, with more scarring."
+    "back": "Healing of a wound left open to fill in with granulation tissue: slower, with more scarring.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0068",
@@ -546,7 +613,8 @@
     "subtopic": "III.B.1.d",
     "kind": "term",
     "front": "Third intention (delayed primary closure)",
-    "back": "A contaminated wound left open for several days, then closed once infection is ruled out."
+    "back": "A contaminated or infected wound is left open (packed) for several days, then closed once it is clean and free of infection.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0069",
@@ -554,7 +622,8 @@
     "subtopic": "III.B.1.d",
     "kind": "term",
     "front": "Granulation tissue",
-    "back": "Red, moist, \"beefy\" tissue of new capillaries and collagen that fills an open wound."
+    "back": "Red, moist, \"beefy\" tissue of new capillaries and collagen that fills an open wound.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0070",
@@ -562,7 +631,8 @@
     "subtopic": "III.B.1.d",
     "kind": "term",
     "front": "Dehiscence",
-    "back": "Partial or complete separation of the wound layers."
+    "back": "Partial or complete separation of the wound layers.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0071",
@@ -570,7 +640,8 @@
     "subtopic": "III.B.1.d",
     "kind": "term",
     "front": "Evisceration",
-    "back": "Protrusion of organs through a separated wound. Emergency: cover with sterile saline-moistened dressing and call the surgeon."
+    "back": "Protrusion of organs through a separated wound. Emergency: cover with sterile saline-moistened dressing and call the surgeon.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0072",
@@ -579,7 +650,8 @@
     "kind": "term",
     "front": "Keloid",
     "back": "Overgrown scar that extends BEYOND the original wound margins.",
-    "extra": "Hypertrophic scar = raised but stays WITHIN the margins."
+    "extra": "Hypertrophic scar = raised but stays WITHIN the margins.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0073",
@@ -587,7 +659,8 @@
     "subtopic": "III.B.1.d",
     "kind": "fact",
     "front": "Factors that delay healing",
-    "back": "Poor nutrition (protein, vitamin C), diabetes, smoking, obesity, steroids, advanced age, infection, poor blood supply, tension."
+    "back": "Poor nutrition (protein, vitamin C), diabetes, smoking, obesity, steroids, advanced age, infection, poor blood supply, tension.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0074",
@@ -595,7 +668,8 @@
     "subtopic": "III.B.1.e",
     "kind": "term",
     "front": "Class I – Clean wound",
-    "back": "No inflammation; respiratory, GI, genital or urinary tract NOT entered (e.g., hernia repair, thyroidectomy). A closed drain doesn’t change the class."
+    "back": "No inflammation; respiratory, GI, genital or urinary tract NOT entered (e.g., hernia repair, thyroidectomy). A closed drain doesn’t change the class.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0075",
@@ -603,7 +677,8 @@
     "subtopic": "III.B.1.e",
     "kind": "term",
     "front": "Class III – Contaminated wound",
-    "back": "Gross GI spillage, a major break in technique, a fresh traumatic wound, or GU/biliary entry with infected urine/bile."
+    "back": "Gross GI spillage, a major break in technique, a fresh (open, accidental) traumatic wound, acute non-purulent inflammation, or GU/biliary entry with infected urine/bile.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0076",
@@ -611,7 +686,8 @@
     "subtopic": "III.B.1.e",
     "kind": "term",
     "front": "Class IV – Dirty/infected wound",
-    "back": "Existing infection, pus, a perforated viscus, or an old traumatic wound with devitalized tissue."
+    "back": "Existing infection, pus, a perforated viscus, or an old traumatic wound with devitalized tissue.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0077",
@@ -619,7 +695,8 @@
     "subtopic": "III.B.2",
     "kind": "fact",
     "front": "Chain of infection (6 links)",
-    "back": "Infectious agent → reservoir → portal of exit → mode of transmission → portal of entry → susceptible host."
+    "back": "Infectious agent → reservoir → portal of exit → mode of transmission → portal of entry → susceptible host.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0078",
@@ -627,7 +704,8 @@
     "subtopic": "III.B.2",
     "kind": "term",
     "front": "Portal of entry",
-    "back": "Where organisms enter the host, e.g., a surgical incision, an IV site, or a catheter."
+    "back": "Where organisms enter the host, e.g., a surgical incision, an IV site, or a catheter.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0079",
@@ -635,7 +713,8 @@
     "subtopic": "III.B.2",
     "kind": "term",
     "front": "Reservoir",
-    "back": "Where organisms live and multiply: people, equipment, water, environmental surfaces."
+    "back": "Where organisms live and multiply: people, equipment, water, environmental surfaces.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0080",
@@ -643,7 +722,9 @@
     "subtopic": "III.B.2",
     "kind": "fact",
     "front": "Surgical site infection (SSI) time frame",
-    "back": "Infection within 30 days of surgery, or up to 90 days for certain procedures such as those with implants (CDC NHSN)."
+    "back": "Infection within 30 days of surgery, or up to 90 days for certain procedures such as those with implants (CDC NHSN).",
+    "extra": "Older texts (pre-2013 CDC definition) say up to 1 year if an implant is left in place; current NHSN uses 30 or 90 days depending on the procedure.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0081",
@@ -651,7 +732,8 @@
     "subtopic": "III.B.2",
     "kind": "fact",
     "front": "Three types of SSI",
-    "back": "Superficial incisional (skin/subcutaneous) · deep incisional (fascia/muscle) · organ/space."
+    "back": "Superficial incisional (skin/subcutaneous) · deep incisional (fascia/muscle) · organ/space.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0082",
@@ -659,7 +741,8 @@
     "subtopic": "III.B.2",
     "kind": "fact",
     "front": "Prophylactic antibiotic timing",
-    "back": "Within 60 minutes before incision (120 minutes for vancomycin and fluoroquinolones); redose in long cases."
+    "back": "Within 60 minutes before incision (120 minutes for vancomycin and fluoroquinolones); redose in long cases.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0083",
@@ -667,7 +750,8 @@
     "subtopic": "III.B.2",
     "kind": "fact",
     "front": "Why keep the patient normothermic?",
-    "back": "Hypothermia narrows vessels and weakens immune cells, so infection risk rises."
+    "back": "Hypothermia narrows vessels and weakens immune cells, so infection risk rises.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-F-0084",
@@ -675,6 +759,7 @@
     "subtopic": "III.B.2",
     "kind": "fact",
     "front": "OR air pressure",
-    "back": "Positive pressure relative to corridors, so air flows out of the room and less-clean air stays out."
+    "back": "Positive pressure relative to corridors, so air flows out of the room and less-clean air stays out.",
+    "reviewed": "2026-12-05"
   }
 ]

@@ -7,7 +7,8 @@
     "answers": [
       "positive"
     ],
-    "explanation": "Their thick peptidoglycan wall keeps the crystal violet dye."
+    "explanation": "Their thick peptidoglycan wall keeps the crystal violet dye.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0002",
@@ -19,7 +20,8 @@
       "secondary",
       "2nd"
     ],
-    "explanation": "First = edges brought together; third = delayed primary closure."
+    "explanation": "First = edges brought together; third = delayed primary closure.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0003",
@@ -30,7 +32,8 @@
       "hemostasis",
       "haemostasis"
     ],
-    "explanation": "Also: preserving blood supply, removing dead tissue, eliminating dead space and avoiding tension."
+    "explanation": "Also: preserving blood supply, removing dead tissue, eliminating dead space and avoiding tension.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0004",
@@ -41,7 +44,8 @@
       "clusters",
       "cluster"
     ],
-    "explanation": "Streptococci grow in chains."
+    "explanation": "Streptococci grow in chains.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0005",
@@ -51,7 +55,8 @@
     "answers": [
       "chains",
       "chain"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0006",
@@ -61,7 +66,8 @@
     "answers": [
       "bacilli",
       "bacillus"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0007",
@@ -71,7 +77,8 @@
     "answers": [
       "cocci",
       "coccus"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0008",
@@ -82,7 +89,8 @@
       "pink",
       "red"
     ],
-    "explanation": "Gram-positive bacteria keep the crystal violet and appear purple."
+    "explanation": "Gram-positive bacteria keep the crystal violet and appear purple.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0009",
@@ -91,7 +99,8 @@
     "text": "The pink counterstain used in the Gram stain is ___.",
     "answers": [
       "safranin"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0010",
@@ -103,7 +112,8 @@
       "acid fast",
       "Ziehl-Neelsen"
     ],
-    "explanation": "Its waxy mycolic-acid wall holds the dye."
+    "explanation": "Its waxy mycolic-acid wall holds the dye.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0011",
@@ -112,7 +122,8 @@
     "text": "Gas gangrene is caused by Clostridium ___.",
     "answers": [
       "perfringens"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0012",
@@ -121,7 +132,8 @@
     "text": "Tetanus is caused by Clostridium ___.",
     "answers": [
       "tetani"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0013",
@@ -130,7 +142,8 @@
     "text": "The infectious agent of Creutzfeldt-Jakob disease is a misfolded protein called a ___.",
     "answers": [
       "prion"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0014",
@@ -139,7 +152,8 @@
     "text": "MRSA stands for methicillin-resistant Staphylococcus ___.",
     "answers": [
       "aureus"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0015",
@@ -148,7 +162,8 @@
     "text": "Viruses are obligate ___ parasites: they replicate only inside host cells.",
     "answers": [
       "intracellular"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0016",
@@ -160,7 +175,8 @@
       "endotoxins",
       "lipopolysaccharide",
       "LPS"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0017",
@@ -169,7 +185,8 @@
     "text": "An organism that cannot survive in the presence of oxygen is an obligate ___.",
     "answers": [
       "anaerobe"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0018",
@@ -178,7 +195,8 @@
     "text": "Candida albicans is a ___, a type of fungus.",
     "answers": [
       "yeast"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0019",
@@ -187,8 +205,12 @@
     "text": "Pelvic washings are sent to pathology for ___ to look for malignant cells.",
     "answers": [
       "cytology",
-      "cytologic examination"
-    ]
+      "cytologic examination",
+      "cytologic",
+      "cytopathology",
+      "cytologic analysis"
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0020",
@@ -199,7 +221,8 @@
       "B",
       "HBV"
     ],
-    "explanation": "About 30% for HBV vs about 2% for HCV and 0.3% for HIV."
+    "explanation": "About 30% for HBV vs about 2% for HCV and 0.3% for HIV.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0021",
@@ -209,7 +232,8 @@
     "answers": [
       "12",
       "twelve"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0022",
@@ -221,7 +245,8 @@
       "tabletop",
       "table top",
       "top surface"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0023",
@@ -231,7 +256,8 @@
     "answers": [
       "back to back",
       "back-to-back"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0024",
@@ -240,7 +266,8 @@
     "text": "A patient with active tuberculosis requires ___ precautions.",
     "answers": [
       "airborne"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0025",
@@ -249,7 +276,8 @@
     "text": "MRSA, VRE and C. difficile require ___ precautions.",
     "answers": [
       "contact"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0026",
@@ -259,7 +287,8 @@
     "answers": [
       "spores",
       "spore"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0027",
@@ -271,7 +300,8 @@
       "unwatched",
       "unmonitored",
       "unobserved"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0028",
@@ -280,7 +310,8 @@
     "text": "Honestly admitting and correcting your own breaks in sterile technique is called surgical ___.",
     "answers": [
       "conscience"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0029",
@@ -289,7 +320,8 @@
     "text": "An item that is free of all living microorganisms, including spores, is ___.",
     "answers": [
       "sterile"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0030",
@@ -298,7 +330,8 @@
     "text": "Halsted taught surgeons to close ___ space so fluid cannot collect in the wound.",
     "answers": [
       "dead"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0031",
@@ -307,7 +340,8 @@
     "text": "A collection of clear serous fluid under an incision is called a ___.",
     "answers": [
       "seroma"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0032",
@@ -316,7 +350,8 @@
     "text": "Surgical removal of dead tissue and foreign material from a wound is called ___.",
     "answers": [
       "debridement"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0033",
@@ -325,7 +360,8 @@
     "text": "During the proliferative phase, fibroblasts produce ___.",
     "answers": [
       "collagen"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0034",
@@ -336,7 +372,8 @@
       "third",
       "tertiary",
       "3rd"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0035",
@@ -346,7 +383,8 @@
     "answers": [
       "maturation",
       "maturational"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0036",
@@ -355,7 +393,8 @@
     "text": "Protrusion of abdominal organs through a separated incision is called ___.",
     "answers": [
       "evisceration"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0037",
@@ -364,7 +403,8 @@
     "text": "Scar tissue that grows beyond the original wound margins is a ___.",
     "answers": [
       "keloid"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0038",
@@ -373,7 +413,8 @@
     "text": "Vitamin ___ is essential for collagen synthesis and wound healing.",
     "answers": [
       "C"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0039",
@@ -385,7 +426,8 @@
       "4",
       "four"
     ],
-    "explanation": "Class IV = dirty/infected."
+    "explanation": "Class IV = dirty/infected.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0040",
@@ -397,7 +439,8 @@
       "3",
       "three"
     ],
-    "explanation": "An OLD traumatic wound with devitalized tissue is Class IV."
+    "explanation": "An OLD traumatic wound with devitalized tissue is Class IV.",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0041",
@@ -407,7 +450,8 @@
     "answers": [
       "60",
       "sixty"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0042",
@@ -416,7 +460,8 @@
     "text": "Operating rooms are kept at ___ air pressure relative to the corridors.",
     "answers": [
       "positive"
-    ]
+    ],
+    "reviewed": "2026-12-05"
   },
   {
     "id": "MIC-C-0043",
@@ -427,7 +472,9 @@
       "skin",
       "endogenous",
       "normal",
-      "body"
-    ]
+      "body",
+      "resident"
+    ],
+    "reviewed": "2026-12-05"
   }
 ]

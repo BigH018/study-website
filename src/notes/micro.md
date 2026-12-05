@@ -1,3 +1,4 @@
+<!-- reviewed: 2026-12-05 -->
 # Microbiology
 
 > **On the exam:** about 6 of 150 scored questions (ECO III.B). Most are scenarios: wound classes, healing, organisms and infection control in the OR. Small category, easy points.
@@ -99,6 +100,7 @@ Crystal violet → iodine → alcohol decolorizer → **safranin** counterstain.
 
 - **Dead space** fills with serum (**seroma**) or blood (**hematoma**), and both feed bacteria.
 - **Tension** squeezes the vessels at the edges, causing necrosis and dehiscence.
+- Halsted also stressed **accurate approximation** of tissue layers: edges brought together precisely, layer to layer.
 - Use the **finest suture that holds**: suture is a foreign body.
 - **Traction / countertraction** opens tissue planes for precise dissection.
 - Keep exposed bowel covered with **warm, moist laps**. Use **atraumatic** clamps (Babcock) on delicate tissue.
@@ -140,11 +142,11 @@ Crystal violet → iodine → alcohol decolorizer → **safranin** counterstain.
 |---|---|---|---|
 | I | Clean | No inflammation; respiratory, GI, genital or urinary tract **not entered** | Hernia repair (even with mesh), thyroidectomy (even with a **closed drain**) |
 | II | Clean-contaminated | One of those tracts entered **under control**, no unusual contamination; GU entered with **sterile urine** | Elective cholecystectomy, vaginal hysterectomy |
-| III | Contaminated | **Gross GI spillage**, major break in technique, **fresh** traumatic wound, GU entered with **infected urine** | Bowel spill, 2-hour-old knife wound |
+| III | Contaminated | **Gross GI spillage**, major break in technique, **fresh** traumatic wound, **acute non-purulent inflammation**, GU/biliary entered with **infected urine/bile** | Bowel spill, 2-hour-old knife wound, inflamed (non-perforated) appendix |
 | IV | Dirty / infected | Existing infection, **pus**, **perforated viscus**, **old** trauma with dead tissue | Perforated appendix with pus |
 
 - Purpose: predicts **SSI risk** (I lowest, IV highest).
-- Implants, drains and long operating times **don't change the class**.
+- Implants, **closed** drains and long operating times **don't change the class**.
 
 [Quiz me on this subtopic](#/practice?cat=micro&sub=III.B.1.e)
 
