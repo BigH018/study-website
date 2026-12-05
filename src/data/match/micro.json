@@ -48,5 +48,235 @@
         "bucket": "neg"
       }
     ]
+  },
+  {
+    "id": "MIC-M-002",
+    "category": "micro",
+    "subtopic": "III.B.1.e",
+    "kind": "sort",
+    "title": "Surgical wound classes",
+    "instructions": "Sort each procedure into its wound class.",
+    "buckets": [
+      {
+        "id": "c1",
+        "label": "Class I – Clean"
+      },
+      {
+        "id": "c2",
+        "label": "Class II – Clean-contaminated"
+      },
+      {
+        "id": "c3",
+        "label": "Class III – Contaminated"
+      },
+      {
+        "id": "c4",
+        "label": "Class IV – Dirty/infected"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "label": "Inguinal hernia repair with mesh",
+        "bucket": "c1"
+      },
+      {
+        "id": "i2",
+        "label": "Elective thyroidectomy",
+        "bucket": "c1"
+      },
+      {
+        "id": "i3",
+        "label": "Elective cholecystectomy",
+        "bucket": "c2"
+      },
+      {
+        "id": "i4",
+        "label": "Elective vaginal hysterectomy",
+        "bucket": "c2"
+      },
+      {
+        "id": "i5",
+        "label": "Bowel resection with gross spillage of stool",
+        "bucket": "c3"
+      },
+      {
+        "id": "i6",
+        "label": "Repair of a 1-hour-old laceration",
+        "bucket": "c3"
+      },
+      {
+        "id": "i7",
+        "label": "Perforated appendix with pus",
+        "bucket": "c4"
+      },
+      {
+        "id": "i8",
+        "label": "Debridement of a 3-day-old crush wound with dead tissue",
+        "bucket": "c4"
+      }
+    ]
+  },
+  {
+    "id": "MIC-M-003",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "kind": "match",
+    "title": "Wound complications",
+    "instructions": "Match each term to its meaning.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "Dehiscence",
+        "right": "Separation of the wound layers"
+      },
+      {
+        "id": "p2",
+        "left": "Evisceration",
+        "right": "Organs protrude through a separated wound"
+      },
+      {
+        "id": "p3",
+        "left": "Seroma",
+        "right": "Collection of clear serous fluid"
+      },
+      {
+        "id": "p4",
+        "left": "Hematoma",
+        "right": "Collection of blood in the wound"
+      },
+      {
+        "id": "p5",
+        "left": "Keloid",
+        "right": "Scar that grows beyond the wound margins"
+      },
+      {
+        "id": "p6",
+        "left": "Granulation tissue",
+        "right": "Red, beefy tissue filling an open wound"
+      }
+    ]
+  },
+  {
+    "id": "MIC-M-004",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "kind": "sort",
+    "title": "Types of infectious agents",
+    "instructions": "Sort each agent by type.",
+    "buckets": [
+      {
+        "id": "b",
+        "label": "Bacterium"
+      },
+      {
+        "id": "v",
+        "label": "Virus"
+      },
+      {
+        "id": "f",
+        "label": "Fungus"
+      },
+      {
+        "id": "p",
+        "label": "Prion"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "label": "Staphylococcus aureus",
+        "bucket": "b"
+      },
+      {
+        "id": "i2",
+        "label": "Mycobacterium tuberculosis",
+        "bucket": "b"
+      },
+      {
+        "id": "i3",
+        "label": "Hepatitis B",
+        "bucket": "v"
+      },
+      {
+        "id": "i4",
+        "label": "HIV",
+        "bucket": "v"
+      },
+      {
+        "id": "i5",
+        "label": "Candida albicans",
+        "bucket": "f"
+      },
+      {
+        "id": "i6",
+        "label": "Aspergillus",
+        "bucket": "f"
+      },
+      {
+        "id": "i7",
+        "label": "Agent of Creutzfeldt-Jakob disease",
+        "bucket": "p"
+      }
+    ]
+  },
+  {
+    "id": "MIC-M-005",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "kind": "sort",
+    "title": "Transmission-based precautions",
+    "instructions": "Sort each condition by the precautions it requires.",
+    "buckets": [
+      {
+        "id": "c",
+        "label": "Contact"
+      },
+      {
+        "id": "d",
+        "label": "Droplet"
+      },
+      {
+        "id": "a",
+        "label": "Airborne"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "label": "MRSA wound infection",
+        "bucket": "c"
+      },
+      {
+        "id": "i2",
+        "label": "C. difficile diarrhea",
+        "bucket": "c"
+      },
+      {
+        "id": "i3",
+        "label": "VRE colonization",
+        "bucket": "c"
+      },
+      {
+        "id": "i4",
+        "label": "Influenza",
+        "bucket": "d"
+      },
+      {
+        "id": "i5",
+        "label": "Meningococcal meningitis",
+        "bucket": "d"
+      },
+      {
+        "id": "i6",
+        "label": "Active pulmonary tuberculosis",
+        "bucket": "a"
+      },
+      {
+        "id": "i7",
+        "label": "Measles (rubeola)",
+        "bucket": "a"
+      }
+    ]
   }
 ]

@@ -11,7 +11,8 @@
     "test": "tsx --test scripts/tests/*.test.ts",
     "lint": "oxlint",
     "deploy": "npm run validate && npm test && npm run build && git push",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "merge-batch": "tsx scripts/merge-batch.ts"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",

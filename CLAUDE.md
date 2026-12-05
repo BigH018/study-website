@@ -100,11 +100,15 @@ playwright.config.ts              ✅ E2E projects (desktop + iPad, Chromium + W
 tests/e2e/app.spec.ts             ✅ E2E: layout/overflow, two-column switch, practice + resume, keyboard, swipe (touch + pen),
                                      match tap/mouse-drag/pen-drag, mock (timer survives reload, navigator), cloze, case resume, review gate
 scripts/
-  validate.ts                     ✅ S1 basic version: schema, IDs, ECO codes, required optionRationales,
-                                     duplicate stems, counts vs targets, A–D balance, difficulty mix.
-                                     S3 adds near-duplicate stems + stricter coverage gates
+  validate.ts                     ✅ CLI: prints the report from lib/validateCore.ts; `--verbose` adds per-ECO-task counts
+  lib/validateCore.ts             ✅ all checks (schema, ids, ECO codes, required rationales + "Correct/Incorrect" wording,
+                                     exact + near-duplicate stems (Jaccard ≥ 0.8), A–D balance ±5, key-longest ≤ 40%,
+                                     difficulty mix 30/50/20 ±15, `reviewed` date, leftover "sample" tags, notes HTML + quiz links,
+                                     coverage gate: every ECO task needs questions once a category reaches its target)
   tests/logic.test.ts             ✅ node:test unit tests for lib logic + storage migration (`npm test`)
-  merge-batch.ts                  🔜 S3 validates a batch file and appends it to a category JSON
+  merge-batch.ts                  ✅ `npm run merge-batch -- <batch.json> [--dry-run] [--report]`: one type + one category per batch;
+                                     ids "auto" get the next free numbers; runs the full validator on the merged result and
+                                     writes nothing if the batch has errors; writes the file sorted by id
   generate-pdfs.ts                🔜 S4.5 GoodNotes PDF workbooks from src/data + src/notes (`npm run pdfs`, §6.14)
   fonts/                          🔜 S4.5 embedded open-licence TTF (e.g. Noto Sans, OFL) for the PDFs (see §11 PDF notes)
 src/
@@ -122,7 +126,7 @@ src/
     cloze/<cat>.json                 ClozeItem[] (3 per category)
     match/<cat>.json                 MatchSet[]  (1 per category)
     cases/case-00N.json              CaseWalkthrough, one per file (lap chole, C-section)
-  notes/<cat>.md                  ✅ S1 stubs (micro has 2 real sections) → S3 full notes
+  notes/<cat>.md                  ✅ micro: full high-yield notes (6 sections, tables, mnemonics, quiz links). Others: stubs
   lib/                            (all Node-safe except content.ts / storage.ts load+save; see §11 PDF notes)
     content.ts                    ✅ lazy loaders via import.meta.glob + in-memory cache (browser/Vite only):
                                      loadQuestions(cat)/loadAllQuestions(), flashcards, cloze, match, cases, notes
@@ -566,7 +570,7 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
 | `npm test` | `tsx --test scripts/tests/*.test.ts`: node:test unit tests for the pure logic (Leitner, blueprint, cloze matching, daily plan phases, scoring, streak). Also proves those modules are Node-safe |
 | `npm run validate` | `tsx scripts/validate.ts`: checks all content against schemas and rules (§9) and prints counts vs targets. Exits non-zero on errors (warnings don't fail) |
 | `npm run pdfs` | *(Stage 4.5)* `tsx scripts/generate-pdfs.ts`: builds the GoodNotes PDF workbooks, notes PDFs and 3 mock-exam PDFs from reviewed content into `public/pdfs/` plus `manifest.json` (§6.14). Run before `npm run dev` to see them locally |
-| `npm run merge-batch -- <file>` | Validates a batch JSON array and appends it to the right `src/data/<type>/<cat>.json` (S3) |
+| `npm run merge-batch -- <file> [--dry-run]` | Validates a batch JSON array against the whole bank and appends it to `src/data/<type>/<cat>.json`. Nothing is written if the batch has errors |
 | `npm run deploy` | `validate && test && build && git push`. The push to `main` triggers the GitHub Actions deploy (S5); this is just a pre-flight check |
 
 ## 9. Conventions
@@ -582,6 +586,12 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
   - Category colours come from `config.ts` (never hard-code).
   - Keep state in pages and use components for presentation.
 - **Dates:** always use `lib/dates.ts` local-date helpers (`todayISO()`), never `toISOString().slice(0,10)` (UTC bug).
+- **How content is authored (used for Micro, reuse for every category):**
+  1. Write the items in a small throwaway Node script in the session scratchpad (not the repo). Each question is written **key-first**, `q(subtopic, difficulty, stem, [key, d1, d2, d3], [whyKey, whyD1, whyD2, whyD3], explanation, reference)`.
+  2. The script places keys from a **pre-balanced, seeded list of positions** (so the category ends exactly 25% A–D, taking existing keys into account), shuffles distractors, and adds the "Correct: "/"Incorrect: " prefixes.
+  3. It prints the key-longest % and difficulty mix, and writes one batch per ECO task to `content-batches/`.
+  4. If the key is the single longest option in more than 40% of questions, shorten keys or lengthen distractors (keep facts identical) and regenerate.
+  5. Then run `merge-batch` per file. The JSON in `src/data` is the source of truth; the script is disposable.
 - **Adding a question batch:**
   1. Write about 25 items as a JSON array to `content-batches/<cat>-<sub>-<n>.json`. Continue IDs from the highest existing ID in that category.
   2. Run `npm run merge-batch -- content-batches/<file>`, which validates the batch and appends it.
@@ -638,16 +648,16 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
 > 3. Remaining categories in exam-weight order: **Intraop → Preop → A&P → Equipment/Sterilization → Postop → Admin → Pharm**. Each one goes generate → Stage 4 review → PDFs (4.5) → redeploy. Only reviewed content goes live (§6.15).
 > 4. Case walkthroughs and SVG diagrams are added alongside the categories they belong to.
 
-- [ ] **Step 1: device scope + validator + Microbiology** (in progress)
+- [x] **Step 1: device scope + validator + Microbiology** (2026-12-05) — **waiting for Harry's quality review of Micro**
   - [x] Large-screen layouts (container queries, two-column QuestionCard, wider pages, mock side navigator, two-column Match board, wide dashboard)
   - [x] Keyboard shortcuts + on-screen hints (§6.16)
   - [x] iPad: pointer capture for swipe, touch/Pencil-safe drag, no hover reliance (Tailwind v4 `hover:` only applies on hover-capable devices). Fixed: a touch swipe could swallow the next tap; tapping a placed card while another is selected now places the selected one
   - [x] Review gate: `reviewed` field, production filter, dev "Unreviewed" badge, Live / Coming soon on the dashboard (§6.15)
   - [x] Redeploy safety: `vite:preloadError` reload; migration tests for old and partial progress (`npm test`, 24 tests)
   - [x] Playwright E2E: desktop 1920×1080 + iPad 1032×1376 portrait/landscape, Chromium + WebKit (`npm run test:e2e`): 51 pass / 17 skipped by design
-  - [ ] Finish validator (near-dups, key-length bias, difficulty mix, coverage) + `merge-batch.ts`
-  - [ ] Samples kept as real content: untag, validate (delete failures), count toward targets
-  - [ ] Microbiology end-to-end (≈80 Q, ≈80 cards, ≈40 cloze, match sets, full notes) → **STOP for review**
+  - [x] Finish validator (near-dups, key-length bias, difficulty mix, rationale wording, `reviewed` format, notes links, coverage gate) + `merge-batch.ts`
+  - [x] Samples kept as real content: untagged; all 24 pass the finished validator (none deleted); counted toward targets
+  - [x] Microbiology end-to-end: 80/80 Q (all 6 ECO tasks; keys 20/20/20/20; difficulty 29/40/11; key-longest 31%), 84 cards, 43 cloze, 5 match/sort sets, full notes → **STOPPED for review**
 - [ ] **Stage 3: Content generation** (remaining categories, in the order above)
   - [ ] scripts/validate.ts + merge-batch.ts
   - [ ] **Microbiology end-to-end** (questions, flashcards, cloze, match, notes), then **STOP for quality review**
@@ -672,25 +682,26 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
 
 | Category | Questions (current / target) | Flashcards (current / ~target) | Cloze (current / ~40) | Match sets | Notes | ECO leaf codes covered |
 |---|---|---|---|---|---|---|
-| preop | 3 / 200 | 3 / 120 | 3 / 40 | 1 | stub | 5 / 27 |
-| intraop | 3 / 550 | 3 / 150 | 3 / 40 | 1 | stub | 4 / 29 |
-| postop | 3 / 120 | 3 / 80 | 3 / 40 | 1 | stub | 4 / 18 |
+| preop | 3 / 200 | 3 / 120 | 3 / 40 | 1 | stub | 3 / 27 |
+| intraop | 3 / 550 | 3 / 150 | 3 / 40 | 1 | stub | 3 / 29 |
+| postop | 3 / 120 | 3 / 80 | 3 / 40 | 1 | stub | 3 / 18 |
 | admin | 3 / 100 | 3 / 80 | 3 / 40 | 1 | stub | 3 / 13 |
 | equipment | 3 / 180 | 3 / 120 | 3 / 40 | 1 | stub | 3 / 8 |
 | anatomy | 3 / 200 | 3 / 150 | 3 / 40 | 1 | stub | 3 / 33 |
-| micro | 3 / 80 | 3 / 80 | 3 / 40 | 1 | 2 sections | 4 / 6 |
-| pharm | 3 / 80 | 3 / 100 | 3 / 40 | 1 | stub | 4 / 5 |
-| **Total** | **24 / 1510** | **24 / ~1000** | **24 / 320** | **8** | **0 / 8 full** | **30 / 139** |
+| micro | **80 / 80** | 84 / 80 | 43 / 40 | 5 | ✓ full (unreviewed) | **6 / 6** |
+| pharm | 3 / 80 | 3 / 100 | 3 / 40 | 1 | stub | 3 / 5 |
+| **Total** | **101 / 1510** | **105 / ~1000** | **64 / 320** | **12** | **1 / 8 full** | **27 / 139** (question coverage) |
 
 Case walkthroughs: 2 / ~10 (CASE-001 lap chole, CASE-002 C-section; 5 steps each).
 The 24 Stage 1 sample questions (and the sample cards, cloze, match sets and cases) **are kept as real content** (Harry, 2026-12-05). They count toward targets, must pass the finished validator (delete any that fail), and go through Stage 4 review like everything else.
-Counts come from `npm run validate`, which prints this table.
+Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` lists questions per ECO task). **Reviewed: 0 items so far**, so the live site would currently show no content (§6.15).
 
 ### Session log
 - **2026-12-05 (session 1):** Stage 0 done. ECO fetched (note: the PDF footer says "Effective 1/1/2023" although the file is `2024_CST_ECO.pdf`). Exam facts verified. Harry approved the 4 decisions (see §11) and per-stage commits. Stage 0 committed.
 - **2026-12-05 (session 1, cont.):** Stage 1 done and committed. Tooling note: headless Edge's `--window-size` can't go below ~500px wide, so phone checks use a DevTools-protocol script with `Emulation.setDeviceMetricsOverride` (390×844, mobile). It lives in the session scratchpad only, so recreate it if needed.
 - **2026-12-05 (session 1, cont.):** Harry added **Stage 4.5, GoodNotes PDF workbooks** (spec in §6.14, constraints in §11). The Printables placeholder page is routed. Stage order is unchanged: Stage 2 is next.
 - **2026-12-05 (session 1, cont.):** Stage 2 done and committed. The E2E script (DevTools protocol, scratchpad only) drives every mode. Gotcha: stopping a backgrounded `vite preview` shell can leave the Vite process alive on :4173, so kill it by PID. Not yet tried on a real phone by Harry.
+- **2026-12-05 (session 1, cont.):** Step 1 done: desktop/iPad layouts, shortcuts, review gate, Playwright (51 pass), finished validator + merge-batch, **Microbiology complete** (80 Q / 84 cards / 43 cloze / 5 sets / notes). Self-check fixed one ambiguous distractor (MIC-Q-0046 "Lahey clamp" → "Single-tooth tenaculum"). Stopped for Harry's review.
 - **2026-12-05 (session 1, cont.):** Harry approved all five Stage 2 decisions. **Scope change:** desktop + 13" iPad Pro only (no phones). **Order change:** Micro first → deploy → remaining categories by exam weight, each reviewed before going live. Samples kept as real content.
 
 ## 11. Known issues / reported questions / TODO
@@ -718,19 +729,18 @@ Counts come from `npm run validate`, which prints this table.
 
 ## 12. How to resume
 
-**Current state:** Stage 2 complete (all modes work, progress saves and resumes). The device scope and stage order changed on 2026-12-05 (§1, §10). **Step 1 is in progress.**
+**Current state:** Step 1 of the new order is complete. The app is tuned for desktop + iPad. **Microbiology content is complete but unreviewed**, so the live site would show nothing yet. Waiting for Harry's quality review of Micro (on the iPad via `npm run dev -- --host`, where unreviewed items show an amber badge).
 
-**Next step (step 1 of the new order; checklist in §10):**
-1. Large-screen layouts + keyboard shortcuts + iPad pointer fixes (§6.16).
-2. Review gate + Live/Coming soon + redeploy safety (§6.15).
-3. Playwright E2E (desktop + iPad viewports, Chromium + WebKit) replacing the scratchpad CDP script.
-4. Finish `scripts/validate.ts`:
-   - Near-duplicate stems (token Jaccard ≥ 0.8 → error).
-   - Key longest in more than 40% of a category → warning.
-   - Difficulty-mix warning (target 30/50/20).
-   - Coverage gate once a category reaches its target.
-   - `reviewed` date format.
-5. Write `scripts/merge-batch.ts` + the npm script.
-6. Untag the samples and validate them.
-7. **Microbiology end-to-end:** about 80 questions over all 6 leaf codes (weighted), about 80 flashcards, about 40 cloze items, 3–5 match/sort sets, and full notes.
-8. Run validate + test + build + e2e, update §10 counts, commit, then **STOP for Harry's quality review of Micro**. After approval: review Micro (Stage 4), then deploy (Stage 5).
+**Next steps, after Harry approves Micro:**
+1. **Stage 4 review of Micro.** Go over all 80 questions, 84 cards, 43 cloze items, 5 sets and the notes, as a strict CST instructor:
+   - Is the key correct?
+   - Is there exactly one defensible answer?
+   - Are the rationales accurate?
+
+   Fix or delete items, and log every change in docs/review-log.md. Then set `"reviewed": "<date>"` on each passing item and add `<!-- reviewed: YYYY-MM-DD -->` as the first line of micro.md (a small script can stamp the dates). Run validate, test and test:e2e.
+2. **Stage 5 deploy:**
+   - Add `.github/workflows/deploy.yml` (validate + test + build, upload-pages-artifact, deploy-pages).
+   - Check that `base: './'` works with `npm run build && npm run preview`.
+   - Walk Harry through creating the repo, pushing, and setting Pages → Source to "GitHub Actions".
+   - Record the URL in §1.
+3. Then **Intraoperative Procedures** (550 Q, the biggest). Use the same authoring workflow (§9), in batches per ECO task. Then review → redeploy, then Preop → A&P → Equipment → Postop → Admin → Pharm.

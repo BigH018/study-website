@@ -19,10 +19,7 @@
       "Incorrect: naloxone reverses opioids, which are not the trigger here.",
       "Incorrect: neostigmine reverses non-depolarizing neuromuscular blockers. It does not treat a hypermetabolic crisis."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia complications – malignant hyperthermia",
-    "tags": [
-      "sample"
-    ]
+    "reference": "Fuller – Surgical Technology, anesthesia complications – malignant hyperthermia"
   },
   {
     "id": "PHA-Q-0002",
@@ -44,10 +41,7 @@
       "Incorrect: epinephrine does not speed up excretion of lidocaine by the kidneys.",
       "Correct: slower absorption keeps blood levels lower, so more drug can be used safely."
     ],
-    "reference": "Fuller – Surgical Technology, local anesthetics",
-    "tags": [
-      "sample"
-    ]
+    "reference": "Fuller – Surgical Technology, local anesthetics"
   },
   {
     "id": "PHA-Q-0003",
@@ -69,9 +63,6 @@
       "Correct: 1% = 10 mg/mL, and 30 × 10 = 300 mg.",
       "Incorrect: this treats 1% as 100 mg/mL."
     ],
-    "reference": "Fuller – Surgical Technology, pharmacology – drug calculations",
-    "tags": [
-      "sample"
-    ]
+    "reference": "Fuller – Surgical Technology, pharmacology – drug calculations"
   }
 ]

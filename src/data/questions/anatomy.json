@@ -19,10 +19,7 @@
       "Incorrect: the fundus is the far end of the gallbladder, and the falciform ligament is on the front of the liver.",
       "Correct: these three structures form the triangle, and identifying them is key to the critical view of safety."
     ],
-    "reference": "Fuller – Surgical Technology, biliary anatomy",
-    "tags": [
-      "sample"
-    ]
+    "reference": "Fuller – Surgical Technology, biliary anatomy"
   },
   {
     "id": "ANA-Q-0002",
@@ -44,10 +41,7 @@
       "Incorrect: the obturator nerve passes through the obturator foramen on the inner (medial) side of the pelvis.",
       "Incorrect: the saphenous nerve is a sensory branch of the femoral nerve in the medial leg, far from the hip joint."
     ],
-    "reference": "Fuller – Surgical Technology, orthopedic surgery – hip anatomy",
-    "tags": [
-      "sample"
-    ]
+    "reference": "Fuller – Surgical Technology, orthopedic surgery – hip anatomy"
   },
   {
     "id": "ANA-Q-0003",
@@ -69,9 +63,6 @@
       "Incorrect: cutting into a structure is -otomy (as in choledochotomy).",
       "Incorrect: repair is -plasty or -rrhaphy, fixation is -pexy, and the gallbladder root is cholecyst-, not choledoch-."
     ],
-    "reference": "Fuller – Surgical Technology, medical terminology",
-    "tags": [
-      "sample"
-    ]
+    "reference": "Fuller – Surgical Technology, medical terminology"
   }
 ]

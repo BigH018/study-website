@@ -19,10 +19,7 @@
       "Correct: a puncture is an event that compromises sterility, so the item is removed from use and replaced.",
       "Incorrect: a surgeon cannot make a compromised item sterile. Package integrity is a standard of aseptic technique, not a preference."
     ],
-    "reference": "Fuller – Surgical Technology, sterile packaging and event-related sterility",
-    "tags": [
-      "sample"
-    ]
+    "reference": "Fuller – Surgical Technology, sterile packaging and event-related sterility"
   },
   {
     "id": "PRE-Q-0002",
@@ -44,10 +41,7 @@
       "Incorrect: pressure on the lateral knee compresses the common peroneal (fibular) nerve, which can cause foot drop.",
       "Incorrect: lowering the legs quickly lets blood pool in them suddenly, which can cause severe hypotension."
     ],
-    "reference": "Fuller – Surgical Technology, patient positioning – lithotomy",
-    "tags": [
-      "sample"
-    ]
+    "reference": "Fuller – Surgical Technology, patient positioning – lithotomy"
   },
   {
     "id": "PRE-Q-0003",
@@ -69,9 +63,6 @@
       "Incorrect: the scrub does not resolve a consent problem by marking the site. The surgeon and team must confirm the correct procedure and consent.",
       "Correct: anyone on the team can and should stop the process until the side and consent match."
     ],
-    "reference": "The Joint Commission Universal Protocol; Fuller – Surgical Technology, patient safety",
-    "tags": [
-      "sample"
-    ]
+    "reference": "The Joint Commission Universal Protocol; Fuller – Surgical Technology, patient safety"
   }
 ]

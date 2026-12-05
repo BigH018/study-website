@@ -31,5 +31,403 @@
       "haemostasis"
     ],
     "explanation": "Also: preserving blood supply, removing dead tissue, eliminating dead space and avoiding tension."
+  },
+  {
+    "id": "MIC-C-0004",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "text": "Staphylococci grow in grape-like ___.",
+    "answers": [
+      "clusters",
+      "cluster"
+    ],
+    "explanation": "Streptococci grow in chains."
+  },
+  {
+    "id": "MIC-C-0005",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "text": "Streptococci are Gram-positive cocci that grow in ___.",
+    "answers": [
+      "chains",
+      "chain"
+    ]
+  },
+  {
+    "id": "MIC-C-0006",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "text": "Rod-shaped bacteria are called ___.",
+    "answers": [
+      "bacilli",
+      "bacillus"
+    ]
+  },
+  {
+    "id": "MIC-C-0007",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "text": "Spherical bacteria are called ___.",
+    "answers": [
+      "cocci",
+      "coccus"
+    ]
+  },
+  {
+    "id": "MIC-C-0008",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "text": "In the Gram stain, Gram-negative bacteria appear ___.",
+    "answers": [
+      "pink",
+      "red"
+    ],
+    "explanation": "Gram-positive bacteria keep the crystal violet and appear purple."
+  },
+  {
+    "id": "MIC-C-0009",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "text": "The pink counterstain used in the Gram stain is ___.",
+    "answers": [
+      "safranin"
+    ]
+  },
+  {
+    "id": "MIC-C-0010",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "text": "Mycobacterium tuberculosis is identified using the ___ stain.",
+    "answers": [
+      "acid-fast",
+      "acid fast",
+      "Ziehl-Neelsen"
+    ],
+    "explanation": "Its waxy mycolic-acid wall holds the dye."
+  },
+  {
+    "id": "MIC-C-0011",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "text": "Gas gangrene is caused by Clostridium ___.",
+    "answers": [
+      "perfringens"
+    ]
+  },
+  {
+    "id": "MIC-C-0012",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "text": "Tetanus is caused by Clostridium ___.",
+    "answers": [
+      "tetani"
+    ]
+  },
+  {
+    "id": "MIC-C-0013",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "text": "The infectious agent of Creutzfeldt-Jakob disease is a misfolded protein called a ___.",
+    "answers": [
+      "prion"
+    ]
+  },
+  {
+    "id": "MIC-C-0014",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "text": "MRSA stands for methicillin-resistant Staphylococcus ___.",
+    "answers": [
+      "aureus"
+    ]
+  },
+  {
+    "id": "MIC-C-0015",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "text": "Viruses are obligate ___ parasites: they replicate only inside host cells.",
+    "answers": [
+      "intracellular"
+    ]
+  },
+  {
+    "id": "MIC-C-0016",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "text": "Gram-negative bacteria release ___ from their outer membrane, which can trigger septic shock.",
+    "answers": [
+      "endotoxin",
+      "endotoxins",
+      "lipopolysaccharide",
+      "LPS"
+    ]
+  },
+  {
+    "id": "MIC-C-0017",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "text": "An organism that cannot survive in the presence of oxygen is an obligate ___.",
+    "answers": [
+      "anaerobe"
+    ]
+  },
+  {
+    "id": "MIC-C-0018",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "text": "Candida albicans is a ___, a type of fungus.",
+    "answers": [
+      "yeast"
+    ]
+  },
+  {
+    "id": "MIC-C-0019",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "text": "Pelvic washings are sent to pathology for ___ to look for malignant cells.",
+    "answers": [
+      "cytology",
+      "cytologic examination"
+    ]
+  },
+  {
+    "id": "MIC-C-0020",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "text": "For an unvaccinated worker, the bloodborne virus with the highest needlestick transmission risk is hepatitis ___.",
+    "answers": [
+      "B",
+      "HBV"
+    ],
+    "explanation": "About 30% for HBV vs about 2% for HCV and 0.3% for HIV."
+  },
+  {
+    "id": "MIC-C-0021",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "text": "Unscrubbed personnel stay at least ___ inches away from the sterile field.",
+    "answers": [
+      "12",
+      "twelve"
+    ]
+  },
+  {
+    "id": "MIC-C-0022",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "text": "Only the ___ of a draped table is considered sterile.",
+    "answers": [
+      "top",
+      "tabletop",
+      "table top",
+      "top surface"
+    ]
+  },
+  {
+    "id": "MIC-C-0023",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "text": "Two scrubbed team members pass each other face to face or ___.",
+    "answers": [
+      "back to back",
+      "back-to-back"
+    ]
+  },
+  {
+    "id": "MIC-C-0024",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "text": "A patient with active tuberculosis requires ___ precautions.",
+    "answers": [
+      "airborne"
+    ]
+  },
+  {
+    "id": "MIC-C-0025",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "text": "MRSA, VRE and C. difficile require ___ precautions.",
+    "answers": [
+      "contact"
+    ]
+  },
+  {
+    "id": "MIC-C-0026",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "text": "Alcohol hand rub is not effective against C. difficile because it does not kill the organism’s ___.",
+    "answers": [
+      "spores",
+      "spore"
+    ]
+  },
+  {
+    "id": "MIC-C-0027",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "text": "A sterile field that is left ___ is considered contaminated.",
+    "answers": [
+      "unattended",
+      "unwatched",
+      "unmonitored",
+      "unobserved"
+    ]
+  },
+  {
+    "id": "MIC-C-0028",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "text": "Honestly admitting and correcting your own breaks in sterile technique is called surgical ___.",
+    "answers": [
+      "conscience"
+    ]
+  },
+  {
+    "id": "MIC-C-0029",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "text": "An item that is free of all living microorganisms, including spores, is ___.",
+    "answers": [
+      "sterile"
+    ]
+  },
+  {
+    "id": "MIC-C-0030",
+    "category": "micro",
+    "subtopic": "III.B.1.c",
+    "text": "Halsted taught surgeons to close ___ space so fluid cannot collect in the wound.",
+    "answers": [
+      "dead"
+    ]
+  },
+  {
+    "id": "MIC-C-0031",
+    "category": "micro",
+    "subtopic": "III.B.1.c",
+    "text": "A collection of clear serous fluid under an incision is called a ___.",
+    "answers": [
+      "seroma"
+    ]
+  },
+  {
+    "id": "MIC-C-0032",
+    "category": "micro",
+    "subtopic": "III.B.1.c",
+    "text": "Surgical removal of dead tissue and foreign material from a wound is called ___.",
+    "answers": [
+      "debridement"
+    ]
+  },
+  {
+    "id": "MIC-C-0033",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "text": "During the proliferative phase, fibroblasts produce ___.",
+    "answers": [
+      "collagen"
+    ]
+  },
+  {
+    "id": "MIC-C-0034",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "text": "Delayed primary closure is healing by ___ intention.",
+    "answers": [
+      "third",
+      "tertiary",
+      "3rd"
+    ]
+  },
+  {
+    "id": "MIC-C-0035",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "text": "The final phase of wound healing is the ___ (remodeling) phase.",
+    "answers": [
+      "maturation",
+      "maturational"
+    ]
+  },
+  {
+    "id": "MIC-C-0036",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "text": "Protrusion of abdominal organs through a separated incision is called ___.",
+    "answers": [
+      "evisceration"
+    ]
+  },
+  {
+    "id": "MIC-C-0037",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "text": "Scar tissue that grows beyond the original wound margins is a ___.",
+    "answers": [
+      "keloid"
+    ]
+  },
+  {
+    "id": "MIC-C-0038",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "text": "Vitamin ___ is essential for collagen synthesis and wound healing.",
+    "answers": [
+      "C"
+    ]
+  },
+  {
+    "id": "MIC-C-0039",
+    "category": "micro",
+    "subtopic": "III.B.1.e",
+    "text": "A perforated appendix with pus in the abdomen is a Class ___ wound.",
+    "answers": [
+      "IV",
+      "4",
+      "four"
+    ],
+    "explanation": "Class IV = dirty/infected."
+  },
+  {
+    "id": "MIC-C-0040",
+    "category": "micro",
+    "subtopic": "III.B.1.e",
+    "text": "An open, fresh traumatic wound is classified as Class ___.",
+    "answers": [
+      "III",
+      "3",
+      "three"
+    ],
+    "explanation": "An OLD traumatic wound with devitalized tissue is Class IV."
+  },
+  {
+    "id": "MIC-C-0041",
+    "category": "micro",
+    "subtopic": "III.B.2",
+    "text": "Prophylactic cefazolin is given within ___ minutes before the skin incision.",
+    "answers": [
+      "60",
+      "sixty"
+    ]
+  },
+  {
+    "id": "MIC-C-0042",
+    "category": "micro",
+    "subtopic": "III.B.2",
+    "text": "Operating rooms are kept at ___ air pressure relative to the corridors.",
+    "answers": [
+      "positive"
+    ]
+  },
+  {
+    "id": "MIC-C-0043",
+    "category": "micro",
+    "subtopic": "III.B.2",
+    "text": "Most surgical site infections are caused by organisms from the patient’s own ___ flora.",
+    "answers": [
+      "skin",
+      "endogenous",
+      "normal",
+      "body"
+    ]
   }
 ]

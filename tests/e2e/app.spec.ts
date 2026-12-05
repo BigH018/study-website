@@ -86,7 +86,7 @@ test.describe('practice', () => {
     await startPractice(page, t);
     await press(page.locator('article ol button').first(), t);
     await press(page.getByRole('button', { name: /^Sure/ }), t);
-    await expect(page.getByText(/^(Correct|Not quite. The answer is [A-D])$/)).toBeVisible();
+    await expect(page.getByText(/^(Correct|Not quite\. The answer is [A-D])$/)).toBeVisible();
     const p = await progress(page);
     const q = Object.values(p.questions);
     expect(q).toHaveLength(1);
@@ -95,7 +95,7 @@ test.describe('practice', () => {
     await page.reload();
     await expect(page.getByText('Unfinished practice session')).toBeVisible();
     await press(page.getByRole('button', { name: 'Continue', exact: true }), t);
-    await expect(page.getByText('2 / 3')).toBeVisible();
+    await expect(page.getByText(/^2 \/ \d+$/)).toBeVisible();
   });
 
   test('keyboard: 1–4/A–D pick, S/U/G submit, F flags, Enter next', async ({ page }, t) => {
@@ -107,11 +107,11 @@ test.describe('practice', () => {
     await page.keyboard.press('c');
     await expect(page.locator('article ol button').nth(2)).toHaveAttribute('aria-pressed', 'true');
     await page.keyboard.press('u');
-    await expect(page.getByText(/^(Correct|Not quite. The answer is [A-D])$/)).toBeVisible();
+    await expect(page.getByText(/^(Correct|Not quite\. The answer is [A-D])$/)).toBeVisible();
     await page.keyboard.press('f');
     await expect.poll(async () => Object.values((await progress(page)).questions)[0]?.flagged).toBe(true);
     await page.keyboard.press('Enter');
-    await expect(page.getByText('2 / 3')).toBeVisible();
+    await expect(page.getByText(/^2 \/ \d+$/)).toBeVisible();
   });
 
   test('keyboard hints are hidden on the iPad touch screen', async ({ page }, t) => {

@@ -19,10 +19,7 @@
       "Incorrect: a quiet recount alone delays the wound search, and the surgeon must be told about any discrepancy.",
       "Incorrect: documentation is required, but it never replaces actively searching for the missing item before closure."
     ],
-    "reference": "AORN Guideline for prevention of retained surgical items; Fuller – Surgical Technology, counts",
-    "tags": [
-      "sample"
-    ]
+    "reference": "AORN Guideline for prevention of retained surgical items; Fuller – Surgical Technology, counts"
   },
   {
     "id": "INT-Q-0002",
@@ -44,10 +41,7 @@
       "Correct: PDS is a heavy, slowly absorbable monofilament that keeps its strength long enough for fascia to heal.",
       "Incorrect: chromic gut lasts only slightly longer than plain gut (about 2–3 weeks) and is too weak and short-lived for abdominal fascia."
     ],
-    "reference": "Fuller – Surgical Technology, suture materials and wound closure",
-    "tags": [
-      "sample"
-    ]
+    "reference": "Fuller – Surgical Technology, suture materials and wound closure"
   },
   {
     "id": "INT-Q-0003",
@@ -69,9 +63,6 @@
       "Incorrect: the surgeon is waiting for the result to decide the next steps, so the specimen must go at once.",
       "Correct: fresh tissue goes straight to pathology so it can be frozen and read while the patient is still under anesthesia."
     ],
-    "reference": "Fuller – Surgical Technology, specimen handling",
-    "tags": [
-      "sample"
-    ]
+    "reference": "Fuller – Surgical Technology, specimen handling"
   }
 ]
