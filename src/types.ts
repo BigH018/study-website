@@ -136,6 +136,7 @@ export interface QuestionProgress {
   sr?: SRState;
   flagged?: boolean;
   lastExplain?: 'got' | 'partly' | 'missed';
+  updatedAt?: ISODateTime; // sync: last local change (set by lib/sync.ts stampChanges)
 }
 
 export type FlashRating = 'again' | 'hard' | 'good' | 'easy';
@@ -193,6 +194,7 @@ export interface Report {
   note: string;
   at: ISODateTime;
   resolved?: boolean;
+  updatedAt?: ISODateTime; // sync stamp
 }
 
 export type MockTimerMode = 'real' | 'full' | 'untimed';
@@ -203,16 +205,28 @@ export interface Settings {
   mockTimer?: MockTimerMode;
 }
 
+/** Every per-item record carries an optional sync stamp: when it last changed on any device (lib/sync.ts). */
+export interface Stamped {
+  updatedAt?: ISODateTime;
+}
+
+/** Sync bookkeeping (CLAUDE.md §6.17). Absent until something sets it; local-only users never need it. */
+export interface SyncMeta {
+  resetAt?: ISODateTime; // last Reset/Import: older data from other devices is dropped on merge
+  settingsAt?: ISODateTime; // last settings change (newest settings win)
+}
+
 export interface Progress {
   version: number;
   questions: Record<string, QuestionProgress>;
-  flashcards: Record<string, SRState & { lastRating?: FlashRating }>;
-  cloze: Record<string, { attempts: number; correct: number; lastAt: ISODateTime }>;
-  match: Record<string, { bestScore: number; bestTimeSec: number; plays: number }>;
-  cases: Record<string, { completedAt?: ISODateTime; stepCorrect: Record<string, boolean> }>;
+  flashcards: Record<string, SRState & { lastRating?: FlashRating } & Stamped>;
+  cloze: Record<string, { attempts: number; correct: number; lastAt: ISODateTime } & Stamped>;
+  match: Record<string, { bestScore: number; bestTimeSec: number; plays: number } & Stamped>;
+  cases: Record<string, { completedAt?: ISODateTime; stepCorrect: Record<string, boolean> } & Stamped>;
   mocks: MockResult[];
   sessions: Partial<Record<string, ActiveSession>>;
   studyLog: Record<ISODate, { seconds: number; answered: number }>;
   reports: Report[];
   settings: Settings;
+  sync?: SyncMeta;
 }

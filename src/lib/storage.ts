@@ -34,7 +34,10 @@ export function migrate(raw: unknown): Progress {
   for (const k of ['questions', 'flashcards', 'cloze', 'match', 'cases', 'sessions', 'studyLog', 'settings'] as const) {
     if (!p[k] || typeof p[k] !== 'object' || Array.isArray(p[k])) (p as unknown as Record<string, unknown>)[k] = {};
   }
-  for (const k of ['mocks', 'reports'] as const) if (!Array.isArray(p[k])) p[k] = [];  p.version = STORAGE_VERSION;
+  for (const k of ['mocks', 'reports'] as const) if (!Array.isArray(p[k])) p[k] = [];
+  // Optional sync bookkeeping (lib/sync.ts): drop it if malformed rather than fail.
+  if (p.sync !== undefined && (!p.sync || typeof p.sync !== 'object' || Array.isArray(p.sync))) delete p.sync;
+  p.version = STORAGE_VERSION;
   return p;
 }
 
