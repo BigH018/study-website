@@ -3342,5 +3342,621 @@
       "Incorrect: Sterilization occurs during exposure."
     ],
     "reference": "Fuller – Surgical Technology, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0153",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "Indicator tape on the outside of a package is which class of chemical indicator?",
+    "options": [
+      "Class 2 (specific-test indicator)",
+      "Class 1 (process indicator)",
+      "Class 5 (integrating indicator)",
+      "Class 6 (emulating indicator)"
+    ],
+    "answer": 1,
+    "explanation": "Class 1 = process indicators (tape, labels) that separate processed from unprocessed items.",
+    "optionRationales": [
+      "Incorrect: Class 2 is for specific tests such as Bowie-Dick.",
+      "Correct: External tape is a Class 1 process indicator: it only shows the package was processed.",
+      "Incorrect: Class 5 integrators respond to all critical variables and go inside packs.",
+      "Incorrect: Class 6 emulators are matched to specific cycles."
+    ],
+    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+  },
+  {
+    "id": "EQP-Q-0154",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "Which class of chemical indicator is the Bowie-Dick test sheet?",
+    "options": [
+      "Class 4",
+      "Class 1",
+      "Class 6",
+      "Class 2"
+    ],
+    "answer": 3,
+    "explanation": "Class 2 indicators are for specific tests such as Bowie-Dick.",
+    "optionRationales": [
+      "Incorrect: Class 4 is a multivariable indicator.",
+      "Incorrect: Class 1 is process tape.",
+      "Incorrect: Class 6 is an emulating indicator.",
+      "Correct: Bowie-Dick sheets are Class 2 indicators, made for a specific test (air removal)."
+    ],
+    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+  },
+  {
+    "id": "EQP-Q-0155",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "What makes a Class 5 integrating indicator different from a Class 1 indicator?",
+    "options": [
+      "It reacts only to temperature and goes on the outside of the package",
+      "It shows only that the package went into a sterilizer at some point",
+      "It reacts to all critical variables, matched to a BI",
+      "It contains live spores that are incubated after the cycle ends"
+    ],
+    "answer": 2,
+    "explanation": "Class 5 integrators respond to all critical variables and correlate with BI performance.",
+    "optionRationales": [
+      "Incorrect: That describes a single-variable or process indicator, not an integrator.",
+      "Incorrect: That describes a Class 1 process indicator.",
+      "Correct: Integrators respond to all critical variables (time, temperature, steam) with performance matched to a BI.",
+      "Incorrect: Live spores are in biological indicators, not chemical ones."
+    ],
+    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+  },
+  {
+    "id": "EQP-Q-0156",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "What does an internal chemical indicator inside a tray show?",
+    "options": [
+      "That the outside of the package was not touched afterward",
+      "That every organism in the tray has definitely been killed",
+      "That sterilizing conditions reached the inside of that package",
+      "That the tray has not yet passed its expiration date"
+    ],
+    "answer": 2,
+    "explanation": "Internal indicators confirm conditions inside the pack; the scrub checks them before use.",
+    "optionRationales": [
+      "Incorrect: Handling is not shown by the indicator.",
+      "Incorrect: Only a BI (and process controls overall) relates to killing organisms; no indicator alone proves sterility.",
+      "Correct: Internal indicators show the sterilant reached the inside of the pack under the right conditions.",
+      "Incorrect: Expiration is shown on the label."
+    ],
+    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+  },
+  {
+    "id": "EQP-Q-0157",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "Who checks the internal chemical indicator in an instrument tray in the OR?",
+    "options": [
+      "The sterile processing staff, after the case is over",
+      "The surgeon, during the time out with the whole team",
+      "The scrub, on opening the tray, before use",
+      "The circulator, before the outer wrapper is opened"
+    ],
+    "answer": 2,
+    "explanation": "The scrub checks the internal indicator before using the tray’s contents.",
+    "optionRationales": [
+      "Incorrect: It must be checked before use, not after.",
+      "Incorrect: The time out is not when trays are checked.",
+      "Correct: The scrub checks the internal indicator on opening, before any instrument is used.",
+      "Incorrect: The internal indicator cannot be seen until the tray is opened."
+    ],
+    "reference": "Fuller – Surgical Technology, sterile setup"
+  },
+  {
+    "id": "EQP-Q-0158",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Which class of chemical indicator responds to two or more critical variables of the cycle?",
+    "options": [
+      "Class 1 (process)",
+      "Class 4 (multivariable)",
+      "Class 3 (single-variable)",
+      "Class 2 (specific test)"
+    ],
+    "answer": 1,
+    "explanation": "Classes: 1 process · 2 specific test · 3 single-variable · 4 multivariable · 5 integrating · 6 emulating.",
+    "optionRationales": [
+      "Incorrect: Class 1 shows processing only.",
+      "Correct: Class 4 multivariable indicators react to two or more critical variables.",
+      "Incorrect: Class 3 reacts to one variable only.",
+      "Incorrect: Class 2 is for specific tests."
+    ],
+    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+  },
+  {
+    "id": "EQP-Q-0159",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "An internal chemical indicator in an opened tray has not changed, but the external tape has. What should the scrub do?",
+    "options": [
+      "Change the indicator for a new one from the supply drawer and continue",
+      "Use the tray, because the outside tape proves the tray was sterilized",
+      "Use only the instruments farthest from the indicator in the tray",
+      "Not use the tray; report it and send it back for reprocessing"
+    ],
+    "answer": 3,
+    "explanation": "If the internal indicator fails, the tray is not used, whatever the external tape shows.",
+    "optionRationales": [
+      "Incorrect: Swapping the indicator hides the problem.",
+      "Incorrect: External tape shows only exposure of the outside.",
+      "Incorrect: No part of the tray can be considered sterile.",
+      "Correct: An unchanged internal indicator means conditions inside may not have been met; the tray is not used and is reported."
+    ],
+    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+  },
+  {
+    "id": "EQP-Q-0160",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Why is an unexposed \"control\" biological indicator from the same lot incubated along with the test BI?",
+    "options": [
+      "To check that the sterilizer reached the right pressure during the cycle",
+      "To give a second sterile result in case the first one is lost or broken",
+      "To sterilize the incubator so that the test BI cannot be contaminated",
+      "To prove the spores were alive and the incubator works"
+    ],
+    "answer": 3,
+    "explanation": "A positive control BI proves the spores and incubation were valid.",
+    "optionRationales": [
+      "Incorrect: Pressure is shown by physical monitors.",
+      "Incorrect: It is not a backup of the test result.",
+      "Incorrect: The control does not sterilize the incubator.",
+      "Correct: The control should turn positive; if it does, the spores were viable and incubation worked, so a negative test BI is meaningful."
+    ],
+    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+  },
+  {
+    "id": "EQP-Q-0161",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "What does a negative result on a biological indicator after a cycle mean?",
+    "options": [
+      "The indicator was not put in the sterilizer",
+      "The spores grew, showing the cycle failed",
+      "The spores were killed, showing the cycle was lethal",
+      "The indicator was placed in the wrong test pack"
+    ],
+    "answer": 2,
+    "explanation": "BI negative = spores killed (pass); BI positive = growth (fail).",
+    "optionRationales": [
+      "Incorrect: Placement is checked by procedure, not by the result.",
+      "Incorrect: Growth is a positive result, meaning failure.",
+      "Correct: A negative (no growth) BI means the challenge spores were killed.",
+      "Incorrect: Placement is not what the result shows."
+    ],
+    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+  },
+  {
+    "id": "EQP-Q-0162",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "Which organism is used in biological indicators for ethylene oxide sterilization?",
+    "options": [
+      "Mycobacterium tuberculosis",
+      "Escherichia coli",
+      "Bacillus atrophaeus",
+      "Geobacillus stearothermophilus"
+    ],
+    "answer": 2,
+    "explanation": "EtO and dry heat BIs use Bacillus atrophaeus.",
+    "optionRationales": [
+      "Incorrect: M. tuberculosis is not used as a BI.",
+      "Incorrect: E. coli is not spore-forming and not used.",
+      "Correct: B. atrophaeus spores are the challenge organism for EtO and dry heat.",
+      "Incorrect: G. stearothermophilus is used for steam and hydrogen peroxide."
+    ],
+    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+  },
+  {
+    "id": "EQP-Q-0163",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "How does ethylene oxide (EtO) kill microorganisms?",
+    "options": [
+      "By oxidation using a hydrogen peroxide plasma",
+      "By moist heat that coagulates proteins",
+      "By ultraviolet light breaking their DNA",
+      "By alkylation of their proteins and DNA"
+    ],
+    "answer": 3,
+    "explanation": "EtO sterilizes by alkylation at low temperature.",
+    "optionRationales": [
+      "Incorrect: That is how hydrogen peroxide systems work.",
+      "Incorrect: That is how steam works.",
+      "Incorrect: UV light is not used for this.",
+      "Correct: EtO alkylates proteins and nucleic acids, preventing cell function and reproduction."
+    ],
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+  },
+  {
+    "id": "EQP-Q-0164",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Why must items sterilized with ethylene oxide be aerated before use?",
+    "options": [
+      "Aeration cools the items, which come out of EtO very hot",
+      "To remove toxic EtO residues before patients or staff touch the items",
+      "Aeration dries off the water that EtO leaves on every item",
+      "Aeration finishes the sterilization of the items that EtO did not reach"
+    ],
+    "answer": 1,
+    "explanation": "EtO items need aeration (often 8–12 hours) to remove toxic residues.",
+    "optionRationales": [
+      "Incorrect: EtO cycles run at low temperature.",
+      "Correct: EtO is toxic and absorbed into some materials; aeration removes residues to safe levels.",
+      "Incorrect: EtO does not leave items wet.",
+      "Incorrect: Sterilization ended with the cycle."
+    ],
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+  },
+  {
+    "id": "EQP-Q-0165",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "Which is a hazard of ethylene oxide gas?",
+    "options": [
+      "It is radioactive and must be shielded",
+      "It turns stainless steel brittle quickly",
+      "It is too hot to use on most plastics",
+      "It is toxic, a carcinogen and flammable"
+    ],
+    "answer": 3,
+    "explanation": "EtO hazards: toxic, carcinogenic, flammable; staff exposure is monitored.",
+    "optionRationales": [
+      "Incorrect: EtO is not radioactive.",
+      "Incorrect: EtO does not make steel brittle.",
+      "Incorrect: EtO works at low temperatures and suits heat-sensitive plastics.",
+      "Correct: EtO is toxic, carcinogenic, mutagenic and flammable, so exposure is monitored and controlled."
+    ],
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+  },
+  {
+    "id": "EQP-Q-0166",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "When is ethylene oxide sterilization chosen?",
+    "options": [
+      "For heat- and moisture-sensitive items",
+      "For all routine stainless steel instrument sets every day",
+      "For liquids and powders that steam cannot penetrate",
+      "For items needed urgently, because its cycle is the fastest"
+    ],
+    "answer": 0,
+    "explanation": "EtO is for heat- and moisture-sensitive items; it is slow because of aeration.",
+    "optionRationales": [
+      "Correct: EtO is used for heat/moisture-sensitive items, accepting its long cycle and aeration.",
+      "Incorrect: Steam is preferred for routine heat-stable sets.",
+      "Incorrect: Powders and oils are sterilized with dry heat.",
+      "Incorrect: EtO cycles plus aeration are long, not fast."
+    ],
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+  },
+  {
+    "id": "EQP-Q-0167",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Which packaging must NOT be used for hydrogen peroxide gas plasma sterilization?",
+    "options": [
+      "Cellulose materials such as paper, linen and cotton towels",
+      "Tyvek-type (polyethylene) pouches made for the system",
+      "Validated trays and containers sold for use with that system",
+      "Polypropylene wraps made for low-temperature systems"
+    ],
+    "answer": 0,
+    "explanation": "No cellulose (paper, linen) in hydrogen peroxide systems; use compatible wraps and pouches.",
+    "optionRationales": [
+      "Correct: Cellulose absorbs hydrogen peroxide and can abort the cycle, so paper and linen are not used.",
+      "Incorrect: Tyvek-type pouches are compatible.",
+      "Incorrect: Validated trays are compatible.",
+      "Incorrect: Polypropylene wrap is compatible."
+    ],
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+  },
+  {
+    "id": "EQP-Q-0168",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "What are the by-products of hydrogen peroxide gas plasma sterilization?",
+    "options": [
+      "Ethylene glycol and chlorine",
+      "Water vapor and oxygen",
+      "Carbon monoxide and soot",
+      "Formaldehyde and ozone"
+    ],
+    "answer": 1,
+    "explanation": "H₂O₂ plasma leaves water and oxygen, so no aeration is needed.",
+    "optionRationales": [
+      "Incorrect: These are not its by-products.",
+      "Correct: Hydrogen peroxide breaks down into water and oxygen, so no aeration is needed.",
+      "Incorrect: These are not its by-products.",
+      "Incorrect: These are not its by-products."
+    ],
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+  },
+  {
+    "id": "EQP-Q-0169",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "A long, narrow-lumened flexible scope needs low-temperature sterilization. What must be checked before using hydrogen peroxide plasma?",
+    "options": [
+      "That the lumen length and diameter fall within the sterilizer’s validated limits",
+      "That the scope has been soaked in saline to protect its lumen during the whole cycle",
+      "That the scope has been wrapped in a cotton towel to absorb the excess peroxide",
+      "That the scope is still wet from cleaning, so the peroxide can spread evenly"
+    ],
+    "answer": 0,
+    "explanation": "Check lumen limits and dryness; follow both the device and sterilizer IFUs.",
+    "optionRationales": [
+      "Correct: H₂O₂ systems have limits on lumen length and diameter; devices outside them cannot be processed this way.",
+      "Incorrect: Saline corrodes and blocks sterilant.",
+      "Incorrect: Cotton is cellulose and absorbs the sterilant.",
+      "Incorrect: Items must be dry; moisture can cancel the cycle."
+    ],
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+  },
+  {
+    "id": "EQP-Q-0170",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Why must items be completely dry before hydrogen peroxide sterilization?",
+    "options": [
+      "Moisture can cause the cycle to abort and reduce sterilant contact",
+      "Wet items become too hot and melt inside the chamber",
+      "Water reacts with peroxide to make a toxic gas that harms staff",
+      "Dry items cost much less to sterilize than wet ones do"
+    ],
+    "answer": 0,
+    "explanation": "Items must be clean and dry for hydrogen peroxide sterilization.",
+    "optionRationales": [
+      "Correct: Moisture interferes with the vacuum and peroxide, often cancelling the cycle.",
+      "Incorrect: The process is low temperature.",
+      "Incorrect: Water does not create a toxic gas here.",
+      "Incorrect: Cost is not the reason."
+    ],
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+  },
+  {
+    "id": "EQP-Q-0171",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "Which biological indicator organism is used for hydrogen peroxide sterilization?",
+    "options": [
+      "Pseudomonas aeruginosa",
+      "Geobacillus stearothermophilus",
+      "Staphylococcus epidermidis spores",
+      "Bacillus atrophaeus"
+    ],
+    "answer": 1,
+    "explanation": "Steam and hydrogen peroxide use G. stearothermophilus BIs.",
+    "optionRationales": [
+      "Incorrect: P. aeruginosa is not a BI organism.",
+      "Correct: G. stearothermophilus spores are used to monitor hydrogen peroxide systems (as for steam).",
+      "Incorrect: S. epidermidis is not a BI organism.",
+      "Incorrect: B. atrophaeus is used for EtO and dry heat."
+    ],
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+  },
+  {
+    "id": "EQP-Q-0172",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "What is a feature of liquid peracetic acid sterilization systems?",
+    "options": [
+      "The process uses very high heat to sterilize metal instruments",
+      "Processed items are wrapped and stored on the shelf for months",
+      "The process needs a long aeration time before items can be used",
+      "Immersible devices are processed just in time and used at once"
+    ],
+    "answer": 3,
+    "explanation": "Peracetic acid: low-temperature liquid sterilization for immediate use.",
+    "optionRationales": [
+      "Incorrect: It works at low temperature (about 50–56 °C).",
+      "Incorrect: Items are not wrapped for storage.",
+      "Incorrect: It leaves no toxic residue needing aeration; it breaks down into acetic acid, water and oxygen.",
+      "Correct: Peracetic acid systems process immersible devices just in time; items are wet and used immediately."
+    ],
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
+  },
+  {
+    "id": "EQP-Q-0173",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "Which items are best sterilized by dry heat?",
+    "options": [
+      "Oils, powders and petroleum jelly",
+      "Flexible fiberoptic scopes",
+      "Linen packs and gowns",
+      "Rubber and plastic tubing"
+    ],
+    "answer": 0,
+    "explanation": "Dry heat (e.g., 160 °C/320 °F for 2 hours) suits oils, powders and glass.",
+    "optionRationales": [
+      "Correct: Dry heat penetrates substances that steam cannot, such as oils and powders.",
+      "Incorrect: Scopes cannot tolerate dry heat.",
+      "Incorrect: Linen is steam sterilized and can scorch in dry heat.",
+      "Incorrect: Dry heat temperatures damage rubber and plastics."
+    ],
+    "reference": "Fuller – Surgical Technology, dry heat sterilization"
+  },
+  {
+    "id": "EQP-Q-0174",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Why do dry-heat cycles take much longer than steam cycles?",
+    "options": [
+      "Dry heat cycles include a long vacuum stage to remove air",
+      "Dry air transfers heat to items much more slowly than moist steam",
+      "Dry heat needs extra time to remove the gas used in the chamber",
+      "Dry heat must also aerate the toxic residues from the items"
+    ],
+    "answer": 1,
+    "explanation": "Dry heat is slow because air transfers heat poorly.",
+    "optionRationales": [
+      "Incorrect: Dry heat does not use a vacuum air-removal stage.",
+      "Correct: Without moisture, heat penetrates slowly, so higher temperatures and long times are needed.",
+      "Incorrect: No gas is used in dry heat.",
+      "Incorrect: Dry heat leaves no toxic residues."
+    ],
+    "reference": "Fuller – Surgical Technology, dry heat sterilization"
+  },
+  {
+    "id": "EQP-Q-0175",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "How are many single-use items such as sutures sterilized by their manufacturers?",
+    "options": [
+      "Ionizing (gamma) radiation",
+      "Boiling water",
+      "Glutaraldehyde soaking overnight",
+      "Immediate-use steam"
+    ],
+    "answer": 0,
+    "explanation": "Manufacturers often use ionizing radiation; hospitals do not.",
+    "optionRationales": [
+      "Correct: Industrial gamma radiation sterilizes many prepackaged disposables.",
+      "Incorrect: Boiling water does not sterilize.",
+      "Incorrect: Glutaraldehyde is mainly an HLD.",
+      "Incorrect: IUSS is a hospital method for urgent items."
+    ],
+    "reference": "Fuller – Surgical Technology, sterilization methods"
+  },
+  {
+    "id": "EQP-Q-0176",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "How long must items soak in 2% glutaraldehyde to be sterilized rather than high-level disinfected?",
+    "options": [
+      "About 2 minutes, after a quick rinse",
+      "About 20 minutes, the same as for HLD",
+      "It can never sterilize at any soak time",
+      "About 10 hours, as stated on the label"
+    ],
+    "answer": 3,
+    "explanation": "Glutaraldehyde: HLD in minutes, sterilization only with prolonged (~10 h) immersion.",
+    "optionRationales": [
+      "Incorrect: Two minutes is far too short.",
+      "Incorrect: Around 20–45 minutes gives HLD, not sterilization.",
+      "Incorrect: With long enough contact it is a sterilant.",
+      "Correct: Glutaraldehyde can sterilize with prolonged immersion (about 10 hours, per label); shorter times give HLD."
+    ],
+    "reference": "Fuller – Surgical Technology, chemical sterilization"
+  },
+  {
+    "id": "EQP-Q-0177",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "A heat-sensitive camera head is labeled by its maker for low-temperature sterilization only. A staff member suggests steam to save time. What is correct?",
+    "options": [
+      "Use IUSS, since immediate-use cycles are gentler on electronics",
+      "Use steam, because it is the most reliable method for every device",
+      "Follow the maker’s instructions; steam could destroy it",
+      "Use the steam cycle but shorten it so the camera does not overheat"
+    ],
+    "answer": 2,
+    "explanation": "Always use a sterilization method validated in the device IFU.",
+    "optionRationales": [
+      "Incorrect: IUSS is still steam and still damaging.",
+      "Incorrect: Steam is best only for items that can tolerate it.",
+      "Correct: Devices are processed only by methods their manufacturer has validated; steam can destroy heat-sensitive electronics.",
+      "Incorrect: Shortened cycles do not sterilize reliably."
+    ],
+    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+  },
+  {
+    "id": "EQP-Q-0178",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "Why should a sterilization method be matched to both the device and its packaging?",
+    "options": [
+      "The packaging always melts unless it matches the device inside it",
+      "The method only works if the device and packaging are the same weight",
+      "The sterilant must be able to pass through the packaging",
+      "The packaging color shows the staff which method was used on the item"
+    ],
+    "answer": 2,
+    "explanation": "Use packaging validated for the sterilization method so the sterilant reaches the device.",
+    "optionRationales": [
+      "Incorrect: Not all mismatches melt; the problem is sterilant penetration.",
+      "Incorrect: Weight is not the matching criterion.",
+      "Correct: Packaging must let the specific sterilant penetrate (e.g., no cellulose in H₂O₂ systems; steam-permeable wraps for steam).",
+      "Incorrect: Color is not how methods are chosen."
+    ],
+    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+  },
+  {
+    "id": "EQP-Q-0179",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "What is the \"shelf life\" of a sterile item under event-related sterility?",
+    "options": [
+      "It stays sterile until an event compromises its packaging",
+      "It always expires 30 days after it was sterilized",
+      "It expires on the date stamped by the sterilizer",
+      "It is sterile for exactly one year if kept in the dark"
+    ],
+    "answer": 0,
+    "explanation": "Sterility is event-related: it lasts until an event compromises the package.",
+    "optionRationales": [
+      "Correct: Event-related sterility means time alone does not make an intact package unsterile; events do.",
+      "Incorrect: There is no universal 30-day limit.",
+      "Incorrect: Some items carry dates, but sterility is event-related.",
+      "Incorrect: Light is not the deciding factor."
+    ],
+    "reference": "AAMI ST79 / ST58, sterilization monitoring"
+  },
+  {
+    "id": "EQP-Q-0180",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Which low-temperature sterilization method has the longest total turnaround time?",
+    "options": [
+      "Immediate-use steam, because items must cool slowly",
+      "Ethylene oxide, because of its long cycle and aeration",
+      "Peracetic acid, because items must dry for a day",
+      "Hydrogen peroxide gas plasma, because of its vacuum stage"
+    ],
+    "answer": 1,
+    "explanation": "EtO has the longest turnaround (cycle plus aeration).",
+    "optionRationales": [
+      "Incorrect: IUSS is quick and is not low temperature.",
+      "Correct: EtO cycles take hours, and aeration adds many more.",
+      "Incorrect: Peracetic acid items are used wet, immediately.",
+      "Incorrect: H₂O₂ plasma cycles are short (under about 75 minutes)."
+    ],
+    "reference": "Fuller – Surgical Technology, low-temperature sterilization"
   }
 ]
