@@ -6730,5 +6730,1259 @@
       "Incorrect: The circulator isn’t following the instruments as closely."
     ],
     "reference": "Fuller – Surgical Technology, passing instruments"
+  },
+  {
+    "id": "INT-Q-0307",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "Under general anesthesia with sevoflurane, the patient’s end-tidal CO₂ rises sharply despite increased ventilation, and the heart rate climbs. What should the team suspect first?",
+    "options": [
+      "A pulmonary embolism caused by a dislodged clot",
+      "An anaphylactic reaction to the latex gloves in use",
+      "Malignant hyperthermia",
+      "Light anesthesia, so the patient needs more opioid"
+    ],
+    "answer": 2,
+    "explanation": "Earliest MH sign: unexplained rising end-tidal CO₂; also tachycardia and masseter or general rigidity. High fever is a late sign.",
+    "optionRationales": [
+      "Incorrect: A pulmonary embolism usually makes end-tidal CO₂ fall, not rise.",
+      "Incorrect: Anaphylaxis causes hypotension, bronchospasm and rash, not a rising end-tidal CO₂.",
+      "Correct: An unexplained rise in end-tidal CO₂ with tachycardia after a triggering agent is the classic early sign of MH. A high temperature often comes later.",
+      "Incorrect: Light anesthesia doesn’t raise end-tidal CO₂ despite increased ventilation."
+    ],
+    "reference": "Fuller – Surgical Technology, malignant hyperthermia; MHAUS guidance"
+  },
+  {
+    "id": "INT-Q-0308",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 1,
+    "stem": "Which drug is the specific treatment for malignant hyperthermia?",
+    "options": [
+      "Dantrolene",
+      "Epinephrine",
+      "Naloxone",
+      "Succinylcholine"
+    ],
+    "answer": 0,
+    "explanation": "Dantrolene is the only specific treatment for MH and must be available wherever triggers are used.",
+    "optionRationales": [
+      "Correct: Dantrolene stops the abnormal release of calcium inside muscle cells, which drives the MH crisis.",
+      "Incorrect: Epinephrine is for anaphylaxis and cardiac arrest.",
+      "Incorrect: Naloxone reverses opioids.",
+      "Incorrect: Succinylcholine is a trigger of MH."
+    ],
+    "reference": "Fuller – Surgical Technology, malignant hyperthermia; MHAUS guidance"
+  },
+  {
+    "id": "INT-Q-0309",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "Which anesthetic agents can trigger malignant hyperthermia?",
+    "options": [
+      "Volatile inhaled anesthetics and succinylcholine",
+      "Local anesthetics such as lidocaine and bupivacaine",
+      "Opioids such as fentanyl and morphine given IV",
+      "Propofol and other intravenous induction agents"
+    ],
+    "answer": 0,
+    "explanation": "MH triggers: volatile anesthetics and succinylcholine. A non-triggering anesthetic is used for susceptible patients.",
+    "optionRationales": [
+      "Correct: Inhaled volatile agents (e.g., sevoflurane, desflurane) and succinylcholine are the known triggers.",
+      "Incorrect: Local anesthetics are safe in MH-susceptible patients.",
+      "Incorrect: Opioids are not triggers.",
+      "Incorrect: Propofol is a safe, non-triggering agent."
+    ],
+    "reference": "Fuller – Surgical Technology, malignant hyperthermia; MHAUS guidance"
+  },
+  {
+    "id": "INT-Q-0310",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 3,
+    "stem": "During an MH crisis in an open abdominal case, how can the scrub help cool the patient?",
+    "options": [
+      "Leave the abdomen open and stop all irrigation until the crisis ends",
+      "Irrigate the open cavity with cold sterile saline as directed",
+      "Turn off the room air conditioning to keep the room quiet",
+      "Cover the patient with warm blankets to stop shivering"
+    ],
+    "answer": 1,
+    "explanation": "MH cooling: cold IV saline, ice to groin, axillae and neck, and cold lavage of open cavities, stopping at about 101.3 °F (38.5 °C).",
+    "optionRationales": [
+      "Incorrect: Cooling irrigation is helpful, not harmful.",
+      "Correct: Cold saline lavage of an open body cavity, cold IV fluids and ice packs help lower core temperature in MH.",
+      "Incorrect: The room should be kept cool, not warmer.",
+      "Incorrect: Warming worsens hyperthermia."
+    ],
+    "reference": "Fuller – Surgical Technology, malignant hyperthermia; MHAUS guidance"
+  },
+  {
+    "id": "INT-Q-0311",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 3,
+    "stem": "Dantrolene (Dantrium/Revonto) is being prepared for an MH crisis. What is it reconstituted with?",
+    "options": [
+      "Dextrose 5% in water",
+      "Sterile water without preservatives",
+      "Lactated Ringer’s solution",
+      "Normal saline with a small amount of added heparin"
+    ],
+    "answer": 1,
+    "explanation": "Dantrolene: 20 mg vials, each mixed with 60 mL of preservative-free sterile water (a newer form needs only 5 mL per 250 mg).",
+    "optionRationales": [
+      "Incorrect: D5W isn’t the diluent for dantrolene.",
+      "Correct: Each 20 mg vial is mixed with 60 mL of preservative-free sterile water and shaken until clear. Many people are needed to mix enough vials quickly.",
+      "Incorrect: LR isn’t the diluent for dantrolene.",
+      "Incorrect: Saline makes the drug precipitate."
+    ],
+    "reference": "Fuller – Surgical Technology, malignant hyperthermia; MHAUS guidance"
+  },
+  {
+    "id": "INT-Q-0312",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "The patient goes into cardiac arrest during an open abdominal procedure. What is the scrub’s main responsibility?",
+    "options": [
+      "Start the defibrillator and deliver the first shock themselves",
+      "Remove all instruments from the field and break down the setup",
+      "Keep the field sterile and protect the wound, while helping as directed",
+      "Break scrub at once to start chest compressions until the code team arrives"
+    ],
+    "answer": 2,
+    "explanation": "In a code, the scrub maintains sterility, protects the wound and keeps track of counted items.",
+    "optionRationales": [
+      "Incorrect: The defibrillator is run by the code team.",
+      "Incorrect: The setup and count must be preserved.",
+      "Correct: The scrub stays sterile, covers the wound with sterile towels, keeps track of instruments and sponges, and supports the team as directed.",
+      "Incorrect: Compressions are done by unscrubbed staff; the scrub keeps the field."
+    ],
+    "reference": "Fuller – Surgical Technology, emergency situations"
+  },
+  {
+    "id": "INT-Q-0313",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 3,
+    "stem": "During open-chest cardiac surgery, the patient develops ventricular fibrillation. What should the scrub have ready?",
+    "options": [
+      "A sterile tourniquet for the patient’s arm",
+      "A cold saline basin to cool the heart",
+      "Sterile internal defibrillator paddles",
+      "External paddles placed over the sterile drapes"
+    ],
+    "answer": 2,
+    "explanation": "Open chest: internal paddles at low energy directly on the heart.",
+    "optionRationales": [
+      "Incorrect: A tourniquet has no role here.",
+      "Incorrect: Cooling isn’t the treatment for VF.",
+      "Correct: With the chest open, sterile internal paddles are placed directly on the heart at a much lower energy.",
+      "Incorrect: External paddles over drapes don’t deliver current effectively and break sterility."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery"
+  },
+  {
+    "id": "INT-Q-0314",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 1,
+    "stem": "What are the three elements of the fire triangle?",
+    "options": [
+      "Smoke, flame and an alarm",
+      "Heat, light and electricity",
+      "Oxygen, nitrogen and carbon dioxide in the room air",
+      "An ignition source, a fuel and an oxidizer"
+    ],
+    "answer": 3,
+    "explanation": "OR fire prevention means keeping ignition sources, fuels and oxidizers apart.",
+    "optionRationales": [
+      "Incorrect: These are effects of a fire, not its causes.",
+      "Incorrect: These aren’t the three fire elements.",
+      "Incorrect: Nitrogen and CO₂ don’t support fire.",
+      "Correct: A fire needs an ignition source (e.g., ESU, laser, light cable), fuel (e.g., drapes, alcohol prep) and an oxidizer (O₂ or N₂O)."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, fire safety"
+  },
+  {
+    "id": "INT-Q-0315",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "Before the drapes are applied, what must happen with an alcohol-based skin prep?",
+    "options": [
+      "It must be warmed with the ESU so it dries faster",
+      "It must be covered with drapes right away to keep it moist",
+      "It must be blotted with a towel so the patient isn’t cold",
+      "It must dry fully and any pooled solution must be removed"
+    ],
+    "answer": 3,
+    "explanation": "Allow alcohol prep to dry fully before draping and before using any ignition source.",
+    "optionRationales": [
+      "Incorrect: Using the ESU to dry prep is a fire hazard.",
+      "Incorrect: Draping wet prep traps flammable vapors.",
+      "Incorrect: Blotting removes the antiseptic and isn’t the safety step.",
+      "Correct: Alcohol vapors under drapes are a fuel; the prep must dry completely (per the label) and pooling in hair or skin folds is removed."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, fire safety"
+  },
+  {
+    "id": "INT-Q-0316",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 3,
+    "stem": "A fire starts on the drapes during a procedure. What should be done first?",
+    "options": [
+      "Pour alcohol over the burning drapes to cool them quickly",
+      "Stop the flow of oxygen, remove burning materials and put them out",
+      "Keep operating while the circulator goes to find the nearest extinguisher",
+      "Leave the room first and call for the fire department to come"
+    ],
+    "answer": 1,
+    "explanation": "Surgical fire: stop the gas, remove burning items, extinguish, care for the patient.",
+    "optionRationales": [
+      "Incorrect: Alcohol is a fuel.",
+      "Correct: Stopping oxidizer flow, removing burning drapes from the patient and extinguishing them (e.g., with saline) are immediate actions; then the patient is assessed.",
+      "Incorrect: Surgery stops so the fire can be managed.",
+      "Incorrect: Patient rescue comes before leaving."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, fire safety"
+  },
+  {
+    "id": "INT-Q-0317",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 3,
+    "stem": "A fire occurs in the airway during a tonsillectomy. What is the correct order of actions?",
+    "options": [
+      "Stop the gas, remove the ET tube, pour saline into the airway, then re-establish ventilation",
+      "Pour saline into the airway and leave the tube in place until the case ends",
+      "Remove the ET tube, turn up the oxygen, then pour saline into the airway",
+      "Continue ventilating with 100% oxygen and call for help"
+    ],
+    "answer": 0,
+    "explanation": "Airway fire: stop gas, remove tube, saline, then ventilate and assess.",
+    "optionRationales": [
+      "Correct: Stopping gas flow removes the oxidizer, the burning tube is removed, saline puts out embers, and then the airway is re-established.",
+      "Incorrect: A burning tube must be removed.",
+      "Incorrect: Increasing oxygen feeds the fire.",
+      "Incorrect: 100% oxygen feeds the fire."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, fire safety"
+  },
+  {
+    "id": "INT-Q-0318",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "What does the acronym RACE stand for in fire response?",
+    "options": [
+      "Report, Activate, Close, Escape",
+      "Run, Alert, Call, Exit",
+      "Rescue, Alarm, Confine, Extinguish",
+      "Respond, Activate, Contain, Evacuate"
+    ],
+    "answer": 2,
+    "explanation": "RACE is the fire response sequence; PASS is how to use an extinguisher.",
+    "optionRationales": [
+      "Incorrect: These are not the RACE steps.",
+      "Incorrect: These are not the RACE steps.",
+      "Correct: RACE: rescue anyone in danger, raise the alarm, confine the fire (close doors), and extinguish or evacuate.",
+      "Incorrect: These are not the RACE steps."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, fire safety"
+  },
+  {
+    "id": "INT-Q-0319",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 1,
+    "stem": "How is a fire extinguisher used (PASS)?",
+    "options": [
+      "Pull the pin, Aim at the base, Squeeze, Sweep",
+      "Pull the hose, Aim high, Squeeze, Step back",
+      "Point, Activate, Spray, Seal the door",
+      "Push the button, Aim at the flames, Spray, Stop"
+    ],
+    "answer": 0,
+    "explanation": "PASS: pull, aim at the base, squeeze, sweep.",
+    "optionRationales": [
+      "Correct: PASS: pull, aim at the base of the fire, squeeze the handle, sweep side to side.",
+      "Incorrect: Aiming high misses the fuel.",
+      "Incorrect: This isn’t the PASS sequence.",
+      "Incorrect: Aiming at the flames rather than the base is less effective."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, fire safety"
+  },
+  {
+    "id": "INT-Q-0320",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "Sudden heavy bleeding occurs during an abdominal case. What should the scrub do first?",
+    "options": [
+      "Ask the circulator to call the surgeon’s office",
+      "Open the specimen containers for the pathologist",
+      "Stop and count the instruments to make sure nothing is missing",
+      "Pass laps and suction, and be ready with vascular clamps"
+    ],
+    "answer": 3,
+    "explanation": "Hemorrhage: pressure, suction, exposure, clamps and sutures, and extra sponges counted as added.",
+    "optionRationales": [
+      "Incorrect: This doesn’t help control bleeding.",
+      "Incorrect: Specimen handling isn’t urgent.",
+      "Incorrect: Counting is not the first priority during hemorrhage.",
+      "Correct: Laps for pressure, suction for visibility and vascular clamps or sutures to control the vessel are needed immediately."
+    ],
+    "reference": "Fuller – Surgical Technology, emergency situations"
+  },
+  {
+    "id": "INT-Q-0321",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 3,
+    "stem": "During a hemorrhage, many extra lap sponges are opened quickly. How are they managed?",
+    "options": [
+      "Leave them out of the count, since it is an emergency",
+      "Count them only if they are used in the wound",
+      "Count and record them as they are added, even in a rush",
+      "Add them without counting and sort out the count once bleeding stops"
+    ],
+    "answer": 2,
+    "explanation": "Count added items even during emergencies; imaging may be needed if counts can’t be reconciled.",
+    "optionRationales": [
+      "Incorrect: Emergencies raise, not lower, the risk.",
+      "Incorrect: All items on the field are counted.",
+      "Correct: Added items are counted and recorded at once, because emergencies increase the risk of retained items.",
+      "Incorrect: Uncounted items make the final count unreliable."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, retained surgical items"
+  },
+  {
+    "id": "INT-Q-0322",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "During a sitting craniotomy, the anesthesia provider suspects a venous air embolism. What may the surgeon ask the scrub to do?",
+    "options": [
+      "Flood the field with saline to stop more air entering",
+      "Apply bone wax to all of the scalp edges",
+      "Raise the patient’s head further to lower venous pressure",
+      "Increase suction at the wound to remove the air"
+    ],
+    "answer": 0,
+    "explanation": "Venous air embolism: flood the field, seal open vessels, and the team positions the patient as directed.",
+    "optionRationales": [
+      "Correct: Flooding the field with saline (or saline-soaked sponges) seals open veins, preventing more air entry; bone edges may also be waxed.",
+      "Incorrect: Bone wax applies to bone, not the scalp.",
+      "Incorrect: Raising the head increases the risk.",
+      "Incorrect: Suction can draw more air in."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery"
+  },
+  {
+    "id": "INT-Q-0323",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "A patient develops hives, wheezing and low blood pressure soon after a latex catheter is inserted. What should be suspected?",
+    "options": [
+      "A latex allergic reaction (anaphylaxis)",
+      "Fluid overload from the IV fluids given",
+      "Malignant hyperthermia from the inserted catheter",
+      "A normal response to urinary catheterization"
+    ],
+    "answer": 0,
+    "explanation": "Latex anaphylaxis: remove latex, give epinephrine, support airway and circulation.",
+    "optionRationales": [
+      "Correct: Hives, bronchospasm and hypotension after latex contact suggest anaphylaxis; the latex is removed and epinephrine given.",
+      "Incorrect: Fluid overload doesn’t cause hives.",
+      "Incorrect: MH doesn’t cause hives.",
+      "Incorrect: These aren’t normal responses."
+    ],
+    "reference": "Fuller – Surgical Technology, latex allergy"
+  },
+  {
+    "id": "INT-Q-0324",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 3,
+    "stem": "During a strabismus repair, the surgeon pulls on an eye muscle and the heart rate drops sharply. What is the immediate action?",
+    "options": [
+      "Ask anesthesia to give succinylcholine to relax the eye muscle",
+      "Ask the surgeon to release traction on the muscle",
+      "Start chest compressions straight away",
+      "Increase traction to finish the step quickly"
+    ],
+    "answer": 1,
+    "explanation": "Oculocardiac reflex: stop traction; atropine if bradycardia persists.",
+    "optionRationales": [
+      "Incorrect: Succinylcholine doesn’t treat this.",
+      "Correct: This is the oculocardiac reflex; releasing traction usually restores the heart rate. Atropine may be given if needed.",
+      "Incorrect: Releasing traction comes first; compressions are only for arrest.",
+      "Incorrect: More traction worsens the reflex."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic surgery"
+  },
+  {
+    "id": "INT-Q-0325",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "An emergency C-section is called for fetal distress. What is the scrub’s priority?",
+    "options": [
+      "Open the essential instruments and be ready for incision fast",
+      "Wait for the surgeon to pick each instrument to open",
+      "Set up the entire tray exactly as it would be for an elective case",
+      "Do a full instrument count before anything else is opened"
+    ],
+    "answer": 0,
+    "explanation": "Emergency C-section: prioritise the instruments needed to deliver the baby fast.",
+    "optionRationales": [
+      "Correct: Speed matters: the essential instruments (knife, scissors, clamps, retractors, suction) are opened and ready, and counts are done as policy allows.",
+      "Incorrect: The scrub anticipates and prepares.",
+      "Incorrect: A full elective setup may take too long.",
+      "Incorrect: Counts may be done as possible, without delaying delivery."
+    ],
+    "reference": "Fuller – Surgical Technology, obstetric surgery"
+  },
+  {
+    "id": "INT-Q-0326",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "Why is a sterile towel placed over the open wound during a code?",
+    "options": [
+      "To keep the wound warm during the resuscitation",
+      "To keep the room quieter during the code",
+      "To protect the wound from contamination during resuscitation",
+      "To absorb the blood loss and stop bleeding"
+    ],
+    "answer": 2,
+    "explanation": "Protect the open wound during emergencies.",
+    "optionRationales": [
+      "Incorrect: Warmth isn’t the purpose; protecting the open wound from contamination is.",
+      "Incorrect: Noise isn’t the reason.",
+      "Correct: During resuscitation many people move around the patient; covering the wound protects it.",
+      "Incorrect: A towel doesn’t stop bleeding."
+    ],
+    "reference": "Fuller – Surgical Technology, emergency situations"
+  },
+  {
+    "id": "INT-Q-0327",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 1,
+    "stem": "Where should the emergency (crash) cart be?",
+    "options": [
+      "Only in the PACU",
+      "Locked in the pharmacy until needed",
+      "Readily available, with staff knowing where it is",
+      "Stored in the sterile core with the other sterile supplies"
+    ],
+    "answer": 2,
+    "explanation": "Know where emergency equipment is and check it regularly.",
+    "optionRationales": [
+      "Incorrect: It is needed in the OR too.",
+      "Incorrect: Locking it away delays care.",
+      "Correct: The crash cart must be immediately available, checked regularly and known to all.",
+      "Incorrect: It isn’t a sterile supply."
+    ],
+    "reference": "Fuller – Surgical Technology, emergency situations"
+  },
+  {
+    "id": "INT-Q-0328",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 3,
+    "stem": "A patient in the prone position for spine surgery goes into cardiac arrest. What should the scrub anticipate?",
+    "options": [
+      "Removing all the spinal implants before anything else is done",
+      "Always starting chest compressions with the patient still in the prone position",
+      "Leaving the field to help push on the chest",
+      "Covering the wound quickly so the patient can be turned supine for CPR"
+    ],
+    "answer": 3,
+    "explanation": "Prone arrest: cover the wound and prepare to turn the patient supine.",
+    "optionRationales": [
+      "Incorrect: Implant removal isn’t a priority.",
+      "Incorrect: Prone CPR is possible, but turning is usually planned.",
+      "Incorrect: The scrub stays with the sterile field.",
+      "Correct: Usually the wound is covered and the patient turned supine for CPR. Prone CPR may be started if turning is delayed."
+    ],
+    "reference": "Fuller – Surgical Technology, emergency situations"
+  },
+  {
+    "id": "INT-Q-0329",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "Massive bleeding is expected during a liver resection. Which device may be set up to return the patient’s own blood?",
+    "options": [
+      "A pneumatic tourniquet on the arm",
+      "A forced-air warming blanket and fluid warmer",
+      "A smoke evacuator and filter",
+      "A cell saver (autotransfusion device)"
+    ],
+    "answer": 3,
+    "explanation": "Cell salvage reduces the need for donor blood in high-blood-loss cases.",
+    "optionRationales": [
+      "Incorrect: A tourniquet isn’t used on the liver.",
+      "Incorrect: Warming devices don’t return blood.",
+      "Incorrect: Smoke evacuators remove plume.",
+      "Correct: A cell saver collects, washes and returns the patient’s own red cells."
+    ],
+    "reference": "Fuller – Surgical Technology, blood salvage"
+  },
+  {
+    "id": "INT-Q-0330",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 3,
+    "stem": "During a cell saver case, the surgeon wants to irrigate with an antibiotic solution. What should the scrub do?",
+    "options": [
+      "Stop using suction completely",
+      "Mix the antibiotic into the anticoagulant",
+      "Switch to a separate suction so the irrigant isn’t salvaged",
+      "Use the cell saver suction to save time"
+    ],
+    "answer": 2,
+    "explanation": "Keep incompatible substances out of the cell saver suction.",
+    "optionRationales": [
+      "Incorrect: Suction is still needed; a separate line is used.",
+      "Incorrect: Drugs aren’t mixed into the anticoagulant line.",
+      "Correct: Substances such as antibiotics, topical hemostats and sterile water shouldn’t be suctioned into the cell saver; a separate waste suction is used.",
+      "Incorrect: Salvaging irrigant contaminates the blood product."
+    ],
+    "reference": "Fuller – Surgical Technology, blood salvage"
+  },
+  {
+    "id": "INT-Q-0331",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "What does the scrub do if the OR must be evacuated during surgery?",
+    "options": [
+      "Leave the field immediately without the patient",
+      "Keep working until the procedure is finished",
+      "Break down the setup before leaving",
+      "Help close or cover the wound and move with the patient as directed"
+    ],
+    "answer": 3,
+    "explanation": "In evacuation, protect the patient and wound and follow the plan.",
+    "optionRationales": [
+      "Incorrect: Patients aren’t abandoned.",
+      "Incorrect: Evacuation takes priority.",
+      "Incorrect: There is no time to break down.",
+      "Correct: The surgeon decides whether to close quickly or pack the wound; the scrub helps and moves with the patient."
+    ],
+    "reference": "Fuller – Surgical Technology, emergency situations"
+  },
+  {
+    "id": "INT-Q-0332",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 2,
+    "stem": "The scrub notices the ESU pencil lying on the drapes, outside its holster. What should be done?",
+    "options": [
+      "Unplug the generator",
+      "Place it in the holster at once",
+      "Tape it to the drape so it can’t fall",
+      "Leave it, since it is turned off"
+    ],
+    "answer": 1,
+    "explanation": "Holster the ESU pencil whenever it is not in use.",
+    "optionRationales": [
+      "Incorrect: Unplugging stops the case; holstering is enough.",
+      "Correct: A pencil can be activated accidentally by pressure; keeping it holstered prevents burns and fires.",
+      "Incorrect: Taping doesn’t prevent activation.",
+      "Incorrect: It is only safe when holstered."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, electrosurgical safety"
+  },
+  {
+    "id": "INT-Q-0333",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 2,
+    "stem": "A team member is leaning on the patient’s arm during a long case. Why should the scrub speak up?",
+    "options": [
+      "It slows the surgeon down",
+      "Sustained pressure can cause nerve or pressure injury",
+      "It may tip the armboard and pull on the patient’s IV line",
+      "It breaks the sterile field"
+    ],
+    "answer": 1,
+    "explanation": "Watch for and stop pressure on the patient from team members or equipment.",
+    "optionRationales": [
+      "Incorrect: Speed isn’t the concern.",
+      "Correct: Leaning on a patient can compress nerves and vessels or cause pressure injury.",
+      "Incorrect: Armboard stability isn’t the main concern; nerve and pressure injury are.",
+      "Incorrect: The concern is injury, not sterility."
+    ],
+    "reference": "Fuller – Surgical Technology, positioning"
+  },
+  {
+    "id": "INT-Q-0334",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 1,
+    "stem": "Why are warmed irrigation and a forced-air warmer used during long cases?",
+    "options": [
+      "To dry the patient’s skin",
+      "To make the anesthesia work faster",
+      "To prevent hypothermia",
+      "To keep the instruments warm"
+    ],
+    "answer": 2,
+    "explanation": "Prevent hypothermia with warmed fluids and active warming.",
+    "optionRationales": [
+      "Incorrect: Drying skin isn’t the purpose.",
+      "Incorrect: Warming doesn’t speed anesthesia.",
+      "Correct: Long cases, open cavities and cold rooms cause heat loss; hypothermia increases bleeding, infection and cardiac risk.",
+      "Incorrect: Instruments aren’t warmed for this."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, hypothermia prevention"
+  },
+  {
+    "id": "INT-Q-0335",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 3,
+    "stem": "During the time-out, the scrub notices the consent says \"right\" but the site marking is on the left. What should the scrub do?",
+    "options": [
+      "Assume the consent has a typing error and continue",
+      "Stay quiet, since the surgeon is responsible for the side",
+      "Mention it after the incision is made",
+      "Speak up and stop the process until it is resolved"
+    ],
+    "answer": 3,
+    "explanation": "Anyone can and must stop the line for a discrepancy.",
+    "optionRationales": [
+      "Incorrect: Assumptions cause wrong-site surgery.",
+      "Incorrect: All team members share responsibility for the time-out.",
+      "Incorrect: It must be resolved before incision.",
+      "Correct: Every team member is responsible for raising a discrepancy; the process stops until the correct site is confirmed."
+    ],
+    "reference": "The Joint Commission Universal Protocol"
+  },
+  {
+    "id": "INT-Q-0336",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 2,
+    "stem": "The scrub sees a frayed ESU cord before the case. What should be done?",
+    "options": [
+      "Use it only at low power settings",
+      "Take it out of service and get a replacement",
+      "Wrap tape around the damaged area and use it",
+      "Use it and report it after the case"
+    ],
+    "answer": 1,
+    "explanation": "Remove damaged equipment from service before use.",
+    "optionRationales": [
+      "Incorrect: Any use is unsafe.",
+      "Correct: Damaged cords can cause shocks or burns; they are removed from service and reported.",
+      "Incorrect: Tape isn’t a safe repair.",
+      "Incorrect: Reporting after use still risks injury."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, electrical safety"
+  },
+  {
+    "id": "INT-Q-0337",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 2,
+    "stem": "Why are sequential compression devices (SCDs) placed on the legs before long cases?",
+    "options": [
+      "To reduce the risk of deep vein thrombosis",
+      "To hold the legs in position",
+      "To raise the patient’s blood pressure during induction",
+      "To keep the legs warm"
+    ],
+    "answer": 0,
+    "explanation": "Sequential compression devices squeeze the legs in cycles, preventing venous stasis and deep vein thrombosis.",
+    "optionRationales": [
+      "Correct: SCDs squeeze the legs in cycles to promote venous return and prevent DVT.",
+      "Incorrect: They don’t position the legs.",
+      "Incorrect: BP control isn’t their purpose.",
+      "Incorrect: Warming isn’t their purpose."
+    ],
+    "reference": "Fuller – Surgical Technology, positioning"
+  },
+  {
+    "id": "INT-Q-0338",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 3,
+    "stem": "The scrub notices that the dispersive pad’s edge has lifted after the patient was repositioned. What should happen?",
+    "options": [
+      "Ignore it, since most of the pad is still attached",
+      "Increase the ESU power setting to make up for the poor contact",
+      "Tell the circulator so the pad can be checked or replaced",
+      "Push the edge down through the drapes with a hand"
+    ],
+    "answer": 2,
+    "explanation": "After repositioning, recheck the dispersive pad.",
+    "optionRationales": [
+      "Incorrect: Partial contact is dangerous.",
+      "Incorrect: More power increases burn risk.",
+      "Correct: Partial contact concentrates current and can cause burns at the pad site, so the pad is reassessed.",
+      "Incorrect: The scrub can’t reach under the drapes."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, electrosurgical safety"
+  },
+  {
+    "id": "INT-Q-0339",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 1,
+    "stem": "Fluid has spilled on the floor near the OR table. What should be done?",
+    "options": [
+      "Cover it with a towel and carry on until the case ends",
+      "Leave it until the end of the case",
+      "Have it cleaned up promptly to prevent slips",
+      "Ask everyone to step around it"
+    ],
+    "answer": 2,
+    "explanation": "Clean spills promptly to prevent falls and exposure.",
+    "optionRationales": [
+      "Incorrect: A towel may not prevent slips.",
+      "Incorrect: Delaying cleanup risks falls.",
+      "Correct: Spills are slip hazards and, if blood, exposure hazards; they are cleaned promptly.",
+      "Incorrect: Stepping around it isn’t reliable."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, environmental safety"
+  },
+  {
+    "id": "INT-Q-0340",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 2,
+    "stem": "Why are the patient’s arms secured on armboards at less than 90°?",
+    "options": [
+      "To make room for the anesthesia cart",
+      "To let the surgeon stand closer",
+      "To keep the IV lines from kinking",
+      "To prevent stretch injury to the brachial plexus"
+    ],
+    "answer": 3,
+    "explanation": "Keep arm abduction below 90° to protect the brachial plexus.",
+    "optionRationales": [
+      "Incorrect: Space isn’t the reason.",
+      "Incorrect: Surgeon positioning isn’t the reason.",
+      "Incorrect: Line care isn’t the main reason.",
+      "Correct: Abducting the arm more than 90° stretches the brachial plexus and can cause nerve injury."
+    ],
+    "reference": "Fuller – Surgical Technology, positioning"
+  },
+  {
+    "id": "INT-Q-0341",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 2,
+    "stem": "Sharps are building up on the Mayo stand. What should the scrub do?",
+    "options": [
+      "Put them in the kick bucket",
+      "Put used sharps in the needle counter or sharps container",
+      "Pass them back to the surgeon for reuse",
+      "Leave them loose so they can be counted later"
+    ],
+    "answer": 1,
+    "explanation": "Used sharps are kept in a needle counter or sharps container on the field, never left loose.",
+    "optionRationales": [
+      "Incorrect: Sharps in the kick bucket are a hazard.",
+      "Correct: Used sharps go in a needle counter or sharps container, which keeps them contained and countable.",
+      "Incorrect: Used needles aren’t reused.",
+      "Incorrect: Loose sharps cause injuries."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sharps safety"
+  },
+  {
+    "id": "INT-Q-0342",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 3,
+    "stem": "The scrub notices the patient’s heels are resting directly on the hard table during a long case. What preventive action is appropriate?",
+    "options": [
+      "Move the drapes to cover the heels",
+      "Ask the circulator to pad or float the heels",
+      "Lower the table so that less weight rests on the heels",
+      "Leave them, since the case is half over"
+    ],
+    "answer": 1,
+    "explanation": "Pad bony prominences to prevent pressure injury.",
+    "optionRationales": [
+      "Incorrect: Drapes don’t relieve pressure.",
+      "Correct: Heels are prone to pressure injury; padding or floating them prevents ulcers.",
+      "Incorrect: Table height doesn’t affect heel pressure.",
+      "Incorrect: Pressure injury risk rises with time."
+    ],
+    "reference": "Fuller – Surgical Technology, positioning"
+  },
+  {
+    "id": "INT-Q-0343",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 2,
+    "stem": "Why should the scrub tell the team when using an instrument that is hot, such as an ultrasonic blade?",
+    "options": [
+      "So the circulator can record the time",
+      "So the circulator can lower the device’s power settings",
+      "So it can be counted as a sharp",
+      "So it isn’t set on the patient or drapes before cooling"
+    ],
+    "answer": 3,
+    "explanation": "Communicate hazards so the team can prevent injury.",
+    "optionRationales": [
+      "Incorrect: Time isn’t recorded for this.",
+      "Incorrect: A lower setting doesn’t cool a blade that is already hot.",
+      "Incorrect: It isn’t a sharp.",
+      "Correct: Hot tips can burn tissue or drapes; awareness prevents injury."
+    ],
+    "reference": "Fuller – Surgical Technology, energy devices"
+  },
+  {
+    "id": "INT-Q-0344",
+    "category": "intraop",
+    "subtopic": "I.B.24",
+    "difficulty": 2,
+    "stem": "The scrub notices the blood in the wound has become very dark. What might this indicate?",
+    "options": [
+      "Low oxygen saturation in the patient",
+      "Normal venous blood only",
+      "That the irrigation fluid being used is too warm",
+      "A good response to anesthesia"
+    ],
+    "answer": 0,
+    "explanation": "Report changes in blood colour; dark blood may signal hypoxia.",
+    "optionRationales": [
+      "Correct: Dark blood can signal poor oxygenation; the scrub tells the surgeon and anesthesia.",
+      "Incorrect: Arterial bleeding should be bright; a change is significant.",
+      "Incorrect: Irrigation doesn’t change blood colour like this.",
+      "Incorrect: It isn’t a sign of good response."
+    ],
+    "reference": "Fuller – Surgical Technology, intraoperative monitoring"
+  },
+  {
+    "id": "INT-Q-0345",
+    "category": "intraop",
+    "subtopic": "I.B.24",
+    "difficulty": 2,
+    "stem": "How is blood loss estimated from used sponges?",
+    "options": [
+      "Asking the surgeon to estimate by looking",
+      "Measuring the length of the incision",
+      "Weighing them and subtracting their dry weight (1 g ≈ 1 mL)",
+      "Counting them and multiplying by 500 mL"
+    ],
+    "answer": 2,
+    "explanation": "Weigh sponges for accurate blood-loss estimation.",
+    "optionRationales": [
+      "Incorrect: Visual estimates are often inaccurate.",
+      "Incorrect: Incision length isn’t related.",
+      "Correct: Weighing sponges and subtracting dry weight gives a reasonable estimate; 1 g of blood ≈ 1 mL.",
+      "Incorrect: This would wildly overestimate."
+    ],
+    "reference": "Fuller – Surgical Technology, intraoperative blood loss"
+  },
+  {
+    "id": "INT-Q-0346",
+    "category": "intraop",
+    "subtopic": "I.B.24",
+    "difficulty": 3,
+    "stem": "The scrub notices diffuse oozing from all cut surfaces and needle holes late in a long case with large blood loss. What could this suggest?",
+    "options": [
+      "That the ESU setting is too low",
+      "A clotting problem, such as dilution of clotting factors",
+      "Normal bleeding at the end of a case",
+      "That the sutures and needles are too large for the tissue being closed"
+    ],
+    "answer": 1,
+    "explanation": "Report diffuse oozing; it may signal coagulopathy.",
+    "optionRationales": [
+      "Incorrect: ESU settings don’t cause diffuse oozing.",
+      "Correct: Diffuse oozing after massive bleeding suggests coagulopathy (e.g., dilution or DIC); the surgeon and anesthesia should be told.",
+      "Incorrect: This isn’t normal.",
+      "Incorrect: Suture size doesn’t cause diffuse oozing."
+    ],
+    "reference": "Fuller – Surgical Technology, intraoperative monitoring"
+  },
+  {
+    "id": "INT-Q-0347",
+    "category": "intraop",
+    "subtopic": "I.B.24",
+    "difficulty": 1,
+    "stem": "Why should the scrub watch the patient’s position under the drapes during the case?",
+    "options": [
+      "To make sure the drapes look neat",
+      "To keep the patient from moving the drapes",
+      "To spot slipping or pressure that could injure the patient",
+      "To check the patient is comfortable"
+    ],
+    "answer": 2,
+    "explanation": "Observe and report changes in patient position.",
+    "optionRationales": [
+      "Incorrect: Appearance isn’t the reason.",
+      "Incorrect: The concern is injury.",
+      "Correct: Limbs can slip off armboards or press on equipment; spotting this early prevents injury.",
+      "Incorrect: The patient is anesthetized."
+    ],
+    "reference": "Fuller – Surgical Technology, positioning"
+  },
+  {
+    "id": "INT-Q-0348",
+    "category": "intraop",
+    "subtopic": "I.B.24",
+    "difficulty": 2,
+    "stem": "The scrub notices the patient moving slightly during a general anesthetic. What should be done?",
+    "options": [
+      "Tell the surgeon and anesthesia provider at once",
+      "Ask the circulator to restrain the arms",
+      "Ignore it, since anesthesia handles it",
+      "Keep working, since slight movement is normal under anesthesia"
+    ],
+    "answer": 0,
+    "explanation": "Report patient movement during general anesthesia.",
+    "optionRationales": [
+      "Correct: Movement may mean light anesthesia; it must be reported so it can be managed safely.",
+      "Incorrect: Restraint doesn’t address the cause.",
+      "Incorrect: All team members report observations.",
+      "Incorrect: Movement under general anesthesia isn’t normal and must be reported."
+    ],
+    "reference": "Fuller – Surgical Technology, intraoperative monitoring"
+  },
+  {
+    "id": "INT-Q-0349",
+    "category": "intraop",
+    "subtopic": "I.B.24",
+    "difficulty": 2,
+    "stem": "During a long case, the scrub sees the urine in the catheter bag turn red. What should be done?",
+    "options": [
+      "Report it to the surgeon and anesthesia",
+      "Empty the bag so it looks normal",
+      "Ignore it, since urine colour varies during long cases",
+      "Increase the irrigation"
+    ],
+    "answer": 0,
+    "explanation": "Report blood in the urine during surgery.",
+    "optionRationales": [
+      "Correct: Blood in urine may mean bladder or ureter injury, or a reaction; it must be reported.",
+      "Incorrect: Emptying hides the finding.",
+      "Incorrect: A sudden change is significant.",
+      "Incorrect: Irrigation doesn’t address it."
+    ],
+    "reference": "Fuller – Surgical Technology, intraoperative monitoring"
+  },
+  {
+    "id": "INT-Q-0350",
+    "category": "intraop",
+    "subtopic": "I.B.24",
+    "difficulty": 3,
+    "stem": "The scrub notices bright red, pulsing blood from deep in the wound. What does this suggest?",
+    "options": [
+      "Arterial bleeding",
+      "Capillary bleeding",
+      "Venous oozing",
+      "Fluid from the irrigation"
+    ],
+    "answer": 0,
+    "explanation": "Bright red, pulsatile bleeding is arterial; dark, steady flow is venous; a slow ooze is capillary.",
+    "optionRationales": [
+      "Correct: Bright red, pulsatile flow is arterial and needs immediate control.",
+      "Incorrect: Capillary bleeding is a slow ooze.",
+      "Incorrect: Venous blood is darker and flows steadily.",
+      "Incorrect: Irrigation doesn’t pulse or look like this."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0351",
+    "category": "intraop",
+    "subtopic": "I.B.24",
+    "difficulty": 2,
+    "stem": "A fully soaked lap sponge holds approximately how much blood?",
+    "options": [
+      "About 5 mL",
+      "About 1,000 mL",
+      "About 500 mL",
+      "About 100 mL"
+    ],
+    "answer": 3,
+    "explanation": "Estimates: saturated lap ~100 mL; 4×4 ~10 mL.",
+    "optionRationales": [
+      "Incorrect: About 5 mL is far less than a soaked lap holds; even a 4×4 holds about 10 mL.",
+      "Incorrect: A lap sponge can’t hold anywhere near 1,000 mL; that would be a massive loss.",
+      "Incorrect: About 500 mL is roughly five times what a soaked lap holds.",
+      "Correct: A saturated lap sponge holds roughly 100 mL (a 4×4 about 10 mL); weighing is more accurate."
+    ],
+    "reference": "Fuller – Surgical Technology, intraoperative blood loss"
+  },
+  {
+    "id": "INT-Q-0352",
+    "category": "intraop",
+    "subtopic": "I.B.24",
+    "difficulty": 1,
+    "stem": "Who should the scrub tell about rising blood loss?",
+    "options": [
+      "The surgeon, anesthesia provider and circulator",
+      "Only the anesthesia provider, at the next pause in the case",
+      "Only the circulator at the end of the case",
+      "Nobody, since anesthesia already knows"
+    ],
+    "answer": 0,
+    "explanation": "Communicate blood loss promptly to the team.",
+    "optionRationales": [
+      "Correct: Blood loss affects fluid and transfusion decisions; the whole team needs to know.",
+      "Incorrect: The surgeon and circulator also need to know, and waiting delays decisions.",
+      "Incorrect: Waiting until the end is too late.",
+      "Incorrect: Anesthesia relies on the team for sponge and suction data."
+    ],
+    "reference": "Fuller – Surgical Technology, intraoperative blood loss"
+  },
+  {
+    "id": "INT-Q-0353",
+    "category": "intraop",
+    "subtopic": "I.B.24",
+    "difficulty": 2,
+    "stem": "During a laparoscopy, the scrub sees blood pooling on the floor below the patient. What should be done?",
+    "options": [
+      "Clean it up quietly",
+      "Alert the team, since there may be unseen bleeding",
+      "Assume it is irrigation",
+      "Wait for the end of the case"
+    ],
+    "answer": 1,
+    "explanation": "Report unexpected blood anywhere around the patient.",
+    "optionRationales": [
+      "Incorrect: Quiet cleanup hides important information.",
+      "Correct: Blood pooling may mean bleeding that isn’t visible on camera or from a port site; the team must know.",
+      "Incorrect: It may be blood, not irrigation.",
+      "Incorrect: Delay may endanger the patient."
+    ],
+    "reference": "Fuller – Surgical Technology, intraoperative monitoring"
+  },
+  {
+    "id": "INT-Q-0354",
+    "category": "intraop",
+    "subtopic": "I.B.18",
+    "difficulty": 2,
+    "stem": "How should a sponge be used to clear blood from tissue?",
+    "options": [
+      "Wipe it firmly across the tissue in one direction to clear the field",
+      "Dab or blot it gently",
+      "Rub it in circles",
+      "Press and twist it"
+    ],
+    "answer": 1,
+    "explanation": "Sponge by blotting, not wiping, to protect tissue and leave clots in place.",
+    "optionRationales": [
+      "Incorrect: Wiping can damage tissue and pull off clots.",
+      "Correct: Blotting removes blood without damaging tissue or dislodging clots.",
+      "Incorrect: Rubbing damages tissue.",
+      "Incorrect: Twisting damages tissue."
+    ],
+    "reference": "Fuller – Surgical Technology, sponges"
+  },
+  {
+    "id": "INT-Q-0355",
+    "category": "intraop",
+    "subtopic": "I.B.18",
+    "difficulty": 2,
+    "stem": "Why are lap sponges moistened with warm saline before packing bowel aside?",
+    "options": [
+      "To make them radiopaque",
+      "To count them more easily",
+      "To stop the sponges sticking to the surgeon’s gloves",
+      "To protect the bowel surface from drying and injury"
+    ],
+    "answer": 3,
+    "explanation": "Warm, moist lap sponges protect exposed organs such as bowel from drying and injury.",
+    "optionRationales": [
+      "Incorrect: Radiopacity is built in.",
+      "Incorrect: Counting isn’t affected.",
+      "Incorrect: Glove sticking isn’t the reason; protecting the bowel is.",
+      "Correct: Moist, warm laps keep the bowel from drying and protect it from damage."
+    ],
+    "reference": "Fuller – Surgical Technology, sponges"
+  },
+  {
+    "id": "INT-Q-0356",
+    "category": "intraop",
+    "subtopic": "I.B.18",
+    "difficulty": 1,
+    "stem": "Where should the suction tip be aimed?",
+    "options": [
+      "Along the wound edges, sweeping back and forth",
+      "At the pooled fluid, not directly on tissue",
+      "Directly on the delicate tissue",
+      "At the drapes around the wound"
+    ],
+    "answer": 1,
+    "explanation": "Aim the suction tip at pooled fluid, not at tissue, to avoid injuring it.",
+    "optionRationales": [
+      "Incorrect: Sweeping across the wound edges catches tissue and can injure it.",
+      "Correct: Aiming at fluid clears the field without sucking in and damaging tissue.",
+      "Incorrect: Direct suction can injure tissue.",
+      "Incorrect: Drapes aren’t the target."
+    ],
+    "reference": "Fuller – Surgical Technology, suction"
+  },
+  {
+    "id": "INT-Q-0357",
+    "category": "intraop",
+    "subtopic": "I.B.18",
+    "difficulty": 2,
+    "stem": "The suction tip clogs with clots during a case. What should the scrub do?",
+    "options": [
+      "Ask the circulator to unblock it",
+      "Remove the tip and suction with the bare tubing",
+      "Throw it away and stop suctioning",
+      "Suction saline through it or use the stylet"
+    ],
+    "answer": 3,
+    "explanation": "Keep suction patent with irrigation or the stylet.",
+    "optionRationales": [
+      "Incorrect: The scrub manages sterile equipment.",
+      "Incorrect: Bare tubing is more traumatic and doesn’t clear the clogged tip.",
+      "Incorrect: Suction is still needed.",
+      "Correct: Clearing with saline or the stylet restores suction quickly."
+    ],
+    "reference": "Fuller – Surgical Technology, suction"
+  },
+  {
+    "id": "INT-Q-0358",
+    "category": "intraop",
+    "subtopic": "I.B.18",
+    "difficulty": 2,
+    "stem": "Which device is used to wash debris out of a joint during a total joint arthroplasty?",
+    "options": [
+      "Pulsatile lavage",
+      "An Asepto bulb syringe only",
+      "A Frazier suction",
+      "A dry lap sponge"
+    ],
+    "answer": 0,
+    "explanation": "Pulsatile lavage cleans bone surfaces before cementing.",
+    "optionRationales": [
+      "Correct: Pulsatile lavage delivers pressurized irrigation to remove debris and bone fragments.",
+      "Incorrect: A bulb syringe gives limited pressure.",
+      "Incorrect: The Frazier is a fine suction tip.",
+      "Incorrect: Dry laps don’t wash debris away."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-0359",
+    "category": "intraop",
+    "subtopic": "I.B.18",
+    "difficulty": 1,
+    "stem": "Which device is commonly used to irrigate a wound by hand?",
+    "options": [
+      "A Poole suction with sheath",
+      "A Frazier",
+      "A bulb syringe (Asepto)",
+      "A Yankauer"
+    ],
+    "answer": 2,
+    "explanation": "Bulb syringes are used for hand irrigation.",
+    "optionRationales": [
+      "Incorrect: The Poole is suction.",
+      "Incorrect: The Frazier is suction.",
+      "Correct: A bulb (Asepto) syringe delivers controlled irrigation by hand.",
+      "Incorrect: The Yankauer is suction."
+    ],
+    "reference": "Fuller – Surgical Technology, irrigation"
+  },
+  {
+    "id": "INT-Q-0360",
+    "category": "intraop",
+    "subtopic": "I.B.18",
+    "difficulty": 3,
+    "stem": "During a laparoscopy, the surgeon asks for irrigation. Why should the scrub check the irrigation source before use?",
+    "options": [
+      "To make sure it is the correct, warmed fluid",
+      "To make sure it is cold",
+      "To check the colour of the bag",
+      "To make sure the bag is full"
+    ],
+    "answer": 0,
+    "explanation": "Verify irrigation type and temperature before use.",
+    "optionRationales": [
+      "Correct: The wrong fluid (e.g., sterile water instead of saline) or cold fluid can harm the patient.",
+      "Incorrect: Cold fluid causes hypothermia.",
+      "Incorrect: Colour isn’t a check.",
+      "Incorrect: Volume matters, but the type is the key check."
+    ],
+    "reference": "Fuller – Surgical Technology, irrigation"
+  },
+  {
+    "id": "INT-Q-0361",
+    "category": "intraop",
+    "subtopic": "I.B.18",
+    "difficulty": 2,
+    "stem": "When sponging a wound, which sponge size is used for small, superficial areas?",
+    "options": [
+      "Lap sponge",
+      "Peanut",
+      "Cottonoid patty on a string",
+      "4×4 Raytec sponge"
+    ],
+    "answer": 3,
+    "explanation": "Use 4×4 sponges for small superficial areas and lap sponges for large cavities.",
+    "optionRationales": [
+      "Incorrect: Laps are for large areas.",
+      "Incorrect: Peanuts are for dissection.",
+      "Incorrect: Cottonoids are for neuro.",
+      "Correct: A 4×4 Raytec is used for small areas; laps are for larger cavities."
+    ],
+    "reference": "Fuller – Surgical Technology, sponges"
+  },
+  {
+    "id": "INT-Q-0362",
+    "category": "intraop",
+    "subtopic": "I.B.18",
+    "difficulty": 3,
+    "stem": "The surgeon is about to irrigate the abdomen before closure. What should the scrub do with the counted sponges in the wound?",
+    "options": [
+      "Leave them, since irrigation cleans them",
+      "Remind the surgeon so they are removed before irrigation and counted",
+      "Add more sponges",
+      "Cut them into smaller pieces"
+    ],
+    "answer": 1,
+    "explanation": "Account for sponges before final irrigation and closure.",
+    "optionRationales": [
+      "Incorrect: Sponges left in can be retained.",
+      "Correct: Sponges should be removed and accounted for; irrigation may hide them.",
+      "Incorrect: Adding more increases risk.",
+      "Incorrect: Sponges aren’t cut."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, retained surgical items"
+  },
+  {
+    "id": "INT-Q-0363",
+    "category": "intraop",
+    "subtopic": "I.B.18",
+    "difficulty": 2,
+    "stem": "Why should a Raytec sponge never be used loose in a deep cavity?",
+    "options": [
+      "It absorbs too little blood to help",
+      "It can’t be weighed accurately once it is wet",
+      "It could be lost; it is used on a sponge stick or replaced by a lap",
+      "It is too large for deep work"
+    ],
+    "answer": 2,
+    "explanation": "Mount small sponges on sponge sticks in deep cavities.",
+    "optionRationales": [
+      "Incorrect: Absorption isn’t the reason.",
+      "Incorrect: Weighing isn’t the reason; the risk of losing it in the cavity is.",
+      "Correct: Small sponges can be lost in deep cavities; they are mounted on sponge forceps or laps are used.",
+      "Incorrect: Size isn’t the main reason; loss is."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, retained surgical items"
   }
 ]
