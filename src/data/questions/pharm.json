@@ -64,5 +64,731 @@
       "Incorrect: this treats 1% as 100 mg/mL."
     ],
     "reference": "Fuller – Surgical Technology, pharmacology – drug calculations"
+  },
+  {
+    "id": "PHA-Q-0004",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 1,
+    "stem": "Which IV induction agent is a milky-white emulsion?",
+    "options": [
+      "Fentanyl (Sublimaze)",
+      "Midazolam (Versed)",
+      "Propofol (Diprivan)",
+      "Rocuronium (Zemuron)"
+    ],
+    "answer": 2,
+    "explanation": "Propofol is the milky-white, rapid-acting induction agent.",
+    "optionRationales": [
+      "Incorrect: Fentanyl is a clear opioid.",
+      "Incorrect: Midazolam is a clear benzodiazepine.",
+      "Correct: Propofol is a white lipid emulsion used for rapid induction and sedation.",
+      "Incorrect: Rocuronium is a clear neuromuscular blocker."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0005",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "Which drug is a depolarizing neuromuscular blocker that can trigger malignant hyperthermia?",
+    "options": [
+      "Rocuronium (Zemuron)",
+      "Succinylcholine (Anectine)",
+      "Cisatracurium (Nimbex)",
+      "Vecuronium bromide (Norcuron)"
+    ],
+    "answer": 1,
+    "explanation": "Succinylcholine: depolarizing, fast onset, fasciculations, MH trigger.",
+    "optionRationales": [
+      "Incorrect: Rocuronium is nondepolarizing and not an MH trigger.",
+      "Correct: Succinylcholine is the depolarizing blocker; it causes fasciculations and is an MH trigger.",
+      "Incorrect: Cisatracurium is nondepolarizing.",
+      "Incorrect: Vecuronium is nondepolarizing."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0006",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "Which drug reverses rocuronium or vecuronium by binding the drug directly?",
+    "options": [
+      "Flumazenil (Romazicon)",
+      "Sugammadex (Bridion)",
+      "Naloxone (Narcan)",
+      "Protamine sulfate"
+    ],
+    "answer": 1,
+    "explanation": "Sugammadex reverses rocuronium/vecuronium; neostigmine (with glycopyrrolate) is another reversal.",
+    "optionRationales": [
+      "Incorrect: Flumazenil reverses benzodiazepines such as midazolam.",
+      "Correct: Sugammadex encapsulates rocuronium and vecuronium, reversing the block.",
+      "Incorrect: Naloxone reverses opioids.",
+      "Incorrect: Protamine reverses heparin."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0007",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 1,
+    "stem": "Which drug reverses opioids such as fentanyl or morphine?",
+    "options": [
+      "Flumazenil (Romazicon)",
+      "Naloxone (Narcan)",
+      "Neostigmine",
+      "Dantrolene"
+    ],
+    "answer": 1,
+    "explanation": "Naloxone reverses opioids; flumazenil reverses benzodiazepines.",
+    "optionRationales": [
+      "Incorrect: Flumazenil reverses benzodiazepines such as midazolam.",
+      "Correct: Naloxone is an opioid antagonist.",
+      "Incorrect: Neostigmine reverses nondepolarizing blockers.",
+      "Incorrect: Dantrolene treats MH."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0008",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 1,
+    "stem": "Which drug reverses benzodiazepines such as midazolam?",
+    "options": [
+      "Flumazenil (Romazicon)",
+      "Naloxone (Narcan)",
+      "Sugammadex (Bridion)",
+      "Atropine sulfate"
+    ],
+    "answer": 0,
+    "explanation": "Flumazenil reverses benzodiazepines such as midazolam.",
+    "optionRationales": [
+      "Correct: Flumazenil is the benzodiazepine antagonist.",
+      "Incorrect: Naloxone reverses opioids.",
+      "Incorrect: Sugammadex reverses rocuronium/vecuronium.",
+      "Incorrect: Atropine treats bradycardia."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0009",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "Why is midazolam (Versed) often given before surgery?",
+    "options": [
+      "To reverse the effects of opioids",
+      "To raise the patient’s blood pressure",
+      "To reduce anxiety and cause amnesia",
+      "To paralyze the muscles for intubation"
+    ],
+    "answer": 2,
+    "explanation": "Midazolam: anxiolysis, sedation and amnesia.",
+    "optionRationales": [
+      "Incorrect: Opioids are reversed by naloxone.",
+      "Incorrect: It does not raise blood pressure.",
+      "Correct: Midazolam is a benzodiazepine that calms the patient and causes amnesia.",
+      "Incorrect: Paralysis needs a neuromuscular blocker."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0010",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 3,
+    "stem": "Which IV anesthetic causes a \"dissociative\" state and may cause hallucinations on emergence?",
+    "options": [
+      "Ketamine (Ketalar)",
+      "Propofol (Diprivan)",
+      "Etomidate (Amidate)",
+      "Midazolam (Versed)"
+    ],
+    "answer": 0,
+    "explanation": "Ketamine: dissociative, maintains airway reflexes; emergence hallucinations; keep the room quiet.",
+    "optionRationales": [
+      "Correct: Ketamine produces dissociative anesthesia, keeps airway reflexes, and can cause emergence reactions.",
+      "Incorrect: Propofol is not dissociative.",
+      "Incorrect: Etomidate is chosen for cardiovascular stability.",
+      "Incorrect: Midazolam is a sedative benzodiazepine."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0011",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "Why is nitrous oxide a concern during head and neck surgery with electrosurgery?",
+    "options": [
+      "It is a liquid that leaks onto the drapes",
+      "It stops the ESU from working properly",
+      "It supports combustion, increasing fire risk",
+      "It causes malignant hyperthermia every time"
+    ],
+    "answer": 2,
+    "explanation": "Oxygen and nitrous oxide are oxidizers in the fire triangle.",
+    "optionRationales": [
+      "Incorrect: It is a gas, not a liquid.",
+      "Incorrect: It does not affect ESU function.",
+      "Correct: Nitrous oxide, like oxygen, is an oxidizer that supports combustion.",
+      "Incorrect: It is not an MH trigger."
+    ],
+    "reference": "Fuller – Surgical Technology, fire safety"
+  },
+  {
+    "id": "PHA-Q-0012",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 1,
+    "stem": "Which inhaled agent is commonly used for mask induction in children?",
+    "options": [
+      "Nitrous oxide alone",
+      "Desflurane",
+      "Halothane only",
+      "Sevoflurane"
+    ],
+    "answer": 3,
+    "explanation": "Sevoflurane is used for inhalation (mask) induction.",
+    "optionRationales": [
+      "Incorrect: Nitrous oxide alone is too weak.",
+      "Incorrect: Desflurane irritates the airway.",
+      "Incorrect: Halothane is largely no longer used in the US.",
+      "Correct: Sevoflurane has a pleasant smell and is well tolerated for mask induction."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0013",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "What is the earliest sign of malignant hyperthermia under anesthesia?",
+    "options": [
+      "A slow heart rate and low blood pressure",
+      "A very high temperature at the start of the case",
+      "A drop in end-tidal CO₂ and a cold patient",
+      "A rise in end-tidal CO₂ despite more ventilation"
+    ],
+    "answer": 3,
+    "explanation": "MH: rising ETCO₂ and tachycardia early; hyperthermia later. Treat with dantrolene.",
+    "optionRationales": [
+      "Incorrect: MH causes tachycardia, not bradycardia.",
+      "Incorrect: Fever is often a late sign.",
+      "Incorrect: ETCO₂ rises, and the patient becomes hot.",
+      "Correct: Rising ETCO₂ (with tachycardia, rigidity) is an early sign; high temperature often comes later."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0014",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 3,
+    "stem": "During an MH crisis, what is the first step after recognizing it?",
+    "options": [
+      "Stop the triggering agents and call for help and dantrolene",
+      "Warm the patient with a forced-air blanket",
+      "Finish the procedure as quickly as possible first, then treat it",
+      "Give more succinylcholine to relax the jaw muscles"
+    ],
+    "answer": 0,
+    "explanation": "MH: stop triggers, call for help, 100% O₂, dantrolene, cool.",
+    "optionRationales": [
+      "Correct: Triggers are stopped, help is called, 100% oxygen given and dantrolene mixed and given.",
+      "Incorrect: The patient needs cooling, not warming.",
+      "Incorrect: The procedure is stopped or finished quickly only once treatment starts.",
+      "Incorrect: More succinylcholine worsens MH."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0015",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "Which drug is given to treat bradycardia during surgery?",
+    "options": [
+      "Oxytocin",
+      "Naloxone",
+      "Heparin",
+      "Atropine"
+    ],
+    "answer": 3,
+    "explanation": "Atropine (or glycopyrrolate) treats bradycardia.",
+    "optionRationales": [
+      "Incorrect: Oxytocin contracts the uterus.",
+      "Incorrect: Naloxone reverses opioids.",
+      "Incorrect: Heparin is an anticoagulant.",
+      "Correct: Atropine blocks vagal effects and raises the heart rate."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0016",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "What are the phases of general anesthesia in order?",
+    "options": [
+      "Emergence, maintenance, induction",
+      "Induction, emergence, maintenance",
+      "Maintenance, induction, emergence",
+      "Induction, maintenance, emergence"
+    ],
+    "answer": 3,
+    "explanation": "General anesthesia: (preinduction) → induction → maintenance → emergence.",
+    "optionRationales": [
+      "Incorrect: This is reversed.",
+      "Incorrect: Maintenance comes before emergence.",
+      "Incorrect: Induction comes first.",
+      "Correct: Anesthesia is induced, maintained during surgery, then the patient emerges."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0017",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 3,
+    "stem": "Why should the room be quiet and the scrub stay still during induction and emergence?",
+    "options": [
+      "The surgeon needs to concentrate on reviewing the patient’s chart",
+      "The patient may react strongly to stimulation, risking laryngospasm or vomiting",
+      "The monitors cannot read the vital signs properly when there is noise in the room",
+      "The anesthesia drugs work only when the room is completely silent"
+    ],
+    "answer": 1,
+    "explanation": "Keep the room quiet during induction and emergence; be ready with suction.",
+    "optionRationales": [
+      "Incorrect: Chart review is not the reason.",
+      "Correct: During light anesthesia (excitement stage), stimulation can cause laryngospasm, movement or vomiting.",
+      "Incorrect: Monitors are unaffected by noise.",
+      "Incorrect: Drugs do not depend on silence."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0018",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "During a rapid-sequence induction, the anesthesia provider asks for cricoid pressure. What is its purpose?",
+    "options": [
+      "To stop the patient from coughing after extubation",
+      "To raise the patient’s blood pressure before intubation",
+      "To make the patient fall asleep more quickly at induction",
+      "To help reduce the risk of aspiration of stomach contents"
+    ],
+    "answer": 3,
+    "explanation": "Cricoid (Sellick) pressure aims to reduce aspiration during rapid-sequence induction.",
+    "optionRationales": [
+      "Incorrect: It is applied at induction, not extubation.",
+      "Incorrect: It does not raise blood pressure.",
+      "Incorrect: It does not speed sleep.",
+      "Correct: Pressure on the cricoid cartilage is used to compress the esophagus and reduce passive regurgitation."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0019",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 1,
+    "stem": "Which class of drugs includes fentanyl, morphine and hydromorphone?",
+    "options": [
+      "Neuromuscular blockers",
+      "Benzodiazepines",
+      "Opioid analgesics",
+      "Local anesthetics"
+    ],
+    "answer": 2,
+    "explanation": "Fentanyl, morphine and hydromorphone are opioids.",
+    "optionRationales": [
+      "Incorrect: Neuromuscular blockers include rocuronium.",
+      "Incorrect: Benzodiazepines include midazolam.",
+      "Correct: These are opioids used for pain.",
+      "Incorrect: Local anesthetics include lidocaine."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+  },
+  {
+    "id": "PHA-Q-0020",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "Which drug is commonly used to prevent postoperative nausea and vomiting?",
+    "options": [
+      "Protamine sulfate",
+      "Furosemide (Lasix)",
+      "Ondansetron (Zofran)",
+      "Succinylcholine (Anectine)"
+    ],
+    "answer": 2,
+    "explanation": "Ondansetron (Zofran) is an antiemetic used to prevent PONV.",
+    "optionRationales": [
+      "Incorrect: Protamine reverses heparin.",
+      "Incorrect: Furosemide is a diuretic.",
+      "Correct: Ondansetron (Zofran) is an antiemetic used to prevent PONV.",
+      "Incorrect: Succinylcholine is a muscle relaxant."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical pharmacology"
+  },
+  {
+    "id": "PHA-Q-0021",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 3,
+    "stem": "After succinylcholine, a patient has prolonged paralysis. What is a known cause?",
+    "options": [
+      "Too much dantrolene given before the start of the anesthetic",
+      "An inherited deficiency of the enzyme that breaks it down (pseudocholinesterase)",
+      "A high level of potassium from a recent blood transfusion during the case",
+      "An allergy to the latex gloves worn by the scrubbed team"
+    ],
+    "answer": 1,
+    "explanation": "Pseudocholinesterase deficiency prolongs succinylcholine paralysis.",
+    "optionRationales": [
+      "Incorrect: Dantrolene is not given routinely beforehand.",
+      "Correct: Pseudocholinesterase deficiency slows breakdown of succinylcholine, causing prolonged block.",
+      "Incorrect: This does not prolong succinylcholine block.",
+      "Incorrect: Latex allergy causes anaphylaxis, not prolonged paralysis."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0022",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "Which IV induction agent is often chosen for patients with unstable blood pressure because it has little effect on the heart?",
+    "options": [
+      "Thiopental",
+      "Etomidate (Amidate)",
+      "Propofol (Diprivan)",
+      "Desflurane"
+    ],
+    "answer": 1,
+    "explanation": "Etomidate is used when cardiovascular stability matters.",
+    "optionRationales": [
+      "Incorrect: Thiopental lowers blood pressure and is no longer used in the US.",
+      "Correct: Etomidate causes little cardiovascular depression.",
+      "Incorrect: Propofol often lowers blood pressure.",
+      "Incorrect: Desflurane is an inhaled agent."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0023",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 1,
+    "stem": "Where is the local anesthetic injected in a spinal anesthetic?",
+    "options": [
+      "Into the epidural space outside the dura",
+      "Into a vein of the arm",
+      "Directly into a peripheral nerve",
+      "Into the subarachnoid space (CSF)"
+    ],
+    "answer": 3,
+    "explanation": "Spinal = subarachnoid (CSF); epidural = outside the dura.",
+    "optionRationales": [
+      "Incorrect: That is an epidural.",
+      "Incorrect: That is an IV (e.g., Bier block).",
+      "Incorrect: That is a nerve block (around, not into, the nerve).",
+      "Correct: Spinal anesthesia places the drug into the CSF in the subarachnoid space."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0024",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 2,
+    "stem": "Why is a spinal anesthetic usually given below L2?",
+    "options": [
+      "To avoid injuring the spinal cord, which ends around L1–L2",
+      "To make sure the patient’s arms are numb too",
+      "Because the drug cannot spread upward from higher levels",
+      "Because CSF is found only in the lowest part of the spine"
+    ],
+    "answer": 0,
+    "explanation": "Spinals are given below the end of the cord (L3–L4 or L4–L5).",
+    "optionRationales": [
+      "Correct: Below the end of the cord, the needle meets nerve roots (cauda equina), which move aside.",
+      "Incorrect: Spinals for lower-body surgery are not meant to numb the arms.",
+      "Incorrect: Drug spread depends on many factors; this is not the reason.",
+      "Incorrect: CSF surrounds the whole cord and brain."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0025",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 2,
+    "stem": "What is a common cause of headache after a spinal anesthetic?",
+    "options": [
+      "Low blood sugar from fasting",
+      "Too much oxygen during the surgery",
+      "An allergy to the skin prep solution used on the back",
+      "Leakage of CSF through the puncture in the dura"
+    ],
+    "answer": 3,
+    "explanation": "Post-spinal headache: CSF leak; worse sitting up; may need an epidural blood patch.",
+    "optionRationales": [
+      "Incorrect: Hypoglycemia is not the typical cause.",
+      "Incorrect: Oxygen does not cause this.",
+      "Incorrect: Skin prep allergy does not cause this headache.",
+      "Correct: A post-dural puncture headache comes from CSF leaking through the dural hole; it may be treated with a blood patch."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0026",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 2,
+    "stem": "How does an epidural differ from a spinal anesthetic?",
+    "options": [
+      "The drug goes into the CSF, and it always works faster than a spinal",
+      "The drug is put on the skin, and it numbs only the skin surface over the spine",
+      "The drug goes outside the dura, often through a catheter for ongoing doses",
+      "The drug is given by mask, and the patient is fully asleep"
+    ],
+    "answer": 2,
+    "explanation": "Epidural: outside the dura, catheter possible, slower onset than spinal.",
+    "optionRationales": [
+      "Incorrect: Spinals go into the CSF; epidurals are usually slower in onset.",
+      "Incorrect: Topical anesthesia numbs surfaces.",
+      "Correct: Epidurals are given into the epidural space and often use a catheter for continuous pain relief (e.g., labor).",
+      "Incorrect: Mask induction is general anesthesia."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0027",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 1,
+    "stem": "What does MAC stand for in anesthesia?",
+    "options": [
+      "Maximum anesthetic concentration",
+      "Muscle and airway control",
+      "Monitored anesthesia care",
+      "Mixed anesthesia combination"
+    ],
+    "answer": 2,
+    "explanation": "MAC: monitored anesthesia care, usually sedation plus local anesthesia.",
+    "optionRationales": [
+      "Incorrect: This is not what MAC means here.",
+      "Incorrect: This is not what MAC means.",
+      "Correct: MAC is monitored anesthesia care: sedation and monitoring by an anesthesia provider, often with local anesthesia.",
+      "Incorrect: This is not what MAC means."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0028",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 3,
+    "stem": "During an IV regional (Bier) block of the arm, why must the tourniquet not be released too early?",
+    "options": [
+      "The surgeon would lose the bloodless field for the rest of the procedure",
+      "A large dose of local anesthetic would rush into the circulation and cause toxicity",
+      "The arm would immediately become cold and blue from the lack of blood flow",
+      "The patient would wake up suddenly from the general anesthetic given with it"
+    ],
+    "answer": 1,
+    "explanation": "In a Bier block, early tourniquet release risks local anesthetic toxicity.",
+    "optionRationales": [
+      "Incorrect: Loss of the bloodless field is not the main danger.",
+      "Correct: The anesthetic is held in the limb by the tourniquet; early release can cause local anesthetic systemic toxicity.",
+      "Incorrect: Releasing the tourniquet restores flow, not stops it.",
+      "Incorrect: A Bier block is not general anesthesia."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0029",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 2,
+    "stem": "Which type of anesthesia numbs a whole region by injecting near a group of nerves, such as for shoulder surgery?",
+    "options": [
+      "Topical anesthesia sprayed on the skin",
+      "A peripheral nerve block (e.g., interscalene)",
+      "Inhalation anesthesia through a mask",
+      "Local infiltration at the incision only"
+    ],
+    "answer": 1,
+    "explanation": "Regional nerve blocks numb the area supplied by the blocked nerves.",
+    "optionRationales": [
+      "Incorrect: Topical anesthesia only numbs surfaces.",
+      "Correct: Peripheral nerve blocks anesthetize the area supplied by those nerves.",
+      "Incorrect: Inhalation anesthesia is general anesthesia.",
+      "Incorrect: Infiltration numbs only the local tissue."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0030",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 1,
+    "stem": "In which type of anesthesia is the patient unconscious with loss of protective reflexes?",
+    "options": [
+      "Spinal anesthesia",
+      "Moderate sedation",
+      "General anesthesia",
+      "Local infiltration"
+    ],
+    "answer": 2,
+    "explanation": "General anesthesia: unconscious, reflexes lost, airway managed.",
+    "optionRationales": [
+      "Incorrect: Spinal anesthesia leaves the patient awake unless sedated.",
+      "Incorrect: Moderate sedation keeps the patient responsive.",
+      "Correct: General anesthesia produces unconsciousness and loss of reflexes, so the airway is managed.",
+      "Incorrect: Local infiltration leaves the patient awake."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0031",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 2,
+    "stem": "How is a patient usually positioned for a spinal or epidural injection?",
+    "options": [
+      "Standing up, leaning against the side of the OR table",
+      "Supine with the legs raised in stirrups",
+      "Prone with the back arched as much as possible",
+      "Sitting or lying on the side with the back curved forward"
+    ],
+    "answer": 3,
+    "explanation": "Spinal/epidural: sitting or lateral with the back flexed (curved).",
+    "optionRationales": [
+      "Incorrect: Patients are not left standing for these injections.",
+      "Incorrect: Supine with stirrups does not expose the back.",
+      "Incorrect: Arching closes these spaces.",
+      "Correct: Curving the back opens the spaces between the vertebrae."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0032",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 2,
+    "stem": "Who usually gives moderate (conscious) sedation outside the anesthesia department?",
+    "options": [
+      "The patient, using a button they press when they feel pain",
+      "A trained nurse under a physician’s direction, per policy",
+      "The scrub, while also passing instruments",
+      "Any staff member who happens to be free at the time"
+    ],
+    "answer": 1,
+    "explanation": "Moderate sedation needs trained staff, physician direction and monitoring.",
+    "optionRationales": [
+      "Incorrect: Patient-controlled analgesia is different and used post-op.",
+      "Correct: Moderate sedation is given by credentialed staff (often an RN) under physician direction, with monitoring.",
+      "Incorrect: The scrub has sterile duties and is not credentialed for sedation.",
+      "Incorrect: Only trained, credentialed staff may give it."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0033",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 3,
+    "stem": "A patient under spinal anesthesia becomes very hypotensive soon after the injection. Why can this happen?",
+    "options": [
+      "The block also blocks sympathetic nerves, so blood vessels dilate",
+      "The injection has caused a sudden allergic reaction every time",
+      "The local anesthetic causes the heart to beat faster and harder",
+      "The patient has lost too much blood from the incision already"
+    ],
+    "answer": 0,
+    "explanation": "Spinal anesthesia often causes hypotension from sympathetic block.",
+    "optionRationales": [
+      "Correct: Sympathetic blockade causes vasodilation and hypotension; fluids and vasopressors are used.",
+      "Incorrect: Allergy is not the usual cause.",
+      "Incorrect: Heart rate may actually slow.",
+      "Incorrect: Hypotension soon after the injection is from the block, not blood loss."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0034",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 2,
+    "stem": "What device is placed through the mouth into the trachea to secure the airway in general anesthesia?",
+    "options": [
+      "An endotracheal tube",
+      "A urinary catheter",
+      "A chest tube",
+      "A nasogastric tube"
+    ],
+    "answer": 0,
+    "explanation": "An endotracheal tube secures the airway in general anesthesia.",
+    "optionRationales": [
+      "Correct: An endotracheal tube passes through the vocal cords into the trachea.",
+      "Incorrect: A urinary catheter drains the bladder.",
+      "Incorrect: A chest tube drains the pleural space.",
+      "Incorrect: A nasogastric tube goes to the stomach."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0035",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 1,
+    "stem": "What type of anesthesia is a cream or spray that numbs a surface such as the eye or throat?",
+    "options": [
+      "Topical anesthesia",
+      "General anesthesia",
+      "Epidural anesthesia",
+      "Spinal anesthesia"
+    ],
+    "answer": 0,
+    "explanation": "Topical anesthesia numbs surfaces such as the cornea or throat.",
+    "optionRationales": [
+      "Correct: Topical anesthetics act on mucous membranes or surfaces.",
+      "Incorrect: General anesthesia causes unconsciousness.",
+      "Incorrect: Epidural anesthesia is an injection outside the dura.",
+      "Incorrect: Spinal anesthesia is an injection into the CSF."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
+  },
+  {
+    "id": "PHA-Q-0036",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 2,
+    "stem": "What is a laryngeal mask airway (LMA)?",
+    "options": [
+      "A device that sits above the larynx to keep the airway open",
+      "A mask that covers the nose and mouth from the outside",
+      "A tube passed into the esophagus to empty the stomach",
+      "A tube placed through the vocal cords into the trachea"
+    ],
+    "answer": 0,
+    "explanation": "An LMA is a supraglottic airway that sits above the larynx.",
+    "optionRationales": [
+      "Correct: An LMA sits over the laryngeal inlet without passing the vocal cords.",
+      "Incorrect: That is a face mask.",
+      "Incorrect: That is a gastric tube.",
+      "Incorrect: That is an endotracheal tube."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia"
   }
 ]
