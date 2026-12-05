@@ -665,13 +665,13 @@ One ordered list. Work top to bottom: tick a step only when it is fully done, th
 
 #### Next (in order)
 
-1. [ ] **Preoperative Care** (200 Q target), through the routine above.
-2. [ ] **Sign in with Google to sync progress** (Harry's idea, 2026-12-05: export/import between devices isn't user-friendly). Planned design, to confirm with Harry before building:
+1. [ ] **Sign in with Google to sync progress** (Harry's idea, 2026-12-05: export/import between devices isn't user-friendly). Planned design, to confirm with Harry before building:
    - **Firebase** (free tier): Firebase Auth with Google sign-in + Firestore, one document per user (`users/{uid}`), security rules so users can only read/write their own data. Works with static GitHub Pages; the Firebase web config is public by design (the rules are what protect the data).
    - **Optional and additive:** localStorage stays the primary store (offline, no account needed). Signed in = automatic sync in the background; Export/Import stay as a backup.
    - **Merge, don't overwrite**, when two devices both changed: union of question attempts by timestamp, best-of for match scores, newest for SR state/settings, sessions by `startedAt`. Pure merge function in `lib/` with unit tests.
    - Harry's part: create the Firebase project, enable Google sign-in, add the site domain (bigh018.github.io) to authorized domains, and paste the web config. Update §3 (non-goals currently say "no accounts, no server"), §6.13 and the README privacy section.
    - Size: about one session.
+2. [ ] **Preoperative Care** (200 Q target), through the routine above.
 3. [ ] **Anatomy & Physiology** (200 Q).
 4. [ ] **Equipment, Sterilization & Maintenance** (180 Q).
 5. [ ] **Postoperative Procedures** (120 Q).
@@ -747,6 +747,6 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 
 **Current state (2026-12-05, session 2):** the site is live at https://bigh018.github.io/study-website/ with **Microbiology** and **Intraoperative Procedures** (both reviewed; 630 questions). The other 6 categories show as "Coming soon". All app features are done, including the PDF workbooks on the Printables page.
 
-**Exact next step:** the first unticked item in the §10 roadmap ("Next (in order)", step 1: **Preoperative Care**). Read §7 (content rules and review process) and §9 (authoring workflow) before writing or reviewing content. Plan Preop's per-ECO-task targets first (27 leaf codes, 200 Q), weighting the high-yield tasks, and reuse `scripts/authoring/lib.mjs` (run batches with `SHOW_LONGEST=1`).
+**Exact next step:** the first unticked item in the §10 roadmap ("Next (in order)", step 1: **Sign in with Google to sync progress**; Harry chose to do it before Preop on 2026-12-05). Confirm the design in the roadmap with Harry, then walk him through creating the Firebase project. For the content steps after it, read §7 (content rules and review process) and §9 (authoring workflow) first. Plan Preop's per-ECO-task targets first (27 leaf codes, 200 Q), weighting the high-yield tasks, and reuse `scripts/authoring/lib.mjs` (run batches with `SHOW_LONGEST=1`).
 
 Useful commands: `npm run validate -- --verbose` (questions per ECO task), `npm run merge-batch`, `npm run apply-review`, and `npm run dev -- --host` (Harry reviews on the iPad). The per-ECO-task targets used for Intraop are in git history (commit ed6d075, §12); plan each new category's targets the same way, weighting the high-yield tasks.
