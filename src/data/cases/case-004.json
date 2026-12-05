@@ -1,0 +1,229 @@
+{
+  "id": "CASE-004",
+  "title": "Total knee arthroplasty",
+  "specialty": "Orthopedics",
+  "summary": "A 68-year-old woman with severe osteoarthritis of the right knee is scheduled for a cemented total knee arthroplasty under spinal anesthesia with a thigh tourniquet.",
+  "categories": [
+    "intraop",
+    "equipment",
+    "preop"
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "phase": "setup",
+      "title": "Implants",
+      "narrative": "The vendor’s implant trays and the boxed final components are in the room.",
+      "subtopic": "I.B.20",
+      "question": {
+        "stem": "When should the final femoral and tibial components be opened?",
+        "options": [
+          "At the start of setup, so they are ready on the back table",
+          "After trialing, when the surgeon confirms the type, size and side",
+          "As soon as the circulator brings the boxes into the room",
+          "Before the time-out, so the sizes can be shown to the team"
+        ],
+        "answer": 1,
+        "explanation": "Final implants are opened after trials, once the surgeon verbally confirms type, size and side; lot numbers are recorded.",
+        "optionRationales": [
+          "Incorrect: opening early risks contamination and the wrong size being used.",
+          "Correct: implants are opened only after the surgeon confirms them, to avoid wrong implants and waste.",
+          "Incorrect: arriving in the room doesn’t confirm the size.",
+          "Incorrect: sizes are confirmed by trials, later in the case."
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "phase": "positioning-prep",
+      "title": "Tourniquet",
+      "narrative": "A padded tourniquet cuff has been placed high on the right thigh before the prep. After draping, the surgeon is ready to start.",
+      "subtopic": "I.B.17",
+      "question": {
+        "stem": "What is done just before the tourniquet is inflated?",
+        "options": [
+          "The leg is lowered below heart level to fill the veins",
+          "An Esmarch is wrapped from the thigh down toward the foot",
+          "Warm packs are placed on the leg to dilate the vessels",
+          "The leg is exsanguinated, e.g., with an Esmarch wrapped from the foot toward the thigh"
+        ],
+        "answer": 3,
+        "explanation": "Exsanguinate distal to proximal, inflate, and record the inflation time.",
+        "optionRationales": [
+          "Incorrect: lowering the leg fills it with blood, the opposite of the goal.",
+          "Incorrect: wrapping toward the foot pushes blood the wrong way.",
+          "Incorrect: dilating vessels adds blood to the limb.",
+          "Correct: wrapping distal to proximal pushes blood out of the limb for a bloodless field."
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "phase": "procedure",
+      "title": "Arthrotomy",
+      "narrative": "Through a midline skin incision, the surgeon opens the joint with a medial parapatellar arthrotomy and everts the patella.",
+      "subtopic": "I.B.9",
+      "question": {
+        "stem": "The surgeon needs a retractor that levers around the tibia to expose it. What should be passed?",
+        "options": [
+          "Hohmann retractor",
+          "Deaver retractor",
+          "Balfour retractor",
+          "Senn retractor"
+        ],
+        "answer": 0,
+        "explanation": "Hohmann retractors are standard bone-levering retractors in knee and hip surgery.",
+        "optionRationales": [
+          "Correct: the Hohmann’s narrow pointed blade hooks around bone and levers it into view.",
+          "Incorrect: the Deaver is a broad abdominal retractor.",
+          "Incorrect: the Balfour is a self-retaining abdominal retractor.",
+          "Incorrect: the Senn is a small superficial retractor."
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "phase": "procedure",
+      "title": "Bone cuts",
+      "narrative": "The cutting guides are pinned in place and the surgeon begins the distal femoral cut with an oscillating saw.",
+      "subtopic": "I.B.10",
+      "question": {
+        "stem": "What should the scrub do while the saw is cutting?",
+        "options": [
+          "Hold the patella with fingers close to the blade",
+          "Turn the saw’s safety off between every cut",
+          "Irrigate the blade and bone to cool them and suction the debris",
+          "Stop all irrigation so the bone dust stays put"
+        ],
+        "answer": 2,
+        "explanation": "Irrigate during sawing to prevent thermal necrosis; keep power tools on safety between uses.",
+        "optionRationales": [
+          "Incorrect: hands stay well away from a moving blade.",
+          "Incorrect: the safety should be ON whenever the saw is not being used.",
+          "Correct: irrigation prevents heat damage to bone, and suction keeps the view clear.",
+          "Incorrect: without irrigation, heat can kill bone cells."
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "phase": "instrument-passing",
+      "title": "Trials",
+      "narrative": "The bone cuts are complete. The surgeon wants to check sizing, alignment and stability.",
+      "subtopic": "I.B.3",
+      "question": {
+        "stem": "What will the surgeon ask for next?",
+        "options": [
+          "The bone cement",
+          "The trial components",
+          "The final implants",
+          "The wound drain"
+        ],
+        "answer": 1,
+        "explanation": "Trials come before the final implants and cement.",
+        "optionRationales": [
+          "Incorrect: cement is mixed only when the final components are ready to go in.",
+          "Correct: trials are fitted first to confirm size and balance before anything is opened.",
+          "Incorrect: final implants are opened after the trials confirm the size.",
+          "Incorrect: drains, if used, are placed at closure."
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "phase": "procedure",
+      "title": "Bone cement",
+      "narrative": "The sizes are confirmed and the final components are open. The surgeon calls for cement.",
+      "subtopic": "I.B.26",
+      "question": {
+        "stem": "Methyl methacrylate is being mixed. Which precaution protects the team?",
+        "options": [
+          "Mix it in an open bowl held close to the face to watch it",
+          "Wear contact lenses so the fumes can’t reach the eyes",
+          "Add sterile water so it cures faster and gives off less fumes",
+          "Mix it in a closed (vacuum) system with fume evacuation"
+        ],
+        "answer": 3,
+        "explanation": "Bone cement fumes are irritating: mix in a closed system with evacuation, on the surgeon’s call, and warn anesthesia when it is inserted.",
+        "optionRationales": [
+          "Incorrect: open mixing near the face increases exposure.",
+          "Incorrect: fumes can be absorbed by soft contact lenses, which are discouraged.",
+          "Incorrect: water is not added to bone cement.",
+          "Correct: the monomer gives off irritating fumes; closed mixing with evacuation limits exposure."
+        ]
+      }
+    },
+    {
+      "id": "s7",
+      "phase": "counts",
+      "title": "Before closing",
+      "narrative": "The components are cemented, excess cement removed and the joint irrigated. The surgeon is ready to close the capsule.",
+      "subtopic": "I.B.4",
+      "question": {
+        "stem": "What must be done before the capsule is closed?",
+        "options": [
+          "A count of sponges, sharps and instruments, including detachable parts",
+          "Deflation of the tourniquet without telling anyone",
+          "Removal of the dispersive pad",
+          "Application of the knee immobilizer"
+        ],
+        "answer": 0,
+        "explanation": "Count before closing the joint; pins, saw blades and trial parts are easily left behind.",
+        "optionRationales": [
+          "Correct: a closing count is done before a cavity is closed, including blades, pins and other detachable parts.",
+          "Incorrect: tourniquet deflation is done on the surgeon’s order and the time is recorded and reported.",
+          "Incorrect: the pad comes off at the end.",
+          "Incorrect: braces go on after the dressing."
+        ]
+      }
+    },
+    {
+      "id": "s8",
+      "phase": "closing",
+      "title": "Tourniquet down",
+      "narrative": "The surgeon asks for the tourniquet to be let down.",
+      "subtopic": "I.B.24",
+      "question": {
+        "stem": "What should the team expect when the tourniquet is deflated?",
+        "options": [
+          "The leg will turn white and cold",
+          "The patient will wake up from the spinal",
+          "Some bleeding and a possible drop in blood pressure",
+          "No change, since the tourniquet doesn’t affect circulation"
+        ],
+        "answer": 2,
+        "explanation": "Report and record tourniquet deflation time; be ready for bleeding and hemodynamic change.",
+        "optionRationales": [
+          "Incorrect: the leg should become pink as blood returns.",
+          "Incorrect: deflation doesn’t reverse a spinal anesthetic.",
+          "Correct: blood returns to the limb, which can cause bleeding and a fall in blood pressure; anesthesia is told and the time recorded.",
+          "Incorrect: deflation changes circulation significantly."
+        ]
+      }
+    },
+    {
+      "id": "s9",
+      "phase": "dressing",
+      "title": "Dressing",
+      "narrative": "The skin is closed and a bulky dressing is applied. The patient will go to recovery.",
+      "subtopic": "I.B.29",
+      "question": {
+        "stem": "What should be checked after the dressing is applied?",
+        "options": [
+          "Only that the dressing looks neat",
+          "Circulation, movement and sensation in the foot",
+          "The tourniquet inflation pressure",
+          "That the knee is fully flexed in the dressing"
+        ],
+        "answer": 1,
+        "explanation": "Always check the neurovascular status distal to a dressing, splint or cast.",
+        "optionRationales": [
+          "Incorrect: appearance doesn’t show circulation.",
+          "Correct: a neurovascular check makes sure the dressing isn’t too tight.",
+          "Incorrect: the tourniquet has been deflated and removed.",
+          "Incorrect: the knee is usually kept extended or as the surgeon orders."
+        ]
+      }
+    }
+  ]
+}

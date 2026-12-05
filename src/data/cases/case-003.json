@@ -1,0 +1,229 @@
+{
+  "id": "CASE-003",
+  "title": "Laparoscopic appendectomy",
+  "specialty": "General surgery",
+  "summary": "A 19-year-old man has 18 hours of right lower quadrant pain, fever and tenderness at McBurney’s point. CT confirms acute, non-perforated appendicitis. He is booked for an urgent laparoscopic appendectomy under general anesthesia.",
+  "categories": [
+    "intraop",
+    "equipment",
+    "micro"
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "phase": "counts",
+      "title": "Before the incision",
+      "narrative": "The back table and Mayo stand are set up. The patient is asleep and the time-out is about to start.",
+      "subtopic": "I.B.4",
+      "question": {
+        "stem": "When is the first (baseline) count of sponges, sharps and instruments done?",
+        "options": [
+          "Right after the umbilical port is placed",
+          "Only before the fascia is closed",
+          "Before the skin incision",
+          "Only if the case converts to an open procedure"
+        ],
+        "answer": 2,
+        "explanation": "Counts start with a baseline before incision, even in laparoscopic cases, which still use sponges, needles and blades.",
+        "optionRationales": [
+          "Incorrect: by then items are already in use, so there is no true baseline.",
+          "Incorrect: that is a closing count; without a baseline it can’t be reconciled.",
+          "Correct: the baseline count before incision is what every later count is compared with.",
+          "Incorrect: counts are done in every case, laparoscopic or open."
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "phase": "positioning-prep",
+      "title": "Emptying the bladder",
+      "narrative": "The patient is supine with both arms tucked. The surgeon plans a suprapubic port.",
+      "subtopic": "I.B.26",
+      "question": {
+        "stem": "Why is the bladder emptied (by voiding before surgery or with a catheter) before the suprapubic port goes in?",
+        "options": [
+          "A full bladder can be punctured by the lower trocar",
+          "An empty bladder makes the appendix easier to grasp",
+          "Urine output is used to set the insufflation pressure",
+          "It lets the surgeon use a smaller umbilical port"
+        ],
+        "answer": 0,
+        "explanation": "Emptying the bladder prevents trocar injury from a suprapubic port; it is a simple preventive step.",
+        "optionRationales": [
+          "Correct: a distended bladder rises into the path of a suprapubic trocar and can be injured.",
+          "Incorrect: bladder volume doesn’t change how the appendix is grasped.",
+          "Incorrect: insufflation pressure is set on the insufflator, not from urine output.",
+          "Incorrect: port size isn’t affected by the bladder."
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "phase": "procedure",
+      "title": "Open entry",
+      "narrative": "The surgeon prefers open (Hasson) entry at the umbilicus.",
+      "subtopic": "I.B.9",
+      "question": {
+        "stem": "What is the main advantage of the Hasson technique the surgeon is using?",
+        "options": [
+          "It avoids the need for any CO₂ insufflation during the case",
+          "It allows the camera to be placed without a trocar of any kind",
+          "It means the fascia never needs to be closed at the end",
+          "The peritoneum is opened under direct vision before the blunt trocar goes in"
+        ],
+        "answer": 3,
+        "explanation": "Hasson (open) entry places a blunt trocar under direct vision, avoiding blind Veress and trocar insertion.",
+        "optionRationales": [
+          "Incorrect: CO₂ is still insufflated through the Hasson cannula.",
+          "Incorrect: a cannula is still placed for the camera.",
+          "Incorrect: the Hasson site’s fascia is closed, often with the stay sutures.",
+          "Correct: open entry reduces the risk of blind injury to bowel and vessels."
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "phase": "procedure",
+      "title": "Exposure",
+      "narrative": "All ports are in. The surgeon asks for the table to be tilted head-down and rolled with the right side up.",
+      "subtopic": "I.B.3",
+      "question": {
+        "stem": "Why does the surgeon want this position?",
+        "options": [
+          "It raises the patient’s blood pressure during insufflation",
+          "Gravity moves the small bowel away from the right lower quadrant",
+          "It keeps the CO₂ from leaking out through the ports",
+          "It makes the suction-irrigator work more efficiently"
+        ],
+        "answer": 1,
+        "explanation": "Positioning uses gravity to move bowel out of the operative field.",
+        "optionRationales": [
+          "Incorrect: head-down tilt isn’t used to treat blood pressure here, and it can affect ventilation.",
+          "Correct: Trendelenburg with the right side up lets the bowel fall away from the cecum and appendix.",
+          "Incorrect: position doesn’t stop gas leaks; trocar seals do.",
+          "Incorrect: suction function doesn’t depend on table position."
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "phase": "instrument-passing",
+      "title": "The mesoappendix",
+      "narrative": "The appendix is lifted and the surgeon is ready to divide the mesoappendix, which carries the appendiceal artery.",
+      "subtopic": "I.B.16",
+      "question": {
+        "stem": "The surgeon will divide the mesoappendix with an endoscopic linear cutting stapler. Which reload is most appropriate?",
+        "options": [
+          "A thick-tissue reload with the tallest staples",
+          "A skin stapler cartridge",
+          "A vascular reload with short staples",
+          "Any reload, since staple height doesn’t matter for vessels"
+        ],
+        "answer": 2,
+        "explanation": "Match staple height to tissue: vascular reloads for the mesoappendix, taller reloads for thicker tissue.",
+        "optionRationales": [
+          "Incorrect: tall staples may not close tightly enough on thin vascular tissue, risking bleeding.",
+          "Incorrect: skin cartridges don’t fit or work in an endoscopic stapler.",
+          "Correct: short (vascular) staples close fully across thin, vascular tissue and seal the artery.",
+          "Incorrect: the wrong height risks bleeding or leaks."
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "phase": "instrument-passing",
+      "title": "The appendiceal base",
+      "narrative": "The surgeon asks for pre-tied loop ligatures to secure the base of the appendix instead of a stapler.",
+      "subtopic": "I.B.15",
+      "question": {
+        "stem": "How are endoscopic loop ligatures (endoloops) used?",
+        "options": [
+          "The loop is slipped over the appendix, positioned at the base and cinched by snapping the pusher",
+          "The loop is threaded through the appendix wall with a needle before tying",
+          "The loop is placed by the scrub through the umbilical port without the camera",
+          "The loop is clipped in place with the clip applier and left uncinched"
+        ],
+        "answer": 0,
+        "explanation": "Pre-tied loop ligatures are cinched down with their knot pusher; usually two are placed on the stay side of the base.",
+        "optionRationales": [
+          "Correct: the pre-tied slip knot is pushed down the stem to tighten the loop around the base.",
+          "Incorrect: an endoloop is a pre-tied ligature, not a suture passed with a needle.",
+          "Incorrect: every placement is done by the surgeon under vision.",
+          "Incorrect: the loop must be cinched to ligate the base."
+        ]
+      }
+    },
+    {
+      "id": "s7",
+      "phase": "specimen",
+      "title": "Removing the appendix",
+      "narrative": "The appendix has been divided and is free in the abdomen.",
+      "subtopic": "I.B.22",
+      "question": {
+        "stem": "Why is the appendix placed in a retrieval bag before it is pulled out through the port?",
+        "options": [
+          "To keep the specimen warm on its way to pathology",
+          "To make the specimen weigh more for the pathologist",
+          "Because the bag acts as the specimen container and needs no label",
+          "To stop infected tissue touching the port-site wound"
+        ],
+        "answer": 3,
+        "explanation": "Retrieval bags protect the wound from an infected specimen; the appendix is then labeled and sent in formalin.",
+        "optionRationales": [
+          "Incorrect: warmth isn’t the reason.",
+          "Incorrect: weight isn’t the reason.",
+          "Incorrect: the specimen is placed in a labeled container once it is out.",
+          "Correct: bagging prevents contamination and infection of the port site and keeps the specimen intact."
+        ]
+      }
+    },
+    {
+      "id": "s8",
+      "phase": "closing",
+      "title": "Irrigation",
+      "narrative": "There is a little cloudy fluid in the right lower quadrant. The surgeon asks for irrigation.",
+      "subtopic": "I.B.18",
+      "question": {
+        "stem": "What should the scrub have ready?",
+        "options": [
+          "Cold sterile water to slow the infection",
+          "Warm saline through the suction-irrigator, ready to aspirate it all",
+          "Povidone-iodine scrub poured into the abdomen",
+          "A dry lap sponge passed through the 5 mm port"
+        ],
+        "answer": 1,
+        "explanation": "Irrigate with warm saline and aspirate it; check irrigant type and temperature before use.",
+        "optionRationales": [
+          "Incorrect: cold fluid causes hypothermia, and water is hypotonic.",
+          "Correct: warm isotonic saline is irrigated and then fully suctioned out.",
+          "Incorrect: scrub solutions contain detergent and aren’t poured into the abdomen.",
+          "Incorrect: a lap sponge can’t pass through a 5 mm port and isn’t needed."
+        ]
+      }
+    },
+    {
+      "id": "s9",
+      "phase": "dressing",
+      "title": "Port-site closure",
+      "narrative": "The ports are removed under vision. The 12 mm umbilical fascia has been closed. The surgeon closes the skin with fine absorbable subcuticular sutures.",
+      "subtopic": "I.B.28",
+      "question": {
+        "stem": "Which dressing step is correct for the port sites?",
+        "options": [
+          "Leave the prep solution wet so the dressings stick better",
+          "Apply antibiotic ointment under the liquid skin adhesive",
+          "Clean and dry the skin, then apply skin adhesive or strips and small dressings",
+          "Wrap tape all the way around the abdomen"
+        ],
+        "answer": 2,
+        "explanation": "Clean and dry the skin before applying dressings; keep the sterile field until the patient leaves.",
+        "optionRationales": [
+          "Incorrect: wet skin stops dressings sticking.",
+          "Incorrect: ointment dissolves skin adhesive.",
+          "Correct: clean, dry skin lets adhesive and dressings stick.",
+          "Incorrect: circumferential taping isn’t needed and can restrict breathing."
+        ]
+      }
+    }
+  ]
+}
