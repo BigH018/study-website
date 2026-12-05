@@ -730,12 +730,12 @@ Running alongside the category steps: bring case walkthroughs up to about 10 in 
 | preop | **200 / 200** (unreviewed) | 138 / 120 ✓ | 40 / 40 ✓ | 5 ✓ | ✓ full (11 sections), unreviewed | **27 / 27** |
 | intraop | **550 / 550** ✓ reviewed | 190 / 150 ✓ | 40 / 40 ✓ | 6 ✓ | ✓ full, reviewed | 29 / 29 |
 | postop | **120 / 120** (unreviewed) | 78 / 80 | 40 / 40 ✓ | 5 ✓ | ✓ full (6 sections), unreviewed | **18 / 18** |
-| admin | **42 / 100** (in progress, unreviewed) | 3 / 80 | 3 / 40 | 1 | stub | see validate |
+| admin | **100 / 100** (unreviewed) | 3 / 80 | 3 / 40 | 1 | stub | **13 / 13** |
 | equipment | **180 / 180** (unreviewed) | 120 / 120 ✓ | 40 / 40 ✓ | 5 ✓ | ✓ full (7 sections), unreviewed | **8 / 8** |
 | anatomy | **200 / 200** (unreviewed) | 172 / 150 ✓ | 40 / 40 ✓ | 5 ✓ | ✓ full (9 sections), unreviewed | **33 / 33** |
 | micro | **80 / 80** ✓ reviewed | 84 / 80 ✓ | 43 / 40 ✓ | 5 ✓ | ✓ full, reviewed | **6 / 6** |
 | pharm | 3 / 80 | 3 / 100 | 3 / 40 | 1 | stub | 3 / 5 |
-| **Total** | **1336 / 1510** | **788 / ~1000** | **249 / 320** | **33** | **6 / 8 full** | **127 / 139** (question coverage) |
+| **Total** | **1433 / 1510** | **788 / ~1000** | **249 / 320** | **33** | **6 / 8 full** | **137 / 139** (question coverage) |
 
 Case walkthroughs: 4 / ~10 (CASE-001 lap chole, CASE-002 C-section: 5 steps each, re-checked 2026-12-05, no changes; CASE-003 lap appendectomy, CASE-004 TKA: 9 steps each, from `scripts/authoring/intraop-cases.mjs`).
 The 24 Stage 1 sample questions (and the sample cards, cloze, match sets and cases) **are kept as real content** (Harry, 2026-12-05). They count toward targets, must pass the finished validator (delete any that fail), and go through Stage 4 review like everything else.
@@ -785,6 +785,7 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 - Possible later: PWA/offline caching; merge (rather than replace) on import.
 - E2E: one unexplained failure in about 480 runs (2026-12-05, not reproducible). `retries: 1` is set, and Playwright reports a retried pass as **flaky**. Investigate if it shows up again.
 - **Sync (2026-12-05):** the real Google popup sign-in has only been verified up to "provider enabled + domain authorized" (it can't be automated); Harry should do the manual check in §12 on the PC (Chrome/Edge) and the iPad (Safari) before telling the friend. If the popup fails on the iPad, check Safari → Settings → "Block Pop-ups" and the console's authorized domains. `npm audit` reports 4 "high" advisories in `@grpc/grpc-js`, pulled in by Firestore's **Node.js** build only (the browser bundle uses WebChannel/fetch), so they don't affect the site; revisit when Firebase updates the dependency.
+- **Answer-length bias, the other way (2026-12-05, session 3):** fixing key-longest by shortening keys and lengthening distractors sometimes overshoots, so in some new batches (e.g., admin-b2/b3, postop-b2/b3) the key is often the *shortest* option. The validator only checks key-longest. Ask the independent reviewers to flag "key is clearly the shortest" patterns and even out lengths (facts unchanged); consider adding a key-shortest check to the validator.
 - Reported questions: _none yet_ (they live in the friend's browser; ask for an export).
 
 ## 12. How to resume
@@ -797,6 +798,6 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 3. **Deploy:** `git push origin main` (or re-run the workflow), `gh run watch`. Then on the live site sign in on the PC, then on the iPad (Safari) with the same account, and check that a question answered on one shows on the other (Settings → "Sync now" forces it). Then tell the friend: Settings → Sync across devices.
 - Optional hardening: restrict the API key to HTTP referrers `bigh018.github.io/*` and `localhost:*` in Google Cloud Console → APIs & Services → Credentials (the key is visible in the built site by design; the Firestore rules protect the data).
 
-**Exact next step for Claude:** **Preop and Anatomy content are complete** and wait for Harry's quality review (roadmap steps 2–3, routine step 2). **Preop, Anatomy and Equipment content are complete** (all waiting for Harry). **Preop, Anatomy, Equipment and Postop content are complete** (all waiting for Harry). Roadmap step 6, **Administrative & Personnel**, is **in progress**: b1 (II.A.1–II.A.5, 39) merged = 42/100. Remaining plan: b2 II.A.6 electrical safety 9 + II.A.7 ethics/legal 17 (26); b3 II.A.8 interpersonal 8, II.A.9 cultural diversity 6, II.A.10 death and dying 7, II.A.11 preceptor 4, II.A.12 assist other ORs 3, II.A.13 mentor 4 (32). Difficulty still needed: about d1 20 / d2 27 / d3 11. Then cards (~77), cloze (~37), 4 sets, notes; then 7 Pharm (80 Q, 5 codes). After Harry approves a category: spawn the independent reviewers (§7), `npm run apply-review`, push.
+**Exact next step for Claude:** **Preop and Anatomy content are complete** and wait for Harry's quality review (roadmap steps 2–3, routine step 2). **Preop, Anatomy and Equipment content are complete** (all waiting for Harry). **Preop, Anatomy, Equipment and Postop content are complete** (all waiting for Harry). Roadmap step 6, **Administrative & Personnel**, is **in progress**: all **100 questions merged** (`scripts/authoring/admin-b1…b3.mjs`; 13/13 tasks; keys 25×4; difficulty 26/55/19). Still to write: ~77 cards, ~37 cloze, 4 sets, full notes. Then 7 Pharm (80 Q, 5 codes). After Harry approves a category: spawn the independent reviewers (§7), `npm run apply-review`, push.
 
 Useful commands: `npm run validate -- --verbose` (questions per ECO task), `npm run merge-batch`, `npm run apply-review`, and `npm run dev -- --host` (Harry reviews on the iPad). The per-ECO-task targets used for Intraop are in git history (commit ed6d075, §12); plan each new category's targets the same way, weighting the high-yield tasks.

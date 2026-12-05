@@ -1494,5 +1494,709 @@
       "Incorrect: The surgeon is not solely responsible for the ST’s acts."
     ],
     "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0069",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "difficulty": 2,
+    "stem": "The surgeon asks for a 3-0 silk tie. How does closed-loop communication work here?",
+    "options": [
+      "The scrub repeats \"3-0 silk tie\" back before passing it",
+      "The scrub passes it silently, since speaking slows the case",
+      "The scrub nods and passes whichever suture is nearest",
+      "The circulator writes it down without saying anything"
+    ],
+    "answer": 0,
+    "explanation": "Closed-loop communication: the receiver repeats the message back to confirm it.",
+    "optionRationales": [
+      "Correct: Repeating the request back confirms it was heard correctly.",
+      "Incorrect: Silent passing misses the check.",
+      "Incorrect: Passing the wrong item is unsafe.",
+      "Incorrect: Closed-loop is a spoken confirmation between sender and receiver."
+    ],
+    "reference": "Fuller – Surgical Technology, communication and teamwork"
+  },
+  {
+    "id": "ADM-Q-0070",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "difficulty": 1,
+    "stem": "What does SBAR stand for?",
+    "options": [
+      "Sterile, Barrier, Asepsis, Routine",
+      "Surgeon, Bedside, Anesthesia, Recovery",
+      "Situation, Background, Assessment, Recommendation",
+      "Safety, Bleeding, Airway, Resuscitation status"
+    ],
+    "answer": 2,
+    "explanation": "SBAR structures handoffs and urgent communication.",
+    "optionRationales": [
+      "Incorrect: These are not the SBAR terms.",
+      "Incorrect: These are not the SBAR terms.",
+      "Correct: SBAR is a structured format for clear, concise communication.",
+      "Incorrect: These are not the SBAR terms."
+    ],
+    "reference": "Fuller – Surgical Technology, communication and teamwork"
+  },
+  {
+    "id": "ADM-Q-0071",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "difficulty": 2,
+    "stem": "Two team members disagree about how to set up the back table. What is the best way to resolve it?",
+    "options": [
+      "Talk privately, using policy or a supervisor if needed",
+      "Argue about it in front of the patient so everyone can see",
+      "Ignore each other for the rest of the shift to avoid trouble",
+      "Complain about the other person to the patient’s family"
+    ],
+    "answer": 0,
+    "explanation": "Resolve conflict privately and respectfully, escalating through the chain of command if needed.",
+    "optionRationales": [
+      "Correct: Private, respectful discussion and escalation through the right channels resolve conflict professionally.",
+      "Incorrect: Arguing in front of patients is unprofessional.",
+      "Incorrect: Avoidance harms teamwork and safety.",
+      "Incorrect: Involving families is inappropriate."
+    ],
+    "reference": "Fuller – Surgical Technology, communication and teamwork"
+  },
+  {
+    "id": "ADM-Q-0072",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "difficulty": 3,
+    "stem": "A scrub believes the surgeon is about to use an instrument that touched the floor. What should the scrub do?",
+    "options": [
+      "Speak up clearly at once",
+      "Write it on the count board for someone to notice",
+      "Mention it after the case, during the debrief only",
+      "Say nothing, because the surgeon outranks the scrub"
+    ],
+    "answer": 0,
+    "explanation": "Speak up immediately about safety concerns, whatever the hierarchy (CUS: Concerned, Uncomfortable, Safety issue).",
+    "optionRationales": [
+      "Correct: Any team member must speak up immediately about a safety risk (e.g., \"I’m concerned… this is a safety issue\").",
+      "Incorrect: A written note may not be seen in time.",
+      "Incorrect: Waiting lets harm happen.",
+      "Incorrect: Rank does not override patient safety."
+    ],
+    "reference": "TeamSTEPPS, mutual support"
+  },
+  {
+    "id": "ADM-Q-0073",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "difficulty": 2,
+    "stem": "Why is assertive communication better than aggressive communication in the OR?",
+    "options": [
+      "It wins every argument quickly and firmly",
+      "It is clear while respecting others",
+      "It avoids talking to the surgeon at all",
+      "It lets others decide everything for you"
+    ],
+    "answer": 1,
+    "explanation": "Assertive communication is clear and respectful; aggressive communication harms teamwork.",
+    "optionRationales": [
+      "Incorrect: Winning arguments is not the goal; safety is.",
+      "Correct: Assertive communication is clear and respectful, supporting teamwork.",
+      "Incorrect: Avoidance is passive, not assertive.",
+      "Incorrect: That is passive communication."
+    ],
+    "reference": "Fuller – Surgical Technology, communication and teamwork"
+  },
+  {
+    "id": "ADM-Q-0074",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "difficulty": 1,
+    "stem": "Why can communication be harder in the OR than elsewhere?",
+    "options": [
+      "Everyone speaks a different language in surgery",
+      "Masks and noise make speech hard to hear",
+      "Team members are not allowed to talk to each other",
+      "The lights stop people from hearing well"
+    ],
+    "answer": 1,
+    "explanation": "Masks and noise make OR communication harder, so speak clearly and confirm.",
+    "optionRationales": [
+      "Incorrect: Language is not the usual barrier.",
+      "Correct: Masks muffle speech and hide expressions, and equipment adds noise, so clear speech and repeating back matter.",
+      "Incorrect: Team members do communicate.",
+      "Incorrect: Lights do not affect hearing."
+    ],
+    "reference": "Fuller – Surgical Technology, communication and teamwork"
+  },
+  {
+    "id": "ADM-Q-0075",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "difficulty": 2,
+    "stem": "A colleague is repeatedly rude and belittling to junior staff. What is the appropriate step?",
+    "options": [
+      "Copy the behavior, so juniors learn to cope",
+      "Post about it on social media to warn others",
+      "Report it through the facility’s process",
+      "Ignore it, because it is part of OR culture"
+    ],
+    "answer": 2,
+    "explanation": "Disruptive behavior is reported through the facility’s process.",
+    "optionRationales": [
+      "Incorrect: Copying it spreads harm.",
+      "Incorrect: Social media posts are unprofessional and may breach privacy.",
+      "Correct: Disruptive behavior threatens safety and teamwork and is reported through proper channels.",
+      "Incorrect: It should not be accepted as normal."
+    ],
+    "reference": "The Joint Commission, behaviors that undermine a culture of safety"
+  },
+  {
+    "id": "ADM-Q-0076",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "difficulty": 2,
+    "stem": "What is active listening?",
+    "options": [
+      "Listening only to the parts that interest you",
+      "Giving full attention and checking you understood",
+      "Interrupting to show you already know the answer",
+      "Planning your answer while the other person talks"
+    ],
+    "answer": 1,
+    "explanation": "Active listening: full attention plus checking understanding.",
+    "optionRationales": [
+      "Incorrect: Selective listening misses information.",
+      "Correct: Active listening means attending fully and confirming understanding (e.g., summarizing).",
+      "Incorrect: Interrupting is not active listening.",
+      "Incorrect: Planning while listening means not truly listening."
+    ],
+    "reference": "Fuller – Surgical Technology, communication and teamwork"
+  },
+  {
+    "id": "ADM-Q-0077",
+    "category": "admin",
+    "subtopic": "II.A.9",
+    "difficulty": 2,
+    "stem": "An adult Jehovah’s Witness patient refuses blood transfusion. What should the team do?",
+    "options": [
+      "Ask the family to sign a consent for blood instead",
+      "Give blood anyway if the bleeding becomes heavy",
+      "Cancel the surgery without speaking to the patient",
+      "Respect the decision and plan around it"
+    ],
+    "answer": 3,
+    "explanation": "Respect a competent patient’s refusal of blood and plan alternatives in advance.",
+    "optionRationales": [
+      "Incorrect: Family cannot override a competent adult’s decision.",
+      "Incorrect: Transfusing against a competent refusal is battery.",
+      "Incorrect: The plan is discussed with the patient, not cancelled unilaterally.",
+      "Correct: A competent adult’s documented refusal is respected; alternatives (e.g., some may accept cell salvage) are discussed in advance."
+    ],
+    "reference": "Fuller – Surgical Technology, cultural and religious considerations"
+  },
+  {
+    "id": "ADM-Q-0078",
+    "category": "admin",
+    "subtopic": "II.A.9",
+    "difficulty": 1,
+    "stem": "A patient asks to keep a religious item with them in surgery. What is the usual approach?",
+    "options": [
+      "Allow it if it is safe, securing it as policy allows",
+      "Always refuse, since nothing personal may enter the OR",
+      "Let the patient decide where to place it on the field",
+      "Take it away without telling the patient"
+    ],
+    "answer": 0,
+    "explanation": "Accommodate religious items when safe, following policy.",
+    "optionRationales": [
+      "Correct: Many facilities allow religious items when safe, often taped or secured away from the field.",
+      "Incorrect: Blanket refusal ignores the patient’s needs.",
+      "Incorrect: Personal items are never placed on the sterile field.",
+      "Incorrect: Removing it secretly is disrespectful."
+    ],
+    "reference": "Fuller – Surgical Technology, cultural considerations"
+  },
+  {
+    "id": "ADM-Q-0079",
+    "category": "admin",
+    "subtopic": "II.A.9",
+    "difficulty": 2,
+    "stem": "A patient prefers to be cared for by staff of the same gender for modesty reasons. What is appropriate?",
+    "options": [
+      "Refuse, because the request is not medically necessary",
+      "Accommodate it when possible",
+      "Ignore it once the patient is under anesthesia",
+      "Tell the patient that modesty does not matter in surgery"
+    ],
+    "answer": 1,
+    "explanation": "Respect modesty preferences when possible and protect dignity throughout.",
+    "optionRationales": [
+      "Incorrect: Requests are considered even if not medical.",
+      "Correct: Respecting modesty and dignity, as far as staffing allows, is part of culturally competent care.",
+      "Incorrect: Dignity matters under anesthesia too.",
+      "Incorrect: Dismissing the request is disrespectful."
+    ],
+    "reference": "Fuller – Surgical Technology, cultural considerations"
+  },
+  {
+    "id": "ADM-Q-0080",
+    "category": "admin",
+    "subtopic": "II.A.9",
+    "difficulty": 2,
+    "stem": "What is cultural competence in perioperative care?",
+    "options": [
+      "Asking patients to follow the culture of the hospital staff",
+      "Adapting care to each patient’s beliefs",
+      "Learning a single fact about each culture to apply to everyone",
+      "Treating every patient exactly the same in every way"
+    ],
+    "answer": 1,
+    "explanation": "Cultural competence adapts care to each patient’s beliefs without stereotyping.",
+    "optionRationales": [
+      "Incorrect: Patients are not asked to adopt staff culture.",
+      "Correct: Cultural competence is awareness and respect, adapting care to the individual.",
+      "Incorrect: Stereotyping is not competence.",
+      "Incorrect: Identical care can ignore important needs."
+    ],
+    "reference": "Fuller – Surgical Technology, cultural considerations"
+  },
+  {
+    "id": "ADM-Q-0081",
+    "category": "admin",
+    "subtopic": "II.A.9",
+    "difficulty": 3,
+    "stem": "A patient from another culture shows little outward sign of pain after surgery. What should the team keep in mind?",
+    "options": [
+      "The patient is being difficult and should be ignored",
+      "Pain relief should be withheld until they complain",
+      "The patient is not in pain, because they look calm",
+      "Pain expression varies, so assess it directly"
+    ],
+    "answer": 3,
+    "explanation": "Pain expression varies by culture; assess it directly.",
+    "optionRationales": [
+      "Incorrect: Labeling the patient is disrespectful.",
+      "Incorrect: Withholding relief is poor care.",
+      "Incorrect: Calm appearance does not mean no pain.",
+      "Correct: Cultural norms affect how pain is shown, so it is assessed directly, not assumed."
+    ],
+    "reference": "Fuller – Surgical Technology, cultural considerations"
+  },
+  {
+    "id": "ADM-Q-0082",
+    "category": "admin",
+    "subtopic": "II.A.9",
+    "difficulty": 1,
+    "stem": "Why should staff avoid stereotyping patients by culture?",
+    "options": [
+      "Each person’s beliefs and needs are individual",
+      "Stereotypes make the case take much longer",
+      "Stereotypes are only a problem in large hospitals",
+      "Stereotypes always make care too expensive"
+    ],
+    "answer": 0,
+    "explanation": "Care is individualized; stereotypes lead to poor, disrespectful care.",
+    "optionRationales": [
+      "Correct: People within any culture differ; care is based on the individual.",
+      "Incorrect: Time is not the issue.",
+      "Incorrect: Stereotyping is a problem anywhere.",
+      "Incorrect: Cost is not the issue."
+    ],
+    "reference": "Fuller – Surgical Technology, cultural considerations"
+  },
+  {
+    "id": "ADM-Q-0083",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "difficulty": 1,
+    "stem": "What are the five stages of grief described by Kübler-Ross?",
+    "options": [
+      "Shock, fear, sadness, relief, recovery and growth",
+      "Anger, guilt, blame, sorrow, peace and closure",
+      "Denial, anger, bargaining, depression, acceptance",
+      "Denial, panic, hope, despair, closure and healing"
+    ],
+    "answer": 2,
+    "explanation": "Kübler-Ross stages: denial, anger, bargaining, depression, acceptance (DABDA).",
+    "optionRationales": [
+      "Incorrect: These are not her stages.",
+      "Incorrect: These are not her stages.",
+      "Correct: Kübler-Ross described denial, anger, bargaining, depression and acceptance (DABDA).",
+      "Incorrect: These are not her stages."
+    ],
+    "reference": "Fuller – Surgical Technology, death and dying"
+  },
+  {
+    "id": "ADM-Q-0084",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "difficulty": 2,
+    "stem": "A patient dies in the OR and the death will be investigated by the medical examiner. What should the team do with tubes and lines?",
+    "options": [
+      "Remove only the ones that were not working at the time",
+      "Remove them all and clean the body before the family visits",
+      "Cut them short and discard the removed pieces",
+      "Leave them all in place"
+    ],
+    "answer": 3,
+    "explanation": "In medical examiner cases, leave all tubes, lines and drains in place.",
+    "optionRationales": [
+      "Incorrect: All are left in place.",
+      "Incorrect: Removing and cleaning can destroy evidence.",
+      "Incorrect: Cutting and discarding alters evidence.",
+      "Correct: In medical examiner cases, tubes and lines are left in place as evidence."
+    ],
+    "reference": "Fuller – Surgical Technology, death and dying"
+  },
+  {
+    "id": "ADM-Q-0085",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "difficulty": 2,
+    "stem": "Who determines and documents the time of death?",
+    "options": [
+      "The circulator, from the wall clock",
+      "A physician or authorized provider",
+      "The scrub, at the end of the case",
+      "The patient’s family, when they arrive"
+    ],
+    "answer": 1,
+    "explanation": "An authorized provider pronounces and documents death.",
+    "optionRationales": [
+      "Incorrect: The circulator records events but does not pronounce death.",
+      "Correct: Death is pronounced and documented by an authorized provider.",
+      "Incorrect: The scrub does not pronounce death.",
+      "Incorrect: The family does not pronounce death."
+    ],
+    "reference": "Fuller – Surgical Technology, death and dying"
+  },
+  {
+    "id": "ADM-Q-0086",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "difficulty": 3,
+    "stem": "During an organ procurement procedure from a brain-dead donor, why does the anesthesia team still support breathing and circulation?",
+    "options": [
+      "To make the procedure look like a routine operation",
+      "Because the donor may wake up during the procedure",
+      "To keep the organs perfused until they are removed",
+      "Because the law requires anesthesia for every procedure"
+    ],
+    "answer": 2,
+    "explanation": "In brain-dead donors, support continues to keep organs viable until procurement.",
+    "optionRationales": [
+      "Incorrect: Appearance is not the reason.",
+      "Incorrect: Brain death is irreversible.",
+      "Correct: Ventilation and circulation are maintained so organs stay oxygenated until procurement.",
+      "Incorrect: Support is about organ viability, not a legal rule for all procedures."
+    ],
+    "reference": "Fuller – Surgical Technology, organ procurement"
+  },
+  {
+    "id": "ADM-Q-0087",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "difficulty": 2,
+    "stem": "Who is notified when a patient is a possible organ donor?",
+    "options": [
+      "The patient’s employer",
+      "The hospital billing office",
+      "The organ procurement organization",
+      "The local newspaper"
+    ],
+    "answer": 2,
+    "explanation": "Possible donors are referred to the organ procurement organization.",
+    "optionRationales": [
+      "Incorrect: Employers are not involved.",
+      "Incorrect: Billing is not the referral point.",
+      "Correct: Hospitals must refer possible donors to the OPO, which manages donation.",
+      "Incorrect: The press is not involved."
+    ],
+    "reference": "Fuller – Surgical Technology, organ procurement"
+  },
+  {
+    "id": "ADM-Q-0088",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "difficulty": 2,
+    "stem": "After a patient death in the OR, how can staff be supported?",
+    "options": [
+      "A debrief and access to support services",
+      "Blaming the most junior team member",
+      "Going straight to the next case without discussion",
+      "Not mentioning the death to anyone again"
+    ],
+    "answer": 0,
+    "explanation": "Staff support after OR deaths includes debriefing and support services.",
+    "optionRationales": [
+      "Correct: A death in the OR is stressful; debriefing and support services help staff cope.",
+      "Incorrect: Blame is harmful and unfair.",
+      "Incorrect: Ignoring the event can harm staff wellbeing.",
+      "Incorrect: Silence does not help."
+    ],
+    "reference": "Fuller – Surgical Technology, death and dying"
+  },
+  {
+    "id": "ADM-Q-0089",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "difficulty": 1,
+    "stem": "What is the main goal of postmortem care when there is no medical examiner case?",
+    "options": [
+      "To return the instruments to sterile processing quickly",
+      "To clean the OR before anyone sees the patient",
+      "To remove the patient’s identification bands",
+      "To prepare the body with respect"
+    ],
+    "answer": 3,
+    "explanation": "Postmortem care treats the body with respect and keeps identification on it.",
+    "optionRationales": [
+      "Incorrect: Instruments are handled separately.",
+      "Incorrect: Respect for the patient comes first.",
+      "Incorrect: Identification is kept on the body.",
+      "Correct: Postmortem care cleans and positions the body respectfully and keeps identification, following policy."
+    ],
+    "reference": "Fuller – Surgical Technology, death and dying"
+  },
+  {
+    "id": "ADM-Q-0090",
+    "category": "admin",
+    "subtopic": "II.A.11",
+    "difficulty": 2,
+    "stem": "A student is about to touch the sterile field with an unsterile glove. What should the preceptor do?",
+    "options": [
+      "Wait and talk about it at the end of the day",
+      "Let it happen so the student learns from it",
+      "Stop them at once, then explain afterward",
+      "Report the student to the school before saying anything"
+    ],
+    "answer": 2,
+    "explanation": "Preceptors intervene immediately to protect the patient, then teach.",
+    "optionRationales": [
+      "Incorrect: Waiting allows contamination.",
+      "Incorrect: Allowing a break endangers the patient.",
+      "Correct: Patient safety comes first; the preceptor intervenes immediately and teaches afterward.",
+      "Incorrect: Teaching and correction come before formal reports."
+    ],
+    "reference": "Fuller – Surgical Technology, the surgical technologist as educator"
+  },
+  {
+    "id": "ADM-Q-0091",
+    "category": "admin",
+    "subtopic": "II.A.11",
+    "difficulty": 2,
+    "stem": "How should a preceptor give feedback to a student about a mistake?",
+    "options": [
+      "Loudly in front of the team so others learn too",
+      "Only in the final written evaluation at the end",
+      "Through other students instead of directly",
+      "Promptly, privately and specifically"
+    ],
+    "answer": 3,
+    "explanation": "Give feedback promptly, privately and specifically.",
+    "optionRationales": [
+      "Incorrect: Public criticism is humiliating and unprofessional.",
+      "Incorrect: Waiting delays learning.",
+      "Incorrect: Feedback is given directly.",
+      "Correct: Prompt, private, specific feedback helps learning and respects the student."
+    ],
+    "reference": "Fuller – Surgical Technology, the surgical technologist as educator"
+  },
+  {
+    "id": "ADM-Q-0092",
+    "category": "admin",
+    "subtopic": "II.A.11",
+    "difficulty": 1,
+    "stem": "What is the main role of a preceptor?",
+    "options": [
+      "To guide, teach and evaluate a learner",
+      "To take over the surgeon’s role during cases",
+      "To do all of the learner’s work for them",
+      "To grade the learner without observing them"
+    ],
+    "answer": 0,
+    "explanation": "Preceptors guide, teach and evaluate learners in practice.",
+    "optionRationales": [
+      "Correct: A preceptor teaches, supports and evaluates learners in the clinical setting.",
+      "Incorrect: Preceptors do not take over the surgeon’s role.",
+      "Incorrect: Doing their work prevents learning.",
+      "Incorrect: Evaluation needs observation."
+    ],
+    "reference": "Fuller – Surgical Technology, the surgical technologist as educator"
+  },
+  {
+    "id": "ADM-Q-0093",
+    "category": "admin",
+    "subtopic": "II.A.11",
+    "difficulty": 3,
+    "stem": "How should a preceptor increase a student’s responsibilities over a clinical rotation?",
+    "options": [
+      "Gradually, as the student shows competence",
+      "Only when the preceptor wants a break",
+      "All at once, on the first day of the rotation",
+      "Never, so the student stays only an observer"
+    ],
+    "answer": 0,
+    "explanation": "Increase a learner’s responsibility gradually as competence is shown.",
+    "optionRationales": [
+      "Correct: Responsibility grows as competence is shown, keeping patients safe.",
+      "Incorrect: Responsibility is not given for the preceptor’s convenience.",
+      "Incorrect: Too much too soon risks errors.",
+      "Incorrect: Students must practice to learn."
+    ],
+    "reference": "Fuller – Surgical Technology, the surgical technologist as educator"
+  },
+  {
+    "id": "ADM-Q-0094",
+    "category": "admin",
+    "subtopic": "II.A.12",
+    "difficulty": 2,
+    "stem": "A scrub relieves another scrub for a lunch break during a case. What must happen before the first scrub leaves?",
+    "options": [
+      "The relief scrub counts everything after the first scrub has gone",
+      "Nothing; the relief scrub can work it out alone",
+      "A handoff of counts, field medications and progress",
+      "The surgeon is asked to stop the case until both scrubs agree"
+    ],
+    "answer": 2,
+    "explanation": "Relief requires a handoff of counts, medications, specimens and progress.",
+    "optionRationales": [
+      "Incorrect: Counts are done together during the handoff.",
+      "Incorrect: Lack of handoff causes errors.",
+      "Correct: A structured handoff (counts, meds, specimens, plans) keeps the case safe during relief.",
+      "Incorrect: The case usually continues during a handoff."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, patient handoffs"
+  },
+  {
+    "id": "ADM-Q-0095",
+    "category": "admin",
+    "subtopic": "II.A.12",
+    "difficulty": 1,
+    "stem": "When a scrub has finished their own case, how can they help other rooms?",
+    "options": [
+      "Wait in the lounge until someone calls them",
+      "Offer to help with turnovers, setups or breaks",
+      "Leave the department early without telling anyone",
+      "Open supplies for cases that are not booked"
+    ],
+    "answer": 1,
+    "explanation": "Offer help with turnovers, setups and breaks when free.",
+    "optionRationales": [
+      "Incorrect: Waiting passively wastes time when help is needed.",
+      "Correct: Helping other rooms keeps the schedule moving and supports the team.",
+      "Incorrect: Leaving without telling anyone is unprofessional.",
+      "Incorrect: Opening supplies for unbooked cases is waste."
+    ],
+    "reference": "Fuller – Surgical Technology, communication and teamwork"
+  },
+  {
+    "id": "ADM-Q-0096",
+    "category": "admin",
+    "subtopic": "II.A.12",
+    "difficulty": 2,
+    "stem": "A scrub is asked to help in an emergency in another room while their own sterile field is still open but the case is not yet started. What should happen?",
+    "options": [
+      "The scrub takes their sterile back table into the other room",
+      "Someone must watch the field, per policy",
+      "The scrub closes the doors so no one enters the empty room",
+      "The scrub leaves at once and the open field is left alone"
+    ],
+    "answer": 1,
+    "explanation": "Never leave an open sterile field unattended when helping elsewhere.",
+    "optionRationales": [
+      "Incorrect: Moving the back table between rooms risks contamination.",
+      "Correct: An open sterile field must be monitored (or managed per policy) if the scrub leaves.",
+      "Incorrect: Closed doors do not keep the field monitored.",
+      "Incorrect: An unattended field is considered contaminated."
+    ],
+    "reference": "AORN Guidelines for Perioperative Practice, sterile technique"
+  },
+  {
+    "id": "ADM-Q-0097",
+    "category": "admin",
+    "subtopic": "II.A.13",
+    "difficulty": 1,
+    "stem": "What should a traveling surgical technologist be shown on their first day?",
+    "options": [
+      "The surgeons’ personal phone numbers for after hours",
+      "The salaries of the permanent staff in the department",
+      "Only the location of the staff lounge and the lockers",
+      "The layout, emergency equipment and policies"
+    ],
+    "answer": 3,
+    "explanation": "Orient new and traveling staff to layout, emergency equipment and policies.",
+    "optionRationales": [
+      "Incorrect: Personal phone numbers are not part of orientation.",
+      "Incorrect: Salaries are not shared.",
+      "Incorrect: This is not enough for safe practice.",
+      "Correct: Orientation covers the layout, emergency equipment (crash cart, fire extinguishers), policies and procedures."
+    ],
+    "reference": "Fuller – Surgical Technology, the surgical technologist as educator"
+  },
+  {
+    "id": "ADM-Q-0098",
+    "category": "admin",
+    "subtopic": "II.A.13",
+    "difficulty": 2,
+    "stem": "Why does a mentor check a new staff member’s competencies early on?",
+    "options": [
+      "To make them repeat their entire training program",
+      "To compare their pay with that of other staff",
+      "To find reasons not to keep them in the department",
+      "To confirm they can do their tasks safely"
+    ],
+    "answer": 3,
+    "explanation": "Competency validation ensures safe practice for new staff.",
+    "optionRationales": [
+      "Incorrect: Checks are targeted, not a full retraining.",
+      "Incorrect: Pay is unrelated.",
+      "Incorrect: The aim is support, not rejection.",
+      "Correct: Competency checks confirm safe practice and show where support is needed."
+    ],
+    "reference": "Fuller – Surgical Technology, the surgical technologist as educator"
+  },
+  {
+    "id": "ADM-Q-0099",
+    "category": "admin",
+    "subtopic": "II.A.13",
+    "difficulty": 2,
+    "stem": "A new staff member does not know where the malignant hyperthermia cart is kept. What should the mentor do?",
+    "options": [
+      "Tell them it is only for anesthesia to know",
+      "Assume someone else will tell them later on",
+      "Tell them to find it if an emergency ever happens",
+      "Show them where it is and what it holds"
+    ],
+    "answer": 3,
+    "explanation": "New staff must learn emergency equipment locations before they need them.",
+    "optionRationales": [
+      "Incorrect: All team members may need to help in an MH crisis.",
+      "Incorrect: Assuming others will teach it risks a gap.",
+      "Incorrect: Searching during an emergency wastes critical time.",
+      "Correct: Every staff member needs to know where emergency carts are before an emergency happens."
+    ],
+    "reference": "Fuller – Surgical Technology, the surgical technologist as educator"
+  },
+  {
+    "id": "ADM-Q-0100",
+    "category": "admin",
+    "subtopic": "II.A.13",
+    "difficulty": 3,
+    "stem": "Which quality makes a good mentor for new or traveling staff?",
+    "options": [
+      "Correcting them in front of patients to save time",
+      "Avoiding them so they learn to work independently",
+      "Being approachable and modeling safe practice",
+      "Expecting them to know everything on the first day"
+    ],
+    "answer": 2,
+    "explanation": "Good mentors are approachable, patient and model safe practice.",
+    "optionRationales": [
+      "Incorrect: Public correction is unprofessional.",
+      "Incorrect: Avoidance leaves them unsupported.",
+      "Correct: Approachability, patience and role-modeling help new staff become safe and confident.",
+      "Incorrect: Unrealistic expectations create stress and errors."
+    ],
+    "reference": "Fuller – Surgical Technology, the surgical technologist as educator"
   }
 ]
