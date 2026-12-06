@@ -15618,5 +15618,1435 @@
       "Incorrect: Room temperature doesn’t affect this."
     ],
     "reference": "AORN Guidelines, medication safety"
+  },
+  {
+    "id": "INT-Q-0686",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 3,
+    "stem": "In a pancreaticoduodenectomy (Whipple), the specimen has been removed. Which reconstruction is done?",
+    "options": [
+      "A single end colostomy brought out in the left lower quadrant",
+      "An ileal conduit for urine with both of the ureters sewn into it",
+      "Pancreatic, bile duct and gastric (or duodenal) anastomoses to the jejunum",
+      "A gastric sleeve stapled along the lesser curvature of the whole stomach"
+    ],
+    "answer": 2,
+    "explanation": "Whipple reconstruction: pancreaticojejunostomy, hepaticojejunostomy, gastrojejunostomy (or duodenojejunostomy).",
+    "optionRationales": [
+      "Incorrect: A colostomy isn’t part of a Whipple.",
+      "Incorrect: An ileal conduit is a urinary diversion after cystectomy.",
+      "Correct: The jejunum is joined to the pancreas, the bile duct and the stomach or duodenum to restore drainage and continuity.",
+      "Incorrect: A gastric sleeve is a bariatric operation."
+    ],
+    "reference": "Fuller – Surgical Technology, hepatobiliary and pancreatic surgery"
+  },
+  {
+    "id": "INT-Q-0687",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "In a right hemicolectomy, which two parts of the bowel are joined after the resection?",
+    "options": [
+      "The stomach and the first part of the jejunum",
+      "The descending colon and the upper rectum",
+      "The cecum and the sigmoid colon in the pelvis",
+      "The terminal ileum and the transverse colon"
+    ],
+    "answer": 3,
+    "explanation": "Right hemicolectomy: ileocolic anastomosis (ileum to transverse colon), stapled or hand-sewn.",
+    "optionRationales": [
+      "Incorrect: Stomach to jejunum is a gastrojejunostomy.",
+      "Incorrect: Descending colon to rectum follows a left-sided or sigmoid resection.",
+      "Incorrect: The cecum is part of the removed right colon.",
+      "Correct: The right colon is removed, so the ileum is joined to the transverse colon (ileocolic anastomosis)."
+    ],
+    "reference": "Fuller – Surgical Technology, colorectal surgery"
+  },
+  {
+    "id": "INT-Q-0688",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "At the end of a colostomy creation, how is the stoma usually matured?",
+    "options": [
+      "The bowel edge is sutured to the skin with absorbable sutures",
+      "The bowel edge is stapled to the fascia with a skin stapler",
+      "The bowel is tied off with silk and buried under the skin",
+      "The bowel is left closed and then opened at the bedside the next day"
+    ],
+    "answer": 0,
+    "explanation": "Stoma maturation: open the bowel, suture it to the skin edge with absorbable sutures, apply the pouch.",
+    "optionRationales": [
+      "Correct: The opened bowel is everted or sewn flush to the dermis with absorbable sutures, then the appliance is placed.",
+      "Incorrect: A skin stapler isn’t used to mature a stoma.",
+      "Incorrect: A tied, buried bowel end isn’t a stoma.",
+      "Incorrect: Most stomas are matured in the OR."
+    ],
+    "reference": "Fuller – Surgical Technology, colorectal surgery"
+  },
+  {
+    "id": "INT-Q-0689",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 3,
+    "stem": "A trauma laparotomy is started on a patient with massive abdominal bleeding. What is usually the first step after the abdomen is opened?",
+    "options": [
+      "Irrigate the abdomen with several liters of warm saline first",
+      "Close the fascia temporarily with a vacuum dressing",
+      "Pack all four quadrants with lap sponges to control bleeding",
+      "Run the bowel from the ligament of Treitz to the cecum"
+    ],
+    "answer": 2,
+    "explanation": "Trauma laparotomy: evacuate blood, pack four quadrants, then explore each quadrant systematically. Track every lap sponge.",
+    "optionRationales": [
+      "Incorrect: Irrigation comes later.",
+      "Incorrect: Temporary closure is done at the end of damage control.",
+      "Correct: Packing all four quadrants controls bleeding so the team can find and treat the source.",
+      "Incorrect: Running the bowel comes after bleeding is controlled."
+    ],
+    "reference": "Fuller – Surgical Technology, trauma surgery"
+  },
+  {
+    "id": "INT-Q-0690",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "During a percutaneous endoscopic gastrostomy (PEG), how is the site on the abdominal wall chosen?",
+    "options": [
+      "By the endoscope light shining through the skin and a finger press seen inside",
+      "By a line measured and drawn two fingerbreadths above the patient’s umbilicus",
+      "By the surgeon’s preference card, which lists the exact site for each patient",
+      "By an x-ray of the chest and abdomen taken before the procedure starts"
+    ],
+    "answer": 0,
+    "explanation": "PEG: endoscope in the stomach, transillumination and finger indentation, needle and wire, tube pulled through.",
+    "optionRationales": [
+      "Correct: Transillumination plus visible finger indentation shows a safe spot where the stomach lies against the abdominal wall.",
+      "Incorrect: A fixed measured line doesn’t confirm the stomach is under the skin.",
+      "Incorrect: The site is chosen for each patient, not from a card.",
+      "Incorrect: A chest x-ray doesn’t locate the stomach site."
+    ],
+    "reference": "Fuller – Surgical Technology, gastrointestinal surgery"
+  },
+  {
+    "id": "INT-Q-0691",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 3,
+    "stem": "During a liver resection, the surgeon wants to reduce inflow bleeding by clamping the hepatoduodenal ligament. What is this called, and what should be ready?",
+    "options": [
+      "The Kocher maneuver; a Deaver retractor and lap pads",
+      "The Trendelenburg maneuver; a padded footboard",
+      "The Pringle maneuver; a vascular clamp or tourniquet",
+      "The Valsalva maneuver; an anesthesia bag and mask"
+    ],
+    "answer": 2,
+    "explanation": "Pringle maneuver: atraumatic clamp across the hepatoduodenal ligament; the clamp time is noted.",
+    "optionRationales": [
+      "Incorrect: The Kocher maneuver mobilizes the duodenum.",
+      "Incorrect: Trendelenburg is a position, not a clamp.",
+      "Correct: The Pringle maneuver clamps the portal triad (hepatic artery and portal vein) with an atraumatic vascular clamp or Rummel tourniquet.",
+      "Incorrect: Valsalva is a breath-hold done by anesthesia."
+    ],
+    "reference": "Fuller – Surgical Technology, hepatobiliary surgery"
+  },
+  {
+    "id": "INT-Q-0692",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "After a wire-localized lumpectomy, why is the specimen sent for an x-ray before the wound is closed?",
+    "options": [
+      "To count any of the sponges that may be inside the specimen",
+      "To confirm the lesion and wire tip are in the specimen",
+      "To measure the breast tissue left in the patient",
+      "To check the patient’s chest for a pneumothorax"
+    ],
+    "answer": 1,
+    "explanation": "Wire-localized excision: specimen x-ray before closure; re-excise margins if needed.",
+    "optionRationales": [
+      "Incorrect: Sponges aren’t counted by imaging the specimen.",
+      "Correct: Specimen radiography confirms the targeted lesion (and clip or wire) was removed and shows the margins.",
+      "Incorrect: It images the removed tissue, not what remains.",
+      "Incorrect: The specimen x-ray isn’t of the patient’s chest."
+    ],
+    "reference": "Fuller – Surgical Technology, breast surgery"
+  },
+  {
+    "id": "INT-Q-0693",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 3,
+    "stem": "When cardiopulmonary bypass is set up for a CABG, which cannula is usually placed first?",
+    "options": [
+      "The aortic (arterial) cannula",
+      "The right atrial (venous) cannula",
+      "The coronary sinus cannula",
+      "The left ventricular vent"
+    ],
+    "answer": 0,
+    "explanation": "Bypass setup: heparin → aortic purse-strings and cannula → venous cannula → go on bypass.",
+    "optionRationales": [
+      "Correct: The aortic cannula goes in first so the pump can give volume to the patient if the venous cannulation causes bleeding or hypotension.",
+      "Incorrect: Venous cannulation follows the aortic cannula.",
+      "Incorrect: Retrograde cardioplegia cannulas come after.",
+      "Incorrect: A vent is placed later, if needed."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery"
+  },
+  {
+    "id": "INT-Q-0694",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 3,
+    "stem": "During an aortic valve replacement, pledgeted sutures have been placed around the annulus. What happens next?",
+    "options": [
+      "They are removed and replaced with a running polypropylene suture",
+      "They are cut short and the native valve is then excised with scissors",
+      "They are passed through the sewing ring and the valve is lowered into place",
+      "They are tied first, then the prosthetic valve is placed down over the knots"
+    ],
+    "answer": 2,
+    "explanation": "Valve replacement: excise valve, size, place pledgeted sutures, pass through sewing ring, lower and tie.",
+    "optionRationales": [
+      "Incorrect: The pledgeted sutures are the fixation, not removed.",
+      "Incorrect: The native valve is excised before the sutures are placed.",
+      "Correct: The sutures are passed through the prosthesis’ sewing ring, the valve is “parachuted” down, and the sutures are tied.",
+      "Incorrect: Tying first would leave nothing to hold the valve."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery"
+  },
+  {
+    "id": "INT-Q-0695",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "During an off-pump CABG, how is the area of the beating heart kept still for the anastomosis?",
+    "options": [
+      "With a tissue stabilizer device on the heart",
+      "With cardioplegia given into the aortic root",
+      "With ice slush packed around the ventricles",
+      "With a cross-clamp placed across the aorta"
+    ],
+    "answer": 0,
+    "explanation": "Off-pump CABG: stabilizer, intracoronary shunt or occlusion, and blower-mister for vision.",
+    "optionRationales": [
+      "Correct: A suction or pressure stabilizer holds the target area still while the heart keeps beating.",
+      "Incorrect: Cardioplegia stops the heart, which isn’t done off pump.",
+      "Incorrect: Ice slush is used during arrest on bypass, not to steady a beating heart.",
+      "Incorrect: The aorta isn’t cross-clamped off pump."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery"
+  },
+  {
+    "id": "INT-Q-0696",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "During a femoral embolectomy, how does the Fogarty catheter remove the clot?",
+    "options": [
+      "It is passed beyond the clot, the balloon inflated, and then withdrawn",
+      "It dissolves the clot with a drug that is given through its lumen",
+      "It is inflated before insertion and then pushed through the clot to break it",
+      "It is left in place for 24 hours with the balloon inflated"
+    ],
+    "answer": 0,
+    "explanation": "Embolectomy: arteriotomy, Fogarty passed beyond clot, inflate, withdraw, repeat until clear, flush, close.",
+    "optionRationales": [
+      "Correct: The deflated catheter passes the clot, the balloon is gently inflated, and the catheter is pulled back, bringing the clot out.",
+      "Incorrect: A Fogarty works mechanically, not by drug.",
+      "Incorrect: An inflated balloon can’t be passed beyond a clot.",
+      "Incorrect: It isn’t left in place."
+    ],
+    "reference": "Fuller – Surgical Technology, peripheral vascular surgery"
+  },
+  {
+    "id": "INT-Q-0697",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "In an endovascular aneurysm repair (EVAR), how is the stent graft delivered?",
+    "options": [
+      "Through a thoracotomy, guided by an ultrasound probe",
+      "Over guidewires through the femoral arteries, under fluoroscopy",
+      "Through a midline laparotomy after the aorta is cross-clamped",
+      "Through the carotid artery, guided by the surgeon’s direct vision"
+    ],
+    "answer": 1,
+    "explanation": "EVAR: femoral access, sheaths, guidewires, angiography, deploy main body and limbs, completion angiogram.",
+    "optionRationales": [
+      "Incorrect: Thoracotomy isn’t used for EVAR.",
+      "Correct: EVAR uses femoral access, guidewires and fluoroscopy to place the graft inside the aneurysm.",
+      "Incorrect: Open laparotomy and cross-clamping describe open repair.",
+      "Incorrect: The carotid isn’t the access for abdominal EVAR."
+    ],
+    "reference": "Fuller – Surgical Technology, peripheral vascular surgery"
+  },
+  {
+    "id": "INT-Q-0698",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "During a craniotomy for a cerebral aneurysm, what should be ready before the aneurysm is dissected?",
+    "options": [
+      "Aneurysm clips with appliers, including temporary clips",
+      "A Hegar dilator set in a range of sizes",
+      "A Gigli saw and guide for cutting through the skull base",
+      "A Bailey rib approximator to close the wound edges"
+    ],
+    "answer": 0,
+    "explanation": "Aneurysm surgery: microscope, clip appliers, temporary and permanent clips ready, plus suction for rupture.",
+    "optionRationales": [
+      "Correct: Temporary and permanent clips and appliers must be ready in case the aneurysm ruptures during dissection.",
+      "Incorrect: Hegar dilators are used for the cervix.",
+      "Incorrect: The bone work is done before dissection starts.",
+      "Incorrect: A rib approximator is a thoracic instrument."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery"
+  },
+  {
+    "id": "INT-Q-0699",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 3,
+    "stem": "In a posterior spinal fusion, a pedicle has been probed. Before the screw is placed, what is passed to check the hole?",
+    "options": [
+      "A Kerrison rongeur with a fine 1 mm tip",
+      "A Cobb elevator in the smallest size",
+      "A ball-tipped feeler (pedicle sounder)",
+      "A Penfield dissector bent to a curve"
+    ],
+    "answer": 2,
+    "explanation": "Pedicle screw: start point, probe (awl), feel the walls with a ball-tip, tap, measure, insert screw, confirm by imaging.",
+    "optionRationales": [
+      "Incorrect: A Kerrison removes bone.",
+      "Incorrect: A Cobb strips muscle from bone.",
+      "Correct: The ball-tipped probe checks that the pedicle walls are intact before tapping and placing the screw.",
+      "Incorrect: A Penfield dissects tissue, not pedicle tracts."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery"
+  },
+  {
+    "id": "INT-Q-0700",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 3,
+    "stem": "During a flexor tendon repair in the hand, what kind of suture technique is usually placed first?",
+    "options": [
+      "A core suture inside the tendon ends, then an epitendinous suture around them",
+      "A single interrupted chromic stitch on the outside of the tendon",
+      "A running skin suture placed over the tendon ends to hold them together while they heal",
+      "A cerclage wire passed around the tendon ends and twisted tight"
+    ],
+    "answer": 0,
+    "explanation": "Flexor tendon repair: core suture (nonabsorbable), then epitendinous suture.",
+    "optionRationales": [
+      "Correct: A strong core suture joins the tendon ends; a fine running epitendinous suture smooths the repair site.",
+      "Incorrect: One chromic stitch is too weak for tendon repair.",
+      "Incorrect: Skin sutures don’t repair a tendon.",
+      "Incorrect: Cerclage wire is used around bone."
+    ],
+    "reference": "Fuller – Surgical Technology, hand surgery"
+  },
+  {
+    "id": "INT-Q-0701",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "In a trigger finger release, which structure is divided?",
+    "options": [
+      "The A1 pulley",
+      "The palmar fascia",
+      "The flexor tendon",
+      "The digital nerve"
+    ],
+    "answer": 0,
+    "explanation": "Trigger finger release: incise the A1 pulley, check that the finger moves freely.",
+    "optionRationales": [
+      "Correct: Dividing the A1 pulley at the base of the finger lets the tendon glide freely.",
+      "Incorrect: Palmar fascia is cut in Dupuytren’s surgery.",
+      "Incorrect: The tendon is protected, not cut.",
+      "Incorrect: Digital nerves are protected."
+    ],
+    "reference": "Fuller – Surgical Technology, hand surgery"
+  },
+  {
+    "id": "INT-Q-0702",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "When an external fixator is applied to a tibial fracture, what is usually done first?",
+    "options": [
+      "The cast is applied over the leg first to hold the alignment",
+      "Pins are placed in the bone above and below the fracture",
+      "The bars are tightened before any pins are inserted",
+      "A plate is applied across the fracture site first"
+    ],
+    "answer": 1,
+    "explanation": "External fixation: pins in each fragment → clamps → bars → reduce → tighten → pin-site dressings.",
+    "optionRationales": [
+      "Incorrect: A cast isn’t part of applying an external fixator.",
+      "Correct: Pins go into the bone first, then clamps and bars are attached and tightened after reduction.",
+      "Incorrect: Bars can’t be fixed until pins are in.",
+      "Incorrect: An external fixator is used instead of an internal plate."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-0703",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "Before a loop electrosurgical excision procedure (LEEP), what is applied to the cervix to help show the abnormal area?",
+    "options": [
+      "Acetic acid or Lugol’s iodine solution",
+      "Topical thrombin and gelatin sponge foam",
+      "Silver nitrate sticks and saline",
+      "Povidone-iodine scrub and then alcohol"
+    ],
+    "answer": 0,
+    "explanation": "LEEP: speculum (insulated), local, acetic acid or Lugol’s, loop excision, then hemostasis.",
+    "optionRationales": [
+      "Correct: Acetic acid (abnormal areas turn white) or Lugol’s iodine (abnormal areas don’t stain) outlines the lesion.",
+      "Incorrect: Thrombin and gelatin are hemostats.",
+      "Incorrect: Silver nitrate controls bleeding afterward.",
+      "Incorrect: A prep solution isn’t used to show the lesion."
+    ],
+    "reference": "Fuller – Surgical Technology, gynecologic surgery"
+  },
+  {
+    "id": "INT-Q-0704",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "During a cervical cerclage, what is placed around the cervix?",
+    "options": [
+      "A strong nonabsorbable suture or tape",
+      "A wire cerclage twisted tight with pliers",
+      "A Foley catheter balloon at the os",
+      "A ring of absorbable gelatin sponge"
+    ],
+    "answer": 0,
+    "explanation": "Cerclage: purse-string of nonabsorbable tape or suture around the cervix, removed near term.",
+    "optionRationales": [
+      "Correct: A purse-string of nonabsorbable suture or tape (e.g. Mersilene) closes the cervix to support the pregnancy.",
+      "Incorrect: Wire isn’t used for a cervical cerclage.",
+      "Incorrect: A Foley balloon isn’t a cerclage.",
+      "Incorrect: Gelatin sponge doesn’t hold the cervix closed."
+    ],
+    "reference": "Fuller – Surgical Technology, obstetric surgery"
+  },
+  {
+    "id": "INT-Q-0705",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 3,
+    "stem": "During an open myomectomy, what might the surgeon inject into the myometrium before incising it, to reduce bleeding?",
+    "options": [
+      "Protamine sulfate",
+      "Topical thrombin",
+      "Plain heparin",
+      "Dilute vasopressin"
+    ],
+    "answer": 3,
+    "explanation": "Myomectomy: dilute vasopressin injection, incise over fibroid, enucleate, close myometrium in layers.",
+    "optionRationales": [
+      "Incorrect: Protamine reverses heparin and isn’t a local vasoconstrictor.",
+      "Incorrect: Thrombin must never be injected.",
+      "Incorrect: Heparin would increase bleeding.",
+      "Correct: Dilute vasopressin causes vasoconstriction in the myometrium; it is labeled and the dose reported."
+    ],
+    "reference": "Fuller – Surgical Technology, gynecologic surgery"
+  },
+  {
+    "id": "INT-Q-0706",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 1,
+    "stem": "In a vasectomy, what is done after each vas deferens is isolated?",
+    "options": [
+      "The vas is sewn to the skin as a small stoma",
+      "The testis is removed along with the vas",
+      "The vas is stretched with a dilator only",
+      "A segment is removed and the ends are sealed"
+    ],
+    "answer": 3,
+    "explanation": "Vasectomy: isolate vas, excise segment, occlude ends, repeat on the other side.",
+    "optionRationales": [
+      "Incorrect: The vas isn’t brought out as a stoma.",
+      "Incorrect: The testis isn’t removed in a vasectomy.",
+      "Incorrect: Dilating the vas wouldn’t stop sperm passage.",
+      "Correct: A short segment is excised and the ends are ligated, clipped or cauterized; the segments may go to pathology."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery"
+  },
+  {
+    "id": "INT-Q-0707",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "During a robotic radical prostatectomy, the prostate has been removed. Over what is the bladder neck joined to the urethra?",
+    "options": [
+      "A urethral (Foley) catheter",
+      "A ureteral double-J stent",
+      "A rectal tube in the anus",
+      "A Penrose drain in the pelvis"
+    ],
+    "answer": 0,
+    "explanation": "Radical prostatectomy: remove prostate and seminal vesicles, then vesicourethral anastomosis over a Foley.",
+    "optionRationales": [
+      "Correct: The vesicourethral anastomosis is completed over a new urethral catheter, which stays in while it heals.",
+      "Incorrect: Ureteral stents drain the kidneys, not the anastomosis.",
+      "Incorrect: A rectal tube isn’t part of the anastomosis.",
+      "Incorrect: A drain may be placed nearby, but the anastomosis is made over the catheter."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery"
+  },
+  {
+    "id": "INT-Q-0708",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "In an orchiopexy for an undescended testis, where is the testis usually secured?",
+    "options": [
+      "In the abdomen next to the kidney",
+      "In a dartos pouch made in the scrotum",
+      "In the perineum near the anus",
+      "In the inguinal canal near the ring"
+    ],
+    "answer": 1,
+    "explanation": "Orchiopexy: free the cord, close any hernia sac, place the testis in a scrotal dartos pouch.",
+    "optionRationales": [
+      "Incorrect: The goal is to bring it out of the abdomen.",
+      "Correct: The testis is brought down and placed in a subdartos pouch in the scrotum.",
+      "Incorrect: The perineum isn’t the normal position.",
+      "Incorrect: Leaving it in the canal doesn’t correct the problem."
+    ],
+    "reference": "Fuller – Surgical Technology, pediatric surgery"
+  },
+  {
+    "id": "INT-Q-0709",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "During a tympanoplasty, which tissue is commonly harvested to graft the eardrum?",
+    "options": [
+      "Split skin from the thigh",
+      "Fascia lata of thigh",
+      "Rib cartilage graft",
+      "Temporalis fascia"
+    ],
+    "answer": 3,
+    "explanation": "Tympanoplasty: postauricular approach, harvest temporalis fascia, place graft under the drum remnant.",
+    "optionRationales": [
+      "Incorrect: A split skin graft isn’t used for the eardrum.",
+      "Incorrect: Fascia lata is used for larger repairs elsewhere.",
+      "Incorrect: Rib cartilage is too thick for most eardrum grafts.",
+      "Correct: Temporalis fascia is close to the ear, thin and strong, so it is a common eardrum graft."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery"
+  },
+  {
+    "id": "INT-Q-0710",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "For a microlaryngoscopy with vocal cord biopsy, what holds the laryngoscope in place so the surgeon can use both hands?",
+    "options": [
+      "A Mayfield three-pin head holder",
+      "A weighted speculum in the mouth",
+      "A Crowe-Davis mouth gag and blade",
+      "A suspension (chest support) holder"
+    ],
+    "answer": 3,
+    "explanation": "Suspension microlaryngoscopy: laryngoscope, suspension holder, microscope, micro-laryngeal instruments.",
+    "optionRationales": [
+      "Incorrect: A Mayfield holds the skull for neurosurgery.",
+      "Incorrect: A weighted speculum is for vaginal surgery.",
+      "Incorrect: The Crowe-Davis gag is for tonsillectomy.",
+      "Correct: The laryngoscope is suspended from a holder on a chest support or Mayo stand, freeing both hands for the microscope work."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery"
+  },
+  {
+    "id": "INT-Q-0711",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "In a scleral buckle for retinal detachment, what is sewn onto the outside of the eye?",
+    "options": [
+      "A small titanium plate",
+      "An intraocular lens implant",
+      "A donor corneal button",
+      "A silicone band or sponge"
+    ],
+    "answer": 3,
+    "explanation": "Scleral buckle: silicone band or sponge sutured to the sclera, often with cryotherapy.",
+    "optionRationales": [
+      "Incorrect: Titanium plates are for orbital fractures.",
+      "Incorrect: An IOL goes inside the eye in cataract surgery.",
+      "Incorrect: Corneal buttons are for corneal transplants.",
+      "Correct: A silicone buckle indents the sclera to support the detached retina."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic surgery"
+  },
+  {
+    "id": "INT-Q-0712",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "During a breast augmentation, what is placed in the pocket before the final implant is opened?",
+    "options": [
+      "A silicone sheet cut to the size",
+      "A tissue expander filled with air",
+      "A sterile sizer (trial implant)",
+      "A closed-suction drain on bulb"
+    ],
+    "answer": 2,
+    "explanation": "Augmentation: create pocket, check with sizers, irrigate, open the chosen implant, insert, close.",
+    "optionRationales": [
+      "Incorrect: A silicone sheet isn’t a sizer.",
+      "Incorrect: Expanders are used for reconstruction, not filled with air.",
+      "Correct: Sizers let the surgeon check volume and shape so the right implant is opened.",
+      "Incorrect: Drains aren’t used to test the pocket size."
+    ],
+    "reference": "Fuller – Surgical Technology, plastic surgery"
+  },
+  {
+    "id": "INT-Q-0713",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 3,
+    "stem": "After the bronchus is stapled during a pneumonectomy, the surgeon asks for warm saline in the chest and anesthesia to give a breath. Why?",
+    "options": [
+      "To rinse residual stapler parts from the chest",
+      "To check the bronchial stump for air leaks",
+      "To flush blood clots out of the airways",
+      "To warm the remaining lung after the surgery"
+    ],
+    "answer": 1,
+    "explanation": "Bronchial stump leak test: fill the chest with saline, ventilate, look for bubbles.",
+    "optionRationales": [
+      "Incorrect: Staple parts aren’t rinsed out this way.",
+      "Correct: Bubbles from the submerged stump under positive pressure show an air leak that must be repaired.",
+      "Incorrect: Saline in the chest doesn’t reach the airways.",
+      "Incorrect: Warming isn’t the purpose of the test."
+    ],
+    "reference": "Fuller – Surgical Technology, thoracic surgery"
+  },
+  {
+    "id": "INT-Q-0714",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "In a laparoscopic incisional hernia repair, how is the mesh commonly fixed to the abdominal wall?",
+    "options": [
+      "With fibrin glue applied to the bowel loops",
+      "With a tacking device and transfascial sutures",
+      "With bone wax applied along the mesh edges",
+      "With skin staples fired through from the outside"
+    ],
+    "answer": 1,
+    "explanation": "Lap ventral hernia: adhesiolysis, measure defect, place mesh with overlap, fix with tacks and sutures.",
+    "optionRationales": [
+      "Incorrect: Glue isn’t applied to bowel to fix mesh.",
+      "Correct: Tacks and transfascial sutures hold intraperitoneal mesh to the abdominal wall.",
+      "Incorrect: Bone wax doesn’t fix mesh.",
+      "Incorrect: Skin staples don’t reach the mesh."
+    ],
+    "reference": "Fuller – Surgical Technology, hernia repair"
+  },
+  {
+    "id": "INT-Q-0715",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "During an anal fistulotomy, what is passed through the fistula tract to show its path?",
+    "options": [
+      "A Pratt rectal speculum",
+      "A ureteral stone basket",
+      "A Hegar cervical dilator",
+      "A malleable fistula probe"
+    ],
+    "answer": 3,
+    "explanation": "Fistulotomy: probe the tract, lay it open over the probe, or place a seton.",
+    "optionRationales": [
+      "Incorrect: A Pratt speculum exposes the anal canal but doesn’t trace the tract.",
+      "Incorrect: A basket retrieves stones.",
+      "Incorrect: Hegar dilators dilate the cervix.",
+      "Correct: A fistula probe follows the tract from the external to the internal opening so it can be laid open."
+    ],
+    "reference": "Fuller – Surgical Technology, colorectal surgery"
+  },
+  {
+    "id": "INT-Q-0716",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "Before a pilonidal sinus is excised, what may be injected into the sinus opening?",
+    "options": [
+      "Methylene blue, to outline the tracts",
+      "Hydrogen peroxide, to clean it out",
+      "Topical thrombin, to stop the oozing",
+      "Bupivacaine with epi, to numb it"
+    ],
+    "answer": 0,
+    "explanation": "Pilonidal excision: dye the tracts, excise en bloc, leave open or close.",
+    "optionRationales": [
+      "Correct: Dye shows the full extent of the tracts so all of them are removed.",
+      "Incorrect: Peroxide under pressure in a tract risks gas embolism.",
+      "Incorrect: Thrombin is never injected.",
+      "Incorrect: Local is injected around the area, not into the tract to map it."
+    ],
+    "reference": "Fuller – Surgical Technology, general surgery"
+  },
+  {
+    "id": "INT-Q-0717",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 3,
+    "stem": "During an adrenalectomy for pheochromocytoma, why does the scrub alert anesthesia when the adrenal vein is about to be ligated?",
+    "options": [
+      "The heart may go into bypass and need cannulation at once",
+      "Blood pressure can drop sharply once the catecholamine source is cut off",
+      "The patient may wake up because the anesthetic gas is suddenly released",
+      "Blood glucose rises sharply and insulin must be given straight away"
+    ],
+    "answer": 1,
+    "explanation": "Pheochromocytoma: expect BP swings with tumor handling and hypotension after the vein is tied.",
+    "optionRationales": [
+      "Incorrect: Bypass isn’t part of adrenalectomy.",
+      "Correct: Handling the tumor raises BP, and tying the adrenal vein can cause sudden hypotension as catecholamines fall.",
+      "Incorrect: Ligating a vein doesn’t release anesthetic gas.",
+      "Incorrect: Glucose can fall, not rise, after removal."
+    ],
+    "reference": "Fuller – Surgical Technology, endocrine surgery"
+  },
+  {
+    "id": "INT-Q-0718",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "During a kidney transplant, how is the donor kidney kept on the back table before it is sewn in?",
+    "options": [
+      "In a specimen jar with formalin",
+      "In a basin of sterile ice slush",
+      "In warm saline at body heat",
+      "In a dry basin under a light"
+    ],
+    "answer": 1,
+    "explanation": "Kidney transplant: organ kept cold, vascular anastomoses to iliac vessels, ureter to bladder.",
+    "optionRationales": [
+      "Incorrect: Formalin is for pathology specimens and destroys tissue.",
+      "Correct: Cold slush slows metabolism and protects the kidney until reperfusion.",
+      "Incorrect: Warm saline speeds metabolism and damages the organ.",
+      "Incorrect: A dry, warm basin damages the organ."
+    ],
+    "reference": "Fuller – Surgical Technology, transplant surgery"
+  },
+  {
+    "id": "INT-Q-0719",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 3,
+    "stem": "In a Roux-en-Y gastric bypass, after the small gastric pouch is made, what is done next?",
+    "options": [
+      "The gallbladder is removed and the cystic duct ligated",
+      "The jejunum is divided and a limb brought up to the pouch",
+      "The esophagus is wrapped by the fundus of the stomach",
+      "The colon is divided and a colostomy brought out to the skin"
+    ],
+    "answer": 1,
+    "explanation": "Roux-en-Y: pouch → divide jejunum → gastrojejunostomy → jejunojejunostomy → close defects.",
+    "optionRationales": [
+      "Incorrect: Cholecystectomy isn’t a routine step.",
+      "Correct: The jejunum is divided; the Roux limb is joined to the pouch and a jejunojejunostomy completes the Y.",
+      "Incorrect: A fundic wrap is a Nissen fundoplication.",
+      "Incorrect: No colostomy is made."
+    ],
+    "reference": "Fuller – Surgical Technology, bariatric surgery"
+  },
+  {
+    "id": "INT-Q-0720",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "During a cystoscopy with retrograde pyelogram, how is contrast delivered to the kidney?",
+    "options": [
+      "Through the Foley catheter balloon port in the patient’s bladder",
+      "Through a needle placed directly into the renal pelvis",
+      "Through an IV line in the patient’s arm by anesthesia",
+      "Through a ureteral catheter placed in the ureteral orifice"
+    ],
+    "answer": 3,
+    "explanation": "Retrograde pyelogram: cystoscope, ureteral catheter, contrast injected, fluoroscopy.",
+    "optionRationales": [
+      "Incorrect: The balloon port isn’t for contrast.",
+      "Incorrect: Direct needle access is antegrade (percutaneous).",
+      "Incorrect: IV contrast is an intravenous pyelogram, not retrograde.",
+      "Correct: A ureteral catheter is passed into the orifice and contrast is injected upward under fluoroscopy."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery"
+  },
+  {
+    "id": "INT-Q-0721",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 1,
+    "stem": "The scrub is holding a hand-held retractor. What should they do before moving it?",
+    "options": [
+      "Tell the surgeon and wait for the go-ahead",
+      "Move it slowly so the surgeon won’t notice",
+      "Pass it to the circulator to hold instead",
+      "Release it fully, then put it back again"
+    ],
+    "answer": 0,
+    "explanation": "Hold retractors steadily and never move them without telling the surgeon.",
+    "optionRationales": [
+      "Correct: Moving a retractor changes the exposure, so the surgeon must know first.",
+      "Incorrect: Unannounced movement can cause injury or lose exposure.",
+      "Incorrect: The circulator is unsterile and can’t hold it.",
+      "Incorrect: Releasing it loses exposure and can let tissue fall in."
+    ],
+    "reference": "Fuller – Surgical Technology, assisting in surgery"
+  },
+  {
+    "id": "INT-Q-0722",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 2,
+    "stem": "Loops of bowel are outside the abdomen during a long laparotomy. How does the assistant protect them?",
+    "options": [
+      "Leave them uncovered so the surgeon can see them all",
+      "Wrap them in sterile plastic to stop any heat loss",
+      "Cover them with dry towels to keep them clean and dry",
+      "Cover them with lap sponges moistened with warm saline"
+    ],
+    "answer": 3,
+    "explanation": "Keep exposed viscera moist and warm with saline-moistened laps.",
+    "optionRationales": [
+      "Incorrect: Exposed bowel dries out and cools.",
+      "Incorrect: Plastic bags may be used, but warm moist laps are the standard covering.",
+      "Incorrect: Dry towels stick to and damage serosa.",
+      "Correct: Warm, moist laps prevent drying and heat loss from exposed bowel."
+    ],
+    "reference": "Fuller – Surgical Technology, assisting in surgery"
+  },
+  {
+    "id": "INT-Q-0723",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 2,
+    "stem": "The surgeon wants to tie a ligature around a hemostat on a vessel. How should the assistant hold the hemostat?",
+    "options": [
+      "Handle raised up, with the tip pointing down",
+      "Tip raised up, so the tie can pass under it",
+      "Flat on the tissue, with the ring handles closed",
+      "Rotated sideways so the vessel twists a little"
+    ],
+    "answer": 1,
+    "explanation": "For a tie: present the hemostat tip up, then release slowly on the surgeon’s signal.",
+    "optionRationales": [
+      "Incorrect: A pointed-down tip makes the tie slip off.",
+      "Correct: Lifting the tip lets the surgeon pass the tie behind the tip and onto the vessel.",
+      "Incorrect: Flat, the tie can’t pass around the tip.",
+      "Incorrect: Twisting the vessel can tear it."
+    ],
+    "reference": "Fuller – Surgical Technology, assisting in surgery"
+  },
+  {
+    "id": "INT-Q-0724",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 2,
+    "stem": "When should the assistant release the hemostat as the surgeon ties the ligature?",
+    "options": [
+      "Quickly, before the surgeon starts to tighten the first throw",
+      "Slowly, when the surgeon signals as the first throw tightens",
+      "Whenever the assistant feels the tie is close to the vessel",
+      "Only after the final throw of the knot has been tied off"
+    ],
+    "answer": 1,
+    "explanation": "Release the clamp slowly as the first throw tightens, on the surgeon’s cue (“flash”).",
+    "optionRationales": [
+      "Incorrect: Releasing too early lets the vessel retract and bleed.",
+      "Correct: Releasing slowly on signal as the first throw is snugged lets the tie close on the vessel without slipping.",
+      "Incorrect: The surgeon signals the moment, not the assistant.",
+      "Incorrect: Holding until the end can cut through or catch the knot."
+    ],
+    "reference": "Fuller – Surgical Technology, assisting in surgery"
+  },
+  {
+    "id": "INT-Q-0725",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 1,
+    "stem": "During a subcuticular skin closure, what may the assistant use to lift and hold the skin edges?",
+    "options": [
+      "Skin hooks",
+      "Towel clips",
+      "Bone hooks",
+      "Kocher clamps"
+    ],
+    "answer": 0,
+    "explanation": "Skin hooks or fine toothed forceps hold skin edges with little trauma.",
+    "optionRationales": [
+      "Correct: Skin hooks lift the skin edges gently without crushing them.",
+      "Incorrect: Towel clips pierce and crush the skin.",
+      "Incorrect: Bone hooks are for bone.",
+      "Incorrect: Kochers crush tissue and aren’t used on skin edges."
+    ],
+    "reference": "Fuller – Surgical Technology, assisting in surgery"
+  },
+  {
+    "id": "INT-Q-0726",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 2,
+    "stem": "During fascial closure, the surgeon asks the assistant to “hold up the fascia.” What is commonly used?",
+    "options": [
+      "Babcock clamps on the skin edges",
+      "Allis clamps on the bowel wall",
+      "Hemostats on the peritoneum only",
+      "Kocher clamps on the fascial edges"
+    ],
+    "answer": 3,
+    "explanation": "Fascial edges are lifted with Kocher (or similar toothed) clamps for closure.",
+    "optionRationales": [
+      "Incorrect: Babcocks are atraumatic bowel clamps, not for skin.",
+      "Incorrect: The bowel isn’t clamped for fascial closure.",
+      "Incorrect: Peritoneum alone isn’t the layer being held.",
+      "Correct: Kochers hold the tough fascial edge firmly so it can be lifted for suturing."
+    ],
+    "reference": "Fuller – Surgical Technology, assisting in surgery"
+  },
+  {
+    "id": "INT-Q-0727",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 2,
+    "stem": "The surgeon clamps a small vessel and asks the scrub to “buzz” the hemostat with the ESU pencil. What is important?",
+    "options": [
+      "The ESU should be set to its highest setting for a quick seal",
+      "The scrub should touch the pencil tip to the patient’s skin first",
+      "The clamp should hold only the vessel and touch no other tissue",
+      "The surgeon should hold the clamp by the jaws, not the rings"
+    ],
+    "answer": 2,
+    "explanation": "Coapting a hemostat: clamp only the vessel, touch the active electrode to the clamp, lowest effective power.",
+    "optionRationales": [
+      "Incorrect: Use the lowest effective setting.",
+      "Incorrect: Touching the skin would burn it.",
+      "Correct: Current spreads through everything the clamp touches, so it must hold only the vessel and not other tissue or skin.",
+      "Incorrect: The clamp is held by the rings; touching the jaws would conduct current to the hand."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "INT-Q-0728",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 1,
+    "stem": "The scrub has held a retractor for a long time and their arm is becoming tired. What should they do?",
+    "options": [
+      "Tell the surgeon so the retractor can be adjusted or relieved",
+      "Let the retractor slowly relax without saying anything to anyone",
+      "Lean the retractor handle against the patient’s body to rest",
+      "Swap hands without telling anyone about it"
+    ],
+    "answer": 0,
+    "explanation": "Communicate fatigue during retraction; consider self-retaining retractors.",
+    "optionRationales": [
+      "Correct: Saying so lets the team change the setup or use a self-retaining retractor before exposure is lost.",
+      "Incorrect: Silent relaxing loses exposure and can cause injury.",
+      "Incorrect: Leaning it on the patient can cause pressure injury and loses position.",
+      "Incorrect: Changing hands can shift the retractor; the surgeon should know."
+    ],
+    "reference": "Fuller – Surgical Technology, assisting in surgery"
+  },
+  {
+    "id": "INT-Q-0729",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 1,
+    "stem": "While the surgeon uses the ESU pencil, how can the assistant help keep the field visible?",
+    "options": [
+      "Turn the room lights off to cut glare on the field",
+      "Press a dry towel over the cautery site as it is used",
+      "Hold the suction tip near the cautery to clear smoke",
+      "Blow gently across the field to move the smoke away"
+    ],
+    "answer": 2,
+    "explanation": "Use suction or a smoke evacuator near the source of plume.",
+    "optionRationales": [
+      "Incorrect: Lights off reduces visibility.",
+      "Incorrect: A towel would block the surgeon’s view and contact.",
+      "Correct: Suctioning smoke near its source keeps the field clear and protects the team.",
+      "Incorrect: Blowing on the field contaminates it."
+    ],
+    "reference": "Fuller – Surgical Technology, assisting in surgery"
+  },
+  {
+    "id": "INT-Q-0730",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 2,
+    "stem": "During a laparoscopic case, the assistant must move a grasper to a new spot. What rule applies?",
+    "options": [
+      "Move it with the jaws open, to grab tissue on the way",
+      "Move it whenever the camera is pointed elsewhere",
+      "Move it only while it can be seen on the monitor",
+      "Move it quickly, so the surgeon isn’t kept waiting"
+    ],
+    "answer": 2,
+    "explanation": "Laparoscopy: never move an instrument that isn’t on screen.",
+    "optionRationales": [
+      "Incorrect: Open jaws can catch and tear tissue.",
+      "Incorrect: Moving out of view is exactly how injuries happen.",
+      "Correct: Instruments are moved only under vision to avoid injuring unseen organs.",
+      "Incorrect: Speed doesn’t replace seeing the instrument."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0731",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 2,
+    "stem": "The surgeon asks the assistant to cut a band of tissue with Metzenbaum scissors. What must the assistant see before cutting?",
+    "options": [
+      "The suction tip in the field",
+      "The monitor for the vital signs",
+      "The surgeon’s gloved hand",
+      "The tips of the scissors"
+    ],
+    "answer": 3,
+    "explanation": "Always see the scissor tips before cutting.",
+    "optionRationales": [
+      "Incorrect: Suction position doesn’t make cutting safe.",
+      "Incorrect: Monitors aren’t watched while cutting.",
+      "Incorrect: Seeing the hand doesn’t show what’s between the blades.",
+      "Correct: Seeing the tips ensures nothing else is caught in the blades."
+    ],
+    "reference": "Fuller – Surgical Technology, assisting in surgery"
+  },
+  {
+    "id": "INT-Q-0732",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 2,
+    "stem": "Before the surgeon opens the peritoneum, why does the assistant lift it with a hemostat or forceps?",
+    "options": [
+      "To tent it away from the bowel so the bowel isn’t cut",
+      "To check it for bleeding before it is cut through",
+      "To stretch it so it can be closed more easily later",
+      "To hold it still while the surgeon packs the bowel"
+    ],
+    "answer": 0,
+    "explanation": "Peritoneum is tented up between two clamps or forceps before it is incised.",
+    "optionRationales": [
+      "Correct: Lifting the peritoneum separates it from underlying bowel so the incision is safe.",
+      "Incorrect: Bleeding isn’t why it is lifted.",
+      "Incorrect: Closure isn’t the reason.",
+      "Incorrect: Packing comes after the abdomen is opened."
+    ],
+    "reference": "Fuller – Surgical Technology, assisting in surgery"
+  },
+  {
+    "id": "INT-Q-0733",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 2,
+    "stem": "During a closed fracture reduction, the surgeon asks the assistant to pull steadily on the limb. Why?",
+    "options": [
+      "To stretch the skin before the incision is made",
+      "To test whether the tourniquet is inflated tightly enough",
+      "To bring the bone ends out to length so they can be lined up",
+      "To check the pulse in the limb below the fracture site as it is pulled"
+    ],
+    "answer": 2,
+    "explanation": "Reduction uses traction and countertraction to restore length and alignment.",
+    "optionRationales": [
+      "Incorrect: A closed reduction has no incision.",
+      "Incorrect: Traction doesn’t test a tourniquet.",
+      "Correct: Traction overcomes muscle pull and restores length so the fragments can be aligned.",
+      "Incorrect: Pulses are checked by palpation or Doppler, not traction."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-0734",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 1,
+    "stem": "The assistant sees new bleeding in the field that the surgeon hasn’t noticed. What should they do?",
+    "options": [
+      "Clamp it without saying so",
+      "Wait until the case ends",
+      "Tell only the circulator",
+      "Tell the surgeon right away"
+    ],
+    "answer": 3,
+    "explanation": "Report what you see: bleeding, injury or changes, to the surgeon at once.",
+    "optionRationales": [
+      "Incorrect: Blind clamping without direction can injure structures.",
+      "Incorrect: Waiting could lead to significant blood loss.",
+      "Incorrect: The surgeon is the one who must act.",
+      "Correct: The surgeon must know about bleeding at once so it can be controlled."
+    ],
+    "reference": "Fuller – Surgical Technology, assisting in surgery"
+  },
+  {
+    "id": "INT-Q-0735",
+    "category": "intraop",
+    "subtopic": "I.B.7",
+    "difficulty": 1,
+    "stem": "Before the skin incision, how does the assistant help make the skin taut?",
+    "options": [
+      "By pressing a sponge on each side of the line to stretch it",
+      "By pinching the skin up into a fold with a toothed forceps",
+      "By placing Kocher clamps along the planned incision line",
+      "By injecting saline into the skin along the planned line"
+    ],
+    "answer": 0,
+    "explanation": "Skin is stretched with gentle pressure on each side of the incision line.",
+    "optionRationales": [
+      "Correct: Even tension on both sides with a hand or sponge gives a clean incision.",
+      "Incorrect: A fold would give an uneven cut.",
+      "Incorrect: Kochers would crush the skin.",
+      "Incorrect: Saline injection isn’t how skin is tensioned."
+    ],
+    "reference": "Fuller – Surgical Technology, assisting in surgery"
+  },
+  {
+    "id": "INT-Q-0736",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 2,
+    "stem": "Which incision is a transverse right lower quadrant incision sometimes used for an appendectomy?",
+    "options": [
+      "Pfannenstiel",
+      "Rockey-Davis",
+      "Kocher",
+      "Chevron"
+    ],
+    "answer": 1,
+    "explanation": "Appendectomy: McBurney (oblique) or Rockey-Davis (transverse) in the RLQ.",
+    "optionRationales": [
+      "Incorrect: A Pfannenstiel is a low transverse incision above the pubis.",
+      "Correct: The Rockey-Davis is a transverse RLQ incision, an alternative to the oblique McBurney.",
+      "Incorrect: A Kocher is a right subcostal incision.",
+      "Incorrect: A chevron is a bilateral subcostal incision."
+    ],
+    "reference": "Fuller – Surgical Technology, operative incisions"
+  },
+  {
+    "id": "INT-Q-0737",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 3,
+    "stem": "Why is the McBurney incision called a “muscle-splitting” (gridiron) incision?",
+    "options": [
+      "The muscles are removed in a strip to make room for exposure",
+      "The muscles are separated along their fibers rather than cut",
+      "The muscles are retracted medially along with the rectus sheath",
+      "The muscles are cut straight across in the line of the skin cut"
+    ],
+    "answer": 1,
+    "explanation": "McBurney: split external oblique, internal oblique and transversus along their fibers.",
+    "optionRationales": [
+      "Incorrect: No muscle is removed.",
+      "Correct: The oblique and transverse muscles are split along their fibers, so the wall heals strongly.",
+      "Incorrect: The rectus isn’t the muscle being split.",
+      "Incorrect: Cutting across the fibers is muscle-cutting, not muscle-splitting."
+    ],
+    "reference": "Fuller – Surgical Technology, operative incisions"
+  },
+  {
+    "id": "INT-Q-0738",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 1,
+    "stem": "Which incision is commonly used for open stomach surgery?",
+    "options": [
+      "Pfannenstiel",
+      "Lower midline",
+      "Inguinal",
+      "Upper midline"
+    ],
+    "answer": 3,
+    "explanation": "Upper midline: stomach, duodenum, spleen. Lower midline: pelvis, sigmoid.",
+    "optionRationales": [
+      "Incorrect: A Pfannenstiel is a low pelvic incision.",
+      "Incorrect: A lower midline gives access to the pelvis.",
+      "Incorrect: An inguinal incision is for hernias.",
+      "Correct: An upper midline incision gives good access to the stomach."
+    ],
+    "reference": "Fuller – Surgical Technology, operative incisions"
+  },
+  {
+    "id": "INT-Q-0739",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 3,
+    "stem": "A gynecologic oncologist needs more pelvic exposure than a Pfannenstiel gives, but wants a transverse incision. Which incision divides the rectus muscles transversely?",
+    "options": [
+      "Kocher",
+      "Maylard",
+      "Paramedian",
+      "McBurney"
+    ],
+    "answer": 1,
+    "explanation": "Maylard: transverse incision through the rectus muscles for wide pelvic access.",
+    "optionRationales": [
+      "Incorrect: A Kocher is subcostal.",
+      "Correct: The Maylard incision cuts the rectus muscles transversely for wide pelvic exposure.",
+      "Incorrect: A paramedian is vertical.",
+      "Incorrect: A McBurney is in the RLQ."
+    ],
+    "reference": "Fuller – Surgical Technology, operative incisions"
+  },
+  {
+    "id": "INT-Q-0740",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 2,
+    "stem": "Which incision is used for an emergency resuscitative thoracotomy in trauma?",
+    "options": [
+      "Upper midline laparotomy",
+      "Left anterolateral thoracotomy",
+      "Left subcostal incision",
+      "Right posterolateral thoracotomy"
+    ],
+    "answer": 1,
+    "explanation": "Trauma: left anterolateral thoracotomy, extended to clamshell if needed.",
+    "optionRationales": [
+      "Incorrect: A laparotomy doesn’t reach the heart.",
+      "Correct: A left anterolateral thoracotomy with the patient supine gives fast access to the heart and aorta.",
+      "Incorrect: A subcostal incision opens the abdomen.",
+      "Incorrect: Posterolateral needs lateral positioning and isn’t fast."
+    ],
+    "reference": "Fuller – Surgical Technology, trauma surgery"
+  },
+  {
+    "id": "INT-Q-0741",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 3,
+    "stem": "Which incision combines bilateral anterior thoracotomies with a transverse sternotomy, for example in bilateral lung transplant?",
+    "options": [
+      "Chevron",
+      "Median sternotomy",
+      "Thoracoabdominal",
+      "Clamshell"
+    ],
+    "answer": 3,
+    "explanation": "Clamshell (bilateral transverse thoracosternotomy): bilateral lung transplant and some trauma.",
+    "optionRationales": [
+      "Incorrect: A chevron is a bilateral subcostal abdominal incision.",
+      "Incorrect: A median sternotomy splits the sternum vertically.",
+      "Incorrect: Thoracoabdominal joins the chest and abdomen on one side.",
+      "Correct: The clamshell opens both sides of the chest across the sternum for wide exposure."
+    ],
+    "reference": "Fuller – Surgical Technology, thoracic surgery"
+  },
+  {
+    "id": "INT-Q-0742",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 1,
+    "stem": "Which incision is commonly used for breast augmentation, placed in the fold beneath the breast?",
+    "options": [
+      "Axillary",
+      "Subcostal",
+      "Periumbilical",
+      "Inframammary"
+    ],
+    "answer": 3,
+    "explanation": "Augmentation incisions: inframammary, periareolar, transaxillary.",
+    "optionRationales": [
+      "Incorrect: Axillary is another option, placed in the armpit, not the breast fold.",
+      "Incorrect: A subcostal incision opens the abdomen.",
+      "Incorrect: Periumbilical is used for laparoscopic access.",
+      "Correct: The inframammary incision lies in the crease under the breast and hides the scar."
+    ],
+    "reference": "Fuller – Surgical Technology, plastic surgery"
+  },
+  {
+    "id": "INT-Q-0743",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 1,
+    "stem": "Where is the incision usually made for open (Hasson) entry into the abdomen for laparoscopy?",
+    "options": [
+      "At the flank",
+      "At the umbilicus",
+      "At the pubis",
+      "At the xiphoid"
+    ],
+    "answer": 1,
+    "explanation": "Hasson open entry: small umbilical incision, fascia opened under vision, blunt port placed.",
+    "optionRationales": [
+      "Incorrect: The flank isn’t the usual entry site.",
+      "Correct: The umbilicus is the thinnest point of the abdominal wall and hides the scar.",
+      "Incorrect: The pubis isn’t used for the Hasson entry.",
+      "Incorrect: The xiphoid isn’t a usual entry site."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0744",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 2,
+    "stem": "Which incision is commonly used for a mastoidectomy or tympanoplasty?",
+    "options": [
+      "Submandibular",
+      "Postauricular",
+      "Preauricular",
+      "Bicoronal"
+    ],
+    "answer": 1,
+    "explanation": "Ear surgery: postauricular or endaural approach.",
+    "optionRationales": [
+      "Incorrect: Submandibular is below the jaw.",
+      "Correct: The postauricular incision behind the ear gives access to the mastoid and middle ear.",
+      "Incorrect: Preauricular is in front of the ear, used for parotid or TMJ.",
+      "Incorrect: Bicoronal crosses the top of the scalp."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery"
+  },
+  {
+    "id": "INT-Q-0745",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 2,
+    "stem": "A scalp incision running from ear to ear over the top of the head is used for frontal craniotomy and craniofacial surgery. What is it called?",
+    "options": [
+      "Pterional",
+      "Suboccipital",
+      "Bicoronal",
+      "Burr hole"
+    ],
+    "answer": 2,
+    "explanation": "Bicoronal: ear to ear, hidden in the hair; used for frontal and craniofacial work.",
+    "optionRationales": [
+      "Incorrect: Pterional is a curved frontotemporal incision.",
+      "Incorrect: Suboccipital is at the back of the head.",
+      "Correct: A bicoronal incision runs ear to ear behind the hairline for frontal access.",
+      "Incorrect: A burr hole is a hole in the skull, not an incision."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery"
+  },
+  {
+    "id": "INT-Q-0746",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 3,
+    "stem": "Which craniotomy is most commonly used to reach aneurysms of the circle of Willis at the front of the brain?",
+    "options": [
+      "Transsphenoidal (endonasal)",
+      "Bifrontal (bicoronal flap)",
+      "Pterional (frontotemporal)",
+      "Suboccipital (posterior fossa)"
+    ],
+    "answer": 2,
+    "explanation": "Pterional craniotomy: anterior circulation aneurysms; transsphenoidal: pituitary; suboccipital: posterior fossa.",
+    "optionRationales": [
+      "Incorrect: Transsphenoidal reaches the pituitary.",
+      "Incorrect: Bifrontal is used for frontal lesions such as some meningiomas.",
+      "Correct: The pterional approach reaches the anterior circulation and circle of Willis.",
+      "Incorrect: Suboccipital reaches the posterior fossa."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery"
+  },
+  {
+    "id": "INT-Q-0747",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 2,
+    "stem": "Which fascial structure does a midline abdominal incision pass through?",
+    "options": [
+      "The transversalis muscle",
+      "The inguinal ligament",
+      "The linea alba",
+      "The rectus muscle"
+    ],
+    "answer": 2,
+    "explanation": "Midline: skin → subcutaneous fat → linea alba → preperitoneal fat → peritoneum.",
+    "optionRationales": [
+      "Incorrect: No muscle is cut in a midline incision.",
+      "Incorrect: The inguinal ligament is in the groin.",
+      "Correct: A true midline incision goes through the linea alba, which has few vessels or nerves.",
+      "Incorrect: Cutting rectus muscle is not a midline incision."
+    ],
+    "reference": "Fuller – Surgical Technology, operative incisions"
+  },
+  {
+    "id": "INT-Q-0748",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 3,
+    "stem": "In a Pfannenstiel incision, after the fascia is cut transversely, how are the rectus muscles handled?",
+    "options": [
+      "They are removed in a strip for the exposure",
+      "They are cut vertically along the lateral edge",
+      "They are separated in the midline, not divided",
+      "They are divided transversely with cautery"
+    ],
+    "answer": 2,
+    "explanation": "Pfannenstiel: transverse skin and fascia, rectus muscles separated in the midline.",
+    "optionRationales": [
+      "Incorrect: Muscle is never removed for exposure.",
+      "Incorrect: Cutting along the lateral edge isn’t part of a Pfannenstiel.",
+      "Correct: The fascia is lifted off the muscles, which are then separated vertically in the midline.",
+      "Incorrect: Dividing the muscles describes a Maylard incision."
+    ],
+    "reference": "Fuller – Surgical Technology, operative incisions"
+  },
+  {
+    "id": "INT-Q-0749",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 2,
+    "stem": "Which surgical approach is commonly used for a total shoulder arthroplasty?",
+    "options": [
+      "Posterolateral",
+      "Transaxillary",
+      "Deltopectoral",
+      "Medial parapatellar"
+    ],
+    "answer": 2,
+    "explanation": "Shoulder arthroplasty: deltopectoral approach, protecting the cephalic vein.",
+    "optionRationales": [
+      "Incorrect: Posterolateral is a hip or chest approach.",
+      "Incorrect: Transaxillary is used for other procedures, such as first rib resection.",
+      "Correct: The deltopectoral approach goes between the deltoid and pectoralis major.",
+      "Incorrect: Medial parapatellar is a knee approach."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-0750",
+    "category": "intraop",
+    "subtopic": "I.B.8",
+    "difficulty": 2,
+    "stem": "Which arthrotomy is most commonly used for a total knee arthroplasty?",
+    "options": [
+      "Deltopectoral",
+      "Lateral thoracic",
+      "Posterior midline",
+      "Medial parapatellar"
+    ],
+    "answer": 3,
+    "explanation": "TKA: anterior midline skin incision with a medial parapatellar arthrotomy.",
+    "optionRationales": [
+      "Incorrect: Deltopectoral is a shoulder approach.",
+      "Incorrect: A lateral thoracic incision opens the chest.",
+      "Incorrect: A posterior knee approach isn’t used for routine TKA.",
+      "Correct: The medial parapatellar arthrotomy opens the knee beside the patella for TKA."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
   }
 ]
