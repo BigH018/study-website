@@ -8426,5 +8426,577 @@
       "Incorrect: Cost isn’t documented in the record."
     ],
     "reference": "AORN Guidelines, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0375",
+    "category": "preop",
+    "subtopic": "I.A.23",
+    "difficulty": 2,
+    "stem": "The scrub holds a sterile gown open for the surgeon. Which side of the gown faces the surgeon?",
+    "options": [
+      "The inside of the gown",
+      "The back panel of the gown",
+      "Either side, if it is held high",
+      "The outside of the gown"
+    ],
+    "answer": 0,
+    "explanation": "Gowning another: hold at the shoulders, inside toward them, hands protected under the cuffed neck and shoulders.",
+    "optionRationales": [
+      "Correct: The surgeon slides their arms into the inside of the gown, so the inside faces them.",
+      "Incorrect: The back panel isn’t presented to the surgeon.",
+      "Incorrect: Orientation matters to keep the outside sterile.",
+      "Incorrect: The outside is the sterile surface and faces away from the surgeon."
+    ],
+    "reference": "Fuller – Surgical Technology, gowning and gloving"
+  },
+  {
+    "id": "PRE-Q-0376",
+    "category": "preop",
+    "subtopic": "I.A.23",
+    "difficulty": 3,
+    "stem": "After gloving, the scrub notices that the surgeon’s knitted gown cuff is showing below the glove cuff. What should happen?",
+    "options": [
+      "Fold the knitted cuff back up under the glove using the scrub’s gloved fingers",
+      "Wipe the exposed cuff with a moist sterile sponge and carry on with the case",
+      "Treat the exposed cuff as contaminated and correct it, re-gloving or re-gowning per policy",
+      "Leave it, since the cuff was sterile when the surgeon first put the gown on in the room"
+    ],
+    "answer": 2,
+    "explanation": "Glove cuffs must cover the gown cuffs completely.",
+    "optionRationales": [
+      "Incorrect: Touching the cuff contaminates the scrub’s glove.",
+      "Incorrect: Wiping doesn’t make it sterile.",
+      "Correct: Gown cuffs are considered unsterile once the hands pass through; an exposed cuff is a break that must be corrected.",
+      "Incorrect: The cuff stops being considered sterile once the hand passes through it."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "PRE-Q-0377",
+    "category": "preop",
+    "subtopic": "I.A.23",
+    "difficulty": 2,
+    "stem": "While the scrub is gloving the surgeon, the glove tears as the hand goes in. What should be done?",
+    "options": [
+      "Leave it, since the outer glove will cover the tear",
+      "Discard it and glove the surgeon with a new glove",
+      "Tape the tear closed with a sterile adhesive strip",
+      "Pull a second glove over the torn one to cover it"
+    ],
+    "answer": 1,
+    "explanation": "A torn or damaged glove is no longer a barrier and is always replaced.",
+    "optionRationales": [
+      "Incorrect: A torn glove must not stay on.",
+      "Correct: A torn glove is no longer a barrier and is replaced.",
+      "Incorrect: Tape doesn’t restore the barrier.",
+      "Incorrect: Layering over a tear doesn’t meet the standard for a new glove."
+    ],
+    "reference": "Fuller – Surgical Technology, gowning and gloving"
+  },
+  {
+    "id": "PRE-Q-0378",
+    "category": "preop",
+    "subtopic": "I.A.23",
+    "difficulty": 2,
+    "stem": "The surgeon’s first glove is on. How can the surgeon help as the scrub opens the second glove?",
+    "options": [
+      "Grasp the outside of the second glove with the bare fingers",
+      "Push the bare hand in while pulling on the scrub’s gown",
+      "Put the second glove on alone using the open-glove method",
+      "Slip the gloved fingers under the cuff to help hold it open"
+    ],
+    "answer": 3,
+    "explanation": "Assisted gloving: gloved hand may help with the outside of the second glove; bare hand never touches the outside.",
+    "optionRationales": [
+      "Incorrect: Bare fingers on the outside of the glove contaminate it.",
+      "Incorrect: Pulling on the scrub’s gown risks contamination.",
+      "Incorrect: Assisted gloving is being done; the scrub completes it.",
+      "Correct: The gloved hand can touch the outside of the second glove under its cuff to help widen it."
+    ],
+    "reference": "Fuller – Surgical Technology, gowning and gloving"
+  },
+  {
+    "id": "PRE-Q-0379",
+    "category": "preop",
+    "subtopic": "I.A.23",
+    "difficulty": 1,
+    "stem": "While gloving the surgeon, the scrub drops the glove. What should be done?",
+    "options": [
+      "Shake it off and use it",
+      "Pick it up and use it",
+      "Ask the circulator to wipe it",
+      "Open a new glove"
+    ],
+    "answer": 3,
+    "explanation": "Anything that drops below the sterile field is unsterile.",
+    "optionRationales": [
+      "Incorrect: Shaking doesn’t clean it.",
+      "Incorrect: It touched the floor.",
+      "Incorrect: Wiping doesn’t sterilize it.",
+      "Correct: A dropped glove is contaminated and replaced."
+    ],
+    "reference": "Fuller – Surgical Technology, gowning and gloving"
+  },
+  {
+    "id": "PRE-Q-0380",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "difficulty": 2,
+    "stem": "For a laparotomy, what is commonly placed before the laparotomy sheet?",
+    "options": [
+      "A U-drape placed under the patient’s hips",
+      "An adhesive drape placed over the entire chest",
+      "Four towels to square off the incision site",
+      "A stockinette pulled over the abdomen"
+    ],
+    "answer": 2,
+    "explanation": "Laparotomy draping: towels squaring the site, then the lap sheet, unfolded from the incision outward.",
+    "optionRationales": [
+      "Incorrect: U-drapes are for hips and shoulders.",
+      "Incorrect: A chest incise drape isn’t the standard first step.",
+      "Correct: Towels outline the prepped incision area, then the fenestrated lap sheet goes on.",
+      "Incorrect: Stockinette is for extremities."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0381",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "difficulty": 3,
+    "stem": "For a patient in lithotomy, in which order are the main drapes usually placed?",
+    "options": [
+      "Leggings first, then the top drape, then the under-buttocks drape",
+      "Top drape first, then under-buttocks drape, then leggings",
+      "Under-buttocks drape, then leggings, then the top drape",
+      "Under-buttocks drape, then top drape, then the leggings last"
+    ],
+    "answer": 2,
+    "explanation": "Lithotomy draping: under-buttocks → leggings → top drape (with perineal fenestration as needed).",
+    "optionRationales": [
+      "Incorrect: The under-buttocks drape is hard to place once leggings are on.",
+      "Incorrect: The top drape goes last.",
+      "Correct: The under-buttocks drape goes first while the hips are accessible, then leggings over the legs, then the top (abdominal) drape.",
+      "Incorrect: Leggings go on before the top drape."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0382",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "difficulty": 1,
+    "stem": "How high should drapes be held while they are being placed?",
+    "options": [
+      "Below the waist, so that they don’t block the scrub’s view of the patient",
+      "High enough to stay clear of unsterile areas, above the waist",
+      "At floor level, so that they unfold slowly and evenly over the patient",
+      "Any height, as long as the drape is still folded"
+    ],
+    "answer": 1,
+    "explanation": "Hold drapes high; anything below waist level is considered unsterile.",
+    "optionRationales": [
+      "Incorrect: Below the waist is unsterile.",
+      "Correct: Drapes are held high to avoid touching unsterile surfaces, and never allowed below waist level.",
+      "Incorrect: Near the floor is unsterile.",
+      "Incorrect: Height matters even when folded."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0383",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "difficulty": 2,
+    "stem": "Which drape is commonly used to isolate the hip or shoulder?",
+    "options": [
+      "A split (U-shaped) sheet",
+      "A small fenestrated eye drape",
+      "A fenestrated laparotomy sheet",
+      "A lithotomy perineal drape"
+    ],
+    "answer": 0,
+    "explanation": "Split sheets wrap around extremities and joints.",
+    "optionRationales": [
+      "Correct: The U-drape wraps around the joint from below and above.",
+      "Incorrect: An eye drape is small.",
+      "Incorrect: A lap sheet has a central window for the abdomen.",
+      "Incorrect: A perineal drape is for lithotomy."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0384",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "difficulty": 3,
+    "stem": "Which patient condition is a reason to avoid an iodophor-impregnated adhesive incise drape?",
+    "options": [
+      "A known allergy to iodine products",
+      "Use of a CHG prep on the skin first",
+      "A planned laparoscopic procedure",
+      "A small skin incision on the abdomen"
+    ],
+    "answer": 0,
+    "explanation": "Check allergies before iodine-impregnated drapes; apply only to dry skin.",
+    "optionRationales": [
+      "Correct: Iodine-impregnated drapes release iodine into the skin, so iodine allergy is a contraindication.",
+      "Incorrect: Prep choice doesn’t forbid them if dry and compatible.",
+      "Incorrect: Lap cases may use them where appropriate.",
+      "Incorrect: Incision size isn’t the issue."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0385",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "difficulty": 2,
+    "stem": "How is the drape at the head of the table usually arranged for an abdominal case?",
+    "options": [
+      "Left off, since anesthesia must see the incision at all times",
+      "Attached to IV poles to form a barrier in front of anesthesia",
+      "Rolled down to the chest so the drape stays out of the way",
+      "Pulled over the patient’s face so the field is fully covered"
+    ],
+    "answer": 1,
+    "explanation": "The anesthesia screen is the boundary between the sterile field and the anesthesia area.",
+    "optionRationales": [
+      "Incorrect: The barrier is needed.",
+      "Correct: The head drape is raised on poles (ether screen) to separate the sterile field from the anesthesia area.",
+      "Incorrect: Rolling it down removes the barrier.",
+      "Incorrect: Covering the face blocks the airway and monitoring."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0386",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "difficulty": 3,
+    "stem": "At the end of the case, how are the drapes removed?",
+    "options": [
+      "Lifted up and shaken out over the patient to loosen them from the skin",
+      "Left on until the patient reaches the PACU, then taken off by the PACU nurse",
+      "Pulled off quickly from the foot end of the table to save turnover time",
+      "Rolled away from the incision, soiled side inward, protecting the dressing"
+    ],
+    "answer": 3,
+    "explanation": "Remove drapes carefully, away from the incision, watching drains, lines and the dressing.",
+    "optionRationales": [
+      "Incorrect: Shaking spreads contaminants.",
+      "Incorrect: Drapes are removed in the OR.",
+      "Incorrect: Pulling quickly can dislodge drains, lines and dressings.",
+      "Correct: Rolling them away from the wound keeps fluids contained and doesn’t disturb the dressing or lines."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0387",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "difficulty": 2,
+    "stem": "Why should drapes be placed slowly and not fanned through the air?",
+    "options": [
+      "Fanning uses up more drape material than is actually needed",
+      "Fanning creates air currents that can carry contaminants",
+      "Fanning makes the drapes lose their fluid barrier",
+      "Fanning makes the drapes wrinkle and look untidy to the team"
+    ],
+    "answer": 1,
+    "explanation": "Drape deliberately, without shaking or fanning.",
+    "optionRationales": [
+      "Incorrect: Material use isn’t the reason.",
+      "Correct: Quick, flapping motions stir up air and dust over the field.",
+      "Incorrect: The barrier isn’t lost by fanning.",
+      "Incorrect: Appearance isn’t the reason."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0388",
+    "category": "preop",
+    "subtopic": "I.A.24",
+    "difficulty": 2,
+    "stem": "For a cesarean section or knee arthroscopy, why might a drape with a fluid collection pouch be used?",
+    "options": [
+      "To keep the patient warm by trapping the warm fluid near the skin",
+      "To hold the counted sponges so that they don’t get lost under the drapes",
+      "To give the surgeon a convenient place to rest the instruments",
+      "To collect amniotic or irrigation fluid and keep it off the floor"
+    ],
+    "answer": 3,
+    "explanation": "Fluid-collecting drapes help with measurement and safety when lots of fluid is expected.",
+    "optionRationales": [
+      "Incorrect: Trapped fluid cools, not warms.",
+      "Incorrect: Sponges aren’t stored in the pouch.",
+      "Incorrect: Instruments aren’t rested in it.",
+      "Correct: Pouches collect large volumes of fluid for measurement and to keep the floor dry."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0389",
+    "category": "preop",
+    "subtopic": "I.A.25",
+    "difficulty": 2,
+    "stem": "After the sterile light handle covers are attached, what should the scrub check?",
+    "options": [
+      "That they are secure and won’t fall onto the field",
+      "That they point toward the anesthesia machine",
+      "That they are warm enough for the surgeon’s hands",
+      "That they are loose enough to slide off easily"
+    ],
+    "answer": 0,
+    "explanation": "Light handles: attached by the scrub, checked for security, let surgeon adjust lights.",
+    "optionRationales": [
+      "Correct: A loose handle could fall into the field or wound.",
+      "Incorrect: Lights are aimed at the field.",
+      "Incorrect: Warmth isn’t a check.",
+      "Incorrect: They must be secure."
+    ],
+    "reference": "Fuller – Surgical Technology, case preparation"
+  },
+  {
+    "id": "PRE-Q-0390",
+    "category": "preop",
+    "subtopic": "I.A.25",
+    "difficulty": 2,
+    "stem": "How much slack should be left when cords and tubing are secured to the drapes?",
+    "options": [
+      "Enough to wrap once around the patient’s leg",
+      "As much as possible, letting loops rest on the floor",
+      "Enough to move freely, without loops hanging off the field",
+      "None, so that they are pulled tight to the drape at all times"
+    ],
+    "answer": 2,
+    "explanation": "Secure cords with slack for use, no dangling loops.",
+    "optionRationales": [
+      "Incorrect: Wrapping cords around the patient is unsafe.",
+      "Incorrect: Loops on the floor are contaminated and a trip hazard.",
+      "Correct: Enough slack allows movement without tension, and nothing loops below the field.",
+      "Incorrect: Tight cords pull instruments away."
+    ],
+    "reference": "Fuller – Surgical Technology, case preparation"
+  },
+  {
+    "id": "PRE-Q-0391",
+    "category": "preop",
+    "subtopic": "I.A.25",
+    "difficulty": 1,
+    "stem": "When are the ESU cord and suction tubing usually passed off and secured?",
+    "options": [
+      "Before the patient has been draped",
+      "After the skin has been closed",
+      "After draping, before the incision",
+      "During the time out, and not before"
+    ],
+    "answer": 2,
+    "explanation": "After draping: pass off and secure cords and tubing, connect, test.",
+    "optionRationales": [
+      "Incorrect: They need drapes to be secured to.",
+      "Incorrect: They are needed during the case.",
+      "Correct: Once the drapes are on, cords and tubing are passed off and secured so they are ready for the incision.",
+      "Incorrect: They can be done before the time out."
+    ],
+    "reference": "Fuller – Surgical Technology, case preparation"
+  },
+  {
+    "id": "PRE-Q-0392",
+    "category": "preop",
+    "subtopic": "I.A.26",
+    "difficulty": 3,
+    "stem": "For a hip pinning with lateral fluoroscopy, what drape is often hung to keep the C-arm away from the sterile field?",
+    "options": [
+      "A laparotomy sheet with a fenestration",
+      "A sterile towel clipped over the image intensifier",
+      "A vertical isolation (“shower curtain”) drape",
+      "A U-drape wrapped around the C-arm"
+    ],
+    "answer": 2,
+    "explanation": "Hip pinning on a fracture table: vertical isolation drape plus a draped C-arm.",
+    "optionRationales": [
+      "Incorrect: A lap sheet doesn’t form a wall.",
+      "Incorrect: A towel isn’t an adequate cover.",
+      "Correct: A vertical isolation drape creates a sterile wall so the C-arm can swing under and around without contaminating the field.",
+      "Incorrect: A U-drape isolates a limb, not the C-arm path."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "PRE-Q-0393",
+    "category": "preop",
+    "subtopic": "I.A.26",
+    "difficulty": 2,
+    "stem": "During draping of the C-arm, who touches the unsterile C-arm?",
+    "options": [
+      "Both the scrub and the circulator, each holding one bare side of it",
+      "Only the unsterile person, while the scrub’s hands stay inside the drape cuff",
+      "No one, because the C-arm drape covers it by itself when it is unfolded",
+      "The scrub, holding the bare C-arm steady with both gloved hands"
+    ],
+    "answer": 1,
+    "explanation": "Draping equipment: sterile person protects hands in the drape cuff; unsterile person handles the equipment.",
+    "optionRationales": [
+      "Incorrect: The scrub can’t touch the bare machine.",
+      "Correct: The circulator or radiology tech handles the unsterile machine; the scrub’s hands stay protected inside the drape.",
+      "Incorrect: Someone must apply the drape.",
+      "Incorrect: The scrub’s gloves would be contaminated."
+    ],
+    "reference": "Fuller – Surgical Technology, diagnostic imaging in surgery"
+  },
+  {
+    "id": "PRE-Q-0394",
+    "category": "preop",
+    "subtopic": "I.A.26",
+    "difficulty": 2,
+    "stem": "A microscope drape has clear lens covers. What must be checked when it is applied?",
+    "options": [
+      "That the lens covers are secure and clear, with no fingerprints",
+      "That the lens covers are wet with saline to prevent any fog",
+      "That the lens covers are removed so the surgeon can see",
+      "That the lens covers are taped over with sterile tape strips"
+    ],
+    "answer": 0,
+    "explanation": "Microscope drapes: secure lens covers, keep optics clear, drape before positioning over the field.",
+    "optionRationales": [
+      "Correct: Lens covers must fit securely over the objective and be clean so the view is clear.",
+      "Incorrect: Saline would blur the view.",
+      "Incorrect: Removing them leaves the lens unsterile.",
+      "Incorrect: Tape over the lens blocks vision."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic and microsurgery"
+  },
+  {
+    "id": "PRE-Q-0395",
+    "category": "preop",
+    "subtopic": "I.A.26",
+    "difficulty": 2,
+    "stem": "Before a robotic case, how is the robotic camera prepared for the sterile field?",
+    "options": [
+      "It is covered with a sterile drape and connected per the maker’s instructions",
+      "It is sterilized in steam just before the patient is brought into the room",
+      "It is wiped with alcohol and placed on the field without any drape at all",
+      "It is held by the circulator, who points it wherever the surgeon wants"
+    ],
+    "answer": 0,
+    "explanation": "Follow the robotic system’s instructions for draping arms and camera.",
+    "optionRationales": [
+      "Correct: The camera head is draped and set up per the manufacturer’s instructions.",
+      "Incorrect: Camera electronics aren’t steam sterilized just before use unless designed for it.",
+      "Incorrect: Alcohol doesn’t make it sterile.",
+      "Incorrect: The circulator isn’t sterile."
+    ],
+    "reference": "Fuller – Surgical Technology, robotic surgery"
+  },
+  {
+    "id": "PRE-Q-0396",
+    "category": "preop",
+    "subtopic": "I.A.27",
+    "difficulty": 2,
+    "stem": "Which items are confirmed during the time out?",
+    "options": [
+      "The surgeon’s schedule for the rest of the day and the next case on the list",
+      "The scrub’s and circulator’s break times and who will relieve each of them",
+      "The patient’s home address, insurance company and next of kin on the chart",
+      "Patient, procedure, site and side, position, and needed implants or equipment"
+    ],
+    "answer": 3,
+    "explanation": "Time out: patient, procedure, site/side, position, implants/equipment, antibiotics, concerns.",
+    "optionRationales": [
+      "Incorrect: Schedules aren’t time-out items.",
+      "Incorrect: Breaks aren’t time-out items.",
+      "Incorrect: Address and insurance aren’t time-out items.",
+      "Correct: The time out confirms correct patient, procedure, site/side and position, plus items such as implants, antibiotics and fire risk."
+    ],
+    "reference": "The Joint Commission, Universal Protocol"
+  },
+  {
+    "id": "PRE-Q-0397",
+    "category": "preop",
+    "subtopic": "I.A.27",
+    "difficulty": 3,
+    "stem": "Two different surgeons will do two procedures on the same patient in one session. How many time outs are needed?",
+    "options": [
+      "None for the second, if it is the same room",
+      "One time out at the start covers both",
+      "One time out after both are finished",
+      "A separate time out before each procedure"
+    ],
+    "answer": 3,
+    "explanation": "Do a time out before each separate procedure.",
+    "optionRationales": [
+      "Incorrect: Same room doesn’t remove the need.",
+      "Incorrect: One time out doesn’t verify the second procedure.",
+      "Incorrect: A time out after the procedure is too late.",
+      "Correct: Each procedure (especially with a different surgeon or site) needs its own time out before it starts."
+    ],
+    "reference": "The Joint Commission, Universal Protocol"
+  },
+  {
+    "id": "PRE-Q-0398",
+    "category": "preop",
+    "subtopic": "I.A.27",
+    "difficulty": 3,
+    "stem": "Which procedure usually does not need the site to be marked?",
+    "options": [
+      "A single-organ, midline procedure with no left or right",
+      "A right inguinal hernia repair in an adult patient",
+      "A left breast biopsy for a palpable lump in the breast",
+      "A left knee arthroscopy for a torn medial meniscus"
+    ],
+    "answer": 0,
+    "explanation": "Mark the site when there is laterality, multiple structures or levels; exemptions follow policy.",
+    "optionRationales": [
+      "Correct: Marking is required for laterality or multiple structures; midline single-organ procedures may be exempt.",
+      "Incorrect: Hernia repairs have laterality and are marked.",
+      "Incorrect: Breast procedures have laterality and are marked.",
+      "Incorrect: Knee procedures have laterality and are marked."
+    ],
+    "reference": "The Joint Commission, Universal Protocol"
+  },
+  {
+    "id": "PRE-Q-0399",
+    "category": "preop",
+    "subtopic": "I.A.27",
+    "difficulty": 2,
+    "stem": "What is confirmed at the “sign out” before the patient leaves the OR?",
+    "options": [
+      "The patient’s preference for what to eat for lunch after the surgery is over",
+      "The procedure done, counts, specimen labels and any equipment problems",
+      "The time the next patient on the schedule will be ready to come into the room",
+      "The surgeon’s follow-up clinic schedule for the rest of the coming week"
+    ],
+    "answer": 1,
+    "explanation": "Surgical safety checklist: sign in, time out, sign out.",
+    "optionRationales": [
+      "Incorrect: Meals aren’t part of sign-out.",
+      "Correct: The sign-out confirms the procedure, correct counts, labeled specimens, equipment issues and handoff concerns.",
+      "Incorrect: The next case isn’t part of it.",
+      "Incorrect: Schedules aren’t part of it."
+    ],
+    "reference": "World Health Organization, Surgical Safety Checklist"
+  },
+  {
+    "id": "PRE-Q-0400",
+    "category": "preop",
+    "subtopic": "I.A.27",
+    "difficulty": 1,
+    "stem": "Which are acceptable patient identifiers during preprocedure verification?",
+    "options": [
+      "The patient’s room and bed number",
+      "The patient’s age and the procedure",
+      "The patient’s name and date of birth",
+      "The patient’s diagnosis and their surgeon"
+    ],
+    "answer": 2,
+    "explanation": "Use at least two patient identifiers (e.g. name and date of birth).",
+    "optionRationales": [
+      "Incorrect: Room numbers aren’t identifiers.",
+      "Incorrect: Age and procedure aren’t reliable identifiers.",
+      "Correct: Two identifiers such as name and date of birth are used, never a location.",
+      "Incorrect: Diagnosis isn’t an identifier."
+    ],
+    "reference": "The Joint Commission, National Patient Safety Goals"
   }
 ]
