@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 710" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
   <title id="t">Body organization: quadrants, planes and directions</title>
-  <desc id="d">Left: a front view of the trunk (the patient's right is on the viewer's left) divided into four abdominal quadrants by lines through the umbilicus. Right upper quadrant: liver, gallbladder. Left upper quadrant: spleen, stomach. Right lower quadrant: appendix, cecum. Left lower quadrant: sigmoid colon. Right: the three planes. Sagittal divides right from left, frontal (coronal) divides front from back, transverse divides top from bottom. Directions: proximal and distal are closer to and farther from the origin; medial and lateral are toward and away from the midline; anterior (ventral) is the front and posterior (dorsal) the back; superior is above and inferior below. Retroperitoneal organs: kidneys, ureters, adrenals, pancreas, most of the duodenum, aorta and IVC. Serous membranes: parietal lines the wall, visceral covers the organ. Bottom: the layers of a midline laparotomy, from skin to subcutaneous tissue, linea alba, transversalis fascia, preperitoneal fat and peritoneum.</desc>
+  <desc id="d">Left: a front view of the trunk (the patient's right is on the viewer's left) divided into four abdominal quadrants by lines through the umbilicus. Right upper quadrant: liver, gallbladder. Left upper quadrant: spleen, stomach. Right lower quadrant: appendix, cecum. Left lower quadrant: sigmoid colon. Right: the three planes. Sagittal divides right from left, frontal (coronal) divides front from back, transverse divides top from bottom. Directions: proximal and distal are closer to and farther from the origin; medial and lateral are toward and away from the midline; anterior (ventral) is the front and posterior (dorsal) the back; superior is above and inferior below. Retroperitoneal organs: kidneys, ureters, adrenals, pancreas, most of the duodenum, aorta and IVC. Serous membranes: parietal lines the wall, visceral covers the organ. Bottom: the layers of a midline laparotomy in order: skin, subcutaneous tissue, linea alba, transversalis fascia, preperitoneal fat and peritoneum.</desc>
   <defs>
     <clipPath id="trunk"><path d="M240 58 L240 78 Q200 88 130 100 Q100 108 98 140 L110 300 Q118 360 112 420 Q104 470 120 520 L170 590 L370 590 L420 520 Q436 470 428 420 Q422 360 430 300 L442 140 Q440 108 410 100 Q340 88 300 78 L300 58 Z"/></clipPath>
     <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
@@ -54,8 +54,8 @@
     <rect x="592" y="138" width="10" height="52" rx="5"/><rect x="654" y="138" width="10" height="52" rx="5"/>
     <rect x="608" y="198" width="16" height="36" rx="6"/><rect x="632" y="198" width="16" height="36" rx="6"/>
     <!-- side view, frontal -->
-    <circle cx="797" cy="116" r="14"/>
-    <path d="M810 112 L818 118 L810 122 Z"/>
+    <circle cx="793" cy="116" r="14"/>
+    <path d="M780 112 L772 118 L780 122 Z"/>
     <rect x="781" y="134" width="28" height="64" rx="10"/>
     <rect x="791" y="138" width="9" height="52" rx="4.5"/>
     <rect x="785" y="198" width="20" height="36" rx="7"/>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 670" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
   <title id="t">Blood flow through the heart</title>
-  <desc id="d">A flow diagram in front view, so the patient's right heart is on the viewer's left. Deoxygenated blood from the body enters the right atrium through the venae cavae, passes the tricuspid valve into the right ventricle, then the pulmonary valve into the pulmonary artery to the lungs. Oxygenated blood returns through the pulmonary veins to the left atrium, passes the mitral valve into the left ventricle, then the aortic valve into the aorta to the body. Below: the conduction system runs SA node, AV node, bundle of His, bundle branches, Purkinje fibers. The wall is endocardium, myocardium, epicardium, inside the pericardial sac, and the coronary sinus drains into the right atrium.</desc>
+  <desc id="d">A flow diagram in front view, so the patient's right heart is on the viewer's left. Deoxygenated blood from the body enters the right atrium through the venae cavae, passes the tricuspid valve into the right ventricle, then the pulmonary valve into the pulmonary artery (deoxygenated) to the lungs. Oxygenated blood returns through the pulmonary veins to the left atrium, passes the mitral valve into the left ventricle, then the aortic valve into the aorta to the body. Below: the conduction system runs SA node, AV node, bundle of His, bundle branches, Purkinje fibers. The wall is endocardium, myocardium, epicardium, inside the pericardial sac, and the coronary sinus drains into the right atrium.</desc>
   <defs>
     <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/>
@@ -66,6 +66,7 @@
   <g font-size="14.5" font-weight="600">
     <text x="102" y="470" fill="#1d4ed8">Venae cavae</text>
     <text x="462" y="200" fill="#1d4ed8">Pulmonary artery</text>
+    <text x="462" y="219" fill="#1d4ed8" font-weight="400">(deoxygenated)</text>
     <text x="652" y="168" fill="#b91c1c">Pulmonary veins</text>
     <text x="652" y="187" fill="#b91c1c" font-weight="400">(oxygenated)</text>
     <text x="612" y="452" fill="#b91c1c">Aorta</text>

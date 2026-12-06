@@ -35,7 +35,7 @@ ORIF (open reduction, internal fixation) · TURP · CABG · I&D (incision and dr
 
 [Quiz me on terminology](#/practice?cat=anatomy&sub=III.A.1)
 
-## 2. Body organisation
+## 2. Body organization
 
 ![The four abdominal quadrants with their organs, the three body planes, directional terms, retroperitoneal organs and the midline laparotomy layers](svg/body-regions.svg)
 

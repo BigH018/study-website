@@ -24,20 +24,20 @@
     <path d="M289 275 Q334 310 379 338"/>
     <line x1="315" y1="320" x2="315" y2="468"/>
     <line x1="165" y1="415" x2="201" y2="469"/>
-    <path d="M220 543 Q270 560 320 543"/>
+    <path d="M226 538 Q270 556 314 538"/>
     <line x1="359" y1="474" x2="307" y2="522"/>
   </g>
 
   <!-- Number badges -->
   <g font-size="14" font-weight="700" fill="#fff" text-anchor="middle">
     <circle cx="298" cy="170" r="13" fill="#b91c1c"/><text x="298" y="175">1</text>
-    <circle cx="246" cy="312" r="13" fill="#b91c1c"/><text x="246" y="317">2</text>
+    <circle cx="246" cy="455" r="13" fill="#b91c1c"/><text x="246" y="460">2</text>
     <circle cx="180" cy="358" r="13" fill="#b91c1c"/><text x="180" y="363">3</text>
     <circle cx="360" cy="358" r="13" fill="#b91c1c"/><text x="360" y="363">4</text>
     <circle cx="342" cy="398" r="13" fill="#b91c1c"/><text x="342" y="403">5</text>
-    <circle cx="222" cy="432" r="13" fill="#b91c1c"/><text x="222" y="437">6</text>
+    <circle cx="148" cy="446" r="13" fill="#b91c1c"/><text x="148" y="451">6</text>
     <circle cx="198" cy="543" r="13" fill="#b91c1c"/><text x="198" y="548">7</text>
-    <circle cx="388" cy="518" r="13" fill="#b91c1c"/><text x="388" y="523">8</text>
+    <circle cx="382" cy="452" r="13" fill="#b91c1c"/><text x="382" y="457">8</text>
   </g>
 
   <g font-size="14" font-weight="700" fill="#475569" text-anchor="middle">

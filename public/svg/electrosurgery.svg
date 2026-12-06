@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 715" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
   <title id="t">Monopolar and bipolar electrosurgery</title>
-  <desc id="d">Two panels. Monopolar: current runs from the ESU generator to the active electrode (pencil), through the patient to the dispersive (return) pad, and back to the generator. The pad goes on clean, dry, hairless skin over well-perfused muscle near the site (thigh, buttock, upper arm), avoiding bony prominences, scars, metal implants, tattoos and areas where fluid pools; it is placed after final positioning, before prep and draping, rechecked after repositioning, never cut, folded or reused, and sized for the patient's weight. Bipolar: current flows only between the forceps tips, so no pad is needed; it is precise, used near nerves, and preferred for a patient with a pacemaker or ICD. An ultrasonic blade puts no current through the patient but stays hot. Safety every time: holster the pencil, clean eschar off the tip because it raises resistance, when buzzing a clamp touch the forceps first and then activate, and keep the current path away from a pacemaker or ICD.</desc>
+  <desc id="d">Two panels. Monopolar: current runs from the ESU generator to the active electrode (pencil), through the patient to the dispersive (return) pad, and back to the generator. The pad goes on clean, dry, hairless skin over well-perfused muscle near the site (thigh, buttock, upper arm), avoiding bony prominences, scars, metal implants, tattoos and areas where fluid pools; it is placed after final positioning, before prep and draping, rechecked after repositioning, never cut, folded or reused, and sized for the patient's weight. Bipolar: current flows only between the forceps tips, so no pad is needed; it is precise, used near nerves, and preferred for a patient with a pacemaker or ICD. An ultrasonic blade puts no current through the patient but stays hot. Safety every time: holster the pencil, clean eschar off the tip because it raises resistance, when buzzing a clamp, touch the pencil to the clamp first and then activate, and keep the current path away from a pacemaker or ICD.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#ea580c"/>
@@ -44,7 +44,7 @@
     <text x="48" y="505">tattoos and areas where fluid pools</text>
     <text x="35" y="528">• Place after final positioning, before prep and</text>
     <text x="48" y="549">draping; recheck after repositioning</text>
-    <text x="35" y="572">• Never cut, fold or reuse it; size it for the weight</text>
+    <text x="35" y="572">• Never cut, fold or reuse it; size it for the patient's weight</text>
   </g>
 
   <!-- ===== Bipolar ===== -->
@@ -91,7 +91,7 @@
   <g font-size="14.5" fill="#334155">
     <text x="35" y="660">• Holster the pencil when not in use</text>
     <text x="35" y="683">• Clean eschar off the tip: it raises resistance</text>
-    <text x="545" y="660">• Buzzing a clamp: touch the forceps first, then activate</text>
+    <text x="545" y="660">• Buzzing a clamp: touch the pencil to it first, then activate</text>
     <text x="545" y="683">• Pacemaker or ICD: keep the current path away from it</text>
   </g>
 </svg>

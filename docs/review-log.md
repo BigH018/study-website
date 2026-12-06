@@ -441,3 +441,21 @@ Findings in `content-batches/review/diagram-<name>-r1.json`. Totals: **140 eleme
 | preop.md §3 traffic-areas bullet (consistency edit) | fix | minor | Same short wording as the diagram ("restricted … ORs with open sterile supplies"); reviewer judged it consistent but suggested matching. | → "**restricted** (scrubs and head cover: ORs, procedure rooms, clean core; **mask** wherever sterile supplies are open)" | As above. |
 | wound-classes.svg "• A tract entered under / control" | fix | minor | "A tract" is vague when the diagram is read on its own (e.g. in the PDF). | → "• Resp/GI/GU tract entered" / "under control" | CDC wound classification; Micro notes §5. |
 | wound-classes.svg `<desc>` | fix | minor | Less complete than the visible diagram (tracts not named; Class I/II qualifiers missing). | Full rewrite naming the tracts and qualifiers. | As above. |
+
+## 2026-12-06 — Review: 4 more notes diagrams (independent reviewer subagents, one per diagram)
+
+Findings in `content-batches/review/diagram-<name>-r1.json`. Totals: **123 elements, 113 passed, 10 fixed (0 major), 0 deleted**. One follow-up layout edit (badge 6) and one notes heading spelling fix.
+
+| Item | Action | Severity | Problem found | Change made | Basis |
+|---|---|---|---|---|---|
+| abdominal-incisions.svg DRAWING: incision 7 (Pfannenstiel) | fix | minor | Both ends touched the dashed inguinal-ligament lines, so the incision looked like it reached the groin. | Path → `M226 538 Q270 556 314 538` (ends ~6 px above the ligaments). | Intraop notes §9; standard Pfannenstiel placement just above the pubis. |
+| abdominal-incisions.svg badge 2 | fix | minor | At (246,312) it was about as close to incision 3 as to the midline, so it could label the wrong incision. | Moved to (246,455), beside the lower midline. | Legibility. |
+| abdominal-incisions.svg badge 8 | fix | minor | Sat below the inguinal ligament (thigh side), closer to the ligament than to incision 8. | Moved to (382,452), above the ligament at the incision's upper-outer end. | Legibility. |
+| abdominal-incisions.svg badge 6 (consistency edit) | fix | minor | After badge 2 moved, badges 2 and 6 sat 33 px apart between the McBurney and midline incisions. | Badge 6 moved to (148,446), on the lateral side of the McBurney incision. | Legibility. |
+| electrosurgery.svg "• Never cut, fold or reuse it; size it for the weight" | fix | minor | Didn't say whose weight. | → "…; size it for the patient's weight" | Preop notes §4. |
+| electrosurgery.svg "• Buzzing a clamp: touch the forceps first, then activate" | fix | minor | Switched from "clamp" to "forceps" and didn't say what touches it. | → "• Buzzing a clamp: touch the pencil to it first, then activate" | Intraop notes §3; AORN electrosurgery. |
+| electrosurgery.svg `<desc>` | fix | minor | Same clamp wording. | → "when buzzing a clamp, touch the pencil to the clamp first and then activate" | As above. |
+| heart-flow.svg "Pulmonary artery" label | fix | minor | Pulmonary veins were marked "(oxygenated)" but the pulmonary artery had no matching note; it is the classic exception (an artery carrying deoxygenated blood) and only colour showed it, which is lost in grayscale print. | Added "(deoxygenated)" under the label and in the `<desc>`. | Anatomy notes §3; A&P texts. |
+| body-regions.svg DRAWING: frontal (coronal) figure | fix | minor | The side-view figure faced the viewer's right while the caption read "front \| back", so front and back read reversed. | Figure turned to face left (head cx 793, nose `M780 112 L772 118 L780 122 Z`); caption unchanged. | Anatomy notes §2. |
+| body-regions.svg `<desc>` last sentence | fix | minor | "from skin to subcutaneous tissue, …" read as a range. | → "…in order: skin, subcutaneous tissue, linea alba, transversalis fascia, preperitoneal fat and peritoneum." | Anatomy notes §2. |
+| anatomy.md heading "## 2. Body organisation" | fix | minor | British spelling (content rule: US conventions); the diagram title already says "organization". | → "## 2. Body organization" | CLAUDE.md §7 rule 10. |
