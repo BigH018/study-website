@@ -5896,5 +5896,1325 @@
       "Incorrect: Thickness isn’t the issue."
     ],
     "reference": "Fuller – Surgical Technology, skin preparation"
+  },
+  {
+    "id": "ANA-Q-0260",
+    "category": "anatomy",
+    "subtopic": "III.A.2.f",
+    "difficulty": 3,
+    "stem": "In an axillary node dissection, how are the lymph node levels defined?",
+    "options": [
+      "By their size on the preoperative mammogram images",
+      "By the order in which the surgeon happens to find them",
+      "By their position relative to the pectoralis minor muscle",
+      "By their distance from the nipple, measured in centimeters"
+    ],
+    "answer": 2,
+    "explanation": "Axillary levels I–III are defined by the pectoralis minor.",
+    "optionRationales": [
+      "Incorrect: Imaging size doesn’t define levels.",
+      "Incorrect: Levels are anatomic, not by order found.",
+      "Correct: Level I is lateral, level II behind and level III medial to the pectoralis minor.",
+      "Incorrect: Distance from the nipple doesn’t define levels."
+    ],
+    "reference": "Fuller – Surgical Technology, breast surgery"
+  },
+  {
+    "id": "ANA-Q-0261",
+    "category": "anatomy",
+    "subtopic": "III.A.2.f",
+    "difficulty": 2,
+    "stem": "Where is the thymus located?",
+    "options": [
+      "In the posterior abdomen, beside the two kidneys",
+      "In the neck, wrapped around the front of the trachea",
+      "In the anterior mediastinum, behind the sternum",
+      "In the pelvis, next to the iliac vessels"
+    ],
+    "answer": 2,
+    "explanation": "Thymus: anterior mediastinum; site of T-cell maturation; removed by thymectomy.",
+    "optionRationales": [
+      "Incorrect: That is near the adrenals.",
+      "Incorrect: That describes the thyroid.",
+      "Correct: The thymus lies behind the upper sternum in the anterior mediastinum.",
+      "Incorrect: Pelvic nodes lie there, not the thymus."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, lymphatic system"
+  },
+  {
+    "id": "ANA-Q-0262",
+    "category": "anatomy",
+    "subtopic": "III.A.2.f",
+    "difficulty": 3,
+    "stem": "After an extensive retroperitoneal or esophageal dissection, milky fluid drains from the wound. Which structure was likely injured?",
+    "options": [
+      "The thoracic duct or cisterna chyli",
+      "The ureter or renal pelvis",
+      "The pancreatic duct or ampulla",
+      "The common bile duct or cystic duct"
+    ],
+    "answer": 0,
+    "explanation": "Chyle leak: milky fluid from the thoracic duct or cisterna chyli.",
+    "optionRationales": [
+      "Correct: Milky chyle comes from injury to the thoracic duct or its origin, the cisterna chyli.",
+      "Incorrect: Urine is clear yellow.",
+      "Incorrect: Pancreatic fluid is clear.",
+      "Incorrect: Bile is green-brown."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, lymphatic system"
+  },
+  {
+    "id": "ANA-Q-0263",
+    "category": "anatomy",
+    "subtopic": "III.A.2.f",
+    "difficulty": 2,
+    "stem": "Where do the palatine tonsils sit?",
+    "options": [
+      "In the nasopharynx, above the soft palate and uvula",
+      "At the base of the tongue, behind the epiglottis",
+      "In the middle ear cavity, beside the eustachian tube",
+      "Between the palatoglossal and palatopharyngeal arches"
+    ],
+    "answer": 3,
+    "explanation": "Tonsils: palatine (fossa between the pillars), pharyngeal (adenoids), lingual (tongue base).",
+    "optionRationales": [
+      "Incorrect: Nasopharyngeal tissue is the adenoids.",
+      "Incorrect: That is the lingual tonsil area.",
+      "Incorrect: There are no tonsils in the middle ear.",
+      "Correct: The palatine tonsils lie in the tonsillar fossa between the two arches (pillars)."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, lymphatic system"
+  },
+  {
+    "id": "ANA-Q-0264",
+    "category": "anatomy",
+    "subtopic": "III.A.2.g",
+    "difficulty": 1,
+    "stem": "Which muscle group flexes (bends) the knee?",
+    "options": [
+      "The adductors",
+      "The quadriceps",
+      "The gluteals",
+      "The hamstrings"
+    ],
+    "answer": 3,
+    "explanation": "Thigh: quadriceps extend the knee, hamstrings flex it.",
+    "optionRationales": [
+      "Incorrect: Adductors pull the thigh inward.",
+      "Incorrect: The quadriceps extend the knee.",
+      "Incorrect: Gluteals mainly move the hip.",
+      "Correct: The hamstrings on the back of the thigh flex the knee."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, muscles of the thigh"
+  },
+  {
+    "id": "ANA-Q-0265",
+    "category": "anatomy",
+    "subtopic": "III.A.2.g",
+    "difficulty": 2,
+    "stem": "Which back muscle is often used as a flap for breast reconstruction?",
+    "options": [
+      "Latissimus dorsi",
+      "Rhomboid major",
+      "Upper trapezius",
+      "Erector spinae group"
+    ],
+    "answer": 0,
+    "explanation": "Breast reconstruction flaps: latissimus dorsi, TRAM/DIEP (abdominal tissue).",
+    "optionRationales": [
+      "Correct: The latissimus dorsi flap can be rotated around to the chest.",
+      "Incorrect: The rhomboids are small and deep.",
+      "Incorrect: The trapezius isn’t the usual breast flap.",
+      "Incorrect: Erector spinae support the spine."
+    ],
+    "reference": "Fuller – Surgical Technology, plastic surgery"
+  },
+  {
+    "id": "ANA-Q-0266",
+    "category": "anatomy",
+    "subtopic": "III.A.2.g",
+    "difficulty": 3,
+    "stem": "In a modified radical mastectomy, which muscle is preserved?",
+    "options": [
+      "The pectoralis major",
+      "The deltoid muscle",
+      "The rectus abdominis",
+      "The serratus posterior"
+    ],
+    "answer": 0,
+    "explanation": "Radical mastectomy removed the pectoral muscles; modified radical preserves the pectoralis major.",
+    "optionRationales": [
+      "Correct: A modified radical mastectomy removes the breast and axillary nodes but keeps the pectoralis major.",
+      "Incorrect: The deltoid isn’t in the field.",
+      "Incorrect: The rectus is in the abdomen.",
+      "Incorrect: Serratus posterior is on the back."
+    ],
+    "reference": "Fuller – Surgical Technology, breast surgery"
+  },
+  {
+    "id": "ANA-Q-0267",
+    "category": "anatomy",
+    "subtopic": "III.A.2.g",
+    "difficulty": 2,
+    "stem": "Along which muscle’s front border is the incision for a carotid endarterectomy often made?",
+    "options": [
+      "The sternocleidomastoid",
+      "The upper trapezius muscle",
+      "The anterior scalene muscles",
+      "The platysma muscle only"
+    ],
+    "answer": 0,
+    "explanation": "SCM: key neck landmark; the carotid sheath lies beneath its anterior border.",
+    "optionRationales": [
+      "Correct: The incision follows the anterior border of the sternocleidomastoid, which is then retracted.",
+      "Incorrect: The trapezius is posterior.",
+      "Incorrect: The scalenes are deep and lateral.",
+      "Incorrect: The platysma is divided, not followed."
+    ],
+    "reference": "Fuller – Surgical Technology, peripheral vascular surgery"
+  },
+  {
+    "id": "ANA-Q-0268",
+    "category": "anatomy",
+    "subtopic": "III.A.2.g",
+    "difficulty": 3,
+    "stem": "In the deltopectoral approach to the shoulder, which vein is found in the groove between the two muscles?",
+    "options": [
+      "The brachial vein",
+      "The cephalic vein",
+      "The basilic vein",
+      "The axillary vein"
+    ],
+    "answer": 1,
+    "explanation": "Deltopectoral groove: between deltoid and pectoralis major, containing the cephalic vein.",
+    "optionRationales": [
+      "Incorrect: Brachial veins run with the brachial artery.",
+      "Correct: The cephalic vein runs in the deltopectoral groove and is protected or retracted.",
+      "Incorrect: The basilic vein is on the medial arm.",
+      "Incorrect: The axillary vein is deeper in the axilla."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "ANA-Q-0269",
+    "category": "anatomy",
+    "subtopic": "III.A.2.g",
+    "difficulty": 2,
+    "stem": "Which muscle is the strongest flexor of the hip?",
+    "options": [
+      "The gastrocnemius",
+      "The hamstrings",
+      "The gluteus maximus",
+      "The iliopsoas"
+    ],
+    "answer": 3,
+    "explanation": "Hip flexion: iliopsoas. Hip extension: gluteus maximus and hamstrings.",
+    "optionRationales": [
+      "Incorrect: The gastrocnemius works at the ankle and knee.",
+      "Incorrect: Hamstrings extend the hip and flex the knee.",
+      "Incorrect: The gluteus maximus extends the hip.",
+      "Correct: The iliopsoas (iliacus and psoas major) is the main hip flexor."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, muscles of the hip"
+  },
+  {
+    "id": "ANA-Q-0270",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "difficulty": 2,
+    "stem": "Where is the ulnar nerve most exposed to pressure at the elbow?",
+    "options": [
+      "In front of the lateral epicondyle",
+      "Inside the antecubital fossa",
+      "Behind the medial epicondyle",
+      "Over the olecranon tip"
+    ],
+    "answer": 2,
+    "explanation": "Ulnar nerve: cubital tunnel behind the medial epicondyle; pad elbows.",
+    "optionRationales": [
+      "Incorrect: The radial side is lateral.",
+      "Incorrect: The median nerve and brachial artery are in the antecubital fossa.",
+      "Correct: The ulnar nerve runs in the groove behind the medial epicondyle (“funny bone”).",
+      "Incorrect: The olecranon is the point of the elbow, not the nerve groove."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, peripheral nerves"
+  },
+  {
+    "id": "ANA-Q-0271",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "difficulty": 2,
+    "stem": "Which spinal nerve roots form the brachial plexus?",
+    "options": [
+      "L1 through L4",
+      "T2 through T6",
+      "C1 through C4",
+      "C5 through T1"
+    ],
+    "answer": 3,
+    "explanation": "Plexuses: cervical C1–4, brachial C5–T1, lumbar L1–4, sacral L4–S4.",
+    "optionRationales": [
+      "Incorrect: L1–L4 form the lumbar plexus.",
+      "Incorrect: T2–T6 are intercostal nerves.",
+      "Incorrect: C1–C4 form the cervical plexus.",
+      "Correct: The brachial plexus is formed by C5–T1."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, spinal nerves"
+  },
+  {
+    "id": "ANA-Q-0272",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "difficulty": 1,
+    "stem": "How many pairs of spinal nerves are there?",
+    "options": [
+      "33",
+      "12",
+      "24",
+      "31"
+    ],
+    "answer": 3,
+    "explanation": "31 spinal nerve pairs; note 8 cervical nerves but 7 cervical vertebrae.",
+    "optionRationales": [
+      "Incorrect: 33 is roughly the number of vertebrae.",
+      "Incorrect: 12 is the number of cranial nerve pairs.",
+      "Incorrect: 24 is the number of movable vertebrae.",
+      "Correct: There are 31 pairs: 8 cervical, 12 thoracic, 5 lumbar, 5 sacral, 1 coccygeal."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, spinal nerves"
+  },
+  {
+    "id": "ANA-Q-0273",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "difficulty": 2,
+    "stem": "What is the circle of Willis?",
+    "options": [
+      "A loop of lymph vessels running in the neck",
+      "A ring of arteries at the base of the brain",
+      "A ring of veins that drains the spinal cord",
+      "A group of nerves surrounding the heart"
+    ],
+    "answer": 1,
+    "explanation": "Circle of Willis: arterial anastomosis at the base of the brain.",
+    "optionRationales": [
+      "Incorrect: It isn’t lymphatic.",
+      "Correct: The circle of Willis links the carotid and vertebrobasilar systems at the brain’s base; aneurysms often form here.",
+      "Incorrect: It is arterial, not venous.",
+      "Incorrect: It isn’t neural."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, blood supply of the brain"
+  },
+  {
+    "id": "ANA-Q-0274",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "difficulty": 2,
+    "stem": "Which cranial nerve runs in the carotid sheath and must be protected in a carotid endarterectomy?",
+    "options": [
+      "The olfactory nerve (CN I)",
+      "The abducens nerve (CN VI)",
+      "The trochlear nerve (CN IV)",
+      "The vagus nerve (CN X)"
+    ],
+    "answer": 3,
+    "explanation": "Carotid sheath: common/internal carotid, internal jugular vein, vagus nerve.",
+    "optionRationales": [
+      "Incorrect: CN I is in the nose.",
+      "Incorrect: CN VI moves the eye.",
+      "Incorrect: CN IV moves the eye.",
+      "Correct: The vagus runs in the carotid sheath with the carotid artery and jugular vein."
+    ],
+    "reference": "Fuller – Surgical Technology, peripheral vascular surgery"
+  },
+  {
+    "id": "ANA-Q-0275",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "difficulty": 3,
+    "stem": "During a carotid endarterectomy, the surgeon protects a nerve crossing the carotid arteries higher in the neck. Injury would cause the tongue to deviate. Which nerve is it?",
+    "options": [
+      "The glossopharyngeal nerve (CN IX)",
+      "The hypoglossal nerve (CN XII)",
+      "The accessory nerve (CN XI)",
+      "The facial nerve (CN VII)"
+    ],
+    "answer": 1,
+    "explanation": "CEA nerves at risk: vagus, recurrent laryngeal (via vagus), hypoglossal, marginal mandibular.",
+    "optionRationales": [
+      "Incorrect: CN IX gives taste and sensation to the back of the tongue, not movement.",
+      "Correct: The hypoglossal nerve crosses the internal and external carotids and moves the tongue.",
+      "Incorrect: CN XI supplies the SCM and trapezius.",
+      "Incorrect: CN VII moves the face."
+    ],
+    "reference": "Fuller – Surgical Technology, peripheral vascular surgery"
+  },
+  {
+    "id": "ANA-Q-0276",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "difficulty": 2,
+    "stem": "What is the cauda equina?",
+    "options": [
+      "The bundle of nerve roots below the end of the spinal cord",
+      "The membrane covering that surrounds the spinal cord and brain",
+      "The bony canal through the sacrum and coccyx",
+      "The space where the CSF is produced inside the brain"
+    ],
+    "answer": 0,
+    "explanation": "Cauda equina: lumbar and sacral nerve roots below the conus medullaris.",
+    "optionRationales": [
+      "Correct: Below L1–L2 the canal holds nerve roots that look like a horse’s tail.",
+      "Incorrect: That describes the meninges.",
+      "Incorrect: That is the sacral canal.",
+      "Incorrect: CSF is made by the choroid plexus."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, spinal cord"
+  },
+  {
+    "id": "ANA-Q-0277",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "difficulty": 2,
+    "stem": "Where is the pituitary gland located?",
+    "options": [
+      "In the foramen magnum of the occipital bone",
+      "In the sella turcica of the sphenoid bone",
+      "In the mastoid air cells of the temporal bone",
+      "In the frontal sinus, behind the forehead"
+    ],
+    "answer": 1,
+    "explanation": "Pituitary: sella turcica; transsphenoidal approach through the nose and sphenoid sinus.",
+    "optionRationales": [
+      "Incorrect: The foramen magnum carries the spinal cord.",
+      "Correct: The pituitary sits in the sella turcica, reached through the sphenoid sinus in transsphenoidal surgery.",
+      "Incorrect: Mastoid cells are behind the ear.",
+      "Incorrect: The frontal sinus is in front."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, endocrine system"
+  },
+  {
+    "id": "ANA-Q-0278",
+    "category": "anatomy",
+    "subtopic": "III.A.2.h",
+    "difficulty": 3,
+    "stem": "During an axillary dissection, injury to which nerve causes a “winged” scapula?",
+    "options": [
+      "The intercostobrachial nerve",
+      "The musculocutaneous nerve",
+      "The long thoracic nerve",
+      "The axillary nerve"
+    ],
+    "answer": 2,
+    "explanation": "Axillary dissection nerves: long thoracic (serratus anterior), thoracodorsal (latissimus), intercostobrachial (sensation).",
+    "optionRationales": [
+      "Incorrect: The intercostobrachial is sensory to the inner arm.",
+      "Incorrect: The musculocutaneous supplies the biceps.",
+      "Correct: The long thoracic nerve supplies the serratus anterior; injury lets the scapula wing.",
+      "Incorrect: The axillary nerve supplies the deltoid."
+    ],
+    "reference": "Fuller – Surgical Technology, breast surgery"
+  },
+  {
+    "id": "ANA-Q-0279",
+    "category": "anatomy",
+    "subtopic": "III.A.2.i",
+    "difficulty": 1,
+    "stem": "Which is the tough white outer layer of the eye?",
+    "options": [
+      "The retina",
+      "The sclera",
+      "The conjunctiva",
+      "The choroid"
+    ],
+    "answer": 1,
+    "explanation": "Eye layers: fibrous (sclera, cornea), vascular (choroid, ciliary body, iris), neural (retina).",
+    "optionRationales": [
+      "Incorrect: The retina is the inner nerve layer.",
+      "Correct: The sclera is the white, fibrous outer coat.",
+      "Incorrect: The conjunctiva is a thin membrane over the sclera.",
+      "Incorrect: The choroid is the vascular middle layer."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, eye"
+  },
+  {
+    "id": "ANA-Q-0280",
+    "category": "anatomy",
+    "subtopic": "III.A.2.i",
+    "difficulty": 1,
+    "stem": "What does the iris do?",
+    "options": [
+      "It makes the aqueous humor fluid",
+      "It controls the size of the pupil",
+      "It turns light into nerve signals",
+      "It focuses light onto the retina"
+    ],
+    "answer": 1,
+    "explanation": "Iris: colored part; adjusts the pupil to control light.",
+    "optionRationales": [
+      "Incorrect: The ciliary body makes aqueous humor.",
+      "Correct: The iris muscles widen or narrow the pupil.",
+      "Incorrect: The retina converts light.",
+      "Incorrect: The lens and cornea focus light."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, eye"
+  },
+  {
+    "id": "ANA-Q-0281",
+    "category": "anatomy",
+    "subtopic": "III.A.2.i",
+    "difficulty": 2,
+    "stem": "What fills the space behind the lens and is removed in a vitrectomy?",
+    "options": [
+      "The aqueous humor",
+      "The vascular choroid layer",
+      "The vitreous humor",
+      "The precorneal tear film"
+    ],
+    "answer": 2,
+    "explanation": "Anterior segment: aqueous humor. Posterior cavity: vitreous humor.",
+    "optionRationales": [
+      "Incorrect: Aqueous fills the front chambers.",
+      "Incorrect: The choroid is a layer, not a filling.",
+      "Correct: The gel-like vitreous fills the posterior cavity of the eye.",
+      "Incorrect: Tears are on the surface."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, eye"
+  },
+  {
+    "id": "ANA-Q-0282",
+    "category": "anatomy",
+    "subtopic": "III.A.2.i",
+    "difficulty": 2,
+    "stem": "Which membrane lines the eyelids and covers the white of the eye?",
+    "options": [
+      "The periosteum",
+      "The conjunctiva",
+      "The tarsal plate",
+      "The cornea"
+    ],
+    "answer": 1,
+    "explanation": "Conjunctiva: bulbar (over sclera) and palpebral (inside lids).",
+    "optionRationales": [
+      "Incorrect: The periosteum covers bone.",
+      "Correct: The conjunctiva covers the sclera and lines the inner eyelids.",
+      "Incorrect: The tarsal plate stiffens the eyelid.",
+      "Incorrect: The cornea is the clear front window."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, eye"
+  },
+  {
+    "id": "ANA-Q-0283",
+    "category": "anatomy",
+    "subtopic": "III.A.2.i",
+    "difficulty": 3,
+    "stem": "Tears drain from the eye through the puncta. Where does the nasolacrimal duct empty?",
+    "options": [
+      "Into the middle ear cavity on that side",
+      "Into the back of the throat behind the tongue",
+      "Into the inferior meatus of the nose",
+      "Into the maxillary sinus directly above"
+    ],
+    "answer": 2,
+    "explanation": "Tear pathway: lacrimal gland → eye surface → puncta → canaliculi → sac → nasolacrimal duct → inferior meatus.",
+    "optionRationales": [
+      "Incorrect: It isn’t connected to the ear.",
+      "Incorrect: It opens into the nasal cavity, not the throat directly.",
+      "Correct: The nasolacrimal duct opens under the inferior turbinate (inferior meatus).",
+      "Incorrect: It doesn’t empty into the sinus."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, eye"
+  },
+  {
+    "id": "ANA-Q-0284",
+    "category": "anatomy",
+    "subtopic": "III.A.2.j",
+    "difficulty": 1,
+    "stem": "What separates the external ear canal from the middle ear?",
+    "options": [
+      "The oval window membrane",
+      "The tympanic membrane",
+      "The eustachian (auditory) tube",
+      "The spiral cochlea"
+    ],
+    "answer": 1,
+    "explanation": "Myringotomy incises the tympanic membrane.",
+    "optionRationales": [
+      "Incorrect: The oval window is between middle and inner ear.",
+      "Correct: The eardrum (tympanic membrane) separates the outer and middle ear.",
+      "Incorrect: The eustachian tube connects middle ear and nasopharynx.",
+      "Incorrect: The cochlea is in the inner ear."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, ear"
+  },
+  {
+    "id": "ANA-Q-0285",
+    "category": "anatomy",
+    "subtopic": "III.A.2.j",
+    "difficulty": 1,
+    "stem": "Which inner ear structure is responsible for hearing?",
+    "options": [
+      "The cochlea",
+      "The malleus",
+      "The pinna",
+      "The vestibule"
+    ],
+    "answer": 0,
+    "explanation": "Inner ear: cochlea (hearing), vestibule and semicircular canals (balance).",
+    "optionRationales": [
+      "Correct: The cochlea contains the hearing receptors.",
+      "Incorrect: The malleus is a middle ear bone.",
+      "Incorrect: The pinna is the outer ear.",
+      "Incorrect: The vestibule helps balance."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, ear"
+  },
+  {
+    "id": "ANA-Q-0286",
+    "category": "anatomy",
+    "subtopic": "III.A.2.j",
+    "difficulty": 2,
+    "stem": "Which is the largest cartilage of the larynx, forming the “Adam’s apple”?",
+    "options": [
+      "The arytenoid cartilage",
+      "The thyroid cartilage",
+      "The epiglottic cartilage",
+      "The cricoid cartilage"
+    ],
+    "answer": 1,
+    "explanation": "Laryngeal cartilages: thyroid, cricoid, arytenoids, epiglottis.",
+    "optionRationales": [
+      "Incorrect: Arytenoids are small and move the cords.",
+      "Correct: The thyroid cartilage is the largest laryngeal cartilage.",
+      "Incorrect: The epiglottis is a flap.",
+      "Incorrect: The cricoid is a complete ring below it."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, larynx"
+  },
+  {
+    "id": "ANA-Q-0287",
+    "category": "anatomy",
+    "subtopic": "III.A.2.j",
+    "difficulty": 1,
+    "stem": "Which structure covers the airway opening during swallowing?",
+    "options": [
+      "The soft palate",
+      "The epiglottis",
+      "The tongue tip",
+      "The uvula"
+    ],
+    "answer": 1,
+    "explanation": "Epiglottis protects the airway; the soft palate closes off the nose during swallowing.",
+    "optionRationales": [
+      "Incorrect: The soft palate closes the nasopharynx.",
+      "Correct: The epiglottis folds over the laryngeal inlet when swallowing.",
+      "Incorrect: The tongue tip moves food.",
+      "Incorrect: The uvula hangs from the soft palate."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, larynx"
+  },
+  {
+    "id": "ANA-Q-0288",
+    "category": "anatomy",
+    "subtopic": "III.A.2.j",
+    "difficulty": 3,
+    "stem": "Which structures make up the nasal septum?",
+    "options": [
+      "The nasal bones, the maxilla and both of the inferior turbinates",
+      "The hard palate and the soft palate, which together form the septum",
+      "The frontal sinus walls and the cribriform plate of the ethmoid only",
+      "Septal cartilage, the vomer and the perpendicular plate of the ethmoid"
+    ],
+    "answer": 3,
+    "explanation": "Septoplasty works on septal cartilage and bone.",
+    "optionRationales": [
+      "Incorrect: These form the nasal walls and bridge.",
+      "Incorrect: The palate is the floor.",
+      "Incorrect: The cribriform plate is the roof.",
+      "Correct: The septum is cartilage in front and bone (vomer and ethmoid plate) behind."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, nose"
+  },
+  {
+    "id": "ANA-Q-0289",
+    "category": "anatomy",
+    "subtopic": "III.A.2.j",
+    "difficulty": 2,
+    "stem": "What are the turbinates (nasal conchae)?",
+    "options": [
+      "Small bones found in the middle ear cavity",
+      "Folds of the true vocal cords in the larynx",
+      "Curved bony shelves on the side walls of the nose",
+      "Air-filled spaces in the bones around the nose"
+    ],
+    "answer": 2,
+    "explanation": "Turbinates: superior, middle, inferior; sinuses drain beneath them.",
+    "optionRationales": [
+      "Incorrect: Middle ear bones are ossicles.",
+      "Incorrect: Vocal folds are in the larynx.",
+      "Correct: The turbinates warm and humidify air; they may be reduced surgically.",
+      "Incorrect: Air spaces are the sinuses."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, nose"
+  },
+  {
+    "id": "ANA-Q-0290",
+    "category": "anatomy",
+    "subtopic": "III.A.2.k",
+    "difficulty": 3,
+    "stem": "Before a radial artery line or radial artery harvest, why is an Allen test done?",
+    "options": [
+      "To check the blood pressure in the opposite arm",
+      "To check that the radial artery has a strong pulse",
+      "To check that the brachial vein isn’t clotted",
+      "To check that the ulnar artery can supply the hand"
+    ],
+    "answer": 3,
+    "explanation": "Hand blood supply: radial and ulnar arteries joined by palmar arches.",
+    "optionRationales": [
+      "Incorrect: It isn’t a BP check.",
+      "Incorrect: A strong radial pulse isn’t the point.",
+      "Incorrect: It doesn’t test veins.",
+      "Correct: The test confirms collateral flow through the ulnar artery if the radial is blocked or taken."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, arteries of the upper limb"
+  },
+  {
+    "id": "ANA-Q-0291",
+    "category": "anatomy",
+    "subtopic": "III.A.2.k",
+    "difficulty": 2,
+    "stem": "Where is the dorsalis pedis pulse felt?",
+    "options": [
+      "Behind the knee joint",
+      "Behind the medial ankle",
+      "On the top of the foot",
+      "In the groin crease"
+    ],
+    "answer": 2,
+    "explanation": "Leg pulses: femoral, popliteal, posterior tibial, dorsalis pedis.",
+    "optionRationales": [
+      "Incorrect: Behind the knee is the popliteal.",
+      "Incorrect: Behind the medial malleolus is the posterior tibial pulse.",
+      "Correct: The dorsalis pedis continues the anterior tibial artery onto the top of the foot.",
+      "Incorrect: The groin is the femoral pulse."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, arteries of the lower limb"
+  },
+  {
+    "id": "ANA-Q-0292",
+    "category": "anatomy",
+    "subtopic": "III.A.2.k",
+    "difficulty": 2,
+    "stem": "Where is the great saphenous vein reliably found at the ankle?",
+    "options": [
+      "Just behind the lateral malleolus",
+      "Just in front of the medial malleolus",
+      "Deep under the Achilles tendon at the heel",
+      "On the sole of the foot near the arch"
+    ],
+    "answer": 1,
+    "explanation": "Great saphenous: medial leg, anterior to medial malleolus, ends at the femoral vein in the groin.",
+    "optionRationales": [
+      "Incorrect: The small saphenous is behind the lateral malleolus.",
+      "Correct: The great saphenous vein runs anterior to the medial malleolus, a common cutdown and harvest site.",
+      "Incorrect: It isn’t deep to the Achilles.",
+      "Incorrect: It isn’t on the sole."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, veins of the lower limb"
+  },
+  {
+    "id": "ANA-Q-0293",
+    "category": "anatomy",
+    "subtopic": "III.A.2.k",
+    "difficulty": 3,
+    "stem": "Through which canal does the superficial femoral artery pass in the thigh before becoming the popliteal artery?",
+    "options": [
+      "The obturator canal of the pelvis",
+      "The inguinal canal of the groin",
+      "The adductor (Hunter’s) canal",
+      "The femoral canal under the ligament"
+    ],
+    "answer": 2,
+    "explanation": "Femoral artery → SFA through the adductor canal → popliteal artery.",
+    "optionRationales": [
+      "Incorrect: The obturator canal carries the obturator vessels.",
+      "Incorrect: The inguinal canal is above the ligament.",
+      "Correct: The SFA runs through the adductor canal and exits at the adductor hiatus as the popliteal artery.",
+      "Incorrect: The femoral canal is a small space medial to the femoral vein."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, arteries of the lower limb"
+  },
+  {
+    "id": "ANA-Q-0294",
+    "category": "anatomy",
+    "subtopic": "III.A.2.k",
+    "difficulty": 2,
+    "stem": "At about what level does the common carotid artery divide?",
+    "options": [
+      "At the upper border of the thyroid cartilage, about C4",
+      "At the angle of the jaw, at about the C1 level",
+      "At the level of the clavicle, at about T1",
+      "At the cricoid cartilage, at about the C6 level"
+    ],
+    "answer": 0,
+    "explanation": "Carotid bifurcation ≈ C4; plaque often forms here.",
+    "optionRationales": [
+      "Correct: The carotid bifurcation is usually at about C3–C4, the upper border of the thyroid cartilage.",
+      "Incorrect: The angle of the jaw at C1 is too high for the usual bifurcation.",
+      "Incorrect: The clavicle level is well below the bifurcation.",
+      "Incorrect: The cricoid at C6 is below the usual bifurcation."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, arteries of the neck"
+  },
+  {
+    "id": "ANA-Q-0295",
+    "category": "anatomy",
+    "subtopic": "III.A.2.k",
+    "difficulty": 2,
+    "stem": "Where is the brachial artery felt in the elbow area?",
+    "options": [
+      "Behind the olecranon at the point of the elbow",
+      "On the inner side of the biceps tendon in the antecubital fossa",
+      "On the outer side of the elbow, over the lateral epicondyle",
+      "Over the radial head, on the back of the upper forearm"
+    ],
+    "answer": 1,
+    "explanation": "Antecubital fossa: biceps tendon, brachial artery, median nerve (lateral to medial).",
+    "optionRationales": [
+      "Incorrect: It isn’t behind the elbow.",
+      "Correct: The brachial artery lies medial to the biceps tendon in the antecubital fossa.",
+      "Incorrect: It isn’t lateral.",
+      "Incorrect: It isn’t over the radial head."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, arteries of the upper limb"
+  },
+  {
+    "id": "ANA-Q-0296",
+    "category": "anatomy",
+    "subtopic": "III.A.2.l",
+    "difficulty": 1,
+    "stem": "How many lobes does the left lung have?",
+    "options": [
+      "Two",
+      "One",
+      "Three",
+      "Four"
+    ],
+    "answer": 0,
+    "explanation": "Right lung: 3 lobes. Left lung: 2 lobes (with the lingula).",
+    "optionRationales": [
+      "Correct: The left lung has an upper and a lower lobe, leaving room for the heart.",
+      "Incorrect: Both lungs have more than one.",
+      "Incorrect: The right lung has three.",
+      "Incorrect: No lung has four."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, lungs"
+  },
+  {
+    "id": "ANA-Q-0297",
+    "category": "anatomy",
+    "subtopic": "III.A.2.l",
+    "difficulty": 2,
+    "stem": "What shape are the cartilage rings of the trachea?",
+    "options": [
+      "C-shaped, open at the back",
+      "Spiral bands down its length",
+      "Flat plates on each side",
+      "Complete rings all around"
+    ],
+    "answer": 0,
+    "explanation": "Tracheal rings are C-shaped; the posterior wall is membranous.",
+    "optionRationales": [
+      "Correct: C-shaped rings keep the trachea open; the back is membranous next to the esophagus.",
+      "Incorrect: They aren’t spirals.",
+      "Incorrect: They aren’t flat plates.",
+      "Incorrect: Only the cricoid is a complete ring."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, trachea"
+  },
+  {
+    "id": "ANA-Q-0298",
+    "category": "anatomy",
+    "subtopic": "III.A.2.l",
+    "difficulty": 2,
+    "stem": "Which structures pass through the hilum of the lung?",
+    "options": [
+      "The main bronchus, pulmonary artery and pulmonary veins",
+      "The trachea, the thymus and the thyroid vessels",
+      "The thoracic duct, the vena cava and the azygos vein",
+      "The phrenic nerve, the aorta and the esophagus"
+    ],
+    "answer": 0,
+    "explanation": "Lobectomy divides the lobar artery, veins and bronchus at the hilum.",
+    "optionRationales": [
+      "Correct: The hilum contains the bronchus, pulmonary artery and veins, with lymph nodes and nerves.",
+      "Incorrect: These are in the neck and upper mediastinum.",
+      "Incorrect: These are mediastinal structures.",
+      "Incorrect: These are mediastinal structures."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, lungs"
+  },
+  {
+    "id": "ANA-Q-0299",
+    "category": "anatomy",
+    "subtopic": "III.A.2.l",
+    "difficulty": 3,
+    "stem": "What is a bronchopulmonary segment, and why does it matter in surgery?",
+    "options": [
+      "A section of the diaphragm that moves with breathing and is plicated",
+      "A section of trachea between two cartilage rings, used for a tracheostomy",
+      "A section of pleura that covers each lobe and is stripped in decortication",
+      "A section supplied by its own bronchus and artery, so it can be removed alone"
+    ],
+    "answer": 3,
+    "explanation": "Segments are functional units; segmentectomy removes one while saving the rest of the lobe.",
+    "optionRationales": [
+      "Incorrect: That describes the diaphragm.",
+      "Incorrect: That isn’t a bronchopulmonary segment.",
+      "Incorrect: That describes pleura.",
+      "Correct: Each segment has its own segmental bronchus and artery, allowing a segmentectomy."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, lungs"
+  },
+  {
+    "id": "ANA-Q-0300",
+    "category": "anatomy",
+    "subtopic": "III.A.2.l",
+    "difficulty": 2,
+    "stem": "Through which tracheal rings is a tracheostomy tube usually placed?",
+    "options": [
+      "The first ring only",
+      "The cricoid ring itself",
+      "The sixth to eighth rings",
+      "The second to third rings"
+    ],
+    "answer": 3,
+    "explanation": "Tracheostomy: below the cricoid, at the 2nd–3rd tracheal rings.",
+    "optionRationales": [
+      "Incorrect: The first ring is too close to the cricoid.",
+      "Incorrect: Cutting the cricoid risks stenosis.",
+      "Incorrect: Lower rings are near great vessels.",
+      "Correct: The incision is usually between the 2nd–3rd or 3rd–4th rings."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery"
+  },
+  {
+    "id": "ANA-Q-0301",
+    "category": "anatomy",
+    "subtopic": "III.A.2.l",
+    "difficulty": 3,
+    "stem": "Why is a chest tube inserted just above the upper edge of a rib?",
+    "options": [
+      "The diaphragm muscle attaches along the upper edge of each rib",
+      "The lung surface is attached to the lower edge of each rib",
+      "The parietal pleura is thickest along the upper edge of each rib",
+      "The intercostal vessels and nerve run along the lower edge of each rib"
+    ],
+    "answer": 3,
+    "explanation": "Intercostal bundle (vein, artery, nerve) runs in the groove under each rib.",
+    "optionRationales": [
+      "Incorrect: The diaphragm attaches to the lower ribs and costal margin.",
+      "Incorrect: The lung isn’t attached to ribs.",
+      "Incorrect: Pleural thickness isn’t the reason.",
+      "Correct: Passing over the top of the rib avoids the neurovascular bundle beneath the rib above."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, thoracic wall"
+  },
+  {
+    "id": "ANA-Q-0302",
+    "category": "anatomy",
+    "subtopic": "III.A.2.m",
+    "difficulty": 2,
+    "stem": "Which ligament attaches the ovary to the uterus?",
+    "options": [
+      "The ovarian (utero-ovarian) ligament",
+      "The infundibulopelvic ligament",
+      "The round ligament of the uterus",
+      "The uterosacral ligament"
+    ],
+    "answer": 0,
+    "explanation": "Ovary: ovarian ligament (to uterus), IP ligament (to pelvic wall, with ovarian vessels).",
+    "optionRationales": [
+      "Correct: The ovarian ligament joins the ovary to the side of the uterus.",
+      "Incorrect: The infundibulopelvic ligament attaches the ovary to the pelvic wall.",
+      "Incorrect: The round ligament runs to the inguinal canal.",
+      "Incorrect: The uterosacral ligament runs to the sacrum."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, female reproductive system"
+  },
+  {
+    "id": "ANA-Q-0303",
+    "category": "anatomy",
+    "subtopic": "III.A.2.m",
+    "difficulty": 2,
+    "stem": "What is the broad ligament?",
+    "options": [
+      "A ligament running from the cervix to the sacrum",
+      "A band of smooth muscle linking the bladder to the uterus",
+      "A sheet of peritoneum draped over the uterus and tubes",
+      "A fibrous cord joining the ovary to the pelvic wall"
+    ],
+    "answer": 2,
+    "explanation": "Broad ligament: peritoneal fold; the uterine vessels run at its base.",
+    "optionRationales": [
+      "Incorrect: That is the uterosacral ligament.",
+      "Incorrect: That isn’t a ligament.",
+      "Correct: The broad ligament is a double fold of peritoneum enclosing the uterus, tubes and vessels.",
+      "Incorrect: That is the IP ligament."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, female reproductive system"
+  },
+  {
+    "id": "ANA-Q-0304",
+    "category": "anatomy",
+    "subtopic": "III.A.2.m",
+    "difficulty": 3,
+    "stem": "Which ligament is the main support of the uterus and contains the uterine vessels at its base?",
+    "options": [
+      "The falciform ligament of the liver",
+      "The round ligament of the uterus",
+      "The cardinal (transverse cervical) ligament",
+      "The ovarian (utero-ovarian) ligament"
+    ],
+    "answer": 2,
+    "explanation": "Hysterectomy pedicles: round, IP or utero-ovarian, uterine vessels, cardinal, uterosacral ligaments.",
+    "optionRationales": [
+      "Incorrect: The falciform ligament is on the liver.",
+      "Incorrect: The round ligament gives little support.",
+      "Correct: The cardinal ligaments anchor the cervix to the pelvic side wall and are clamped in hysterectomy.",
+      "Incorrect: The ovarian ligament holds the ovary."
+    ],
+    "reference": "Fuller – Surgical Technology, gynecologic surgery"
+  },
+  {
+    "id": "ANA-Q-0305",
+    "category": "anatomy",
+    "subtopic": "III.A.2.m",
+    "difficulty": 2,
+    "stem": "A hydrocele is fluid within which layer around the testis?",
+    "options": [
+      "The dartos muscle",
+      "The epididymis",
+      "The tunica albuginea",
+      "The tunica vaginalis"
+    ],
+    "answer": 3,
+    "explanation": "Hydrocelectomy excises or everts the tunica vaginalis.",
+    "optionRationales": [
+      "Incorrect: Dartos is in the scrotal wall.",
+      "Incorrect: The epididymis stores sperm.",
+      "Incorrect: The albuginea is the tough capsule of the testis.",
+      "Correct: A hydrocele is fluid between the layers of the tunica vaginalis."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, male reproductive system"
+  },
+  {
+    "id": "ANA-Q-0306",
+    "category": "anatomy",
+    "subtopic": "III.A.2.m",
+    "difficulty": 1,
+    "stem": "Which structure stores and matures sperm?",
+    "options": [
+      "The epididymis",
+      "The urethra",
+      "The prostate",
+      "The seminal vesicle"
+    ],
+    "answer": 0,
+    "explanation": "Sperm path: testis → epididymis → vas deferens → ejaculatory duct → urethra.",
+    "optionRationales": [
+      "Correct: Sperm mature and are stored in the epididymis.",
+      "Incorrect: The urethra carries semen out.",
+      "Incorrect: The prostate adds fluid to semen.",
+      "Incorrect: Seminal vesicles add fluid to semen."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, male reproductive system"
+  },
+  {
+    "id": "ANA-Q-0307",
+    "category": "anatomy",
+    "subtopic": "III.A.2.m",
+    "difficulty": 1,
+    "stem": "What are the fimbriae of the fallopian tube?",
+    "options": [
+      "Finger-like projections that sweep the egg into the tube",
+      "Muscle bands that hold the uterus in place in the pelvis",
+      "Small glands at the vaginal opening that make the mucus",
+      "Folds inside the cervix that produce mucus"
+    ],
+    "answer": 0,
+    "explanation": "Tube parts: fimbriae, infundibulum, ampulla, isthmus, interstitial (intramural).",
+    "optionRationales": [
+      "Correct: The fimbriae at the infundibulum catch the released ovum.",
+      "Incorrect: Those are ligaments.",
+      "Incorrect: Those are Bartholin glands.",
+      "Incorrect: Those are cervical crypts."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, female reproductive system"
+  },
+  {
+    "id": "ANA-Q-0308",
+    "category": "anatomy",
+    "subtopic": "III.A.2.m",
+    "difficulty": 2,
+    "stem": "Where are the Bartholin glands located?",
+    "options": [
+      "On each side of the uterine cervix",
+      "On each side of the vaginal opening",
+      "Inside the muscular walls of the uterus",
+      "Along the length of the fallopian tubes"
+    ],
+    "answer": 1,
+    "explanation": "Bartholin cyst or abscess: I&D or marsupialization.",
+    "optionRationales": [
+      "Incorrect: They aren’t on the cervix.",
+      "Correct: The greater vestibular (Bartholin) glands lie at about 4 and 8 o’clock at the vaginal opening.",
+      "Incorrect: They aren’t in the uterine wall.",
+      "Incorrect: They aren’t on the tubes."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, female reproductive system"
+  },
+  {
+    "id": "ANA-Q-0309",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 1,
+    "stem": "What is the epiphyseal plate?",
+    "options": [
+      "The marrow cavity inside the bone shaft",
+      "The cartilage that covers the joint surface",
+      "The hard outer shell running along the bone shaft",
+      "The growth plate near the end of a long bone"
+    ],
+    "answer": 3,
+    "explanation": "Growth plate injuries in children can affect limb growth.",
+    "optionRationales": [
+      "Incorrect: That is the medullary cavity.",
+      "Incorrect: That is articular cartilage.",
+      "Incorrect: That is cortical bone.",
+      "Correct: The epiphyseal plate is where long bones grow in length until maturity."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, bone tissue"
+  },
+  {
+    "id": "ANA-Q-0310",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 3,
+    "stem": "Why can a displaced femoral neck fracture lead to death of the femoral head?",
+    "options": [
+      "The fracture can cut off the blood vessels that supply the femoral head",
+      "The fracture lets the bone marrow escape into the hip joint space",
+      "The fracture makes the acetabulum stop producing joint fluid",
+      "The fracture always damages the sciatic nerve as it passes behind the hip"
+    ],
+    "answer": 0,
+    "explanation": "Femoral neck fractures risk avascular necrosis; often treated with hemiarthroplasty in older adults.",
+    "optionRationales": [
+      "Correct: The head’s blood supply (mainly from the medial circumflex femoral artery) runs along the neck and can be torn, causing avascular necrosis.",
+      "Incorrect: Marrow escape isn’t the mechanism.",
+      "Incorrect: Joint fluid isn’t the cause.",
+      "Incorrect: The sciatic nerve isn’t always injured."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "ANA-Q-0311",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 1,
+    "stem": "How many thoracic and lumbar vertebrae are there?",
+    "options": [
+      "12 thoracic and 5 lumbar",
+      "7 thoracic and 12 lumbar",
+      "5 thoracic and 7 lumbar",
+      "10 thoracic and 4 lumbar"
+    ],
+    "answer": 0,
+    "explanation": "Vertebrae: 7 cervical, 12 thoracic, 5 lumbar, sacrum (5 fused), coccyx.",
+    "optionRationales": [
+      "Correct: There are 12 thoracic (one per rib pair) and 5 lumbar vertebrae.",
+      "Incorrect: That swaps cervical and thoracic counts.",
+      "Incorrect: That isn’t correct.",
+      "Incorrect: That isn’t correct."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, vertebral column"
+  },
+  {
+    "id": "ANA-Q-0312",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 2,
+    "stem": "What are the menisci of the knee?",
+    "options": [
+      "Ligaments crossing inside the knee joint in an X shape",
+      "Bony bumps on the sides of the lower femur",
+      "C-shaped cartilage pads between the femur and tibia",
+      "Fluid-filled sacs in front of the kneecap"
+    ],
+    "answer": 2,
+    "explanation": "Knee: menisci (cartilage), cruciate and collateral ligaments, condyles.",
+    "optionRationales": [
+      "Incorrect: Crossing ligaments are the cruciates.",
+      "Incorrect: Bony bumps are condyles and epicondyles.",
+      "Correct: The medial and lateral menisci cushion and stabilize the knee; tears are trimmed or repaired arthroscopically.",
+      "Incorrect: Fluid sacs are bursae."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, joints"
+  },
+  {
+    "id": "ANA-Q-0313",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 3,
+    "stem": "A fracture of the surgical neck of the humerus can injure which nerve?",
+    "options": [
+      "The ulnar nerve",
+      "The musculocutaneous nerve",
+      "The median nerve",
+      "The axillary nerve"
+    ],
+    "answer": 3,
+    "explanation": "Humerus: surgical neck (axillary nerve), midshaft (radial nerve), medial epicondyle (ulnar nerve).",
+    "optionRationales": [
+      "Incorrect: The ulnar nerve is at risk at the elbow.",
+      "Incorrect: The musculocutaneous nerve runs through the biceps area, not around the surgical neck.",
+      "Incorrect: The median nerve is at risk lower in the arm and wrist.",
+      "Correct: The axillary nerve wraps around the surgical neck; injury weakens the deltoid."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, upper limb"
+  },
+  {
+    "id": "ANA-Q-0314",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 1,
+    "stem": "Which forearm bone is on the thumb side?",
+    "options": [
+      "The ulna",
+      "The radius",
+      "The scaphoid",
+      "The humerus"
+    ],
+    "answer": 1,
+    "explanation": "Forearm: radius (thumb side), ulna (little finger side).",
+    "optionRationales": [
+      "Incorrect: The ulna is on the little-finger side.",
+      "Correct: In anatomical position, the radius is lateral, on the thumb side.",
+      "Incorrect: The scaphoid is a wrist bone.",
+      "Incorrect: The humerus is in the upper arm."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, upper limb"
+  },
+  {
+    "id": "ANA-Q-0315",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 2,
+    "stem": "Which lower leg bone carries most of the body’s weight?",
+    "options": [
+      "The talus",
+      "The fibula",
+      "The femur",
+      "The tibia"
+    ],
+    "answer": 3,
+    "explanation": "Lower leg: tibia (weight-bearing, medial), fibula (lateral, muscle attachment).",
+    "optionRationales": [
+      "Incorrect: The talus is in the ankle.",
+      "Incorrect: The fibula carries little weight.",
+      "Incorrect: The femur is in the thigh.",
+      "Correct: The tibia is the main weight-bearing bone of the lower leg."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, lower limb"
+  },
+  {
+    "id": "ANA-Q-0316",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 1,
+    "stem": "Which bone forms the heel?",
+    "options": [
+      "The calcaneus",
+      "The cuboid",
+      "The navicular",
+      "The talus"
+    ],
+    "answer": 0,
+    "explanation": "Tarsals include the calcaneus (heel) and talus (ankle joint).",
+    "optionRationales": [
+      "Correct: The calcaneus is the heel bone; the Achilles tendon attaches to it.",
+      "Incorrect: The cuboid is lateral in the midfoot.",
+      "Incorrect: The navicular is in the midfoot.",
+      "Incorrect: The talus sits above it."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, lower limb"
+  },
+  {
+    "id": "ANA-Q-0317",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 2,
+    "stem": "In a laminectomy, which part of the vertebra is removed?",
+    "options": [
+      "The vertebral body, the front weight-bearing part",
+      "The transverse process, the side projection on each side",
+      "The lamina, the plate forming the back of the canal",
+      "The pedicle, the bridge linking body and arch"
+    ],
+    "answer": 2,
+    "explanation": "Vertebral arch: pedicles + laminae + processes; laminectomy removes the lamina.",
+    "optionRationales": [
+      "Incorrect: Removing the body is a corpectomy.",
+      "Incorrect: Transverse processes aren’t the target.",
+      "Correct: Removing the lamina opens the spinal canal and relieves pressure.",
+      "Incorrect: Pedicles are the screw sites in fusion."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, vertebral column"
+  },
+  {
+    "id": "ANA-Q-0318",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 2,
+    "stem": "In a herniated disc, which part of the intervertebral disc pushes out?",
+    "options": [
+      "The annulus fibrosus through the nucleus pulposus",
+      "The vertebral body through the end plate",
+      "The nucleus pulposus through the annulus fibrosus",
+      "The spinal cord through the dura mater"
+    ],
+    "answer": 2,
+    "explanation": "Disc: outer annulus fibrosus, inner nucleus pulposus; discectomy removes the herniated part.",
+    "optionRationales": [
+      "Incorrect: That reverses them.",
+      "Incorrect: That is a different problem.",
+      "Correct: The soft nucleus pulposus bulges through a tear in the outer annulus fibrosus, pressing on nerves.",
+      "Incorrect: That isn’t a disc herniation."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, vertebral column"
+  },
+  {
+    "id": "ANA-Q-0319",
+    "category": "anatomy",
+    "subtopic": "III.A.2.n",
+    "difficulty": 2,
+    "stem": "What is the difference between cortical and cancellous bone?",
+    "options": [
+      "Cortical bone is cartilage; cancellous bone is fully hardened bone",
+      "Cortical bone is spongy and inner; cancellous bone is dense and outer",
+      "Cortical bone is dense and outer; cancellous bone is spongy and inner",
+      "Cortical bone is found only in the skull; cancellous only in the legs"
+    ],
+    "answer": 2,
+    "explanation": "Screw types match bone: cortical screws (fine threads) and cancellous screws (coarse threads).",
+    "optionRationales": [
+      "Incorrect: Both are true bone.",
+      "Incorrect: This reverses them.",
+      "Correct: Cortical (compact) bone forms the outer shell; cancellous (spongy) bone fills the ends of long bones.",
+      "Incorrect: Both occur throughout the skeleton."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, bone tissue"
   }
 ]
