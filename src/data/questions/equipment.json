@@ -5348,5 +5348,1501 @@
       "Incorrect: Emptying causes injuries."
     ],
     "reference": "OSHA Bloodborne Pathogens Standard"
+  },
+  {
+    "id": "EQP-Q-0236",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 1,
+    "stem": "In the Spaulding classification, which items are “critical” and must be sterilized?",
+    "options": [
+      "Items that touch mucous membranes, such as vaginal specula",
+      "Items that touch only intact skin, such as BP cuffs",
+      "Items that enter sterile tissue or the bloodstream",
+      "Items that never touch the patient, such as IV poles"
+    ],
+    "answer": 2,
+    "explanation": "Spaulding: critical → sterilize; semicritical → HLD minimum; noncritical → low-level disinfection.",
+    "optionRationales": [
+      "Incorrect: Mucous membrane items are semicritical.",
+      "Incorrect: Intact-skin items are noncritical.",
+      "Correct: Critical items (e.g. surgical instruments, implants) enter sterile tissue and need sterilization.",
+      "Incorrect: Environmental items aren’t patient-care critical items."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, Spaulding classification"
+  },
+  {
+    "id": "EQP-Q-0237",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 1,
+    "stem": "What level of processing does a noncritical item such as a blood pressure cuff need?",
+    "options": [
+      "Low-level disinfection",
+      "Sterilization",
+      "High-level disinfection",
+      "No cleaning at all"
+    ],
+    "answer": 0,
+    "explanation": "Noncritical items: low-level (or intermediate) disinfection.",
+    "optionRationales": [
+      "Correct: Noncritical items touch only intact skin and need cleaning and low-level disinfection.",
+      "Incorrect: Sterilization isn’t required.",
+      "Incorrect: HLD is for semicritical items.",
+      "Incorrect: They still need cleaning and disinfection."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, Spaulding classification"
+  },
+  {
+    "id": "EQP-Q-0238",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 1,
+    "stem": "What is the difference between sterilization and disinfection?",
+    "options": [
+      "Disinfection kills all microbes, including spores",
+      "Sterilization kills all microbes, including spores",
+      "They are the same process, just with two different names",
+      "Sterilization only removes dirt from surfaces"
+    ],
+    "answer": 1,
+    "explanation": "Cleaning → disinfection (levels) → sterilization (all life, including spores).",
+    "optionRationales": [
+      "Incorrect: Disinfection doesn’t reliably kill spores.",
+      "Correct: Sterilization destroys all forms of microbial life, including spores; disinfection doesn’t reliably kill spores.",
+      "Incorrect: They are different processes with different results.",
+      "Incorrect: Removing dirt is cleaning, not sterilization."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, definitions"
+  },
+  {
+    "id": "EQP-Q-0239",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "A liquid chemical sterilant system using peracetic acid is used for an immersible scope. How is the scope handled afterward?",
+    "options": [
+      "It is placed in a peel pouch and steam sterilized again",
+      "It is used right away, since it can’t be stored sterile",
+      "It is wrapped and stored on the shelf for up to a month",
+      "It is left in the solution until the next morning"
+    ],
+    "answer": 1,
+    "explanation": "Liquid chemical sterilization: point of use, immediate use, no storage.",
+    "optionRationales": [
+      "Incorrect: Re-sterilizing in steam would damage heat-sensitive scopes.",
+      "Correct: Items processed in liquid chemical sterilant systems are wet and unwrapped, so they are used immediately.",
+      "Incorrect: They can’t be stored as sterile.",
+      "Incorrect: Prolonged soaking isn’t the process."
+    ],
+    "reference": "AAMI ST79, liquid chemical sterilization"
+  },
+  {
+    "id": "EQP-Q-0240",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "An automated endoscope reprocessor (AER) is used for flexible scopes. What must still be done first?",
+    "options": [
+      "Manual cleaning of the scope and its channels",
+      "Nothing, the AER does every step by itself",
+      "Drying of the scope with a cloth towel only",
+      "Steam sterilization of the scope’s light cable"
+    ],
+    "answer": 0,
+    "explanation": "Endoscope processing: pre-clean, leak test, manual clean, HLD (AER), rinse, dry, store.",
+    "optionRationales": [
+      "Correct: AERs disinfect but don’t replace manual brushing and cleaning, unless validated to do so.",
+      "Incorrect: Manual cleaning is still required.",
+      "Incorrect: Drying comes after disinfection.",
+      "Incorrect: Light cables aren’t the step."
+    ],
+    "reference": "AAMI ST79, flexible endoscope processing"
+  },
+  {
+    "id": "EQP-Q-0241",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "After high-level disinfection, how are flexible endoscopes dried and stored?",
+    "options": [
+      "Coiled tightly in their carrying case while still damp inside",
+      "Wrapped wet in a sterile drape and placed in the warming cabinet",
+      "Channels dried with air, then hung in a ventilated cabinet",
+      "Laid flat on a towel on the counter overnight to dry by itself"
+    ],
+    "answer": 2,
+    "explanation": "Drying and proper storage are critical to prevent scope-related infections.",
+    "optionRationales": [
+      "Incorrect: Damp, coiled storage breeds organisms.",
+      "Incorrect: Wet wrapping traps moisture.",
+      "Correct: Moisture lets bacteria grow; scopes are dried with forced air and stored hanging, per the IFU.",
+      "Incorrect: Open counters aren’t a proper storage area."
+    ],
+    "reference": "AAMI ST79, flexible endoscope processing"
+  },
+  {
+    "id": "EQP-Q-0242",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 1,
+    "stem": "Why is cleaning the most important step before sterilization?",
+    "options": [
+      "Cleaning shortens the time needed for sterilization",
+      "Cleaning lets the instruments be used without sterilizing",
+      "Leftover soil can shield microbes from the sterilant",
+      "Cleaning makes the instruments look shiny for the surgeon"
+    ],
+    "answer": 2,
+    "explanation": "“If it isn’t clean, it can’t be sterile.”",
+    "optionRationales": [
+      "Incorrect: Cycle times aren’t shortened.",
+      "Incorrect: Sterilization is still required.",
+      "Correct: Organic soil and bioburden can protect organisms, so an item that isn’t clean can’t be sterilized.",
+      "Incorrect: Appearance isn’t the reason."
+    ],
+    "reference": "AAMI ST79, cleaning"
+  },
+  {
+    "id": "EQP-Q-0243",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 3,
+    "stem": "How can a sterile processing department check that its cleaning is working?",
+    "options": [
+      "By smelling the instruments for detergent after washing",
+      "By weighing each tray carefully before and after it is washed",
+      "With a biological indicator placed in the washer basket",
+      "With cleaning verification tests, such as ATP tests"
+    ],
+    "answer": 3,
+    "explanation": "Verify cleaning (visual inspection with magnification, ATP, protein tests); verify sterilization with indicators.",
+    "optionRationales": [
+      "Incorrect: Smell isn’t a valid test.",
+      "Incorrect: Weight doesn’t show cleanliness.",
+      "Incorrect: BIs test sterilization, not cleaning.",
+      "Correct: ATP and protein tests detect organic residue left after cleaning."
+    ],
+    "reference": "AAMI ST79, quality control"
+  },
+  {
+    "id": "EQP-Q-0244",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "How are case carts usually cleaned after use?",
+    "options": [
+      "By steam sterilizing the whole cart",
+      "Not at all, as long as they look clean",
+      "With a dry cloth, since they only held trays",
+      "In a cart washer or by manual disinfection"
+    ],
+    "answer": 3,
+    "explanation": "Clean and disinfect case carts between soiled and clean use.",
+    "optionRationales": [
+      "Incorrect: Carts aren’t steam sterilized.",
+      "Incorrect: Looking clean isn’t enough.",
+      "Incorrect: A dry cloth doesn’t disinfect.",
+      "Correct: Carts that carried soiled items are washed and disinfected before they hold clean supplies again."
+    ],
+    "reference": "AAMI ST79, transport"
+  },
+  {
+    "id": "EQP-Q-0245",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "In a three-compartment decontamination sink, what is each compartment used for?",
+    "options": [
+      "Pre-cleaning, packaging and storage",
+      "Sorting, wrapping and labeling",
+      "Washing, rinsing and a final rinse",
+      "Soaking, sterilizing and drying"
+    ],
+    "answer": 2,
+    "explanation": "Manual cleaning: wash under water, rinse, final rinse with treated water.",
+    "optionRationales": [
+      "Incorrect: Packaging and storage are elsewhere.",
+      "Incorrect: Wrapping happens in the clean area.",
+      "Correct: The sinks separate washing, rinsing and final rinsing so clean water isn’t contaminated.",
+      "Incorrect: Sinks don’t sterilize or dry."
+    ],
+    "reference": "AAMI ST79, manual cleaning"
+  },
+  {
+    "id": "EQP-Q-0246",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "How is a lumened instrument cleaned manually after a case?",
+    "options": [
+      "Soaked in saline overnight to soften the soil inside it",
+      "Brushed through its full length with a fitted brush and flushed",
+      "Rinsed on the outside only, since the inside can’t be reached by hand",
+      "Blown out with air and wrapped without any brushing at all"
+    ],
+    "answer": 1,
+    "explanation": "Lumens: correct-size brush, full length, flush with water, per IFU.",
+    "optionRationales": [
+      "Incorrect: Saline corrodes; soaking alone doesn’t clean.",
+      "Correct: Brushing the full lumen and flushing removes soil inside.",
+      "Incorrect: The inside must be cleaned.",
+      "Incorrect: Air alone doesn’t remove soil."
+    ],
+    "reference": "AAMI ST79, manual cleaning"
+  },
+  {
+    "id": "EQP-Q-0247",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "Why must instruments be completely dry before they are packaged?",
+    "options": [
+      "Dry instruments weigh less in the tray",
+      "Moisture makes the indicators change too early",
+      "Moisture can cause wet packs and corrosion",
+      "Wet instruments sterilize faster than dry ones"
+    ],
+    "answer": 2,
+    "explanation": "Dry instruments thoroughly before inspection and packaging.",
+    "optionRationales": [
+      "Incorrect: Weight isn’t the reason.",
+      "Incorrect: Indicators aren’t the main concern.",
+      "Correct: Residual water can lead to wet packs, staining and corrosion.",
+      "Incorrect: Wetness doesn’t speed sterilization."
+    ],
+    "reference": "AAMI ST79, preparation and packaging"
+  },
+  {
+    "id": "EQP-Q-0248",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "How should OR floors be wet-mopped between rooms?",
+    "options": [
+      "With the same mop head and solution for the whole day",
+      "With plain water, since floors aren’t touched by patients",
+      "With a clean mop head and fresh solution for each room",
+      "With a dry dust mop only, so no liquid is left"
+    ],
+    "answer": 2,
+    "explanation": "Use fresh mop heads and disinfectant per room; wet vacuum when possible.",
+    "optionRationales": [
+      "Incorrect: Reusing them spreads organisms.",
+      "Incorrect: Floors are disinfected with an EPA-registered product.",
+      "Correct: Fresh mop heads and solution prevent spreading contamination from room to room.",
+      "Incorrect: Dry dust mopping stirs up dust."
+    ],
+    "reference": "AORN Guidelines, environmental cleaning"
+  },
+  {
+    "id": "EQP-Q-0249",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "Which type of disinfectant is commonly used for OR surfaces and furniture?",
+    "options": [
+      "A high-level disinfectant such as glutaraldehyde in open trays",
+      "Plain soap and water, since surfaces don’t need disinfecting",
+      "A liquid chemical sterilant such as peracetic acid in open buckets",
+      "An EPA-registered hospital disinfectant, such as a quat"
+    ],
+    "answer": 3,
+    "explanation": "Environmental surfaces: EPA-registered hospital disinfectants used per the label.",
+    "optionRationales": [
+      "Incorrect: HLDs are for semicritical devices and are toxic in open use.",
+      "Incorrect: Surfaces need disinfection.",
+      "Incorrect: Sterilants aren’t used for surfaces.",
+      "Correct: Surfaces need an EPA-registered hospital disinfectant (low or intermediate level)."
+    ],
+    "reference": "AORN Guidelines, environmental cleaning"
+  },
+  {
+    "id": "EQP-Q-0250",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 3,
+    "stem": "Why are phenolic disinfectants not used to clean infant bassinets and incubators?",
+    "options": [
+      "They are too expensive for the nursery to use",
+      "Residue has been linked to high bilirubin in infants",
+      "They turn the plastic bright yellow within days",
+      "They don’t kill any of the bacteria found on plastic surfaces"
+    ],
+    "answer": 1,
+    "explanation": "Avoid phenolics on infant surfaces; follow product labels.",
+    "optionRationales": [
+      "Incorrect: Cost isn’t the reason.",
+      "Correct: Phenolic residue has been associated with hyperbilirubinemia in newborns.",
+      "Incorrect: Color change isn’t the reason.",
+      "Incorrect: They are effective disinfectants."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, phenolics"
+  },
+  {
+    "id": "EQP-Q-0251",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "For cleaning a large blood spill, what bleach dilution does the CDC commonly recommend?",
+    "options": [
+      "About 1:1000, since bleach is very strong",
+      "About 1:2, mixed in a closed spray bottle",
+      "About 1:10, after the blood is soaked up",
+      "Undiluted bleach poured straight onto the pooled blood"
+    ],
+    "answer": 2,
+    "explanation": "Blood spills: absorb, clean, disinfect (e.g. 1:10 bleach or an EPA-registered product).",
+    "optionRationales": [
+      "Incorrect: 1:1000 is too weak for large spills.",
+      "Incorrect: 1:2 is stronger than needed and hazardous.",
+      "Correct: A 1:10 dilution of household bleach is commonly used for large blood spills (after absorbing the bulk).",
+      "Incorrect: Undiluted bleach is hazardous and unnecessary."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, disinfection of spills"
+  },
+  {
+    "id": "EQP-Q-0252",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "Why isn’t bleach used to soak surgical instruments?",
+    "options": [
+      "It doesn’t kill any blood-borne virus",
+      "It makes the instruments too sharp",
+      "It leaves no smell on the instruments",
+      "It corrodes and pits stainless steel"
+    ],
+    "answer": 3,
+    "explanation": "Chlorine and saline both damage stainless steel; use instrument-compatible products.",
+    "optionRationales": [
+      "Incorrect: Bleach does kill bloodborne viruses.",
+      "Incorrect: It doesn’t sharpen instruments.",
+      "Incorrect: Smell isn’t the issue.",
+      "Correct: Chlorine is corrosive to metals."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, chlorine"
+  },
+  {
+    "id": "EQP-Q-0253",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "What is true of 70% alcohol as a disinfectant?",
+    "options": [
+      "It is the best cleaner for removing dried blood",
+      "It works fast, dries quickly and is flammable",
+      "It is a sterilant that kills all spores in about one minute",
+      "It is safe to pool near an ignition source"
+    ],
+    "answer": 1,
+    "explanation": "Alcohol: intermediate-level, quick, flammable; not a sterilant.",
+    "optionRationales": [
+      "Incorrect: It fixes protein and isn’t a cleaner for dried blood.",
+      "Correct: Alcohol is intermediate-level, evaporates fast (short contact) and is a fire risk.",
+      "Incorrect: It doesn’t kill spores reliably.",
+      "Incorrect: Pooled alcohol near ignition is a fire hazard."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, alcohol"
+  },
+  {
+    "id": "EQP-Q-0254",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 1,
+    "stem": "Between cases, which anesthesia equipment surfaces are cleaned?",
+    "options": [
+      "Only the floor directly under the anesthesia machine",
+      "High-touch surfaces such as the machine and carts",
+      "Nothing, since anesthesia equipment isn’t sterile",
+      "Only the parts that look visibly dirty at the end of the case"
+    ],
+    "answer": 1,
+    "explanation": "Clean and disinfect all high-touch surfaces, including anesthesia equipment, between cases.",
+    "optionRationales": [
+      "Incorrect: The floor alone isn’t enough.",
+      "Correct: Anesthesia work surfaces are high-touch and cleaned between patients.",
+      "Incorrect: Unsterile doesn’t mean uncleaned.",
+      "Incorrect: Clean all high-touch surfaces, soiled or not."
+    ],
+    "reference": "AORN Guidelines, environmental cleaning"
+  },
+  {
+    "id": "EQP-Q-0255",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "While cleaning, a crack is found in the OR table mattress cover. Why does this matter?",
+    "options": [
+      "The mattress becomes much too firm for the patient’s comfort",
+      "Fluid can get inside, where it can’t be disinfected",
+      "The crack lets the mattress become electrically live",
+      "The crack makes the table move more slowly on its base"
+    ],
+    "answer": 1,
+    "explanation": "Inspect and replace damaged mattress and positioning-device covers.",
+    "optionRationales": [
+      "Incorrect: Comfort isn’t the main issue.",
+      "Correct: A damaged cover lets fluid and organisms into the foam, which can’t be cleaned; it is replaced.",
+      "Incorrect: It doesn’t become live.",
+      "Incorrect: Table movement isn’t affected."
+    ],
+    "reference": "AORN Guidelines, environmental cleaning"
+  },
+  {
+    "id": "EQP-Q-0256",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "How are suction canister contents usually handled at the end of a case?",
+    "options": [
+      "Emptied into the regular trash can along with the paper waste",
+      "Poured down the scrub sink drain with running water",
+      "Rinsed out and reused for the next case in the room",
+      "Sealed, often solidified, and disposed of as regulated waste"
+    ],
+    "answer": 3,
+    "explanation": "Handle suction contents as regulated medical waste per policy.",
+    "optionRationales": [
+      "Incorrect: Fluid waste isn’t general trash.",
+      "Incorrect: Pouring at the scrub sink spreads contamination.",
+      "Incorrect: Disposable canisters aren’t reused.",
+      "Correct: Canisters of blood and fluid are closed (often solidified) and disposed of per regulated waste policy."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard"
+  },
+  {
+    "id": "EQP-Q-0257",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 3,
+    "stem": "A UV disinfection robot is used in the OR. How does it fit into cleaning?",
+    "options": [
+      "It replaces all manual cleaning of surfaces in the room",
+      "It sterilizes the instruments left on the back table",
+      "It is used while the patient is still in the room",
+      "It is an extra step after manual cleaning"
+    ],
+    "answer": 3,
+    "explanation": "No-touch technologies supplement, not replace, manual cleaning.",
+    "optionRationales": [
+      "Incorrect: Soil must still be removed manually.",
+      "Incorrect: It doesn’t sterilize instruments.",
+      "Incorrect: UV is used in an empty room.",
+      "Correct: UV devices add disinfection after surfaces are physically cleaned; they can’t remove soil."
+    ],
+    "reference": "AORN Guidelines, environmental cleaning"
+  },
+  {
+    "id": "EQP-Q-0258",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "Instruments were used on a patient with active tuberculosis. How are they processed?",
+    "options": [
+      "By soaking them in strong bleach for 24 hours first",
+      "With the standard cleaning and sterilization",
+      "By discarding them, since TB can’t be removed",
+      "With double sterilization in two separate cycles"
+    ],
+    "answer": 1,
+    "explanation": "Process all instruments the same way; prions are the exception.",
+    "optionRationales": [
+      "Incorrect: Bleach soaking damages instruments.",
+      "Correct: Standard Precautions and normal processing are effective; TB doesn’t need special instrument handling (unlike prions).",
+      "Incorrect: They aren’t discarded.",
+      "Incorrect: Two cycles aren’t needed."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, reprocessing"
+  },
+  {
+    "id": "EQP-Q-0259",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "How are reusable cleaning brushes managed in decontamination?",
+    "options": [
+      "Single-use, or cleaned and disinfected at least daily",
+      "Shared between decon and the clean assembly area",
+      "Rinsed in the scrub sink between different trays",
+      "Used for months without cleaning, as long as they work"
+    ],
+    "answer": 0,
+    "explanation": "Cleaning tools must be clean themselves.",
+    "optionRationales": [
+      "Correct: Brushes collect soil and microbes, so they are disposable or disinfected per policy.",
+      "Incorrect: Decon tools stay in decon.",
+      "Incorrect: Scrub sinks aren’t for cleaning tools.",
+      "Incorrect: Dirty brushes spread contamination."
+    ],
+    "reference": "AAMI ST79, manual cleaning"
+  },
+  {
+    "id": "EQP-Q-0260",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "What are the main phases of a washer-disinfector cycle?",
+    "options": [
+      "Sorting, counting, labeling and sterilizing",
+      "Prevacuum, sterilization, exhaust and drying",
+      "Prewash, wash, rinse, thermal disinfection, dry",
+      "Soaking, scrubbing by hand, wrapping and then storage"
+    ],
+    "answer": 2,
+    "explanation": "Washer-disinfectors clean and thermally disinfect; they don’t sterilize.",
+    "optionRationales": [
+      "Incorrect: Those are assembly and sterilization tasks.",
+      "Incorrect: Those are steam sterilizer phases.",
+      "Correct: The washer runs prewash, detergent wash, rinses, a thermal disinfection rinse and drying.",
+      "Incorrect: Hand scrubbing and wrapping aren’t washer phases."
+    ],
+    "reference": "AAMI ST79, mechanical cleaning"
+  },
+  {
+    "id": "EQP-Q-0261",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "What is recorded when a semicritical item is high-level disinfected?",
+    "options": [
+      "Nothing, since HLD isn’t as strict as a full sterilization",
+      "Only the brand of disinfectant used for the item",
+      "The solution test result, date, item and operator",
+      "The patient’s blood type and the surgeon’s name"
+    ],
+    "answer": 2,
+    "explanation": "Document HLD processes, including MEC test results.",
+    "optionRationales": [
+      "Incorrect: HLD requires documentation.",
+      "Incorrect: Brand alone isn’t enough.",
+      "Correct: HLD logs track concentration test results, the item, time and operator for traceability.",
+      "Incorrect: Blood type isn’t relevant."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, high-level disinfection"
+  },
+  {
+    "id": "EQP-Q-0262",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "When must a reusable high-level disinfectant be discarded?",
+    "options": [
+      "After one full year, whatever the daily test results show",
+      "Only when its color changes to a darker shade",
+      "Never, as long as it is kept in a covered tray between uses",
+      "When it fails its concentration test or reaches its reuse limit"
+    ],
+    "answer": 3,
+    "explanation": "HLD solutions: test before each use, discard at MEC failure or reuse expiry.",
+    "optionRationales": [
+      "Incorrect: Reuse limits are usually days or weeks.",
+      "Incorrect: Color isn’t a reliable measure.",
+      "Incorrect: Solutions don’t last forever.",
+      "Correct: HLD solutions are discarded when below the minimum effective concentration or past the labeled reuse period."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, high-level disinfection"
+  },
+  {
+    "id": "EQP-Q-0263",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "Which is an example of a semicritical item?",
+    "options": [
+      "A blood pressure cuff",
+      "A bed rail",
+      "A laryngoscope blade",
+      "A surgical scalpel"
+    ],
+    "answer": 2,
+    "explanation": "Semicritical: endoscopes, laryngoscope blades, vaginal specula, some probes.",
+    "optionRationales": [
+      "Incorrect: A BP cuff touches intact skin: noncritical.",
+      "Incorrect: A bed rail is noncritical.",
+      "Correct: Laryngoscope blades contact mucous membranes: semicritical.",
+      "Incorrect: A scalpel enters tissue: critical."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, Spaulding classification"
+  },
+  {
+    "id": "EQP-Q-0264",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 1,
+    "stem": "Whose instructions decide how a reusable device is cleaned?",
+    "options": [
+      "The surgeon’s personal preference",
+      "The patient’s insurance company",
+      "The maker’s instructions for use",
+      "Whatever the busiest staff member happens to prefer"
+    ],
+    "answer": 2,
+    "explanation": "Follow the device IFU for cleaning, disinfection and sterilization.",
+    "optionRationales": [
+      "Incorrect: Surgeon preference doesn’t validate cleaning.",
+      "Incorrect: Insurers don’t decide processing.",
+      "Correct: Manufacturers validate cleaning methods, so the IFU must be followed.",
+      "Incorrect: Convenience doesn’t decide."
+    ],
+    "reference": "AAMI ST79, manufacturer instructions"
+  },
+  {
+    "id": "EQP-Q-0265",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "How are pneumatic drill hoses cleaned?",
+    "options": [
+      "Run through the washer-disinfector with the trays",
+      "Wiped, with connectors kept dry, never immersed",
+      "Cut off and replaced after every single case",
+      "Soaked in the instrument basin with the drill"
+    ],
+    "answer": 1,
+    "explanation": "Power equipment and hoses: follow IFU, usually wipe-only.",
+    "optionRationales": [
+      "Incorrect: Washers can damage them unless the IFU allows.",
+      "Correct: Hoses are wiped per IFU; water inside the connectors damages them.",
+      "Incorrect: They are reusable.",
+      "Incorrect: Immersion damages hoses."
+    ],
+    "reference": "AAMI ST79, power equipment"
+  },
+  {
+    "id": "EQP-Q-0266",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "How is a laparoscopic camera head and cable usually cleaned after a case?",
+    "options": [
+      "Following the IFU, often a careful wipe with an approved product",
+      "Soaked overnight in saline in the instrument basin",
+      "Put in the ultrasonic cleaner along with all the steel instruments",
+      "Scrubbed with a wire brush to remove any residue"
+    ],
+    "answer": 0,
+    "explanation": "Delicate electronic and optical equipment: always follow the IFU.",
+    "optionRationales": [
+      "Correct: Cameras and cables have specific IFUs; many can’t be immersed or ultrasonically cleaned.",
+      "Incorrect: Saline damages them.",
+      "Incorrect: Ultrasonic cleaning can damage electronics and optics.",
+      "Incorrect: Wire brushes scratch."
+    ],
+    "reference": "AAMI ST79, manufacturer instructions"
+  },
+  {
+    "id": "EQP-Q-0267",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 3,
+    "stem": "An intracavitary (e.g. transvaginal) ultrasound probe is used under a cover. What processing does it still need?",
+    "options": [
+      "Steam sterilization at 270 °F after every single patient",
+      "Nothing, because the probe never touched the patient",
+      "High-level disinfection after cleaning, as covers can fail",
+      "Only a dry wipe, because the cover kept it clean"
+    ],
+    "answer": 2,
+    "explanation": "Semicritical probes: clean then HLD (or sterilize per IFU), even with covers.",
+    "optionRationales": [
+      "Incorrect: Most probes can’t be steam sterilized.",
+      "Incorrect: Covers aren’t a guaranteed barrier.",
+      "Correct: Probe covers can tear, so intracavitary probes are semicritical and need HLD.",
+      "Incorrect: A wipe isn’t enough."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, high-level disinfection"
+  },
+  {
+    "id": "EQP-Q-0268",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 3,
+    "stem": "Why are eye surgery instruments rinsed especially thoroughly after cleaning?",
+    "options": [
+      "Eye instruments can’t be inspected at all, so rinsing replaces inspection",
+      "Residue can cause toxic anterior segment syndrome (TASS)",
+      "Eye instruments are sterilized in water, not steam",
+      "Eye instruments must be stored wet until the next case"
+    ],
+    "answer": 1,
+    "explanation": "Ophthalmic instruments: thorough rinsing with appropriate water to prevent TASS.",
+    "optionRationales": [
+      "Incorrect: They are inspected too.",
+      "Correct: Residues on intraocular instruments can cause TASS, a sterile inflammation of the eye.",
+      "Incorrect: They are sterilized normally per IFU.",
+      "Incorrect: They aren’t stored wet."
+    ],
+    "reference": "AAMI ST79, ophthalmic instruments"
+  },
+  {
+    "id": "EQP-Q-0269",
+    "category": "equipment",
+    "subtopic": "II.B.2",
+    "difficulty": 2,
+    "stem": "How are rigid sterilization containers handled after use?",
+    "options": [
+      "Left soiled until the end of the week to save time",
+      "Washed, inspected and given new filters as directed",
+      "Wiped on the outside only and reused at once",
+      "Thrown away after each use, since they are disposable"
+    ],
+    "answer": 1,
+    "explanation": "Rigid containers: clean, inspect, replace filters, check gaskets and latches.",
+    "optionRationales": [
+      "Incorrect: Soil must not dry.",
+      "Correct: Reusable containers are cleaned, inspected (gaskets, latches) and fitted with new filters per IFU.",
+      "Incorrect: The inside is contaminated too.",
+      "Incorrect: Rigid containers are reusable."
+    ],
+    "reference": "AAMI ST79, rigid containers"
+  },
+  {
+    "id": "EQP-Q-0270",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "Color identification tape on an instrument is peeling. What should be done?",
+    "options": [
+      "Leave it, since the color still shows the tray it belongs to",
+      "Remove and replace it, since peeling tape traps soil",
+      "Press it back down firmly with the thumb and wrap it",
+      "Paint over it with nail polish to seal the edges"
+    ],
+    "answer": 1,
+    "explanation": "Inspect ID tape; replace damaged tape or use laser etching.",
+    "optionRationales": [
+      "Incorrect: The trapped soil is the problem.",
+      "Correct: Damaged tape harbors debris and moisture and can’t be cleaned properly.",
+      "Incorrect: Pressing it back doesn’t fix it.",
+      "Incorrect: Nail polish isn’t an approved material."
+    ],
+    "reference": "AAMI ST79, instrument inspection"
+  },
+  {
+    "id": "EQP-Q-0271",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 1,
+    "stem": "When inspecting a self-retaining retractor, what is checked?",
+    "options": [
+      "That it is heavy enough to stay in place in the wound",
+      "That it is the shiniest one in the tray",
+      "That its color matches the tray label",
+      "That it opens, locks and releases"
+    ],
+    "answer": 3,
+    "explanation": "Function-test instruments with moving parts during assembly.",
+    "optionRationales": [
+      "Incorrect: Weight isn’t the check.",
+      "Incorrect: Shine isn’t a function check.",
+      "Incorrect: Color isn’t the check.",
+      "Correct: Self-retainers must lock and release smoothly to work safely."
+    ],
+    "reference": "AAMI ST79, instrument inspection"
+  },
+  {
+    "id": "EQP-Q-0272",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "Which fold is often used to wrap a small package?",
+    "options": [
+      "The envelope fold",
+      "The roll fold",
+      "The fan fold",
+      "The stringer fold"
+    ],
+    "answer": 0,
+    "explanation": "Wrapping: envelope or square fold, snug but not tight, with the correct wrap size.",
+    "optionRationales": [
+      "Correct: The envelope (diagonal) fold is common for small items; larger items may use a square fold.",
+      "Incorrect: Roll folding isn’t a standard wrap.",
+      "Incorrect: Fan folding is used for drapes, not wrapping.",
+      "Incorrect: Stringers hold instruments."
+    ],
+    "reference": "AAMI ST79, packaging"
+  },
+  {
+    "id": "EQP-Q-0273",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "Where should information be written on a peel pouch?",
+    "options": [
+      "Nowhere, since peel pouches don’t need labels",
+      "Inside the pouch, on a slip placed with the item",
+      "On the paper side, directly over where the item sits inside",
+      "On the plastic side or outside the seal area"
+    ],
+    "answer": 3,
+    "explanation": "Label pouches with a non-bleeding marker on the plastic side or label area.",
+    "optionRationales": [
+      "Incorrect: Pouches need labels.",
+      "Incorrect: Slips inside can contaminate or block sterilant.",
+      "Incorrect: Writing on the paper over the item can damage the barrier.",
+      "Correct: Ink on the paper can bleed through or damage it; label the plastic side or outside the seal area."
+    ],
+    "reference": "AAMI ST79, packaging"
+  },
+  {
+    "id": "EQP-Q-0274",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "Why should instruments not be wrapped too tightly?",
+    "options": [
+      "The pack will weigh much more after sterilizing",
+      "The wrap will look untidy on the shelf",
+      "The indicator tape will not stick to it",
+      "The sterilant may not penetrate the pack"
+    ],
+    "answer": 3,
+    "explanation": "Wrap snugly but not tightly, using the correct size of wrap.",
+    "optionRationales": [
+      "Incorrect: Weight isn’t the concern.",
+      "Incorrect: Looks aren’t the concern.",
+      "Incorrect: Tape adhesion isn’t the main concern.",
+      "Correct: Very tight wrapping can stop steam or gas reaching every surface and can tear the wrap."
+    ],
+    "reference": "AAMI ST79, packaging"
+  },
+  {
+    "id": "EQP-Q-0275",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 1,
+    "stem": "What is the purpose of a silicone mat in an instrument tray?",
+    "options": [
+      "To mark which tray belongs to which surgeon",
+      "To sterilize instruments by itself in the tray",
+      "To absorb the steam during the sterilization",
+      "To hold instruments in place and protect them"
+    ],
+    "answer": 3,
+    "explanation": "Use tray accessories that are compatible with the sterilization method.",
+    "optionRationales": [
+      "Incorrect: They aren’t ID markers.",
+      "Incorrect: Mats don’t sterilize.",
+      "Incorrect: Mats don’t absorb steam.",
+      "Correct: Mats stop instruments sliding and protect delicate tips."
+    ],
+    "reference": "AAMI ST79, packaging"
+  },
+  {
+    "id": "EQP-Q-0276",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 1,
+    "stem": "How are ringed instruments placed on a stringer?",
+    "options": [
+      "Opened, with curves facing the same way",
+      "Locked closed, with tips facing all ways",
+      "Wrapped one by one in separate towels",
+      "Stacked loose under the heavy retractors"
+    ],
+    "answer": 0,
+    "explanation": "Stringer: open ratchets, consistent orientation.",
+    "optionRationales": [
+      "Correct: Open instruments on a stringer, oriented alike, let steam reach the box locks and keep the tray organized.",
+      "Incorrect: Locked closed blocks steam from the box lock.",
+      "Incorrect: Separate towels aren’t needed.",
+      "Incorrect: Loose under heavy items risks damage."
+    ],
+    "reference": "AAMI ST79, packaging"
+  },
+  {
+    "id": "EQP-Q-0277",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "Why must woven (textile) wraps be laundered between uses?",
+    "options": [
+      "Laundering rehydrates the fibers and removes soil",
+      "Laundering makes them lighter for the instrument trays",
+      "Laundering makes them sterile without the sterilizer",
+      "Laundering changes them into a single-use wrap"
+    ],
+    "answer": 0,
+    "explanation": "Reusable wraps: launder, inspect over a light table, track uses.",
+    "optionRationales": [
+      "Correct: Reusable textiles need laundering (and inspection for holes) before each reuse; dry fibers can cause superheating.",
+      "Incorrect: Weight isn’t the reason.",
+      "Incorrect: Laundering doesn’t sterilize.",
+      "Incorrect: They remain reusable."
+    ],
+    "reference": "AAMI ST79, packaging"
+  },
+  {
+    "id": "EQP-Q-0278",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "Before a peel pouch is sealed, what is done?",
+    "options": [
+      "Remove excess air without crushing it",
+      "Add a few drops of water for the steam",
+      "Leave it open so steam can get in easily",
+      "Blow into the pouch so that it inflates fully"
+    ],
+    "answer": 0,
+    "explanation": "Pouches: right size, excess air removed, sealed fully.",
+    "optionRationales": [
+      "Correct: Excess air can make the pouch burst in the sterilizer.",
+      "Incorrect: Water causes wet packs.",
+      "Incorrect: An open pouch can’t keep items sterile.",
+      "Incorrect: Breath contaminates it and adds air."
+    ],
+    "reference": "AAMI ST79, packaging"
+  },
+  {
+    "id": "EQP-Q-0279",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 3,
+    "stem": "How can the insulation of laparoscopic monopolar instruments be checked during assembly?",
+    "options": [
+      "With an insulation tester that detects breaks along the shaft",
+      "By running the instrument under hot water to see bubbles",
+      "With a biological indicator placed inside the instrument shaft",
+      "With a magnet held near the instrument to feel for metal"
+    ],
+    "answer": 0,
+    "explanation": "Test insulation of laparoscopic electrosurgical instruments before use.",
+    "optionRationales": [
+      "Correct: Active electrode insulation testers find breaks not visible to the eye.",
+      "Incorrect: Water bubbles don’t test insulation reliably.",
+      "Incorrect: BIs test sterilization.",
+      "Incorrect: Magnets don’t test insulation."
+    ],
+    "reference": "AAMI ST79, instrument inspection"
+  },
+  {
+    "id": "EQP-Q-0280",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "How is a loaner instrument set checked in by sterile processing?",
+    "options": [
+      "Against the vendor’s list, then processed per the IFU",
+      "Not at all, since the vendor has already sterilized it",
+      "By the surgeon, who checks it in the OR before the case",
+      "Only by counting the trays, and not the instruments inside them"
+    ],
+    "answer": 0,
+    "explanation": "Loaner sets: inventory, IFUs, full processing on arrival.",
+    "optionRationales": [
+      "Correct: Loaners are inventoried against the vendor list and fully processed, with IFUs available.",
+      "Incorrect: Vendors’ sterilization isn’t accepted; the facility processes them.",
+      "Incorrect: Checking happens in SPD before the case.",
+      "Incorrect: Instrument-level checks are needed."
+    ],
+    "reference": "AORN Guidelines, instrument processing"
+  },
+  {
+    "id": "EQP-Q-0281",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 1,
+    "stem": "After assembling an instrument set, what does the assembler do on the count sheet?",
+    "options": [
+      "Throw it away",
+      "Leave it blank",
+      "Write the patient’s name",
+      "Sign or initial it"
+    ],
+    "answer": 3,
+    "explanation": "Count sheets record contents and who assembled the set.",
+    "optionRationales": [
+      "Incorrect: The count sheet goes in the set.",
+      "Incorrect: It must be completed.",
+      "Incorrect: Patient names aren’t added at assembly.",
+      "Correct: The assembler’s initials show who prepared the set for tracking."
+    ],
+    "reference": "AAMI ST79, packaging"
+  },
+  {
+    "id": "EQP-Q-0282",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "How is a Kerrison rongeur tested during inspection?",
+    "options": [
+      "By checking its color under the inspection light",
+      "By biting test material to check it cuts cleanly",
+      "By weighing it against a new one of the same size",
+      "By opening it as wide as it will go and closing it fast"
+    ],
+    "answer": 1,
+    "explanation": "Test cutting instruments (scissors, rongeurs) with the maker’s test material.",
+    "optionRationales": [
+      "Incorrect: Color isn’t a test.",
+      "Correct: A clean, complete bite through test material shows the cutting edges are sharp.",
+      "Incorrect: Weight isn’t a test.",
+      "Incorrect: Opening and closing doesn’t test the cut."
+    ],
+    "reference": "AAMI ST79, instrument inspection"
+  },
+  {
+    "id": "EQP-Q-0283",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 1,
+    "stem": "What is checked on an osteotome during inspection?",
+    "options": [
+      "The handle color for any fading",
+      "The overall length with a ruler",
+      "The weight of it on a scale",
+      "The cutting edge for nicks or dullness"
+    ],
+    "answer": 3,
+    "explanation": "Inspect cutting edges for nicks, burrs and dullness.",
+    "optionRationales": [
+      "Incorrect: Color isn’t a function check.",
+      "Incorrect: Length isn’t the function check.",
+      "Incorrect: Weight isn’t checked.",
+      "Correct: Nicked or dull edges don’t cut cleanly and are sent for repair."
+    ],
+    "reference": "AAMI ST79, instrument inspection"
+  },
+  {
+    "id": "EQP-Q-0284",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "What is checked on bipolar forceps during inspection?",
+    "options": [
+      "That the tips align and insulation is intact",
+      "That the cord is soaked so it conducts better",
+      "That the forceps are magnetic enough to hold needles",
+      "That the tips are bent apart for wider grasp"
+    ],
+    "answer": 0,
+    "explanation": "Bipolar forceps: tip alignment, insulation, connector.",
+    "optionRationales": [
+      "Correct: Aligned tips and intact insulation are needed for safe, effective coagulation.",
+      "Incorrect: Cords aren’t soaked.",
+      "Incorrect: Magnetism isn’t a feature.",
+      "Incorrect: Bent tips don’t work properly."
+    ],
+    "reference": "AAMI ST79, instrument inspection"
+  },
+  {
+    "id": "EQP-Q-0285",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 1,
+    "stem": "How are delicate microsurgical instruments kept in the tray?",
+    "options": [
+      "Mixed in with the large retractors for balance",
+      "Bundled tightly together with rubber bands to save space",
+      "In a dedicated holder that protects the tips",
+      "Loose at the bottom, under the heavier instruments"
+    ],
+    "answer": 2,
+    "explanation": "Protect delicate instruments with holders and tip guards.",
+    "optionRationales": [
+      "Incorrect: Large retractors damage them.",
+      "Incorrect: Rubber bands can trap soil and block sterilant.",
+      "Correct: Protective cases or racks prevent tip damage.",
+      "Incorrect: Heavy items crush them."
+    ],
+    "reference": "AAMI ST79, packaging"
+  },
+  {
+    "id": "EQP-Q-0286",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 3,
+    "stem": "How can the inside of a narrow lumen be checked for cleanliness during inspection?",
+    "options": [
+      "By shaking it to listen for loose debris",
+      "By looking through it at the room lights",
+      "With a lighted borescope",
+      "With a biological indicator placed in it"
+    ],
+    "answer": 2,
+    "explanation": "Use magnification and borescopes to inspect hard-to-see areas.",
+    "optionRationales": [
+      "Incorrect: Shaking doesn’t reliably detect soil.",
+      "Incorrect: Room light shows little inside.",
+      "Correct: Borescopes let staff see residue inside lumens that can’t otherwise be inspected.",
+      "Incorrect: BIs don’t inspect cleanliness."
+    ],
+    "reference": "AAMI ST79, instrument inspection"
+  },
+  {
+    "id": "EQP-Q-0287",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 1,
+    "stem": "Why are instruments not stacked tightly together in a tray?",
+    "options": [
+      "So the instruments stay cold in the tray",
+      "So more trays fit on each storage shelf",
+      "So the sterilant can reach every surface",
+      "So the tray looks emptier to the surgeon"
+    ],
+    "answer": 2,
+    "explanation": "Arrange trays for sterilant contact, protection and drainage.",
+    "optionRationales": [
+      "Incorrect: Temperature isn’t the reason.",
+      "Incorrect: Shelf space isn’t the reason.",
+      "Correct: Spacing allows steam or gas contact with all surfaces.",
+      "Incorrect: Looks aren’t the point."
+    ],
+    "reference": "AAMI ST79, packaging"
+  },
+  {
+    "id": "EQP-Q-0288",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 1,
+    "stem": "What is a nonwoven sterilization wrap?",
+    "options": [
+      "A single-use wrap made from bonded fibers",
+      "A reusable cotton wrap that is laundered",
+      "A metal container with a gasketed lid",
+      "A paper-plastic pouch closed with a heat seal"
+    ],
+    "answer": 0,
+    "explanation": "Packaging types: woven, nonwoven, pouches, rigid containers.",
+    "optionRationales": [
+      "Correct: Nonwoven wraps (e.g. SMS polypropylene) are disposable.",
+      "Incorrect: That is a woven textile wrap.",
+      "Incorrect: That is a rigid container.",
+      "Incorrect: That is a peel pouch."
+    ],
+    "reference": "AAMI ST79, packaging"
+  },
+  {
+    "id": "EQP-Q-0289",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "How is an instrument placed in a peel pouch so it is easy to take out aseptically?",
+    "options": [
+      "With the tip toward the end that is peeled open",
+      "With the handle toward the end that is peeled open",
+      "Sideways so that it fills the full width of the pouch",
+      "Folded in half so that it fits in a smaller pouch"
+    ],
+    "answer": 1,
+    "explanation": "Place items so they are presented handle-first when opened.",
+    "optionRationales": [
+      "Incorrect: Tip-first presents the sharp or working end.",
+      "Correct: Handle-first presentation lets the scrub grasp the handle when the pouch is opened.",
+      "Incorrect: Orientation should allow aseptic removal.",
+      "Incorrect: Folding damages the item or pouch."
+    ],
+    "reference": "AAMI ST79, packaging"
+  },
+  {
+    "id": "EQP-Q-0290",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 1,
+    "stem": "How are instruments usually arranged within a set?",
+    "options": [
+      "By color of the instrument handles",
+      "Randomly, so the count is more careful",
+      "In the order listed on the count sheet",
+      "By how recently each was purchased"
+    ],
+    "answer": 2,
+    "explanation": "Standardize set layout to match the count sheet.",
+    "optionRationales": [
+      "Incorrect: Handle color isn’t the system.",
+      "Incorrect: Random placement slows counting.",
+      "Correct: Matching the count sheet order speeds counting and assembly.",
+      "Incorrect: Purchase date isn’t relevant."
+    ],
+    "reference": "AAMI ST79, packaging"
+  },
+  {
+    "id": "EQP-Q-0291",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "Why are tamper-evident locks placed on rigid containers?",
+    "options": [
+      "To show whether the container has been opened",
+      "To keep the filters from falling out in transit",
+      "To mark the date the set was assembled",
+      "To lower the weight of the container"
+    ],
+    "answer": 0,
+    "explanation": "Check tamper-evident locks and external indicators before opening containers.",
+    "optionRationales": [
+      "Correct: Intact locks show the container hasn’t been opened since processing.",
+      "Incorrect: Filters are held by retention plates.",
+      "Incorrect: Dates go on the label.",
+      "Incorrect: Locks don’t lower weight."
+    ],
+    "reference": "AAMI ST79, rigid containers"
+  },
+  {
+    "id": "EQP-Q-0292",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 3,
+    "stem": "With event-related sterility, what is put on a sterile package label instead of an expiration date?",
+    "options": [
+      "The surgeon’s name and the date the case is scheduled",
+      "The processing date and a note that it is sterile unless damaged",
+      "Nothing at all, since dates are no longer used on sterile packages",
+      "An expiration date exactly 30 days after it was processed"
+    ],
+    "answer": 1,
+    "explanation": "Labels: contents, date, load/sterilizer, assembler; event-related statement per policy.",
+    "optionRationales": [
+      "Incorrect: Surgeon names aren’t routine on labels.",
+      "Correct: Event-related labels show the date and load info; sterility lasts until an event compromises it.",
+      "Incorrect: Labels still carry load and date information.",
+      "Incorrect: Time-based 30-day dating isn’t used with event-related sterility."
+    ],
+    "reference": "AAMI ST79, packaging"
+  },
+  {
+    "id": "EQP-Q-0293",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 2,
+    "stem": "Before woven wraps are used, how are they inspected?",
+    "options": [
+      "By smelling them for detergent residue",
+      "By soaking them to test for leaks",
+      "By weighing them to check thickness",
+      "Over a light table for holes and wear"
+    ],
+    "answer": 3,
+    "explanation": "Inspect reusable wraps over a light table and patch or discard per policy.",
+    "optionRationales": [
+      "Incorrect: Smell isn’t an inspection method.",
+      "Incorrect: Soaking isn’t the method.",
+      "Incorrect: Weight isn’t the check.",
+      "Correct: A light table shows pinholes and thin spots."
+    ],
+    "reference": "AAMI ST79, packaging"
+  },
+  {
+    "id": "EQP-Q-0294",
+    "category": "equipment",
+    "subtopic": "II.B.6",
+    "difficulty": 1,
+    "stem": "Detachable retractor blades belong with a retractor frame. How are they kept?",
+    "options": [
+      "In the same set, listed on the count sheet",
+      "Wherever there is space on the shelf",
+      "In a different set from the frame",
+      "In a separate drawer in the OR core"
+    ],
+    "answer": 0,
+    "explanation": "Keep all parts of multi-part instruments together and counted.",
+    "optionRationales": [
+      "Correct: Keeping all parts together and listed prevents missing parts in surgery.",
+      "Incorrect: Random storage loses parts.",
+      "Incorrect: They belong with the frame.",
+      "Incorrect: Separating parts risks them being unavailable."
+    ],
+    "reference": "AAMI ST79, packaging"
+  },
+  {
+    "id": "EQP-Q-0295",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "difficulty": 2,
+    "stem": "Why are external shipping cartons kept out of the semi-restricted and restricted areas?",
+    "options": [
+      "They are too heavy for the OR shelves",
+      "They can’t be opened with sterile scissors",
+      "They make the supply room look untidy",
+      "They carry dust, debris and possibly pests"
+    ],
+    "answer": 3,
+    "explanation": "Remove items from shipping cartons before bringing them into clean areas.",
+    "optionRationales": [
+      "Incorrect: Weight isn’t the reason.",
+      "Incorrect: Opening method isn’t the reason.",
+      "Incorrect: Appearance isn’t the reason.",
+      "Correct: Outside shipping boxes collect contamination in transit, so items are removed in a breakdown area."
+    ],
+    "reference": "AORN Guidelines, sterile storage"
+  },
+  {
+    "id": "EQP-Q-0296",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "difficulty": 2,
+    "stem": "After a malignant hyperthermia drill or crisis, what must happen to the MH cart?",
+    "options": [
+      "It is restocked and checked so it is ready",
+      "It is moved into storage away from the OR suite",
+      "It is left as it is until the next annual check is due",
+      "It is emptied and its contents are thrown away"
+    ],
+    "answer": 0,
+    "explanation": "Emergency carts (MH, crash, airway): restock and check after every use and per schedule.",
+    "optionRationales": [
+      "Correct: Emergency carts are restocked and checked right after use.",
+      "Incorrect: It must stay accessible.",
+      "Incorrect: An incomplete cart risks the next patient.",
+      "Incorrect: Unused, in-date items are restocked, not discarded."
+    ],
+    "reference": "AORN Guidelines, malignant hyperthermia preparedness"
+  },
+  {
+    "id": "EQP-Q-0297",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "difficulty": 1,
+    "stem": "Before handling sterile supplies for restocking, what should staff do?",
+    "options": [
+      "Put on a sterile gown",
+      "Wear surgical gloves",
+      "Open each package first",
+      "Perform hand hygiene"
+    ],
+    "answer": 3,
+    "explanation": "Handle sterile items with clean hands, minimally.",
+    "optionRationales": [
+      "Incorrect: A sterile gown isn’t needed.",
+      "Incorrect: Sterile gloves aren’t needed.",
+      "Incorrect: Packages stay closed.",
+      "Correct: Clean hands protect packages from soil."
+    ],
+    "reference": "AORN Guidelines, sterile storage"
+  },
+  {
+    "id": "EQP-Q-0298",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "difficulty": 2,
+    "stem": "When is the OR usually restocked with supplies?",
+    "options": [
+      "Only when the surgeon asks for an item that has run out",
+      "Between cases or at the end of the day",
+      "Only once a month, when the stock runs out",
+      "During the case, while the surgeon is working"
+    ],
+    "answer": 1,
+    "explanation": "Restock outside of procedures to reduce traffic.",
+    "optionRationales": [
+      "Incorrect: Waiting for requests causes delays.",
+      "Correct: Restocking outside cases limits traffic and door openings during surgery.",
+      "Incorrect: Monthly is too rare.",
+      "Incorrect: Restocking during cases adds traffic."
+    ],
+    "reference": "AORN Guidelines, sterile storage"
+  },
+  {
+    "id": "EQP-Q-0299",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "difficulty": 1,
+    "stem": "How should suture be restocked in the OR?",
+    "options": [
+      "Mixed together in one large deep drawer",
+      "Stacked loose on top of the storage cabinets",
+      "Sorted by type and size in labeled bins",
+      "Kept in the surgeon’s own locker room"
+    ],
+    "answer": 2,
+    "explanation": "Organize supplies so they are easy to find and rotate.",
+    "optionRationales": [
+      "Incorrect: Mixing slows finding the right one.",
+      "Incorrect: Loose stacks get damaged.",
+      "Correct: Organized, labeled storage makes the right suture easy to find.",
+      "Incorrect: Suture stays in the OR storage areas."
+    ],
+    "reference": "Fuller – Surgical Technology, supplies"
+  },
+  {
+    "id": "EQP-Q-0300",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "difficulty": 1,
+    "stem": "Outdated supplies are found while restocking. What should be done?",
+    "options": [
+      "Relabel them with new dates",
+      "Remove them per policy",
+      "Use them up first",
+      "Move them to the back"
+    ],
+    "answer": 1,
+    "explanation": "Check expiration dates and remove expired stock.",
+    "optionRationales": [
+      "Incorrect: Labels must not be changed.",
+      "Correct: Expired items are removed from stock.",
+      "Incorrect: Expired items aren’t used.",
+      "Incorrect: Moving them doesn’t solve the problem."
+    ],
+    "reference": "AORN Guidelines, sterile storage"
+  },
+  {
+    "id": "EQP-Q-0301",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "difficulty": 2,
+    "stem": "A pack of counted sponges was opened onto the field but not used. What happens to it?",
+    "options": [
+      "It is returned to the shelf for the next case",
+      "It is given to anesthesia to use on the patient after the case",
+      "It stays in the room until the case ends, then is discarded",
+      "It is rewrapped and sent for sterilization"
+    ],
+    "answer": 2,
+    "explanation": "Opened sterile items are never returned to stock.",
+    "optionRationales": [
+      "Incorrect: Opened items can’t be returned to stock.",
+      "Incorrect: They aren’t passed to anesthesia.",
+      "Correct: Opened sponges are part of the count, stay in the room until the case is over, then are discarded.",
+      "Incorrect: Disposable sponges aren’t resterilized."
+    ],
+    "reference": "AORN Guidelines, prevention of retained surgical items"
+  },
+  {
+    "id": "EQP-Q-0302",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "difficulty": 2,
+    "stem": "Why are sterile supplies in the OR often stored in closed cabinets?",
+    "options": [
+      "To make them harder for staff to reach",
+      "To keep them warm for the next case",
+      "To keep them out of sight of the patient as they come in",
+      "To protect them from dust and moisture"
+    ],
+    "answer": 3,
+    "explanation": "Store sterile supplies in clean, dry, protected areas.",
+    "optionRationales": [
+      "Incorrect: Access isn’t the aim.",
+      "Incorrect: Warmth isn’t the reason.",
+      "Incorrect: Concealment isn’t the reason.",
+      "Correct: Closed storage protects packages from environmental contamination."
+    ],
+    "reference": "AORN Guidelines, sterile storage"
+  },
+  {
+    "id": "EQP-Q-0303",
+    "category": "equipment",
+    "subtopic": "II.B.8",
+    "difficulty": 1,
+    "stem": "Where should heavier items be placed on storage shelves?",
+    "options": [
+      "On the lower shelves",
+      "On the floor under the shelves",
+      "On the top shelves",
+      "Stacked on lighter items"
+    ],
+    "answer": 0,
+    "explanation": "Store heavy items low and never crush packages.",
+    "optionRationales": [
+      "Correct: Heavy items low are safer and avoid crushing lighter packages.",
+      "Incorrect: Sterile items never go on the floor.",
+      "Incorrect: Heavy items up high can fall.",
+      "Incorrect: Stacking on lighter items crushes them."
+    ],
+    "reference": "AORN Guidelines, sterile storage"
   }
 ]
