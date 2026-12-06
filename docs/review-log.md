@@ -12,6 +12,21 @@ Format:
 
 ---
 
+## 2026-12-06 — Stage 4 review: Administrative & Personnel (independent reviewer subagent)
+
+Reviewed 100 items: **92 passed, 8 fixed, 0 deleted**. All passing and fixed items were stamped `reviewed: 2026-12-06`.
+
+| Item ID | Action | Severity | Problem found | Change made | Basis |
+|---|---|---|---|---|---|
+| ADM-Q-0104 | fix | minor | Rationale for D ('Surgeons don’t bring equipment') is stated too absolutely; surgeons sometimes bring personal items (e.g. loupes, headlights). It should say why the option is wrong. | `optionRationales[3]` → Incorrect: Standard positioning devices are supplied by the facility; the fix is to add the device to the card so it is ready every time. | Fuller – Surgical Technology, preference cards |
+| ADM-Q-0113 | fix | minor | Rationale for B ('Unused clean towels can be returned per policy') is inaccurate/unclear: opened towels are generally not returned to sterile stock, and the rationale doesn't explain why the option fails to reduce waste. | `optionRationales[1]` → Incorrect: Discarding towels just because they were unfolded creates more waste instead of reducing it. | Fuller – Surgical Technology, cost containment |
+| ADM-Q-0122 | fix | minor | Explanation is generic and does not state the teaching point (what a black tag means). | `explanation` → In mass-casualty triage, a black tag marks patients who are deceased or not expected to survive with the resources available; triage aims to do the most good for the most people. | START triage |
+| ADM-Q-0137 | fix | minor | Rationale for B should acknowledge that ANSI Z358.1 does call for an annual inspection (so the distractor is not confused with it); the weekly activation is the flushing check. | `optionRationales[1]` → Incorrect: ANSI Z358.1 adds a full yearly inspection, but flushing by activation is done weekly; yearly flushing is too rare. | ANSI Z358.1, emergency eyewash |
+| ADM-Q-0141 | fix | minor | Rationale for B says 'Watts measure power' but the option is 'Kilowatt'; align the rationale with the option. | `optionRationales[1]` → Incorrect: Kilowatts (thousands of watts) measure power, not current. | Fuller – Surgical Technology, electricity |
+| ADM-Q-0159 | fix | minor | Rationale for option D says "any identifiable or unauthorized use" can breach privacy, which blurs the HIPAA concept; it should explain why a face is not required for identification. | `optionRationales[3]` → Incorrect: A face isn’t needed to identify a patient; context, date, tattoos or comments can identify them, and unauthorized OR photos violate privacy policy. | HIPAA Privacy Rule, individually identifiable health information; facility photography policy |
+| ADM-Q-0169 | fix | minor | Distractor rationales only say "That isn’t CUS" and don’t explain why each option is wrong (§7 rule 5). | `optionRationales[0]` → Incorrect: Counting, unpacking and sterilizing are instrument-processing steps; CUS stands for Concerned, Uncomfortable, Safety issue.; `optionRationales[1]` → Incorrect: CUS is a set of escalating spoken phrases, not an order to stop; it stands for Concerned, Uncomfortable, Safety issue.; `optionRationales[2]` → Incorrect: The surgical safety checklist is a separate tool; CUS stands for Concerned, Uncomfortable, Safety issue. | AHRQ TeamSTEPPS, mutual support and CUS |
+| ADM-Q-0184 | fix | minor | Explanation does not state the key teaching point (the observation period after circulatory arrest before death is declared). | `explanation` → DCD: after withdrawal of support and circulatory arrest, a short observation period (typically about 2–5 minutes, per protocol) passes before a physician who is not on the recovery team declares death. | OPO/UNOS donation after circulatory death protocols |
+
 ## 2026-12-06 — Stage 4 review: Postoperative Procedures (independent reviewer subagent)
 
 Reviewed 120 items: **105 passed, 15 fixed, 0 deleted**. All passing and fixed items were stamped `reviewed: 2026-12-06`.
