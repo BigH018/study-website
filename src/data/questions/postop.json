@@ -2779,7 +2779,8 @@
       "Correct: Knowing where drains, catheters and IV lines run prevents dislodging them as drapes come off.",
       "Incorrect: Drains aren’t cut short at drape removal."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative care"
+    "reference": "Fuller – Surgical Technology, postoperative care",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0122",
@@ -2801,7 +2802,8 @@
       "Incorrect: Fluid isn’t poured onto the floor.",
       "Correct: Pouch fluid is part of the blood and fluid loss and is measured before disposal."
     ],
-    "reference": "Fuller – Surgical Technology, blood loss measurement"
+    "reference": "Fuller – Surgical Technology, blood loss measurement",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0123",
@@ -2823,7 +2825,8 @@
       "Incorrect: Breaking down before the patient leaves removes the backup setup.",
       "Incorrect: They never rest on the patient."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative care"
+    "reference": "Fuller – Surgical Technology, postoperative care",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0124",
@@ -2845,7 +2848,8 @@
       "Incorrect: Anesthesia manages the airway.",
       "Incorrect: Drapes are removed before the patient leaves."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative care"
+    "reference": "Fuller – Surgical Technology, postoperative care",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0125",
@@ -2867,7 +2871,8 @@
       "Incorrect: No signature is needed.",
       "Correct: Instruments and other items can be rolled up in drapes and lost."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative care"
+    "reference": "Fuller – Surgical Technology, postoperative care",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0126",
@@ -2889,7 +2894,8 @@
       "Incorrect: Specimens aren’t at the head of the table.",
       "Correct: Anesthesia’s airway, lines and monitors are near the head and are easily dislodged."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative care"
+    "reference": "Fuller – Surgical Technology, postoperative care",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0127",
@@ -2911,7 +2917,8 @@
       "Correct: Rolling drapes gently contains fluids and protects tubes and the dressing.",
       "Incorrect: Cost isn’t the main reason."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative care"
+    "reference": "Fuller – Surgical Technology, postoperative care",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0128",
@@ -2933,7 +2940,8 @@
       "Incorrect: Warm water is fine.",
       "Incorrect: Drying the skin is correct."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative care"
+    "reference": "Fuller – Surgical Technology, postoperative care",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0129",
@@ -2955,7 +2963,8 @@
       "Incorrect: Brushing damages the skin.",
       "Incorrect: Hot water risks burns and wets the dressing."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative care"
+    "reference": "Fuller – Surgical Technology, postoperative care",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0130",
@@ -2977,7 +2986,8 @@
       "Incorrect: A quick pull can injure the lids and lashes.",
       "Incorrect: It is removed in the OR so the eyes can be checked."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0131",
@@ -2999,7 +3009,8 @@
       "Incorrect: Reusing the same area spreads organisms.",
       "Incorrect: Starting at the anus spreads contamination."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative care"
+    "reference": "Fuller – Surgical Technology, postoperative care",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0132",
@@ -3021,7 +3032,8 @@
       "Correct: Large surface area and little fat make infants lose heat fast.",
       "Incorrect: Skin is dried, not left wet."
     ],
-    "reference": "Fuller – Surgical Technology, pediatric surgery"
+    "reference": "Fuller – Surgical Technology, pediatric surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0133",
@@ -3043,7 +3055,8 @@
       "Incorrect: Rinsing doesn’t clean them.",
       "Correct: Gloves soiled during the case are replaced with clean gloves for patient care."
     ],
-    "reference": "CDC, Standard Precautions"
+    "reference": "CDC, Standard Precautions",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0134",
@@ -3065,7 +3078,8 @@
       "Correct: Non-blanching redness over a bony prominence suggests a pressure injury and is reported.",
       "Incorrect: Non-blanching redness isn’t normal."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0135",
@@ -3087,7 +3101,8 @@
       "Incorrect: A rash isn’t an eye surface injury.",
       "Incorrect: Retinal detachment causes flashes and vision loss, not grittiness."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0136",
@@ -3109,7 +3124,8 @@
       "Incorrect: Femoral injury weakens hip flexion and knee extension.",
       "Incorrect: The radial nerve affects the wrist."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0137",
@@ -3131,7 +3147,8 @@
       "Incorrect: The sciatic nerve is in the leg.",
       "Incorrect: The median nerve supplies the thumb side."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0138",
@@ -3153,7 +3170,8 @@
       "Correct: Gas can track into the chest during laparoscopy, collapsing a lung; this is urgent.",
       "Incorrect: Shoulder pain is common, but low saturation isn’t normal."
     ],
-    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0139",
@@ -3175,7 +3193,8 @@
       "Incorrect: It should be reported.",
       "Correct: CO₂ can track into subcutaneous tissue, causing crepitus; it is reported and monitored."
     ],
-    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0140",
@@ -3197,7 +3216,8 @@
       "Incorrect: Massage doesn’t fix a blocked graft.",
       "Incorrect: Waiting risks limb loss."
     ],
-    "reference": "Fuller – Surgical Technology, peripheral vascular surgery"
+    "reference": "Fuller – Surgical Technology, peripheral vascular surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0141",
@@ -3219,7 +3239,8 @@
       "Incorrect: Delay risks serious bleeding.",
       "Correct: Rapid bright red output suggests active bleeding and must be reported."
     ],
-    "reference": "Fuller – Surgical Technology, drains"
+    "reference": "Fuller – Surgical Technology, drains",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0142",
@@ -3241,7 +3262,8 @@
       "Incorrect: This swelling isn’t normal.",
       "Correct: Facial and tongue swelling can block the airway and is an emergency."
     ],
-    "reference": "Fuller – Surgical Technology, anesthesia complications"
+    "reference": "Fuller – Surgical Technology, anesthesia complications",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0143",
@@ -3263,7 +3285,8 @@
       "Incorrect: All injuries are reported.",
       "Incorrect: Taping over it hides it and can tear more skin."
     ],
-    "reference": "AORN Guidelines, patient safety"
+    "reference": "AORN Guidelines, patient safety",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0144",
@@ -3285,7 +3308,8 @@
       "Incorrect: It needs attention now.",
       "Incorrect: Running faster worsens infiltration."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative care"
+    "reference": "Fuller – Surgical Technology, postoperative care",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0145",
@@ -3307,7 +3331,8 @@
       "Incorrect: Higher heat worsens injury.",
       "Incorrect: It must be reported and assessed."
     ],
-    "reference": "AORN Guidelines, hypothermia prevention"
+    "reference": "AORN Guidelines, hypothermia prevention",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0146",
@@ -3329,7 +3354,8 @@
       "Incorrect: Topical agents are still documented.",
       "Incorrect: Color isn’t relevant."
     ],
-    "reference": "AORN Guidelines, medication safety"
+    "reference": "AORN Guidelines, medication safety",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0147",
@@ -3351,7 +3377,8 @@
       "Incorrect: Brand alone isn’t enough.",
       "Incorrect: Volume alone doesn’t give the dose."
     ],
-    "reference": "AORN Guidelines, medication safety"
+    "reference": "AORN Guidelines, medication safety",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0148",
@@ -3373,7 +3400,8 @@
       "Correct: All medications given are documented by drug, dose and route or site.",
       "Incorrect: Time alone isn’t enough."
     ],
-    "reference": "AORN Guidelines, medication safety"
+    "reference": "AORN Guidelines, medication safety",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0149",
@@ -3382,20 +3410,21 @@
     "difficulty": 2,
     "stem": "A syringe of local anesthetic was drawn up but never used. How is it reported?",
     "options": [
-      "Not at all, since it wasn’t injected",
-      "As wasted, not as given to the patient",
+      "As a medication error, on an incident report",
+      "As not given; the waste is handled per policy",
       "As given, but only if it was opened on the field",
       "As given, since it was on the field"
     ],
     "answer": 1,
-    "explanation": "Distinguish given from wasted medications.",
+    "explanation": "Report only what was actually given; unused drug is wasted according to facility policy.",
     "optionRationales": [
-      "Incorrect: It is still accounted for.",
-      "Correct: Only what was given is charted as given; the rest is documented as wasted per policy.",
+      "Incorrect: Drawing up a drug that ends up unused is not a medication error; nothing wrong reached the patient.",
+      "Correct: Only the amount actually given is charted as given; unused drug is discarded or documented as wasted according to facility policy (witnessed waste for controlled substances).",
       "Incorrect: Opening doesn’t mean it was given.",
       "Incorrect: Reporting it as given overstates the dose."
     ],
-    "reference": "AORN Guidelines, medication safety"
+    "reference": "AORN Guidelines, medication safety",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0150",
@@ -3417,7 +3446,8 @@
       "Incorrect: Volume isn’t a timer.",
       "Incorrect: Fluid isn’t reused."
     ],
-    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+    "reference": "Fuller – Surgical Technology, orthopedic surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0151",
@@ -3439,7 +3469,8 @@
       "Correct: Vasopressin is a powerful vasoconstrictor with cardiovascular effects; the dose is recorded.",
       "Incorrect: Billing isn’t the clinical reason."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, vasoconstrictors"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, vasoconstrictors",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0152",
@@ -3461,7 +3492,8 @@
       "Incorrect: The lens is an implant record, not a drug record.",
       "Incorrect: Outcome isn’t medication documentation."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, ophthalmic agents"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, ophthalmic agents",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0153",
@@ -3483,7 +3515,8 @@
       "Incorrect: Discrepancies can matter for safety.",
       "Incorrect: Changing numbers falsifies the record."
     ],
-    "reference": "AORN Guidelines, medication safety"
+    "reference": "AORN Guidelines, medication safety",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0154",
@@ -3505,7 +3538,8 @@
       "Incorrect: Color estimates are inaccurate.",
       "Incorrect: Price isn’t relevant."
     ],
-    "reference": "Fuller – Surgical Technology, blood loss measurement"
+    "reference": "Fuller – Surgical Technology, blood loss measurement",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0155",
@@ -3527,7 +3561,8 @@
       "Correct: Current US definitions use a cumulative blood loss of 1,000 mL or more (or loss with signs of hypovolemia).",
       "Incorrect: 100 mL is normal."
     ],
-    "reference": "ACOG, postpartum hemorrhage"
+    "reference": "ACOG, postpartum hemorrhage",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0156",
@@ -3549,7 +3584,8 @@
       "Incorrect: Counting and weighing go together.",
       "Correct: Evaporation over time underestimates blood loss."
     ],
-    "reference": "Fuller – Surgical Technology, blood loss measurement"
+    "reference": "Fuller – Surgical Technology, blood loss measurement",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0157",
@@ -3568,10 +3604,11 @@
     "optionRationales": [
       "Incorrect: They can still be weighed with a correction.",
       "Incorrect: Saline has weight.",
-      "Correct: Saline in sponges adds weight that isn’t blood, so it is subtracted or the sponges are weighed dry before use.",
+      "Correct: Irrigation in the sponges adds weight that is not blood, so its volume is subtracted, or the moistened sponges are weighed before use and that weight is used as the baseline.",
       "Incorrect: Extra fluid makes it look higher, not lower."
     ],
-    "reference": "Fuller – Surgical Technology, blood loss measurement"
+    "reference": "Fuller – Surgical Technology, blood loss measurement",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0158",
@@ -3593,7 +3630,8 @@
       "Correct: The total is documented and passed on to the next caregivers.",
       "Incorrect: A board is erased."
     ],
-    "reference": "Fuller – Surgical Technology, blood loss measurement"
+    "reference": "Fuller – Surgical Technology, blood loss measurement",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0159",
@@ -3615,7 +3653,8 @@
       "Incorrect: Guessing isn’t measurement.",
       "Incorrect: Tilting changes the reading."
     ],
-    "reference": "Fuller – Surgical Technology, blood loss measurement"
+    "reference": "Fuller – Surgical Technology, blood loss measurement",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0160",
@@ -3637,7 +3676,8 @@
       "Correct: Clots are blood and are weighed (about 1 g ≈ 1 mL) and added to QBL.",
       "Incorrect: Color doesn’t measure volume."
     ],
-    "reference": "Fuller – Surgical Technology, blood loss measurement"
+    "reference": "Fuller – Surgical Technology, blood loss measurement",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0161",
@@ -3659,7 +3699,8 @@
       "Correct: Sealed bags of known weight contain the blood and keep the count visible.",
       "Incorrect: Squeezing loses blood and exposes staff."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard"
+    "reference": "OSHA Bloodborne Pathogens Standard",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0162",
@@ -3681,7 +3722,8 @@
       "Incorrect: It can still be measured.",
       "Incorrect: Fluid adds volume, not less."
     ],
-    "reference": "Fuller – Surgical Technology, blood loss measurement"
+    "reference": "Fuller – Surgical Technology, blood loss measurement",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0163",
@@ -3703,7 +3745,8 @@
       "Incorrect: They aren’t left open to bleed.",
       "Incorrect: Pins are removed in the OR."
     ],
-    "reference": "Fuller – Surgical Technology, neurosurgery"
+    "reference": "Fuller – Surgical Technology, neurosurgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0164",
@@ -3725,14 +3768,15 @@
       "Incorrect: Pulling the post under traction risks injury.",
       "Correct: Releasing traction first avoids pressure injury; the perineum is checked after the post is removed."
     ],
-    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+    "reference": "Fuller – Surgical Technology, orthopedic surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0165",
     "category": "postop",
     "subtopic": "I.C.6",
     "difficulty": 1,
-    "stem": "What happens to disposable gel or foam pads after the case?",
+    "stem": "What happens to gel and foam positioning pads after the case?",
     "options": [
       "They are given to the patient to take home",
       "They are discarded, or cleaned if reusable",
@@ -3747,7 +3791,8 @@
       "Incorrect: They aren’t reused without cleaning.",
       "Incorrect: Pads aren’t sterile supplies."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0166",
@@ -3769,7 +3814,8 @@
       "Correct: The head and airway are protected as the head positioner is released.",
       "Incorrect: It is released before transfer."
     ],
-    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+    "reference": "Fuller – Surgical Technology, orthopedic surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0167",
@@ -3791,7 +3837,8 @@
       "Incorrect: Moving over a raised rest risks injury.",
       "Correct: Lowering the rest and flattening the table restores alignment before turning."
     ],
-    "reference": "Fuller – Surgical Technology, positioning"
+    "reference": "Fuller – Surgical Technology, positioning",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0168",
@@ -3813,7 +3860,8 @@
       "Correct: A slight head-up position helps breathing and lowers aspiration risk in many patients.",
       "Incorrect: A flexed neck can block the airway."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative care"
+    "reference": "Fuller – Surgical Technology, postoperative care",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0169",
@@ -3835,7 +3883,8 @@
       "Incorrect: Paperwork isn’t life support.",
       "Incorrect: Distance doesn’t remove the need."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative care"
+    "reference": "Fuller – Surgical Technology, postoperative care",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0170",
@@ -3857,7 +3906,8 @@
       "Incorrect: Hanging legs can be injured.",
       "Correct: Numb legs can be injured without the patient knowing, so staff support and position them."
     ],
-    "reference": "Fuller – Surgical Technology, postoperative care"
+    "reference": "Fuller – Surgical Technology, postoperative care",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0171",
@@ -3879,7 +3929,8 @@
       "Correct: Children are moved in a crib or stretcher with rails up for safety.",
       "Incorrect: A wheelchair isn’t used after general anesthesia."
     ],
-    "reference": "Fuller – Surgical Technology, pediatric surgery"
+    "reference": "Fuller – Surgical Technology, pediatric surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0172",
@@ -3901,7 +3952,8 @@
       "Incorrect: Unlocked brakes during transfer risk a fall.",
       "Correct: The stretcher stays locked during transfer and is unlocked only when ready to leave."
     ],
-    "reference": "Fuller – Surgical Technology, transporting and transferring the patient"
+    "reference": "Fuller – Surgical Technology, transporting and transferring the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0173",
@@ -3923,7 +3975,8 @@
       "Incorrect: Disconnecting isn’t routine.",
       "Incorrect: Below the patient stops flow and can backflow."
     ],
-    "reference": "Fuller – Surgical Technology, transporting and transferring the patient"
+    "reference": "Fuller – Surgical Technology, transporting and transferring the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0174",
@@ -3933,7 +3986,7 @@
     "stem": "After cervical spine surgery, how is the patient moved to the stretcher?",
     "options": [
       "By lifting the patient under the arms and sitting them up first to check",
-      "With the neck kept aligned, often in a collar, by log roll",
+      "With the head and neck held in line while the body moves as one unit",
       "By having the patient roll over by themselves onto the stretcher",
       "By turning the head first, then the body, to check the incision"
     ],
@@ -3941,11 +3994,12 @@
     "explanation": "Maintain spinal precautions during transfer.",
     "optionRationales": [
       "Incorrect: Sitting up and lifting risks the repair.",
-      "Correct: Spinal alignment is maintained with neck support and coordinated movement.",
+      "Correct: Spinal alignment is maintained: one person supports the head and neck (often in a collar) while the team moves the body as one unit (log roll or lateral slide, as the surgeon directs).",
       "Incorrect: The patient isn’t safe to roll alone.",
       "Incorrect: Turning the head first twists the neck."
     ],
-    "reference": "Fuller – Surgical Technology, neurosurgery"
+    "reference": "Fuller – Surgical Technology, neurosurgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0175",
@@ -3967,7 +4021,8 @@
       "Incorrect: Speed isn’t the issue.",
       "Incorrect: Drapes are already off."
     ],
-    "reference": "Fuller – Surgical Technology, transporting and transferring the patient"
+    "reference": "Fuller – Surgical Technology, transporting and transferring the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0176",
@@ -3989,7 +4044,8 @@
       "Incorrect: Tanks are secured in a holder, not under the mattress.",
       "Correct: The tank must have enough oxygen; check the gauge before leaving."
     ],
-    "reference": "Fuller – Surgical Technology, transporting and transferring the patient"
+    "reference": "Fuller – Surgical Technology, transporting and transferring the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0177",
@@ -4011,7 +4067,8 @@
       "Incorrect: Drains stay in place.",
       "Incorrect: Hidden tubes can kink unseen."
     ],
-    "reference": "Fuller – Surgical Technology, drains"
+    "reference": "Fuller – Surgical Technology, drains",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0178",
@@ -4033,7 +4090,8 @@
       "Incorrect: Hanging arms can be injured.",
       "Correct: Arms inside the rails can’t be caught in doors or walls."
     ],
-    "reference": "Fuller – Surgical Technology, transporting and transferring the patient"
+    "reference": "Fuller – Surgical Technology, transporting and transferring the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0179",
@@ -4055,7 +4113,8 @@
       "Incorrect: Disposable trocars aren’t reprocessed.",
       "Incorrect: Regular trash isn’t puncture-resistant."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard"
+    "reference": "OSHA Bloodborne Pathogens Standard",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0180",
@@ -4077,7 +4136,8 @@
       "Incorrect: Sharps in linen injure laundry staff.",
       "Correct: Wires are sharps; long ones may need a larger container or careful placement."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard"
+    "reference": "OSHA Bloodborne Pathogens Standard",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0181",
@@ -4099,7 +4159,8 @@
       "Incorrect: Regular trash isn’t puncture-resistant.",
       "Incorrect: They aren’t recyclable."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard"
+    "reference": "OSHA Bloodborne Pathogens Standard",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0182",
@@ -4121,7 +4182,8 @@
       "Incorrect: Regular trash risks injury.",
       "Incorrect: Kick buckets are for sponges."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard"
+    "reference": "OSHA Bloodborne Pathogens Standard",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0183",
@@ -4136,21 +4198,22 @@
       "By collecting every sharp before breaking down the setup"
     ],
     "answer": 3,
-    "explanation": "The person who used or managed the sharps disposes of them.",
+    "explanation": "The scrub collects and disposes of all sharps on the field before breaking down the setup, so none are hidden in drapes or linen.",
     "optionRationales": [
       "Incorrect: The scrub handles field sharps.",
       "Incorrect: Sharps are cleared first.",
       "Incorrect: Rolling sharps in drapes injures others.",
       "Correct: The scrub collects all sharps first, so none are hidden in drapes or linen."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard"
+    "reference": "OSHA Bloodborne Pathogens Standard",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0184",
     "category": "postop",
     "subtopic": "I.C.8",
     "difficulty": 1,
-    "stem": "What should never be done when putting sharps into a sharps container?",
+    "stem": "What should NEVER be done when putting sharps into a sharps container?",
     "options": [
       "Drop the sharp in, point first and carefully",
       "Use an instrument to place a loose sharp",
@@ -4165,7 +4228,8 @@
       "Incorrect: Checking the fill line is correct.",
       "Correct: Reaching into a sharps container risks needlesticks."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard"
+    "reference": "OSHA Bloodborne Pathogens Standard",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0185",
@@ -4187,7 +4251,8 @@
       "Incorrect: Disposable counters aren’t reused.",
       "Correct: A closed counter keeps the needles contained and goes into the sharps container."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard"
+    "reference": "OSHA Bloodborne Pathogens Standard",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0186",
@@ -4209,7 +4274,8 @@
       "Incorrect: Removing by hand defeats the safety design.",
       "Incorrect: Safety scalpels are disposable."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard"
+    "reference": "OSHA Bloodborne Pathogens Standard",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0187",
@@ -4231,7 +4297,8 @@
       "Incorrect: It isn’t regular trash.",
       "Incorrect: It isn’t recyclable."
     ],
-    "reference": "EPA and state regulated medical waste rules"
+    "reference": "EPA and state regulated medical waste rules",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0188",
@@ -4253,7 +4320,8 @@
       "Incorrect: Drugs aren’t put in regular trash.",
       "Incorrect: Red bags are for biohazardous waste."
     ],
-    "reference": "EPA hazardous pharmaceutical waste rules"
+    "reference": "EPA hazardous pharmaceutical waste rules",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0189",
@@ -4275,7 +4343,8 @@
       "Incorrect: Formalin is a hazardous chemical.",
       "Correct: Clean wrap and packaging are often recyclable."
     ],
-    "reference": "AORN Guidelines, environmental responsibility"
+    "reference": "AORN Guidelines, environmental responsibility",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0190",
@@ -4297,7 +4366,8 @@
       "Correct: Radioactive materials are handled and disposed of under radiation safety rules.",
       "Incorrect: Only the specimen goes to pathology, with labeling."
     ],
-    "reference": "AORN Guidelines, radiation safety"
+    "reference": "AORN Guidelines, radiation safety",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0191",
@@ -4319,7 +4389,8 @@
       "Incorrect: Red isn’t used for recycling.",
       "Incorrect: Waste is segregated."
     ],
-    "reference": "EPA and state regulated medical waste rules"
+    "reference": "EPA and state regulated medical waste rules",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0192",
@@ -4341,7 +4412,8 @@
       "Incorrect: Wiping contaminates attire.",
       "Correct: Hand hygiene after glove removal prevents spreading contamination."
     ],
-    "reference": "CDC, hand hygiene"
+    "reference": "CDC, hand hygiene",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0193",
@@ -4359,11 +4431,12 @@
     "explanation": "Formaldehyde: chemical waste stream, spill kit available.",
     "optionRationales": [
       "Incorrect: It isn’t regulated medical waste.",
-      "Incorrect: It isn’t poured down drains.",
+      "Incorrect: Untreated formalin isn’t poured down drains; it follows the facility’s chemical waste process.",
       "Incorrect: It isn’t regular trash.",
       "Correct: Formalin is a hazardous chemical with specific disposal rules."
     ],
-    "reference": "OSHA formaldehyde standard"
+    "reference": "OSHA formaldehyde standard",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0194",
@@ -4385,7 +4458,8 @@
       "Incorrect: Weight isn’t the main issue.",
       "Incorrect: Safety is the issue, not speed."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard"
+    "reference": "OSHA Bloodborne Pathogens Standard",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0195",
@@ -4407,7 +4481,8 @@
       "Correct: Debriefs identify successes and problems to improve future care.",
       "Incorrect: Debriefs aren’t for blame."
     ],
-    "reference": "World Health Organization, Surgical Safety Checklist"
+    "reference": "World Health Organization, Surgical Safety Checklist",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0196",
@@ -4429,7 +4504,8 @@
       "Incorrect: Everyone should speak.",
       "Incorrect: Speed isn’t the reason."
     ],
-    "reference": "AORN Guidelines, patient safety"
+    "reference": "AORN Guidelines, patient safety",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0197",
@@ -4451,7 +4527,8 @@
       "Incorrect: The patient isn’t involved.",
       "Incorrect: Debriefs are part of safety practice."
     ],
-    "reference": "World Health Organization, Surgical Safety Checklist"
+    "reference": "World Health Organization, Surgical Safety Checklist",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0198",
@@ -4473,14 +4550,15 @@
       "Incorrect: Blame discourages reporting.",
       "Incorrect: No-harm events still need reporting."
     ],
-    "reference": "AORN Guidelines, patient safety"
+    "reference": "AORN Guidelines, patient safety",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0199",
     "category": "postop",
     "subtopic": "I.C.10",
     "difficulty": 3,
-    "stem": "Which item may be confirmed at the end of the case so the record is accurate?",
+    "stem": "At the end-of-case debrief (sign-out), which item may be confirmed so the record is accurate?",
     "options": [
       "The total cost of the instruments used",
       "The surgeon’s preferred music",
@@ -4495,7 +4573,8 @@
       "Correct: Wound class is confirmed at the end, since it can change during the case and affects infection surveillance.",
       "Incorrect: Contact details aren’t debrief items."
     ],
-    "reference": "AORN Guidelines, perioperative documentation"
+    "reference": "AORN Guidelines, perioperative documentation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0200",
@@ -4517,7 +4596,8 @@
       "Correct: Implant records (type, lot, serial) allow tracking and recall.",
       "Incorrect: Billing twice isn’t a purpose."
     ],
-    "reference": "AORN Guidelines, implants"
+    "reference": "AORN Guidelines, implants",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0201",
@@ -4534,12 +4614,13 @@
     "answer": 3,
     "explanation": "Use structured handoff tools such as SBAR.",
     "optionRationales": [
-      "Incorrect: ABCD is an emergency assessment sequence.",
+      "Incorrect: ABCDE is a primary-survey sequence for assessing a critically ill or injured patient, not a handoff tool.",
       "Incorrect: PASS is for fire extinguishers.",
       "Incorrect: RACE is for fire response.",
       "Correct: SBAR organizes handoff communication."
     ],
-    "reference": "The Joint Commission, handoff communication"
+    "reference": "The Joint Commission, handoff communication",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0202",
@@ -4561,7 +4642,8 @@
       "Incorrect: They are shared appropriately.",
       "Incorrect: Forgetting them wastes the learning."
     ],
-    "reference": "AORN Guidelines, patient safety"
+    "reference": "AORN Guidelines, patient safety",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0203",
@@ -4583,7 +4665,8 @@
       "Incorrect: The table is cleaned before the floor.",
       "Correct: Cleaning top to bottom ends with the floor, which collects what falls."
     ],
-    "reference": "AORN Guidelines, environmental cleaning"
+    "reference": "AORN Guidelines, environmental cleaning",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0204",
@@ -4605,7 +4688,8 @@
       "Incorrect: More than the top is contaminated.",
       "Incorrect: The whole table is cleaned."
     ],
-    "reference": "AORN Guidelines, environmental cleaning"
+    "reference": "AORN Guidelines, environmental cleaning",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0205",
@@ -4627,7 +4711,8 @@
       "Correct: Lights are touched often and are cleaned between cases.",
       "Incorrect: They are touched and contaminated."
     ],
-    "reference": "AORN Guidelines, environmental cleaning"
+    "reference": "AORN Guidelines, environmental cleaning",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0206",
@@ -4649,7 +4734,8 @@
       "Incorrect: Clean supplies are protected, not removed.",
       "Incorrect: The machine stays and is cleaned."
     ],
-    "reference": "AORN Guidelines, environmental cleaning"
+    "reference": "AORN Guidelines, environmental cleaning",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0207",
@@ -4671,7 +4757,8 @@
       "Incorrect: Visible blood isn’t left.",
       "Incorrect: Covering doesn’t clean it."
     ],
-    "reference": "AORN Guidelines, environmental cleaning"
+    "reference": "AORN Guidelines, environmental cleaning",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0208",
@@ -4693,7 +4780,8 @@
       "Incorrect: Drapes on the floor are a slip hazard.",
       "Incorrect: Unmarked wet floors cause falls."
     ],
-    "reference": "AORN Guidelines, environmental cleaning"
+    "reference": "AORN Guidelines, environmental cleaning",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0209",
@@ -4715,7 +4803,8 @@
       "Correct: Capping closed ports stops leaks during transport and docking.",
       "Incorrect: Open tubing leaks."
     ],
-    "reference": "Manufacturer instructions, fluid management systems"
+    "reference": "Manufacturer instructions, fluid management systems",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0210",
@@ -4737,14 +4826,15 @@
       "Correct: Docking stations drain the fluid and clean the unit, limiting staff exposure.",
       "Incorrect: It doesn’t freeze fluid."
     ],
-    "reference": "Manufacturer instructions, fluid management systems"
+    "reference": "Manufacturer instructions, fluid management systems",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0211",
     "category": "postop",
     "subtopic": "I.C.12",
     "difficulty": 1,
-    "stem": "When is the portable suction unit docked?",
+    "stem": "When is the portable suction unit usually docked?",
     "options": [
       "After each case, per the maker’s instructions",
       "Only when the unit starts to leak fluid",
@@ -4752,14 +4842,15 @@
       "Before the case, while the patient is in the room"
     ],
     "answer": 0,
-    "explanation": "Dock the portable suction unit after each case, per the IFU.",
+    "explanation": "The portable suction unit is usually docked after each case, as the IFU and facility policy direct.",
     "optionRationales": [
-      "Correct: Units are docked after each case so they are empty and clean.",
+      "Correct: Units are usually docked after each case, per the IFU and policy, so they are empty and clean for the next patient.",
       "Incorrect: Waiting for leaks is unsafe.",
       "Incorrect: Weekly is too rare.",
       "Incorrect: Docking happens after the case."
     ],
-    "reference": "Manufacturer instructions, fluid management systems"
+    "reference": "Manufacturer instructions, fluid management systems",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0212",
@@ -4781,7 +4872,8 @@
       "Correct: Filters protect the unit and are replaced per the IFU.",
       "Incorrect: Washing isn’t the method."
     ],
-    "reference": "Manufacturer instructions, fluid management systems"
+    "reference": "Manufacturer instructions, fluid management systems",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0213",
@@ -4803,7 +4895,8 @@
       "Incorrect: Implants aren’t given to patients.",
       "Incorrect: Intact implants aren’t discarded."
     ],
-    "reference": "AORN Guidelines, implants"
+    "reference": "AORN Guidelines, implants",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0214",
@@ -4825,7 +4918,8 @@
       "Correct: Medications are returned through pharmacy processes for control and tracking.",
       "Incorrect: Supply shelves aren’t for drugs."
     ],
-    "reference": "AORN Guidelines, medication safety"
+    "reference": "AORN Guidelines, medication safety",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0215",
@@ -4847,7 +4941,8 @@
       "Incorrect: It may be usable if returned in time.",
       "Correct: Unused blood is returned promptly so the blood bank can keep it if it was stored correctly."
     ],
-    "reference": "AABB, blood product handling"
+    "reference": "AABB, blood product handling",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0216",
@@ -4869,7 +4964,8 @@
       "Correct: Clean, stored equipment with loosely coiled cords is ready and undamaged.",
       "Incorrect: Tight wrapping damages cords and fibers."
     ],
-    "reference": "Fuller – Surgical Technology, equipment care"
+    "reference": "Fuller – Surgical Technology, equipment care",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0217",
@@ -4891,7 +4987,8 @@
       "Correct: Some products damage screens; use the approved disinfectant.",
       "Incorrect: Bleach can damage screens."
     ],
-    "reference": "AORN Guidelines, environmental cleaning"
+    "reference": "AORN Guidelines, environmental cleaning",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0218",
@@ -4913,7 +5010,8 @@
       "Incorrect: Drains aren’t high-touch.",
       "Incorrect: Windows aren’t high-touch."
     ],
-    "reference": "AORN Guidelines, environmental cleaning"
+    "reference": "AORN Guidelines, environmental cleaning",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0219",
@@ -4935,7 +5033,8 @@
       "Correct: Phones, handles and switches are touched often and carry organisms.",
       "Incorrect: Boards are wiped but aren’t the most missed patient-area items."
     ],
-    "reference": "AORN Guidelines, environmental cleaning"
+    "reference": "AORN Guidelines, environmental cleaning",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0220",
@@ -4955,9 +5054,10 @@
       "Incorrect: Brushes scratch.",
       "Incorrect: Dripping fluid can enter optics.",
       "Correct: Microscope parts need specific products; lenses use lens cleaner.",
-      "Incorrect: Alcohol can damage some lens coatings."
+      "Incorrect: Pouring liquid over the optics can seep inside and damage lenses and coatings; use only the product and method the IFU specifies."
     ],
-    "reference": "Fuller – Surgical Technology, equipment care"
+    "reference": "Fuller – Surgical Technology, equipment care",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0221",
@@ -4979,7 +5079,8 @@
       "Correct: Disinfectants can irritate skin; the label lists required PPE.",
       "Incorrect: Some products need gloves."
     ],
-    "reference": "AORN Guidelines, environmental cleaning"
+    "reference": "AORN Guidelines, environmental cleaning",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0222",
@@ -5001,7 +5102,8 @@
       "Incorrect: The console is outside the sterile field.",
       "Correct: Face-contact surfaces are wiped with an approved product."
     ],
-    "reference": "Fuller – Surgical Technology, robotic surgery"
+    "reference": "Fuller – Surgical Technology, robotic surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0223",
@@ -5023,7 +5125,8 @@
       "Incorrect: Full shutdown isn’t usually required.",
       "Incorrect: Spraying can enter the device."
     ],
-    "reference": "Fuller – Surgical Technology, robotic surgery"
+    "reference": "Fuller – Surgical Technology, robotic surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0224",
@@ -5045,7 +5148,8 @@
       "Incorrect: Disinfectant wipes are used.",
       "Correct: Liquid entering vents can damage electronics."
     ],
-    "reference": "Fuller – Surgical Technology, equipment care"
+    "reference": "Fuller – Surgical Technology, equipment care",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0225",
@@ -5067,7 +5171,8 @@
       "Incorrect: Pads are placed on the patient during the case.",
       "Incorrect: Used pencils are discarded."
     ],
-    "reference": "Fuller – Surgical Technology, case preparation"
+    "reference": "Fuller – Surgical Technology, case preparation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0226",
@@ -5089,7 +5194,8 @@
       "Incorrect: Used drapes are removed.",
       "Correct: Clean positioning items are placed for the next case."
     ],
-    "reference": "Fuller – Surgical Technology, case preparation"
+    "reference": "Fuller – Surgical Technology, case preparation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0227",
@@ -5111,7 +5217,8 @@
       "Incorrect: Pediatric equipment is needed.",
       "Incorrect: Warming devices are needed."
     ],
-    "reference": "Fuller – Surgical Technology, pediatric surgery"
+    "reference": "Fuller – Surgical Technology, pediatric surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0228",
@@ -5133,7 +5240,8 @@
       "Incorrect: Old sponges are removed.",
       "Incorrect: Linen isn’t placed in kick buckets."
     ],
-    "reference": "Fuller – Surgical Technology, case preparation"
+    "reference": "Fuller – Surgical Technology, case preparation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0229",
@@ -5155,7 +5263,8 @@
       "Incorrect: Patients don’t choose equipment.",
       "Correct: The schedule and preference card guide the equipment and supplies needed."
     ],
-    "reference": "Fuller – Surgical Technology, case preparation"
+    "reference": "Fuller – Surgical Technology, case preparation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0230",
@@ -5170,14 +5279,15 @@
       "The color of the implant packaging"
     ],
     "answer": 0,
-    "explanation": "Implant inventory: lot, size, expiry, recalls.",
+    "explanation": "Implant inventory checks lot numbers, sizes and expiration dates, and flags recalled lots.",
     "optionRationales": [
-      "Correct: Implants are checked for expiry and tracked by lot for recalls.",
+      "Correct: Implants are checked for expiration dates and tracked by lot number for recalls.",
       "Incorrect: Preference isn’t inventory.",
       "Incorrect: Rep names aren’t part of inventory.",
       "Incorrect: Packaging color isn’t a check."
     ],
-    "reference": "AORN Guidelines, implants"
+    "reference": "AORN Guidelines, implants",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0231",
@@ -5199,7 +5309,8 @@
       "Incorrect: Every location must be checked.",
       "Correct: All units of the recalled lot are located and removed from use."
     ],
-    "reference": "AORN Guidelines, product recalls"
+    "reference": "AORN Guidelines, product recalls",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0232",
@@ -5216,12 +5327,13 @@
     "answer": 0,
     "explanation": "Use systems to track inventory and par levels.",
     "optionRationales": [
-      "Correct: Electronic systems track stock levels, expiry and use.",
+      "Correct: Electronic systems track stock levels, expiration dates and use.",
       "Incorrect: Yearly counts are too rare.",
       "Incorrect: Guessing isn’t inventory.",
       "Incorrect: Memory isn’t reliable."
     ],
-    "reference": "AORN Guidelines, sterile storage"
+    "reference": "AORN Guidelines, sterile storage",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0233",
@@ -5239,11 +5351,12 @@
     "explanation": "Store sterile items only in approved locations.",
     "optionRationales": [
       "Incorrect: That location is unsuitable.",
-      "Correct: Sterile items belong in approved storage away from ceilings and sprinklers; damaged ones are reprocessed.",
+      "Correct: Sterile items belong in approved storage away from ceilings and sprinklers; any with damaged packaging are reprocessed or discarded per policy.",
       "Incorrect: Moving them further back doesn’t help.",
       "Incorrect: Intact items may be relocated, not discarded."
     ],
-    "reference": "AORN Guidelines, sterile storage"
+    "reference": "AORN Guidelines, sterile storage",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0234",
@@ -5265,7 +5378,8 @@
       "Incorrect: Printed dates don’t change.",
       "Incorrect: Comfort isn’t the main reason."
     ],
-    "reference": "AORN Guidelines, sterile storage"
+    "reference": "AORN Guidelines, sterile storage",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0235",
@@ -5285,9 +5399,10 @@
       "Incorrect: Tape doesn’t restore sterility.",
       "Correct: Single-use items aren’t resterilized in-house; damaged ones are discarded or returned to the vendor.",
       "Incorrect: Compromised items aren’t used.",
-      "Incorrect: In-house reprocessing isn’t allowed."
+      "Incorrect: Single-use items aren’t resterilized in-house, because the facility can’t validate that the item survives the process."
     ],
-    "reference": "AORN Guidelines, sterile storage"
+    "reference": "AORN Guidelines, sterile storage",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0236",
@@ -5309,7 +5424,8 @@
       "Incorrect: Counting frequency isn’t the reason.",
       "Incorrect: Morning restocking still happens."
     ],
-    "reference": "Fuller – Surgical Technology, case preparation"
+    "reference": "Fuller – Surgical Technology, case preparation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0237",
@@ -5331,7 +5447,8 @@
       "Incorrect: Surgeons don’t direct general restocking.",
       "Incorrect: Memory varies."
     ],
-    "reference": "Fuller – Surgical Technology, supplies"
+    "reference": "Fuller – Surgical Technology, supplies",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0238",
@@ -5353,7 +5470,8 @@
       "Incorrect: Lights must work but aren’t the key check here.",
       "Correct: Working suction and oxygen are essential for any emergency case."
     ],
-    "reference": "Fuller – Surgical Technology, case preparation"
+    "reference": "Fuller – Surgical Technology, case preparation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0239",
@@ -5375,7 +5493,8 @@
       "Correct: Closed doors keep the room clean and protect positive pressure.",
       "Incorrect: Open doors let in dust and traffic."
     ],
-    "reference": "Fuller – Surgical Technology, surgical environment"
+    "reference": "Fuller – Surgical Technology, surgical environment",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "POS-Q-0240",
@@ -5397,6 +5516,7 @@
       "Incorrect: Needs vary by case.",
       "Incorrect: Cost isn’t the planning basis."
     ],
-    "reference": "Fuller – Surgical Technology, supplies"
+    "reference": "Fuller – Surgical Technology, supplies",
+    "reviewed": "2026-12-06"
   }
 ]
