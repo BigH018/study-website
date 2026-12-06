@@ -6844,5 +6844,1259 @@
       "Incorrect: Stacking on lighter items crushes them."
     ],
     "reference": "AORN Guidelines, sterile storage"
+  },
+  {
+    "id": "EQP-Q-0304",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "What is another common name for a steam sterilizer?",
+    "options": [
+      "Desiccator",
+      "Autoclave",
+      "Incubator",
+      "Aerator"
+    ],
+    "answer": 1,
+    "explanation": "Steam sterilizer = autoclave; the most common hospital sterilization method.",
+    "optionRationales": [
+      "Incorrect: A desiccator dries materials.",
+      "Correct: A steam sterilizer is often called an autoclave.",
+      "Incorrect: An incubator grows BIs.",
+      "Incorrect: An aerator removes EtO."
+    ],
+    "reference": "Fuller – Surgical Technology, sterilization"
+  },
+  {
+    "id": "EQP-Q-0305",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "Why is steam the most widely used sterilization method in hospitals?",
+    "options": [
+      "It is the only method that works on all plastics",
+      "It needs no monitoring of any kind",
+      "It works at room temperature",
+      "It is fast, cheap and leaves no toxic residue"
+    ],
+    "answer": 3,
+    "explanation": "Steam: method of choice for heat- and moisture-stable items.",
+    "optionRationales": [
+      "Incorrect: Many plastics can’t tolerate steam.",
+      "Incorrect: It needs physical, chemical and biological monitoring.",
+      "Incorrect: It needs high temperature.",
+      "Correct: Steam is quick, cheap, effective and non-toxic for heat- and moisture-stable items."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0306",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "What is a typical gravity-displacement cycle for wrapped instruments?",
+    "options": [
+      "212 °F (100 °C) for about 5 minutes",
+      "160 °F (71 °C) for about 2 hours",
+      "250 °F (121 °C) for about 30 minutes",
+      "270 °F (132 °C) for about 30 seconds"
+    ],
+    "answer": 2,
+    "explanation": "Gravity cycles are longer because air removal is slower; always follow the IFU.",
+    "optionRationales": [
+      "Incorrect: Boiling-point steam without pressure doesn’t sterilize.",
+      "Incorrect: 160 °F is a disinfection temperature, not sterilization.",
+      "Correct: Gravity cycles at 250 °F commonly need about 30 minutes for wrapped items (plus dry time), per the IFU.",
+      "Incorrect: 30 seconds is far too short."
+    ],
+    "reference": "AAMI ST79, steam cycles"
+  },
+  {
+    "id": "EQP-Q-0307",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "What is a typical immediate-use (IUSS) gravity cycle for an unwrapped, nonporous metal instrument without lumens?",
+    "options": [
+      "270 °F (132 °C) for 3 minutes",
+      "320 °F (160 °C) for 60 minutes",
+      "212 °F (100 °C) for 10 minutes",
+      "250 °F (121 °C) for 1 minute"
+    ],
+    "answer": 0,
+    "explanation": "IUSS parameters depend on item type and the sterilizer; follow the IFU and container instructions.",
+    "optionRationales": [
+      "Correct: Unwrapped nonporous metal items in gravity IUSS commonly use 270 °F for 3 minutes (IFU decides).",
+      "Incorrect: That is a dry-heat parameter.",
+      "Incorrect: No pressure, no sterilization.",
+      "Incorrect: 1 minute at 250 °F isn’t adequate."
+    ],
+    "reference": "AAMI ST79, immediate-use steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0308",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "In a steam sterilizer, what is the relationship between temperature and exposure time?",
+    "options": [
+      "The higher the temperature, the shorter the time",
+      "Temperature and time don’t affect each other",
+      "The higher the temperature, the longer the time needed",
+      "Only the time matters, not the temperature reached"
+    ],
+    "answer": 0,
+    "explanation": "Steam lethality depends on time at temperature with saturated steam.",
+    "optionRationales": [
+      "Correct: Higher temperatures kill microbes faster, so exposure can be shorter.",
+      "Incorrect: Time and temperature are linked: each changes how much of the other is needed.",
+      "Incorrect: That reverses the relationship.",
+      "Incorrect: Temperature matters as much as time; both set lethality."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0309",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Why is a steam sterilizer pressurized?",
+    "options": [
+      "Pressure keeps the door from leaking steam",
+      "Pressure crushes the microbes found on the instruments",
+      "Pressure removes water from the instruments",
+      "Pressure lets steam get hotter than boiling"
+    ],
+    "answer": 3,
+    "explanation": "Pressure is the means to reach sterilizing temperatures.",
+    "optionRationales": [
+      "Incorrect: Door seals do that.",
+      "Incorrect: Pressure itself doesn’t crush microbes.",
+      "Incorrect: Drying is a separate phase.",
+      "Correct: Under pressure, steam reaches 250–275 °F, which kills spores."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0310",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "Why does saturated steam kill microbes so effectively?",
+    "options": [
+      "It contains chemicals that react with microbial cell walls",
+      "It is colder than the air, so it freezes the microbes on contact",
+      "When it condenses on items it releases a lot of heat and moisture",
+      "It dries items so quickly that microbes can’t survive"
+    ],
+    "answer": 2,
+    "explanation": "Saturated steam + condensation = rapid heat transfer and protein coagulation.",
+    "optionRationales": [
+      "Incorrect: Steam has no added chemicals.",
+      "Incorrect: Steam is hot; it kills by heat, not by freezing.",
+      "Correct: Condensing steam gives up latent heat rapidly and the moisture helps coagulate proteins.",
+      "Incorrect: Moist heat, not drying, is lethal."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0311",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "How should packs be placed in a steam sterilizer?",
+    "options": [
+      "Stacked flat in tall piles on the top shelf",
+      "Pressed against the walls for faster heating",
+      "Packed tightly so as many as possible fit inside the chamber",
+      "With space around them, not touching the walls"
+    ],
+    "answer": 3,
+    "explanation": "Load for steam circulation and condensate drainage.",
+    "optionRationales": [
+      "Incorrect: Tall flat stacks trap air.",
+      "Incorrect: Contact with walls can cause wet or uneven packs.",
+      "Incorrect: Overloading blocks steam.",
+      "Correct: Space lets steam circulate and air escape."
+    ],
+    "reference": "AAMI ST79, loading"
+  },
+  {
+    "id": "EQP-Q-0312",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "How are textile (linen) packs positioned in a mixed steam load?",
+    "options": [
+      "Flat, on the lowest shelf",
+      "Rolled up tightly in a wire basket",
+      "On edge, on the upper shelves",
+      "Under the heavy metal trays"
+    ],
+    "answer": 2,
+    "explanation": "Mixed loads: textiles on top, metal trays below.",
+    "optionRationales": [
+      "Incorrect: Flat on the bottom can catch condensate.",
+      "Incorrect: Rolling tightly blocks steam.",
+      "Correct: Textiles on edge on upper shelves allow steam penetration and keep condensate from metal trays off them.",
+      "Incorrect: Under metal they get wet."
+    ],
+    "reference": "AAMI ST79, loading"
+  },
+  {
+    "id": "EQP-Q-0313",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "How should basins and other items that can hold water be placed in a steam load?",
+    "options": [
+      "Filled with water to help the steam penetrate",
+      "Upside down, stacked tightly without spacers",
+      "On edge or tilted so condensate can drain",
+      "Upright so they can collect the condensate"
+    ],
+    "answer": 2,
+    "explanation": "Position concave items so condensate drains and air escapes.",
+    "optionRationales": [
+      "Incorrect: Water blocks steam contact.",
+      "Incorrect: Tight stacking traps air and moisture.",
+      "Correct: Positioning items so water drains out prevents wet packs and pooled water.",
+      "Incorrect: Collecting condensate causes wet packs."
+    ],
+    "reference": "AAMI ST79, loading"
+  },
+  {
+    "id": "EQP-Q-0314",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Which daily care helps a steam sterilizer work properly?",
+    "options": [
+      "Cleaning debris from the drain strainer",
+      "Leaving the door open during cycles",
+      "Oiling the inside of the chamber walls",
+      "Filling the chamber with water overnight to soak it"
+    ],
+    "answer": 0,
+    "explanation": "Clean drain strainers and follow the maker’s maintenance schedule.",
+    "optionRationales": [
+      "Correct: A clogged drain screen can trap air and cause wet packs or failures.",
+      "Incorrect: The door must seal during cycles.",
+      "Incorrect: Oil would contaminate loads.",
+      "Incorrect: Standing water isn’t care."
+    ],
+    "reference": "AAMI ST79, sterilizer maintenance"
+  },
+  {
+    "id": "EQP-Q-0315",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "Which test checks a prevacuum sterilizer chamber for air leaks, often weekly?",
+    "options": [
+      "The vacuum (air) leak test",
+      "The incubator control test",
+      "The class 1 indicator tape",
+      "The ATP cleaning test"
+    ],
+    "answer": 0,
+    "explanation": "Prevacuum sterilizers: daily Bowie-Dick and periodic leak tests per the maker.",
+    "optionRationales": [
+      "Correct: The leak test checks that the chamber holds vacuum; leaks let air in and stop steam penetration.",
+      "Incorrect: The incubator control checks BIs.",
+      "Incorrect: Tape shows exposure only.",
+      "Incorrect: ATP tests cleaning."
+    ],
+    "reference": "AAMI ST79, sterilizer testing"
+  },
+  {
+    "id": "EQP-Q-0316",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "Why are liquids not sterilized in a standard instrument steam cycle?",
+    "options": [
+      "Liquids turn into steam and disappear completely during the cycle",
+      "Liquids stop the chamber from reaching any pressure",
+      "Liquids are always sterile when they arrive",
+      "Fast exhaust can make liquid boil over or burst its container"
+    ],
+    "answer": 3,
+    "explanation": "Liquid cycles are specialized; OR solutions come commercially sterile.",
+    "optionRationales": [
+      "Incorrect: They don’t disappear.",
+      "Incorrect: Pressure is still reached.",
+      "Incorrect: Not all liquids are sterile.",
+      "Correct: Liquids need special slow-exhaust cycles; standard cycles risk boiling over and bursting."
+    ],
+    "reference": "AAMI ST79, steam cycles"
+  },
+  {
+    "id": "EQP-Q-0317",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "After a steam sterilizer has a major repair, what is done before it is used for patient items?",
+    "options": [
+      "A single cycle with indicator tape on the door",
+      "One wet pack test using a towel and basin",
+      "Requalification testing, such as three negative BI runs",
+      "Nothing, as long as the repair company signs off on the work"
+    ],
+    "answer": 2,
+    "explanation": "Requalify sterilizers after installation, relocation, major repairs or process failures.",
+    "optionRationales": [
+      "Incorrect: Tape alone proves nothing.",
+      "Incorrect: That isn’t a validation test.",
+      "Correct: After installation, relocation or major repair, sterilizers are requalified (BI PCD runs, plus Bowie-Dick tests for prevacuum).",
+      "Incorrect: Testing is required."
+    ],
+    "reference": "AAMI ST79, qualification testing"
+  },
+  {
+    "id": "EQP-Q-0318",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "The sterilizer door is opened by mistake partway through a cycle. What happens to the load?",
+    "options": [
+      "It isn’t sterile and must be reprocessed",
+      "It is sterile if half the time had passed",
+      "It is sterile if the tape changed color",
+      "It is used at once, before it cools"
+    ],
+    "answer": 0,
+    "explanation": "Any interrupted or failed cycle: load is not sterile.",
+    "optionRationales": [
+      "Correct: An interrupted cycle can’t be considered sterile.",
+      "Incorrect: Partial time doesn’t count.",
+      "Incorrect: Tape doesn’t prove sterility.",
+      "Incorrect: It must be reprocessed."
+    ],
+    "reference": "AAMI ST79, load release"
+  },
+  {
+    "id": "EQP-Q-0319",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Why do rigid sterilization containers often need longer dry times?",
+    "options": [
+      "Metal and dense contents hold condensate longer",
+      "The lids are made of paper, which soaks up water",
+      "The containers are lighter than wrapped trays",
+      "The filters let in extra water from the chamber"
+    ],
+    "answer": 0,
+    "explanation": "Follow container IFUs for cycle and dry times.",
+    "optionRationales": [
+      "Correct: Dense metal containers and contents cool and drain slowly, so more drying time may be needed per IFU.",
+      "Incorrect: Lids are metal or polymer.",
+      "Incorrect: They are often heavier.",
+      "Incorrect: Filters let steam in, not extra water."
+    ],
+    "reference": "AAMI ST79, rigid containers"
+  },
+  {
+    "id": "EQP-Q-0320",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "According to AAMI, what are typical maximum dimensions for a linen (textile) pack for steam?",
+    "options": [
+      "About 24 × 24 × 36 inches and 40 pounds",
+      "About 12 × 12 × 20 inches and 12 pounds",
+      "About 6 × 6 × 6 inches and 1 pound",
+      "There are no size limits for linen packs"
+    ],
+    "answer": 1,
+    "explanation": "Pack size and density affect steam penetration.",
+    "optionRationales": [
+      "Incorrect: That is far too large.",
+      "Correct: Large, dense packs resist steam penetration, so size and weight are limited.",
+      "Incorrect: That is much smaller than needed.",
+      "Incorrect: AAMI does set size and weight limits so steam can penetrate."
+    ],
+    "reference": "AAMI ST79, packaging"
+  },
+  {
+    "id": "EQP-Q-0321",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Why is the quality of the water used to make steam important?",
+    "options": [
+      "Impurities can stain or corrode instruments",
+      "Pure water makes the steam too hot to use",
+      "Hard water sterilizes faster than soft water",
+      "Water quality only matters for the dry phase"
+    ],
+    "answer": 0,
+    "explanation": "Steam and water quality affect instrument life and sterilization.",
+    "optionRationales": [
+      "Correct: Contaminants in steam deposit on instruments, causing stains and corrosion.",
+      "Incorrect: Purity doesn’t make steam too hot.",
+      "Incorrect: Hardness doesn’t speed sterilization.",
+      "Incorrect: It matters throughout the cycle."
+    ],
+    "reference": "AAMI ST79, steam quality"
+  },
+  {
+    "id": "EQP-Q-0322",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "What are the three types of sterilization monitoring?",
+    "options": [
+      "Physical, chemical and biological",
+      "Daily, weekly and monthly",
+      "Visual, verbal and written",
+      "Thermal, electrical and optical checks"
+    ],
+    "answer": 0,
+    "explanation": "Monitoring: physical (time, temp, pressure), chemical (indicators), biological (spores).",
+    "optionRationales": [
+      "Correct: Each load is monitored by physical readouts, chemical indicators and periodic biological indicators.",
+      "Incorrect: Those are frequencies.",
+      "Incorrect: Those aren’t monitoring types.",
+      "Incorrect: Those aren’t the categories."
+    ],
+    "reference": "AAMI ST79, sterilization monitoring"
+  },
+  {
+    "id": "EQP-Q-0323",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "What should staff do with the physical cycle printout at the end of each load?",
+    "options": [
+      "File it unread, since the machine checks itself",
+      "Give it to the surgeon with the instrument tray",
+      "Review it to confirm the parameters, then initial it",
+      "Throw it away if all of the chemical indicators changed color"
+    ],
+    "answer": 2,
+    "explanation": "Verify each cycle’s physical parameters before releasing the load.",
+    "optionRationales": [
+      "Incorrect: Records must be reviewed.",
+      "Incorrect: The surgeon doesn’t receive it.",
+      "Correct: A qualified person reviews and verifies each cycle record before release.",
+      "Incorrect: CIs don’t replace physical monitoring."
+    ],
+    "reference": "AAMI ST79, load release"
+  },
+  {
+    "id": "EQP-Q-0324",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Which chemical indicator class responds to only one critical variable, such as temperature?",
+    "options": [
+      "Class 5 (integrating)",
+      "Class 3 (single-variable)",
+      "Class 1 (process indicator)",
+      "Class 6 (emulating)"
+    ],
+    "answer": 1,
+    "explanation": "CI classes 1–6: process, specific-test (BD), single-variable, multivariable, integrating, emulating.",
+    "optionRationales": [
+      "Incorrect: Class 5 responds to all critical variables.",
+      "Correct: Class 3 indicators respond to a single critical variable.",
+      "Incorrect: Class 1 only shows exposure to the process.",
+      "Incorrect: Class 6 is cycle-specific to all variables."
+    ],
+    "reference": "AAMI ST79, chemical indicators"
+  },
+  {
+    "id": "EQP-Q-0325",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "What is a Class 6 (emulating) chemical indicator?",
+    "options": [
+      "An external tape that only shows a pack was processed",
+      "A vial of live spores that is incubated after the cycle",
+      "An indicator designed for one specific cycle’s settings",
+      "A test sheet for air removal in an empty prevacuum chamber each day"
+    ],
+    "answer": 2,
+    "explanation": "Class 6 emulating indicators are cycle-specific; Class 5 integrate across a range.",
+    "optionRationales": [
+      "Incorrect: That is Class 1.",
+      "Incorrect: That is a biological indicator.",
+      "Correct: Class 6 indicators react to all critical variables of a specified cycle.",
+      "Incorrect: That is the Bowie-Dick (Class 2)."
+    ],
+    "reference": "AAMI ST79, chemical indicators"
+  },
+  {
+    "id": "EQP-Q-0326",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Can chemical indicators replace biological indicators?",
+    "options": [
+      "Yes; Class 1 tape proves the items are sterile",
+      "Yes; any internal indicator is a full substitute for a BI",
+      "No; chemical indicators are never used at all",
+      "No; only BIs show that spores were killed"
+    ],
+    "answer": 3,
+    "explanation": "Use CIs in every package, BIs routinely and with every implant load.",
+    "optionRationales": [
+      "Incorrect: Tape shows exposure only.",
+      "Incorrect: CIs don’t replace BIs.",
+      "Incorrect: CIs are used in every package.",
+      "Correct: CIs show conditions were met; BIs show lethality to resistant spores."
+    ],
+    "reference": "AAMI ST79, sterilization monitoring"
+  },
+  {
+    "id": "EQP-Q-0327",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "Which test gives the most direct proof that a cycle killed microorganisms?",
+    "options": [
+      "A biological indicator",
+      "External indicator tape",
+      "The physical cycle printout",
+      "A Bowie-Dick test sheet"
+    ],
+    "answer": 0,
+    "explanation": "BIs are the only monitor that directly tests lethality.",
+    "optionRationales": [
+      "Correct: Only a BI shows that highly resistant spores were killed.",
+      "Incorrect: Tape shows exposure.",
+      "Incorrect: The printout shows parameters.",
+      "Incorrect: Bowie-Dick shows air removal."
+    ],
+    "reference": "AAMI ST79, biological indicators"
+  },
+  {
+    "id": "EQP-Q-0328",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Where is a BI test pack (PCD) usually placed in a full steam load?",
+    "options": [
+      "Inside the incubator, before the cycle has started",
+      "Outside the chamber, on the loading cart",
+      "On the top shelf, in the middle of the chamber",
+      "On the bottom shelf, near the drain"
+    ],
+    "answer": 3,
+    "explanation": "Place the PCD in the most challenging location (often front, bottom, over the drain).",
+    "optionRationales": [
+      "Incorrect: BIs are incubated after the cycle.",
+      "Incorrect: Outside the chamber it isn’t exposed.",
+      "Incorrect: The top shelf isn’t the challenge location.",
+      "Correct: The coolest, hardest-to-sterilize spot is usually low, near the drain, per the maker."
+    ],
+    "reference": "AAMI ST79, biological indicators"
+  },
+  {
+    "id": "EQP-Q-0329",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "How is a self-contained biological indicator activated after the cycle?",
+    "options": [
+      "It is placed back in the sterilizer for a second cycle",
+      "Its inner ampule is crushed so spores meet the medium",
+      "It is opened and the spore strip is rinsed in saline",
+      "It is shaken hard and read at once, without any incubation"
+    ],
+    "answer": 1,
+    "explanation": "Self-contained BIs: crush, incubate at the right temperature, read at the specified time.",
+    "optionRationales": [
+      "Incorrect: A second cycle isn’t the method.",
+      "Correct: Crushing the ampule mixes spores with medium; then the vial is incubated.",
+      "Incorrect: Self-contained BIs aren’t opened.",
+      "Incorrect: It needs incubation."
+    ],
+    "reference": "AAMI ST79, biological indicators"
+  },
+  {
+    "id": "EQP-Q-0330",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "At about what temperature are steam BIs (Geobacillus stearothermophilus) incubated?",
+    "options": [
+      "About 55–60 °C (131–140 °F)",
+      "About 4 °C (39 °F) in a refrigerator",
+      "About 35–37 °C (95–99 °F)",
+      "About 121 °C (250 °F) in a sterilizer"
+    ],
+    "answer": 0,
+    "explanation": "Incubate BIs at the temperature on the label for the organism.",
+    "optionRationales": [
+      "Correct: G. stearothermophilus grows best at about 55–60 °C.",
+      "Incorrect: Refrigeration stops growth.",
+      "Incorrect: 35–37 °C is used for B. atrophaeus (EtO, dry heat).",
+      "Incorrect: 121 °C would kill the spores."
+    ],
+    "reference": "AAMI ST79, biological indicators"
+  },
+  {
+    "id": "EQP-Q-0331",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "How do rapid-readout biological indicators give results in hours instead of days?",
+    "options": [
+      "They are read before the cycle begins",
+      "They use a much stronger sterilization cycle",
+      "They are tested directly on the patient’s skin",
+      "They detect a spore enzyme by fluorescence"
+    ],
+    "answer": 3,
+    "explanation": "Rapid-readout BIs shorten time to results, helping implant load release.",
+    "optionRationales": [
+      "Incorrect: They are read after incubation.",
+      "Incorrect: The cycle is the same.",
+      "Incorrect: BIs aren’t tested on patients.",
+      "Correct: Rapid BIs detect enzyme activity linked to surviving spores using fluorescence."
+    ],
+    "reference": "AAMI ST79, biological indicators"
+  },
+  {
+    "id": "EQP-Q-0332",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "After incubation, what does a positive self-contained steam BI usually show?",
+    "options": [
+      "A clear liquid that has turned completely solid inside",
+      "A color change in the medium, from growth",
+      "No change at all in the medium or the vial",
+      "A melted vial cap from the high temperature"
+    ],
+    "answer": 1,
+    "explanation": "Positive BI → failure: quarantine and recall per policy.",
+    "optionRationales": [
+      "Incorrect: Solidifying isn’t the reading.",
+      "Correct: Spore growth changes the medium’s color (e.g. purple to yellow).",
+      "Incorrect: No change means negative.",
+      "Incorrect: Melting isn’t the reading."
+    ],
+    "reference": "AAMI ST79, biological indicators"
+  },
+  {
+    "id": "EQP-Q-0333",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "How are biological indicators stored?",
+    "options": [
+      "As the maker directs, not used past expiry",
+      "In the OR freezer to keep all the spores alive",
+      "In the sterilizer chamber between cycles",
+      "On the scrub sink to keep them close by"
+    ],
+    "answer": 0,
+    "explanation": "Store and use biological indicators as their label directs, before expiry.",
+    "optionRationales": [
+      "Correct: Storage conditions and expiry affect BI reliability.",
+      "Incorrect: Freezing may damage them.",
+      "Incorrect: Heat would kill the spores.",
+      "Incorrect: Scrub sinks are wet areas."
+    ],
+    "reference": "AAMI ST79, biological indicators"
+  },
+  {
+    "id": "EQP-Q-0334",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "Where are BI results recorded?",
+    "options": [
+      "On the patient’s armband",
+      "On the surgeon’s preference card",
+      "Nowhere, if the result is negative",
+      "In the sterilizer load records"
+    ],
+    "answer": 3,
+    "explanation": "Keep sterilization records per policy and regulation.",
+    "optionRationales": [
+      "Incorrect: Armbands don’t record this.",
+      "Incorrect: Cards don’t record this.",
+      "Incorrect: All results are recorded.",
+      "Correct: BI results are logged with the load for traceability."
+    ],
+    "reference": "AAMI ST79, documentation"
+  },
+  {
+    "id": "EQP-Q-0335",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "A load is recalled after a positive BI, and some items were already used on patients. What should happen?",
+    "options": [
+      "Do nothing more, since the items were already used",
+      "Notify infection prevention and the surgeons",
+      "Tell only the sterile processing staff on duty",
+      "Resterilize the used items and close the case without notifying anyone"
+    ],
+    "answer": 1,
+    "explanation": "Recall: retrieve unused items, identify patients, notify, investigate.",
+    "optionRationales": [
+      "Incorrect: Follow-up is required.",
+      "Correct: Recall procedures include notifying infection prevention, surgeons and administration to evaluate exposed patients.",
+      "Incorrect: Others must be told.",
+      "Incorrect: Resterilizing doesn’t help exposed patients."
+    ],
+    "reference": "AAMI ST79, recalls"
+  },
+  {
+    "id": "EQP-Q-0336",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "Which microorganisms are generally the most resistant to sterilization (apart from prions)?",
+    "options": [
+      "Yeasts",
+      "Bacterial spores",
+      "Enveloped viruses",
+      "Vegetative bacteria"
+    ],
+    "answer": 1,
+    "explanation": "Resistance (high to low): prions > spores > mycobacteria > non-enveloped viruses > fungi > vegetative bacteria > enveloped viruses.",
+    "optionRationales": [
+      "Incorrect: Yeasts are less resistant than spores.",
+      "Correct: Bacterial spores are the hardest to kill, which is why they are used in BIs.",
+      "Incorrect: Enveloped viruses are the easiest.",
+      "Incorrect: Vegetative bacteria are easier to kill."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, microbial resistance"
+  },
+  {
+    "id": "EQP-Q-0337",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "What does a sterility assurance level (SAL) of 10⁻⁶ mean?",
+    "options": [
+      "Items must be sterilized six times before use",
+      "The item stays sterile for six months on the storage shelf",
+      "Six organisms are allowed to survive on each item",
+      "A one-in-a-million chance that an organism survives"
+    ],
+    "answer": 3,
+    "explanation": "Sterile devices are processed to an SAL of 10⁻⁶.",
+    "optionRationales": [
+      "Incorrect: It isn’t a number of cycles.",
+      "Incorrect: It isn’t shelf life.",
+      "Incorrect: Survivors aren’t allowed.",
+      "Correct: SAL 10⁻⁶ is the probability standard for sterile medical devices."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, sterilization"
+  },
+  {
+    "id": "EQP-Q-0338",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "Instruments used on a patient with suspected prion disease (CJD) are to be reused. Which steam approach is recommended by guidance such as CDC/WHO?",
+    "options": [
+      "A standard 4-minute prevacuum cycle, the same as any other set",
+      "A low-temperature hydrogen peroxide cycle only",
+      "A standard gravity cycle repeated twice in a row",
+      "Extended high-temperature steam, e.g. 134 °C for 18 minutes"
+    ],
+    "answer": 3,
+    "explanation": "Prions: follow facility policy; often single-use or special extended cycles.",
+    "optionRationales": [
+      "Incorrect: Standard cycles aren’t enough.",
+      "Incorrect: Low-temperature methods aren’t recommended for prions.",
+      "Incorrect: Repeating standard cycles isn’t the method.",
+      "Correct: Prions resist standard sterilization; special cleaning and extended high-temperature cycles (or disposal) are used."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, prion reprocessing"
+  },
+  {
+    "id": "EQP-Q-0339",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Which agency clears sterilizers, indicators and packaging for sale in the US?",
+    "options": [
+      "OSHA",
+      "The FDA",
+      "The CDC",
+      "The Joint Commission"
+    ],
+    "answer": 1,
+    "explanation": "FDA (devices), EPA (chemicals and emissions), OSHA (workers), CDC (guidelines), AAMI (standards).",
+    "optionRationales": [
+      "Incorrect: OSHA protects workers.",
+      "Correct: The FDA regulates sterilizers and indicators as medical devices.",
+      "Incorrect: The CDC issues guidelines.",
+      "Incorrect: The Joint Commission accredits facilities."
+    ],
+    "reference": "AAMI ST79, regulation"
+  },
+  {
+    "id": "EQP-Q-0340",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "Which organization publishes the ST79 standard for steam sterilization in health care?",
+    "options": [
+      "AORN",
+      "AAMI",
+      "EPA",
+      "AST"
+    ],
+    "answer": 1,
+    "explanation": "AAMI ST79 is the main US steam sterilization standard.",
+    "optionRationales": [
+      "Incorrect: AORN publishes perioperative guidelines.",
+      "Correct: The Association for the Advancement of Medical Instrumentation publishes ST79.",
+      "Incorrect: The EPA regulates chemicals.",
+      "Incorrect: AST publishes standards for surgical technologists."
+    ],
+    "reference": "AAMI ST79, scope"
+  },
+  {
+    "id": "EQP-Q-0341",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "What should be documented each time IUSS is used?",
+    "options": [
+      "Only the time of day that the cycle was started",
+      "The item, cycle, monitor results, patient and reason",
+      "Only the name of the scrub who carried the item",
+      "Nothing, since IUSS items are always used at once"
+    ],
+    "answer": 1,
+    "explanation": "IUSS: document cycle details, monitors and the patient.",
+    "optionRationales": [
+      "Incorrect: More detail is needed.",
+      "Correct: IUSS records link the load to the patient for traceability.",
+      "Incorrect: More detail is needed.",
+      "Incorrect: Documentation is required."
+    ],
+    "reference": "AAMI ST79, immediate-use steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0342",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Why shouldn’t IUSS be used to make up for a lack of instrument inventory?",
+    "options": [
+      "It is not allowed by any guideline in any situation",
+      "It always damages instruments after a single cycle",
+      "It is for urgent needs, not routine processing",
+      "It is too slow to use for a busy operating room schedule"
+    ],
+    "answer": 2,
+    "explanation": "Buy enough instruments; reserve IUSS for urgent needs.",
+    "optionRationales": [
+      "Incorrect: It is allowed when appropriate.",
+      "Incorrect: It doesn’t always damage instruments.",
+      "Correct: IUSS is for urgent situations; using it for convenience or short inventory raises risk.",
+      "Incorrect: It is fast, which is the temptation."
+    ],
+    "reference": "AAMI ST79, immediate-use steam sterilization"
+  },
+  {
+    "id": "EQP-Q-0343",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "Sterility of an item depends on several factors. Which list is correct?",
+    "options": [
+      "The color of the wrap and the weight of the tray",
+      "Cleaning, packaging, the cycle, storage and handling",
+      "Only the length of the sterilization cycle",
+      "The surgeon, the room and the time of day that it is used"
+    ],
+    "answer": 1,
+    "explanation": "Event-related sterility relies on correct processing, storage and handling.",
+    "optionRationales": [
+      "Incorrect: These aren’t the factors.",
+      "Correct: Every step from cleaning to handling affects whether an item is sterile.",
+      "Incorrect: The cycle alone isn’t enough.",
+      "Incorrect: These aren’t the factors."
+    ],
+    "reference": "AAMI ST79, sterilization process"
+  },
+  {
+    "id": "EQP-Q-0344",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "What is a typical ethylene oxide aeration time at 122 °F (50 °C)?",
+    "options": [
+      "About 1 hour",
+      "About 12 minutes",
+      "About 12 hours",
+      "About 7 days"
+    ],
+    "answer": 2,
+    "explanation": "EtO aeration times depend on materials and temperature; follow the IFU.",
+    "optionRationales": [
+      "Incorrect: 1 hour is too short for most items.",
+      "Incorrect: 12 minutes is far too short.",
+      "Correct: Common aeration is about 12 hours at 50 °C (or 8 hours at 60 °C), per the item’s IFU.",
+      "Incorrect: 7 days is longer than typical mechanical aeration."
+    ],
+    "reference": "AAMI ST41, aeration"
+  },
+  {
+    "id": "EQP-Q-0345",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "Why must items be dry (no water droplets) before ethylene oxide sterilization?",
+    "options": [
+      "Water reacts with EtO to form ethylene glycol",
+      "Water is needed, so items must actually be wet",
+      "Water makes EtO freeze inside the sterilizer chamber",
+      "Water turns the EtO into steam that damages the items"
+    ],
+    "answer": 0,
+    "explanation": "EtO needs controlled humidity but no free water on items.",
+    "optionRationales": [
+      "Correct: Free water reacts with EtO, forming toxic residue and reducing effectiveness (though the cycle adds controlled humidity).",
+      "Incorrect: Items must be dry; humidity is added by the cycle.",
+      "Incorrect: EtO doesn’t freeze from water.",
+      "Incorrect: It doesn’t turn into steam."
+    ],
+    "reference": "AAMI ST41, preparation"
+  },
+  {
+    "id": "EQP-Q-0346",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "Which material absorbs ethylene oxide and usually needs a long aeration time?",
+    "options": [
+      "Borosilicate glass",
+      "Anodized aluminum",
+      "Polyvinyl chloride (PVC)",
+      "Stainless steel"
+    ],
+    "answer": 2,
+    "explanation": "Plastics such as PVC need longer aeration.",
+    "optionRationales": [
+      "Incorrect: Glass doesn’t absorb EtO.",
+      "Incorrect: Aluminum doesn’t absorb EtO.",
+      "Correct: PVC and some rubbers absorb EtO and release it slowly.",
+      "Incorrect: Metal doesn’t absorb EtO."
+    ],
+    "reference": "AAMI ST41, aeration"
+  },
+  {
+    "id": "EQP-Q-0347",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "What is OSHA’s permissible exposure limit for ethylene oxide as an 8-hour time-weighted average?",
+    "options": [
+      "There is no limit for EtO",
+      "50 parts per million",
+      "100 parts per million",
+      "1 part per million (ppm)"
+    ],
+    "answer": 3,
+    "explanation": "EtO: carcinogen; monitored with badges and room ventilation.",
+    "optionRationales": [
+      "Incorrect: EtO is regulated.",
+      "Incorrect: 50 ppm is far too high.",
+      "Incorrect: 100 ppm is far too high.",
+      "Correct: OSHA’s PEL for EtO is 1 ppm (8-hour TWA), with an excursion limit."
+    ],
+    "reference": "OSHA Ethylene Oxide Standard"
+  },
+  {
+    "id": "EQP-Q-0348",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Which safety measures are used in an ethylene oxide sterilization area?",
+    "options": [
+      "Wearing a surgical mask only when opening the sterilizer door",
+      "Open windows and a desk fan near the sterilizer",
+      "Dedicated exhaust and exposure monitoring",
+      "No special measures, since the gas is odorless"
+    ],
+    "answer": 2,
+    "explanation": "EtO: ventilation, monitoring, training, PPE per policy.",
+    "optionRationales": [
+      "Incorrect: Surgical masks don’t filter EtO.",
+      "Incorrect: Fans don’t provide safe ventilation.",
+      "Correct: Local exhaust, alarms and personal badge monitoring protect staff.",
+      "Incorrect: Lack of odor makes monitoring more important."
+    ],
+    "reference": "OSHA Ethylene Oxide Standard"
+  },
+  {
+    "id": "EQP-Q-0349",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "Which packaging is suitable for ethylene oxide sterilization?",
+    "options": [
+      "Gas-permeable materials, such as pouches",
+      "Closed plastic bags with no gas-permeable side",
+      "Sealed glass jars with screw-on metal lids on them",
+      "Aluminum foil wrapped tightly around the item"
+    ],
+    "answer": 0,
+    "explanation": "Packaging must be compatible with the sterilant.",
+    "optionRationales": [
+      "Correct: EtO must pass through the packaging, so it must be gas-permeable.",
+      "Incorrect: Impermeable plastic blocks gas.",
+      "Incorrect: Sealed glass blocks gas.",
+      "Incorrect: Foil blocks gas."
+    ],
+    "reference": "AAMI ST41, packaging"
+  },
+  {
+    "id": "EQP-Q-0350",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "Why are combination sterilizer-aerators preferred for ethylene oxide?",
+    "options": [
+      "Loads aren’t moved between sterilizing and aeration",
+      "They sterilize items with both steam and EtO at the same time",
+      "They remove the need for any aeration of the items",
+      "They let items be used straight out of the chamber"
+    ],
+    "answer": 0,
+    "explanation": "Minimize handling of un-aerated EtO loads.",
+    "optionRationales": [
+      "Correct: Aerating in the same chamber avoids moving gassed loads and exposing staff.",
+      "Incorrect: They don’t use steam.",
+      "Incorrect: Aeration still happens.",
+      "Incorrect: Items still need full aeration."
+    ],
+    "reference": "AAMI ST41, equipment"
+  },
+  {
+    "id": "EQP-Q-0351",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "At about what temperature range does ethylene oxide sterilization work?",
+    "options": [
+      "Below 32 °F (0 °C)",
+      "About 250–275 °F (121–135 °C)",
+      "About 99–145 °F (37–63 °C)",
+      "About 320–340 °F (160–170 °C)"
+    ],
+    "answer": 2,
+    "explanation": "EtO: low temperature, long cycle, toxic; for heat- and moisture-sensitive items.",
+    "optionRationales": [
+      "Incorrect: It doesn’t work below freezing.",
+      "Incorrect: That is steam temperature.",
+      "Correct: EtO is a low-temperature process, suited to heat-sensitive items.",
+      "Incorrect: That is dry heat."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, ethylene oxide"
+  },
+  {
+    "id": "EQP-Q-0352",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "What are the main phases of an ethylene oxide cycle?",
+    "options": [
+      "Prevacuum pulses, steam exposure, exhaust and drying",
+      "Prewash, wash, thermal rinse and drying",
+      "Preconditioning, gas exposure, evacuation, air washes, aeration",
+      "Soaking, rinsing, air drying and then storage"
+    ],
+    "answer": 2,
+    "explanation": "Know the phases of each sterilization method.",
+    "optionRationales": [
+      "Incorrect: Those are steam phases.",
+      "Incorrect: Those are washer phases.",
+      "Correct: EtO cycles condition the load (humidity and heat), expose it to gas, remove gas, wash with air and aerate.",
+      "Incorrect: Those are manual HLD steps."
+    ],
+    "reference": "AAMI ST41, cycle phases"
+  },
+  {
+    "id": "EQP-Q-0353",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "How should ethylene oxide cartridges be stored?",
+    "options": [
+      "In a staff break room refrigerator",
+      "Next to the steam sterilizer to keep them warm",
+      "In the OR supply room along with the sterile drapes",
+      "In a ventilated, approved flammable storage area"
+    ],
+    "answer": 3,
+    "explanation": "Store sterilant chemicals per the SDS and fire codes.",
+    "optionRationales": [
+      "Incorrect: Never with food.",
+      "Incorrect: Heat sources are a hazard.",
+      "Incorrect: Not with clinical supplies.",
+      "Correct: EtO is flammable and toxic, so cartridges are stored per fire and safety codes."
+    ],
+    "reference": "OSHA Ethylene Oxide Standard"
+  },
+  {
+    "id": "EQP-Q-0354",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "What is an advantage of hydrogen peroxide gas plasma compared with ethylene oxide?",
+    "options": [
+      "It can sterilize liquids",
+      "No aeration time is needed",
+      "It works on paper and linen",
+      "It needs no packaging at all"
+    ],
+    "answer": 1,
+    "explanation": "H₂O₂ plasma: short cycle, no aeration, but material and lumen limits.",
+    "optionRationales": [
+      "Incorrect: Liquids can’t be processed.",
+      "Correct: H₂O₂ plasma leaves water and oxygen, so items can be used without aeration.",
+      "Incorrect: Cellulose is incompatible.",
+      "Incorrect: Items are packaged in compatible materials."
+    ],
+    "reference": "AAMI ST58, hydrogen peroxide"
+  },
+  {
+    "id": "EQP-Q-0355",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Why are gloves worn when handling hydrogen peroxide sterilant cassettes?",
+    "options": [
+      "Concentrated hydrogen peroxide can burn the skin",
+      "The cassette is sterile and must be kept sterile",
+      "The cassette is radioactive until it is used",
+      "The gloves stop the cassette from leaking gas"
+    ],
+    "answer": 0,
+    "explanation": "Handle sterilant cassettes per the SDS with PPE.",
+    "optionRationales": [
+      "Correct: Leaking concentrated peroxide is corrosive to skin and eyes.",
+      "Incorrect: Cassettes aren’t sterile items.",
+      "Incorrect: They aren’t radioactive.",
+      "Incorrect: Gloves protect the user, not the seal."
+    ],
+    "reference": "AAMI ST58, hydrogen peroxide"
+  },
+  {
+    "id": "EQP-Q-0356",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "Can liquids or powders be processed in a hydrogen peroxide gas plasma sterilizer?",
+    "options": [
+      "Only if they are wrapped in linen",
+      "Yes, if the cycle time is doubled",
+      "No; they aren’t compatible with it",
+      "Yes, if they are in sealed glass bottles first"
+    ],
+    "answer": 2,
+    "explanation": "Hydrogen peroxide sterilization: no liquids, powders or cellulose materials.",
+    "optionRationales": [
+      "Incorrect: Linen is incompatible.",
+      "Incorrect: Doubling time doesn’t make them compatible.",
+      "Correct: Liquids and powders can’t be sterilized by H₂O₂ gas plasma.",
+      "Incorrect: Sealing prevents penetration anyway."
+    ],
+    "reference": "AAMI ST58, hydrogen peroxide"
+  },
+  {
+    "id": "EQP-Q-0357",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 1,
+    "stem": "Which packaging is typically used for hydrogen peroxide gas plasma?",
+    "options": [
+      "Paper-plastic pouches",
+      "Cotton muslin wrap",
+      "Folded linen towels",
+      "Tyvek pouches or polypropylene wrap"
+    ],
+    "answer": 3,
+    "explanation": "Low-temperature H₂O₂: non-cellulose packaging.",
+    "optionRationales": [
+      "Incorrect: Paper is cellulose.",
+      "Incorrect: Cotton is cellulose.",
+      "Incorrect: Linen is cellulose.",
+      "Correct: Non-cellulose materials such as Tyvek and polypropylene wrap are compatible."
+    ],
+    "reference": "AAMI ST58, packaging"
+  },
+  {
+    "id": "EQP-Q-0358",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "What are typical dry-heat sterilization settings?",
+    "options": [
+      "About 250 °F (121 °C) for 30 minutes",
+      "About 140 °F (60 °C) for 12 hours in all",
+      "About 270 °F (132 °C) for 4 minutes",
+      "About 320 °F (160 °C) for 2 hours"
+    ],
+    "answer": 3,
+    "explanation": "Dry heat: high temperature, long exposure, for oils and powders.",
+    "optionRationales": [
+      "Incorrect: That is a gravity steam cycle.",
+      "Incorrect: That resembles EtO aeration.",
+      "Incorrect: That is a prevacuum steam cycle.",
+      "Correct: Dry heat needs high temperatures for long times, e.g. 320 °F for 2 hours or 340 °F for 1 hour."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, dry heat"
+  },
+  {
+    "id": "EQP-Q-0359",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 3,
+    "stem": "Which organism is used in biological indicators for dry-heat sterilization?",
+    "options": [
+      "Clostridium difficile",
+      "Bacillus atrophaeus",
+      "Staphylococcus aureus",
+      "Geobacillus stearothermophilus"
+    ],
+    "answer": 1,
+    "explanation": "BI organisms: steam and H₂O₂ → G. stearothermophilus; EtO and dry heat → B. atrophaeus.",
+    "optionRationales": [
+      "Incorrect: C. diff isn’t a BI organism.",
+      "Correct: B. atrophaeus spores are the challenge organism for dry heat (and EtO).",
+      "Incorrect: Staph isn’t a spore former.",
+      "Incorrect: G. stearothermophilus is for steam and H₂O₂."
+    ],
+    "reference": "AAMI ST79, biological indicators"
+  },
+  {
+    "id": "EQP-Q-0360",
+    "category": "equipment",
+    "subtopic": "II.B.7",
+    "difficulty": 2,
+    "stem": "What is an advantage of dry heat for some instruments?",
+    "options": [
+      "It is the fastest method available to SPD",
+      "It doesn’t corrode or dull edges",
+      "It needs no monitoring at all",
+      "It works at room temperature"
+    ],
+    "answer": 1,
+    "explanation": "Dry heat: no corrosion, but slow and very hot.",
+    "optionRationales": [
+      "Incorrect: Dry heat is slow compared with steam.",
+      "Correct: Without moisture, dry heat doesn’t cause rust or dull edges.",
+      "Incorrect: Dry heat cycles still need monitoring.",
+      "Incorrect: Dry heat needs very high temperatures."
+    ],
+    "reference": "CDC Guideline for Disinfection and Sterilization, dry heat"
   }
 ]
