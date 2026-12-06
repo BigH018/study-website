@@ -22262,5 +22262,1061 @@
       "Incorrect: Moisture doesn’t enlarge it; meshing does."
     ],
     "reference": "Fuller – Surgical Technology, plastic surgery"
+  },
+  {
+    "id": "INT-Q-0988",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 1,
+    "stem": "What must go to pathology with every specimen?",
+    "options": [
+      "A completed requisition that matches the container label",
+      "A copy of the anesthesia record for the whole of the case",
+      "A photo of the specimen taken on the back table",
+      "The count sheet showing that all counts were correct"
+    ],
+    "answer": 0,
+    "explanation": "Specimen = labeled container + matching requisition.",
+    "optionRationales": [
+      "Correct: The requisition gives the pathologist the patient, specimen and clinical details, and must match the label.",
+      "Incorrect: The anesthesia record isn’t sent.",
+      "Incorrect: Photos aren’t routine.",
+      "Incorrect: The count sheet stays with the OR record."
+    ],
+    "reference": "AORN Guidelines, specimen management"
+  },
+  {
+    "id": "INT-Q-0989",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 2,
+    "stem": "When the scrub passes a specimen to the circulator, what helps prevent a labeling error?",
+    "options": [
+      "The circulator guesses the name from the procedure",
+      "The label is filled in at the end of the case",
+      "Both say the specimen name aloud and read it back",
+      "The scrub writes the label on the container lid"
+    ],
+    "answer": 2,
+    "explanation": "Specimen handoff: name it, read it back, label it immediately.",
+    "optionRationales": [
+      "Incorrect: Guessing invites error.",
+      "Incorrect: Labels are completed at once, not at the end.",
+      "Correct: Verbal confirmation with read-back between scrub and circulator ensures the right name is on the label.",
+      "Incorrect: Labels go on the container, not the lid."
+    ],
+    "reference": "AORN Guidelines, specimen management"
+  },
+  {
+    "id": "INT-Q-0990",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 2,
+    "stem": "The pathologist phones the room with a frozen section result. Who should receive it?",
+    "options": [
+      "Anyone in the room who happens to answer the phone",
+      "The scrub, who passes it on to the surgeon later",
+      "The surgeon, directly, with read-back",
+      "The anesthesia provider only"
+    ],
+    "answer": 2,
+    "explanation": "Frozen section results go directly to the surgeon, with read-back.",
+    "optionRationales": [
+      "Incorrect: Results go to the surgeon, not whoever answers.",
+      "Incorrect: Relayed results can be distorted.",
+      "Correct: The surgeon must hear the result directly (or on speaker) and confirm it, because it guides the operation.",
+      "Incorrect: Anesthesia isn’t the decision-maker for the surgical plan."
+    ],
+    "reference": "AORN Guidelines, specimen management"
+  },
+  {
+    "id": "INT-Q-0991",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 3,
+    "stem": "Tissue from a suspected gouty tophus is removed. How should it be sent so the crystals can be seen?",
+    "options": [
+      "In a culture tube filled with broth",
+      "In sterile water, sealed up tightly",
+      "Dry or in alcohol, not in formalin",
+      "In formalin, like most other tissue"
+    ],
+    "answer": 2,
+    "explanation": "Check with pathology for special specimens: gout (no formalin), stones (dry), cultures (fresh).",
+    "optionRationales": [
+      "Incorrect: Culture broth isn’t for crystal studies.",
+      "Incorrect: Water also dissolves urate crystals.",
+      "Correct: Urate crystals dissolve in aqueous formalin, so the tissue is sent fresh or in alcohol as the lab directs.",
+      "Incorrect: Formalin dissolves the crystals."
+    ],
+    "reference": "Fuller – Surgical Technology, specimen care"
+  },
+  {
+    "id": "INT-Q-0992",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 3,
+    "stem": "Products of conception are removed, and genetic (chromosome) studies are ordered. How is the tissue sent?",
+    "options": [
+      "In formalin, so the cells are preserved for later testing",
+      "Fresh, in sterile saline or culture medium, not formalin",
+      "Frozen solid in the OR freezer before it is sent",
+      "Dry in a sealed bag, so that it doesn’t get contaminated"
+    ],
+    "answer": 1,
+    "explanation": "Cytogenetics: fresh, sterile, no fixative.",
+    "optionRationales": [
+      "Incorrect: Formalin kills cells and prevents culture.",
+      "Correct: Chromosome studies need living cells, so the tissue is sent fresh in sterile medium.",
+      "Incorrect: Freezing in the OR isn’t the method.",
+      "Incorrect: Dry tissue dies and dries out."
+    ],
+    "reference": "Fuller – Surgical Technology, specimen care"
+  },
+  {
+    "id": "INT-Q-0993",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 3,
+    "stem": "Why are the time a breast specimen is removed and the time it goes into formalin recorded?",
+    "options": [
+      "Pathology charges more for specimens that arrive late in the day",
+      "The surgeon needs the times to complete the operative note",
+      "Delays before fixation can affect hormone receptor test results",
+      "Formalin loses its strength if it is opened for too long"
+    ],
+    "answer": 2,
+    "explanation": "Breast cancer specimens: record removal and fixation times; aim for prompt fixation.",
+    "optionRationales": [
+      "Incorrect: Billing isn’t the reason.",
+      "Incorrect: The times are for specimen quality, not the op note.",
+      "Correct: Cold ischemia time affects ER/PR and HER2 testing accuracy, so it is kept short and documented.",
+      "Incorrect: Formalin strength isn’t the issue here."
+    ],
+    "reference": "AORN Guidelines, specimen management"
+  },
+  {
+    "id": "INT-Q-0994",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 2,
+    "stem": "About how much formalin should cover a tissue specimen?",
+    "options": [
+      "Just enough to wet the bottom surface",
+      "Equal to the specimen’s own volume",
+      "About 10 times the specimen’s volume",
+      "Twice the specimen’s volume at most"
+    ],
+    "answer": 2,
+    "explanation": "Formalin to tissue ≈ 10:1 for proper fixation.",
+    "optionRationales": [
+      "Incorrect: Too little leaves parts unfixed.",
+      "Incorrect: Equal volume isn’t enough.",
+      "Correct: A formalin-to-tissue ratio of about 10:1 lets the fixative penetrate properly.",
+      "Incorrect: Twice isn’t enough."
+    ],
+    "reference": "Fuller – Surgical Technology, specimen care"
+  },
+  {
+    "id": "INT-Q-0995",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 3,
+    "stem": "Tissue is removed from a patient with suspected Creutzfeldt-Jakob disease. What should be done?",
+    "options": [
+      "Notify pathology in advance and follow special handling",
+      "Rinse it with bleach before sending it to pathology",
+      "Put it in the regular formalin bin with others",
+      "Handle it like any routine specimen with no extra steps"
+    ],
+    "answer": 0,
+    "explanation": "Suspected CJD: special specimen and instrument handling per policy.",
+    "optionRationales": [
+      "Correct: Prion disease needs special precautions for specimens and instruments; the lab must be told.",
+      "Incorrect: Bleach would destroy the specimen.",
+      "Incorrect: It is kept separate and identified.",
+      "Incorrect: Routine handling risks exposure."
+    ],
+    "reference": "AORN Guidelines, specimen management"
+  },
+  {
+    "id": "INT-Q-0996",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 2,
+    "stem": "Formalin spills on the floor of the substerile room. What should be done?",
+    "options": [
+      "Wipe it up with a dry towel and throw it in the regular trash",
+      "Leave it to evaporate, since it is only a small amount",
+      "Use the formalin spill kit with proper PPE and ventilation",
+      "Dilute it with water and mop it into the floor drain"
+    ],
+    "answer": 2,
+    "explanation": "Formalin: closed containers, ventilation, spill kits, PPE.",
+    "optionRationales": [
+      "Incorrect: A dry towel spreads it and exposes staff.",
+      "Incorrect: Evaporation releases fumes.",
+      "Correct: Formalin is toxic and a carcinogen; spill kits, PPE and ventilation are used.",
+      "Incorrect: It isn’t poured down drains without treatment per policy."
+    ],
+    "reference": "OSHA, formaldehyde standard"
+  },
+  {
+    "id": "INT-Q-0997",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 2,
+    "stem": "The surgeon sends tissue for culture. What is it placed in?",
+    "options": [
+      "A container of 10% buffered formalin",
+      "A sponge, folded and handed to the circulator",
+      "A container with 95% alcohol added",
+      "A sterile container without preservative"
+    ],
+    "answer": 3,
+    "explanation": "Culture specimens: sterile container, no preservative, sent promptly.",
+    "optionRationales": [
+      "Incorrect: Formalin kills organisms.",
+      "Incorrect: Sponges aren’t specimen containers.",
+      "Incorrect: Alcohol kills organisms.",
+      "Correct: Preservatives kill microbes, so culture tissue goes in a sterile container (with a little saline if directed)."
+    ],
+    "reference": "Fuller – Surgical Technology, specimen care"
+  },
+  {
+    "id": "INT-Q-0998",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 1,
+    "stem": "Where are specimens documented by the circulator?",
+    "options": [
+      "In the intraop record",
+      "On the instrument tray",
+      "On the surgeon’s card",
+      "On the count board"
+    ],
+    "answer": 0,
+    "explanation": "Document every specimen in the intraoperative record.",
+    "optionRationales": [
+      "Correct: Each specimen is recorded in the intraoperative record.",
+      "Incorrect: Trays aren’t records.",
+      "Incorrect: The card is for preferences.",
+      "Incorrect: The count board tracks counts."
+    ],
+    "reference": "AORN Guidelines, perioperative documentation"
+  },
+  {
+    "id": "INT-Q-0999",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 3,
+    "stem": "A muscle biopsy is taken for neuromuscular studies. How is it usually handled?",
+    "options": [
+      "In formalin straight away to stop any breakdown",
+      "Soaked in a basin of saline until the end of the case",
+      "Dry in a sealed bag with an ice pack inside",
+      "On saline-moistened gauze, not soaked, sent at once"
+    ],
+    "answer": 3,
+    "explanation": "Muscle biopsy: slightly moist gauze, fresh, sent immediately.",
+    "optionRationales": [
+      "Incorrect: Formalin may prevent some special studies.",
+      "Incorrect: Soaking damages the fibers.",
+      "Incorrect: Drying damages the tissue.",
+      "Correct: Muscle for special studies is kept just moist and sent fresh immediately; soaking causes artifacts."
+    ],
+    "reference": "Fuller – Surgical Technology, specimen care"
+  },
+  {
+    "id": "INT-Q-1000",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 2,
+    "stem": "How is the requisition packed with a specimen in its transport bag?",
+    "options": [
+      "Wrapped around the container and taped on securely",
+      "In a separate outer pocket, away from the specimen",
+      "Inside the bag, touching the wet container",
+      "Inside the container, floating in the formalin with the tissue"
+    ],
+    "answer": 1,
+    "explanation": "Specimen bags: specimen in the sealed compartment, paperwork in the outer pocket.",
+    "optionRationales": [
+      "Incorrect: Wrapping it on can expose it to leaks.",
+      "Correct: Keeping paperwork separate stops it being contaminated by leaks.",
+      "Incorrect: It could be soaked by leaks.",
+      "Incorrect: Paper in formalin is destroyed and contaminated."
+    ],
+    "reference": "AORN Guidelines, specimen management"
+  },
+  {
+    "id": "INT-Q-1001",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 1,
+    "stem": "Who is usually responsible for labeling and sending the specimen after it leaves the field?",
+    "options": [
+      "The circulator",
+      "The anesthetist",
+      "The scrub",
+      "The surgeon"
+    ],
+    "answer": 0,
+    "explanation": "Scrub: protect and pass. Circulator: label, document, send.",
+    "optionRationales": [
+      "Correct: The circulator labels, documents and sends specimens.",
+      "Incorrect: Anesthesia doesn’t handle specimens.",
+      "Incorrect: The scrub passes it off and confirms the name.",
+      "Incorrect: The surgeon identifies it."
+    ],
+    "reference": "AORN Guidelines, specimen management"
+  },
+  {
+    "id": "INT-Q-1002",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 2,
+    "stem": "A fresh specimen can’t be taken to pathology right away. What is the usual practice?",
+    "options": [
+      "Put it in the blanket warmer",
+      "Leave it in the OR until morning",
+      "Freeze it in the OR freezer",
+      "Refrigerate it as policy directs"
+    ],
+    "answer": 3,
+    "explanation": "Fresh specimens awaiting transport are refrigerated per policy.",
+    "optionRationales": [
+      "Incorrect: Warming speeds breakdown.",
+      "Incorrect: Room temperature lets tissue break down.",
+      "Incorrect: Freezing can damage tissue for some studies.",
+      "Correct: Refrigeration slows breakdown until the specimen can go to the lab, per policy."
+    ],
+    "reference": "AORN Guidelines, specimen management"
+  },
+  {
+    "id": "INT-Q-1003",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 3,
+    "stem": "A breast lesion was marked with a radioactive seed. After excision, what is important?",
+    "options": [
+      "Confirm the seed is in the specimen and label it as radioactive",
+      "Send the seed home with the patient as a keepsake",
+      "Remove the seed on the back table and throw it in the sharps box",
+      "Put the specimen in formalin and send it with no special label"
+    ],
+    "answer": 0,
+    "explanation": "Radioactive seed localization: verify seed in specimen, label radioactive, follow radiation safety tracking.",
+    "optionRationales": [
+      "Correct: The seed must be accounted for (specimen imaging or probe) and the specimen labeled so pathology retrieves it safely.",
+      "Incorrect: Seeds are never given to patients.",
+      "Incorrect: Seeds are tracked and returned per radiation safety rules, not thrown away.",
+      "Incorrect: Pathology must be told it contains a radioactive seed."
+    ],
+    "reference": "AORN Guidelines, specimen management"
+  },
+  {
+    "id": "INT-Q-1004",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 2,
+    "stem": "A specimen slips and falls to the floor. What should be done?",
+    "options": [
+      "Leave it on the floor until the case is completely over",
+      "Rinse it in saline and send it without any comment",
+      "Retrieve it, tell the surgeon, and send it with a note",
+      "Throw it away, since it is now contaminated and can’t be used"
+    ],
+    "answer": 2,
+    "explanation": "Dropped specimens are still sent; document the event.",
+    "optionRationales": [
+      "Incorrect: It could be lost or stepped on.",
+      "Incorrect: Hiding the event can mislead the pathologist.",
+      "Correct: A specimen is irreplaceable; it is still sent, with the event noted so pathology knows.",
+      "Incorrect: Discarding loses diagnostic tissue."
+    ],
+    "reference": "AORN Guidelines, specimen management"
+  },
+  {
+    "id": "INT-Q-1005",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 2,
+    "stem": "Where should specimen labels be completed?",
+    "options": [
+      "In the PACU, once the patient is awake",
+      "In the pathology lab, when the specimen arrives",
+      "At the nurses’ station after the case is done",
+      "In the OR, before the specimen leaves the room"
+    ],
+    "answer": 3,
+    "explanation": "Label specimens in the room, immediately.",
+    "optionRationales": [
+      "Incorrect: Labeling isn’t delayed until PACU.",
+      "Incorrect: The lab shouldn’t be guessing who it belongs to.",
+      "Incorrect: Delays cause errors.",
+      "Correct: Labeling in the room, at the time of collection, prevents mix-ups."
+    ],
+    "reference": "AORN Guidelines, specimen management"
+  },
+  {
+    "id": "INT-Q-1006",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 3,
+    "stem": "The surgeon wants tissue both cultured and examined for pathology. How is this usually handled?",
+    "options": [
+      "The surgeon divides it; one part fresh for culture, the rest in formalin",
+      "All of it goes fresh to microbiology; pathology gets none of it at all",
+      "All of it goes in formalin; the lab cultures part of it later on in the lab",
+      "It is sent on a sponge so that both labs can sample it from there"
+    ],
+    "answer": 0,
+    "explanation": "Divide tissue for culture (fresh, sterile) and pathology (formalin); label both.",
+    "optionRationales": [
+      "Correct: Separate portions, each in the right container and labeled, serve both purposes.",
+      "Incorrect: Pathology also needs tissue.",
+      "Incorrect: Formalin-fixed tissue can’t be cultured.",
+      "Incorrect: Sponges are never used to send specimens."
+    ],
+    "reference": "Fuller – Surgical Technology, specimen care"
+  },
+  {
+    "id": "INT-Q-1007",
+    "category": "intraop",
+    "subtopic": "I.B.22",
+    "difficulty": 2,
+    "stem": "At the end of the case, why are specimens reconciled between the scrub, circulator and record?",
+    "options": [
+      "To find out how much the specimens will cost the patient in the end",
+      "To see which pathologist will read each specimen",
+      "To check that all of the specimen containers were the same size",
+      "To confirm every specimen collected has been labeled and sent"
+    ],
+    "answer": 3,
+    "explanation": "Before the patient leaves, confirm all specimens are accounted for and sent.",
+    "optionRationales": [
+      "Incorrect: Cost isn’t the purpose.",
+      "Incorrect: Assignment of pathologist isn’t the purpose.",
+      "Incorrect: Container size isn’t the purpose.",
+      "Correct: Reconciliation ensures no specimen is lost, unlabeled or left in the room."
+    ],
+    "reference": "AORN Guidelines, specimen management"
+  },
+  {
+    "id": "INT-Q-1008",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "difficulty": 2,
+    "stem": "Which silicone drain has grooved channels along its length and connects to a bulb for suction?",
+    "options": [
+      "T-tube drain",
+      "Blake drain",
+      "Penrose drain",
+      "Sump drain"
+    ],
+    "answer": 1,
+    "explanation": "Closed-suction drains: JP, Blake, Hemovac.",
+    "optionRationales": [
+      "Incorrect: A T-tube sits in the bile duct.",
+      "Correct: A Blake drain is a fluted (channelled) silicone drain used with closed suction.",
+      "Incorrect: A Penrose is a soft passive tube.",
+      "Incorrect: A sump drain has an air vent lumen."
+    ],
+    "reference": "Fuller – Surgical Technology, drains"
+  },
+  {
+    "id": "INT-Q-1009",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "difficulty": 2,
+    "stem": "Why does a sump drain have a second, smaller lumen?",
+    "options": [
+      "To hold a balloon that anchors the drain in place",
+      "To give medicine through the drain into the wound bed",
+      "To keep the drain warm with a heated wire inside",
+      "To let air in so tissue isn’t sucked into the drain"
+    ],
+    "answer": 3,
+    "explanation": "Sump drains are vented double-lumen drains used for large fluid volumes.",
+    "optionRationales": [
+      "Incorrect: Balloons anchor Foley catheters.",
+      "Incorrect: It isn’t for medications.",
+      "Incorrect: There is no heating wire.",
+      "Correct: The vent lumen lets air enter so suction doesn’t pull tissue into the openings."
+    ],
+    "reference": "Fuller – Surgical Technology, drains"
+  },
+  {
+    "id": "INT-Q-1010",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "difficulty": 2,
+    "stem": "Which catheter has a flared, winged tip and is often used for nephrostomy or suprapubic drainage?",
+    "options": [
+      "Robinson catheter",
+      "Coudé catheter",
+      "Fogarty catheter",
+      "Malecot catheter"
+    ],
+    "answer": 3,
+    "explanation": "Self-retaining tips: Malecot (wings), Pezzer (mushroom), Foley (balloon).",
+    "optionRationales": [
+      "Incorrect: A Robinson is a straight catheter.",
+      "Incorrect: A Coudé has a curved tip for the urethra.",
+      "Incorrect: A Fogarty removes clots.",
+      "Correct: The Malecot’s winged tip holds it in place in the kidney or bladder."
+    ],
+    "reference": "Fuller – Surgical Technology, drains"
+  },
+  {
+    "id": "INT-Q-1011",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "difficulty": 1,
+    "stem": "What is a double-J ureteral stent?",
+    "options": [
+      "A stent that is placed in the common bile duct after stones",
+      "A stent that is sewn to the skin surface at both of its ends",
+      "A stent that curls in the kidney and the bladder to stay in place",
+      "A stent placed in the coronary artery after a blockage"
+    ],
+    "answer": 2,
+    "explanation": "Double-J stents keep the ureter open after ureteroscopy or obstruction.",
+    "optionRationales": [
+      "Incorrect: A T-tube or biliary stent is used in the bile duct.",
+      "Incorrect: Ureteral stents are internal.",
+      "Correct: Curled ends (pigtails) in the renal pelvis and bladder keep the stent from moving.",
+      "Incorrect: Coronary stents are a different device."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery"
+  },
+  {
+    "id": "INT-Q-1012",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "difficulty": 3,
+    "stem": "After a TURP, why may a Foley with a 30 mL balloon be used?",
+    "options": [
+      "The larger balloon presses on the prostatic bed to help control bleeding",
+      "The larger balloon is filled with warm saline to warm the bladder",
+      "The larger balloon drains more urine per hour than a smaller one would",
+      "The larger balloon lets the catheter be removed the same day"
+    ],
+    "answer": 0,
+    "explanation": "Post-TURP: three-way Foley, often 30 mL balloon, continuous irrigation.",
+    "optionRationales": [
+      "Correct: A larger balloon with traction can tamponade bleeding from the prostatic fossa.",
+      "Incorrect: It is filled with sterile water, not for warming.",
+      "Incorrect: Balloon size doesn’t change drainage rate.",
+      "Incorrect: It doesn’t speed removal."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery"
+  },
+  {
+    "id": "INT-Q-1013",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "difficulty": 3,
+    "stem": "A chest drainage unit has three chambers. What are they?",
+    "options": [
+      "Blood, urine and bile collection",
+      "Collection, water seal and suction control",
+      "Suction, irrigation and medication delivery",
+      "Air, oxygen and carbon dioxide storage"
+    ],
+    "answer": 1,
+    "explanation": "Chest drainage: collection, water seal (one-way valve), suction control.",
+    "optionRationales": [
+      "Incorrect: Chest drains collect pleural fluid and air.",
+      "Correct: Fluid collects in one chamber, the water seal stops air going back, and the third controls suction.",
+      "Incorrect: These aren’t chest drain chambers.",
+      "Incorrect: Gases aren’t separated this way."
+    ],
+    "reference": "Fuller – Surgical Technology, thoracic surgery"
+  },
+  {
+    "id": "INT-Q-1014",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "difficulty": 2,
+    "stem": "Where should a chest drainage unit be kept?",
+    "options": [
+      "On the bed beside the chest",
+      "At the level of the shoulder",
+      "Below the level of the chest",
+      "Above the patient’s head"
+    ],
+    "answer": 2,
+    "explanation": "Chest drains stay upright and below chest level.",
+    "optionRationales": [
+      "Incorrect: At chest level drainage is poor.",
+      "Incorrect: Shoulder level is too high.",
+      "Correct: Below the chest lets fluid drain by gravity and stops it flowing back.",
+      "Incorrect: Above the head would let fluid flow back into the chest."
+    ],
+    "reference": "Fuller – Surgical Technology, thoracic surgery"
+  },
+  {
+    "id": "INT-Q-1015",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "difficulty": 3,
+    "stem": "Why shouldn’t a chest tube that is draining air be clamped for transport?",
+    "options": [
+      "Clamping shuts off the patient’s oxygen supply line completely",
+      "Clamping makes the water in the seal chamber freeze",
+      "Clamping makes the plastic tube crack and leak blood",
+      "Trapped air can build up and cause a tension pneumothorax"
+    ],
+    "answer": 3,
+    "explanation": "Don’t clamp chest tubes routinely; keep the unit below the chest and upright.",
+    "optionRationales": [
+      "Incorrect: Oxygen supply is separate.",
+      "Incorrect: Water seals don’t freeze.",
+      "Incorrect: Clamps don’t crack the tube.",
+      "Correct: If air leaking from the lung can’t escape, pressure builds in the chest."
+    ],
+    "reference": "Fuller – Surgical Technology, thoracic surgery"
+  },
+  {
+    "id": "INT-Q-1016",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "difficulty": 3,
+    "stem": "An external ventricular drain (EVD) is placed. How is the height of its drip chamber set?",
+    "options": [
+      "Laid flat on the bed next to the patient’s head",
+      "Hung on the IV pole as high as it will possibly go",
+      "Placed down on the floor so that it drains as quickly as possible",
+      "Leveled to a landmark (e.g. the tragus) at the height ordered"
+    ],
+    "answer": 3,
+    "explanation": "EVD height controls CSF drainage; level and clamp per orders when moving.",
+    "optionRationales": [
+      "Incorrect: Flat on the bed isn’t a controlled level.",
+      "Incorrect: Too high stops drainage.",
+      "Incorrect: Too low overdrains CSF dangerously.",
+      "Correct: CSF drainage depends on height relative to the ventricles, so it is leveled to a landmark as ordered."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery"
+  },
+  {
+    "id": "INT-Q-1017",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "difficulty": 2,
+    "stem": "About how many millimeters is a 30 French catheter in outer diameter?",
+    "options": [
+      "About 10 mm",
+      "About 90 mm",
+      "About 3 mm",
+      "About 30 mm"
+    ],
+    "answer": 0,
+    "explanation": "French size divided by 3 gives the approximate outer diameter in millimeters.",
+    "optionRationales": [
+      "Correct: One French is about 0.33 mm, so 30 Fr ≈ 10 mm.",
+      "Incorrect: 90 mm would be enormous.",
+      "Incorrect: 3 mm is about 9 Fr.",
+      "Incorrect: French size isn’t millimeters."
+    ],
+    "reference": "Fuller – Surgical Technology, drains"
+  },
+  {
+    "id": "INT-Q-1018",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "difficulty": 1,
+    "stem": "Why are Luer-lock connections used on many syringes and lines?",
+    "options": [
+      "They are cheaper than a slip-tip connection",
+      "They let air in to stop the line from kinking",
+      "They twist and lock so they don’t come apart",
+      "They are colored to show which drug is inside"
+    ],
+    "answer": 2,
+    "explanation": "Use secure locking connections for lines and tubing.",
+    "optionRationales": [
+      "Incorrect: Cost isn’t the reason.",
+      "Incorrect: They don’t let air in.",
+      "Correct: Locking connections stay secure under pressure.",
+      "Incorrect: Color coding isn’t what Luer-lock means."
+    ],
+    "reference": "Fuller – Surgical Technology, drains"
+  },
+  {
+    "id": "INT-Q-1019",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "difficulty": 2,
+    "stem": "Before connecting a tube to the patient, how are tubing misconnections prevented?",
+    "options": [
+      "Connect whichever tube fits the open port on the line",
+      "Trace the line from the patient back to its source",
+      "Ask the patient which line goes to which port",
+      "Use tape of the same color on every single line"
+    ],
+    "answer": 1,
+    "explanation": "Trace every line to its source before connecting.",
+    "optionRationales": [
+      "Incorrect: Fit isn’t proof of the right connection.",
+      "Correct: Tracing each line from the patient to its origin catches wrong connections (e.g. feeding tube to IV).",
+      "Incorrect: Patients under anesthesia can’t confirm.",
+      "Incorrect: Same-color tape adds confusion."
+    ],
+    "reference": "The Joint Commission, tubing misconnections"
+  },
+  {
+    "id": "INT-Q-1020",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "difficulty": 2,
+    "stem": "Which tube drains the bladder through an opening in the lower abdominal wall?",
+    "options": [
+      "T-tube",
+      "Nasogastric tube",
+      "Double-J ureteral stent",
+      "Suprapubic catheter"
+    ],
+    "answer": 3,
+    "explanation": "Suprapubic cystostomy: bladder drainage through the abdominal wall.",
+    "optionRationales": [
+      "Incorrect: A T-tube drains the bile duct.",
+      "Incorrect: An NG tube drains the stomach.",
+      "Incorrect: A ureteral stent drains the kidney into the bladder.",
+      "Correct: A suprapubic catheter enters the bladder above the pubis."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery"
+  },
+  {
+    "id": "INT-Q-1021",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "difficulty": 2,
+    "stem": "A patient has a latex allergy. Which drain should be questioned?",
+    "options": [
+      "A latex Penrose drain",
+      "A PVC Jackson-Pratt drain",
+      "A silicone Blake drain",
+      "A silicone Foley catheter"
+    ],
+    "answer": 0,
+    "explanation": "Latex allergy: check drains, catheters and tubing for latex.",
+    "optionRationales": [
+      "Correct: Traditional Penrose drains are latex; a latex-free alternative is chosen.",
+      "Incorrect: PVC JPs are latex-free.",
+      "Incorrect: Silicone is latex-free.",
+      "Incorrect: Silicone Foleys are latex-free."
+    ],
+    "reference": "AORN Guidelines, latex safety"
+  },
+  {
+    "id": "INT-Q-1022",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "difficulty": 2,
+    "stem": "For a cystoscopy, two irrigation bags are connected to one line. What is used?",
+    "options": [
+      "An IV extension set",
+      "Suction tubing with a filter",
+      "Y-type irrigation tubing",
+      "A chest drain connector"
+    ],
+    "answer": 2,
+    "explanation": "Cysto irrigation: Y-tubing so the flow isn’t interrupted when bags are changed.",
+    "optionRationales": [
+      "Incorrect: An IV extension isn’t for large irrigation bags.",
+      "Incorrect: Suction tubing removes fluid.",
+      "Correct: Y-tubing lets one bag be changed while the other keeps flowing.",
+      "Incorrect: Chest drain connectors aren’t used here."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery"
+  },
+  {
+    "id": "INT-Q-1023",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "difficulty": 1,
+    "stem": "What is an advantage of a closed drainage system over an open (passive) drain?",
+    "options": [
+      "No need to secure it",
+      "Lower risk of infection",
+      "It never needs emptying",
+      "Easier to see the fluid"
+    ],
+    "answer": 1,
+    "explanation": "Closed systems reduce infection risk compared with open drains.",
+    "optionRationales": [
+      "Incorrect: All drains are secured.",
+      "Correct: A closed system keeps outside bacteria from entering along the drain.",
+      "Incorrect: Closed drains are emptied regularly.",
+      "Incorrect: Visibility isn’t the main advantage."
+    ],
+    "reference": "Fuller – Surgical Technology, drains"
+  },
+  {
+    "id": "INT-Q-1024",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "difficulty": 1,
+    "stem": "Which technique is used when a Foley catheter is inserted in the OR?",
+    "options": [
+      "Sterile technique",
+      "No-touch technique",
+      "Any technique",
+      "Clean technique"
+    ],
+    "answer": 0,
+    "explanation": "Indwelling catheters are placed with sterile technique and a closed system.",
+    "optionRationales": [
+      "Correct: Foley insertion is a sterile procedure to prevent urinary tract infection.",
+      "Incorrect: No-touch alone isn’t the standard.",
+      "Incorrect: Technique matters.",
+      "Incorrect: Clean technique isn’t enough."
+    ],
+    "reference": "Fuller – Surgical Technology, urinary catheterization"
+  },
+  {
+    "id": "INT-Q-1025",
+    "category": "intraop",
+    "subtopic": "I.B.23",
+    "difficulty": 2,
+    "stem": "Why is the Foley catheter tubing secured to the patient’s thigh?",
+    "options": [
+      "To stop urine from flowing while the patient is being moved",
+      "To mark which leg is the operative side",
+      "To prevent pulling on the bladder neck and urethra",
+      "To keep the drainage bag above the bladder"
+    ],
+    "answer": 2,
+    "explanation": "Secure catheter tubing to prevent traction injury.",
+    "optionRationales": [
+      "Incorrect: Securing doesn’t stop urine flow.",
+      "Incorrect: It isn’t a side marker.",
+      "Correct: Securing it stops traction injury to the urethra and bladder neck.",
+      "Incorrect: The bag stays below the bladder."
+    ],
+    "reference": "Fuller – Surgical Technology, urinary catheterization"
+  },
+  {
+    "id": "INT-Q-1026",
+    "category": "intraop",
+    "subtopic": "I.B.24",
+    "difficulty": 2,
+    "stem": "During the case, the scrub notices the surgeon is leaning on the patient’s arm under the drapes. What should the scrub do?",
+    "options": [
+      "Mention it so the pressure can be relieved",
+      "Say nothing, since the arm is padded well",
+      "Wait to see if a pressure mark appears later",
+      "Move the arm without telling anyone in the room"
+    ],
+    "answer": 0,
+    "explanation": "Watch for pressure from team members or equipment on the patient.",
+    "optionRationales": [
+      "Correct: Prolonged pressure can cause nerve or skin injury; the team needs to know.",
+      "Incorrect: Padding doesn’t prevent pressure from a person leaning.",
+      "Incorrect: Waiting allows injury.",
+      "Incorrect: Moving it alone could disturb positioning or the field."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "INT-Q-1027",
+    "category": "intraop",
+    "subtopic": "I.B.24",
+    "difficulty": 2,
+    "stem": "Irrigation has run under the patient and pooled near the dispersive pad. Why tell the circulator?",
+    "options": [
+      "Pooled fluid increases the suction canister total at the end",
+      "Wet skin at the pad raises the risk of burns and skin damage",
+      "Pooled fluid makes the drapes stick better to the skin",
+      "Pooled fluid makes the patient warmer than normal during surgery"
+    ],
+    "answer": 1,
+    "explanation": "Prevent pooling of fluids under the patient; report it.",
+    "optionRationales": [
+      "Incorrect: The canister total isn’t the issue.",
+      "Correct: Fluid under the patient can cause pad problems, burns and maceration, and chills the patient.",
+      "Incorrect: Sticking isn’t the issue.",
+      "Incorrect: Wet skin cools the patient."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "INT-Q-1028",
+    "category": "intraop",
+    "subtopic": "I.B.24",
+    "difficulty": 2,
+    "stem": "Why is the same blood loss more serious in a small child than in an adult?",
+    "options": [
+      "A child’s blood clots faster than an adult’s",
+      "A child’s blood is thinner than an adult’s",
+      "A child makes new blood cells more slowly",
+      "A child has a much smaller total blood volume"
+    ],
+    "answer": 3,
+    "explanation": "In children, small losses matter: track sponges and suction closely.",
+    "optionRationales": [
+      "Incorrect: Faster clotting isn’t the reason.",
+      "Incorrect: Blood “thinness” isn’t the reason.",
+      "Incorrect: Production speed isn’t the main issue.",
+      "Correct: Children have small blood volumes, so a modest loss is a large share of the total."
+    ],
+    "reference": "Fuller – Surgical Technology, pediatric surgery"
+  },
+  {
+    "id": "INT-Q-1029",
+    "category": "intraop",
+    "subtopic": "I.B.24",
+    "difficulty": 1,
+    "stem": "The suction canister suddenly fills quickly with blood. What does this suggest?",
+    "options": [
+      "A leak in the canister lid",
+      "Significant new bleeding",
+      "Normal irrigation flow",
+      "A blocked suction tube"
+    ],
+    "answer": 1,
+    "explanation": "Watch suction and sponges for changes in blood loss.",
+    "optionRationales": [
+      "Incorrect: A leak would lose fluid.",
+      "Correct: A rapid rise in suctioned blood signals active bleeding; the team is alerted.",
+      "Incorrect: Irrigation looks different and is known.",
+      "Incorrect: A blocked tube would stop filling."
+    ],
+    "reference": "Fuller – Surgical Technology, irrigation and suction"
+  },
+  {
+    "id": "INT-Q-1030",
+    "category": "intraop",
+    "subtopic": "I.B.24",
+    "difficulty": 2,
+    "stem": "During a bowel case, the scrub notices a loop of bowel has turned dusky purple. What should the scrub do?",
+    "options": [
+      "Irrigate it with cold saline to bring the color back",
+      "Cover it with a dry towel and keep it out of the surgeon’s sight",
+      "Ignore it, since bowel color changes all the time",
+      "Tell the surgeon, as it may be losing its blood supply"
+    ],
+    "answer": 3,
+    "explanation": "Report changes in tissue color (dusky, pale) to the surgeon.",
+    "optionRationales": [
+      "Incorrect: Cold saline doesn’t restore blood flow.",
+      "Incorrect: Hiding it delays treatment.",
+      "Incorrect: Color change can be important.",
+      "Correct: Dusky bowel can signal ischemia; the surgeon assesses it."
+    ],
+    "reference": "Fuller – Surgical Technology, assisting in surgery"
+  },
+  {
+    "id": "INT-Q-1031",
+    "category": "intraop",
+    "subtopic": "I.B.24",
+    "difficulty": 2,
+    "stem": "The patient’s fingers, tucked at the side under the drapes, look blue. What should be done?",
+    "options": [
+      "Leave it, since cold fingers are normal in long surgery",
+      "Tell the circulator and anesthesia so the arm can be checked",
+      "Cover the hand with another drape so that it stays warm",
+      "Ask the surgeon to finish quickly so the arm is freed"
+    ],
+    "answer": 1,
+    "explanation": "Report changes in color of the extremities under the drapes.",
+    "optionRationales": [
+      "Incorrect: It may be a sign of injury.",
+      "Correct: Blue fingers can mean compressed vessels or poor circulation; position and pulses are checked.",
+      "Incorrect: Covering doesn’t fix poor circulation.",
+      "Incorrect: The problem needs checking now."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "INT-Q-1032",
+    "category": "intraop",
+    "subtopic": "I.B.24",
+    "difficulty": 2,
+    "stem": "The scrub notices a heavy retractor has been left resting on the patient’s face during a neck procedure. What should be done?",
+    "options": [
+      "Wait until the case ends",
+      "Remove it and tell the team",
+      "Leave it, since it is padded",
+      "Add a towel underneath it"
+    ],
+    "answer": 1,
+    "explanation": "Don’t rest instruments on the patient; protect the face and eyes.",
+    "optionRationales": [
+      "Incorrect: Waiting risks injury.",
+      "Correct: Instruments resting on the patient can cause pressure injury, especially on the face and eyes.",
+      "Incorrect: Padding isn’t a substitute for removing it.",
+      "Incorrect: A towel doesn’t remove the weight."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "INT-Q-1033",
+    "category": "intraop",
+    "subtopic": "I.B.24",
+    "difficulty": 2,
+    "stem": "Late in a long case, the scrub notices very little urine has collected in the Foley bag. Why should anesthesia be told?",
+    "options": [
+      "Low output may mean the patient needs more fluid",
+      "Low output means the case is going well",
+      "Low output means the catheter must be removed now",
+      "Low output means the drainage bag is not sterile"
+    ],
+    "answer": 0,
+    "explanation": "Urine output is a sign of fluid balance; report changes.",
+    "optionRationales": [
+      "Correct: Urine output reflects kidney perfusion and fluid status; anesthesia may adjust fluids.",
+      "Incorrect: Low output isn’t a good sign.",
+      "Incorrect: Removal isn’t the response.",
+      "Incorrect: Sterility isn’t the issue."
+    ],
+    "reference": "Fuller – Surgical Technology, assisting in surgery"
+  },
+  {
+    "id": "INT-Q-1034",
+    "category": "intraop",
+    "subtopic": "I.B.24",
+    "difficulty": 3,
+    "stem": "During a local anesthesia case with sedation, the scrub notices the patient’s lips look bluish. What should the scrub do?",
+    "options": [
+      "Turn up the room lights so the color looks normal",
+      "Alert the team at once, as it may mean low oxygen",
+      "Offer the patient a sip of water to help them",
+      "Continue, since sedated patients often look pale"
+    ],
+    "answer": 1,
+    "explanation": "Cyanosis during sedation is an emergency sign; alert anesthesia or the RN monitoring.",
+    "optionRationales": [
+      "Incorrect: Changing lights hides the sign.",
+      "Correct: Cyanosis suggests hypoxia and must be reported right away.",
+      "Incorrect: Nothing is given by mouth during the case.",
+      "Incorrect: Bluish lips aren’t normal."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia and patient monitoring"
+  },
+  {
+    "id": "INT-Q-1035",
+    "category": "intraop",
+    "subtopic": "I.B.24",
+    "difficulty": 2,
+    "stem": "Bloody sponges are building up on the field. Why should they be handed off promptly?",
+    "options": [
+      "So the circulator can wash them for reuse",
+      "So the sponges can be reused later in the case",
+      "So blood loss can be measured during the case",
+      "So the field looks tidy for the surgeon"
+    ],
+    "answer": 2,
+    "explanation": "Pass used sponges off for counting and blood loss estimation.",
+    "optionRationales": [
+      "Incorrect: Sponges aren’t washed.",
+      "Incorrect: Used sponges aren’t reused.",
+      "Correct: Sponges passed off promptly can be counted and weighed, giving an up-to-date blood loss.",
+      "Incorrect: Neatness isn’t the main reason."
+    ],
+    "reference": "Fuller – Surgical Technology, irrigation and suction"
   }
 ]
