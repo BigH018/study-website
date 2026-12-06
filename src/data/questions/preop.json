@@ -5962,5 +5962,1391 @@
       "Incorrect: Markers don’t repair instruments."
     ],
     "reference": "Fuller – Surgical Technology, instrument inspection"
+  },
+  {
+    "id": "PRE-Q-0263",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "difficulty": 3,
+    "stem": "Why might a scrub wear fluid-resistant shoe covers or boots for a case with heavy irrigation?",
+    "options": [
+      "To lower the patient’s surgical site infection risk",
+      "To meet the dress code for entering restricted areas",
+      "To protect the feet from blood and fluid as PPE",
+      "To keep the floor clean so the room needs less cleaning"
+    ],
+    "answer": 2,
+    "explanation": "Shoe covers/boots are PPE against fluid exposure, removed before leaving the area.",
+    "optionRationales": [
+      "Incorrect: Shoe covers aren’t an SSI prevention measure.",
+      "Incorrect: Dedicated clean shoes, not covers, meet attire policy.",
+      "Correct: Shoe covers are worn as personal protection when splashes or spills are likely; they haven’t been shown to reduce SSI.",
+      "Incorrect: Room cleaning is still needed."
+    ],
+    "reference": "AORN Guidelines, surgical attire"
+  },
+  {
+    "id": "PRE-Q-0264",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "difficulty": 1,
+    "stem": "Which eye and face protection gives the widest coverage against splashes?",
+    "options": [
+      "Contact lenses worn under the surgical mask",
+      "Personal eyeglasses with no side shields",
+      "A surgical mask worn with a head cover",
+      "A full face shield worn with a mask"
+    ],
+    "answer": 3,
+    "explanation": "Choose eye/face protection for the expected splash risk; face shields give the widest coverage.",
+    "optionRationales": [
+      "Incorrect: Contacts give no protection.",
+      "Incorrect: Glasses without side shields leave gaps.",
+      "Incorrect: A mask and cap don’t protect the eyes.",
+      "Correct: A face shield covers the eyes, nose, mouth and much of the face."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard"
+  },
+  {
+    "id": "PRE-Q-0265",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "difficulty": 2,
+    "stem": "How often must staff who wear N95 respirators be fit-tested under OSHA?",
+    "options": [
+      "Only once, when they are first hired by the facility",
+      "At least once a year, and when the model changes",
+      "Only after they have had an exposure to tuberculosis",
+      "Every five years, at the time of the license renewal"
+    ],
+    "answer": 1,
+    "explanation": "N95 respirators: fit test before use and annually; user seal check each time it is put on.",
+    "optionRationales": [
+      "Incorrect: One test at hire isn’t enough.",
+      "Correct: OSHA requires fit testing before first use, at least annually, and when the respirator model or face changes.",
+      "Incorrect: Fit testing is preventive, not after exposure.",
+      "Incorrect: Five years is too long."
+    ],
+    "reference": "OSHA Respiratory Protection Standard"
+  },
+  {
+    "id": "PRE-Q-0266",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "difficulty": 2,
+    "stem": "How should a lead apron be stored after use?",
+    "options": [
+      "Hung on a rack, not folded",
+      "Rolled up in the linen bin",
+      "Laid over the back of a chair",
+      "Folded tightly in a drawer"
+    ],
+    "answer": 0,
+    "explanation": "Hang lead aprons; inspect them regularly for cracks.",
+    "optionRationales": [
+      "Correct: Folding or creasing can crack the lead lining and leave unprotected areas.",
+      "Incorrect: Linen bins risk damage and loss.",
+      "Incorrect: Draping it over a chair can crease it.",
+      "Incorrect: Tight folds crack the lining."
+    ],
+    "reference": "Fuller – Surgical Technology, diagnostic imaging in surgery"
+  },
+  {
+    "id": "PRE-Q-0267",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "difficulty": 1,
+    "stem": "What should be done with earrings and necklaces before entering the restricted area?",
+    "options": [
+      "Remove them, or contain them completely under attire",
+      "Wear them outside the scrub top so they are visible",
+      "Nothing, as jewelry has no effect in the OR",
+      "Wipe them with alcohol and then leave them as they are"
+    ],
+    "answer": 0,
+    "explanation": "Remove or contain jewelry in the semi-restricted and restricted areas.",
+    "optionRationales": [
+      "Correct: Jewelry can harbor microbes and fall onto the field, so it is removed or fully contained.",
+      "Incorrect: Exposed jewelry can contaminate the field.",
+      "Incorrect: Jewelry does carry contamination risk.",
+      "Incorrect: Alcohol doesn’t make jewelry acceptable."
+    ],
+    "reference": "AORN Guidelines, surgical attire"
+  },
+  {
+    "id": "PRE-Q-0268",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "difficulty": 2,
+    "stem": "According to AORN, why do nonscrubbed staff often wear a long-sleeved jacket in the restricted area?",
+    "options": [
+      "To keep the arms warm in a cold OR",
+      "To contain skin cells shed from the arms",
+      "To show who is the circulating nurse on the case",
+      "To protect the arms from stray laser burns"
+    ],
+    "answer": 1,
+    "explanation": "Nonscrubbed personnel: cover the arms to contain skin shedding (per AORN attire guidance).",
+    "optionRationales": [
+      "Incorrect: Warmth may be a side benefit, not the reason.",
+      "Correct: Covering the arms helps contain shed skin squames that carry bacteria.",
+      "Incorrect: It isn’t a role marker.",
+      "Incorrect: Jackets aren’t laser protection."
+    ],
+    "reference": "AORN Guidelines, surgical attire"
+  },
+  {
+    "id": "PRE-Q-0269",
+    "category": "preop",
+    "subtopic": "I.A.10",
+    "difficulty": 1,
+    "stem": "A team member has a beard. Which head cover is appropriate?",
+    "options": [
+      "A small skull cap that leaves the beard fully uncovered",
+      "No cover, since the surgical mask covers the beard",
+      "A hood-style cover that also covers the facial hair",
+      "A sterile towel wrapped around the lower face"
+    ],
+    "answer": 2,
+    "explanation": "All head and facial hair must be covered in semi-restricted and restricted areas.",
+    "optionRationales": [
+      "Incorrect: A skull cap leaves the beard exposed.",
+      "Incorrect: A mask doesn’t cover a full beard.",
+      "Correct: A hood covers all head and facial hair to stop hair and skin cells shedding.",
+      "Incorrect: Towels aren’t head covers."
+    ],
+    "reference": "AORN Guidelines, surgical attire"
+  },
+  {
+    "id": "PRE-Q-0270",
+    "category": "preop",
+    "subtopic": "I.A.11",
+    "difficulty": 2,
+    "stem": "Why are instrument trays wrapped in two layers (or a two-layer wrap)?",
+    "options": [
+      "To give a barrier and allow aseptic opening",
+      "To make the tray heavier so it doesn’t slide",
+      "To keep the tray warm after sterilization",
+      "To hide the instruments from the patient’s view"
+    ],
+    "answer": 0,
+    "explanation": "Sequential or simultaneous double wrapping provides a barrier and aseptic presentation.",
+    "optionRationales": [
+      "Correct: Two layers add protection and let the outer layer be opened without contaminating the inner one.",
+      "Incorrect: Weight isn’t the purpose.",
+      "Incorrect: Warmth isn’t the purpose.",
+      "Incorrect: Concealment isn’t the purpose."
+    ],
+    "reference": "AORN Guidelines, packaging systems"
+  },
+  {
+    "id": "PRE-Q-0271",
+    "category": "preop",
+    "subtopic": "I.A.11",
+    "difficulty": 3,
+    "stem": "A sterile pack is found crushed under heavy items on a shelf. What should be done?",
+    "options": [
+      "Consider it compromised and do not use it",
+      "Smooth it out and use it, since the seal held",
+      "Tape the creases and return it to the shelf",
+      "Use it, as long as it is opened very carefully"
+    ],
+    "answer": 0,
+    "explanation": "Sterile items must not be crushed or overloaded on shelves; damaged packs are reprocessed.",
+    "optionRationales": [
+      "Correct: Compression can force air and contaminants through the wrap or tear it, so the pack is treated as unsterile.",
+      "Incorrect: An intact seal doesn’t rule out damage to the wrap.",
+      "Incorrect: Tape doesn’t restore sterility.",
+      "Incorrect: Careful opening doesn’t restore sterility."
+    ],
+    "reference": "AORN Guidelines, sterile storage"
+  },
+  {
+    "id": "PRE-Q-0272",
+    "category": "preop",
+    "subtopic": "I.A.11",
+    "difficulty": 3,
+    "stem": "On storage shelving, how high above the floor should the lowest shelf holding sterile items be?",
+    "options": [
+      "About 1 to 2 inches",
+      "Directly on the floor",
+      "About 8 to 10 inches",
+      "About 3 to 4 feet"
+    ],
+    "answer": 2,
+    "explanation": "Sterile storage: 8–10 in above the floor, 18 in below the ceiling/sprinklers, 2 in from outside walls.",
+    "optionRationales": [
+      "Incorrect: 1–2 inches is too close to the floor.",
+      "Incorrect: Sterile items never sit on the floor.",
+      "Correct: Keeping sterile items 8–10 in off the floor protects them from floor cleaning splashes and dust.",
+      "Incorrect: 3–4 feet isn’t the standard."
+    ],
+    "reference": "AORN Guidelines, sterile storage"
+  },
+  {
+    "id": "PRE-Q-0273",
+    "category": "preop",
+    "subtopic": "I.A.11",
+    "difficulty": 2,
+    "stem": "Why might a sterile wrapped item be placed in a plastic dust cover after it cools?",
+    "options": [
+      "To make it sterile for a longer fixed number of days",
+      "To protect it from dust and moisture during storage",
+      "To keep it warm until it is used in the next case",
+      "To show that it has passed the biological indicator"
+    ],
+    "answer": 1,
+    "explanation": "Dust covers go on only after items have fully cooled and dried.",
+    "optionRationales": [
+      "Incorrect: Sterility is event-related, not extended by days.",
+      "Correct: Dust covers protect cooled sterile packages during storage and handling.",
+      "Incorrect: Warmth isn’t the aim; items must be cool before covering.",
+      "Incorrect: Covers aren’t a sign of BI results."
+    ],
+    "reference": "AORN Guidelines, sterile storage"
+  },
+  {
+    "id": "PRE-Q-0274",
+    "category": "preop",
+    "subtopic": "I.A.11",
+    "difficulty": 1,
+    "stem": "Why should sterile supplies never be stored under sinks?",
+    "options": [
+      "Water and splashes could wet and contaminate them",
+      "The space is reserved for surgical hand antiseptics only",
+      "The pipes make too much noise for staff working nearby",
+      "The area is too cold for sterile packages to stay sterile"
+    ],
+    "answer": 0,
+    "explanation": "Keep sterile items away from sinks, water sources and moisture.",
+    "optionRationales": [
+      "Correct: Moisture from sinks and pipes can cause strike-through contamination.",
+      "Incorrect: That isn’t the rule.",
+      "Incorrect: Noise isn’t the reason.",
+      "Incorrect: Temperature isn’t the reason."
+    ],
+    "reference": "AORN Guidelines, sterile storage"
+  },
+  {
+    "id": "PRE-Q-0275",
+    "category": "preop",
+    "subtopic": "I.A.11",
+    "difficulty": 3,
+    "stem": "An item was processed by immediate-use steam sterilization (IUSS). How is it handled?",
+    "options": [
+      "Stored on the shelf for up to a week before it is finally used",
+      "Taken directly to the field and used, not stored for later",
+      "Wrapped and kept in the sterile core for the next scheduled case",
+      "Cooled overnight and then placed back on the shelf"
+    ],
+    "answer": 1,
+    "explanation": "IUSS: only when needed urgently, used immediately, documented; never stored.",
+    "optionRationales": [
+      "Incorrect: They can’t be stored.",
+      "Correct: IUSS items are moved aseptically to the point of use and used right away; they aren’t stored.",
+      "Incorrect: They aren’t kept for later cases.",
+      "Incorrect: They aren’t returned to storage."
+    ],
+    "reference": "AORN Guidelines, sterilization"
+  },
+  {
+    "id": "PRE-Q-0276",
+    "category": "preop",
+    "subtopic": "I.A.11",
+    "difficulty": 1,
+    "stem": "A commercially packaged item says “Sterile unless package is opened or damaged.” What does this mean?",
+    "options": [
+      "It must be resterilized before it can be used",
+      "It stays sterile until something compromises the package",
+      "It is only sterile for 30 days after it is delivered to the facility",
+      "It can still be used even if the package is torn open"
+    ],
+    "answer": 1,
+    "explanation": "Event-related sterility applies to both commercial and facility-processed items.",
+    "optionRationales": [
+      "Incorrect: It doesn’t need resterilizing.",
+      "Correct: This is event-related sterility: the item is sterile as long as the package is intact.",
+      "Incorrect: There is no fixed 30-day limit.",
+      "Incorrect: A torn package means it is no longer sterile."
+    ],
+    "reference": "AORN Guidelines, sterile storage"
+  },
+  {
+    "id": "PRE-Q-0277",
+    "category": "preop",
+    "subtopic": "I.A.11",
+    "difficulty": 2,
+    "stem": "When checking a peel pouch before opening it, what should the seal look like?",
+    "options": [
+      "Partly open at one end, so it is easier to peel",
+      "Wrinkled and puckered, which shows it sealed well",
+      "Continuous and intact, with no gaps or channels",
+      "Taped shut over the seal with indicator tape"
+    ],
+    "answer": 2,
+    "explanation": "Inspect peel pouches for intact seals, no punctures and a changed indicator.",
+    "optionRationales": [
+      "Incorrect: Any opening means it isn’t sterile.",
+      "Incorrect: Wrinkles and channels can let microbes in.",
+      "Correct: A complete seal with no channels or gaps keeps contaminants out.",
+      "Incorrect: Tape over a seal suggests it was resealed or damaged."
+    ],
+    "reference": "AORN Guidelines, packaging systems"
+  },
+  {
+    "id": "PRE-Q-0278",
+    "category": "preop",
+    "subtopic": "I.A.11",
+    "difficulty": 2,
+    "stem": "A wrapped pack has no external chemical indicator and no processing label. What should be done?",
+    "options": [
+      "Don’t use it, since there is no evidence it was processed",
+      "Use it, since the wrap looks clean, dry and completely undamaged",
+      "Add indicator tape and send it to the OR for use",
+      "Open it and check the instruments inside for signs of steam"
+    ],
+    "answer": 0,
+    "explanation": "Every package needs an external indicator and identifying label.",
+    "optionRationales": [
+      "Correct: Without indicators or labeling, there is no proof the pack went through sterilization.",
+      "Incorrect: Looking clean isn’t proof of processing.",
+      "Incorrect: Adding tape afterward proves nothing.",
+      "Incorrect: Instruments don’t show signs of sterilization."
+    ],
+    "reference": "AORN Guidelines, sterilization"
+  },
+  {
+    "id": "PRE-Q-0279",
+    "category": "preop",
+    "subtopic": "I.A.11",
+    "difficulty": 1,
+    "stem": "An item is labeled “single use only” and has been opened but not used. What should happen?",
+    "options": [
+      "It is kept in the room in case it is needed later",
+      "It is rewrapped and sterilized for use in the next case",
+      "It is wiped down with alcohol and returned to the supply shelf",
+      "It isn’t resterilized in-house; follow policy to discard it"
+    ],
+    "answer": 3,
+    "explanation": "Single-use devices are not resterilized in-house.",
+    "optionRationales": [
+      "Incorrect: An opened item is no longer sterile stock.",
+      "Incorrect: In-house resterilization isn’t allowed for single-use items.",
+      "Incorrect: Alcohol doesn’t restore sterility.",
+      "Correct: Single-use items aren’t reprocessed by the facility; they are discarded or handled per policy."
+    ],
+    "reference": "AORN Guidelines, sterilization"
+  },
+  {
+    "id": "PRE-Q-0280",
+    "category": "preop",
+    "subtopic": "I.A.12",
+    "difficulty": 2,
+    "stem": "A large, heavy instrument tray needs to be opened. How is this usually done?",
+    "options": [
+      "Opened on a separate surface, then the scrub lifts out the inner tray",
+      "Opened on the floor on a clean towel so that it can’t fall off the table",
+      "Held up in the air by the circulator while the scrub reaches across to it",
+      "Dropped onto the back table from about a foot above the drape"
+    ],
+    "answer": 0,
+    "explanation": "Open heavy items on a separate surface; never drop them onto the field.",
+    "optionRationales": [
+      "Correct: Heavy items are opened on a flat surface; the scrub removes the contents without contacting unsterile parts.",
+      "Incorrect: Sterile items never go on the floor.",
+      "Incorrect: Holding heavy trays in the air risks contamination and drops.",
+      "Incorrect: Dropping heavy items can tear the drape or bounce off."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "PRE-Q-0281",
+    "category": "preop",
+    "subtopic": "I.A.12",
+    "difficulty": 2,
+    "stem": "Where should the scrub’s gown and gloves be opened during setup?",
+    "options": [
+      "On a separate surface, away from the back table",
+      "On the scrub sink ledge next to the brush dispenser",
+      "On the OR table, before the patient is brought in",
+      "In the center of the back table on the instruments"
+    ],
+    "answer": 0,
+    "explanation": "Open the gown and gloves on a separate surface (e.g. Mayo stand or small table).",
+    "optionRationales": [
+      "Correct: Opening the gown pack separately lets the scrub gown without dripping onto the main field.",
+      "Incorrect: The scrub sink is unsterile.",
+      "Incorrect: The OR table is for the patient.",
+      "Incorrect: Dripping wet hands over the back table can contaminate it."
+    ],
+    "reference": "Fuller – Surgical Technology, case preparation"
+  },
+  {
+    "id": "PRE-Q-0282",
+    "category": "preop",
+    "subtopic": "I.A.12",
+    "difficulty": 2,
+    "stem": "In what general order are sterile items opened during setup?",
+    "options": [
+      "The smallest items first, so that they are on the field nice and early",
+      "The suture first, since it is needed before anything else on the field",
+      "The back table pack first, then larger items, then smaller ones",
+      "The gown and gloves last, after all other items are open"
+    ],
+    "answer": 2,
+    "explanation": "Opening order: back table pack → basin set → gown/gloves → instrument trays → small items.",
+    "optionRationales": [
+      "Incorrect: Small items first would have nowhere sterile to land.",
+      "Incorrect: Suture isn’t opened first.",
+      "Correct: The back table pack creates the field, then larger items and basins, then small items are added.",
+      "Incorrect: The scrub’s gown and gloves are opened early so the scrub can set up."
+    ],
+    "reference": "Fuller – Surgical Technology, case preparation"
+  },
+  {
+    "id": "PRE-Q-0283",
+    "category": "preop",
+    "subtopic": "I.A.12",
+    "difficulty": 3,
+    "stem": "After the room has been set up, the case is cancelled. What happens to the opened sterile supplies?",
+    "options": [
+      "Rewrap them in their own wrappers and put them back on the shelf",
+      "Keep them open for the next case in the same room",
+      "They are no longer sterile; reprocess or discard them",
+      "Cover them with a sterile drape for tomorrow morning’s case"
+    ],
+    "answer": 2,
+    "explanation": "Opened sterile items are not saved for another case.",
+    "optionRationales": [
+      "Incorrect: Rewrapping doesn’t restore sterility.",
+      "Incorrect: An opened field isn’t kept for another patient.",
+      "Correct: Once opened, items can’t be saved; instruments are reprocessed and disposables discarded per policy.",
+      "Incorrect: A covered field isn’t kept for the next day."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "PRE-Q-0284",
+    "category": "preop",
+    "subtopic": "I.A.12",
+    "difficulty": 2,
+    "stem": "Where should sterile supplies be opened?",
+    "options": [
+      "In the substerile room, then carried in",
+      "In the corridor, to save time in the OR",
+      "Only in the room where they will be used",
+      "In the scrub area, before the scrub starts"
+    ],
+    "answer": 2,
+    "explanation": "Open sterile items in the room of use, as close to the start as possible.",
+    "optionRationales": [
+      "Incorrect: Carrying open items risks contamination.",
+      "Incorrect: Corridors have more traffic and dust.",
+      "Correct: Opening in the room of use limits exposure and lets the field be watched.",
+      "Incorrect: Scrub areas aren’t for opening sterile supplies."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "PRE-Q-0285",
+    "category": "preop",
+    "subtopic": "I.A.12",
+    "difficulty": 1,
+    "stem": "The circulator presents an opened peel pack. What does the scrub take hold of?",
+    "options": [
+      "The circulator’s fingers, to help steady the package first",
+      "The outer edges, since they are the cleanest part",
+      "The whole package, wrapper and all, to lift it clear of the table",
+      "The sterile item only, without touching the wrapper edges"
+    ],
+    "answer": 3,
+    "explanation": "Scrub takes only the sterile item from a presented package.",
+    "optionRationales": [
+      "Incorrect: The circulator’s hands are unsterile.",
+      "Incorrect: The outer edges are unsterile.",
+      "Incorrect: The outer wrapper is unsterile.",
+      "Correct: The scrub lifts out the item straight up, touching nothing but the sterile contents."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "PRE-Q-0286",
+    "category": "preop",
+    "subtopic": "I.A.12",
+    "difficulty": 1,
+    "stem": "When opening items onto the field, how should the circulator stand?",
+    "options": [
+      "Leaning over the back table",
+      "With their back turned to it",
+      "Facing the sterile field",
+      "Sideways, with arms crossed"
+    ],
+    "answer": 2,
+    "explanation": "Unsterile staff face the sterile field and never reach or lean over it.",
+    "optionRationales": [
+      "Incorrect: Leaning over contaminates it.",
+      "Incorrect: With the back turned they can’t watch the field.",
+      "Correct: Facing the field lets the circulator see and avoid contact.",
+      "Incorrect: Crossed arms can’t open items."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "PRE-Q-0287",
+    "category": "preop",
+    "subtopic": "I.A.12",
+    "difficulty": 2,
+    "stem": "A commercially packaged item comes in a double peel pouch. How is it usually opened?",
+    "options": [
+      "The circulator opens both pouches at once and flips the item onto the field",
+      "The circulator cuts the pouches open with clean scissors",
+      "The scrub opens both of the pouches with sterile scissors on the field",
+      "The circulator opens the outer pouch; the scrub takes the inner pouch"
+    ],
+    "answer": 3,
+    "explanation": "Double pouches: outer opened by the circulator, inner opened by the scrub.",
+    "optionRationales": [
+      "Incorrect: Opening both at once loses the benefit of the inner barrier.",
+      "Incorrect: Cutting pouches can contaminate contents.",
+      "Incorrect: The outer pouch is unsterile and opened by the circulator.",
+      "Correct: The sterile inner pouch is presented to the scrub, who opens it on the field."
+    ],
+    "reference": "AORN Guidelines, packaging systems"
+  },
+  {
+    "id": "PRE-Q-0288",
+    "category": "preop",
+    "subtopic": "I.A.12",
+    "difficulty": 1,
+    "stem": "Why should sterile items not be opened “just in case”?",
+    "options": [
+      "It makes the room temperature drop below the recommended safe range",
+      "It is required that all items be opened only by the surgeon",
+      "It wastes supplies and adds items to manage and keep sterile",
+      "It keeps the scrub from being able to count anything at all"
+    ],
+    "answer": 2,
+    "explanation": "Open what is needed; keep PRN items unopened in the room.",
+    "optionRationales": [
+      "Incorrect: Opening items doesn’t affect room temperature.",
+      "Incorrect: The circulator opens items, not the surgeon.",
+      "Correct: Unneeded opened items are wasted and add clutter and contamination risk.",
+      "Incorrect: Counts still happen, but extra items complicate them."
+    ],
+    "reference": "Fuller – Surgical Technology, case preparation"
+  },
+  {
+    "id": "PRE-Q-0289",
+    "category": "preop",
+    "subtopic": "I.A.12",
+    "difficulty": 2,
+    "stem": "During setup, many people are walking in and out of the room. Why does this matter?",
+    "options": [
+      "Traffic makes the room much too warm for the open sterile supplies",
+      "Traffic stirs up air and raises the risk of contaminating the field",
+      "Traffic makes the circulator lose count of all the opened sterile items",
+      "Traffic has no effect once the sterile field is covered"
+    ],
+    "answer": 1,
+    "explanation": "Limit traffic and door openings once sterile supplies are open.",
+    "optionRationales": [
+      "Incorrect: Temperature isn’t the main concern.",
+      "Correct: Door openings and movement increase airborne particles and contamination.",
+      "Incorrect: Counting isn’t the main concern.",
+      "Incorrect: Traffic affects open and covered fields alike."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "PRE-Q-0290",
+    "category": "preop",
+    "subtopic": "I.A.13",
+    "difficulty": 2,
+    "stem": "How long should a timed surgical scrub with an antiseptic soap last?",
+    "options": [
+      "Until the skin on both hands feels completely dry",
+      "About 20 seconds, the same as for a routine hand wash",
+      "At least 15 minutes for every scrub of the day",
+      "As long as the antiseptic maker’s instructions state"
+    ],
+    "answer": 3,
+    "explanation": "Surgical scrub: follow the antiseptic manufacturer’s instructions for time or method.",
+    "optionRationales": [
+      "Incorrect: Drying isn’t a timer for scrubbing.",
+      "Incorrect: 20 seconds is a basic hand wash.",
+      "Incorrect: 15 minutes is excessive and damages skin.",
+      "Correct: The product’s instructions set the scrub time (often 2–5 minutes)."
+    ],
+    "reference": "AORN Guidelines, hand hygiene"
+  },
+  {
+    "id": "PRE-Q-0291",
+    "category": "preop",
+    "subtopic": "I.A.13",
+    "difficulty": 2,
+    "stem": "In the counted brush-stroke method, how is the scrub measured?",
+    "options": [
+      "By the number of minutes shown on the wall clock above the scrub sink",
+      "By a set number of strokes on each surface of the fingers, hands and arms",
+      "By the amount of antiseptic used, measured in pumps from the dispenser",
+      "By the number of times the hands are rinsed under the running water"
+    ],
+    "answer": 1,
+    "explanation": "Two methods: timed scrub or counted brush-stroke scrub.",
+    "optionRationales": [
+      "Incorrect: Minutes describe the timed method.",
+      "Correct: Each surface (each side of each finger, hand and arm) gets a set number of strokes.",
+      "Incorrect: Pumps aren’t the measure.",
+      "Incorrect: Rinses aren’t the measure."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical scrub"
+  },
+  {
+    "id": "PRE-Q-0292",
+    "category": "preop",
+    "subtopic": "I.A.13",
+    "difficulty": 1,
+    "stem": "In what order are the areas scrubbed in a surgical scrub?",
+    "options": [
+      "Nails and fingers, then hands, then arms to above the elbows",
+      "The order doesn’t matter as long as all areas are done",
+      "Elbows first, then the forearms, then the hands and fingers",
+      "Arms first, then the fingers, then the backs of both hands"
+    ],
+    "answer": 0,
+    "explanation": "Scrub from fingertips to 2 in above the elbows.",
+    "optionRationales": [
+      "Correct: The scrub moves from the cleanest (fingertips) to less clean areas (elbows).",
+      "Incorrect: Order matters.",
+      "Incorrect: Starting at the elbow moves dirt toward the hands.",
+      "Incorrect: Arms before hands breaks the clean-to-less-clean order."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical scrub"
+  },
+  {
+    "id": "PRE-Q-0293",
+    "category": "preop",
+    "subtopic": "I.A.13",
+    "difficulty": 1,
+    "stem": "What is done with a scrub brush or sponge after the surgical scrub?",
+    "options": [
+      "It is discarded",
+      "It is passed to the next scrub",
+      "It is rinsed for reuse",
+      "It is kept for the next case"
+    ],
+    "answer": 0,
+    "explanation": "Scrub brushes/sponges are single-use and discarded.",
+    "optionRationales": [
+      "Correct: Disposable scrub brushes are single-use.",
+      "Incorrect: They aren’t shared.",
+      "Incorrect: They aren’t reused.",
+      "Incorrect: They aren’t kept."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical scrub"
+  },
+  {
+    "id": "PRE-Q-0294",
+    "category": "preop",
+    "subtopic": "I.A.13",
+    "difficulty": 2,
+    "stem": "How are the arms rinsed after the surgical scrub?",
+    "options": [
+      "With the hands held below the elbows to let water drain",
+      "Back and forth along the arms several times each",
+      "From the fingertips toward the elbows, in one direction",
+      "From the elbows toward the fingertips, then shaken dry"
+    ],
+    "answer": 2,
+    "explanation": "Rinse fingertips to elbows with hands held up; don’t let water run back down.",
+    "optionRationales": [
+      "Incorrect: Hands below elbows lets water run onto the hands.",
+      "Incorrect: Back-and-forth movement brings water back to the hands.",
+      "Correct: Water flows from the cleanest area (hands) to the elbows and off, without running back.",
+      "Incorrect: Elbow-to-fingertip moves contamination to the hands."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical scrub"
+  },
+  {
+    "id": "PRE-Q-0295",
+    "category": "preop",
+    "subtopic": "I.A.13",
+    "difficulty": 3,
+    "stem": "Between two cases, the scrub removes the gown and gloves. What is needed before gowning again?",
+    "options": [
+      "A basic hand wash with plain soap for about 10 seconds",
+      "Hand lotion, then new gloves, without another scrub",
+      "Nothing, since the hands were covered by gloves throughout",
+      "Surgical hand antisepsis again, by scrub or approved rub"
+    ],
+    "answer": 3,
+    "explanation": "Perform surgical hand antisepsis before each new case.",
+    "optionRationales": [
+      "Incorrect: Plain soap isn’t surgical antisepsis.",
+      "Incorrect: Lotion isn’t antisepsis.",
+      "Incorrect: Gloves can have holes, and organisms grow under gloves.",
+      "Correct: Hands must have surgical antisepsis before every new gowning and gloving."
+    ],
+    "reference": "AORN Guidelines, hand hygiene"
+  },
+  {
+    "id": "PRE-Q-0296",
+    "category": "preop",
+    "subtopic": "I.A.13",
+    "difficulty": 1,
+    "stem": "After scrubbing, how does the scrub enter the OR?",
+    "options": [
+      "Pushing the door open with the hands",
+      "Turning the door handle with an elbow",
+      "Waiting for the circulator to carry them",
+      "Backing through the door with hands up"
+    ],
+    "answer": 3,
+    "explanation": "Enter the room back first, hands held up and away from the body.",
+    "optionRationales": [
+      "Incorrect: Hands would be contaminated.",
+      "Incorrect: Elbows are part of the scrubbed area.",
+      "Incorrect: The scrub isn’t carried.",
+      "Correct: The scrub backs in so the hands touch nothing."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical scrub"
+  },
+  {
+    "id": "PRE-Q-0297",
+    "category": "preop",
+    "subtopic": "I.A.13",
+    "difficulty": 2,
+    "stem": "Why is chlorhexidine gluconate (CHG) often chosen as a surgical scrub agent?",
+    "options": [
+      "It works only on visibly soiled hands and nowhere else",
+      "It has persistent activity that keeps working on the skin",
+      "It needs no rinsing and no friction to be effective",
+      "It is the only scrub agent that reliably kills bacterial spores"
+    ],
+    "answer": 1,
+    "explanation": "CHG: broad-spectrum, persistent activity; iodophors are another option.",
+    "optionRationales": [
+      "Incorrect: It isn’t limited to soiled hands.",
+      "Correct: CHG binds to the skin and has residual (persistent) antimicrobial activity under gloves.",
+      "Incorrect: CHG scrubs need friction and rinsing per instructions.",
+      "Incorrect: CHG doesn’t reliably kill spores."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical scrub"
+  },
+  {
+    "id": "PRE-Q-0298",
+    "category": "preop",
+    "subtopic": "I.A.13",
+    "difficulty": 1,
+    "stem": "How is antiseptic usually dispensed at the scrub sink?",
+    "options": [
+      "By pouring it from an open bottle with the clean hands",
+      "By a dispenser that must be pressed with the fingertips",
+      "By a foot, knee or elbow pump, without using the hands",
+      "By the circulator, who squeezes it into the scrub’s hands"
+    ],
+    "answer": 2,
+    "explanation": "Scrub sinks use hands-free water and antiseptic controls.",
+    "optionRationales": [
+      "Incorrect: Pouring touches the bottle.",
+      "Incorrect: Fingertip pumps contaminate the hands.",
+      "Correct: Hands-free dispensers avoid contaminating the hands during the scrub.",
+      "Incorrect: The circulator doesn’t dispense for the scrub."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical scrub"
+  },
+  {
+    "id": "PRE-Q-0299",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "difficulty": 1,
+    "stem": "When the scrub lifts a sterile gown to put it on, how is it allowed to unfold?",
+    "options": [
+      "Held close against the chest so it doesn’t touch anything else",
+      "Held away from the body, letting it unfold with the inside facing the scrub",
+      "Shaken out firmly so that every one of the folds opens up at the same time",
+      "Spread out flat on the back table first, then picked up again by the hem"
+    ],
+    "answer": 1,
+    "explanation": "Gowning: lift at the neckline, step back, let it unfold inside toward you, insert arms.",
+    "optionRationales": [
+      "Incorrect: Holding it against the chest touches the scrub attire.",
+      "Correct: Holding it at arm’s length lets it unfold freely without touching anything unsterile.",
+      "Incorrect: Shaking creates air currents and risks contact.",
+      "Incorrect: Laying it on the back table and grabbing the hem isn’t the technique."
+    ],
+    "reference": "Fuller – Surgical Technology, gowning and gloving"
+  },
+  {
+    "id": "PRE-Q-0300",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "difficulty": 1,
+    "stem": "Who ties the neck and inside waist ties of the scrub’s gown?",
+    "options": [
+      "The surgeon, after they have finished their own gowning",
+      "No one, because these ties are left untied",
+      "The circulator, touching only the back of the gown",
+      "The scrub, reaching behind with the gloved hands"
+    ],
+    "answer": 2,
+    "explanation": "Circulator ties the back of the gown; the wraparound tie is done with a card or sterile helper.",
+    "optionRationales": [
+      "Incorrect: The surgeon doesn’t tie the scrub’s gown.",
+      "Incorrect: The ties are secured.",
+      "Correct: The circulator secures the back ties, touching only the inside and back of the gown.",
+      "Incorrect: Reaching behind contaminates the gloves."
+    ],
+    "reference": "Fuller – Surgical Technology, gowning and gloving"
+  },
+  {
+    "id": "PRE-Q-0301",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "difficulty": 2,
+    "stem": "During closed gloving, how is the first glove placed on the sleeve?",
+    "options": [
+      "Inside out, with the cuff pulled over the hand right away by the scrub",
+      "Palm-down on the sleeve, with the fingers pointing toward the elbow",
+      "Held by the cuff with the bare fingers to line it up first",
+      "Palm-up on the hand, with the fingers pointing at the fingertips"
+    ],
+    "answer": 1,
+    "explanation": "Closed glove: palm-down, fingers toward elbow, cuff grasped through the sleeve and flipped over the hand.",
+    "optionRationales": [
+      "Incorrect: Inside-out placement isn’t the method.",
+      "Correct: The glove lies palm to palm on the sleeve, fingers toward the elbow, and is flipped over the cuff.",
+      "Incorrect: In closed gloving the bare fingers never touch the glove.",
+      "Incorrect: That isn’t the closed-glove placement."
+    ],
+    "reference": "Fuller – Surgical Technology, gowning and gloving"
+  },
+  {
+    "id": "PRE-Q-0302",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "difficulty": 2,
+    "stem": "Once the gloves are on, what should be true of the gown’s knitted cuffs?",
+    "options": [
+      "They are left partly showing at the wrist",
+      "They are completely covered by the gloves",
+      "They are pulled down over the glove cuffs",
+      "They are rolled up above the wrist line"
+    ],
+    "answer": 1,
+    "explanation": "Gown cuffs must stay covered by glove cuffs.",
+    "optionRationales": [
+      "Incorrect: Any exposed cuff is a contamination risk.",
+      "Correct: The cuffs are considered unsterile once the hands pass through, so they must be covered by the gloves.",
+      "Incorrect: Cuffs over gloves would be exposed.",
+      "Incorrect: Rolling them up exposes them."
+    ],
+    "reference": "Fuller – Surgical Technology, gowning and gloving"
+  },
+  {
+    "id": "PRE-Q-0303",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "difficulty": 2,
+    "stem": "For which task is open gloving used without a sterile gown?",
+    "options": [
+      "Draping the back table",
+      "Scrubbing in for a laparotomy",
+      "Inserting a urinary catheter",
+      "Gowning for a cesarean"
+    ],
+    "answer": 2,
+    "explanation": "Open gloving: sterile tasks without a gown, or when gloves are changed per policy.",
+    "optionRationales": [
+      "Incorrect: Draping the back table is done gowned and gloved.",
+      "Incorrect: Scrubbing in for a laparotomy uses gown and closed gloving.",
+      "Correct: Open gloving gives sterile hands for procedures that don’t need a gown, such as catheterization.",
+      "Incorrect: A cesarean scrub wears a gown."
+    ],
+    "reference": "Fuller – Surgical Technology, gowning and gloving"
+  },
+  {
+    "id": "PRE-Q-0304",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "difficulty": 2,
+    "stem": "When double gloving, which glove size is often chosen for the inner pair?",
+    "options": [
+      "Whatever size is open on the table",
+      "Two full sizes smaller than usual",
+      "Exactly the same as the outer pair",
+      "A half size larger than usual"
+    ],
+    "answer": 3,
+    "explanation": "Double gloving improves protection; choose sizes for comfort and dexterity.",
+    "optionRationales": [
+      "Incorrect: Size shouldn’t be random.",
+      "Incorrect: Much smaller gloves restrict circulation and dexterity.",
+      "Incorrect: Same size works for some but is often tighter.",
+      "Correct: A slightly larger inner glove can be more comfortable and reduce constriction (per manufacturer or user preference)."
+    ],
+    "reference": "AORN Guidelines, sharps safety"
+  },
+  {
+    "id": "PRE-Q-0305",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "difficulty": 2,
+    "stem": "Why are powdered surgical gloves no longer used in the US?",
+    "options": [
+      "The FDA banned them because powder can cause harm",
+      "They cost more than powder-free gloves to buy",
+      "They can’t be sterilized by the normal factory process",
+      "They tear much more easily than powder-free gloves"
+    ],
+    "answer": 0,
+    "explanation": "Powdered surgical gloves are banned in the US; use powder-free gloves.",
+    "optionRationales": [
+      "Correct: The FDA banned powdered surgical gloves (2017) due to risks such as adhesions, inflammation and allergic reactions.",
+      "Incorrect: Cost isn’t the reason.",
+      "Incorrect: They could be sterilized.",
+      "Incorrect: Tearing isn’t the reason."
+    ],
+    "reference": "FDA, ban on powdered medical gloves"
+  },
+  {
+    "id": "PRE-Q-0306",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "difficulty": 1,
+    "stem": "A team member has a latex allergy. Which gloves should they use?",
+    "options": [
+      "Latex-free gloves, such as synthetic ones",
+      "Any gloves, with extra hand lotion underneath",
+      "Latex gloves worn over a cotton glove liner",
+      "Latex gloves rinsed well in sterile water"
+    ],
+    "answer": 0,
+    "explanation": "Latex allergy (staff or patient): latex-free gloves and supplies.",
+    "optionRationales": [
+      "Correct: Synthetic latex-free gloves (e.g. nitrile, polyisoprene) avoid the allergen.",
+      "Incorrect: Lotion doesn’t block latex proteins.",
+      "Incorrect: Liners don’t prevent latex exposure.",
+      "Incorrect: Rinsing doesn’t remove the allergen."
+    ],
+    "reference": "AORN Guidelines, latex safety"
+  },
+  {
+    "id": "PRE-Q-0307",
+    "category": "preop",
+    "subtopic": "I.A.14",
+    "difficulty": 1,
+    "stem": "While the scrub is gowning, the gown brushes an unsterile surface. What should happen?",
+    "options": [
+      "Wipe that spot with a sterile towel",
+      "Continue, since the gown isn’t gloved yet",
+      "Cover the spot with a sterile sleeve",
+      "Discard it and put on a new gown"
+    ],
+    "answer": 3,
+    "explanation": "If contamination occurs while gowning, start again with a new gown.",
+    "optionRationales": [
+      "Incorrect: Wiping doesn’t restore sterility.",
+      "Incorrect: Gloving doesn’t make the gown sterile again.",
+      "Incorrect: During gowning, a fresh gown is the correct action.",
+      "Correct: A gown that touches an unsterile surface is contaminated and is replaced."
+    ],
+    "reference": "Fuller – Surgical Technology, gowning and gloving"
+  },
+  {
+    "id": "PRE-Q-0308",
+    "category": "preop",
+    "subtopic": "I.A.15",
+    "difficulty": 2,
+    "stem": "How is the Mayo stand steadied while the scrub drapes it?",
+    "options": [
+      "It is taped to the floor first with tape",
+      "The circulator holds the top tray steady",
+      "It is leaned against the back table",
+      "The scrub places a foot on its base"
+    ],
+    "answer": 3,
+    "explanation": "Drape the Mayo with the folded cuff over the hands, foot on the base.",
+    "optionRationales": [
+      "Incorrect: Taping to the floor isn’t standard.",
+      "Incorrect: The circulator shouldn’t touch the tray being draped.",
+      "Incorrect: Leaning it risks contamination.",
+      "Correct: A foot on the base keeps the stand from tipping or rolling while the cover is slid on."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0309",
+    "category": "preop",
+    "subtopic": "I.A.15",
+    "difficulty": 2,
+    "stem": "A standard back table pack is opened by the circulator. What does the inner wrapper usually become?",
+    "options": [
+      "The sleeve cover for the Mayo stand",
+      "The sterile cover for the back table",
+      "The scrub’s own sterile hand towel",
+      "The first large drape for the patient"
+    ],
+    "answer": 1,
+    "explanation": "Back table pack: circulator opens the outer layers; the inner wrap covers the table.",
+    "optionRationales": [
+      "Incorrect: The Mayo has its own cover.",
+      "Correct: In many packs, the inner wrapper opens out to become the table cover.",
+      "Incorrect: Hand towels are separate.",
+      "Incorrect: Patient drapes are inside the pack."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0310",
+    "category": "preop",
+    "subtopic": "I.A.15",
+    "difficulty": 2,
+    "stem": "While draping the back table, the scrub sees a small tear in the cover. What should be done?",
+    "options": [
+      "Ignore it, since the tear is only a small one",
+      "Tape over the tear with sterile tape",
+      "Place a basin over the tear to hide it",
+      "Add another sterile drape layer or replace it"
+    ],
+    "answer": 3,
+    "explanation": "Damaged drapes are reinforced with a new sterile layer or replaced.",
+    "optionRationales": [
+      "Incorrect: Any tear breaks the barrier.",
+      "Incorrect: Tape isn’t an accepted barrier repair.",
+      "Incorrect: A basin doesn’t restore the barrier everywhere around it.",
+      "Correct: A tear breaks the barrier, so the area is covered with sterile drape or the cover replaced."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0311",
+    "category": "preop",
+    "subtopic": "I.A.15",
+    "difficulty": 1,
+    "stem": "Why are impervious (fluid-resistant) table covers used?",
+    "options": [
+      "To stop moisture from wicking through",
+      "To reflect more light onto the field",
+      "To make the table easier to move around",
+      "To keep the instruments warm until used"
+    ],
+    "answer": 0,
+    "explanation": "Use impervious drapes and table covers to prevent strike-through.",
+    "optionRationales": [
+      "Correct: Impervious material prevents strike-through contamination from wet items.",
+      "Incorrect: Light reflection isn’t the reason.",
+      "Incorrect: Mobility isn’t the reason.",
+      "Incorrect: Warmth isn’t the reason."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0312",
+    "category": "preop",
+    "subtopic": "I.A.15",
+    "difficulty": 1,
+    "stem": "How is a basin ring stand covered for the case?",
+    "options": [
+      "It isn’t covered; basins sit on bare metal",
+      "By a separate sterile towel taped around the ring",
+      "By the sterile basin set opened on top of it",
+      "By the Mayo stand sleeve cover pulled down over it"
+    ],
+    "answer": 2,
+    "explanation": "The basin set wrapper drapes the ring stand when opened.",
+    "optionRationales": [
+      "Incorrect: The basin set wrapper covers the stand.",
+      "Incorrect: Tape and towels aren’t used.",
+      "Correct: When the circulator opens the basin set on the ring stand, its wrapper drapes the stand.",
+      "Incorrect: The Mayo cover is for the Mayo stand."
+    ],
+    "reference": "Fuller – Surgical Technology, case preparation"
+  },
+  {
+    "id": "PRE-Q-0313",
+    "category": "preop",
+    "subtopic": "I.A.15",
+    "difficulty": 2,
+    "stem": "Which part of a draped Mayo stand is considered sterile?",
+    "options": [
+      "The top tray surface, down to the level of the tray",
+      "The whole cover, all the way down to the floor",
+      "Only the front edge, which is closest to the surgeon",
+      "Only the underside of the tray, which faces the floor"
+    ],
+    "answer": 0,
+    "explanation": "Draped tables and Mayo stands are sterile only at table (tray) level.",
+    "optionRationales": [
+      "Correct: As with any table, only the top surface at tray level is sterile.",
+      "Incorrect: Below table level is unsterile.",
+      "Incorrect: The whole top is sterile, not just the edge.",
+      "Incorrect: The underside isn’t a work surface and is below level."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "PRE-Q-0314",
+    "category": "preop",
+    "subtopic": "I.A.16",
+    "difficulty": 3,
+    "stem": "After the contaminated part of a bowel case, what is part of the “clean closing” setup?",
+    "options": [
+      "The same instruments, rinsed in saline in the basin on the back table",
+      "The contaminated instruments, wiped clean with a moist lap sponge",
+      "New sutures only, while everything else on the field stays the same",
+      "Fresh instruments, new gloves and fresh drapes as policy requires"
+    ],
+    "answer": 3,
+    "explanation": "Clean closing: new instruments, gloves, and fresh drapes or gowns per policy before closure.",
+    "optionRationales": [
+      "Incorrect: Rinsing doesn’t decontaminate.",
+      "Incorrect: Wiping doesn’t decontaminate.",
+      "Incorrect: Sutures alone don’t prevent wound contamination.",
+      "Correct: Clean closing uses instruments and gloves (and gowns or drapes per policy) that didn’t touch the bowel lumen."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "PRE-Q-0315",
+    "category": "preop",
+    "subtopic": "I.A.16",
+    "difficulty": 3,
+    "stem": "A skin graft is taken from a clean thigh to cover an infected wound. Why are separate instruments used for the donor site?",
+    "options": [
+      "To allow the donor site to be closed with a different type of suture",
+      "To keep organisms from the infected wound away from the clean donor site",
+      "To speed up the case, since two surgeons always work at the same time",
+      "To keep the count simple by having fewer instruments on each of the trays"
+    ],
+    "answer": 1,
+    "explanation": "Separate setups protect clean sites from contaminated ones in the same patient.",
+    "optionRationales": [
+      "Incorrect: Suture choice isn’t the reason.",
+      "Correct: Separate setups prevent carrying bacteria from a contaminated site to a clean one.",
+      "Incorrect: Speed isn’t the main reason.",
+      "Incorrect: Counts are still done for all instruments."
+    ],
+    "reference": "Fuller – Surgical Technology, plastic surgery"
+  },
+  {
+    "id": "PRE-Q-0316",
+    "category": "preop",
+    "subtopic": "I.A.16",
+    "difficulty": 2,
+    "stem": "The suction tip has been used inside the opened bowel. What should be done before closing?",
+    "options": [
+      "Wipe the outside with a lap sponge",
+      "Rinse it through with saline and keep it",
+      "Keep it, since suction is always clean",
+      "Replace it with a clean suction tip"
+    ],
+    "answer": 3,
+    "explanation": "Items used in the bowel lumen (including suction tips) are isolated and replaced.",
+    "optionRationales": [
+      "Incorrect: Wiping doesn’t decontaminate it.",
+      "Incorrect: Rinsing doesn’t decontaminate it.",
+      "Incorrect: It contacted contaminated contents.",
+      "Correct: A suction tip used in the lumen is contaminated and is replaced for closure."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "PRE-Q-0317",
+    "category": "preop",
+    "subtopic": "I.A.16",
+    "difficulty": 2,
+    "stem": "When the contaminated portion of the case is over, what happens to the secondary Mayo stand?",
+    "options": [
+      "It is uncovered and used to hold the dressing supplies at the end",
+      "It is used to hold the clean closing instruments",
+      "It stays separate and its items aren’t returned to the clean setup",
+      "Its instruments are moved back to the main Mayo stand for the closure"
+    ],
+    "answer": 2,
+    "explanation": "Keep the contaminated setup separate until the end of the case.",
+    "optionRationales": [
+      "Incorrect: Its cover is contaminated and isn’t reused for dressings.",
+      "Incorrect: Clean instruments go on a clean surface.",
+      "Correct: Contaminated items stay apart (or leave the field) and never mix with the clean setup.",
+      "Incorrect: Mixing them would contaminate the closure."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "PRE-Q-0318",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "difficulty": 1,
+    "stem": "How are suture packets usually arranged on the back table?",
+    "options": [
+      "Randomly, since the surgeon chooses each one",
+      "By packet color, from light to dark shades",
+      "In a pile, still sealed in their boxes",
+      "In the order they are likely to be used"
+    ],
+    "answer": 3,
+    "explanation": "Organize the back table logically and consistently, in order of use.",
+    "optionRationales": [
+      "Incorrect: Random placement slows the case.",
+      "Incorrect: Color isn’t the organizing principle.",
+      "Incorrect: Boxes aren’t opened onto the field.",
+      "Correct: Arranging sutures in order of use speeds passing."
+    ],
+    "reference": "Fuller – Surgical Technology, case preparation"
+  },
+  {
+    "id": "PRE-Q-0319",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "difficulty": 2,
+    "stem": "Two basins on the back table contain saline and sterile water. What should the scrub do?",
+    "options": [
+      "Ask the circulator which is which later",
+      "Label each basin with its contents",
+      "Remember which is which without labels",
+      "Use the same basin for both fluids"
+    ],
+    "answer": 1,
+    "explanation": "Label all containers of solutions and medications on the field.",
+    "optionRationales": [
+      "Incorrect: The scrub must know at all times.",
+      "Correct: Every solution on the field is labeled, including those in basins.",
+      "Incorrect: Memory fails and causes errors.",
+      "Incorrect: Mixing defeats the purpose."
+    ],
+    "reference": "AORN Guidelines, medication safety"
+  },
+  {
+    "id": "PRE-Q-0320",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "difficulty": 1,
+    "stem": "Where should sharps be kept on the field during setup?",
+    "options": [
+      "Loose on the Mayo stand under a towel",
+      "In the basin with the warm saline",
+      "In a needle counter or sharps container",
+      "In a pile with the clean counted sponges"
+    ],
+    "answer": 2,
+    "explanation": "Contain sharps in a counter or container from the start of setup.",
+    "optionRationales": [
+      "Incorrect: Loose sharps under towels cause injuries and loss.",
+      "Incorrect: Sharps in basins are hidden.",
+      "Correct: A needle counter contains sharps safely and helps the count.",
+      "Incorrect: Sharps mixed with sponges cause injury."
+    ],
+    "reference": "Fuller – Surgical Technology, sharps safety"
+  },
+  {
+    "id": "PRE-Q-0321",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "difficulty": 2,
+    "stem": "Which items should be ready first on the Mayo stand for draping the patient?",
+    "options": [
+      "Closing sutures and the disposable skin stapler",
+      "The dressing supplies and the adhesive tape",
+      "The specimen containers and labels",
+      "Towels and towel clips, in order of use"
+    ],
+    "answer": 3,
+    "explanation": "Set up in the sequence of the procedure: draping items first.",
+    "optionRationales": [
+      "Incorrect: Closing items come last.",
+      "Incorrect: Dressings come last.",
+      "Incorrect: Specimen items aren’t needed for draping.",
+      "Correct: Draping comes first, so towels and clips are ready on top."
+    ],
+    "reference": "Fuller – Surgical Technology, case preparation"
+  },
+  {
+    "id": "PRE-Q-0322",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "difficulty": 1,
+    "stem": "After the suction tubing is connected on the field, how is the suction tested?",
+    "options": [
+      "Suction a little sterile saline or water through it",
+      "Wait until the surgeon first uses it on the patient",
+      "Hold the tip against the scrub’s gloved palm to feel it",
+      "Ask the circulator to look at the suction canister"
+    ],
+    "answer": 0,
+    "explanation": "Test suction on the field before the incision.",
+    "optionRationales": [
+      "Correct: Drawing fluid through the tip confirms it works before the case starts.",
+      "Incorrect: Testing during surgery is too late.",
+      "Incorrect: Suctioning the glove can damage it.",
+      "Incorrect: Looking at the canister doesn’t test the tip."
+    ],
+    "reference": "Fuller – Surgical Technology, case preparation"
+  },
+  {
+    "id": "PRE-Q-0323",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "difficulty": 1,
+    "stem": "What should be ready on the back table for any tissue removed?",
+    "options": [
+      "A specimen container or cup marked for specimens",
+      "A dry sponge on which to place the specimen",
+      "The kick bucket on the floor next to the scrub’s feet",
+      "A towel folded neatly on the corner of the Mayo stand"
+    ],
+    "answer": 0,
+    "explanation": "Have a designated, labeled place for specimens on the back table.",
+    "optionRationales": [
+      "Correct: A designated specimen container keeps the tissue safe and separate.",
+      "Incorrect: Specimens on sponges can be thrown away.",
+      "Incorrect: The kick bucket is for used sponges.",
+      "Incorrect: Towels aren’t specimen containers."
+    ],
+    "reference": "AORN Guidelines, specimen management"
+  },
+  {
+    "id": "PRE-Q-0324",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "difficulty": 1,
+    "stem": "How are the patient drapes stacked on the back table?",
+    "options": [
+      "Unfolded flat, so that each can be seen clearly",
+      "With the largest drape on the top of the pile",
+      "In any order, since all drapes go on the patient",
+      "In order of use, with the first drape on top"
+    ],
+    "answer": 3,
+    "explanation": "Stack drapes in the order they will be applied.",
+    "optionRationales": [
+      "Incorrect: Drapes are kept folded for correct application.",
+      "Incorrect: Size isn’t the order.",
+      "Incorrect: The order affects how smoothly draping goes.",
+      "Correct: Stacking in order of use lets the scrub hand them up in sequence."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "PRE-Q-0325",
+    "category": "preop",
+    "subtopic": "I.A.17",
+    "difficulty": 2,
+    "stem": "Why are suture packets usually opened onto the field only as they are needed?",
+    "options": [
+      "Because the surgeon must open each one personally",
+      "To avoid waste and make needle counts easier",
+      "Because packets can’t be sterilized in a group",
+      "Because suture loses strength once it is unpacked"
+    ],
+    "answer": 1,
+    "explanation": "Open suture as needed, while anticipating the next ones.",
+    "optionRationales": [
+      "Incorrect: The circulator opens them, not the surgeon.",
+      "Correct: Opening only what is needed reduces waste and the number of needles to track.",
+      "Incorrect: Packets come sterile; batch sterilization isn’t the issue.",
+      "Incorrect: Opening doesn’t immediately weaken most sutures (gut is the exception and is used promptly)."
+    ],
+    "reference": "Fuller – Surgical Technology, case preparation"
   }
 ]
