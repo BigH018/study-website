@@ -4606,20 +4606,21 @@
     "difficulty": 1,
     "stem": "According to CDC guidance, how long should the hands be lathered and rubbed during a basic hand wash with soap and water?",
     "options": [
-      "At least 20 seconds",
+      "At least 15 to 20 seconds",
       "Until the water runs warm",
       "About 5 seconds only",
       "A full 5 minutes each"
     ],
     "answer": 0,
-    "explanation": "Basic hand wash: wet, soap, rub all surfaces for at least 20 seconds, rinse, dry with paper towel.",
+    "explanation": "Basic hand wash: wet, soap, rub all surfaces for at least 15–20 seconds, rinse, dry with a paper towel.",
     "optionRationales": [
-      "Correct: The CDC recommends rubbing lathered hands for at least 20 seconds, covering all surfaces.",
+      "Correct: CDC guidance is to rub lathered hands vigorously for at least 15–20 seconds (15 seconds in the healthcare guideline, 20 seconds in general guidance), covering all surfaces.",
       "Incorrect: Water temperature isn’t a timer for hand washing.",
       "Incorrect: Five seconds is too short to remove soil and transient flora.",
       "Incorrect: Five minutes is longer than a basic hand wash needs; that is closer to old surgical scrub times."
     ],
-    "reference": "CDC, hand hygiene in healthcare settings"
+    "reference": "CDC, hand hygiene in healthcare settings",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0202",
@@ -4641,7 +4642,8 @@
       "Correct: Enough product to cover every surface, rubbed in until dry (about 20 seconds), kills transient organisms.",
       "Incorrect: Visibly soiled hands need soap and water."
     ],
-    "reference": "CDC, hand hygiene in healthcare settings"
+    "reference": "CDC, hand hygiene in healthcare settings",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0203",
@@ -4663,7 +4665,8 @@
       "Correct: Petroleum-based lotions can break down latex gloves, and some lotions interfere with CHG activity.",
       "Incorrect: Lotion is allowed and helps protect skin integrity; the product must be compatible."
     ],
-    "reference": "AORN Guidelines, hand hygiene"
+    "reference": "AORN Guidelines, hand hygiene",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0204",
@@ -4685,7 +4688,8 @@
       "Correct: Non-intact or weeping skin harbors microbes and risks exposure; it is reported and assessed under facility policy.",
       "Incorrect: Hiding it ignores the infection and exposure risk."
     ],
-    "reference": "AORN Guidelines, hand hygiene"
+    "reference": "AORN Guidelines, hand hygiene",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0205",
@@ -4707,7 +4711,8 @@
       "Correct: Cards list the surgeon’s usual position, prep, drapes, equipment, supplies, instruments, sutures and dressings.",
       "Incorrect: Anesthesia plans aren’t on the surgeon’s card."
     ],
-    "reference": "Fuller – Surgical Technology, preference cards"
+    "reference": "Fuller – Surgical Technology, preference cards",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0206",
@@ -4729,7 +4734,8 @@
       "Incorrect: The card is a guide, not a rule that overrides the surgeon.",
       "Correct: The surgeon’s request in the case comes first; if the preference has changed, the card is updated per policy."
     ],
-    "reference": "Fuller – Surgical Technology, preference cards"
+    "reference": "Fuller – Surgical Technology, preference cards",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0207",
@@ -4751,7 +4757,8 @@
       "Incorrect: They need to be in the room, not in central supply.",
       "Incorrect: Opening them routinely wastes supplies."
     ],
-    "reference": "Fuller – Surgical Technology, preference cards"
+    "reference": "Fuller – Surgical Technology, preference cards",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0208",
@@ -4773,7 +4780,8 @@
       "Incorrect: The laparoscopic card lists different equipment and supplies.",
       "Incorrect: Another surgeon’s card reflects different preferences."
     ],
-    "reference": "Fuller – Surgical Technology, preference cards"
+    "reference": "Fuller – Surgical Technology, preference cards",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0209",
@@ -4795,7 +4803,8 @@
       "Incorrect: The last case may be a different procedure.",
       "Correct: The pick list, based on the surgeon’s card for that procedure, tells central supply what to pull."
     ],
-    "reference": "Fuller – Surgical Technology, preference cards"
+    "reference": "Fuller – Surgical Technology, preference cards",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0210",
@@ -4817,7 +4826,8 @@
       "Incorrect: Eyewear must be ready before the laser is used.",
       "Incorrect: Testing during surgery is too late."
     ],
-    "reference": "AORN Guidelines, laser safety"
+    "reference": "AORN Guidelines, laser safety",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0211",
@@ -4839,7 +4849,8 @@
       "Incorrect: Warmth comes from warming devices, not the bare table.",
       "Incorrect: Color doesn’t matter."
     ],
-    "reference": "Fuller – Surgical Technology, OR furniture and equipment"
+    "reference": "Fuller – Surgical Technology, OR furniture and equipment",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0212",
@@ -4861,7 +4872,8 @@
       "Correct: The C-arm and imaging staff are scheduled, and enough lead protection is available.",
       "Incorrect: Lighting isn’t the arrangement needed."
     ],
-    "reference": "Fuller – Surgical Technology, diagnostic imaging in surgery"
+    "reference": "Fuller – Surgical Technology, diagnostic imaging in surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0213",
@@ -4883,7 +4895,8 @@
       "Incorrect: Surgeon sign-off isn’t the reason.",
       "Correct: Loaner sets are processed by the facility’s sterile processing department, which takes time; late arrival leads to rushed or immediate-use sterilization."
     ],
-    "reference": "AORN Guidelines, instrument processing"
+    "reference": "AORN Guidelines, instrument processing",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0214",
@@ -4905,7 +4918,8 @@
       "Correct: Informed consent requires the nature of the procedure, risks, benefits and alternatives (including no treatment).",
       "Incorrect: Staff names aren’t required."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0215",
@@ -4927,7 +4941,8 @@
       "Correct: A witness confirms the identity of the signer and that they signed voluntarily; explaining risks is the surgeon’s job.",
       "Incorrect: The witness doesn’t judge the treatment choice."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0216",
@@ -4949,7 +4964,8 @@
       "Incorrect: Staff can’t consent for patients.",
       "Incorrect: Waiting could cost the patient’s life."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0217",
@@ -4971,7 +4987,8 @@
       "Incorrect: Family can’t override a competent patient.",
       "Incorrect: A signed form doesn’t remove the right to refuse."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0218",
@@ -4993,7 +5010,8 @@
       "Incorrect: A blank consent is invalid.",
       "Incorrect: Codes aren’t meaningful to patients."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0219",
@@ -5010,12 +5028,13 @@
     "answer": 2,
     "explanation": "Type and screen/crossmatch is done when transfusion may be needed.",
     "optionRationales": [
-      "Incorrect: A chest x-ray doesn’t either.",
-      "Incorrect: Glucose doesn’t either.",
+      "Incorrect: A chest x-ray assesses the heart and lungs; it says nothing about compatible blood.",
+      "Incorrect: Fasting glucose screens for diabetes; it says nothing about compatible blood.",
       "Correct: Type and crossmatch identifies compatible units reserved for the patient.",
       "Incorrect: Urinalysis doesn’t address blood availability."
     ],
-    "reference": "Fuller – Surgical Technology, preoperative patient assessment"
+    "reference": "Fuller – Surgical Technology, preoperative patient assessment",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0220",
@@ -5037,7 +5056,8 @@
       "Incorrect: Platelets don’t affect emergence.",
       "Incorrect: Pad size depends on patient size."
     ],
-    "reference": "Fuller – Surgical Technology, preoperative patient assessment"
+    "reference": "Fuller – Surgical Technology, preoperative patient assessment",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0221",
@@ -5059,7 +5079,8 @@
       "Incorrect: A1c doesn’t address contrast safety.",
       "Correct: Contrast can harm the kidneys, so renal function is checked."
     ],
-    "reference": "Fuller – Surgical Technology, preoperative patient assessment"
+    "reference": "Fuller – Surgical Technology, preoperative patient assessment",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0222",
@@ -5074,14 +5095,15 @@
       "Done within 1 year, with no update needed if nothing changed"
     ],
     "answer": 0,
-    "explanation": "H&P: within 30 days, with an update within 24 hours before surgery.",
+    "explanation": "CMS H&P: done no more than 30 days before (or within 24 hours after) admission, with an update within 24 hours after admission but before surgery.",
     "optionRationales": [
-      "Correct: An H&P within 30 days must be updated within 24 hours before surgery (and before the procedure).",
+      "Correct: Under CMS rules, an H&P done within 30 days before admission must be updated within 24 hours after admission or registration, and before surgery.",
       "Incorrect: A same-day H&P is allowed but not the only option.",
       "Incorrect: 90 days is too old.",
       "Incorrect: One year is too old."
     ],
-    "reference": "CMS Conditions of Participation, history and physical"
+    "reference": "CMS Conditions of Participation, history and physical",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0223",
@@ -5103,7 +5125,8 @@
       "Correct: Both are advance directives: one records treatment wishes, the other appoints someone to decide.",
       "Incorrect: This reverses them."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0224",
@@ -5125,7 +5148,8 @@
       "Incorrect: Head-down worsens breathing.",
       "Correct: Ramping lines up the ear with the sternal notch, which improves airway view and breathing."
     ],
-    "reference": "Fuller – Surgical Technology, bariatric surgery"
+    "reference": "Fuller – Surgical Technology, bariatric surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0225",
@@ -5147,7 +5171,8 @@
       "Incorrect: It still gives a reading, just an inaccurate one.",
       "Incorrect: A too-large cuff tends to read low."
     ],
-    "reference": "Fuller – Surgical Technology, bariatric surgery"
+    "reference": "Fuller – Surgical Technology, bariatric surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0226",
@@ -5169,7 +5194,8 @@
       "Incorrect: Cold rooms aren’t used for BP.",
       "Incorrect: Sweating isn’t the main reason."
     ],
-    "reference": "Fuller – Surgical Technology, geriatric patients"
+    "reference": "Fuller – Surgical Technology, geriatric patients",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0227",
@@ -5191,7 +5217,8 @@
       "Incorrect: They are usually removed for anesthesia and kept safely.",
       "Correct: Keeping them in until induction lets the patient hear and answer questions during checks."
     ],
-    "reference": "Fuller – Surgical Technology, geriatric patients"
+    "reference": "Fuller – Surgical Technology, geriatric patients",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0228",
@@ -5213,7 +5240,8 @@
       "Incorrect: A detailed risk talk frightens children.",
       "Incorrect: Noise and crowding increase fear."
     ],
-    "reference": "Fuller – Surgical Technology, pediatric surgery"
+    "reference": "Fuller – Surgical Technology, pediatric surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0229",
@@ -5222,7 +5250,7 @@
     "difficulty": 2,
     "stem": "Why must a child’s weight be recorded in kilograms before surgery?",
     "options": [
-      "The dispersive pad is chosen from the child’s weight in pounds",
+      "The anesthesia mask is chosen from the child’s weight in pounds",
       "Drug and fluid doses for children are calculated by weight",
       "The OR table must be set to the child’s exact weight",
       "The surgeon must document the weight for the billing code"
@@ -5230,12 +5258,13 @@
     "answer": 1,
     "explanation": "Record pediatric weights in kilograms to avoid dosing errors.",
     "optionRationales": [
-      "Incorrect: Pads are chosen by size category, and pounds/kg mix-ups cause dosing errors.",
+      "Incorrect: Masks are sized to the child’s face, not weight, and recording kilograms is about dosing.",
       "Correct: Pediatric medications and fluids are dosed per kilogram, so an accurate weight prevents dose errors.",
       "Incorrect: Tables aren’t set to weight.",
       "Incorrect: Billing isn’t the reason."
     ],
-    "reference": "Fuller – Surgical Technology, pediatric surgery"
+    "reference": "Fuller – Surgical Technology, pediatric surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0230",
@@ -5257,7 +5286,8 @@
       "Correct: Standard Precautions protect against bloodborne pathogens for every patient, whatever the diagnosis.",
       "Incorrect: Instruments are reprocessed normally."
     ],
-    "reference": "CDC, Standard Precautions"
+    "reference": "CDC, Standard Precautions",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0231",
@@ -5279,7 +5309,8 @@
       "Incorrect: A known allergy must be respected; CHG anaphylaxis can occur.",
       "Incorrect: Skipping the prep raises infection risk."
     ],
-    "reference": "AORN Guidelines, patient skin antisepsis"
+    "reference": "AORN Guidelines, patient skin antisepsis",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0232",
@@ -5301,7 +5332,8 @@
       "Incorrect: Flat supine can compress the vena cava.",
       "Correct: Left uterine displacement keeps the uterus off the vena cava and aorta, protecting blood pressure and fetal blood flow."
     ],
-    "reference": "Fuller – Surgical Technology, obstetric surgery"
+    "reference": "Fuller – Surgical Technology, obstetric surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0233",
@@ -5323,7 +5355,8 @@
       "Incorrect: Many surgeries proceed with blood conservation.",
       "Incorrect: Transfusing against a valid refusal is battery."
     ],
-    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+    "reference": "Fuller – Surgical Technology, legal and ethical issues",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0234",
@@ -5345,7 +5378,8 @@
       "Incorrect: High oxygen protects against sickling.",
       "Correct: Cold, dehydration, hypoxia and acidosis all promote sickling, so the team keeps the patient warm, hydrated and well oxygenated."
     ],
-    "reference": "Fuller – Surgical Technology, preoperative patient assessment"
+    "reference": "Fuller – Surgical Technology, preoperative patient assessment",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0235",
@@ -5367,7 +5401,8 @@
       "Correct: ORs need at least 20 total air changes per hour, with a minimum of fresh outdoor air.",
       "Incorrect: Two is far too few."
     ],
-    "reference": "AORN Guidelines, environment of care"
+    "reference": "AORN Guidelines, environment of care",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0236",
@@ -5389,7 +5424,8 @@
       "Incorrect: Removing trash and linen isn’t cleaning.",
       "Correct: Terminal cleaning covers all surfaces, equipment and the entire floor."
     ],
-    "reference": "AORN Guidelines, environmental cleaning"
+    "reference": "AORN Guidelines, environmental cleaning",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0237",
@@ -5411,7 +5447,8 @@
       "Correct: Turnover cleaning covers high-touch and used surfaces and the floor around the operative area.",
       "Incorrect: More than the back table is cleaned."
     ],
-    "reference": "AORN Guidelines, environmental cleaning"
+    "reference": "AORN Guidelines, environmental cleaning",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0238",
@@ -5433,7 +5470,8 @@
       "Incorrect: Sterile gowns are for scrubbed staff.",
       "Incorrect: Proper attire is required."
     ],
-    "reference": "AORN Guidelines, surgical attire"
+    "reference": "AORN Guidelines, surgical attire",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0239",
@@ -5455,7 +5493,8 @@
       "Correct: Unidirectional airflow sweeps air over the field, lowering airborne contamination where implant infection is a major concern.",
       "Incorrect: Attire is still required."
     ],
-    "reference": "Fuller – Surgical Technology, surgical environment"
+    "reference": "Fuller – Surgical Technology, surgical environment",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0240",
@@ -5477,7 +5516,8 @@
       "Incorrect: Doors bring traffic and air currents.",
       "Incorrect: Touching the wall can contaminate the drape."
     ],
-    "reference": "Fuller – Surgical Technology, surgical environment"
+    "reference": "Fuller – Surgical Technology, surgical environment",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0241",
@@ -5499,7 +5539,8 @@
       "Incorrect: Dry dusting spreads dust into the air.",
       "Incorrect: Reusing cloths between rooms spreads contamination."
     ],
-    "reference": "AORN Guidelines, environmental cleaning"
+    "reference": "AORN Guidelines, environmental cleaning",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0242",
@@ -5521,7 +5562,8 @@
       "Incorrect: The second suction is set up and working, not left boxed.",
       "Incorrect: The circulator doesn’t need a separate suction."
     ],
-    "reference": "Fuller – Surgical Technology, OR furniture and equipment"
+    "reference": "Fuller – Surgical Technology, OR furniture and equipment",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0243",
@@ -5540,10 +5582,11 @@
     "optionRationales": [
       "Correct: Very low humidity raises static and fire risk; high humidity allows condensation and microbial growth and can affect sterile packaging.",
       "Incorrect: Humidity doesn’t control temperature like this.",
-      "Incorrect: These aren’t the main effects.",
-      "Incorrect: These aren’t the main effects."
+      "Incorrect: Mask and glove integrity aren’t what the humidity range protects; it guards against static and moisture.",
+      "Incorrect: Humidity doesn’t make surgical lights flicker; the low-end concern is static, not drapes drying out."
     ],
-    "reference": "AORN Guidelines, environment of care"
+    "reference": "AORN Guidelines, environment of care",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0244",
@@ -5565,7 +5608,8 @@
       "Incorrect: Noise isn’t the main reason.",
       "Incorrect: Cooling isn’t the main reason."
     ],
-    "reference": "Fuller – Surgical Technology, surgical environment"
+    "reference": "Fuller – Surgical Technology, surgical environment",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0245",
@@ -5587,7 +5631,8 @@
       "Incorrect: Waiting until it is needed causes delays.",
       "Correct: Missing items are obtained during setup so the case isn’t delayed."
     ],
-    "reference": "Fuller – Surgical Technology, case preparation"
+    "reference": "Fuller – Surgical Technology, case preparation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0246",
@@ -5609,7 +5654,8 @@
       "Incorrect: Clean and dirty items are never mixed.",
       "Correct: Closed or covered carts protect sterile packages from dust, moisture and damage."
     ],
-    "reference": "AORN Guidelines, sterile storage"
+    "reference": "AORN Guidelines, sterile storage",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0247",
@@ -5631,7 +5677,8 @@
       "Incorrect: Opened items can’t be returned to stock.",
       "Incorrect: Similar isn’t the same; items will be missing."
     ],
-    "reference": "Fuller – Surgical Technology, case preparation"
+    "reference": "Fuller – Surgical Technology, case preparation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0248",
@@ -5653,7 +5700,8 @@
       "Incorrect: Overheated fluid can burn tissue.",
       "Correct: Warming cabinets are temperature-controlled and monitored, and solutions are rotated per the manufacturer’s limits."
     ],
-    "reference": "AORN Guidelines, hypothermia prevention"
+    "reference": "AORN Guidelines, hypothermia prevention",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0249",
@@ -5675,7 +5723,8 @@
       "Incorrect: Too much overlap causes pressure ridges.",
       "Incorrect: The cuff must overlap."
     ],
-    "reference": "AORN Guidelines, pneumatic tourniquet"
+    "reference": "AORN Guidelines, pneumatic tourniquet",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0250",
@@ -5697,7 +5746,8 @@
       "Incorrect: Vendors don’t set it.",
       "Incorrect: Patients don’t set it."
     ],
-    "reference": "AORN Guidelines, pneumatic tourniquet"
+    "reference": "AORN Guidelines, pneumatic tourniquet",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0251",
@@ -5719,7 +5769,8 @@
       "Incorrect: Pads aren’t cut.",
       "Correct: Hair prevents full contact, which can cause burns; clipping improves adhesion."
     ],
-    "reference": "Fuller – Surgical Technology, electrosurgery"
+    "reference": "Fuller – Surgical Technology, electrosurgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0252",
@@ -5741,7 +5792,8 @@
       "Correct: A thin layer between skin and pad helps prevent burns and pressure injuries.",
       "Incorrect: Temperature is set per the manufacturer, not the highest."
     ],
-    "reference": "AORN Guidelines, hypothermia prevention"
+    "reference": "AORN Guidelines, hypothermia prevention",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0253",
@@ -5763,7 +5815,8 @@
       "Incorrect: Purchase date isn’t the check.",
       "Incorrect: Weight isn’t the check."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0254",
@@ -5785,7 +5838,8 @@
       "Incorrect: A cell saver recycles blood.",
       "Incorrect: A fluid warmer warms fluids."
     ],
-    "reference": "AORN Guidelines, surgical smoke safety"
+    "reference": "AORN Guidelines, surgical smoke safety",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0255",
@@ -5807,7 +5861,8 @@
       "Incorrect: Water isn’t used.",
       "Correct: Removing the air locks the beads into the molded shape."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0256",
@@ -5829,7 +5884,8 @@
       "Incorrect: Color isn’t a safety check.",
       "Correct: The machine, tubing and cuff are inspected and tested so they hold pressure accurately."
     ],
-    "reference": "AORN Guidelines, pneumatic tourniquet"
+    "reference": "AORN Guidelines, pneumatic tourniquet",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0257",
@@ -5851,7 +5907,8 @@
       "Incorrect: Bent tips need repair.",
       "Incorrect: Teeth aren’t filed smooth."
     ],
-    "reference": "Fuller – Surgical Technology, instrument inspection"
+    "reference": "Fuller – Surgical Technology, instrument inspection",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0258",
@@ -5873,7 +5930,8 @@
       "Correct: A cracked box lock can break during use; the instrument is taken out of service.",
       "Incorrect: Cracks can fail under load."
     ],
-    "reference": "Fuller – Surgical Technology, instrument inspection"
+    "reference": "Fuller – Surgical Technology, instrument inspection",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0259",
@@ -5895,7 +5953,8 @@
       "Incorrect: Dried residue in a lumen is a cleaning failure.",
       "Incorrect: Shape depends on the instrument."
     ],
-    "reference": "Fuller – Surgical Technology, instrument inspection"
+    "reference": "Fuller – Surgical Technology, instrument inspection",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0260",
@@ -5917,7 +5976,8 @@
       "Incorrect: Battery drills don’t plug in.",
       "Incorrect: Batteries are never soaked."
     ],
-    "reference": "Fuller – Surgical Technology, power equipment"
+    "reference": "Fuller – Surgical Technology, power equipment",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0261",
@@ -5939,7 +5999,8 @@
       "Correct: A clear, sharp view shows the lenses are intact.",
       "Incorrect: Tapping can crack the lenses."
     ],
-    "reference": "Fuller – Surgical Technology, endoscopic equipment"
+    "reference": "Fuller – Surgical Technology, endoscopic equipment",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0262",
@@ -5961,7 +6022,8 @@
       "Incorrect: Saline causes more corrosion.",
       "Incorrect: Markers don’t repair instruments."
     ],
-    "reference": "Fuller – Surgical Technology, instrument inspection"
+    "reference": "Fuller – Surgical Technology, instrument inspection",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0263",
@@ -5983,7 +6045,8 @@
       "Correct: Shoe covers are worn as personal protection when splashes or spills are likely; they haven’t been shown to reduce SSI.",
       "Incorrect: Room cleaning is still needed."
     ],
-    "reference": "AORN Guidelines, surgical attire"
+    "reference": "AORN Guidelines, surgical attire",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0264",
@@ -6005,7 +6068,8 @@
       "Incorrect: A mask and cap don’t protect the eyes.",
       "Correct: A face shield covers the eyes, nose, mouth and much of the face."
     ],
-    "reference": "OSHA Bloodborne Pathogens Standard"
+    "reference": "OSHA Bloodborne Pathogens Standard",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0265",
@@ -6027,7 +6091,8 @@
       "Incorrect: Fit testing is preventive, not after exposure.",
       "Incorrect: Five years is too long."
     ],
-    "reference": "OSHA Respiratory Protection Standard"
+    "reference": "OSHA Respiratory Protection Standard",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0266",
@@ -6049,7 +6114,8 @@
       "Incorrect: Draping it over a chair can crease it.",
       "Incorrect: Tight folds crack the lining."
     ],
-    "reference": "Fuller – Surgical Technology, diagnostic imaging in surgery"
+    "reference": "Fuller – Surgical Technology, diagnostic imaging in surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0267",
@@ -6071,14 +6137,15 @@
       "Incorrect: Jewelry does carry contamination risk.",
       "Incorrect: Alcohol doesn’t make jewelry acceptable."
     ],
-    "reference": "AORN Guidelines, surgical attire"
+    "reference": "AORN Guidelines, surgical attire",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0268",
     "category": "preop",
     "subtopic": "I.A.10",
     "difficulty": 2,
-    "stem": "According to AORN, why do nonscrubbed staff often wear a long-sleeved jacket in the restricted area?",
+    "stem": "Nonscrubbed staff in the restricted area may wear a long-sleeved warm-up jacket. What is its infection-control purpose?",
     "options": [
       "To keep the arms warm in a cold OR",
       "To contain skin cells shed from the arms",
@@ -6086,14 +6153,15 @@
       "To protect the arms from stray laser burns"
     ],
     "answer": 1,
-    "explanation": "Nonscrubbed personnel: cover the arms to contain skin shedding (per AORN attire guidance).",
+    "explanation": "Covering the arms helps contain skin squames shed from the arms; facility policy (guided by AORN attire recommendations) sets when jackets are worn.",
     "optionRationales": [
       "Incorrect: Warmth may be a side benefit, not the reason.",
       "Correct: Covering the arms helps contain shed skin squames that carry bacteria.",
       "Incorrect: It isn’t a role marker.",
       "Incorrect: Jackets aren’t laser protection."
     ],
-    "reference": "AORN Guidelines, surgical attire"
+    "reference": "AORN Guidelines, surgical attire",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0269",
@@ -6115,7 +6183,8 @@
       "Correct: A hood covers all head and facial hair to stop hair and skin cells shedding.",
       "Incorrect: Towels aren’t head covers."
     ],
-    "reference": "AORN Guidelines, surgical attire"
+    "reference": "AORN Guidelines, surgical attire",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0270",
@@ -6137,7 +6206,8 @@
       "Incorrect: Warmth isn’t the purpose.",
       "Incorrect: Concealment isn’t the purpose."
     ],
-    "reference": "AORN Guidelines, packaging systems"
+    "reference": "AORN Guidelines, packaging systems",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0271",
@@ -6159,7 +6229,8 @@
       "Incorrect: Tape doesn’t restore sterility.",
       "Incorrect: Careful opening doesn’t restore sterility."
     ],
-    "reference": "AORN Guidelines, sterile storage"
+    "reference": "AORN Guidelines, sterile storage",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0272",
@@ -6181,7 +6252,8 @@
       "Correct: Keeping sterile items 8–10 in off the floor protects them from floor cleaning splashes and dust.",
       "Incorrect: 3–4 feet isn’t the standard."
     ],
-    "reference": "AORN Guidelines, sterile storage"
+    "reference": "AORN Guidelines, sterile storage",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0273",
@@ -6203,7 +6275,8 @@
       "Incorrect: Warmth isn’t the aim; items must be cool before covering.",
       "Incorrect: Covers aren’t a sign of BI results."
     ],
-    "reference": "AORN Guidelines, sterile storage"
+    "reference": "AORN Guidelines, sterile storage",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0274",
@@ -6225,7 +6298,8 @@
       "Incorrect: Noise isn’t the reason.",
       "Incorrect: Temperature isn’t the reason."
     ],
-    "reference": "AORN Guidelines, sterile storage"
+    "reference": "AORN Guidelines, sterile storage",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0275",
@@ -6247,7 +6321,8 @@
       "Incorrect: They aren’t kept for later cases.",
       "Incorrect: They aren’t returned to storage."
     ],
-    "reference": "AORN Guidelines, sterilization"
+    "reference": "AORN Guidelines, sterilization",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0276",
@@ -6269,7 +6344,8 @@
       "Incorrect: There is no fixed 30-day limit.",
       "Incorrect: A torn package means it is no longer sterile."
     ],
-    "reference": "AORN Guidelines, sterile storage"
+    "reference": "AORN Guidelines, sterile storage",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0277",
@@ -6291,7 +6367,8 @@
       "Correct: A complete seal with no channels or gaps keeps contaminants out.",
       "Incorrect: Tape over a seal suggests it was resealed or damaged."
     ],
-    "reference": "AORN Guidelines, packaging systems"
+    "reference": "AORN Guidelines, packaging systems",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0278",
@@ -6313,7 +6390,8 @@
       "Incorrect: Adding tape afterward proves nothing.",
       "Incorrect: Instruments don’t show signs of sterilization."
     ],
-    "reference": "AORN Guidelines, sterilization"
+    "reference": "AORN Guidelines, sterilization",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0279",
@@ -6335,7 +6413,8 @@
       "Incorrect: Alcohol doesn’t restore sterility.",
       "Correct: Single-use items aren’t reprocessed by the facility; they are discarded or handled per policy."
     ],
-    "reference": "AORN Guidelines, sterilization"
+    "reference": "AORN Guidelines, sterilization",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0280",
@@ -6357,7 +6436,8 @@
       "Incorrect: Holding heavy trays in the air risks contamination and drops.",
       "Incorrect: Dropping heavy items can tear the drape or bounce off."
     ],
-    "reference": "AORN Guidelines, sterile technique"
+    "reference": "AORN Guidelines, sterile technique",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0281",
@@ -6379,7 +6459,8 @@
       "Incorrect: The OR table is for the patient.",
       "Incorrect: Dripping wet hands over the back table can contaminate it."
     ],
-    "reference": "Fuller – Surgical Technology, case preparation"
+    "reference": "Fuller – Surgical Technology, case preparation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0282",
@@ -6401,7 +6482,8 @@
       "Correct: The back table pack creates the field, then larger items and basins, then small items are added.",
       "Incorrect: The scrub’s gown and gloves are opened early so the scrub can set up."
     ],
-    "reference": "Fuller – Surgical Technology, case preparation"
+    "reference": "Fuller – Surgical Technology, case preparation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0283",
@@ -6423,7 +6505,8 @@
       "Correct: Once opened, items can’t be saved; instruments are reprocessed and disposables discarded per policy.",
       "Incorrect: A covered field isn’t kept for the next day."
     ],
-    "reference": "AORN Guidelines, sterile technique"
+    "reference": "AORN Guidelines, sterile technique",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0284",
@@ -6445,7 +6528,8 @@
       "Correct: Opening in the room of use limits exposure and lets the field be watched.",
       "Incorrect: Scrub areas aren’t for opening sterile supplies."
     ],
-    "reference": "AORN Guidelines, sterile technique"
+    "reference": "AORN Guidelines, sterile technique",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0285",
@@ -6467,7 +6551,8 @@
       "Incorrect: The outer wrapper is unsterile.",
       "Correct: The scrub lifts out the item straight up, touching nothing but the sterile contents."
     ],
-    "reference": "AORN Guidelines, sterile technique"
+    "reference": "AORN Guidelines, sterile technique",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0286",
@@ -6489,7 +6574,8 @@
       "Correct: Facing the field lets the circulator see and avoid contact.",
       "Incorrect: Crossed arms can’t open items."
     ],
-    "reference": "AORN Guidelines, sterile technique"
+    "reference": "AORN Guidelines, sterile technique",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0287",
@@ -6511,7 +6597,8 @@
       "Incorrect: The outer pouch is unsterile and opened by the circulator.",
       "Correct: The sterile inner pouch is presented to the scrub, who opens it on the field."
     ],
-    "reference": "AORN Guidelines, packaging systems"
+    "reference": "AORN Guidelines, packaging systems",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0288",
@@ -6533,7 +6620,8 @@
       "Correct: Unneeded opened items are wasted and add clutter and contamination risk.",
       "Incorrect: Counts still happen, but extra items complicate them."
     ],
-    "reference": "Fuller – Surgical Technology, case preparation"
+    "reference": "Fuller – Surgical Technology, case preparation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0289",
@@ -6553,9 +6641,10 @@
       "Incorrect: Temperature isn’t the main concern.",
       "Correct: Door openings and movement increase airborne particles and contamination.",
       "Incorrect: Counting isn’t the main concern.",
-      "Incorrect: Traffic affects open and covered fields alike."
+      "Incorrect: Covering a field lowers but does not remove the risk, so traffic and door openings should still be limited."
     ],
-    "reference": "AORN Guidelines, sterile technique"
+    "reference": "AORN Guidelines, sterile technique",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0290",
@@ -6577,7 +6666,8 @@
       "Incorrect: 15 minutes is excessive and damages skin.",
       "Correct: The product’s instructions set the scrub time (often 2–5 minutes)."
     ],
-    "reference": "AORN Guidelines, hand hygiene"
+    "reference": "AORN Guidelines, hand hygiene",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0291",
@@ -6599,7 +6689,8 @@
       "Incorrect: Pumps aren’t the measure.",
       "Incorrect: Rinses aren’t the measure."
     ],
-    "reference": "Fuller – Surgical Technology, surgical scrub"
+    "reference": "Fuller – Surgical Technology, surgical scrub",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0292",
@@ -6621,7 +6712,8 @@
       "Incorrect: Starting at the elbow moves dirt toward the hands.",
       "Incorrect: Arms before hands breaks the clean-to-less-clean order."
     ],
-    "reference": "Fuller – Surgical Technology, surgical scrub"
+    "reference": "Fuller – Surgical Technology, surgical scrub",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0293",
@@ -6643,7 +6735,8 @@
       "Incorrect: They aren’t reused.",
       "Incorrect: They aren’t kept."
     ],
-    "reference": "Fuller – Surgical Technology, surgical scrub"
+    "reference": "Fuller – Surgical Technology, surgical scrub",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0294",
@@ -6665,7 +6758,8 @@
       "Correct: Water flows from the cleanest area (hands) to the elbows and off, without running back.",
       "Incorrect: Elbow-to-fingertip moves contamination to the hands."
     ],
-    "reference": "Fuller – Surgical Technology, surgical scrub"
+    "reference": "Fuller – Surgical Technology, surgical scrub",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0295",
@@ -6687,7 +6781,8 @@
       "Incorrect: Gloves can have holes, and organisms grow under gloves.",
       "Correct: Hands must have surgical antisepsis before every new gowning and gloving."
     ],
-    "reference": "AORN Guidelines, hand hygiene"
+    "reference": "AORN Guidelines, hand hygiene",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0296",
@@ -6709,7 +6804,8 @@
       "Incorrect: The scrub isn’t carried.",
       "Correct: The scrub backs in so the hands touch nothing."
     ],
-    "reference": "Fuller – Surgical Technology, surgical scrub"
+    "reference": "Fuller – Surgical Technology, surgical scrub",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0297",
@@ -6731,7 +6827,8 @@
       "Incorrect: CHG scrubs need friction and rinsing per instructions.",
       "Incorrect: CHG doesn’t reliably kill spores."
     ],
-    "reference": "Fuller – Surgical Technology, surgical scrub"
+    "reference": "Fuller – Surgical Technology, surgical scrub",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0298",
@@ -6753,7 +6850,8 @@
       "Correct: Hands-free dispensers avoid contaminating the hands during the scrub.",
       "Incorrect: The circulator doesn’t dispense for the scrub."
     ],
-    "reference": "Fuller – Surgical Technology, surgical scrub"
+    "reference": "Fuller – Surgical Technology, surgical scrub",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0299",
@@ -6775,7 +6873,8 @@
       "Incorrect: Shaking creates air currents and risks contact.",
       "Incorrect: Laying it on the back table and grabbing the hem isn’t the technique."
     ],
-    "reference": "Fuller – Surgical Technology, gowning and gloving"
+    "reference": "Fuller – Surgical Technology, gowning and gloving",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0300",
@@ -6797,7 +6896,8 @@
       "Correct: The circulator secures the back ties, touching only the inside and back of the gown.",
       "Incorrect: Reaching behind contaminates the gloves."
     ],
-    "reference": "Fuller – Surgical Technology, gowning and gloving"
+    "reference": "Fuller – Surgical Technology, gowning and gloving",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0301",
@@ -6819,7 +6919,8 @@
       "Incorrect: In closed gloving the bare fingers never touch the glove.",
       "Incorrect: That isn’t the closed-glove placement."
     ],
-    "reference": "Fuller – Surgical Technology, gowning and gloving"
+    "reference": "Fuller – Surgical Technology, gowning and gloving",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0302",
@@ -6841,7 +6942,8 @@
       "Incorrect: Cuffs over gloves would be exposed.",
       "Incorrect: Rolling them up exposes them."
     ],
-    "reference": "Fuller – Surgical Technology, gowning and gloving"
+    "reference": "Fuller – Surgical Technology, gowning and gloving",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0303",
@@ -6863,29 +6965,31 @@
       "Correct: Open gloving gives sterile hands for procedures that don’t need a gown, such as catheterization.",
       "Incorrect: A cesarean scrub wears a gown."
     ],
-    "reference": "Fuller – Surgical Technology, gowning and gloving"
+    "reference": "Fuller – Surgical Technology, gowning and gloving",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0304",
     "category": "preop",
     "subtopic": "I.A.14",
     "difficulty": 2,
-    "stem": "When double gloving, which glove size is often chosen for the inner pair?",
+    "stem": "During a long orthopedic case, the scrub double gloves. What is the main benefit of the inner pair?",
     "options": [
-      "Whatever size is open on the table",
-      "Two full sizes smaller than usual",
-      "Exactly the same as the outer pair",
-      "A half size larger than usual"
+      "It lets the scrub skip the surgical hand scrub",
+      "It keeps the hands warmer through the long case",
+      "It makes the outer pair much easier to pull on fast",
+      "It still protects the hand if the outer one is torn"
     ],
     "answer": 3,
-    "explanation": "Double gloving improves protection; choose sizes for comfort and dexterity.",
+    "explanation": "AORN recommends double gloving (ideally with a perforation indicator system) for invasive procedures: the inner glove keeps a barrier in place when the outer glove is breached.",
     "optionRationales": [
-      "Incorrect: Size shouldn’t be random.",
-      "Incorrect: Much smaller gloves restrict circulation and dexterity.",
-      "Incorrect: Same size works for some but is often tighter.",
-      "Correct: A slightly larger inner glove can be more comfortable and reduce constriction (per manufacturer or user preference)."
+      "Incorrect: Surgical hand antisepsis is always required before gowning and gloving, whether or not two pairs of gloves are worn.",
+      "Incorrect: Warmth is not the purpose; double gloving is a barrier and sharps-safety measure.",
+      "Incorrect: The inner glove does not make donning the outer glove easier; its purpose is protection.",
+      "Correct: If the outer glove is punctured or torn, the inner glove still reduces the scrub’s exposure to blood and the patient’s exposure to skin flora."
     ],
-    "reference": "AORN Guidelines, sharps safety"
+    "reference": "AORN Guidelines, sharps safety",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0305",
@@ -6907,7 +7011,8 @@
       "Incorrect: They could be sterilized.",
       "Incorrect: Tearing isn’t the reason."
     ],
-    "reference": "FDA, ban on powdered medical gloves"
+    "reference": "FDA, ban on powdered medical gloves",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0306",
@@ -6929,7 +7034,8 @@
       "Incorrect: Liners don’t prevent latex exposure.",
       "Incorrect: Rinsing doesn’t remove the allergen."
     ],
-    "reference": "AORN Guidelines, latex safety"
+    "reference": "AORN Guidelines, latex safety",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0307",
@@ -6951,7 +7057,8 @@
       "Incorrect: During gowning, a fresh gown is the correct action.",
       "Correct: A gown that touches an unsterile surface is contaminated and is replaced."
     ],
-    "reference": "Fuller – Surgical Technology, gowning and gloving"
+    "reference": "Fuller – Surgical Technology, gowning and gloving",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0308",
@@ -6973,7 +7080,8 @@
       "Incorrect: Leaning it risks contamination.",
       "Correct: A foot on the base keeps the stand from tipping or rolling while the cover is slid on."
     ],
-    "reference": "Fuller – Surgical Technology, draping"
+    "reference": "Fuller – Surgical Technology, draping",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0309",
@@ -6995,7 +7103,8 @@
       "Incorrect: Hand towels are separate.",
       "Incorrect: Patient drapes are inside the pack."
     ],
-    "reference": "Fuller – Surgical Technology, draping"
+    "reference": "Fuller – Surgical Technology, draping",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0310",
@@ -7017,7 +7126,8 @@
       "Incorrect: A basin doesn’t restore the barrier everywhere around it.",
       "Correct: A tear breaks the barrier, so the area is covered with sterile drape or the cover replaced."
     ],
-    "reference": "Fuller – Surgical Technology, draping"
+    "reference": "Fuller – Surgical Technology, draping",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0311",
@@ -7039,7 +7149,8 @@
       "Incorrect: Mobility isn’t the reason.",
       "Incorrect: Warmth isn’t the reason."
     ],
-    "reference": "Fuller – Surgical Technology, draping"
+    "reference": "Fuller – Surgical Technology, draping",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0312",
@@ -7061,7 +7172,8 @@
       "Correct: When the circulator opens the basin set on the ring stand, its wrapper drapes the stand.",
       "Incorrect: The Mayo cover is for the Mayo stand."
     ],
-    "reference": "Fuller – Surgical Technology, case preparation"
+    "reference": "Fuller – Surgical Technology, case preparation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0313",
@@ -7083,7 +7195,8 @@
       "Incorrect: The whole top is sterile, not just the edge.",
       "Incorrect: The underside isn’t a work surface and is below level."
     ],
-    "reference": "AORN Guidelines, sterile technique"
+    "reference": "AORN Guidelines, sterile technique",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0314",
@@ -7105,7 +7218,8 @@
       "Incorrect: Sutures alone don’t prevent wound contamination.",
       "Correct: Clean closing uses instruments and gloves (and gowns or drapes per policy) that didn’t touch the bowel lumen."
     ],
-    "reference": "AORN Guidelines, sterile technique"
+    "reference": "AORN Guidelines, sterile technique",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0315",
@@ -7127,7 +7241,8 @@
       "Incorrect: Speed isn’t the main reason.",
       "Incorrect: Counts are still done for all instruments."
     ],
-    "reference": "Fuller – Surgical Technology, plastic surgery"
+    "reference": "Fuller – Surgical Technology, plastic surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0316",
@@ -7149,7 +7264,8 @@
       "Incorrect: It contacted contaminated contents.",
       "Correct: A suction tip used in the lumen is contaminated and is replaced for closure."
     ],
-    "reference": "AORN Guidelines, sterile technique"
+    "reference": "AORN Guidelines, sterile technique",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0317",
@@ -7171,7 +7287,8 @@
       "Correct: Contaminated items stay apart (or leave the field) and never mix with the clean setup.",
       "Incorrect: Mixing them would contaminate the closure."
     ],
-    "reference": "AORN Guidelines, sterile technique"
+    "reference": "AORN Guidelines, sterile technique",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0318",
@@ -7193,7 +7310,8 @@
       "Incorrect: Boxes aren’t opened onto the field.",
       "Correct: Arranging sutures in order of use speeds passing."
     ],
-    "reference": "Fuller – Surgical Technology, case preparation"
+    "reference": "Fuller – Surgical Technology, case preparation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0319",
@@ -7215,7 +7333,8 @@
       "Incorrect: Memory fails and causes errors.",
       "Incorrect: Mixing defeats the purpose."
     ],
-    "reference": "AORN Guidelines, medication safety"
+    "reference": "AORN Guidelines, medication safety",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0320",
@@ -7237,7 +7356,8 @@
       "Correct: A needle counter contains sharps safely and helps the count.",
       "Incorrect: Sharps mixed with sponges cause injury."
     ],
-    "reference": "Fuller – Surgical Technology, sharps safety"
+    "reference": "Fuller – Surgical Technology, sharps safety",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0321",
@@ -7259,7 +7379,8 @@
       "Incorrect: Specimen items aren’t needed for draping.",
       "Correct: Draping comes first, so towels and clips are ready on top."
     ],
-    "reference": "Fuller – Surgical Technology, case preparation"
+    "reference": "Fuller – Surgical Technology, case preparation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0322",
@@ -7281,7 +7402,8 @@
       "Incorrect: Suctioning the glove can damage it.",
       "Incorrect: Looking at the canister doesn’t test the tip."
     ],
-    "reference": "Fuller – Surgical Technology, case preparation"
+    "reference": "Fuller – Surgical Technology, case preparation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0323",
@@ -7303,7 +7425,8 @@
       "Incorrect: The kick bucket is for used sponges.",
       "Incorrect: Towels aren’t specimen containers."
     ],
-    "reference": "AORN Guidelines, specimen management"
+    "reference": "AORN Guidelines, specimen management",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0324",
@@ -7325,7 +7448,8 @@
       "Incorrect: The order affects how smoothly draping goes.",
       "Correct: Stacking in order of use lets the scrub hand them up in sequence."
     ],
-    "reference": "Fuller – Surgical Technology, draping"
+    "reference": "Fuller – Surgical Technology, draping",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0325",
@@ -7347,7 +7471,8 @@
       "Incorrect: Packets come sterile; batch sterilization isn’t the issue.",
       "Incorrect: Opening doesn’t immediately weaken most sutures (gut is the exception and is used promptly)."
     ],
-    "reference": "Fuller – Surgical Technology, case preparation"
+    "reference": "Fuller – Surgical Technology, case preparation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0326",
@@ -7369,7 +7494,8 @@
       "Incorrect: A bag left on the stretcher pulls on the catheter as the patient moves.",
       "Incorrect: Disconnecting IV lines isn’t routine and risks contamination."
     ],
-    "reference": "AORN Guidelines, patient safety"
+    "reference": "AORN Guidelines, patient safety",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0327",
@@ -7391,7 +7517,8 @@
       "Incorrect: Standing back leaves the patient unprotected.",
       "Correct: Staff on the far side stop the patient rolling off the narrow table; the near side steadies the stretcher."
     ],
-    "reference": "AORN Guidelines, patient safety"
+    "reference": "AORN Guidelines, patient safety",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0328",
@@ -7413,7 +7540,8 @@
       "Incorrect: An unsupported limb moves the fracture.",
       "Incorrect: Lifting by the foot alone strains the fracture site."
     ],
-    "reference": "Fuller – Surgical Technology, transporting and transferring the patient"
+    "reference": "Fuller – Surgical Technology, transporting and transferring the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0329",
@@ -7435,7 +7563,8 @@
       "Incorrect: Two people are too few, and monitoring is kept where possible.",
       "Incorrect: Turning in stages twists the spine."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0330",
@@ -7457,7 +7586,8 @@
       "Incorrect: Twisting while loaded injures the back.",
       "Incorrect: Pulling alone with no device strains staff."
     ],
-    "reference": "Fuller – Surgical Technology, transporting and transferring the patient"
+    "reference": "Fuller – Surgical Technology, transporting and transferring the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0331",
@@ -7479,7 +7609,8 @@
       "Correct: Covering the patient protects dignity and helps prevent heat loss.",
       "Incorrect: An open door exposes them and increases traffic."
     ],
-    "reference": "Fuller – Surgical Technology, patient care"
+    "reference": "Fuller – Surgical Technology, patient care",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0332",
@@ -7501,7 +7632,8 @@
       "Incorrect: A strap under the patient doesn’t secure anything.",
       "Incorrect: Ankles don’t stabilize the trunk."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0333",
@@ -7523,7 +7655,8 @@
       "Correct: Tucking the sheet under the patient holds the arm without pressure; neutral palm and padding protect nerves.",
       "Incorrect: Taping around the arm can constrict it."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0334",
@@ -7545,7 +7678,8 @@
       "Incorrect: Those are mostly supine pressure points.",
       "Correct: The dependent ear, shoulder, hip, knee and ankle carry pressure in lateral."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0335",
@@ -7567,7 +7701,8 @@
       "Correct: A padded footboard supports the feet in a head-up tilt.",
       "Incorrect: A head ring supports the head."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0336",
@@ -7589,7 +7724,8 @@
       "Correct: For prone patients, the strap is placed across the thighs.",
       "Incorrect: Over the lower back it can press on the operative area and breathing."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0337",
@@ -7611,7 +7747,8 @@
       "Incorrect: Flat on the mattress keeps pressure on the heels.",
       "Incorrect: A roll under the heels concentrates pressure on them."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0338",
@@ -7633,7 +7770,8 @@
       "Incorrect: Apgar scores newborns.",
       "Correct: The Munro scale is designed for perioperative pressure injury risk."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0339",
@@ -7652,10 +7790,11 @@
     "optionRationales": [
       "Incorrect: Toes need care, but the breasts and genitalia are the key areas.",
       "Correct: The breasts and male genitalia must be free of pressure from the frame or rolls.",
-      "Incorrect: Heels aren’t weight-bearing prone.",
+      "Incorrect: The heels aren’t weight-bearing when prone, and the elbows are padded on the arm boards; the breasts and genitalia are the areas kept free of pressure from the frame or rolls.",
       "Incorrect: Palms and soles aren’t the main concern prone."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0340",
@@ -7677,7 +7816,8 @@
       "Incorrect: A pillow doesn’t secure the patient.",
       "Incorrect: The goal is to offload the heels, not press them down."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0341",
@@ -7699,7 +7839,8 @@
       "Incorrect: Rolled tops constrict the leg.",
       "Correct: Wrinkles or rolled edges act like tourniquets and can cause pressure injury."
     ],
-    "reference": "AORN Guidelines, VTE prevention"
+    "reference": "AORN Guidelines, VTE prevention",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0342",
@@ -7721,7 +7862,8 @@
       "Incorrect: It should be running before induction.",
       "Correct: The pump must be connected and running to compress the legs."
     ],
-    "reference": "AORN Guidelines, VTE prevention"
+    "reference": "AORN Guidelines, VTE prevention",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0343",
@@ -7743,7 +7885,8 @@
       "Incorrect: Shoe size doesn’t determine sleeve size.",
       "Incorrect: Height alone isn’t used."
     ],
-    "reference": "AORN Guidelines, VTE prevention"
+    "reference": "AORN Guidelines, VTE prevention",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0344",
@@ -7765,7 +7908,8 @@
       "Incorrect: IV fluids aren’t DVT prophylaxis.",
       "Correct: Pharmacologic prophylaxis (e.g. heparin or enoxaparin) may be ordered with or instead of SCDs."
     ],
-    "reference": "AORN Guidelines, VTE prevention"
+    "reference": "AORN Guidelines, VTE prevention",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0345",
@@ -7787,7 +7931,8 @@
       "Incorrect: Upright is high Fowler’s or sitting.",
       "Correct: Semi-Fowler’s raises the head about 30–45°."
     ],
-    "reference": "Fuller – Surgical Technology, positioning"
+    "reference": "Fuller – Surgical Technology, positioning",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0346",
@@ -7809,7 +7954,8 @@
       "Incorrect: Pins are part of a skull clamp.",
       "Incorrect: It doesn’t rotate the patient."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0347",
@@ -7831,7 +7977,8 @@
       "Incorrect: Raising the head doesn’t open the flank.",
       "Correct: Raising the kidney rest and flexing the table widens the flank for access."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0348",
@@ -7853,7 +8000,8 @@
       "Incorrect: Arms above the head stretch the brachial plexus.",
       "Incorrect: Arms under the body are compressed."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0349",
@@ -7875,7 +8023,8 @@
       "Incorrect: Knee crutches press behind the knee.",
       "Incorrect: A foot loop gives little support."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0350",
@@ -7897,7 +8046,8 @@
       "Incorrect: BP usually falls, not rises.",
       "Incorrect: Temperature doesn’t rise from this."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0351",
@@ -7919,7 +8069,8 @@
       "Incorrect: BP doesn’t force air into the joint.",
       "Incorrect: Bleeding is a concern, but brain perfusion is the danger."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0352",
@@ -7941,7 +8092,8 @@
       "Incorrect: Arms under the chest are compressed.",
       "Incorrect: Hanging arms stretch nerves and swell."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0353",
@@ -7963,7 +8115,8 @@
       "Incorrect: The injured side isn’t placed down.",
       "Incorrect: Prone isn’t used for hip pinning on a fracture table."
     ],
-    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+    "reference": "Fuller – Surgical Technology, orthopedic surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0354",
@@ -7985,7 +8138,8 @@
       "Correct: Anesthesia blunts the body’s reflexes, so rapid moves can cause big BP changes.",
       "Incorrect: Prep timing isn’t the reason."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0355",
@@ -8007,7 +8161,8 @@
       "Incorrect: Child-sized devices don’t fit.",
       "Incorrect: Narrow boards don’t support the arms."
     ],
-    "reference": "Fuller – Surgical Technology, bariatric surgery"
+    "reference": "Fuller – Surgical Technology, bariatric surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0356",
@@ -8027,9 +8182,10 @@
       "Incorrect: It isn’t necessarily under the dressing.",
       "Incorrect: Suture removal isn’t related.",
       "Correct: Deep tissue injury may look like normal skin at first and appear days later.",
-      "Incorrect: It shows when it shows, asleep or awake."
+      "Incorrect: Whether the patient is awake or asleep doesn’t change when a deep tissue injury becomes visible; it shows up over the following days."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0357",
@@ -8051,7 +8207,8 @@
       "Incorrect: Without support the neck bends sideways.",
       "Incorrect: Turning to the floor twists the neck and presses the face."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0358",
@@ -8073,7 +8230,8 @@
       "Incorrect: Chest rolls are for prone.",
       "Correct: A roll under the shoulders extends the neck and brings the thyroid forward."
     ],
-    "reference": "Fuller – Surgical Technology, endocrine surgery"
+    "reference": "Fuller – Surgical Technology, endocrine surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0359",
@@ -8095,7 +8253,8 @@
       "Correct: A foot positioner or leg holder keeps the knee flexed at chosen angles during the case.",
       "Incorrect: A Mayfield is for the head."
     ],
-    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+    "reference": "Fuller – Surgical Technology, orthopedic surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0360",
@@ -8117,7 +8276,8 @@
       "Incorrect: Uneven legs strain the pelvis and back.",
       "Incorrect: Crossing the ankles isn’t possible or safe in stirrups."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0361",
@@ -8139,7 +8299,8 @@
       "Incorrect: Head-down, not head-up, sends blood to the head.",
       "Correct: Head-up tilt lets blood pool in the legs, lowering return to the heart; compression helps."
     ],
-    "reference": "AORN Guidelines, positioning the patient"
+    "reference": "AORN Guidelines, positioning the patient",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0362",
@@ -8161,7 +8322,8 @@
       "Correct: Clipping close to surgery, away from open sterile supplies, limits contamination from loose hair.",
       "Incorrect: Earlier removal increases SSI risk."
     ],
-    "reference": "AORN Guidelines, patient skin antisepsis"
+    "reference": "AORN Guidelines, patient skin antisepsis",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0363",
@@ -8183,7 +8345,8 @@
       "Incorrect: The pubic area is prepped early.",
       "Correct: The anus is the most contaminated area, so it is prepped last with a sponge then discarded."
     ],
-    "reference": "AORN Guidelines, patient skin antisepsis"
+    "reference": "AORN Guidelines, patient skin antisepsis",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0364",
@@ -8205,7 +8368,8 @@
       "Incorrect: Alcohol in an open wound damages tissue and is a fire risk.",
       "Correct: Debris is irrigated out per the surgeon’s orders, and antiseptic prep is used on the surrounding skin, avoiding harsh agents in the wound."
     ],
-    "reference": "AORN Guidelines, patient skin antisepsis"
+    "reference": "AORN Guidelines, patient skin antisepsis",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0365",
@@ -8227,7 +8391,8 @@
       "Incorrect: Alcohol injures the eye.",
       "Incorrect: CHG-alcohol can injure the cornea."
     ],
-    "reference": "Fuller – Surgical Technology, ophthalmic surgery"
+    "reference": "Fuller – Surgical Technology, ophthalmic surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0366",
@@ -8249,7 +8414,8 @@
       "Incorrect: The fingers are part of the field.",
       "Correct: The whole hand and forearm are prepped all the way around, up to the tourniquet."
     ],
-    "reference": "AORN Guidelines, patient skin antisepsis"
+    "reference": "AORN Guidelines, patient skin antisepsis",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0367",
@@ -8271,7 +8437,8 @@
       "Incorrect: 10 seconds leaves flammable liquid.",
       "Incorrect: Draping over wet alcohol traps flammable vapors."
     ],
-    "reference": "AORN Guidelines, patient skin antisepsis"
+    "reference": "AORN Guidelines, patient skin antisepsis",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0368",
@@ -8293,7 +8460,8 @@
       "Incorrect: Wiping doesn’t restore sterility.",
       "Incorrect: The skin isn’t sterile, so the gloves are contaminated."
     ],
-    "reference": "AORN Guidelines, patient skin antisepsis"
+    "reference": "AORN Guidelines, patient skin antisepsis",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0369",
@@ -8315,7 +8483,8 @@
       "Incorrect: Shaving isn’t cleaning and raises SSI risk.",
       "Incorrect: Covering doesn’t clean it."
     ],
-    "reference": "AORN Guidelines, patient skin antisepsis"
+    "reference": "AORN Guidelines, patient skin antisepsis",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0370",
@@ -8337,7 +8506,8 @@
       "Incorrect: It isn’t diluted on the field.",
       "Incorrect: There is no hour-long requirement."
     ],
-    "reference": "AORN Guidelines, patient skin antisepsis"
+    "reference": "AORN Guidelines, patient skin antisepsis",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0371",
@@ -8359,7 +8529,8 @@
       "Correct: The site mark must remain visible through prep and draping for the time-out.",
       "Incorrect: Washing it off defeats its purpose."
     ],
-    "reference": "The Joint Commission, Universal Protocol"
+    "reference": "The Joint Commission, Universal Protocol",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0372",
@@ -8381,7 +8552,8 @@
       "Incorrect: A dry sponge applies no antiseptic.",
       "Incorrect: Dripping causes pooling and burns."
     ],
-    "reference": "AORN Guidelines, patient skin antisepsis"
+    "reference": "AORN Guidelines, patient skin antisepsis",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0373",
@@ -8403,7 +8575,8 @@
       "Correct: Skin prep is done with sterile supplies and sterile gloves.",
       "Incorrect: Unsterile gauze isn’t used."
     ],
-    "reference": "AORN Guidelines, patient skin antisepsis"
+    "reference": "AORN Guidelines, patient skin antisepsis",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0374",
@@ -8425,7 +8598,8 @@
       "Correct: Documentation includes the agent, area, person performing it and skin condition.",
       "Incorrect: Cost isn’t documented in the record."
     ],
-    "reference": "AORN Guidelines, patient skin antisepsis"
+    "reference": "AORN Guidelines, patient skin antisepsis",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0375",
@@ -8447,7 +8621,8 @@
       "Incorrect: Orientation matters to keep the outside sterile.",
       "Incorrect: The outside is the sterile surface and faces away from the surgeon."
     ],
-    "reference": "Fuller – Surgical Technology, gowning and gloving"
+    "reference": "Fuller – Surgical Technology, gowning and gloving",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0376",
@@ -8469,7 +8644,8 @@
       "Correct: Gown cuffs are considered unsterile once the hands pass through; an exposed cuff is a break that must be corrected.",
       "Incorrect: The cuff stops being considered sterile once the hand passes through it."
     ],
-    "reference": "AORN Guidelines, sterile technique"
+    "reference": "AORN Guidelines, sterile technique",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0377",
@@ -8491,7 +8667,8 @@
       "Incorrect: Tape doesn’t restore the barrier.",
       "Incorrect: Layering over a tear doesn’t meet the standard for a new glove."
     ],
-    "reference": "Fuller – Surgical Technology, gowning and gloving"
+    "reference": "Fuller – Surgical Technology, gowning and gloving",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0378",
@@ -8513,7 +8690,8 @@
       "Incorrect: Assisted gloving is being done; the scrub completes it.",
       "Correct: The gloved hand can touch the outside of the second glove under its cuff to help widen it."
     ],
-    "reference": "Fuller – Surgical Technology, gowning and gloving"
+    "reference": "Fuller – Surgical Technology, gowning and gloving",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0379",
@@ -8535,7 +8713,8 @@
       "Incorrect: Wiping doesn’t sterilize it.",
       "Correct: A dropped glove is contaminated and replaced."
     ],
-    "reference": "Fuller – Surgical Technology, gowning and gloving"
+    "reference": "Fuller – Surgical Technology, gowning and gloving",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0380",
@@ -8557,7 +8736,8 @@
       "Correct: Towels outline the prepped incision area, then the fenestrated lap sheet goes on.",
       "Incorrect: Stockinette is for extremities."
     ],
-    "reference": "Fuller – Surgical Technology, draping"
+    "reference": "Fuller – Surgical Technology, draping",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0381",
@@ -8579,7 +8759,8 @@
       "Correct: The under-buttocks drape goes first while the hips are accessible, then leggings over the legs, then the top (abdominal) drape.",
       "Incorrect: Leggings go on before the top drape."
     ],
-    "reference": "Fuller – Surgical Technology, draping"
+    "reference": "Fuller – Surgical Technology, draping",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0382",
@@ -8601,7 +8782,8 @@
       "Incorrect: Near the floor is unsterile.",
       "Incorrect: Height matters even when folded."
     ],
-    "reference": "Fuller – Surgical Technology, draping"
+    "reference": "Fuller – Surgical Technology, draping",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0383",
@@ -8623,7 +8805,8 @@
       "Incorrect: A lap sheet has a central window for the abdomen.",
       "Incorrect: A perineal drape is for lithotomy."
     ],
-    "reference": "Fuller – Surgical Technology, draping"
+    "reference": "Fuller – Surgical Technology, draping",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0384",
@@ -8645,7 +8828,8 @@
       "Incorrect: Lap cases may use them where appropriate.",
       "Incorrect: Incision size isn’t the issue."
     ],
-    "reference": "Fuller – Surgical Technology, draping"
+    "reference": "Fuller – Surgical Technology, draping",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0385",
@@ -8667,7 +8851,8 @@
       "Incorrect: Rolling it down removes the barrier.",
       "Incorrect: Covering the face blocks the airway and monitoring."
     ],
-    "reference": "Fuller – Surgical Technology, draping"
+    "reference": "Fuller – Surgical Technology, draping",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0386",
@@ -8689,7 +8874,8 @@
       "Incorrect: Pulling quickly can dislodge drains, lines and dressings.",
       "Correct: Rolling them away from the wound keeps fluids contained and doesn’t disturb the dressing or lines."
     ],
-    "reference": "Fuller – Surgical Technology, draping"
+    "reference": "Fuller – Surgical Technology, draping",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0387",
@@ -8711,7 +8897,8 @@
       "Incorrect: The barrier isn’t lost by fanning.",
       "Incorrect: Appearance isn’t the reason."
     ],
-    "reference": "Fuller – Surgical Technology, draping"
+    "reference": "Fuller – Surgical Technology, draping",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0388",
@@ -8733,7 +8920,8 @@
       "Incorrect: Instruments aren’t rested in it.",
       "Correct: Pouches collect large volumes of fluid for measurement and to keep the floor dry."
     ],
-    "reference": "Fuller – Surgical Technology, draping"
+    "reference": "Fuller – Surgical Technology, draping",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0389",
@@ -8755,7 +8943,8 @@
       "Incorrect: Warmth isn’t a check.",
       "Incorrect: They must be secure."
     ],
-    "reference": "Fuller – Surgical Technology, case preparation"
+    "reference": "Fuller – Surgical Technology, case preparation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0390",
@@ -8777,7 +8966,8 @@
       "Correct: Enough slack allows movement without tension, and nothing loops below the field.",
       "Incorrect: Tight cords pull instruments away."
     ],
-    "reference": "Fuller – Surgical Technology, case preparation"
+    "reference": "Fuller – Surgical Technology, case preparation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0391",
@@ -8797,9 +8987,10 @@
       "Incorrect: They need drapes to be secured to.",
       "Incorrect: They are needed during the case.",
       "Correct: Once the drapes are on, cords and tubing are passed off and secured so they are ready for the incision.",
-      "Incorrect: They can be done before the time out."
+      "Incorrect: All activity stops during the time out so the whole team can focus on it; cords are secured after draping, not during the time out."
     ],
-    "reference": "Fuller – Surgical Technology, case preparation"
+    "reference": "Fuller – Surgical Technology, case preparation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0392",
@@ -8821,7 +9012,8 @@
       "Correct: A vertical isolation drape creates a sterile wall so the C-arm can swing under and around without contaminating the field.",
       "Incorrect: A U-drape isolates a limb, not the C-arm path."
     ],
-    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+    "reference": "Fuller – Surgical Technology, orthopedic surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0393",
@@ -8843,7 +9035,8 @@
       "Incorrect: Someone must apply the drape.",
       "Incorrect: The scrub’s gloves would be contaminated."
     ],
-    "reference": "Fuller – Surgical Technology, diagnostic imaging in surgery"
+    "reference": "Fuller – Surgical Technology, diagnostic imaging in surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0394",
@@ -8865,14 +9058,15 @@
       "Incorrect: Removing them leaves the lens unsterile.",
       "Incorrect: Tape over the lens blocks vision."
     ],
-    "reference": "Fuller – Surgical Technology, ophthalmic and microsurgery"
+    "reference": "Fuller – Surgical Technology, ophthalmic and microsurgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0395",
     "category": "preop",
     "subtopic": "I.A.26",
     "difficulty": 2,
-    "stem": "Before a robotic case, how is the robotic camera prepared for the sterile field?",
+    "stem": "Before a robotic case, how is a non-sterile robotic camera head prepared for use on the sterile field?",
     "options": [
       "It is covered with a sterile drape and connected per the maker’s instructions",
       "It is sterilized in steam just before the patient is brought into the room",
@@ -8880,14 +9074,15 @@
       "It is held by the circulator, who points it wherever the surgeon wants"
     ],
     "answer": 0,
-    "explanation": "Follow the robotic system’s instructions for draping arms and camera.",
+    "explanation": "Follow the robotic system’s instructions: non-sterile parts such as the arms and the camera head are covered with sterile drapes.",
     "optionRationales": [
-      "Correct: The camera head is draped and set up per the manufacturer’s instructions.",
-      "Incorrect: Camera electronics aren’t steam sterilized just before use unless designed for it.",
+      "Correct: A non-sterile camera head is covered with the system’s sterile drape and connected per the manufacturer’s instructions.",
+      "Incorrect: A non-sterile camera head is an electronic unit that is draped, not steam sterilized before the case.",
       "Incorrect: Alcohol doesn’t make it sterile.",
       "Incorrect: The circulator isn’t sterile."
     ],
-    "reference": "Fuller – Surgical Technology, robotic surgery"
+    "reference": "Fuller – Surgical Technology, robotic surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0396",
@@ -8909,7 +9104,8 @@
       "Incorrect: Address and insurance aren’t time-out items.",
       "Correct: The time out confirms correct patient, procedure, site/side and position, plus items such as implants, antibiotics and fire risk."
     ],
-    "reference": "The Joint Commission, Universal Protocol"
+    "reference": "The Joint Commission, Universal Protocol",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0397",
@@ -8931,7 +9127,8 @@
       "Incorrect: A time out after the procedure is too late.",
       "Correct: Each procedure (especially with a different surgeon or site) needs its own time out before it starts."
     ],
-    "reference": "The Joint Commission, Universal Protocol"
+    "reference": "The Joint Commission, Universal Protocol",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0398",
@@ -8953,7 +9150,8 @@
       "Incorrect: Breast procedures have laterality and are marked.",
       "Incorrect: Knee procedures have laterality and are marked."
     ],
-    "reference": "The Joint Commission, Universal Protocol"
+    "reference": "The Joint Commission, Universal Protocol",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0399",
@@ -8975,7 +9173,8 @@
       "Incorrect: The next case isn’t part of it.",
       "Incorrect: Schedules aren’t part of it."
     ],
-    "reference": "World Health Organization, Surgical Safety Checklist"
+    "reference": "World Health Organization, Surgical Safety Checklist",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PRE-Q-0400",
@@ -8997,6 +9196,7 @@
       "Correct: Two identifiers such as name and date of birth are used, never a location.",
       "Incorrect: Diagnosis isn’t an identifier."
     ],
-    "reference": "The Joint Commission, National Patient Safety Goals"
+    "reference": "The Joint Commission, National Patient Safety Goals",
+    "reviewed": "2026-12-06"
   }
 ]
