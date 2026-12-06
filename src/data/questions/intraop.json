@@ -12648,5 +12648,1435 @@
     ],
     "reference": "Fuller – Surgical Technology, colorectal surgery",
     "reviewed": "2026-12-05"
+  },
+  {
+    "id": "INT-Q-0551",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 1,
+    "stem": "A scrub is gowning and gloving themselves at the start of a case. Which gloving method keeps the bare hands from touching the outside of the gown or gloves?",
+    "options": [
+      "Gloving first, before the sterile gown is put on",
+      "Closed gloving, with the hands kept inside the sleeves",
+      "Open gloving, with the hands pushed out of the cuffs",
+      "Assisted gloving, done by the circulator’s bare hands"
+    ],
+    "answer": 1,
+    "explanation": "Closed gloving is used when self-gowning; open gloving is for situations without a gown or glove changes by technique.",
+    "optionRationales": [
+      "Incorrect: Gloves go on after the gown so they cover the gown cuffs.",
+      "Correct: In closed gloving the hands never leave the sleeves, so skin never touches the sterile outside of the gown or gloves.",
+      "Incorrect: Open gloving exposes the hands, so it is used for glove changes and sterile procedures without a gown, not for self-gowning.",
+      "Incorrect: An unsterile circulator can’t glove a scrub; only a gowned and gloved person can assist."
+    ],
+    "reference": "Fuller – Surgical Technology, gowning and gloving"
+  },
+  {
+    "id": "INT-Q-0552",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 2,
+    "stem": "Two scrubbed team members need to pass each other behind the Mayo stand. How should they do it?",
+    "options": [
+      "Front to back, so one person can keep watching the field",
+      "Sideways, with both of them holding their hands above their heads",
+      "One person steps out of the room so the other can pass safely",
+      "Back to back, or front to front"
+    ],
+    "answer": 3,
+    "explanation": "Sterile persons pass each other back to back or front to front, so sterile surfaces only meet sterile surfaces.",
+    "optionRationales": [
+      "Incorrect: Front to back would bring one person’s sterile front against the other’s unsterile back.",
+      "Incorrect: Hands above the shoulders leave the sterile zone.",
+      "Incorrect: Leaving the room is unnecessary and would break the gown’s sterility at the door.",
+      "Correct: Passing back to back (both unsterile sides) or front to front (both sterile sides) means sterile never meets unsterile."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "INT-Q-0553",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 1,
+    "stem": "A back table has been draped. Which part of the drape is considered sterile?",
+    "options": [
+      "Any part of the drape the scrub can still reach",
+      "Only the flat top surface of the table",
+      "The top and the sides down to the floor",
+      "The top and the first 12 inches over the sides"
+    ],
+    "answer": 1,
+    "explanation": "A draped table is sterile only at table height. The overhang is considered unsterile.",
+    "optionRationales": [
+      "Incorrect: Reach doesn’t decide sterility; table level does.",
+      "Correct: Only the tabletop is sterile; anything hanging over the edge is below the sterile field level.",
+      "Incorrect: Drape that hangs over the sides is below table level and unsterile.",
+      "Incorrect: There is no 12-inch sterile overhang; the edge of the top is the boundary."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "INT-Q-0554",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 2,
+    "stem": "The circulator is pouring sterile saline into a basin on the back table and has some left in the bottle. What should happen to the remaining saline?",
+    "options": [
+      "Recap it and label it with the date and time for the next case",
+      "Recap it and keep it in the warmer for use later in the same case",
+      "Discard it; an opened bottle can’t be recapped and poured again",
+      "Leave it uncapped on the back table so the scrub can pour more"
+    ],
+    "answer": 2,
+    "explanation": "Sterile solutions are poured once: the whole bottle is used or the remainder discarded. Pour slowly, close to the basin, without splashing.",
+    "optionRationales": [
+      "Incorrect: Opened sterile solutions are not saved for another patient.",
+      "Incorrect: Recapping doesn’t restore sterility of the lip and contents.",
+      "Correct: Once the cap is off and the lip has been poured over, the contents can’t be kept sterile, so the rest is discarded.",
+      "Incorrect: An unsterile bottle never sits on the sterile back table."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "INT-Q-0555",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 2,
+    "stem": "The room is set up 40 minutes early, and then the case is delayed. Nobody is available to stay in the room. What is the correct practice?",
+    "options": [
+      "Cover the back table with a sterile drape and leave the room until it starts",
+      "Leave the field uncovered; it stays sterile for up to two hours",
+      "An opened sterile field must be watched continuously, so someone must stay",
+      "Lock the door; the field remains sterile while the room is empty"
+    ],
+    "answer": 2,
+    "explanation": "Sterile fields are set up as close to the time of use as possible and are monitored continuously once open.",
+    "optionRationales": [
+      "Incorrect: Covering a field is not a substitute for watching it when it’s left unattended.",
+      "Incorrect: No time limit makes an unwatched field acceptable.",
+      "Correct: A field that isn’t continuously observed can’t be shown to be sterile, so it must be monitored.",
+      "Incorrect: Locking the room doesn’t let anyone verify the field stayed sterile."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "INT-Q-0556",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 2,
+    "stem": "While opening a wrapped instrument tray on the back table, you find the inside wrapper is damp. What should you do?",
+    "options": [
+      "Use it, since moisture shows that steam sterilization worked",
+      "Wipe the instruments dry with a sterile towel and use them",
+      "Consider the tray contaminated and get another one",
+      "Let it air dry on the field before using the instruments"
+    ],
+    "answer": 2,
+    "explanation": "Wet packs are treated as contaminated (strike-through) and replaced; report them to sterile processing.",
+    "optionRationales": [
+      "Incorrect: Packs should come out of the sterilizer dry; moisture means a problem, not success.",
+      "Incorrect: Wiping doesn’t make contaminated instruments sterile.",
+      "Correct: A wet pack is considered contaminated: moisture can wick microbes through the wrapper.",
+      "Incorrect: Drying it doesn’t undo the possible strike-through contamination."
+    ],
+    "reference": "Fuller – Surgical Technology, sterilization and aseptic technique"
+  },
+  {
+    "id": "INT-Q-0557",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 1,
+    "stem": "How far should an unscrubbed team member stay from the sterile field?",
+    "options": [
+      "At least 12 inches (about 30 cm)",
+      "At least 6 feet (about 2 meters)",
+      "At least 3 inches (about 8 cm)",
+      "Any distance, as long as they face it"
+    ],
+    "answer": 0,
+    "explanation": "Unscrubbed personnel keep at least 12 in (30 cm) away from sterile surfaces.",
+    "optionRationales": [
+      "Correct: A distance of at least 12 inches reduces the chance of accidental contact.",
+      "Incorrect: Six feet isn’t required and isn’t practical in an OR.",
+      "Incorrect: Three inches is too close to avoid brushing the field.",
+      "Incorrect: Facing the field without a safe distance can still lead to contact."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "INT-Q-0558",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 1,
+    "stem": "When a sterile wrapper is opened on a table, which part of the opened wrapper is considered unsterile?",
+    "options": [
+      "The inner surface that faces the instruments",
+      "All of it, once the tray has been lifted out",
+      "The center of the wrapper under the tray",
+      "The 1-inch border at the outer edges"
+    ],
+    "answer": 3,
+    "explanation": "Edges of sterile wrappers (about a 1-inch margin) are considered unsterile.",
+    "optionRationales": [
+      "Incorrect: The inner surface is sterile except for the edges.",
+      "Incorrect: The wrapper’s inner surface stays sterile except at the borders.",
+      "Incorrect: The center of the inner surface is sterile.",
+      "Correct: The edges (about a 1-inch margin) are considered unsterile because they were handled and may hang over."
+    ],
+    "reference": "Fuller – Surgical Technology, aseptic technique"
+  },
+  {
+    "id": "INT-Q-0559",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 2,
+    "stem": "A drape has been placed a little too far from the incision site. What is the correct way to fix it?",
+    "options": [
+      "Lift it by the inner edges and move it toward the incision",
+      "Slide it toward the incision until it lies in the correct spot on the patient",
+      "Leave it, or remove it without moving it toward the site and use a new drape",
+      "Fold the far edge over toward the incision so it covers the missed skin area"
+    ],
+    "answer": 2,
+    "explanation": "Drapes are placed from the incision outward. Once placed, a drape is never moved toward the incision.",
+    "optionRationales": [
+      "Incorrect: Moving it toward the incision is the problem, however it is held.",
+      "Incorrect: Sliding it inward carries contamination toward the incision.",
+      "Correct: A drape that has been placed must not be moved toward the incision, because it would drag microbes from the periphery inward.",
+      "Incorrect: Folding the far edge inward also brings the unsterile side toward the site."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "INT-Q-0560",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 1,
+    "stem": "While draping the patient, how does the scrub protect their gloved hands?",
+    "options": [
+      "By holding the drape only by its fenestration",
+      "By cuffing the drape over the gloved hands",
+      "By wearing a third pair of gloves for draping",
+      "By keeping the gloved hands under the arms"
+    ],
+    "answer": 1,
+    "explanation": "Cuff the drape over gloved hands while draping so the gloves don’t touch unsterile surfaces.",
+    "optionRationales": [
+      "Incorrect: The fenestration is placed over the incision; holding it there isn’t how hands are protected.",
+      "Correct: Turning the drape edge over the hands (cuffing) keeps the gloves from touching the unsterile patient or table.",
+      "Incorrect: Extra gloves aren’t the standard; cuffing the drape is.",
+      "Incorrect: The axillae are unsterile, so gloved hands never go there."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "INT-Q-0561",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 1,
+    "stem": "While waiting with the sterile field, a scrub crosses their arms with the hands tucked under the armpits. Why is this wrong?",
+    "options": [
+      "The axillae of the gown are considered unsterile",
+      "It is acceptable as long as gloves are not torn",
+      "Hands should only be held behind the back instead",
+      "It makes the gown sleeves slip down past the cuffs"
+    ],
+    "answer": 0,
+    "explanation": "Hands stay in front, between waist and chest; never under the arms or behind the back.",
+    "optionRationales": [
+      "Correct: The axillary area of the gown is not considered sterile, so gloved hands placed there are contaminated.",
+      "Incorrect: Intact gloves still become contaminated by touching an unsterile area.",
+      "Incorrect: The back of the gown is unsterile too, so hands never go behind the back.",
+      "Incorrect: Sleeve slipping isn’t the reason; the underarm area is unsterile."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "INT-Q-0562",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 2,
+    "stem": "When the laparoscopic light cord is passed off the field, how is it handled?",
+    "options": [
+      "The circulator reaches across the field to take the cord from the scrub",
+      "The scrub hands off the end, keeps the rest on the field and secures it",
+      "The scrub drops the whole cord to the floor for the circulator to collect",
+      "The scrub walks the cord over to the light source and connects it"
+    ],
+    "answer": 1,
+    "explanation": "Cords and tubing: hand the end off to the circulator, keep the sterile length on the field and secure it with a nonperforating device.",
+    "optionRationales": [
+      "Incorrect: An unsterile person must not reach across the sterile field.",
+      "Correct: The scrub passes only the connector end to the circulator and secures the sterile length on the field without perforating the drape.",
+      "Incorrect: Dropping the cord would contaminate the part needed on the field.",
+      "Incorrect: The scrub doesn’t leave the field to touch unsterile equipment."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0563",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 1,
+    "stem": "A scrub isn’t sure whether a sterile item touched an unsterile surface. How should it be treated?",
+    "options": [
+      "As the surgeon decides later",
+      "As sterile, if it looks clean",
+      "As sterile, unless someone saw it",
+      "As contaminated"
+    ],
+    "answer": 3,
+    "explanation": "“If in doubt, consider it contaminated” is a core principle of sterile technique.",
+    "optionRationales": [
+      "Incorrect: The doubt is resolved immediately, not left for later.",
+      "Incorrect: Microbes can’t be seen, so looks don’t decide sterility.",
+      "Incorrect: An unwitnessed possible contamination is still a contamination.",
+      "Correct: If there is any doubt about sterility, the item is considered unsterile."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "INT-Q-0564",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 2,
+    "stem": "How should a scrubbed team member move around the sterile field?",
+    "options": [
+      "Only when the surgeon is out of the room",
+      "Sideways, with arms folded on the chest",
+      "Always facing the sterile field",
+      "With their back to the sterile field"
+    ],
+    "answer": 2,
+    "explanation": "Sterile team members face the sterile field and keep movement to a minimum.",
+    "optionRationales": [
+      "Incorrect: Movement around the field is often needed during surgery, under the same rules.",
+      "Incorrect: Folded arms bring the hands toward the axillae and aren’t how to move around the field.",
+      "Correct: Facing the field keeps the sterile front toward sterile surfaces.",
+      "Incorrect: The back of the gown is unsterile and must not face the field when passing close."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "INT-Q-0565",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 2,
+    "stem": "The circulator is opening a small peel pack onto the back table. Which technique is correct?",
+    "options": [
+      "Shake the item out of the pouch from about 2 feet above the table",
+      "Present it so it can be dropped on without the arm crossing over the field",
+      "Reach over the table and place the item in the center of the field",
+      "Open it with the teeth while keeping both hands clear of the item"
+    ],
+    "answer": 1,
+    "explanation": "Unscrubbed persons don’t reach over a sterile field; items are presented or flipped onto it from the edge.",
+    "optionRationales": [
+      "Incorrect: Dropping from a height can make the item bounce off the field.",
+      "Correct: The item is flipped or presented onto the field without the unsterile arm extending over it.",
+      "Incorrect: Reaching over the field risks contaminating it with the unsterile arm.",
+      "Incorrect: Using the teeth contaminates the package edges and is never acceptable."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "INT-Q-0566",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 2,
+    "stem": "During a long orthopedic case, the scrub notices the sleeve of their gown is soaked through with blood and irrigation fluid. What should happen?",
+    "options": [
+      "Keep working, since the gown was sterile at the start",
+      "Ask the circulator to dry the sleeve with a fan",
+      "Wipe the sleeve with a dry towel and keep working",
+      "Change the gown, or cover the area with a sterile sleeve"
+    ],
+    "answer": 3,
+    "explanation": "Strike-through of a gown or drape breaks the barrier: change or cover the affected area.",
+    "optionRationales": [
+      "Incorrect: A gown can become contaminated during the case.",
+      "Incorrect: Drying doesn’t restore the barrier or sterility.",
+      "Incorrect: Wiping the outside doesn’t fix the soaked fabric beneath.",
+      "Correct: A soaked-through area is a strike-through, so the barrier no longer protects the field; the gown is changed or the area covered."
+    ],
+    "reference": "Fuller – Surgical Technology, aseptic technique"
+  },
+  {
+    "id": "INT-Q-0567",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 3,
+    "stem": "Before a lateral x-ray, the radiology tech has a cassette that will go under a sterile drape near the operative site. The surgeon wants it placed in the field. How is this done?",
+    "options": [
+      "The scrub places it bare, then covers the area with a towel",
+      "The tech places it, and the surgeon changes gloves after",
+      "The cassette is placed in a sterile cover held by the scrub",
+      "The tech wipes the cassette with alcohol and slides it in"
+    ],
+    "answer": 2,
+    "explanation": "Unsterile equipment entering the field (cassettes, C-arm, microscope) is covered with a sterile cover first.",
+    "optionRationales": [
+      "Incorrect: An unsterile cassette must never be placed bare in the field.",
+      "Incorrect: Glove changes don’t make an unsterile object in the field acceptable.",
+      "Correct: The scrub holds open a sterile cassette cover; the tech drops the cassette in without touching the sterile outside.",
+      "Incorrect: Alcohol wiping doesn’t sterilize a cassette."
+    ],
+    "reference": "Fuller – Surgical Technology, diagnostic imaging in surgery"
+  },
+  {
+    "id": "INT-Q-0568",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 2,
+    "stem": "Halfway through a case, the scrub sees a small hole in the outer glove but can’t recall any puncture. What should be done?",
+    "options": [
+      "Change the glove promptly",
+      "Put a sterile towel over the glove",
+      "Wait until the end of the procedure",
+      "Keep going, since there is no known puncture"
+    ],
+    "answer": 0,
+    "explanation": "Any glove hole or tear requires a prompt glove change.",
+    "optionRationales": [
+      "Correct: A hole is a break in the barrier, whatever caused it, so the glove is changed.",
+      "Incorrect: A towel doesn’t restore the barrier.",
+      "Incorrect: Waiting leaves a contaminated glove on the field.",
+      "Incorrect: A missed puncture is still a hole."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "INT-Q-0569",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 2,
+    "stem": "Why should the OR doors be kept closed during the procedure?",
+    "options": [
+      "To keep the room warm enough for the anesthesia gases to work",
+      "To block the hallway lights from reflecting off the field",
+      "To keep positive pressure and limit air turbulence and traffic",
+      "To stop noise in the hall from distracting the surgical team"
+    ],
+    "answer": 2,
+    "explanation": "Closed doors keep positive pressure and reduce traffic, both of which lower airborne contamination.",
+    "optionRationales": [
+      "Incorrect: Room temperature isn’t the reason for closed doors.",
+      "Incorrect: Light reflection isn’t the issue.",
+      "Correct: Open doors disrupt positive-pressure airflow and add traffic, which raises airborne contamination.",
+      "Incorrect: Noise control isn’t the main reason."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical environment"
+  },
+  {
+    "id": "INT-Q-0570",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 1,
+    "stem": "How does the circulator open the flaps of a sterile envelope-wrapped pack on a table?",
+    "options": [
+      "Both side flaps first, then the flap facing them last",
+      "The first flap toward them, the last flap away from them",
+      "In any order, as long as their hands are clean",
+      "The first flap away from them, the last flap toward them"
+    ],
+    "answer": 3,
+    "explanation": "Envelope-fold pack: far flap first, side flaps, near flap last, so the arm never crosses the opened field.",
+    "optionRationales": [
+      "Incorrect: The far flap opens first; the near flap is always last.",
+      "Incorrect: Opening the near flap first means reaching over the opened pack for the far flap.",
+      "Incorrect: Order matters to avoid reaching over the sterile contents.",
+      "Correct: Opening the far flap first and the near flap last avoids reaching over the exposed sterile contents."
+    ],
+    "reference": "Fuller – Surgical Technology, aseptic technique"
+  },
+  {
+    "id": "INT-Q-0571",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 3,
+    "stem": "Fluid has been sprayed onto the scrub’s mask, and it is now wet. What is the concern and the correct action?",
+    "options": [
+      "A wet mask fogs the glasses; just wipe the lenses clean",
+      "A wet mask becomes sterile; carry on with the procedure",
+      "There is no concern; masks are not part of the sterile field",
+      "A wet mask filters poorly; step away and have it changed"
+    ],
+    "answer": 3,
+    "explanation": "Masks are changed when wet or soiled, since a damp mask filters less well.",
+    "optionRationales": [
+      "Incorrect: Fogging isn’t the main issue; filtration is.",
+      "Incorrect: Moisture never makes a mask sterile.",
+      "Incorrect: Masks protect the field from droplets, so a failed mask matters.",
+      "Correct: A wet mask loses its filtering efficiency, so it is changed, with the scrub stepping away from the field and re-gowning or regloving if touched."
+    ],
+    "reference": "AORN Guidelines, surgical attire"
+  },
+  {
+    "id": "INT-Q-0572",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 2,
+    "stem": "The scrub is tying the wraparound tie of a sterile gown. Which method is correct?",
+    "options": [
+      "The scrub ties it behind the back without help, under the gown flap",
+      "The circulator pulls both ties to the front and ties them at the waist",
+      "The scrub leaves the wraparound tie undone for the rest of the case",
+      "The scrub hands the tab to another person, turns, and takes back the tie"
+    ],
+    "answer": 3,
+    "explanation": "Wraparound gown: tab handed off, scrub turns, takes the sterile tie, ties it at the waist front/side.",
+    "optionRationales": [
+      "Incorrect: Reaching behind the back would contaminate the gloves.",
+      "Incorrect: The circulator holds only the card tab, not the sterile tie.",
+      "Incorrect: An untied gown flap can swing and contaminate the field.",
+      "Correct: The card tab is handed to a team member (or the circulator holds the tab), the scrub turns, then pulls the sterile tie free and ties it at the side."
+    ],
+    "reference": "Fuller – Surgical Technology, gowning and gloving"
+  },
+  {
+    "id": "INT-Q-0573",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 3,
+    "stem": "During a laparoscopic case, the scrub’s gloved hand brushes the unsterile insufflator tubing end before it was passed off. The surgeon says, “It’s fine, keep going.” What should the scrub do?",
+    "options": [
+      "Explain the break and change the glove anyway",
+      "Report it after the case, but not change gloves",
+      "Keep going, since the surgeon has decided",
+      "Wipe the glove with alcohol and keep going"
+    ],
+    "answer": 0,
+    "explanation": "Surgical conscience: correct every break in technique at once, even when others dismiss it.",
+    "optionRationales": [
+      "Correct: A known contamination must be corrected whatever the rank of the person dismissing it; the scrub has a surgical conscience.",
+      "Incorrect: Reporting later leaves the contamination on the field now.",
+      "Incorrect: Rank doesn’t change whether a glove is contaminated.",
+      "Incorrect: Alcohol doesn’t make a glove sterile."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical conscience"
+  },
+  {
+    "id": "INT-Q-0574",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 1,
+    "stem": "Which sterile team member can hand a sterile item to another sterile team member?",
+    "options": [
+      "Any scrubbed member, within the sterile field",
+      "Only the surgeon, after the time-out",
+      "No one; items must be put down first",
+      "Only the circulator, from outside the field"
+    ],
+    "answer": 0,
+    "explanation": "Sterile persons handle sterile items; unsterile persons handle unsterile items.",
+    "optionRationales": [
+      "Correct: Sterile persons pass sterile items to each other within the field.",
+      "Incorrect: Any scrubbed member can pass items, not only the surgeon.",
+      "Incorrect: Direct hand-to-hand passing within the field is normal.",
+      "Incorrect: The circulator is unsterile and doesn’t hand items directly to the field."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "INT-Q-0575",
+    "category": "intraop",
+    "subtopic": "I.B.1",
+    "difficulty": 3,
+    "stem": "In a trauma case, the anesthesia provider leans over the ether screen, and their sleeve touches the edge of the drape at the head of the table. What should be done?",
+    "options": [
+      "Ask anesthesia to wipe the drape with alcohol",
+      "Ignore it; the head drape is never sterile",
+      "Cover that area with a sterile drape or towel",
+      "Restart the whole case with a new prep"
+    ],
+    "answer": 2,
+    "explanation": "A contaminated drape area is covered with sterile drape material; the ether screen is the boundary.",
+    "optionRationales": [
+      "Incorrect: Alcohol doesn’t restore a drape’s sterility.",
+      "Incorrect: The drape surface on the field side is sterile and must be protected.",
+      "Correct: The touched sterile drape edge is now contaminated; it is covered with fresh sterile material.",
+      "Incorrect: A full re-prep is not needed for a small, coverable contamination."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "INT-Q-0576",
+    "category": "intraop",
+    "subtopic": "I.B.2",
+    "difficulty": 2,
+    "stem": "At the end of a case, the surgical technologist removes PPE. According to CDC guidance, which is removed first?",
+    "options": [
+      "Shoe covers",
+      "Protective eyewear",
+      "Mask",
+      "Gloves"
+    ],
+    "answer": 3,
+    "explanation": "CDC PPE removal: gloves → goggles/face shield → gown → mask, then hand hygiene.",
+    "optionRationales": [
+      "Incorrect: Shoe covers aren’t first in the CDC sequence.",
+      "Incorrect: Eyewear comes off after the gloves.",
+      "Incorrect: The mask is removed last, after hand hygiene is possible.",
+      "Correct: Gloves are the most contaminated and come off first (or with the gown), followed by eyewear, gown and finally the mask."
+    ],
+    "reference": "CDC, sequence for donning and removing PPE"
+  },
+  {
+    "id": "INT-Q-0577",
+    "category": "intraop",
+    "subtopic": "I.B.2",
+    "difficulty": 2,
+    "stem": "After a needlestick from an HIV-positive source patient, when should post-exposure prophylaxis (PEP) ideally be started?",
+    "options": [
+      "As soon as possible, ideally within hours",
+      "Only if the worker’s first test is positive",
+      "Within one week, after test results return",
+      "After the end of the shift, at the next clinic visit"
+    ],
+    "answer": 0,
+    "explanation": "Report exposures at once; HIV PEP should start as soon as possible, ideally within hours.",
+    "optionRationales": [
+      "Correct: PEP works best when started within hours of exposure (not beyond 72 hours).",
+      "Incorrect: PEP is preventive; it isn’t delayed until infection shows.",
+      "Incorrect: Waiting a week makes PEP far less effective.",
+      "Incorrect: Exposure is reported and evaluated immediately, not after the shift."
+    ],
+    "reference": "CDC, occupational exposure and post-exposure prophylaxis"
+  },
+  {
+    "id": "INT-Q-0578",
+    "category": "intraop",
+    "subtopic": "I.B.2",
+    "difficulty": 2,
+    "stem": "A patient with active pulmonary tuberculosis must have emergency surgery. What respiratory protection does the team wear?",
+    "options": [
+      "A standard surgical mask worn double",
+      "A face shield over a surgical mask",
+      "No extra protection beyond usual attire",
+      "A fit-tested N95 (or higher) respirator"
+    ],
+    "answer": 3,
+    "explanation": "Airborne precautions (TB): fit-tested N95 respirator; schedule the case to limit exposure if possible.",
+    "optionRationales": [
+      "Incorrect: Surgical masks don’t filter airborne TB particles reliably, even doubled.",
+      "Incorrect: A face shield protects from splashes, not airborne particles.",
+      "Incorrect: Usual attire doesn’t protect against airborne TB.",
+      "Correct: TB is airborne, so the team wears fit-tested N95 or higher respirators."
+    ],
+    "reference": "CDC, airborne precautions"
+  },
+  {
+    "id": "INT-Q-0579",
+    "category": "intraop",
+    "subtopic": "I.B.2",
+    "difficulty": 1,
+    "stem": "What must never be done with a used hypodermic needle on the field?",
+    "options": [
+      "Pass it in a neutral zone",
+      "Place it in the sharps container",
+      "Keep it in a needle counter",
+      "Bend or break it by hand"
+    ],
+    "answer": 3,
+    "explanation": "Used needles are not bent, broken or recapped by two hands; they go straight into a sharps container or counter.",
+    "optionRationales": [
+      "Incorrect: The neutral zone is the safe way to pass sharps.",
+      "Incorrect: Sharps containers are the correct place for used needles.",
+      "Incorrect: A needle counter keeps used needles contained and counted.",
+      "Correct: Bending or breaking needles by hand causes needlesticks and is prohibited by OSHA."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard"
+  },
+  {
+    "id": "INT-Q-0580",
+    "category": "intraop",
+    "subtopic": "I.B.2",
+    "difficulty": 2,
+    "stem": "Why might the surgeon choose blunt-tip suture needles to close fascia?",
+    "options": [
+      "They hold the suture more securely so that it can’t pull out",
+      "They are made of a softer metal that bends rather than breaks",
+      "They lower the risk of glove punctures and needlesticks",
+      "They cut through the tough fascia more easily than taper needles"
+    ],
+    "answer": 2,
+    "explanation": "Blunt suture needles are a sharps-safety measure for fascia and other suitable tissue.",
+    "optionRationales": [
+      "Incorrect: Needle tip shape doesn’t affect how the suture is held.",
+      "Incorrect: They aren’t softer; the safety benefit comes from the blunt tip.",
+      "Correct: Blunt needles still pass through fascia but are far less likely to puncture gloves and skin.",
+      "Incorrect: Blunt needles don’t cut; cutting needles do."
+    ],
+    "reference": "OSHA, sharps injury prevention"
+  },
+  {
+    "id": "INT-Q-0581",
+    "category": "intraop",
+    "subtopic": "I.B.2",
+    "difficulty": 2,
+    "stem": "During a laser excision of anogenital warts, why does the team use a smoke evacuator and high-filtration masks?",
+    "options": [
+      "Surgical plume can carry viable virus such as HPV",
+      "Plume makes the laser beam bend away from the target",
+      "Plume makes the drapes too damp to stay sterile",
+      "Smoke sets off the room’s fire sprinklers at once"
+    ],
+    "answer": 0,
+    "explanation": "Surgical smoke is hazardous: use local evacuation close to the source and high-filtration masks.",
+    "optionRationales": [
+      "Correct: Plume can contain viable viral DNA (e.g. HPV), toxic gases and particles, so it is evacuated at the source.",
+      "Incorrect: The beam isn’t significantly bent by plume.",
+      "Incorrect: Plume doesn’t wet the drapes.",
+      "Incorrect: Plume isn’t the fire risk addressed here."
+    ],
+    "reference": "AORN Guidelines, surgical smoke safety"
+  },
+  {
+    "id": "INT-Q-0582",
+    "category": "intraop",
+    "subtopic": "I.B.2",
+    "difficulty": 2,
+    "stem": "Which waste goes in the red biohazard bag?",
+    "options": [
+      "Clean drape packaging from setup",
+      "All paper wrappers from opened packs",
+      "Empty IV bags with no blood in them",
+      "Items that would release blood if squeezed"
+    ],
+    "answer": 3,
+    "explanation": "Regulated medical waste: items that would release blood if compressed, caked with dried blood, or pathological waste.",
+    "optionRationales": [
+      "Incorrect: Clean packaging isn’t biohazardous.",
+      "Incorrect: Clean wrappers go in regular trash or recycling.",
+      "Incorrect: Empty non-bloody IV bags aren’t regulated medical waste.",
+      "Correct: Items saturated so that blood would drip or be released when compressed are regulated medical waste."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard"
+  },
+  {
+    "id": "INT-Q-0583",
+    "category": "intraop",
+    "subtopic": "I.B.2",
+    "difficulty": 1,
+    "stem": "How should a used scalpel blade be removed from its handle?",
+    "options": [
+      "With the fingers, pulled gently upward",
+      "With a hemostat while holding the blade",
+      "By the surgeon, at the end of the case",
+      "With a blade remover or a needle holder"
+    ],
+    "answer": 3,
+    "explanation": "Never load or remove blades with fingers; use an instrument or a single-use blade remover.",
+    "optionRationales": [
+      "Incorrect: Fingers must never touch a blade during removal.",
+      "Incorrect: Holding the blade while removing it puts fingers at risk.",
+      "Incorrect: The scrub removes it safely; who does it isn’t the issue.",
+      "Correct: A blade-removal device or instrument keeps the fingers away from the edge."
+    ],
+    "reference": "Fuller – Surgical Technology, sharps safety"
+  },
+  {
+    "id": "INT-Q-0584",
+    "category": "intraop",
+    "subtopic": "I.B.2",
+    "difficulty": 2,
+    "stem": "A scrub uses a double-gloving indicator system with a colored inner glove. What is its purpose?",
+    "options": [
+      "Color showing through the outer glove marks a puncture",
+      "It warns when the gloves have been worn for an hour",
+      "It shows the surgeon which person is the scrub",
+      "The inner color makes it easier to see blood on the field"
+    ],
+    "answer": 0,
+    "explanation": "Puncture-indication double gloving shows a breach as a colored patch, prompting a glove change.",
+    "optionRationales": [
+      "Correct: Fluid entering a puncture makes the colored inner glove show through, so punctures are seen quickly.",
+      "Incorrect: It doesn’t time glove wear.",
+      "Incorrect: It isn’t a role marker.",
+      "Incorrect: It isn’t for seeing blood on the field."
+    ],
+    "reference": "AORN Guidelines, sharps safety"
+  },
+  {
+    "id": "INT-Q-0585",
+    "category": "intraop",
+    "subtopic": "I.B.2",
+    "difficulty": 2,
+    "stem": "Which bloodborne pathogen carries the highest risk of transmission after a needlestick from an infected source?",
+    "options": [
+      "Human papillomavirus",
+      "Human immunodeficiency virus",
+      "Hepatitis B virus",
+      "Hepatitis C virus"
+    ],
+    "answer": 2,
+    "explanation": "Needlestick risk: HBV (up to ~30%) > HCV (~1.8%) > HIV (~0.3%), which is why HBV vaccination is offered.",
+    "optionRationales": [
+      "Incorrect: HPV isn’t a typical needlestick-transmitted pathogen.",
+      "Incorrect: HIV risk is about 0.3% after a needlestick.",
+      "Correct: HBV is the most transmissible, with a risk up to about 30% without immunity.",
+      "Incorrect: HCV risk is about 1–2%."
+    ],
+    "reference": "CDC, occupational bloodborne exposure"
+  },
+  {
+    "id": "INT-Q-0586",
+    "category": "intraop",
+    "subtopic": "I.B.2",
+    "difficulty": 2,
+    "stem": "After caring for a patient with Clostridioides difficile, why is soap and water used for hand hygiene instead of alcohol rub?",
+    "options": [
+      "Alcohol doesn’t kill C. diff spores; washing removes them",
+      "Soap kills the spores faster than alcohol kills bacteria",
+      "Alcohol rub can only be used before patient contact",
+      "Alcohol rub reacts with the spores and irritates the skin"
+    ],
+    "answer": 0,
+    "explanation": "Spore-forming organisms (C. difficile) need soap-and-water handwashing.",
+    "optionRationales": [
+      "Correct: Spores resist alcohol; mechanical washing with soap and water removes them.",
+      "Incorrect: Soap doesn’t kill spores; it washes them off.",
+      "Incorrect: Alcohol rub is used before and after contact for most organisms.",
+      "Incorrect: The issue is spore resistance, not a reaction."
+    ],
+    "reference": "CDC, hand hygiene"
+  },
+  {
+    "id": "INT-Q-0587",
+    "category": "intraop",
+    "subtopic": "I.B.2",
+    "difficulty": 3,
+    "stem": "A trauma case with large amounts of blood and irrigation is expected. Which gown should be chosen?",
+    "options": [
+      "A gown with a low AAMI level, since it lets the body breathe",
+      "A standard cloth gown that is reinforced with a plastic apron",
+      "A gown with a high AAMI barrier level (3 or 4) in the critical zones",
+      "Any sterile gown, since all gowns are equally fluid-proof"
+    ],
+    "answer": 2,
+    "explanation": "Choose gown barrier level (AAMI PB70 levels 1–4) to match expected fluid exposure.",
+    "optionRationales": [
+      "Incorrect: Low-level gowns protect poorly against heavy fluid.",
+      "Incorrect: An apron under a cloth gown isn’t a standardized barrier.",
+      "Correct: AAMI levels rate fluid barrier performance; higher levels suit heavy fluid exposure.",
+      "Incorrect: Gowns differ in barrier performance."
+    ],
+    "reference": "AORN Guidelines, surgical attire"
+  },
+  {
+    "id": "INT-Q-0588",
+    "category": "intraop",
+    "subtopic": "I.B.2",
+    "difficulty": 1,
+    "stem": "When must a surgical mask be changed?",
+    "options": [
+      "Only if the surgeon asks for it",
+      "Only at the end of a full shift",
+      "Once a day, at the start of the shift",
+      "Between cases and whenever it is wet or soiled"
+    ],
+    "answer": 3,
+    "explanation": "Masks: one per case, changed when wet or soiled, never left dangling around the neck.",
+    "optionRationales": [
+      "Incorrect: The rule applies without being asked.",
+      "Incorrect: Masks aren’t worn all shift.",
+      "Incorrect: Daily changes are not enough.",
+      "Correct: A fresh mask is worn for each case, and a wet or soiled mask is changed at once."
+    ],
+    "reference": "AORN Guidelines, surgical attire"
+  },
+  {
+    "id": "INT-Q-0589",
+    "category": "intraop",
+    "subtopic": "I.B.2",
+    "difficulty": 1,
+    "stem": "In which order is PPE put on before entering a contaminated case, according to CDC?",
+    "options": [
+      "Mask, gloves, gown, then eyewear",
+      "Gown, mask, eyewear, then gloves",
+      "Eyewear, gloves, mask, then gown",
+      "Gloves, gown, eyewear, then mask"
+    ],
+    "answer": 1,
+    "explanation": "CDC PPE donning: gown → mask/respirator → goggles/face shield → gloves.",
+    "optionRationales": [
+      "Incorrect: Gloves come last, not second.",
+      "Correct: Gown first, then mask or respirator, eye protection, and gloves last (over the gown cuffs).",
+      "Incorrect: The gown is first, not last.",
+      "Incorrect: Gloves go on last so they cover the gown cuffs."
+    ],
+    "reference": "CDC, sequence for donning and removing PPE"
+  },
+  {
+    "id": "INT-Q-0590",
+    "category": "intraop",
+    "subtopic": "I.B.2",
+    "difficulty": 3,
+    "stem": "A scrub has a needlestick during a case. The source patient’s HBV status is unknown, and the scrub completed the hepatitis B series with a documented antibody response. What is true?",
+    "options": [
+      "Report it now; their immunity makes HBV infection very unlikely",
+      "Report it, then start the three-dose hepatitis B vaccine series again",
+      "Leave it unreported, because they are fully immune to every pathogen",
+      "Report it only if the source patient tests positive for HBV later"
+    ],
+    "answer": 0,
+    "explanation": "Report all sharps injuries immediately; vaccine responders are protected from HBV but still need HIV/HCV follow-up.",
+    "optionRationales": [
+      "Correct: Every exposure is reported; a documented responder is protected against HBV, but HIV and HCV evaluation still follows.",
+      "Incorrect: A known responder doesn’t need to repeat the series.",
+      "Incorrect: HBV immunity doesn’t protect against HIV or HCV, so reporting is still needed.",
+      "Incorrect: Exposures are reported at once, not after results."
+    ],
+    "reference": "CDC, occupational exposure management"
+  },
+  {
+    "id": "INT-Q-0591",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 2,
+    "stem": "During an open procedure, the surgeon opens the bladder and later closes it before closing the abdomen. When is an extra count required?",
+    "options": [
+      "When the patient leaves the room",
+      "Before the bladder is closed",
+      "Only before the abdomen is closed",
+      "After the skin is closed"
+    ],
+    "answer": 1,
+    "explanation": "Counts: initial, before closing a cavity within a cavity, before wound closure, at skin closure, and at permanent relief.",
+    "optionRationales": [
+      "Incorrect: Counts are done before closure, while items can still be retrieved.",
+      "Correct: Closure of a cavity within a cavity (bladder, uterus) needs its own count before it is closed.",
+      "Incorrect: An item left in the bladder would be missed by waiting.",
+      "Incorrect: A count after skin closure is too late to find an item in the bladder."
+    ],
+    "reference": "AORN Guidelines, prevention of retained surgical items"
+  },
+  {
+    "id": "INT-Q-0592",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 1,
+    "stem": "How are additional radiopaque sponges added to the field?",
+    "options": [
+      "Cut to size and recorded in pieces on the sheet",
+      "In their standard packs, counted and recorded",
+      "One at a time, without needing to be counted",
+      "Loose, so they can be counted at the end only"
+    ],
+    "answer": 1,
+    "explanation": "Add sponges in standard packs, count them when added, and record them.",
+    "optionRationales": [
+      "Incorrect: Radiopaque sponges are never cut.",
+      "Correct: Sponges are added in their standard multiples (e.g. 5 or 10), counted by scrub and circulator, and recorded.",
+      "Incorrect: Every sponge added must be counted.",
+      "Incorrect: Items are counted when added, not only at the end."
+    ],
+    "reference": "AORN Guidelines, prevention of retained surgical items"
+  },
+  {
+    "id": "INT-Q-0593",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 1,
+    "stem": "Which sponges may be used inside the surgical wound?",
+    "options": [
+      "Only cut sections of laparotomy sponges",
+      "Only x-ray detectable (radiopaque) sponges",
+      "Non-radiopaque dressing sponges, if counted",
+      "Any gauze sponge, as long as it is sterile"
+    ],
+    "answer": 1,
+    "explanation": "Use only x-ray detectable sponges in the wound.",
+    "optionRationales": [
+      "Incorrect: Sponges are never cut.",
+      "Correct: Only radiopaque sponges are used in the wound, so a missing one can be found by x-ray.",
+      "Incorrect: Dressing sponges aren’t radiopaque and stay off the field until the final count.",
+      "Incorrect: Plain gauze can’t be seen on x-ray."
+    ],
+    "reference": "AORN Guidelines, prevention of retained surgical items"
+  },
+  {
+    "id": "INT-Q-0594",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 2,
+    "stem": "When should non-radiopaque dressing sponges be brought onto the sterile field?",
+    "options": [
+      "Before the peritoneum is closed",
+      "Whenever the surgeon asks for gauze",
+      "At the start, with the other sponges",
+      "After the final count is correct"
+    ],
+    "answer": 3,
+    "explanation": "Dressing materials come onto the field after the final count.",
+    "optionRationales": [
+      "Incorrect: Before closure is too early.",
+      "Incorrect: They stay off until the count is done.",
+      "Incorrect: Mixing them in from the start risks non-detectable gauze in the wound.",
+      "Correct: Keeping dressing gauze off the field until the final count avoids it being used in, and lost in, the wound."
+    ],
+    "reference": "AORN Guidelines, prevention of retained surgical items"
+  },
+  {
+    "id": "INT-Q-0595",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 1,
+    "stem": "Which of these items is counted as a miscellaneous item?",
+    "options": [
+      "Surgeon’s gown",
+      "Suction tubing",
+      "Paper drapes",
+      "Vessel loops"
+    ],
+    "answer": 3,
+    "explanation": "Count small items that could be retained: vessel loops, umbilical tapes, bulldogs, cautery tips, trocar parts, etc.",
+    "optionRationales": [
+      "Incorrect: Gowns aren’t counted items.",
+      "Incorrect: Suction tubing isn’t part of the count.",
+      "Incorrect: Drapes aren’t counted.",
+      "Correct: Small items that could be left in the wound, such as vessel loops, bulldogs and umbilical tapes, are counted."
+    ],
+    "reference": "AORN Guidelines, prevention of retained surgical items"
+  },
+  {
+    "id": "INT-Q-0596",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 2,
+    "stem": "Partway through a closing count, the circulator is interrupted by a phone call. What should happen?",
+    "options": [
+      "Skip that count and do the next one",
+      "Continue from where they stopped",
+      "Restart the count from the beginning",
+      "Have the scrub finish counting alone"
+    ],
+    "answer": 2,
+    "explanation": "If a count is interrupted, start it again from the beginning.",
+    "optionRationales": [
+      "Incorrect: A count can’t be skipped.",
+      "Incorrect: Resuming risks double counting or missing items.",
+      "Correct: An interrupted count is unreliable, so it is restarted from the beginning.",
+      "Incorrect: Counts are done by two people together."
+    ],
+    "reference": "AORN Guidelines, prevention of retained surgical items"
+  },
+  {
+    "id": "INT-Q-0597",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 2,
+    "stem": "A counted 4×4 sponge falls to the floor. What is done with it?",
+    "options": [
+      "The circulator retrieves it with gloves and keeps it with the counted sponges",
+      "It is thrown straight in the trash so the floor stays clean and safe for the team",
+      "The scrub picks it up and puts it back on the back table with the other sponges",
+      "It is left on the floor until the end of the procedure"
+    ],
+    "answer": 0,
+    "explanation": "Dropped counted items are retrieved and kept for the count.",
+    "optionRationales": [
+      "Correct: It is retrieved, shown, and kept in the sponge counter so the count stays correct.",
+      "Incorrect: Throwing it away leaves a sponge unaccounted for.",
+      "Incorrect: The scrub can’t touch the floor or return a contaminated sponge to the field.",
+      "Incorrect: Leaving it risks it being kicked away or lost."
+    ],
+    "reference": "Fuller – Surgical Technology, counts"
+  },
+  {
+    "id": "INT-Q-0598",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 2,
+    "stem": "Radiofrequency (RF) tagged sponges are used in the OR. How does that affect manual counts?",
+    "options": [
+      "Only instrument counts still need doing",
+      "Manual counts are no longer needed at all",
+      "Manual counts are still done; RF is an adjunct",
+      "Counts are done only if the scanner alarms"
+    ],
+    "answer": 2,
+    "explanation": "RF and barcode sponge systems are adjuncts to, not substitutes for, manual counts.",
+    "optionRationales": [
+      "Incorrect: Sponge counts also stay required.",
+      "Incorrect: Manual counts remain required.",
+      "Correct: Technology helps find retained items but doesn’t replace standard manual counts.",
+      "Incorrect: Counts are routine, not triggered by the scanner."
+    ],
+    "reference": "AORN Guidelines, prevention of retained surgical items"
+  },
+  {
+    "id": "INT-Q-0599",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 2,
+    "stem": "How does the scrub keep track of suture needles as the surgeon uses them?",
+    "options": [
+      "Counts the empty suture packets at the end of the case only",
+      "Exchanges a loaded holder for a used one, keeping each used needle",
+      "Lets the surgeon drop used needles into a basin on the drape",
+      "Asks the surgeon to report each needle after using it"
+    ],
+    "answer": 1,
+    "explanation": "Track needles by one-for-one exchange and keep used needles in a needle counter.",
+    "optionRationales": [
+      "Incorrect: Packets don’t prove the needles were returned.",
+      "Correct: A one-for-one exchange and a needle counter keep every needle accounted for.",
+      "Incorrect: Loose needles in a basin are hard to count and a sharps risk.",
+      "Incorrect: The scrub tracks needles, not the surgeon."
+    ],
+    "reference": "Fuller – Surgical Technology, counts"
+  },
+  {
+    "id": "INT-Q-0600",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 1,
+    "stem": "Who must be told the result of each count?",
+    "options": [
+      "The patient",
+      "Anesthesia only",
+      "The surgeon",
+      "The charge nurse"
+    ],
+    "answer": 2,
+    "explanation": "Report each count result to the surgeon.",
+    "optionRationales": [
+      "Incorrect: The patient is under anesthesia; counts are reported to the surgeon.",
+      "Incorrect: Anesthesia isn’t the person who must act on it.",
+      "Correct: The surgeon is told the count result, whether correct or incorrect.",
+      "Incorrect: The charge nurse isn’t routinely told."
+    ],
+    "reference": "AORN Guidelines, prevention of retained surgical items"
+  },
+  {
+    "id": "INT-Q-0601",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 1,
+    "stem": "What is the most commonly retained surgical item?",
+    "options": [
+      "Retractor blades",
+      "Needles",
+      "Sponges",
+      "Clamps"
+    ],
+    "answer": 2,
+    "explanation": "Sponges are the most commonly retained surgical item.",
+    "optionRationales": [
+      "Incorrect: Retractor parts are uncommon.",
+      "Incorrect: Needles are retained less often.",
+      "Correct: Sponges are the most commonly retained item, as they blend in with blood and tissue.",
+      "Incorrect: Instruments are retained less often."
+    ],
+    "reference": "AORN Guidelines, prevention of retained surgical items"
+  },
+  {
+    "id": "INT-Q-0602",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 3,
+    "stem": "A small 13 mm suture needle is missing after a thorough search, and the x-ray is negative. Why might it still be in the patient?",
+    "options": [
+      "X-rays only show needles in the abdominal cavity",
+      "Needles dissolve before an x-ray can find them",
+      "Very small needles may not show on a plain x-ray",
+      "X-rays only show needles that are made of steel"
+    ],
+    "answer": 2,
+    "explanation": "Small needles may be missed on x-ray, so thorough searching and documentation are essential.",
+    "optionRationales": [
+      "Incorrect: X-rays can show needles in any area if large enough.",
+      "Incorrect: Needles don’t dissolve.",
+      "Correct: Small, fine needles (especially under about 10–13 mm) can be hard to see on x-ray, so the search and documentation matter.",
+      "Incorrect: Surgical needles are steel; size is the problem."
+    ],
+    "reference": "AORN Guidelines, prevention of retained surgical items"
+  },
+  {
+    "id": "INT-Q-0603",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 3,
+    "stem": "After an unresolved count discrepancy, the x-ray is read as negative and the patient leaves. What must be documented?",
+    "options": [
+      "Nothing extra, because the x-ray was read as negative",
+      "Only that the final count was correct",
+      "Only the time the x-ray was taken and who read it",
+      "The discrepancy, actions taken, and an incident report"
+    ],
+    "answer": 3,
+    "explanation": "Unresolved counts: document actions, imaging, and outcome, and complete an incident report.",
+    "optionRationales": [
+      "Incorrect: A negative x-ray doesn’t remove the need to document.",
+      "Incorrect: Recording a correct count would be false.",
+      "Incorrect: More than the time is needed.",
+      "Correct: The record shows the discrepancy, the search, the x-ray result and the surgeon notified; an occurrence report is filed."
+    ],
+    "reference": "AORN Guidelines, prevention of retained surgical items"
+  },
+  {
+    "id": "INT-Q-0604",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 2,
+    "stem": "An extra instrument tray is opened during a case. What must be done?",
+    "options": [
+      "Leave them uncounted, since they came late",
+      "Count them only at the end, with all the others",
+      "Count the instruments and add them to the record",
+      "Write them down without the circulator"
+    ],
+    "answer": 2,
+    "explanation": "Add any items opened during the case to the count at the time they are added.",
+    "optionRationales": [
+      "Incorrect: Every added instrument is counted.",
+      "Incorrect: Waiting means there is no baseline for them.",
+      "Correct: Instruments added during the case are counted and recorded when opened.",
+      "Incorrect: Counts are done by scrub and circulator together."
+    ],
+    "reference": "AORN Guidelines, prevention of retained surgical items"
+  },
+  {
+    "id": "INT-Q-0605",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 2,
+    "stem": "Who is responsible for counting the items on the sterile field?",
+    "options": [
+      "Anesthesia and the circulator",
+      "The scrub and the circulator together",
+      "The surgeon and the scrub together",
+      "The circulator alone"
+    ],
+    "answer": 1,
+    "explanation": "Two people, scrub and circulator, count together.",
+    "optionRationales": [
+      "Incorrect: Anesthesia doesn’t do the count.",
+      "Correct: The scrub and circulator count together, audibly and viewing each item.",
+      "Incorrect: The surgeon isn’t one of the two counters.",
+      "Incorrect: Counts need two people."
+    ],
+    "reference": "Fuller – Surgical Technology, counts"
+  },
+  {
+    "id": "INT-Q-0606",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 2,
+    "stem": "Halfway through a long case, a lap sponge is packed into the abdomen. The scrub is relieved for a short break. What must the scrub tell the relief person?",
+    "options": [
+      "How many sponges are in the wound and where",
+      "Nothing, since the final count will find it",
+      "Only the name of the surgeon’s suture choice",
+      "Only which instruments are on the Mayo stand"
+    ],
+    "answer": 0,
+    "explanation": "Hand-off reports must include sponges or items inside the wound.",
+    "optionRationales": [
+      "Correct: A full hand-off includes items in the wound so none are forgotten.",
+      "Incorrect: Relying on the final count risks forgetting the packed sponge.",
+      "Incorrect: Suture choice doesn’t address the packed sponge.",
+      "Incorrect: The Mayo stand alone isn’t enough."
+    ],
+    "reference": "Fuller – Surgical Technology, counts"
+  },
+  {
+    "id": "INT-Q-0607",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 1,
+    "stem": "What should be recorded on the count sheet with the counts?",
+    "options": [
+      "The names of the people counting",
+      "The surgeon’s home phone number",
+      "The patient’s blood type",
+      "The cost of the sponges used"
+    ],
+    "answer": 0,
+    "explanation": "Count documentation includes the counted items, results and the names of the counters.",
+    "optionRationales": [
+      "Correct: The record shows who did each count.",
+      "Incorrect: Phone numbers aren’t part of the count.",
+      "Incorrect: Blood type isn’t recorded on the count sheet.",
+      "Incorrect: Costs aren’t part of the count record."
+    ],
+    "reference": "AORN Guidelines, prevention of retained surgical items"
+  },
+  {
+    "id": "INT-Q-0608",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 2,
+    "stem": "Why should counted items not be removed from the OR until the case is finished?",
+    "options": [
+      "Removing them changes the sterility of the room",
+      "A missing item must be searchable in the room",
+      "The cleaning staff need to count them later",
+      "The surgeon checks them all after the case"
+    ],
+    "answer": 1,
+    "explanation": "Keep counted items in the room until the count is reconciled.",
+    "optionRationales": [
+      "Incorrect: It isn’t about sterility.",
+      "Correct: All counted items stay in the room until the final count so a discrepancy can be resolved.",
+      "Incorrect: Cleaning staff don’t do counts.",
+      "Incorrect: The scrub and circulator check them, not the surgeon."
+    ],
+    "reference": "AORN Guidelines, prevention of retained surgical items"
+  },
+  {
+    "id": "INT-Q-0609",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 3,
+    "stem": "At the closing count, the instrument count is correct but one cautery scratch pad is missing. What should be done?",
+    "options": [
+      "Replace it from the back table to fix the count",
+      "Treat it as a count discrepancy and search",
+      "Ignore it, since scratch pads aren’t counted",
+      "Note it, but let the surgeon close without telling"
+    ],
+    "answer": 1,
+    "explanation": "Any counted item that is missing is a discrepancy: notify the surgeon and search.",
+    "optionRationales": [
+      "Incorrect: Replacing it hides a missing item.",
+      "Correct: If a counted item is missing, the surgeon is told and the wound, field and room are searched.",
+      "Incorrect: If the item was counted, it must be found.",
+      "Incorrect: The surgeon must be told of any discrepancy."
+    ],
+    "reference": "AORN Guidelines, prevention of retained surgical items"
+  },
+  {
+    "id": "INT-Q-0610",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 2,
+    "stem": "During a vaginal hysterectomy, a vaginal pack is placed at the end of the case. How is it handled for the count?",
+    "options": [
+      "It is left out of the count because it is a dressing",
+      "It is counted and documented as left in the patient",
+      "It is removed before the final count and added after",
+      "It is counted but nothing needs to be documented"
+    ],
+    "answer": 1,
+    "explanation": "Packing left in the patient is counted, documented and communicated.",
+    "optionRationales": [
+      "Incorrect: Packing must be accounted for.",
+      "Correct: A packing deliberately left in place is recorded so it is removed later.",
+      "Incorrect: It’s recorded as left in the patient, not taken out for the count.",
+      "Incorrect: Documentation is needed so it is removed."
+    ],
+    "reference": "Fuller – Surgical Technology, gynecologic surgery"
+  },
+  {
+    "id": "INT-Q-0611",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 1,
+    "stem": "How many sponges should be in each standard pack of 4×4 radiopaque sponges?",
+    "options": [
+      "5",
+      "10",
+      "20",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "4×4 radiopaque sponges usually come in packs of 10; laparotomy sponges in packs of 5.",
+    "optionRationales": [
+      "Incorrect: Five is the usual laparotomy sponge pack.",
+      "Correct: Standard packs of 4×4 radiopaque sponges usually contain 10.",
+      "Incorrect: Twenty is not the standard pack size.",
+      "Incorrect: Twelve is not the standard pack size."
+    ],
+    "reference": "Fuller – Surgical Technology, counts"
+  },
+  {
+    "id": "INT-Q-0612",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 2,
+    "stem": "The surgeon asks for an extra lap sponge from the back table. How is it recorded?",
+    "options": [
+      "It was in the original count, so no change is needed",
+      "Add one more lap sponge to the count sheet total",
+      "Write it on the sheet as a new type of counted item",
+      "Remove one lap sponge from the count sheet"
+    ],
+    "answer": 0,
+    "explanation": "Moving counted items around the field doesn’t change the count; adding new ones does.",
+    "optionRationales": [
+      "Correct: Sponges already on the field were counted at the start; moving them doesn’t change the count.",
+      "Incorrect: Only items opened later are added.",
+      "Incorrect: It isn’t a new item type.",
+      "Incorrect: The count isn’t reduced."
+    ],
+    "reference": "Fuller – Surgical Technology, counts"
+  },
+  {
+    "id": "INT-Q-0613",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 3,
+    "stem": "At the end of a cesarean section, the count is correct, but the scrub saw a sponge tail near the uterine incision earlier. What should the scrub do?",
+    "options": [
+      "Speak up so the surgeon checks before closing",
+      "Wait until after skin closure to mention it",
+      "Stay quiet, since the count is correct",
+      "Recount the sponges in the kick bucket only"
+    ],
+    "answer": 0,
+    "explanation": "Any concern about a retained item is raised immediately, even with a correct count.",
+    "optionRationales": [
+      "Correct: A correct count doesn’t outweigh an observed concern; the scrub tells the surgeon.",
+      "Incorrect: After closure is too late.",
+      "Incorrect: Counts can be wrong, so concerns must be raised.",
+      "Incorrect: The concern is in the wound, not the bucket."
+    ],
+    "reference": "Fuller – Surgical Technology, counts"
+  },
+  {
+    "id": "INT-Q-0614",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 2,
+    "stem": "Why are counts done in the same order every time?",
+    "options": [
+      "It makes counts consistent and less likely to miss items",
+      "It lets the circulator count without the scrub present",
+      "It saves time by counting only the large items first",
+      "It is required to match the order on the instrument tray"
+    ],
+    "answer": 0,
+    "explanation": "A standard counting sequence reduces errors and omissions.",
+    "optionRationales": [
+      "Correct: A consistent order (field, Mayo, back table, off field) reduces errors.",
+      "Incorrect: Both people are present for counts.",
+      "Incorrect: All items are counted, not only large ones.",
+      "Incorrect: The tray order isn’t the reason."
+    ],
+    "reference": "AORN Guidelines, prevention of retained surgical items"
+  },
+  {
+    "id": "INT-Q-0615",
+    "category": "intraop",
+    "subtopic": "I.B.4",
+    "difficulty": 1,
+    "stem": "When is the final (skin closure) count performed?",
+    "options": [
+      "When the drapes are removed",
+      "When the skin closure begins",
+      "Before the incision is made",
+      "After the patient leaves the room"
+    ],
+    "answer": 1,
+    "explanation": "The final count is done as skin closure begins.",
+    "optionRationales": [
+      "Incorrect: Drape removal is too late.",
+      "Correct: The final count is done at the start of skin closure.",
+      "Incorrect: Before the incision is the initial count.",
+      "Incorrect: Leaving the room is too late."
+    ],
+    "reference": "AORN Guidelines, prevention of retained surgical items"
   }
 ]
