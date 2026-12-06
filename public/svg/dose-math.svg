@@ -36,7 +36,7 @@
     <rect x="16" y="50" width="303" height="46" rx="10" fill="#f3e8ff" stroke="#c084fc"/>
     <text x="167" y="79" font-size="16.5" font-weight="700" fill="#6b21a8" text-anchor="middle">(kg × mg/kg) ÷ (percent × 10)</text>
     <text x="167" y="132" font-size="14.5" fill="#334155" text-anchor="middle">60 kg, plain 1% lidocaine (4.5 mg/kg):</text>
-    <text x="167" y="156" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="middle">60 × 4.5 = 270 mg ÷ 10 = 27 mL</text>
+    <text x="167" y="156" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">60 × 4.5 = 270 mg → 270 ÷ 10 = 27 mL</text>
     <text x="167" y="180" font-size="13.5" font-style="italic" fill="#64748b" text-anchor="middle">Never above the absolute maximum</text>
   </g>
 

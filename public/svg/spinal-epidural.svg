@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 545" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
   <title id="t">Spinal vs epidural anesthesia</title>
-  <desc id="d">A side view of the lower spinal canal, with the back of the patient on the left and the vertebral bodies L1 to L5 on the right. The spinal cord ends around L1 to L2, with nerve roots continuing below. The epidural space lies outside the dura; the subarachnoid space inside it holds CSF. An epidural needle stops in the epidural space and a catheter is threaded there. A spinal needle, placed below L2, passes through the dura into the subarachnoid space. Spinal: fast; causes hypotension from the sympathetic block; a CSF leak can cause a post-spinal headache, treated with a blood patch. Epidural: outside the dura, often by catheter; slower; allows continuous dosing, as in labor. For both, the patient sits or lies on the side with the back curved forward.</desc>
+  <desc id="d">A side view of the lower spinal canal, with the back of the patient on the left and the vertebral bodies L1 to L5 on the right. The spinal cord ends around L1 to L2, with nerve roots continuing below. The epidural space lies outside the dura; the subarachnoid space, beneath the arachnoid (which lines the inside of the dura), holds CSF. An epidural needle stops in the epidural space and a catheter is threaded there. A spinal needle, placed below L2, passes through the dura into the subarachnoid space. Spinal: fast; causes hypotension from the sympathetic block; a CSF leak can cause a post-spinal headache, treated with a blood patch. Epidural: outside the dura, often by catheter; slower; allows continuous dosing, as in labor. For both, the patient sits or lies on the side with the back curved forward.</desc>
 
   <text x="30" y="36" font-size="22" font-weight="700" fill="#0f172a">Spinal vs epidural: where the drug goes</text>
   <text x="30" y="90" font-size="13.5" font-style="italic" fill="#64748b">Back of the patient:</text>
@@ -46,14 +46,14 @@
   <rect x="95" y="356" width="20" height="18" rx="4" fill="#cbd5e1" stroke="#64748b"/>
   <line x1="115" y1="365" x2="345" y2="365" stroke="#475569" stroke-width="3"/>
   <text x="30" y="330" font-size="14.5" font-weight="700" fill="#0f172a">Spinal needle</text>
-  <text x="30" y="349" font-size="13.5" fill="#334155">through the dura</text>
+  <text x="30" y="349" font-size="13.5" fill="#334155">through the dura and arachnoid</text>
 
   <!-- Legend -->
   <g font-size="13.5" fill="#334155">
     <rect x="30" y="482" width="16" height="16" rx="3" fill="#fef3c7" stroke="#b45309"/>
     <text x="54" y="495">Epidural space: outside the dura</text>
     <line x1="330" y1="482" x2="330" y2="498" stroke="#475569" stroke-width="4"/>
-    <text x="344" y="495">Dura</text>
+    <text x="344" y="495">Dura (arachnoid lies just inside it)</text>
     <rect x="30" y="508" width="16" height="16" rx="3" fill="#dbeafe" stroke="#2563eb"/>
     <text x="54" y="521">Subarachnoid space (CSF)</text>
     <rect x="322" y="508" width="16" height="16" rx="3" fill="#fbcfe8" stroke="#db2777"/>

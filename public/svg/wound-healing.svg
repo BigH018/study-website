@@ -19,9 +19,9 @@
     <rect x="20" y="70" width="295" height="20" fill="#f5d0b0"/>
     <rect x="20" y="90" width="295" height="55" fill="#fef3c7"/>
     <rect x="20" y="70" width="295" height="75" fill="none" stroke="#d6a77a"/>
-    <line x1="167" y1="70" x2="167" y2="140" stroke="#92400e" stroke-width="2"/>
-    <path d="M167 60 Q150 60 152 74 L156 118 Q167 128 178 118 L182 74 Q184 60 167 60" fill="none" stroke="#1d4ed8" stroke-width="2"/>
-    <circle cx="167" cy="60" r="3" fill="#1d4ed8"/>
+    <line x1="167" y1="70" x2="167" y2="123" stroke="#92400e" stroke-width="2"/>
+    <path d="M181 62 Q152 54 152 74 L156 118 Q167 128 178 118 L182 74 L181 62" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+    <circle cx="181" cy="62" r="3" fill="#1d4ed8"/>
     <text x="20" y="190" font-size="14.5" fill="#334155">Edges brought together</text>
     <text x="20" y="211" font-size="14.5" fill="#334155">at surgery</text>
     <text x="20" y="242" font-size="14.5" fill="#334155"><tspan font-weight="700">e.g.</tspan> sutured clean incision</text>
@@ -50,9 +50,9 @@
     <rect x="20" y="90" width="295" height="55" fill="#fef3c7"/>
     <rect x="20" y="70" width="295" height="75" fill="none" stroke="#d6a77a"/>
     <path d="M52 70 L128 70 L110 135 L70 135 Z" fill="#ffffff" stroke="#d6a77a"/>
-    <line x1="250" y1="70" x2="250" y2="140" stroke="#92400e" stroke-width="2"/>
-    <path d="M250 60 Q233 60 235 74 L239 118 Q250 128 261 118 L265 74 Q267 60 250 60" fill="none" stroke="#1d4ed8" stroke-width="2"/>
-    <circle cx="250" cy="60" r="3" fill="#1d4ed8"/>
+    <line x1="250" y1="70" x2="250" y2="123" stroke="#92400e" stroke-width="2"/>
+    <path d="M264 62 Q235 54 235 74 L239 118 Q250 128 261 118 L265 74 L264 62" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+    <circle cx="264" cy="62" r="3" fill="#1d4ed8"/>
     <line x1="140" y1="52" x2="212" y2="52" stroke="#475569" stroke-width="2.5" marker-end="url(#ag)"/>
     <text x="90" y="164" font-size="13" font-style="italic" fill="#64748b" text-anchor="middle">left open</text>
     <text x="250" y="164" font-size="13" font-style="italic" fill="#64748b" text-anchor="middle">closed later</text>

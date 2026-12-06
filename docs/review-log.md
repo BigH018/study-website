@@ -459,3 +459,32 @@ Findings in `content-batches/review/diagram-<name>-r1.json`. Totals: **123 eleme
 | body-regions.svg DRAWING: frontal (coronal) figure | fix | minor | The side-view figure faced the viewer's right while the caption read "front \| back", so front and back read reversed. | Figure turned to face left (head cx 793, nose `M780 112 L772 118 L780 122 Z`); caption unchanged. | Anatomy notes §2. |
 | body-regions.svg `<desc>` last sentence | fix | minor | "from skin to subcutaneous tissue, …" read as a range. | → "…in order: skin, subcutaneous tissue, linea alba, transversalis fascia, preperitoneal fat and peritoneum." | Anatomy notes §2. |
 | anatomy.md heading "## 2. Body organisation" | fix | minor | British spelling (content rule: US conventions); the diagram title already says "organization". | → "## 2. Body organization" | CLAUDE.md §7 rule 10. |
+
+## 2026-12-06 — Review: 9 notes diagrams, one per remaining topic (independent reviewer subagents, one per diagram)
+
+Findings in `content-batches/review/diagram-<name>-r1.json`. Totals: **236 elements, 218 passed, 18 fixed (0 major), 0 deleted**. Plus the reviewer's optional spinal-needle label suggestion and two notes consistency edits.
+
+| Item | Action | Severity | Problem found | Change made | Basis |
+|---|---|---|---|---|---|
+| waste-sorting.svg card line "e.g., HIPEC" | fix | minor | HIPEC is a procedure, not a waste type. | → "e.g., from HIPEC" | Postop notes §5. |
+| waste-sorting.svg `<desc>` | fix | minor | Same wording. | → "chemotherapy waste, e.g., from HIPEC." | As above. |
+| postop.md waste table (consistency edit) | fix | minor | Same "(e.g., HIPEC)" wording as the diagram. | → "(e.g., from HIPEC)" | As above. |
+| qbl.svg cesarean note | fix | minor | Under "Add the rest" it could read as adding amniotic fluid to the blood loss; "the placenta" was clipped. | → "Cesarean: amniotic fluid is not / blood, so suction it separately / before the placenta is delivered" | Postop notes §3; AWHONN QBL. |
+| qbl.svg total bar | fix | minor | Three cards joined by "+" but the total added two numbers. | → "Total QBL ≈ 700 + 500 + drapes (none here) = 1,200 mL" | Postop notes §3 example. |
+| qbl.svg `<desc>` | fix | minor | Matched to the two fixes above. | Rewritten. | As above. |
+| fire-safety.svg oxidizer card "(N₂O supports / combustion)" | fix | minor | Could read as if only N₂O supports combustion. | → "(N₂O supports / combustion too)" | Intraop notes §13; Pharm notes §1. |
+| fire-safety.svg `<desc>` | fix | minor | Same. | → "oxygen and nitrous oxide; both support combustion" | As above. |
+| spinal-epidural.svg legend "Dura" | fix | minor | The arachnoid was never named, so the dura looked like the only layer the spinal needle crosses. | → "Dura (arachnoid lies just inside it)" | Anesthesia texts; Pharm notes §2. |
+| spinal-epidural.svg `<desc>` | fix | minor | Same gap. | → "the subarachnoid space, beneath the arachnoid (which lines the inside of the dura), holds CSF." | As above. |
+| spinal-epidural.svg spinal needle label (reviewer's optional suggestion) | fix | minor | Same gap. | "through the dura" → "through the dura and arachnoid" | As above. |
+| dose-math.svg card 3 example | fix | minor | "60 × 4.5 = 270 mg ÷ 10 = 27 mL" was a run-on equation (read literally, 60 × 4.5 = 270 ÷ 10). | → "60 × 4.5 = 270 mg → 270 ÷ 10 = 27 mL" | Pharm notes §5. |
+| wound-healing.svg first intention: incision line | fix | minor | The incision ran below the suture loop, drawing an unclosed gap (dead space) under the closure. | Line y2 140 → 123. | Micro notes §3 (Halsted: close dead space). |
+| wound-healing.svg first intention: knot | fix | minor | Knot drawn on the incision line; knots are tied to one side. | Loop path ends at (181,62); knot moved there. | Standard suturing technique. |
+| wound-healing.svg third intention: incision line | fix | minor | Same depth problem. | Line y2 140 → 123. | As above. |
+| wound-healing.svg third intention: knot | fix | minor | Same knot placement. | Loop path ends at (264,62); knot moved there. | As above. |
+| spaulding.svg title | fix | minor | "decides the processing": contact sets only the minimum; the IFU can require more. | → "…decides the minimum processing" | CDC/Spaulding; Equipment notes §2. |
+| spaulding.svg footer "Tuberculocidal = intermediate level" | fix | minor | Read backwards: HLD and sterilants are tuberculocidal too; intermediate level is the level defined by tuberculocidal activity. | → "Intermediate level = tuberculocidal" | CDC disinfection guideline. |
+| spaulding.svg `<desc>` | fix | minor | Same. | → "intermediate level means tuberculocidal (kills M. tuberculosis, not spores)." | As above. |
+| equipment.md Spaulding bullet (consistency edit) | fix | minor | Same order as the diagram footer. | "**Tuberculocidal** = intermediate level" → "**Intermediate level** = tuberculocidal" | As above. |
+| needles-sutures.svg needle holder | fix | minor | The needle sat mid-jaw (jaws r 97–123 around a needle at r 110), contradicting "at the tip of the jaws". | Jaws moved out to r 105–137 and the shaft to r 137–200, same angle (still 1/3 from the swage). | Intraop notes §8. |
+| radiation-alara.svg | pass | | All 14 elements passed. | | |

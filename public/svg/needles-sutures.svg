@@ -27,8 +27,8 @@
   <path d="M190 395 C178 420 150 432 110 436" fill="none" stroke="#1d4ed8" stroke-width="2"/>
   <path d="M190 395 A110 110 0 0 1 410 395" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round"/>
   <circle cx="190" cy="395" r="6" fill="#334155"/>
-  <line x1="238.5" y1="288.5" x2="205.5" y2="231.3" stroke="#64748b" stroke-width="7" stroke-linecap="round"/>
-  <line x1="251.5" y1="311" x2="238.5" y2="288.5" stroke="#334155" stroke-width="10" stroke-linecap="round"/>
+  <line x1="231.5" y1="276.4" x2="199.5" y2="221.0" stroke="#64748b" stroke-width="7" stroke-linecap="round"/>
+  <line x1="247.5" y1="304.1" x2="231.5" y2="276.4" stroke="#334155" stroke-width="10" stroke-linecap="round"/>
   <g font-size="14.5" fill="#334155">
     <text x="35" y="262" font-weight="700" fill="#0f172a">Needle holder:</text>
     <text x="35" y="282">1/3 from the swage,</text>

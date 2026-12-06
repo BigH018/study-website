@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 580" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
   <title id="t">OR fire safety</title>
-  <desc id="d">The fire triangle: ignition sources (ESU, laser, light cable), fuel (drapes, wet alcohol prep, so let the prep dry) and oxidizers (oxygen and nitrous oxide; nitrous oxide supports combustion). Take away any one side and a fire can't start. RACE: Rescue, Alarm, Confine, Extinguish. PASS for the extinguisher: Pull, Aim at the base, Squeeze, Sweep. Fire on the field: stop the gas, remove burning items, extinguish, assess. Airway fire: stop the gas, remove the ET tube, saline into the airway, ventilate. Electrical fire: CO2 (Class C) extinguisher, never water.</desc>
+  <desc id="d">The fire triangle: ignition sources (ESU, laser, light cable), fuel (drapes, wet alcohol prep, so let the prep dry) and oxidizers (oxygen and nitrous oxide; both support combustion). Take away any one side and a fire can't start. RACE: Rescue, Alarm, Confine, Extinguish. PASS for the extinguisher: Pull, Aim at the base, Squeeze, Sweep. Fire on the field: stop the gas, remove burning items, extinguish, assess. Airway fire: stop the gas, remove the ET tube, saline into the airway, ventilate. Electrical fire: CO2 (Class C) extinguisher, never water.</desc>
   <defs>
     <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#475569"/>
@@ -26,7 +26,7 @@
   <text x="404" y="140" font-size="13.5" font-weight="700" letter-spacing="1" fill="#1d4ed8">OXIDIZER</text>
   <text x="404" y="164" font-size="14.5" fill="#334155">O₂, N₂O</text>
   <text x="404" y="185" font-size="14.5" fill="#334155">(N₂O supports</text>
-  <text x="404" y="205" font-size="14.5" fill="#334155">combustion)</text>
+  <text x="404" y="205" font-size="14.5" fill="#334155">combustion too)</text>
 
   <rect x="162" y="264" width="220" height="70" rx="12" fill="#ffffff" stroke="#a16207" stroke-width="1.5"/>
   <text x="177" y="288" font-size="13.5" font-weight="700" letter-spacing="1" fill="#a16207">FUEL</text>

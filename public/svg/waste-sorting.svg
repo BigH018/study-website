@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 450" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
   <title id="t">Sorting OR waste</title>
-  <desc id="d">Six destinations for waste at the end of a case. Red bag (regulated medical waste): items that would release blood if squeezed. Sharps container: needles, blades and broken glass, including broken ampules; replaced at the fill line, about three-quarters full, and sharps are never pushed in by hand. Hazardous drug container: chemotherapy waste such as HIPEC. Linen bag: soiled reusable linen, bagged at the point of use without shaking. Regular waste or recycling: clean paper wrappers. Suction fluid: a closed system or a solidifier; closed systems are drained at the docking station, never poured by hand. Sort at the point of use, don't overfill bags, and clean spills promptly with PPE and the right product.</desc>
+  <desc id="d">Six destinations for waste at the end of a case. Red bag (regulated medical waste): items that would release blood if squeezed. Sharps container: needles, blades and broken glass, including broken ampules; replaced at the fill line, about three-quarters full, and sharps are never pushed in by hand. Hazardous drug container: chemotherapy waste, e.g., from HIPEC. Linen bag: soiled reusable linen, bagged at the point of use without shaking. Regular waste or recycling: clean paper wrappers. Suction fluid: a closed system or a solidifier; closed systems are drained at the docking station, never poured by hand. Sort at the point of use, don't overfill bags, and clean spills promptly with PPE and the right product.</desc>
 
   <text x="30" y="36" font-size="22" font-weight="700" fill="#0f172a">Waste: sort it at the point of use</text>
 
@@ -39,7 +39,7 @@
     <text x="50" y="102" font-size="16" font-weight="700" fill="#b45309" text-anchor="middle">!</text>
     <text x="96" y="34" font-size="16.5" font-weight="700" fill="#0f172a">Hazardous drug container</text>
     <text x="96" y="54" font-size="13.5" font-style="italic" fill="#64748b">Chemotherapy waste</text>
-    <text x="96" y="84" font-size="14.5" fill="#334155">e.g., HIPEC</text>
+    <text x="96" y="84" font-size="14.5" fill="#334155">e.g., from HIPEC</text>
   </g>
 
   <!-- 4 Linen -->

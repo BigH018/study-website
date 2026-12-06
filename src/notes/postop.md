@@ -80,7 +80,7 @@ Report to the **surgeon and circulator**, and make sure it is **documented**.
 | Items that would **release blood if squeezed** | **Red bag** (regulated medical waste) |
 | Clean paper wrappers | Regular waste / recycling |
 | Soiled reusable linen | Linen bag at the point of use, no shaking |
-| **Chemotherapy** waste (e.g., HIPEC) | **Hazardous drug** containers |
+| **Chemotherapy** waste (e.g., from HIPEC) | **Hazardous drug** containers |
 | Suction fluid | **Closed system** or **solidifier** |
 | Needles, blades, broken glass | **Sharps container** |
 

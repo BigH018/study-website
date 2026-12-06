@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 460" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
   <title id="t">Spaulding classification</title>
-  <desc id="d">Three classes of patient-care items. Critical items touch sterile tissue or the vascular system and need at least sterilization, for example surgical instruments, laparoscopes and implants. Semicritical items touch mucous membranes or non-intact skin and need at least high-level disinfection, for example flexible endoscopes and laryngoscope blades. Noncritical items touch intact skin and need low or intermediate-level disinfection, for example BP cuffs and positioning devices. High-level disinfection kills everything except high numbers of spores; tuberculocidal means intermediate level.</desc>
+  <desc id="d">Three classes of patient-care items. Critical items touch sterile tissue or the vascular system and need at least sterilization, for example surgical instruments, laparoscopes and implants. Semicritical items touch mucous membranes or non-intact skin and need at least high-level disinfection, for example flexible endoscopes and laryngoscope blades. Noncritical items touch intact skin and need low or intermediate-level disinfection, for example BP cuffs and positioning devices. High-level disinfection kills everything except high numbers of spores; intermediate level means tuberculocidal (kills M. tuberculosis, not spores).</desc>
 
-  <text x="30" y="36" font-size="22" font-weight="700" fill="#0f172a">Spaulding classification: what it touches decides the processing</text>
+  <text x="30" y="36" font-size="22" font-weight="700" fill="#0f172a">Spaulding classification: what it touches decides the minimum processing</text>
 
   <g font-size="16" fill="#334155">
     <!-- Critical -->
@@ -33,5 +33,5 @@
     <text x="322" y="368"><tspan font-weight="700" fill="#0f172a">Examples:</tspan> BP cuffs, positioning devices</text>
   </g>
 
-  <text x="530" y="428" font-size="14.5" fill="#334155" text-anchor="middle"><tspan font-weight="700">High-level disinfection</tspan> kills everything except high numbers of spores · <tspan font-weight="700">Tuberculocidal</tspan> = intermediate level</text>
+  <text x="530" y="428" font-size="14.5" fill="#334155" text-anchor="middle"><tspan font-weight="700">High-level disinfection</tspan> kills everything except high numbers of spores · <tspan font-weight="700">Intermediate level</tspan> = tuberculocidal</text>
 </svg>

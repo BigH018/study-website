@@ -41,7 +41,7 @@
 | **Semicritical** | Mucous membranes, non-intact skin | **High-level disinfection** | Flexible endoscopes, laryngoscope blades |
 | **Noncritical** | Intact skin | Low/intermediate disinfection | BP cuffs, positioning devices |
 
-- **HLD** kills everything **except high numbers of spores**. **Tuberculocidal** = intermediate level.
+- **HLD** kills everything **except high numbers of spores**. **Intermediate level** = tuberculocidal.
 - **Glutaraldehyde:** HLD (sterilant only after ~10 h); fumes → covered container, ventilation, PPE. **OPA** stains skin gray. Test reusable HLD for **MEC** before each use; **rinse** scopes well after HLD.
 
 ### Point of use and decontamination
