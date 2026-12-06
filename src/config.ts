@@ -55,7 +55,7 @@ export interface CategoryConfig {
 }
 
 export const CATEGORIES: CategoryConfig[] = [
-  { id: 'preop', num: 1, eco: 'I.A', name: 'Preoperative Care', short: 'Preop', examItems: 19, bankTarget: 200, colorName: 'yellow', color: '#EAB308', prefix: 'PRE' },
+  { id: 'preop', num: 1, eco: 'I.A', name: 'Preoperative Care', short: 'Preop', examItems: 19, bankTarget: 400, colorName: 'yellow', color: '#EAB308', prefix: 'PRE' },
   { id: 'intraop', num: 2, eco: 'I.B', name: 'Intraoperative Procedures', short: 'Intraop', examItems: 68, bankTarget: 1100, colorName: 'red', color: '#DC2626', prefix: 'INT' },
   { id: 'postop', num: 3, eco: 'I.C', name: 'Postoperative Procedures', short: 'Postop', examItems: 10, bankTarget: 120, colorName: 'orange', color: '#EA580C', prefix: 'POS' },
   { id: 'admin', num: 4, eco: 'II.A', name: 'Administrative & Personnel', short: 'Admin', examItems: 7, bankTarget: 100, colorName: 'grey', color: '#6B7280', prefix: 'ADM' },

@@ -4598,5 +4598,1369 @@
     ],
     "reference": "AORN Guidelines for Perioperative Practice, Universal Protocol",
     "reviewed": "2026-12-05"
+  },
+  {
+    "id": "PRE-Q-0201",
+    "category": "preop",
+    "subtopic": "I.A.1",
+    "difficulty": 1,
+    "stem": "According to CDC guidance, how long should the hands be lathered and rubbed during a basic hand wash with soap and water?",
+    "options": [
+      "At least 20 seconds",
+      "Until the water runs warm",
+      "About 5 seconds only",
+      "A full 5 minutes each"
+    ],
+    "answer": 0,
+    "explanation": "Basic hand wash: wet, soap, rub all surfaces for at least 20 seconds, rinse, dry with paper towel.",
+    "optionRationales": [
+      "Correct: The CDC recommends rubbing lathered hands for at least 20 seconds, covering all surfaces.",
+      "Incorrect: Water temperature isn’t a timer for hand washing.",
+      "Incorrect: Five seconds is too short to remove soil and transient flora.",
+      "Incorrect: Five minutes is longer than a basic hand wash needs; that is closer to old surgical scrub times."
+    ],
+    "reference": "CDC, hand hygiene in healthcare settings"
+  },
+  {
+    "id": "PRE-Q-0202",
+    "category": "preop",
+    "subtopic": "I.A.1",
+    "difficulty": 2,
+    "stem": "How should an alcohol-based hand rub be used for routine hand hygiene?",
+    "options": [
+      "Use a few drops on the palms, then wipe them on the scrubs",
+      "Rub for 5 seconds, then rinse the alcohol off with water",
+      "Cover all hand surfaces and rub until the hands are dry",
+      "Apply it over visibly soiled hands to save time at the sink"
+    ],
+    "answer": 2,
+    "explanation": "Alcohol rub: enough to wet all surfaces, rub until dry; wash with soap and water if hands are soiled.",
+    "optionRationales": [
+      "Incorrect: Too little product misses surfaces, and wiping on scrubs recontaminates the hands.",
+      "Incorrect: Alcohol rub isn’t rinsed off and needs more than 5 seconds.",
+      "Correct: Enough product to cover every surface, rubbed in until dry (about 20 seconds), kills transient organisms.",
+      "Incorrect: Visibly soiled hands need soap and water."
+    ],
+    "reference": "CDC, hand hygiene in healthcare settings"
+  },
+  {
+    "id": "PRE-Q-0203",
+    "category": "preop",
+    "subtopic": "I.A.1",
+    "difficulty": 2,
+    "stem": "Why should OR staff use only facility-approved hand lotions?",
+    "options": [
+      "Any lotion is fine, because gloves are always worn over the skin",
+      "Approved lotions are only needed by staff who have very dry skin",
+      "Some lotions can weaken gloves or reduce the effect of antiseptics",
+      "Lotion is never allowed in the OR because it carries bacteria"
+    ],
+    "answer": 2,
+    "explanation": "Use lotions compatible with gloves and hand antiseptics; healthy skin is part of hand hygiene.",
+    "optionRationales": [
+      "Incorrect: Gloves don’t protect against a lotion that damages them.",
+      "Incorrect: Anyone using lotion should use a compatible one.",
+      "Correct: Petroleum-based lotions can break down latex gloves, and some lotions interfere with CHG activity.",
+      "Incorrect: Lotion is allowed and helps protect skin integrity; the product must be compatible."
+    ],
+    "reference": "AORN Guidelines, hand hygiene"
+  },
+  {
+    "id": "PRE-Q-0204",
+    "category": "preop",
+    "subtopic": "I.A.1",
+    "difficulty": 2,
+    "stem": "A surgical technologist has an open, weeping cut on one hand. What should they do before scrubbing in?",
+    "options": [
+      "Wash it with alcohol rub so that it is sterile before the surgical scrub",
+      "Cover it with a bandage and scrub in as planned for the case",
+      "Report it, since skin that isn’t intact may bar them from scrubbing",
+      "Wear a second pair of gloves to hide it from the rest of the surgical team"
+    ],
+    "answer": 2,
+    "explanation": "Staff with open or weeping skin lesions report them; they may be restricted from scrubbing.",
+    "optionRationales": [
+      "Incorrect: Alcohol doesn’t sterilize a wound and irritates it.",
+      "Incorrect: A bandage doesn’t make open skin safe to scrub with.",
+      "Correct: Non-intact or weeping skin harbors microbes and risks exposure; it is reported and assessed under facility policy.",
+      "Incorrect: Hiding it ignores the infection and exposure risk."
+    ],
+    "reference": "AORN Guidelines, hand hygiene"
+  },
+  {
+    "id": "PRE-Q-0205",
+    "category": "preop",
+    "subtopic": "I.A.2",
+    "difficulty": 1,
+    "stem": "Besides instruments and suture, what else does a preference card usually include?",
+    "options": [
+      "The names of the circulator and the scrub on the case",
+      "The patient’s allergies and lab results for the day",
+      "Positioning, skin prep, draping and special equipment",
+      "The anesthesia provider’s choice of induction drugs"
+    ],
+    "answer": 2,
+    "explanation": "The preference card guides room setup: position, prep, drapes, equipment, instruments, supplies, sutures, dressings.",
+    "optionRationales": [
+      "Incorrect: Staffing isn’t on the card.",
+      "Incorrect: Patient details come from the chart, not the card.",
+      "Correct: Cards list the surgeon’s usual position, prep, drapes, equipment, supplies, instruments, sutures and dressings.",
+      "Incorrect: Anesthesia plans aren’t on the surgeon’s card."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "PRE-Q-0206",
+    "category": "preop",
+    "subtopic": "I.A.2",
+    "difficulty": 2,
+    "stem": "The preference card lists 2-0 silk ties, but during the case the surgeon asks for 2-0 polyglactin. What should happen?",
+    "options": [
+      "Ignore the request until the circulator has had time to check the card again",
+      "Open both kinds of suture and let the surgeon choose between them on the field",
+      "Insist on the silk, since the preference card is the surgeon’s official written order",
+      "Get what the surgeon asks for, and have the card updated if it is a lasting change"
+    ],
+    "answer": 3,
+    "explanation": "Preference cards must be kept current; report lasting changes so they are updated.",
+    "optionRationales": [
+      "Incorrect: Delaying the request slows the case.",
+      "Incorrect: Opening both wastes supplies.",
+      "Incorrect: The card is a guide, not a rule that overrides the surgeon.",
+      "Correct: The surgeon’s request in the case comes first; if the preference has changed, the card is updated per policy."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "PRE-Q-0207",
+    "category": "preop",
+    "subtopic": "I.A.2",
+    "difficulty": 2,
+    "stem": "Some items on a preference card are marked “hold” or “PRN.” What does this mean?",
+    "options": [
+      "Have them available in the room, but open them only if needed",
+      "Throw them away if they aren’t used by the end of the case",
+      "Leave them in central supply and order them after the case",
+      "Open them onto the field at the start of every case for speed"
+    ],
+    "answer": 0,
+    "explanation": "Hold items: in the room, unopened, opened only when the surgeon needs them.",
+    "optionRationales": [
+      "Correct: Hold/PRN items are kept unopened in the room so they are ready without being wasted.",
+      "Incorrect: Unopened items are returned to stock, not discarded.",
+      "Incorrect: They need to be in the room, not in central supply.",
+      "Incorrect: Opening them routinely wastes supplies."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "PRE-Q-0208",
+    "category": "preop",
+    "subtopic": "I.A.2",
+    "difficulty": 2,
+    "stem": "A surgeon is doing an open hernia repair today but usually does laparoscopic ones. Which card should be used?",
+    "options": [
+      "No card, since the surgeon will ask for what is needed",
+      "The surgeon’s card for the open procedure being done",
+      "The surgeon’s laparoscopic card, since it is used most",
+      "Any open hernia card, from whichever surgeon is on file"
+    ],
+    "answer": 1,
+    "explanation": "Use the card that matches both the surgeon and the procedure.",
+    "optionRationales": [
+      "Incorrect: Setting up without a card risks missing items.",
+      "Correct: Cards are specific to both the surgeon and the procedure.",
+      "Incorrect: The laparoscopic card lists different equipment and supplies.",
+      "Incorrect: Another surgeon’s card reflects different preferences."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "PRE-Q-0209",
+    "category": "preop",
+    "subtopic": "I.A.2",
+    "difficulty": 1,
+    "stem": "How is a case cart usually assembled in central supply?",
+    "options": [
+      "From a list the patient provides at admission",
+      "From the anesthesia record for the scheduled procedure",
+      "From whatever was used in that room’s last case",
+      "From a pick list generated from the preference card"
+    ],
+    "answer": 3,
+    "explanation": "Preference card → pick list → case cart.",
+    "optionRationales": [
+      "Incorrect: Patients don’t provide supply lists.",
+      "Incorrect: Anesthesia records don’t list surgical supplies.",
+      "Incorrect: The last case may be a different procedure.",
+      "Correct: The pick list, based on the surgeon’s card for that procedure, tells central supply what to pull."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "PRE-Q-0210",
+    "category": "preop",
+    "subtopic": "I.A.3",
+    "difficulty": 2,
+    "stem": "A laser case is scheduled. What should be confirmed before the patient enters the room?",
+    "options": [
+      "The laser key is in the machine and the door is left wide open",
+      "The laser works and the right eyewear and warning signs are ready",
+      "The laser is booked, and the vendor will bring the eyewear later",
+      "The laser is plugged in, and it will be tested after the incision"
+    ],
+    "answer": 1,
+    "explanation": "Laser readiness: tested unit, correct eyewear, signs, safety officer, standby key control.",
+    "optionRationales": [
+      "Incorrect: Leaving the key in the machine and the door open is unsafe.",
+      "Correct: The laser is tested, and wavelength-specific eyewear and door signs are in place before the patient arrives.",
+      "Incorrect: Eyewear must be ready before the laser is used.",
+      "Incorrect: Testing during surgery is too late."
+    ],
+    "reference": "AORN Guidelines, laser safety"
+  },
+  {
+    "id": "PRE-Q-0211",
+    "category": "preop",
+    "subtopic": "I.A.3",
+    "difficulty": 1,
+    "stem": "Before the patient is brought in, which OR table check is done?",
+    "options": [
+      "That it has been moved as close to the door as possible",
+      "That it raises, lowers, tilts and locks properly",
+      "That its mattress is warm to the touch for the patient",
+      "That its color matches the rest of the equipment"
+    ],
+    "answer": 1,
+    "explanation": "Check the OR table, lights, suction and ESU before the patient enters.",
+    "optionRationales": [
+      "Incorrect: Position depends on the case, not the door.",
+      "Correct: The table’s movements and locks are tested before the patient is placed on it.",
+      "Incorrect: Warmth comes from warming devices, not the bare table.",
+      "Incorrect: Color doesn’t matter."
+    ],
+    "reference": "Fuller – Surgical Technology, OR furniture and equipment"
+  },
+  {
+    "id": "PRE-Q-0212",
+    "category": "preop",
+    "subtopic": "I.A.3",
+    "difficulty": 2,
+    "stem": "A case needs intraoperative fluoroscopy. What should be arranged in advance?",
+    "options": [
+      "A portable ultrasound unit and a gel warmer for the surgeon to use",
+      "An MRI slot for the patient right after surgery to check the final result",
+      "The C-arm and the radiology technologist, plus lead aprons for the team",
+      "Extra lights, since the C-arm image is hard to see in a bright room"
+    ],
+    "answer": 2,
+    "explanation": "Fluoroscopy cases: book the C-arm and radiology tech, radiolucent table, lead aprons and thyroid shields.",
+    "optionRationales": [
+      "Incorrect: Ultrasound isn’t fluoroscopy.",
+      "Incorrect: An MRI isn’t part of the setup.",
+      "Correct: The C-arm and imaging staff are scheduled, and enough lead protection is available.",
+      "Incorrect: Lighting isn’t the arrangement needed."
+    ],
+    "reference": "Fuller – Surgical Technology, diagnostic imaging in surgery"
+  },
+  {
+    "id": "PRE-Q-0213",
+    "category": "preop",
+    "subtopic": "I.A.3",
+    "difficulty": 3,
+    "stem": "A vendor’s loaner implant set is needed for a case tomorrow morning. Why must it arrive well before the case?",
+    "options": [
+      "It must be photographed so that the facility can bill for each instrument",
+      "It must be stored in the OR overnight so it reaches room temperature",
+      "It must be signed for by the surgeon before the vendor is allowed to leave it",
+      "It must be checked in, cleaned, inspected and sterilized by the facility"
+    ],
+    "answer": 3,
+    "explanation": "Loaner instruments must arrive early enough for full processing; avoid immediate-use sterilization of implants.",
+    "optionRationales": [
+      "Incorrect: Billing photos aren’t the reason.",
+      "Incorrect: Temperature isn’t the reason.",
+      "Incorrect: Surgeon sign-off isn’t the reason.",
+      "Correct: Loaner sets are processed by the facility’s sterile processing department, which takes time; late arrival leads to rushed or immediate-use sterilization."
+    ],
+    "reference": "AORN Guidelines, instrument processing"
+  },
+  {
+    "id": "PRE-Q-0214",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "difficulty": 2,
+    "stem": "Which information must be explained to the patient for informed consent to be valid?",
+    "options": [
+      "The cost of the procedure and the surgeon’s full fee schedule",
+      "The instruments and sutures that will be used in the case",
+      "The procedure, its risks and benefits, and the alternatives",
+      "The names of every staff member who will be in the room that day"
+    ],
+    "answer": 2,
+    "explanation": "Informed consent: procedure, risks, benefits, alternatives, given by the surgeon, to a competent patient.",
+    "optionRationales": [
+      "Incorrect: Cost isn’t an element of informed consent.",
+      "Incorrect: Instrument details aren’t part of consent.",
+      "Correct: Informed consent requires the nature of the procedure, risks, benefits and alternatives (including no treatment).",
+      "Incorrect: Staff names aren’t required."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "PRE-Q-0215",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "difficulty": 3,
+    "stem": "A surgical technologist signs as a witness on a consent form. What does the signature confirm?",
+    "options": [
+      "That the surgeon explained every possible complication",
+      "That the patient fully understands all of the risks",
+      "That the patient was the person who signed the form",
+      "That the procedure is the best choice for the patient"
+    ],
+    "answer": 2,
+    "explanation": "Witnessing consent confirms the signature, not the content of the discussion.",
+    "optionRationales": [
+      "Incorrect: The witness doesn’t confirm what the surgeon explained.",
+      "Incorrect: Understanding is the surgeon’s responsibility to ensure.",
+      "Correct: A witness confirms the identity of the signer and that they signed voluntarily; explaining risks is the surgeon’s job.",
+      "Incorrect: The witness doesn’t judge the treatment choice."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "PRE-Q-0216",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "difficulty": 2,
+    "stem": "An unconscious trauma patient needs emergency surgery to save their life, and no family can be reached. What applies?",
+    "options": [
+      "A consent signed by any staff member who saw the injury",
+      "Implied consent, with the emergency documented in the record",
+      "A consent signed by the surgical technologist on their behalf",
+      "No surgery until a family member is found and signs a form"
+    ],
+    "answer": 1,
+    "explanation": "Emergency exception: implied consent when delay would threaten life or limb; document it.",
+    "optionRationales": [
+      "Incorrect: Staff can’t consent for patients.",
+      "Correct: In a life-threatening emergency, consent is implied; the reasons are documented.",
+      "Incorrect: Staff can’t consent for patients.",
+      "Incorrect: Waiting could cost the patient’s life."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "PRE-Q-0217",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "difficulty": 2,
+    "stem": "In the holding area, a patient says they no longer want the surgery. What should happen?",
+    "options": [
+      "Give a sedative so the patient feels more relaxed",
+      "Stop the process and tell the surgeon right away",
+      "Ask the family to sign a new consent for the patient",
+      "Continue, since the consent form was already signed"
+    ],
+    "answer": 1,
+    "explanation": "Consent can be withdrawn at any time before the procedure.",
+    "optionRationales": [
+      "Incorrect: Sedating a refusing patient is unethical.",
+      "Correct: A competent patient can withdraw consent at any time; the surgeon must be told.",
+      "Incorrect: Family can’t override a competent patient.",
+      "Incorrect: A signed form doesn’t remove the right to refuse."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "PRE-Q-0218",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "difficulty": 2,
+    "stem": "How should the procedure and side be written on a surgical consent form?",
+    "options": [
+      "In full words, with the side spelled out, such as “left”",
+      "In abbreviations, such as “L lap chole,” to save space",
+      "Left blank, to be filled in by the surgeon after the case",
+      "As a procedure code number taken from the billing list"
+    ],
+    "answer": 0,
+    "explanation": "Consent forms: no abbreviations; procedure and laterality written in full.",
+    "optionRationales": [
+      "Correct: Consents use full, plain wording with no abbreviations, and the side is spelled out.",
+      "Incorrect: Abbreviations can be misread.",
+      "Incorrect: A blank consent is invalid.",
+      "Incorrect: Codes aren’t meaningful to patients."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "PRE-Q-0219",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "difficulty": 2,
+    "stem": "Significant blood loss is expected. Which test result shows that compatible blood is available?",
+    "options": [
+      "A two-view chest x-ray",
+      "A fasting blood glucose",
+      "A type and crossmatch",
+      "A routine urinalysis"
+    ],
+    "answer": 2,
+    "explanation": "Type and screen/crossmatch is done when transfusion may be needed.",
+    "optionRationales": [
+      "Incorrect: A chest x-ray doesn’t either.",
+      "Incorrect: Glucose doesn’t either.",
+      "Correct: Type and crossmatch identifies compatible units reserved for the patient.",
+      "Incorrect: Urinalysis doesn’t address blood availability."
+    ],
+    "reference": "Fuller – Surgical Technology, preoperative patient assessment"
+  },
+  {
+    "id": "PRE-Q-0220",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "difficulty": 2,
+    "stem": "A patient’s preoperative platelet count is very low. Why does this matter?",
+    "options": [
+      "The patient is at higher risk of a clot",
+      "The patient is at higher risk of bleeding",
+      "The patient will wake from anesthesia faster",
+      "The patient will need a larger dispersive pad"
+    ],
+    "answer": 1,
+    "explanation": "Know key labs: hemoglobin, platelets, PT/INR, electrolytes, glucose, renal function, pregnancy test.",
+    "optionRationales": [
+      "Incorrect: Low platelets lower clot formation.",
+      "Correct: Platelets are needed for clotting, so a low count raises the bleeding risk.",
+      "Incorrect: Platelets don’t affect emergence.",
+      "Incorrect: Pad size depends on patient size."
+    ],
+    "reference": "Fuller – Surgical Technology, preoperative patient assessment"
+  },
+  {
+    "id": "PRE-Q-0221",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "difficulty": 2,
+    "stem": "Contrast dye will be used during the procedure. Which preoperative labs are especially important?",
+    "options": [
+      "Liver enzymes, which show the liver is working",
+      "White blood cell count, which shows infection",
+      "Hemoglobin A1c, which shows long-term glucose",
+      "BUN and creatinine, which show kidney function"
+    ],
+    "answer": 3,
+    "explanation": "Contrast: check renal function (BUN, creatinine) and allergies.",
+    "optionRationales": [
+      "Incorrect: Liver enzymes aren’t the main concern.",
+      "Incorrect: WBC isn’t the main concern for contrast.",
+      "Incorrect: A1c doesn’t address contrast safety.",
+      "Correct: Contrast can harm the kidneys, so renal function is checked."
+    ],
+    "reference": "Fuller – Surgical Technology, preoperative patient assessment"
+  },
+  {
+    "id": "PRE-Q-0222",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "difficulty": 3,
+    "stem": "Under CMS rules, how current must a patient’s history and physical (H&P) be before surgery?",
+    "options": [
+      "Done within 30 days, and updated within 24 hours before surgery",
+      "Done on the day of surgery only, or the case must be cancelled",
+      "Done within 90 days, and updated only if the patient asks for it",
+      "Done within 1 year, with no update needed if nothing changed"
+    ],
+    "answer": 0,
+    "explanation": "H&P: within 30 days, with an update within 24 hours before surgery.",
+    "optionRationales": [
+      "Correct: An H&P within 30 days must be updated within 24 hours before surgery (and before the procedure).",
+      "Incorrect: A same-day H&P is allowed but not the only option.",
+      "Incorrect: 90 days is too old.",
+      "Incorrect: One year is too old."
+    ],
+    "reference": "CMS Conditions of Participation, history and physical"
+  },
+  {
+    "id": "PRE-Q-0223",
+    "category": "preop",
+    "subtopic": "I.A.4",
+    "difficulty": 2,
+    "stem": "What is the difference between a living will and a health care power of attorney?",
+    "options": [
+      "A living will expires at surgery; a power of attorney only starts at surgery",
+      "A living will is about money; a power of attorney is about property",
+      "A living will states care wishes; a power of attorney names a decision-maker",
+      "A living will names a decision-maker; a power of attorney lists the wishes"
+    ],
+    "answer": 2,
+    "explanation": "Advance directives: living will (wishes) and health care power of attorney (proxy).",
+    "optionRationales": [
+      "Incorrect: Neither works that way.",
+      "Incorrect: Neither is about money or property here.",
+      "Correct: Both are advance directives: one records treatment wishes, the other appoints someone to decide.",
+      "Incorrect: This reverses them."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "PRE-Q-0224",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 3,
+    "stem": "A patient with severe obesity is having general anesthesia. How is the patient often positioned for intubation?",
+    "options": [
+      "Prone, so the weight comes off the patient’s chest",
+      "Flat, with no pillow at all, so the neck is fully extended",
+      "In steep Trendelenburg, so the airway falls open by itself",
+      "Ramped, with the head and shoulders raised on supports"
+    ],
+    "answer": 3,
+    "explanation": "Bariatric airway: ramped position; have a video laryngoscope and extra help.",
+    "optionRationales": [
+      "Incorrect: Prone isn’t used for induction.",
+      "Incorrect: Flat positioning makes intubation harder in obesity.",
+      "Incorrect: Head-down worsens breathing.",
+      "Correct: Ramping lines up the ear with the sternal notch, which improves airway view and breathing."
+    ],
+    "reference": "Fuller – Surgical Technology, bariatric surgery"
+  },
+  {
+    "id": "PRE-Q-0225",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 2,
+    "stem": "A blood pressure cuff that is too small is placed on a large arm. What happens to the reading?",
+    "options": [
+      "It reads falsely high",
+      "It reads exactly right",
+      "It gives no reading",
+      "It reads falsely low"
+    ],
+    "answer": 0,
+    "explanation": "Use a correctly sized BP cuff; bariatric patients often need large cuffs.",
+    "optionRationales": [
+      "Correct: A small cuff needs more pressure to compress the artery, giving a falsely high reading.",
+      "Incorrect: The wrong size affects accuracy.",
+      "Incorrect: It still gives a reading, just an inaccurate one.",
+      "Incorrect: A too-large cuff tends to read low."
+    ],
+    "reference": "Fuller – Surgical Technology, bariatric surgery"
+  },
+  {
+    "id": "PRE-Q-0226",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 2,
+    "stem": "Why are older adults at higher risk of hypothermia in the OR?",
+    "options": [
+      "They make extra heat, so the room is kept much colder",
+      "They regulate body heat less well and have less insulation",
+      "They need cold rooms to keep their blood pressure stable",
+      "They sweat more under the drapes and lose heat that way"
+    ],
+    "answer": 1,
+    "explanation": "Geriatric patients: warm the room, use warming devices, limit exposure.",
+    "optionRationales": [
+      "Incorrect: They don’t make extra heat.",
+      "Correct: Aging reduces thermoregulation and subcutaneous fat, so older patients cool quickly.",
+      "Incorrect: Cold rooms aren’t used for BP.",
+      "Incorrect: Sweating isn’t the main reason."
+    ],
+    "reference": "Fuller – Surgical Technology, geriatric patients"
+  },
+  {
+    "id": "PRE-Q-0227",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 2,
+    "stem": "An older patient wears hearing aids. When should they usually be removed?",
+    "options": [
+      "At admission, so they are not lost before surgery",
+      "In the waiting room, by a family member",
+      "Never, because they must stay in during the surgery",
+      "As late as possible, often just before induction"
+    ],
+    "answer": 3,
+    "explanation": "Keep sensory aids (hearing aids, glasses) with the patient as long as possible; record where they are kept.",
+    "optionRationales": [
+      "Incorrect: Removing them early makes communication hard.",
+      "Incorrect: Removal is timed for communication, not convenience.",
+      "Incorrect: They are usually removed for anesthesia and kept safely.",
+      "Correct: Keeping them in until induction lets the patient hear and answer questions during checks."
+    ],
+    "reference": "Fuller – Surgical Technology, geriatric patients"
+  },
+  {
+    "id": "PRE-Q-0228",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 1,
+    "stem": "What helps an anxious young child before induction, if facility policy allows it?",
+    "options": [
+      "A parent present and a favorite comfort object",
+      "A long wait alone in a bright, quiet room",
+      "A detailed talk about all of the surgical risks",
+      "Bright lights and many staff all talking at once"
+    ],
+    "answer": 0,
+    "explanation": "Pediatric needs: comfort, age-appropriate explanations, warmth, correctly sized equipment.",
+    "optionRationales": [
+      "Correct: Parental presence and familiar items reduce fear in children.",
+      "Incorrect: Being alone increases anxiety.",
+      "Incorrect: A detailed risk talk frightens children.",
+      "Incorrect: Noise and crowding increase fear."
+    ],
+    "reference": "Fuller – Surgical Technology, pediatric surgery"
+  },
+  {
+    "id": "PRE-Q-0229",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 2,
+    "stem": "Why must a child’s weight be recorded in kilograms before surgery?",
+    "options": [
+      "The dispersive pad is chosen from the child’s weight in pounds",
+      "Drug and fluid doses for children are calculated by weight",
+      "The OR table must be set to the child’s exact weight",
+      "The surgeon must document the weight for the billing code"
+    ],
+    "answer": 1,
+    "explanation": "Record pediatric weights in kilograms to avoid dosing errors.",
+    "optionRationales": [
+      "Incorrect: Pads are chosen by size category, and pounds/kg mix-ups cause dosing errors.",
+      "Correct: Pediatric medications and fluids are dosed per kilogram, so an accurate weight prevents dose errors.",
+      "Incorrect: Tables aren’t set to weight.",
+      "Incorrect: Billing isn’t the reason."
+    ],
+    "reference": "Fuller – Surgical Technology, pediatric surgery"
+  },
+  {
+    "id": "PRE-Q-0230",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 2,
+    "stem": "A patient is HIV positive. Which precautions does the surgical team use?",
+    "options": [
+      "Gowns worn only by the surgeon and not by the scrub",
+      "Surgery delayed until the patient’s viral load is zero",
+      "Standard Precautions, the same as for every patient",
+      "A separate set of instruments that is thrown away"
+    ],
+    "answer": 2,
+    "explanation": "Treat all patients with Standard Precautions; bloodborne status doesn’t change sterile technique.",
+    "optionRationales": [
+      "Incorrect: Everyone uses PPE.",
+      "Incorrect: Surgery isn’t delayed for this reason alone.",
+      "Correct: Standard Precautions protect against bloodborne pathogens for every patient, whatever the diagnosis.",
+      "Incorrect: Instruments are reprocessed normally."
+    ],
+    "reference": "CDC, Standard Precautions"
+  },
+  {
+    "id": "PRE-Q-0231",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 2,
+    "stem": "A patient is allergic to chlorhexidine gluconate (CHG). What should be planned for the skin prep?",
+    "options": [
+      "An alternative antiseptic, such as povidone-iodine, if not allergic",
+      "Soap and water only, scrubbed on for twice as long as usual",
+      "CHG anyway, since allergic reactions to skin prep agents are rare",
+      "No skin prep at all, since every agent could cause a reaction"
+    ],
+    "answer": 0,
+    "explanation": "Check allergies to prep agents and choose a suitable alternative.",
+    "optionRationales": [
+      "Correct: A different antiseptic the patient isn’t allergic to is chosen.",
+      "Incorrect: Soap and water isn’t an antiseptic prep.",
+      "Incorrect: A known allergy must be respected; CHG anaphylaxis can occur.",
+      "Incorrect: Skipping the prep raises infection risk."
+    ],
+    "reference": "AORN Guidelines, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0232",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 3,
+    "stem": "A woman who is 28 weeks pregnant needs an appendectomy. How is she positioned supine?",
+    "options": [
+      "On her right side, so the surgeon has better access to the appendix",
+      "In steep Trendelenburg, to move the uterus up toward the head",
+      "Completely flat, so the uterus rests evenly on the spine",
+      "With a wedge under the right hip to tilt the uterus to the left"
+    ],
+    "answer": 3,
+    "explanation": "Pregnant patients after about 20 weeks: left uterine displacement (wedge under the right hip).",
+    "optionRationales": [
+      "Incorrect: Right lateral isn’t the supine setup and can compress vessels.",
+      "Incorrect: Steep head-down doesn’t relieve compression.",
+      "Incorrect: Flat supine can compress the vena cava.",
+      "Correct: Left uterine displacement keeps the uterus off the vena cava and aorta, protecting blood pressure and fetal blood flow."
+    ],
+    "reference": "Fuller – Surgical Technology, obstetric surgery"
+  },
+  {
+    "id": "PRE-Q-0233",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 3,
+    "stem": "A patient who is a Jehovah’s Witness refuses blood transfusion. What should the team do?",
+    "options": [
+      "Respect and document the refusal and discuss accepted alternatives",
+      "Ask the family to override the patient’s documented wishes in writing",
+      "Cancel the case, since surgery is unsafe without blood",
+      "Plan to transfuse anyway if the bleeding becomes serious during the case"
+    ],
+    "answer": 0,
+    "explanation": "Respect informed refusal of blood; plan blood conservation and document carefully.",
+    "optionRationales": [
+      "Correct: A competent adult may refuse blood; the refusal and any accepted options (e.g. cell saver per patient choice) are documented.",
+      "Incorrect: Family can’t override a competent adult.",
+      "Incorrect: Many surgeries proceed with blood conservation.",
+      "Incorrect: Transfusing against a valid refusal is battery."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "PRE-Q-0234",
+    "category": "preop",
+    "subtopic": "I.A.5",
+    "difficulty": 3,
+    "stem": "A patient with sickle cell disease is having surgery. Which condition should the team work hardest to avoid?",
+    "options": [
+      "Extra IV fluids, which overload the patient and sickle the red cells",
+      "A warm room, which raises the risk of a sickle crisis",
+      "High oxygen levels, which make the red cells sickle faster",
+      "Hypothermia, dehydration and low oxygen, which trigger sickling"
+    ],
+    "answer": 3,
+    "explanation": "Sickle cell: avoid hypothermia, hypoxia, dehydration and acidosis; tourniquets used with caution.",
+    "optionRationales": [
+      "Incorrect: Good hydration helps prevent sickling.",
+      "Incorrect: Warmth helps; cold triggers sickling.",
+      "Incorrect: High oxygen protects against sickling.",
+      "Correct: Cold, dehydration, hypoxia and acidosis all promote sickling, so the team keeps the patient warm, hydrated and well oxygenated."
+    ],
+    "reference": "Fuller – Surgical Technology, preoperative patient assessment"
+  },
+  {
+    "id": "PRE-Q-0235",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "difficulty": 2,
+    "stem": "About how many total air exchanges per hour are recommended in an operating room?",
+    "options": [
+      "Exactly 100 per hour",
+      "About 6 per hour",
+      "At least 20 per hour",
+      "About 2 per hour"
+    ],
+    "answer": 2,
+    "explanation": "OR ventilation: ≥ 20 air changes/hour (≥ 4 fresh), positive pressure, filtered air.",
+    "optionRationales": [
+      "Incorrect: 100 isn’t the standard.",
+      "Incorrect: Six is too few for an OR.",
+      "Correct: ORs need at least 20 total air changes per hour, with a minimum of fresh outdoor air.",
+      "Incorrect: Two is far too few."
+    ],
+    "reference": "AORN Guidelines, environment of care"
+  },
+  {
+    "id": "PRE-Q-0236",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "difficulty": 2,
+    "stem": "What is included in terminal cleaning at the end of the day?",
+    "options": [
+      "Only the OR table and the floor area within a few feet of it",
+      "Only the surgical lights, wiped down with a damp cloth and then dried",
+      "Only the trash and linen, which are removed from the room",
+      "All surfaces, furniture and the whole floor, wet vacuumed or mopped"
+    ],
+    "answer": 3,
+    "explanation": "Terminal clean: the whole room, every surface and the entire floor, at the end of the day.",
+    "optionRationales": [
+      "Incorrect: That describes turnover cleaning between cases.",
+      "Incorrect: Lights alone aren’t enough.",
+      "Incorrect: Removing trash and linen isn’t cleaning.",
+      "Correct: Terminal cleaning covers all surfaces, equipment and the entire floor."
+    ],
+    "reference": "AORN Guidelines, environmental cleaning"
+  },
+  {
+    "id": "PRE-Q-0237",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "difficulty": 2,
+    "stem": "Between two cases, what is cleaned during room turnover?",
+    "options": [
+      "Nothing, unless blood is seen on the surfaces or floor",
+      "The ceiling, walls and air vents across the whole of the room",
+      "Surfaces touched during the case and the floor around the field",
+      "Only the back table, since it is what holds the sterile supplies"
+    ],
+    "answer": 2,
+    "explanation": "Turnover: clean surfaces used or touched, the OR bed, and the floor in the work area.",
+    "optionRationales": [
+      "Incorrect: All used surfaces are cleaned, visible soil or not.",
+      "Incorrect: Ceilings and vents are part of scheduled cleaning, not every turnover.",
+      "Correct: Turnover cleaning covers high-touch and used surfaces and the floor around the operative area.",
+      "Incorrect: More than the back table is cleaned."
+    ],
+    "reference": "AORN Guidelines, environmental cleaning"
+  },
+  {
+    "id": "PRE-Q-0238",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "difficulty": 1,
+    "stem": "Which attire is required in the semi-restricted area of the surgical suite?",
+    "options": [
+      "Scrub attire and a head covering",
+      "Street clothes and a lab coat",
+      "Scrub attire, mask and sterile gown",
+      "Any clothes, as long as hands are clean"
+    ],
+    "answer": 0,
+    "explanation": "Unrestricted: street clothes. Semi-restricted: scrubs and hair cover. Restricted: plus mask when sterile items are open.",
+    "optionRationales": [
+      "Correct: The semi-restricted area needs scrubs and a hair covering; masks are needed in restricted areas where sterile items are open.",
+      "Incorrect: Street clothes are for the unrestricted area.",
+      "Incorrect: Sterile gowns are for scrubbed staff.",
+      "Incorrect: Proper attire is required."
+    ],
+    "reference": "AORN Guidelines, surgical attire"
+  },
+  {
+    "id": "PRE-Q-0239",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "difficulty": 2,
+    "stem": "Why might a total joint replacement be done in a room with laminar (unidirectional) airflow?",
+    "options": [
+      "It keeps the room warm enough for the bone cement to set quickly",
+      "It cools the power tools so that they don’t overheat in use",
+      "It reduces airborne bacteria over the field for implant surgery",
+      "It removes the need for masks and caps for the scrub team"
+    ],
+    "answer": 2,
+    "explanation": "Laminar airflow may be used for implant cases to reduce airborne contamination.",
+    "optionRationales": [
+      "Incorrect: Airflow isn’t for warming cement.",
+      "Incorrect: It isn’t for cooling tools.",
+      "Correct: Unidirectional airflow sweeps air over the field, lowering airborne contamination where implant infection is a major concern.",
+      "Incorrect: Attire is still required."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical environment"
+  },
+  {
+    "id": "PRE-Q-0240",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "difficulty": 2,
+    "stem": "Where should the back table be placed when the room is set up?",
+    "options": [
+      "Away from the door and traffic, near the field",
+      "In the corridor, until the patient is asleep",
+      "Next to the door, so supplies can be added fast",
+      "Against the wall, touching it for stability"
+    ],
+    "answer": 0,
+    "explanation": "Plan room layout so sterile fields are away from doors and traffic.",
+    "optionRationales": [
+      "Correct: Keeping the sterile field away from doors and traffic reduces contamination.",
+      "Incorrect: Sterile setups aren’t left in corridors.",
+      "Incorrect: Doors bring traffic and air currents.",
+      "Incorrect: Touching the wall can contaminate the drape."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical environment"
+  },
+  {
+    "id": "PRE-Q-0241",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "difficulty": 2,
+    "stem": "How should damp-dusting be done before the first case?",
+    "options": [
+      "From the floor up, so the dirt from below isn’t spread any higher",
+      "With a clean cloth and disinfectant, from clean to dirty, top to bottom",
+      "With a dry cloth, so that no liquid at all is left on the surfaces",
+      "With the same cloth for every room, to save on cleaning supplies"
+    ],
+    "answer": 1,
+    "explanation": "Damp dust: hospital-grade disinfectant, clean to dirty, top to bottom, fresh cloths.",
+    "optionRationales": [
+      "Incorrect: Working floor upward spreads dirt to clean areas.",
+      "Correct: A disinfectant-moistened cloth used clean to dirty and high to low avoids spreading dust and microbes.",
+      "Incorrect: Dry dusting spreads dust into the air.",
+      "Incorrect: Reusing cloths between rooms spreads contamination."
+    ],
+    "reference": "AORN Guidelines, environmental cleaning"
+  },
+  {
+    "id": "PRE-Q-0242",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "difficulty": 1,
+    "stem": "Why are two working suction setups prepared before a general anesthetic?",
+    "options": [
+      "One is for the anesthesia provider’s airway, one for the field",
+      "One is for blood and the other one is only for the irrigation",
+      "One is for the field, and the other is a spare kept in the box",
+      "One is for the surgeon and one is for the circulating nurse’s use"
+    ],
+    "answer": 0,
+    "explanation": "Before induction: working suction for anesthesia (airway) and for the surgical field.",
+    "optionRationales": [
+      "Correct: Anesthesia needs its own suction ready to clear the airway at any moment, separate from the surgical suction.",
+      "Incorrect: Field suction handles both blood and irrigation.",
+      "Incorrect: The second suction is set up and working, not left boxed.",
+      "Incorrect: The circulator doesn’t need a separate suction."
+    ],
+    "reference": "Fuller – Surgical Technology, OR furniture and equipment"
+  },
+  {
+    "id": "PRE-Q-0243",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "difficulty": 3,
+    "stem": "Why is OR humidity kept within a set range?",
+    "options": [
+      "Too low builds static; too high encourages condensation and microbes",
+      "Too low makes the room hot; too high makes the room too cold",
+      "Too low makes the masks fail; too high makes the gloves tear more often",
+      "Too low dries the drapes out; too high makes the surgical lights flicker"
+    ],
+    "answer": 0,
+    "explanation": "Humidity range (about 20–60%): avoid static at the low end and moisture/microbes at the high end.",
+    "optionRationales": [
+      "Correct: Very low humidity raises static and fire risk; high humidity allows condensation and microbial growth and can affect sterile packaging.",
+      "Incorrect: Humidity doesn’t control temperature like this.",
+      "Incorrect: These aren’t the main effects.",
+      "Incorrect: These aren’t the main effects."
+    ],
+    "reference": "AORN Guidelines, environment of care"
+  },
+  {
+    "id": "PRE-Q-0244",
+    "category": "preop",
+    "subtopic": "I.A.6",
+    "difficulty": 1,
+    "stem": "Why are portable fans not used in the operating room?",
+    "options": [
+      "They use too much power from the OR electrical circuits",
+      "They stir up air and spread airborne contaminants",
+      "They make too much noise for the surgical team to work",
+      "They cool the room below the safe temperature"
+    ],
+    "answer": 1,
+    "explanation": "No fans in the OR: they disrupt controlled airflow.",
+    "optionRationales": [
+      "Incorrect: Power use isn’t the main reason.",
+      "Correct: Fans cause turbulent airflow that spreads dust and microbes.",
+      "Incorrect: Noise isn’t the main reason.",
+      "Incorrect: Cooling isn’t the main reason."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical environment"
+  },
+  {
+    "id": "PRE-Q-0245",
+    "category": "preop",
+    "subtopic": "I.A.7",
+    "difficulty": 1,
+    "stem": "While checking the case cart, you find a required item is missing. When should you get it?",
+    "options": [
+      "After the case, for the next patient",
+      "Only if the surgeon asks for it",
+      "After the incision, when it is needed",
+      "Before the patient enters the room"
+    ],
+    "answer": 3,
+    "explanation": "Check the cart against the card early and fill gaps before the patient arrives.",
+    "optionRationales": [
+      "Incorrect: The current patient needs it.",
+      "Incorrect: Anticipation is part of the role.",
+      "Incorrect: Waiting until it is needed causes delays.",
+      "Correct: Missing items are obtained during setup so the case isn’t delayed."
+    ],
+    "reference": "Fuller – Surgical Technology, case preparation"
+  },
+  {
+    "id": "PRE-Q-0246",
+    "category": "preop",
+    "subtopic": "I.A.7",
+    "difficulty": 2,
+    "stem": "How are sterile supplies from central supply usually brought to the OR?",
+    "options": [
+      "Carried loose in the arms down the public hallway",
+      "In a paper bag carried down by the patient’s family",
+      "In an open cart together with the dirty instruments",
+      "In a covered or closed cart to protect the packages"
+    ],
+    "answer": 3,
+    "explanation": "Transport sterile items in closed or covered carts, separate from soiled items.",
+    "optionRationales": [
+      "Incorrect: Loose carrying risks damage and contamination.",
+      "Incorrect: Patients don’t carry supplies.",
+      "Incorrect: Clean and dirty items are never mixed.",
+      "Correct: Closed or covered carts protect sterile packages from dust, moisture and damage."
+    ],
+    "reference": "AORN Guidelines, sterile storage"
+  },
+  {
+    "id": "PRE-Q-0247",
+    "category": "preop",
+    "subtopic": "I.A.7",
+    "difficulty": 2,
+    "stem": "A case cart arrives labeled for a different procedure than the one scheduled. What should be done?",
+    "options": [
+      "Ask the surgeon to change the planned procedure to match",
+      "Correct it with central supply before anything is opened",
+      "Open the items and return whatever isn’t needed later",
+      "Use it anyway, since most of the items will be similar"
+    ],
+    "answer": 1,
+    "explanation": "Verify the case cart matches the patient, procedure and surgeon before opening.",
+    "optionRationales": [
+      "Incorrect: The procedure isn’t changed to fit the cart.",
+      "Correct: The cart is corrected before setup to avoid missing items and waste.",
+      "Incorrect: Opened items can’t be returned to stock.",
+      "Incorrect: Similar isn’t the same; items will be missing."
+    ],
+    "reference": "Fuller – Surgical Technology, case preparation"
+  },
+  {
+    "id": "PRE-Q-0248",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "difficulty": 2,
+    "stem": "Irrigation fluid is kept in a warming cabinet. What is required?",
+    "options": [
+      "The cabinet is turned on only on the morning of each surgical case",
+      "The fluid stays in the cabinet indefinitely until it is finally used",
+      "The fluid is kept as hot as possible so that it is ready faster",
+      "The temperature is set and logged per the manufacturer and policy"
+    ],
+    "answer": 3,
+    "explanation": "Warm solutions only in monitored cabinets within the manufacturer’s limits.",
+    "optionRationales": [
+      "Incorrect: Cabinets run continuously with monitoring.",
+      "Incorrect: Warmed fluids have time limits.",
+      "Incorrect: Overheated fluid can burn tissue.",
+      "Correct: Warming cabinets are temperature-controlled and monitored, and solutions are rotated per the manufacturer’s limits."
+    ],
+    "reference": "AORN Guidelines, hypothermia prevention"
+  },
+  {
+    "id": "PRE-Q-0249",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "difficulty": 3,
+    "stem": "When a pneumatic tourniquet cuff is wrapped around a limb, how much should it overlap itself?",
+    "options": [
+      "About half an inch, so it isn’t too bulky",
+      "At least 3 inches, but no more than 6 inches",
+      "At least 12 inches, so it can’t come loose",
+      "It shouldn’t overlap; the ends should just meet"
+    ],
+    "answer": 1,
+    "explanation": "Tourniquet cuff: correct width and length, 3–6 in overlap, smooth padding.",
+    "optionRationales": [
+      "Incorrect: Too little overlap can let it open.",
+      "Correct: An overlap of 3–6 inches gives even pressure; too little or too much overlap causes uneven pressure or rolling.",
+      "Incorrect: Too much overlap causes pressure ridges.",
+      "Incorrect: The cuff must overlap."
+    ],
+    "reference": "AORN Guidelines, pneumatic tourniquet"
+  },
+  {
+    "id": "PRE-Q-0250",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "difficulty": 1,
+    "stem": "Who sets the tourniquet inflation pressure?",
+    "options": [
+      "The radiologist",
+      "The surgeon",
+      "The vendor",
+      "The patient"
+    ],
+    "answer": 1,
+    "explanation": "Tourniquet pressure is ordered by the surgeon and documented with inflation and deflation times.",
+    "optionRationales": [
+      "Incorrect: Radiology isn’t involved.",
+      "Correct: The surgeon orders the pressure, often based on the patient’s blood pressure and limb size.",
+      "Incorrect: Vendors don’t set it.",
+      "Incorrect: Patients don’t set it."
+    ],
+    "reference": "AORN Guidelines, pneumatic tourniquet"
+  },
+  {
+    "id": "PRE-Q-0251",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "difficulty": 2,
+    "stem": "The planned site for the dispersive pad has thick hair. What should be done?",
+    "options": [
+      "Place the pad over the hair and press down hard",
+      "Wet the hair with saline so the pad sticks",
+      "Cut the pad smaller to fit around the hair",
+      "Clip the hair so the pad can make full contact"
+    ],
+    "answer": 3,
+    "explanation": "Dispersive pad site: clean, dry, hair-free, over muscle, near the site.",
+    "optionRationales": [
+      "Incorrect: Pressing doesn’t overcome poor contact.",
+      "Incorrect: Saline can make the pad lift.",
+      "Incorrect: Pads aren’t cut.",
+      "Correct: Hair prevents full contact, which can cause burns; clipping improves adhesion."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "PRE-Q-0252",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "difficulty": 2,
+    "stem": "A water-circulating warming pad is used under the patient. What is needed?",
+    "options": [
+      "Pins through the pad to hold it in place on the table",
+      "Direct skin contact, so heat is passed on more quickly",
+      "A layer, such as a sheet, between the patient and the pad",
+      "The highest setting for the whole case to prevent cooling"
+    ],
+    "answer": 2,
+    "explanation": "Use warming devices per the manufacturer; protect the skin and monitor temperature.",
+    "optionRationales": [
+      "Incorrect: Pins would puncture the pad.",
+      "Incorrect: Direct contact raises the burn risk.",
+      "Correct: A thin layer between skin and pad helps prevent burns and pressure injuries.",
+      "Incorrect: Temperature is set per the manufacturer, not the highest."
+    ],
+    "reference": "AORN Guidelines, hypothermia prevention"
+  },
+  {
+    "id": "PRE-Q-0253",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "difficulty": 1,
+    "stem": "Before positioning aids are used, what should they be checked for?",
+    "options": [
+      "The color and the brand name",
+      "Tears, damage and cleanliness",
+      "The date that they were bought",
+      "Their weight on a floor scale"
+    ],
+    "answer": 1,
+    "explanation": "Inspect positioning devices for damage before use; remove damaged ones.",
+    "optionRationales": [
+      "Incorrect: Color and brand don’t matter.",
+      "Correct: Damaged covers can’t be cleaned properly and may not protect pressure points.",
+      "Incorrect: Purchase date isn’t the check.",
+      "Incorrect: Weight isn’t the check."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0254",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "difficulty": 1,
+    "stem": "Which device should be ready when the ESU or laser will produce a lot of smoke?",
+    "options": [
+      "A nerve monitor",
+      "A smoke evacuator",
+      "A cell saver unit",
+      "A fluid warmer"
+    ],
+    "answer": 1,
+    "explanation": "Plan smoke evacuation for cases that make plume.",
+    "optionRationales": [
+      "Incorrect: A nerve monitor checks nerves.",
+      "Correct: A smoke evacuator captures surgical plume at its source.",
+      "Incorrect: A cell saver recycles blood.",
+      "Incorrect: A fluid warmer warms fluids."
+    ],
+    "reference": "AORN Guidelines, surgical smoke safety"
+  },
+  {
+    "id": "PRE-Q-0255",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "difficulty": 2,
+    "stem": "A vacuum positioning device (bean bag) is used for a lateral position. How is it made firm?",
+    "options": [
+      "It is taped to the table so that it holds its shape",
+      "Air is pumped in until the bag is completely inflated",
+      "Water is added until the bag is heavy and stable",
+      "Air is suctioned out once the patient is positioned"
+    ],
+    "answer": 3,
+    "explanation": "Bean bag: mold around the patient, then evacuate the air with suction.",
+    "optionRationales": [
+      "Incorrect: Tape doesn’t make it rigid.",
+      "Incorrect: Inflating doesn’t harden it.",
+      "Incorrect: Water isn’t used.",
+      "Correct: Removing the air locks the beads into the molded shape."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0256",
+    "category": "preop",
+    "subtopic": "I.A.8",
+    "difficulty": 2,
+    "stem": "Before a pneumatic tourniquet is used, what should be checked?",
+    "options": [
+      "That the unit is plugged in after the cuff is inflated",
+      "That the cuff is warmed in the blanket warmer beforehand for comfort",
+      "That the cuff is a bright color the surgeon can see",
+      "That the unit, tubing and cuff hold pressure with no leaks"
+    ],
+    "answer": 3,
+    "explanation": "Test tourniquet equipment before use; document cuff location, pressure and times.",
+    "optionRationales": [
+      "Incorrect: It must be ready before inflation.",
+      "Incorrect: Cuffs aren’t warmed.",
+      "Incorrect: Color isn’t a safety check.",
+      "Correct: The machine, tubing and cuff are inspected and tested so they hold pressure accurately."
+    ],
+    "reference": "AORN Guidelines, pneumatic tourniquet"
+  },
+  {
+    "id": "PRE-Q-0257",
+    "category": "preop",
+    "subtopic": "I.A.9",
+    "difficulty": 1,
+    "stem": "How are the tips of toothed tissue forceps checked?",
+    "options": [
+      "The teeth should mesh evenly when closed",
+      "The tips should cross over each other when closed",
+      "The tips should be a little bent apart at rest",
+      "The teeth should be filed down smooth and flat"
+    ],
+    "answer": 0,
+    "explanation": "Inspect forceps tips for alignment and damage.",
+    "optionRationales": [
+      "Correct: Properly aligned teeth mesh together when the forceps close.",
+      "Incorrect: Crossed tips mean misalignment.",
+      "Incorrect: Bent tips need repair.",
+      "Incorrect: Teeth aren’t filed smooth."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection"
+  },
+  {
+    "id": "PRE-Q-0258",
+    "category": "preop",
+    "subtopic": "I.A.9",
+    "difficulty": 2,
+    "stem": "While inspecting a hemostat, you see a fine crack at the box lock. What should be done?",
+    "options": [
+      "Oil the box lock and return it to the set for the case",
+      "Tape the crack so it doesn’t catch on the gloves",
+      "Remove it from use and send it for repair or replacement",
+      "Use it, since the jaws still close and hold the tissue well"
+    ],
+    "answer": 2,
+    "explanation": "Check box locks, jaws and ratchets; remove damaged instruments.",
+    "optionRationales": [
+      "Incorrect: Lubricant doesn’t fix a crack.",
+      "Incorrect: Tape isn’t a repair and isn’t sterile.",
+      "Correct: A cracked box lock can break during use; the instrument is taken out of service.",
+      "Incorrect: Cracks can fail under load."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection"
+  },
+  {
+    "id": "PRE-Q-0259",
+    "category": "preop",
+    "subtopic": "I.A.9",
+    "difficulty": 2,
+    "stem": "How is a cannulated instrument, such as a suction tip, checked before use?",
+    "options": [
+      "Make sure it is cold so it doesn’t burn tissue",
+      "Make sure the channel is clear and not blocked",
+      "Make sure the lumen is filled with dried saline",
+      "Make sure the tip has been bent into a curve"
+    ],
+    "answer": 1,
+    "explanation": "Check lumens for patency and cleanliness.",
+    "optionRationales": [
+      "Incorrect: Temperature isn’t the check.",
+      "Correct: A blocked lumen won’t work and may hold debris; patency is checked.",
+      "Incorrect: Dried residue in a lumen is a cleaning failure.",
+      "Incorrect: Shape depends on the instrument."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection"
+  },
+  {
+    "id": "PRE-Q-0260",
+    "category": "preop",
+    "subtopic": "I.A.9",
+    "difficulty": 1,
+    "stem": "Before using a battery-powered drill, what should be checked?",
+    "options": [
+      "That the battery is charged and fits securely",
+      "That the drill is still warm from the last case",
+      "That the drill is plugged into the wall outlet",
+      "That the battery has been soaked in saline"
+    ],
+    "answer": 0,
+    "explanation": "Power equipment: check batteries, hoses, cords and attachments before use.",
+    "optionRationales": [
+      "Correct: A charged, securely seated battery avoids failure mid-case.",
+      "Incorrect: Warmth isn’t a check.",
+      "Incorrect: Battery drills don’t plug in.",
+      "Incorrect: Batteries are never soaked."
+    ],
+    "reference": "Fuller – Surgical Technology, power equipment"
+  },
+  {
+    "id": "PRE-Q-0261",
+    "category": "preop",
+    "subtopic": "I.A.9",
+    "difficulty": 2,
+    "stem": "How is the lens of a rigid endoscope checked before a case?",
+    "options": [
+      "Bend it slightly to test that it is still flexible enough",
+      "Shake it gently to hear whether any loose parts are inside",
+      "Look through it to see a clear, sharp image with no haze",
+      "Tap it on the table to check that the glass is solid"
+    ],
+    "answer": 2,
+    "explanation": "Inspect scopes for a clear image, intact lenses and no dents or bends.",
+    "optionRationales": [
+      "Incorrect: Rigid scopes must never be bent.",
+      "Incorrect: Shaking can damage it.",
+      "Correct: A clear, sharp view shows the lenses are intact.",
+      "Incorrect: Tapping can crack the lenses."
+    ],
+    "reference": "Fuller – Surgical Technology, endoscopic equipment"
+  },
+  {
+    "id": "PRE-Q-0262",
+    "category": "preop",
+    "subtopic": "I.A.9",
+    "difficulty": 1,
+    "stem": "During inspection, an instrument shows rust and pitting. What should be done?",
+    "options": [
+      "Remove it from the set for repair or replacement",
+      "Use it, since it will be sterilized again anyway",
+      "Wipe it with saline and return it to the instrument set",
+      "Paint over the rust with a sterile marker"
+    ],
+    "answer": 0,
+    "explanation": "Remove corroded or pitted instruments from service.",
+    "optionRationales": [
+      "Correct: Rust and pitting harbor debris and can’t be properly cleaned or sterilized.",
+      "Incorrect: Sterilization doesn’t fix a damaged surface.",
+      "Incorrect: Saline causes more corrosion.",
+      "Incorrect: Markers don’t repair instruments."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument inspection"
   }
 ]
