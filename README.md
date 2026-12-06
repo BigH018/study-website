@@ -169,7 +169,7 @@ Results show your score against the pass mark (scaled for shorter mocks), a brea
 
 High-yield summaries for all 8 categories, with comparison tables and memory aids. Every section ends with **"Quiz me on this subtopic"**, which starts a practice session on exactly that outline task.
 
-The notes include **original diagrams** for the topics that are easiest to learn as a picture: the instrument cycle (dirty → clean → sterile), surgical suite traffic areas, the sterile field of a gowned scrub and back table, positioning pressure points and nerves, wound classes I–IV, common incisions, monopolar vs bipolar electrosurgery, blood flow through the heart, and the abdominal quadrants with the body planes. They switch to dark colours in dark mode and are checked for accuracy like the rest of the content.
+The notes include **original diagrams** for the topics that are easiest to learn as a picture: the instrument cycle (dirty → clean → sterile), surgical suite traffic areas, the sterile field of a gowned scrub and back table, positioning pressure points and nerves, wound classes I–IV, wound healing, common incisions, monopolar vs bipolar electrosurgery, sutures and needles, blood flow through the heart, the abdominal quadrants with the body planes, the Spaulding classes, waste sorting, quantitative blood loss, fire safety, radiation safety, spinal vs epidural anesthesia and dose math. Every category has at least one. They switch to dark colours in dark mode and are checked for accuracy like the rest of the content.
 
 ![Study notes diagram: positioning pressure points and nerves](docs/images/notes-diagram-desktop.png)
 
