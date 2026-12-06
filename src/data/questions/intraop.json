@@ -20964,5 +20964,1303 @@
       "Incorrect: The anvil shaft belongs to the EEA."
     ],
     "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0929",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "Why is the cutting (pure) waveform of the ESU less effective for coagulation than the coag waveform?",
+    "options": [
+      "It sends the current back through the dispersive pad in reverse",
+      "It is a pulsed high-voltage current that only works on bone surfaces",
+      "It is used only with the bipolar forceps, never with the pencil",
+      "It is continuous low-voltage current that vaporizes rather than heats slowly"
+    ],
+    "answer": 3,
+    "explanation": "ESU waveforms: cut (continuous, low voltage) vaporizes; coag (interrupted, high voltage) desiccates and fulgurates; blend mixes both.",
+    "optionRationales": [
+      "Incorrect: Current doesn’t flow in reverse through the pad.",
+      "Incorrect: Pulsed high voltage describes coag, and neither is bone-specific.",
+      "Incorrect: Cut mode is used with the monopolar pencil.",
+      "Correct: Cut is a continuous waveform that vaporizes cells cleanly with little coagulation; coag is interrupted, high-voltage current that heats and dries tissue."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "INT-Q-0930",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "What is fulguration with the ESU?",
+    "options": [
+      "Pressing the electrode into tissue to cut it deeply",
+      "Freezing the tissue with a cold probe to stop the bleeding",
+      "Tying off the vessel after clamping it with a hemostat",
+      "Sparking to tissue without contact to coagulate a surface"
+    ],
+    "answer": 3,
+    "explanation": "Fulguration = non-contact sparking with coag current; desiccation = contact coagulation.",
+    "optionRationales": [
+      "Incorrect: Contact cutting is different.",
+      "Incorrect: Freezing is cryotherapy.",
+      "Incorrect: Tying is mechanical.",
+      "Correct: Fulguration uses coag current sparking across a small gap to char and seal surface ooze."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "INT-Q-0931",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 3,
+    "stem": "A patient will need monopolar electrosurgery and has a metal hip prosthesis on the operative side. Where should the return electrode go?",
+    "options": [
+      "On the sole of the foot, as far from the site as possible",
+      "Over a bony area such as the iliac crest for firm contact",
+      "On a large muscle mass with the implant not between it and the site",
+      "Directly over the hip prosthesis, as close to the site as possible"
+    ],
+    "answer": 2,
+    "explanation": "Return electrode: clean, dry, hair-free skin over muscle, near the site, not over bone, scar or metal implants.",
+    "optionRationales": [
+      "Incorrect: Far placements make a longer current path.",
+      "Incorrect: Bony prominences give poor contact and burns.",
+      "Correct: The pad goes on well-perfused muscle, placed so current doesn’t pass through the metal implant.",
+      "Incorrect: Over the implant would route current through metal."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "INT-Q-0932",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "A return electrode monitoring (REM) alarm sounds during a case. What does it usually mean?",
+    "options": [
+      "The pad has poor contact with the skin",
+      "The bipolar forceps are not connected",
+      "The pencil tip is covered in charred eschar",
+      "The power setting is too low to cut tissue"
+    ],
+    "answer": 0,
+    "explanation": "REM alarm: check pad contact before restarting; never just turn the power up.",
+    "optionRationales": [
+      "Correct: REM pads detect impedance changes when the pad is peeling or has poor contact, which could cause a burn.",
+      "Incorrect: Bipolar doesn’t use the return pad.",
+      "Incorrect: Eschar doesn’t trigger REM.",
+      "Incorrect: Power level doesn’t trigger REM."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "INT-Q-0933",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "The surgeon keeps asking for more ESU power. What should the team check before increasing it?",
+    "options": [
+      "The insufflator pressure and the CO₂ tank",
+      "The pad contact, cords and the electrode tip",
+      "The suction tubing and the canister level",
+      "The room temperature and the light setting"
+    ],
+    "answer": 1,
+    "explanation": "Rising power demand: check the return electrode, connections and tip before turning it up.",
+    "optionRationales": [
+      "Incorrect: Insufflation doesn’t affect ESU power.",
+      "Correct: Needing more power can signal a poor pad, damaged cord or charred tip, any of which can cause burns.",
+      "Incorrect: Suction doesn’t affect ESU power.",
+      "Incorrect: Room conditions don’t affect ESU power."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "INT-Q-0934",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 1,
+    "stem": "Which method of hemostasis uses a heated wire to cauterize, with no current through the patient?",
+    "options": [
+      "Battery-powered thermal cautery",
+      "Monopolar electrosurgery unit",
+      "Bipolar electrosurgical forceps",
+      "Argon beam coagulation"
+    ],
+    "answer": 0,
+    "explanation": "Hand-held hot-wire cautery: small vessels, eye and minor procedures; still a fire risk.",
+    "optionRationales": [
+      "Correct: A hot-wire cautery heats a filament; no current passes through tissue.",
+      "Incorrect: Monopolar sends current through the patient.",
+      "Incorrect: Bipolar passes current between the tips through tissue.",
+      "Incorrect: Argon beam uses monopolar current."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0935",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "Which mechanical method uses a small plastic or titanium device closed across a vessel?",
+    "options": [
+      "Bipolar forceps",
+      "Bone wax",
+      "Ligating clips",
+      "Topical thrombin"
+    ],
+    "answer": 2,
+    "explanation": "Mechanical hemostasis: pressure, clamps, ties, clips, staples, bone wax, tourniquets.",
+    "optionRationales": [
+      "Incorrect: Bipolar is thermal.",
+      "Incorrect: Bone wax is mechanical but is pressed into bone, not closed across a vessel.",
+      "Correct: Clips are mechanical occluders.",
+      "Incorrect: Thrombin is chemical/biologic."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0936",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 3,
+    "stem": "Why is a pneumatic tourniquet cuff placed over padding and not directly on the skin?",
+    "options": [
+      "To prevent skin pinching, blistering and pressure injury",
+      "To make the cuff hold more air at a lower pressure",
+      "To keep the cuff sterile for the whole of the case",
+      "To keep the cuff warm so that it inflates more evenly"
+    ],
+    "answer": 0,
+    "explanation": "Tourniquet: correct size, smooth padding, prep solution kept from pooling under the cuff.",
+    "optionRationales": [
+      "Correct: Smooth padding under the cuff spreads pressure and prevents wrinkles that pinch skin.",
+      "Incorrect: Padding doesn’t change air volume.",
+      "Incorrect: Padding doesn’t make the cuff sterile.",
+      "Incorrect: Warming isn’t the reason."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0937",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 3,
+    "stem": "Why should prep solution not pool under a tourniquet cuff?",
+    "options": [
+      "It can cause chemical burns under the cuff",
+      "It can make the limb too cold during surgery",
+      "It can loosen the cuff and make it deflate",
+      "It can soak through and wet the sterile drapes"
+    ],
+    "answer": 0,
+    "explanation": "Protect the skin under tourniquets from pooled prep (e.g. with a plastic barrier drape).",
+    "optionRationales": [
+      "Correct: Trapped prep solution under pressure can burn the skin.",
+      "Incorrect: Cooling isn’t the main risk.",
+      "Incorrect: It doesn’t deflate the cuff.",
+      "Incorrect: The concern is the skin under the cuff."
+    ],
+    "reference": "AORN Guidelines, pneumatic tourniquet"
+  },
+  {
+    "id": "INT-Q-0938",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "When the surgeon asks for the tourniquet to be let down, what should the team expect?",
+    "options": [
+      "The patient waking up from the general anesthesia at once",
+      "A rise in blood pressure and a slower heart rate at once",
+      "No change, because the limb still has no blood in it",
+      "Bleeding in the field and a possible drop in blood pressure"
+    ],
+    "answer": 3,
+    "explanation": "Tourniquet release: prepare for bleeding; anesthesia watches for hypotension.",
+    "optionRationales": [
+      "Incorrect: It doesn’t wake the patient.",
+      "Incorrect: BP tends to fall, not rise.",
+      "Incorrect: Blood returns as soon as the cuff deflates.",
+      "Correct: Reperfusion causes bleeding and can lower blood pressure as metabolites return to circulation."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0939",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "Which instrument is used for chemical hemostasis on the nasal mucosa?",
+    "options": [
+      "A Doppler probe held on the septum",
+      "Cottonoid pledgets soaked in a vasoconstrictor",
+      "A bipolar forceps set to a high power level",
+      "Bone wax pressed onto the nasal septum"
+    ],
+    "answer": 1,
+    "explanation": "Chemical hemostasis: vasoconstrictors (epinephrine, oxymetazoline), silver nitrate, Monsel’s.",
+    "optionRationales": [
+      "Incorrect: Doppler detects flow.",
+      "Correct: Vasoconstrictor-soaked pledgets shrink vessels and reduce bleeding.",
+      "Incorrect: Bipolar is thermal.",
+      "Incorrect: Bone wax is mechanical, for bone."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0940",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 1,
+    "stem": "A small bleeding vessel is clamped with a hemostat. What two methods can be used to close it?",
+    "options": [
+      "A stapler or a cast",
+      "A tie or electrocautery",
+      "A Doppler or a drain",
+      "A sponge or a retractor"
+    ],
+    "answer": 1,
+    "explanation": "A clamped vessel is closed by tying it or by coagulating it through the clamp.",
+    "optionRationales": [
+      "Incorrect: Casts have nothing to do with it.",
+      "Correct: A clamped vessel is tied or coagulated by touching the clamp with the ESU.",
+      "Incorrect: Doppler and drains don’t close vessels.",
+      "Incorrect: Sponges and retractors don’t seal a clamped vessel."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0941",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 3,
+    "stem": "A surgeon uses a monopolar pencil with a long, uninsulated tip extension deep in the wound. What is the risk?",
+    "options": [
+      "Faster healing of the tissue near the shaft",
+      "No risk, since current goes only to the tip",
+      "Less smoke because the tip is farther away",
+      "Burns to tissue touched by the bare shaft"
+    ],
+    "answer": 3,
+    "explanation": "Use insulated extensions; inspect insulation on all monopolar electrodes.",
+    "optionRationales": [
+      "Incorrect: Burns don’t heal faster.",
+      "Incorrect: Exposed metal conducts current.",
+      "Incorrect: Smoke isn’t reduced.",
+      "Correct: Current can pass through any exposed metal, burning tissue along the way; insulated extensions are used."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "INT-Q-0942",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "Why does the scrub keep the bipolar forceps tips clean during use?",
+    "options": [
+      "Clean tips let the dispersive return pad work properly",
+      "Charred tissue changes the color of the irrigation fluid used",
+      "Clean tips make the bipolar forceps work like monopolar current",
+      "Charred tissue on the tips reduces coagulation and makes them stick"
+    ],
+    "answer": 3,
+    "explanation": "Clean bipolar tips with a moist sponge; some surgeons use irrigation drip.",
+    "optionRationales": [
+      "Incorrect: Bipolar doesn’t use a pad.",
+      "Incorrect: Color isn’t the issue.",
+      "Incorrect: Bipolar stays bipolar.",
+      "Correct: Eschar insulates and makes tissue stick to the tips; clean with a wet sponge, not a scratch pad."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "INT-Q-0943",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "The surgeon touches a silver nitrate stick to oozing tissue. Which type of hemostasis is this?",
+    "options": [
+      "Mechanical hemostasis",
+      "Ultrasonic hemostasis",
+      "Thermal hemostasis",
+      "Chemical hemostasis"
+    ],
+    "answer": 3,
+    "explanation": "Three types: mechanical (pressure, ties, clips), thermal (ESU, laser, ultrasonic), chemical (vasoconstrictors, silver nitrate, hemostatic agents).",
+    "optionRationales": [
+      "Incorrect: Mechanical methods include clips, ties and pressure.",
+      "Incorrect: Ultrasonic devices use vibration, not chemicals.",
+      "Incorrect: Thermal methods use heat, such as the ESU or a hot-wire cautery.",
+      "Correct: Silver nitrate cauterizes tissue chemically."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0944",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "Which device delivers monopolar current through a stream of inert gas to coagulate wide, oozing surfaces?",
+    "options": [
+      "Holmium:YAG laser",
+      "Harmonic ultrasonic scalpel",
+      "Argon beam coagulator",
+      "Hot-wire cautery"
+    ],
+    "answer": 2,
+    "explanation": "Argon beam: non-contact coagulation of large surfaces (liver, spleen); watch for gas embolism risk in open vessels.",
+    "optionRationales": [
+      "Incorrect: Holmium is a laser.",
+      "Incorrect: Harmonic uses ultrasonic vibration.",
+      "Correct: Argon gas carries current to the tissue surface without contact.",
+      "Incorrect: Hot-wire is thermal without current."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "INT-Q-0945",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 3,
+    "stem": "During laparoscopy with the argon beam coagulator, what extra risk must the team watch for?",
+    "options": [
+      "Rising abdominal pressure from the added gas",
+      "Freezing of the tissue around the beam tip",
+      "Loss of the camera image when it is fired",
+      "Low abdominal pressure from gas leaving the ports"
+    ],
+    "answer": 0,
+    "explanation": "Argon in laparoscopy: watch insufflation pressure and vent to avoid overpressure and embolism.",
+    "optionRationales": [
+      "Correct: Argon adds gas to the closed abdomen, which can raise pressure and the risk of gas embolism; vent as needed.",
+      "Incorrect: It heats rather than freezes.",
+      "Incorrect: It doesn’t cut the camera image.",
+      "Incorrect: It adds gas, not removes it."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0946",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 1,
+    "stem": "During a long case, a vessel is controlled with a temporary vascular clamp. Why is the clamp time noted?",
+    "options": [
+      "The clamp must be resterilized after one hour",
+      "Long ischemia times can damage the tissue downstream",
+      "The clamp may rust if it is left too long in place",
+      "Anesthesia charges are based on the total clamp time"
+    ],
+    "answer": 1,
+    "explanation": "Track clamp and tourniquet times and report them to the surgeon.",
+    "optionRationales": [
+      "Incorrect: Clamps aren’t resterilized during the case.",
+      "Correct: Prolonged clamping can cause ischemic injury, so the team tracks the time.",
+      "Incorrect: Clamps don’t rust that fast.",
+      "Incorrect: Billing isn’t the reason."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0947",
+    "category": "intraop",
+    "subtopic": "I.B.17",
+    "difficulty": 2,
+    "stem": "Which hemostasis method controls bleeding from the scalp edges during a craniotomy?",
+    "options": [
+      "Bone wax pressed onto the scalp",
+      "An Esmarch bandage around the head",
+      "Silver nitrate on the cut scalp edges",
+      "Raney clips applied with an applier"
+    ],
+    "answer": 3,
+    "explanation": "Scalp bleeding: Raney clips; bone bleeding: bone wax.",
+    "optionRationales": [
+      "Incorrect: Bone wax is for bone.",
+      "Incorrect: An Esmarch is for limbs.",
+      "Incorrect: Silver nitrate isn’t used for scalp edges.",
+      "Correct: Raney clips compress the scalp edges mechanically."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery"
+  },
+  {
+    "id": "INT-Q-0948",
+    "category": "intraop",
+    "subtopic": "I.B.18",
+    "difficulty": 2,
+    "stem": "Why is suction connected to a filter or smoke evacuator when laser or ESU smoke is suctioned?",
+    "options": [
+      "To make the suction stronger for removing large blood clots",
+      "To warm the air so that the patient stays normothermic",
+      "To capture harmful plume particles before they reach the wall line",
+      "To keep the suction tubing sterile during the whole case"
+    ],
+    "answer": 2,
+    "explanation": "Plume capture: smoke evacuator or in-line ULPA filter.",
+    "optionRationales": [
+      "Incorrect: Filters don’t strengthen suction.",
+      "Incorrect: They don’t warm air.",
+      "Correct: In-line filters trap plume so it doesn’t contaminate the system or the room.",
+      "Incorrect: They don’t sterilize tubing."
+    ],
+    "reference": "AORN Guidelines, surgical smoke safety"
+  },
+  {
+    "id": "INT-Q-0949",
+    "category": "intraop",
+    "subtopic": "I.B.18",
+    "difficulty": 2,
+    "stem": "Before irrigation is poured into the abdomen, what should the scrub check about its temperature?",
+    "options": [
+      "That it is hot, to sterilize the cavity",
+      "That it is room temperature, never warmed",
+      "That it is cold, to help slow any bleeding",
+      "That it is warm, close to body temperature"
+    ],
+    "answer": 3,
+    "explanation": "Irrigate cavities with warmed solutions (about body temperature).",
+    "optionRationales": [
+      "Incorrect: Hot fluid burns tissue.",
+      "Incorrect: Warmed irrigation is usually preferred for cavities.",
+      "Incorrect: Cold irrigation causes hypothermia.",
+      "Correct: Warm irrigation helps prevent hypothermia and is gentle on tissue."
+    ],
+    "reference": "Fuller – Surgical Technology, irrigation and suction"
+  },
+  {
+    "id": "INT-Q-0950",
+    "category": "intraop",
+    "subtopic": "I.B.18",
+    "difficulty": 2,
+    "stem": "To estimate blood loss more accurately, used sponges are weighed. How is the weight converted?",
+    "options": [
+      "Each gram over the dry weight is counted as about 1 mL of blood",
+      "Each gram over the dry weight is counted as about 10 mL of blood",
+      "The total weight of the bag is counted as the blood loss in mL",
+      "The dry weight is added to the canister total to get the loss"
+    ],
+    "answer": 0,
+    "explanation": "Sponge weighing: (wet weight − dry weight) in grams ≈ mL of blood; add canister blood (minus irrigation).",
+    "optionRationales": [
+      "Correct: Blood weighs about 1 g per mL, so the weight gained by the sponges approximates the blood they hold.",
+      "Incorrect: Ten mL per gram would greatly overestimate loss.",
+      "Incorrect: The dry weight of the sponges must be subtracted first.",
+      "Incorrect: Dry weight is subtracted, not added."
+    ],
+    "reference": "Fuller – Surgical Technology, irrigation and suction"
+  },
+  {
+    "id": "INT-Q-0951",
+    "category": "intraop",
+    "subtopic": "I.B.18",
+    "difficulty": 1,
+    "stem": "Which suction tip is best for removing fluid from a small, delicate area, such as in neurosurgery?",
+    "options": [
+      "Frazier suction tip",
+      "Poole suction tip",
+      "Yankauer suction tip",
+      "Large bore tubing"
+    ],
+    "answer": 0,
+    "explanation": "Suction tip by job: Frazier (fine), Yankauer (oral/general), Poole (abdominal pools).",
+    "optionRationales": [
+      "Correct: A Frazier tip is fine and controllable.",
+      "Incorrect: A Poole is for large abdominal volumes.",
+      "Incorrect: A Yankauer is for the mouth and larger areas.",
+      "Incorrect: Bare tubing gives no control."
+    ],
+    "reference": "Fuller – Surgical Technology, irrigation and suction"
+  },
+  {
+    "id": "INT-Q-0952",
+    "category": "intraop",
+    "subtopic": "I.B.18",
+    "difficulty": 3,
+    "stem": "During a case, the surgeon needs a specimen of fluid for culture from the abdomen. What should the scrub do?",
+    "options": [
+      "Collect it from the suction canister at the end",
+      "Aspirate it with a syringe before irrigation starts",
+      "Soak a lap sponge and send the whole sponge for culture",
+      "Irrigate first, then suction some of the mix"
+    ],
+    "answer": 1,
+    "explanation": "Take cultures before irrigation or antibiotics are applied to the site.",
+    "optionRationales": [
+      "Incorrect: Canister fluid is mixed and contaminated.",
+      "Correct: A syringe sample taken before irrigation gives an undiluted, uncontaminated specimen.",
+      "Incorrect: Counted sponges aren’t sent for culture.",
+      "Incorrect: Irrigation dilutes and contaminates the sample."
+    ],
+    "reference": "Fuller – Surgical Technology, specimen care"
+  },
+  {
+    "id": "INT-Q-0953",
+    "category": "intraop",
+    "subtopic": "I.B.18",
+    "difficulty": 2,
+    "stem": "A suction specimen trap (e.g. Lukens tube) is placed in the suction line. What is it used for?",
+    "options": [
+      "To filter smoke from the field before it is suctioned",
+      "To measure the patient’s urine output during the case",
+      "To collect fluid or tissue specimens from the suction",
+      "To stop the suction when the canister becomes full"
+    ],
+    "answer": 2,
+    "explanation": "Specimen traps collect suctioned material for testing.",
+    "optionRationales": [
+      "Incorrect: Smoke filters are different.",
+      "Incorrect: Urine output is measured from the Foley.",
+      "Correct: A trap in the line catches fluid or small tissue for pathology or culture.",
+      "Incorrect: Canisters have their own shut-off."
+    ],
+    "reference": "Fuller – Surgical Technology, specimen care"
+  },
+  {
+    "id": "INT-Q-0954",
+    "category": "intraop",
+    "subtopic": "I.B.18",
+    "difficulty": 2,
+    "stem": "Why is a sponge on a stick (sponge forceps with a Raytec) used for sponging in a deep wound?",
+    "options": [
+      "It keeps the sponge controlled and less likely to be lost",
+      "It is cheaper than using lap sponges inside the wound",
+      "It absorbs more blood than a lap sponge would",
+      "It lets the surgeon cut the tissue while sponging"
+    ],
+    "answer": 0,
+    "explanation": "Small sponges in deep wounds are used mounted, never loose.",
+    "optionRationales": [
+      "Correct: Mounting the small sponge keeps it controlled and visible in a deep space.",
+      "Incorrect: Cost isn’t the reason.",
+      "Incorrect: Laps absorb more.",
+      "Incorrect: Sponge sticks don’t cut."
+    ],
+    "reference": "Fuller – Surgical Technology, irrigation and suction"
+  },
+  {
+    "id": "INT-Q-0955",
+    "category": "intraop",
+    "subtopic": "I.B.18",
+    "difficulty": 2,
+    "stem": "During a total joint arthroplasty, why is pulsatile lavage used rather than pouring saline?",
+    "options": [
+      "It cleans debris from bone more effectively",
+      "It sterilizes the bone surfaces completely",
+      "It warms the joint faster than pouring saline",
+      "It uses less fluid than pouring saline"
+    ],
+    "answer": 0,
+    "explanation": "Pulsatile lavage cleans bone before cementing and removes debris.",
+    "optionRationales": [
+      "Correct: Pulsed jets dislodge blood, fat and debris from bone for better cement bonding.",
+      "Incorrect: It cleans but doesn’t sterilize.",
+      "Incorrect: Warming isn’t the purpose.",
+      "Incorrect: It doesn’t necessarily use less fluid."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-0956",
+    "category": "intraop",
+    "subtopic": "I.B.18",
+    "difficulty": 1,
+    "stem": "When irrigation is in the field, how should the scrub use the suction?",
+    "options": [
+      "Leave it running in the air near the site",
+      "Press the tip firmly onto the tissue",
+      "Remove the fluid without touching tissue",
+      "Turn it off until the case is completely over"
+    ],
+    "answer": 2,
+    "explanation": "Suction pooled fluid; avoid sucking directly on tissue.",
+    "optionRationales": [
+      "Incorrect: Running in air just makes noise.",
+      "Incorrect: Pressing on tissue causes injury.",
+      "Correct: The tip is held in the pooled fluid, not on tissue, to avoid injury.",
+      "Incorrect: Suction is needed to clear irrigation."
+    ],
+    "reference": "Fuller – Surgical Technology, irrigation and suction"
+  },
+  {
+    "id": "INT-Q-0957",
+    "category": "intraop",
+    "subtopic": "I.B.18",
+    "difficulty": 3,
+    "stem": "During a laparoscopic case, the suction-irrigator is used for a long time. What effect should the team watch for?",
+    "options": [
+      "Loss of pneumoperitoneum as gas is suctioned out",
+      "A rise in the CO₂ tank pressure inside the insufflator",
+      "Fogging of the drapes outside the patient",
+      "Heating of the irrigation inside the abdomen"
+    ],
+    "answer": 0,
+    "explanation": "Laparoscopic suction removes gas too; use it in short bursts.",
+    "optionRationales": [
+      "Correct: Suction removes CO₂ along with fluid, so the working space can collapse.",
+      "Incorrect: Tank pressure isn’t affected.",
+      "Incorrect: Drape fogging isn’t a concern.",
+      "Incorrect: Irrigation doesn’t heat inside."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0958",
+    "category": "intraop",
+    "subtopic": "I.B.19",
+    "difficulty": 2,
+    "stem": "Why does the scrub keep track of how much local anesthetic has been injected?",
+    "options": [
+      "So the scrub can order more from the pharmacy for the next case on the list",
+      "So the surgeon knows how much to bill for at the end of the case",
+      "So the total dose can be documented and kept under the safe maximum",
+      "So the scrub can return any leftover to the original vial"
+    ],
+    "answer": 2,
+    "explanation": "Report medication amounts given from the field to the circulator.",
+    "optionRationales": [
+      "Incorrect: Restocking isn’t the reason.",
+      "Incorrect: Billing isn’t the scrub’s concern.",
+      "Correct: Totals are reported for documentation and to prevent local anesthetic toxicity.",
+      "Incorrect: Nothing is returned to a vial."
+    ],
+    "reference": "AORN Guidelines, medication safety"
+  },
+  {
+    "id": "INT-Q-0959",
+    "category": "intraop",
+    "subtopic": "I.B.19",
+    "difficulty": 3,
+    "stem": "During an operative hysteroscopy with a non-electrolyte fluid, the fluid deficit reaches 1,000 mL. What is the concern?",
+    "options": [
+      "Air embolism because the fluid is too dense",
+      "Fluid overload and low sodium from absorbed fluid",
+      "Dehydration because too little fluid has been used",
+      "Hypothermia because the fluid is warmed too much"
+    ],
+    "answer": 1,
+    "explanation": "Report fluid deficits at set intervals; stop at the limit for the fluid used.",
+    "optionRationales": [
+      "Incorrect: Density isn’t the issue.",
+      "Correct: Absorbed hypotonic fluid can cause fluid overload and hyponatremia; the surgeon is told and limits are followed.",
+      "Incorrect: The issue is too much absorption, not too little use.",
+      "Incorrect: Warmed fluid doesn’t cause hypothermia."
+    ],
+    "reference": "Fuller – Surgical Technology, gynecologic surgery"
+  },
+  {
+    "id": "INT-Q-0960",
+    "category": "intraop",
+    "subtopic": "I.B.19",
+    "difficulty": 2,
+    "stem": "At the end of a cystoscopy, why is the irrigation used reported?",
+    "options": [
+      "So the pharmacy can charge for each bag used",
+      "So the surgeon can change irrigation types next time",
+      "So the scrub can reorder the same fluid next time",
+      "So intake and output can be calculated accurately"
+    ],
+    "answer": 3,
+    "explanation": "Track irrigation in and out for fluid balance.",
+    "optionRationales": [
+      "Incorrect: Charging isn’t the main purpose.",
+      "Incorrect: Fluid choice isn’t based on that.",
+      "Incorrect: Reordering isn’t the main purpose.",
+      "Correct: Large irrigation volumes affect fluid balance and output measurement."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery"
+  },
+  {
+    "id": "INT-Q-0961",
+    "category": "intraop",
+    "subtopic": "I.B.19",
+    "difficulty": 2,
+    "stem": "During a case, the surgeon uses topical epinephrine pledgets in the nose. Why should the scrub tell anesthesia?",
+    "options": [
+      "Absorbed epinephrine can raise heart rate and blood pressure",
+      "Absorbed epinephrine reverses the muscle relaxant drugs",
+      "Absorbed epinephrine makes the patient sleep more deeply",
+      "Absorbed epinephrine lowers the body temperature very quickly"
+    ],
+    "answer": 0,
+    "explanation": "Report vasoconstrictor use and amounts to anesthesia.",
+    "optionRationales": [
+      "Correct: Systemic absorption can cause tachycardia, hypertension or arrhythmias.",
+      "Incorrect: It doesn’t reverse relaxants.",
+      "Incorrect: It doesn’t deepen sedation.",
+      "Incorrect: It doesn’t rapidly lower temperature."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, vasoconstrictors"
+  },
+  {
+    "id": "INT-Q-0962",
+    "category": "intraop",
+    "subtopic": "I.B.19",
+    "difficulty": 1,
+    "stem": "The surgeon asks how much antibiotic irrigation has been used so far. What does the scrub need to know?",
+    "options": [
+      "The size of the irrigation syringe used",
+      "The time the irrigation bottle was first opened",
+      "The number of empty bottles on the floor so far",
+      "The amount poured from the measured pitcher"
+    ],
+    "answer": 3,
+    "explanation": "Measure and track all solutions used on the field.",
+    "optionRationales": [
+      "Incorrect: Syringe size doesn’t show total volume.",
+      "Incorrect: Time doesn’t show volume.",
+      "Incorrect: Counting bottles is less accurate.",
+      "Correct: A graduated pitcher lets the scrub report exact amounts."
+    ],
+    "reference": "Fuller – Surgical Technology, irrigation and suction"
+  },
+  {
+    "id": "INT-Q-0963",
+    "category": "intraop",
+    "subtopic": "I.B.19",
+    "difficulty": 3,
+    "stem": "During a liposuction case using tumescent solution with lidocaine, why is the total volume infused tracked?",
+    "options": [
+      "To calculate how much blood the patient will need",
+      "To set the right temperature on the infusion warmer",
+      "To keep the total lidocaine dose within safe limits",
+      "To make sure the fat is fully removed by the cannula"
+    ],
+    "answer": 2,
+    "explanation": "Tumescent solutions: track volume to keep lidocaine within dose limits.",
+    "optionRationales": [
+      "Incorrect: Transfusion isn’t calculated this way.",
+      "Incorrect: Temperature isn’t the reason.",
+      "Correct: Tumescent fluid contains lidocaine, so the infused volume determines the total dose.",
+      "Incorrect: Volume doesn’t prove fat removal."
+    ],
+    "reference": "Fuller – Surgical Technology, plastic surgery"
+  },
+  {
+    "id": "INT-Q-0964",
+    "category": "intraop",
+    "subtopic": "I.B.19",
+    "difficulty": 2,
+    "stem": "At the end of a case, the circulator asks the scrub how much heparinized saline was used. Why?",
+    "options": [
+      "Heparinized saline is costly and must be charged for",
+      "Leftover heparin is returned to the pharmacy",
+      "The volume is used to estimate the patient’s urine output",
+      "Heparin is a drug, so the amount given is documented"
+    ],
+    "answer": 3,
+    "explanation": "Document medications given from the field, including those in irrigation.",
+    "optionRationales": [
+      "Incorrect: Cost isn’t the reason.",
+      "Incorrect: Field drugs aren’t returned.",
+      "Incorrect: It isn’t used to estimate urine.",
+      "Correct: Any medication given, including heparin in irrigation, is documented."
+    ],
+    "reference": "AORN Guidelines, medication safety"
+  },
+  {
+    "id": "INT-Q-0965",
+    "category": "intraop",
+    "subtopic": "I.B.19",
+    "difficulty": 2,
+    "stem": "Antibiotic powder is mixed into bone cement on the field. What should be reported to the circulator?",
+    "options": [
+      "The antibiotic’s name and the amount added",
+      "Nothing, since bone cement isn’t a medication",
+      "Only the time the cement was mixed",
+      "Only the brand name of the bone cement used"
+    ],
+    "answer": 0,
+    "explanation": "Medications added on the field (to cement, irrigation or grafts) are reported and documented.",
+    "optionRationales": [
+      "Correct: An antibiotic added to cement is a medication given to the patient, so the drug and amount are documented.",
+      "Incorrect: The antibiotic in it is a medication.",
+      "Incorrect: The mixing time alone isn’t enough.",
+      "Incorrect: The added drug must be recorded too."
+    ],
+    "reference": "AORN Guidelines, medication safety"
+  },
+  {
+    "id": "INT-Q-0966",
+    "category": "intraop",
+    "subtopic": "I.B.20",
+    "difficulty": 2,
+    "stem": "Who should handle implants such as total joint components on the field?",
+    "options": [
+      "Everyone on the team, so all can check the size",
+      "As few people as possible, with fresh gloves if needed",
+      "The surgeon only, even after it has been dropped",
+      "Only the circulator, using clean but bare hands"
+    ],
+    "answer": 1,
+    "explanation": "Handle implants minimally and keep them covered until use.",
+    "optionRationales": [
+      "Incorrect: More handling adds contamination risk.",
+      "Correct: Minimal handling reduces contamination; some surgeons change gloves before handling implants.",
+      "Incorrect: A dropped implant isn’t used.",
+      "Incorrect: Bare hands never touch sterile implants."
+    ],
+    "reference": "AORN Guidelines, implants"
+  },
+  {
+    "id": "INT-Q-0967",
+    "category": "intraop",
+    "subtopic": "I.B.20",
+    "difficulty": 2,
+    "stem": "A sterile implant is dropped on the floor. What should be done?",
+    "options": [
+      "Wipe it with alcohol and then give it to the surgeon",
+      "Rinse it in saline and use it, since it was only briefly on the floor",
+      "Flash sterilize it and use it, since it is the only size",
+      "Do not use it; open a replacement and keep the dropped one for records"
+    ],
+    "answer": 3,
+    "explanation": "Contaminated implants are replaced, and the event is documented.",
+    "optionRationales": [
+      "Incorrect: Alcohol doesn’t sterilize.",
+      "Incorrect: Rinsing doesn’t sterilize.",
+      "Incorrect: Immediate-use sterilization of implants is avoided except in documented emergencies.",
+      "Correct: A dropped implant is contaminated and isn’t used; it is kept and documented per policy."
+    ],
+    "reference": "AORN Guidelines, implants"
+  },
+  {
+    "id": "INT-Q-0968",
+    "category": "intraop",
+    "subtopic": "I.B.20",
+    "difficulty": 2,
+    "stem": "Before a hernia mesh is opened, what should the scrub confirm with the surgeon?",
+    "options": [
+      "The name of the mesh sales rep",
+      "The price of the mesh on the card",
+      "The type and size of mesh wanted",
+      "The colour of the mesh packaging"
+    ],
+    "answer": 2,
+    "explanation": "Verify implant type and size with the surgeon before opening.",
+    "optionRationales": [
+      "Incorrect: The rep isn’t a verification.",
+      "Incorrect: Price isn’t a check.",
+      "Correct: Mesh comes in many types and sizes; opening the wrong one wastes an implant.",
+      "Incorrect: Packaging colour isn’t a check."
+    ],
+    "reference": "AORN Guidelines, implants"
+  },
+  {
+    "id": "INT-Q-0969",
+    "category": "intraop",
+    "subtopic": "I.B.20",
+    "difficulty": 3,
+    "stem": "During a TKA, the femoral component is labeled “right” and the patient is having a left knee replaced. What should the scrub do?",
+    "options": [
+      "Open it, since femoral components fit both sides",
+      "Stop and tell the surgeon before it is opened",
+      "Open it and let the surgeon decide on the field",
+      "Swap the label so it matches the correct side"
+    ],
+    "answer": 1,
+    "explanation": "Check side, size and type on implants against the plan.",
+    "optionRationales": [
+      "Incorrect: Side-specific parts don’t fit both knees.",
+      "Correct: Many knee components are side-specific; a mismatch is raised before opening.",
+      "Incorrect: Opening the wrong implant wastes it and risks error.",
+      "Incorrect: Labels must never be altered."
+    ],
+    "reference": "AORN Guidelines, implants"
+  },
+  {
+    "id": "INT-Q-0970",
+    "category": "intraop",
+    "subtopic": "I.B.20",
+    "difficulty": 2,
+    "stem": "Where is implant information recorded after the case?",
+    "options": [
+      "On a sticky note on the instrument tray",
+      "In the intraop record and implant log",
+      "In the surgeon’s private office notes",
+      "On the count sheet with the sponges"
+    ],
+    "answer": 1,
+    "explanation": "Document implants (manufacturer, type, size, lot, serial) in the patient’s record.",
+    "optionRationales": [
+      "Incorrect: Notes on trays get lost.",
+      "Correct: Implant stickers with lot and serial numbers go in the record and implant log for tracking.",
+      "Incorrect: The official record is the hospital chart.",
+      "Incorrect: The count sheet isn’t the implant record."
+    ],
+    "reference": "AORN Guidelines, implants"
+  },
+  {
+    "id": "INT-Q-0971",
+    "category": "intraop",
+    "subtopic": "I.B.20",
+    "difficulty": 2,
+    "stem": "An orthopedic screw has been taken out of the patient during a revision. Can it be put back in?",
+    "options": [
+      "Yes, if it is flash sterilized right away",
+      "No; an explanted device isn’t reimplanted",
+      "Yes, if the surgeon says it looks fine",
+      "Yes, if it is rinsed in saline first"
+    ],
+    "answer": 1,
+    "explanation": "Explants are never reimplanted; handle them per facility policy.",
+    "optionRationales": [
+      "Incorrect: Explants aren’t resterilized for reuse.",
+      "Correct: Explanted devices aren’t reused; they are handled per policy (pathology, return, or disposal).",
+      "Incorrect: Looks don’t make it safe.",
+      "Incorrect: Rinsing doesn’t make it safe."
+    ],
+    "reference": "AORN Guidelines, implants"
+  },
+  {
+    "id": "INT-Q-0972",
+    "category": "intraop",
+    "subtopic": "I.B.20",
+    "difficulty": 1,
+    "stem": "Which item must be checked on an implant package before it is opened?",
+    "options": [
+      "The weight of the box",
+      "The colour of the label",
+      "The expiration date",
+      "The country of shipping"
+    ],
+    "answer": 2,
+    "explanation": "Check implant type, size, side, expiration and package integrity.",
+    "optionRationales": [
+      "Incorrect: Weight isn’t a safety check.",
+      "Incorrect: Label colour isn’t a check.",
+      "Correct: An expired implant isn’t used.",
+      "Incorrect: Shipping origin isn’t a check."
+    ],
+    "reference": "AORN Guidelines, implants"
+  },
+  {
+    "id": "INT-Q-0973",
+    "category": "intraop",
+    "subtopic": "I.B.20",
+    "difficulty": 3,
+    "stem": "Before a breast implant is opened, why does the scrub confirm both size and profile?",
+    "options": [
+      "Implants come in one size, and only the shell colour changes",
+      "Implants are stored loose and need sorting first by the scrub",
+      "Implants come in many sizes and shapes and the wrong one is wasted",
+      "Implants are reusable, so any size can be opened first"
+    ],
+    "answer": 2,
+    "explanation": "Confirm all implant variables (size, profile, shape, fill) before opening.",
+    "optionRationales": [
+      "Incorrect: They come in many sizes.",
+      "Incorrect: They come individually packaged.",
+      "Correct: Volume, profile and shape vary, so both are confirmed against sizers or the plan.",
+      "Incorrect: Implants are single-use."
+    ],
+    "reference": "Fuller – Surgical Technology, plastic surgery"
+  },
+  {
+    "id": "INT-Q-0974",
+    "category": "intraop",
+    "subtopic": "I.B.20",
+    "difficulty": 2,
+    "stem": "During an ORIF, the surgeon wants a 3.5 mm cortical screw. The scrub hands a 4.0 mm cancellous screw by mistake. Why does this matter?",
+    "options": [
+      "The screw length is the only thing that really matters",
+      "Only the screw’s color is different between the two of them",
+      "All screws are the same, so it doesn’t matter at all which is used",
+      "Screw types and sizes are designed for different bone and holes"
+    ],
+    "answer": 3,
+    "explanation": "Verify screw type, diameter and length before passing.",
+    "optionRationales": [
+      "Incorrect: Diameter and thread matter too.",
+      "Incorrect: Color isn’t the difference.",
+      "Incorrect: They differ in design.",
+      "Correct: Cortical and cancellous screws have different threads and diameters for their bone type and drilled hole."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-0975",
+    "category": "intraop",
+    "subtopic": "I.B.20",
+    "difficulty": 2,
+    "stem": "An implant is opened, but the surgeon decides not to use it. What should happen?",
+    "options": [
+      "Rewrap it and return it to the supply shelf",
+      "Document it as opened and handle it per policy",
+      "Give it to another patient later that same day",
+      "Throw it away without recording it"
+    ],
+    "answer": 1,
+    "explanation": "Opened, unused implants are documented and handled by policy.",
+    "optionRationales": [
+      "Incorrect: Once opened it is no longer sterile stock.",
+      "Correct: Opened implants can’t be returned to stock and are documented as wasted or returned per policy.",
+      "Incorrect: It can’t be used for another patient.",
+      "Incorrect: Implant waste is recorded."
+    ],
+    "reference": "AORN Guidelines, implants"
+  },
+  {
+    "id": "INT-Q-0976",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 1,
+    "stem": "Which graft type is tissue from an identical twin?",
+    "options": [
+      "Autograft",
+      "Allograft",
+      "Xenograft",
+      "Isograft"
+    ],
+    "answer": 3,
+    "explanation": "Graft types: autograft (self), isograft (identical twin), allograft (same species), xenograft (other species).",
+    "optionRationales": [
+      "Incorrect: An autograft is from the same person.",
+      "Incorrect: An allograft is from another, non-identical human.",
+      "Incorrect: A xenograft is from another species.",
+      "Correct: An isograft comes from a genetically identical twin."
+    ],
+    "reference": "Fuller – Surgical Technology, grafts"
+  },
+  {
+    "id": "INT-Q-0977",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 2,
+    "stem": "How should a harvested autograft vein be kept until it is used?",
+    "options": [
+      "Wrapped in a dry lap sponge on the back table",
+      "Dry on the Mayo stand, ready for the surgeon to use",
+      "In a labeled basin with an appropriate solution",
+      "In formalin, so that it doesn’t break down"
+    ],
+    "answer": 2,
+    "explanation": "Autografts: keep moist, labeled, and clearly separate from specimens.",
+    "optionRationales": [
+      "Incorrect: A dry sponge dries the graft.",
+      "Incorrect: Drying damages the tissue.",
+      "Correct: The graft is kept moist in the solution the surgeon chooses, labeled so it isn’t discarded.",
+      "Incorrect: Formalin kills tissue; it is for specimens."
+    ],
+    "reference": "Fuller – Surgical Technology, grafts"
+  },
+  {
+    "id": "INT-Q-0978",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 3,
+    "stem": "An autograft bone and a pathology specimen are both on the back table. What is the main risk, and how is it prevented?",
+    "options": [
+      "Mixing them up; label each and keep them apart",
+      "Drying out; soak both in the same saline",
+      "Losing heat; cover both of them with warm towels",
+      "Counting errors; add both to the sponge count"
+    ],
+    "answer": 0,
+    "explanation": "Separate and label grafts and specimens on the field.",
+    "optionRationales": [
+      "Correct: A graft sent to pathology, or a specimen put back in the patient, is a serious error; clear labels and separation prevent it.",
+      "Incorrect: Soaking together increases mix-up risk.",
+      "Incorrect: Warmth isn’t the main issue.",
+      "Incorrect: They aren’t counted as sponges."
+    ],
+    "reference": "Fuller – Surgical Technology, grafts"
+  },
+  {
+    "id": "INT-Q-0979",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 2,
+    "stem": "What is the purpose of a tissue bank record for an allograft?",
+    "options": [
+      "It shows which surgeon ordered the graft",
+      "It links the graft to its donor for tracing",
+      "It shows the price of the graft for billing",
+      "It lists the sterilizer load the graft was in"
+    ],
+    "answer": 1,
+    "explanation": "Allograft records: tissue ID, expiration, storage, and recipient documentation.",
+    "optionRationales": [
+      "Incorrect: Ordering surgeon isn’t the key purpose.",
+      "Correct: Traceability lets problems be linked back to the donor and other recipients.",
+      "Incorrect: Billing isn’t the purpose.",
+      "Incorrect: Allografts are processed by the tissue bank, not hospital sterilizers."
+    ],
+    "reference": "AORN Guidelines, tissue handling"
+  },
+  {
+    "id": "INT-Q-0980",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 2,
+    "stem": "Where are frozen allografts kept until they are used?",
+    "options": [
+      "In a monitored freezer at the temperature the bank specifies",
+      "In a refrigerator with the medications for the day",
+      "On a shelf in the OR core at room temperature until needed",
+      "In the blanket warmer so that they are ready to use"
+    ],
+    "answer": 0,
+    "explanation": "Store tissue per the tissue bank instructions with temperature monitoring.",
+    "optionRationales": [
+      "Correct: Tissue must be stored at the specified temperature with monitoring and logs.",
+      "Incorrect: Medication refrigerators aren’t for tissue.",
+      "Incorrect: Room temperature storage spoils frozen tissue.",
+      "Incorrect: Warming before use is done per instructions, not in a blanket warmer."
+    ],
+    "reference": "AORN Guidelines, tissue handling"
+  },
+  {
+    "id": "INT-Q-0981",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 2,
+    "stem": "A bone graft is harvested from the patient’s iliac crest. What type of graft is this?",
+    "options": [
+      "Synthetic",
+      "Autograft",
+      "Xenograft",
+      "Allograft"
+    ],
+    "answer": 1,
+    "explanation": "Iliac crest bone graft is a common autograft.",
+    "optionRationales": [
+      "Incorrect: Synthetic grafts are man-made.",
+      "Correct: Tissue from the patient’s own body is an autograft.",
+      "Incorrect: Xenograft is from another species.",
+      "Incorrect: Allograft is from another person."
+    ],
+    "reference": "Fuller – Surgical Technology, grafts"
+  },
+  {
+    "id": "INT-Q-0982",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 3,
+    "stem": "For a full-thickness skin graft, how is the donor site usually managed?",
+    "options": [
+      "It is packed with gauze for weeks",
+      "It is covered with a split-thickness graft",
+      "It is left open to heal on its own",
+      "It is closed primarily with sutures"
+    ],
+    "answer": 3,
+    "explanation": "FTSG donor sites are closed primarily; STSG donor sites heal by re-epithelialization.",
+    "optionRationales": [
+      "Incorrect: Packing isn’t used.",
+      "Incorrect: Usually a direct closure is enough.",
+      "Incorrect: Leaving it open heals slowly; it is closed.",
+      "Correct: Full-thickness donor sites (e.g. groin, behind the ear) are small and closed directly."
+    ],
+    "reference": "Fuller – Surgical Technology, plastic surgery"
+  },
+  {
+    "id": "INT-Q-0983",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 2,
+    "stem": "Which graft is an example of a synthetic bone graft substitute?",
+    "options": [
+      "Calcium phosphate granules",
+      "Iliac crest bone graft",
+      "Freeze-dried donor bone graft",
+      "Porcine skin dressing"
+    ],
+    "answer": 0,
+    "explanation": "Synthetic bone substitutes: calcium phosphate, calcium sulfate, bioactive glass.",
+    "optionRationales": [
+      "Correct: Calcium phosphate or calcium sulfate products are man-made bone substitutes.",
+      "Incorrect: Iliac crest bone is autograft.",
+      "Incorrect: Freeze-dried donor bone is allograft.",
+      "Incorrect: Porcine skin is a xenograft."
+    ],
+    "reference": "Fuller – Surgical Technology, grafts"
+  },
+  {
+    "id": "INT-Q-0984",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 2,
+    "stem": "Which graft is often used as a temporary biologic dressing for burns?",
+    "options": [
+      "Calcium sulfate pellets",
+      "Dacron tube graft",
+      "Porcine xenograft",
+      "Saphenous vein graft"
+    ],
+    "answer": 2,
+    "explanation": "Temporary burn coverage: porcine xenograft or cadaver allograft.",
+    "optionRationales": [
+      "Incorrect: Calcium sulfate is a bone substitute.",
+      "Incorrect: Dacron is a synthetic vascular graft.",
+      "Correct: Pig skin can cover a burn temporarily until autograft is possible.",
+      "Incorrect: Saphenous vein is a vascular autograft."
+    ],
+    "reference": "Fuller – Surgical Technology, plastic surgery"
+  },
+  {
+    "id": "INT-Q-0985",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 3,
+    "stem": "During a CABG, the left internal mammary artery is used as a graft. What kind of graft is it?",
+    "options": [
+      "A synthetic tube graft",
+      "A venous allograft",
+      "An arterial autograft",
+      "A porcine xenograft"
+    ],
+    "answer": 2,
+    "explanation": "CABG conduits: LIMA (arterial autograft), saphenous vein, radial artery.",
+    "optionRationales": [
+      "Incorrect: It isn’t synthetic.",
+      "Incorrect: It is arterial and from the patient.",
+      "Correct: The LIMA is the patient’s own artery, an autograft, often left attached at its origin.",
+      "Incorrect: It isn’t animal tissue."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery"
+  },
+  {
+    "id": "INT-Q-0986",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 2,
+    "stem": "An allograft tendon is thawed for an ACL reconstruction. What should be checked before it is opened?",
+    "options": [
+      "The color of the tissue through the package",
+      "Package integrity, expiration and tissue ID",
+      "Its weight compared with the patient’s tendon",
+      "The surgeon’s signature on the outer box"
+    ],
+    "answer": 1,
+    "explanation": "Verify allografts like implants: ID, expiry, package and storage record.",
+    "optionRationales": [
+      "Incorrect: Color isn’t the standard check.",
+      "Correct: As with implants, package, expiry and identification are verified and documented.",
+      "Incorrect: Weight isn’t a check.",
+      "Incorrect: A signature isn’t required on the box."
+    ],
+    "reference": "AORN Guidelines, tissue handling"
+  },
+  {
+    "id": "INT-Q-0987",
+    "category": "intraop",
+    "subtopic": "I.B.21",
+    "difficulty": 2,
+    "stem": "Why is a harvested skin graft kept moist until it is applied?",
+    "options": [
+      "Drying makes the graft too heavy to handle",
+      "Drying kills the cells and the graft fails",
+      "Moisture keeps the graft sterile on the field",
+      "Moisture makes the graft larger to cover more"
+    ],
+    "answer": 1,
+    "explanation": "Keep grafts moist (saline-moistened sponge) and labeled until use.",
+    "optionRationales": [
+      "Incorrect: Drying doesn’t make it heavier.",
+      "Correct: Desiccation damages graft cells and prevents take.",
+      "Incorrect: Moisture doesn’t sterilize it.",
+      "Incorrect: Moisture doesn’t enlarge it; meshing does."
+    ],
+    "reference": "Fuller – Surgical Technology, plastic surgery"
   }
 ]
