@@ -2758,5 +2758,1281 @@
     ],
     "reference": "Fuller – Surgical Technology, safe work practices",
     "reviewed": "2026-12-05"
+  },
+  {
+    "id": "POS-Q-0121",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "difficulty": 2,
+    "stem": "Before pulling the drapes off, what should the team check about drains and lines?",
+    "options": [
+      "That they are taped to the drapes so they come off together",
+      "Nothing, since drains are always sutured very securely",
+      "Where they run, so the drapes don’t pull them out",
+      "That they are clamped and cut short to the skin"
+    ],
+    "answer": 2,
+    "explanation": "Remove drapes slowly while protecting drains, lines and the dressing.",
+    "optionRationales": [
+      "Incorrect: Taping them to drapes would pull them out.",
+      "Incorrect: Sutures can still pull through.",
+      "Correct: Knowing where drains, catheters and IV lines run prevents dislodging them as drapes come off.",
+      "Incorrect: Drains aren’t cut short at drape removal."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative care"
+  },
+  {
+    "id": "POS-Q-0122",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "difficulty": 2,
+    "stem": "A drape has a fluid collection pouch. What is done with the fluid before the drapes are removed?",
+    "options": [
+      "It is suctioned back into the patient’s body cavity",
+      "It is left in the pouch and thrown away without measuring",
+      "It is poured onto the floor drain beside the OR table",
+      "It is measured for blood loss, then disposed of safely"
+    ],
+    "answer": 3,
+    "explanation": "Account for all fluid (pouches, canisters, sponges) before drapes are removed.",
+    "optionRationales": [
+      "Incorrect: Fluid isn’t returned to the patient.",
+      "Incorrect: Unmeasured fluid makes QBL inaccurate.",
+      "Incorrect: Fluid isn’t poured onto the floor.",
+      "Correct: Pouch fluid is part of the blood and fluid loss and is measured before disposal."
+    ],
+    "reference": "Fuller – Surgical Technology, blood loss measurement"
+  },
+  {
+    "id": "POS-Q-0123",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "difficulty": 2,
+    "stem": "At the end of the case, what is done with the Mayo stand and back table before the drapes come off?",
+    "options": [
+      "They are uncovered so that the circulator can count everything again",
+      "They are moved away but kept sterile until the patient leaves",
+      "They are broken down at once and taken to decontamination",
+      "They are pushed against the patient to hold the drapes down"
+    ],
+    "answer": 1,
+    "explanation": "Keep the sterile setup until the patient has left the room.",
+    "optionRationales": [
+      "Incorrect: Counts are already complete.",
+      "Correct: They are moved clear for access but kept intact in case of an emergency return to surgery.",
+      "Incorrect: Breaking down before the patient leaves removes the backup setup.",
+      "Incorrect: They never rest on the patient."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative care"
+  },
+  {
+    "id": "POS-Q-0124",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "difficulty": 1,
+    "stem": "Who usually removes the drapes at the end of a case?",
+    "options": [
+      "The surgeon alone, after taking off the gown and gloves",
+      "The scrub, still gowned and gloved, with the circulator helping",
+      "The anesthesia provider, after the patient is extubated",
+      "Environmental services staff, after the patient leaves the room"
+    ],
+    "answer": 1,
+    "explanation": "Drape removal is a team task, led by the scrub.",
+    "optionRationales": [
+      "Incorrect: The surgeon may help but doesn’t usually do it alone.",
+      "Correct: The scrub removes the soiled drapes, with help, while protecting the patient and dressing.",
+      "Incorrect: Anesthesia manages the airway.",
+      "Incorrect: Drapes are removed before the patient leaves."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative care"
+  },
+  {
+    "id": "POS-Q-0125",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "difficulty": 2,
+    "stem": "Why are drapes checked before they are thrown away?",
+    "options": [
+      "They must be weighed for the hospital laundry bill",
+      "They are folded and saved for use in the next case",
+      "They must be signed by the surgeon before disposal",
+      "Instruments or counted items may be caught in them"
+    ],
+    "answer": 3,
+    "explanation": "Check drapes and linen for instruments before disposal.",
+    "optionRationales": [
+      "Incorrect: Laundry billing isn’t the reason.",
+      "Incorrect: Used drapes aren’t reused like that.",
+      "Incorrect: No signature is needed.",
+      "Correct: Instruments and other items can be rolled up in drapes and lost."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative care"
+  },
+  {
+    "id": "POS-Q-0126",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "difficulty": 2,
+    "stem": "As the head drape is lowered at the end of a case, what must the team be careful not to disturb?",
+    "options": [
+      "The dressing on the patient’s lower leg",
+      "The suction canister on its wall mount bracket",
+      "The labels on the specimen containers",
+      "The airway, IV lines and monitors"
+    ],
+    "answer": 3,
+    "explanation": "Coordinate with anesthesia when removing the head drape.",
+    "optionRationales": [
+      "Incorrect: The leg dressing is far from the head drape.",
+      "Incorrect: The canister isn’t near the head drape.",
+      "Incorrect: Specimens aren’t at the head of the table.",
+      "Correct: Anesthesia’s airway, lines and monitors are near the head and are easily dislodged."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative care"
+  },
+  {
+    "id": "POS-Q-0127",
+    "category": "postop",
+    "subtopic": "I.C.1",
+    "difficulty": 2,
+    "stem": "Why are drapes rolled off slowly instead of pulled off quickly?",
+    "options": [
+      "Slow removal keeps the drapes sterile for the next case",
+      "Slow removal lets the patient wake up more gradually",
+      "Fast pulling can spread fluid and dislodge drains or lines",
+      "Fast pulling makes the drapes tear and they cost more to replace"
+    ],
+    "answer": 2,
+    "explanation": "Roll drapes soiled side in, slowly, away from the incision.",
+    "optionRationales": [
+      "Incorrect: Used drapes aren’t sterile.",
+      "Incorrect: Wake-up isn’t controlled by drape removal.",
+      "Correct: Rolling drapes gently contains fluids and protects tubes and the dressing.",
+      "Incorrect: Cost isn’t the main reason."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative care"
+  },
+  {
+    "id": "POS-Q-0128",
+    "category": "postop",
+    "subtopic": "I.C.2",
+    "difficulty": 1,
+    "stem": "When cleaning the skin around a fresh dressing, what should be avoided?",
+    "options": [
+      "Disturbing or wetting the dressing",
+      "Checking the skin for any marks",
+      "Using warm water on the skin",
+      "Drying the skin with a clean towel"
+    ],
+    "answer": 0,
+    "explanation": "Clean around the dressing without disturbing it.",
+    "optionRationales": [
+      "Correct: The dressing must stay intact and dry over the incision.",
+      "Incorrect: Checking the skin is correct.",
+      "Incorrect: Warm water is fine.",
+      "Incorrect: Drying the skin is correct."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative care"
+  },
+  {
+    "id": "POS-Q-0129",
+    "category": "postop",
+    "subtopic": "I.C.2",
+    "difficulty": 2,
+    "stem": "Tape residue is left on the skin near the incision. What should be used to remove it?",
+    "options": [
+      "A gentle adhesive remover, away from the incision",
+      "Alcohol rubbed hard over the incision and the residue",
+      "A scrub brush used firmly over the whole area until clean",
+      "Hot water poured straight onto the incision site"
+    ],
+    "answer": 0,
+    "explanation": "Use gentle methods and approved products to remove adhesive.",
+    "optionRationales": [
+      "Correct: A gentle, approved adhesive remover avoids irritating skin and the wound.",
+      "Incorrect: Alcohol on the incision stings and irritates.",
+      "Incorrect: Brushing damages the skin.",
+      "Incorrect: Hot water risks burns and wets the dressing."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative care"
+  },
+  {
+    "id": "POS-Q-0130",
+    "category": "postop",
+    "subtopic": "I.C.2",
+    "difficulty": 2,
+    "stem": "How is the tape over the patient’s eyes removed at the end of the case?",
+    "options": [
+      "Gently, then the eyes are checked for injury",
+      "Peeled with the eyelids held open by the scrub",
+      "Quickly in one pull, so the patient doesn’t feel it",
+      "Left in place for the PACU nurse to remove later on"
+    ],
+    "answer": 0,
+    "explanation": "Remove eye tape gently and check for corneal injury.",
+    "optionRationales": [
+      "Correct: Gentle removal protects lids and lashes; the eyes are checked for redness or abrasion.",
+      "Incorrect: Holding the lids open risks injury.",
+      "Incorrect: A quick pull can injure the lids and lashes.",
+      "Incorrect: It is removed in the OR so the eyes can be checked."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "POS-Q-0131",
+    "category": "postop",
+    "subtopic": "I.C.2",
+    "difficulty": 2,
+    "stem": "How is the perineum of a female patient cleaned after a vaginal procedure?",
+    "options": [
+      "From back to front, so the anal area is cleaned first",
+      "From front to back, with a clean area for each wipe",
+      "With one cloth used several times over the whole perineal area",
+      "In circles, starting at the anus and moving outward"
+    ],
+    "answer": 1,
+    "explanation": "Perineal care: front to back, clean area each stroke.",
+    "optionRationales": [
+      "Incorrect: Back to front spreads contamination.",
+      "Correct: Front-to-back cleaning avoids moving bacteria from the anus to the urethra and vagina.",
+      "Incorrect: Reusing the same area spreads organisms.",
+      "Incorrect: Starting at the anus spreads contamination."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative care"
+  },
+  {
+    "id": "POS-Q-0132",
+    "category": "postop",
+    "subtopic": "I.C.2",
+    "difficulty": 2,
+    "stem": "Why is an infant kept covered as much as possible while being cleaned after surgery?",
+    "options": [
+      "Infants must not be touched by more than one person",
+      "Infants are allergic to most cleaning solutions",
+      "Infants lose heat quickly and become hypothermic",
+      "Infants need their skin to stay wet after surgery"
+    ],
+    "answer": 2,
+    "explanation": "Keep pediatric patients warm during all postop care.",
+    "optionRationales": [
+      "Incorrect: Several people can safely help.",
+      "Incorrect: Allergy isn’t the reason.",
+      "Correct: Large surface area and little fat make infants lose heat fast.",
+      "Incorrect: Skin is dried, not left wet."
+    ],
+    "reference": "Fuller – Surgical Technology, pediatric surgery"
+  },
+  {
+    "id": "POS-Q-0133",
+    "category": "postop",
+    "subtopic": "I.C.2",
+    "difficulty": 2,
+    "stem": "Before cleaning the patient, what should the scrub do with the gloves used during the case?",
+    "options": [
+      "Remove them and clean bare-handed",
+      "Keep them on, since they are sterile",
+      "Rinse them in the saline basin first",
+      "Change them for a pair of clean gloves"
+    ],
+    "answer": 3,
+    "explanation": "Use clean gloves for postoperative patient cleaning.",
+    "optionRationales": [
+      "Incorrect: Gloves are worn for Standard Precautions.",
+      "Incorrect: Gloves used in the case are soiled, no longer sterile.",
+      "Incorrect: Rinsing doesn’t clean them.",
+      "Correct: Gloves soiled during the case are replaced with clean gloves for patient care."
+    ],
+    "reference": "CDC, Standard Precautions"
+  },
+  {
+    "id": "POS-Q-0134",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 2,
+    "stem": "After a long case, a red area that doesn’t blanch is found over the sacrum. What is it, and what should happen?",
+    "options": [
+      "A bruise from the safety strap, which needs no report at all",
+      "A prep allergy, to be washed off with saline",
+      "A possible pressure injury, to be reported",
+      "Normal redness, which will fade in a few minutes"
+    ],
+    "answer": 2,
+    "explanation": "Report and document skin changes over pressure points.",
+    "optionRationales": [
+      "Incorrect: Skin injuries are always reported.",
+      "Incorrect: Its location and type point to pressure, not prep.",
+      "Correct: Non-blanching redness over a bony prominence suggests a pressure injury and is reported.",
+      "Incorrect: Non-blanching redness isn’t normal."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "POS-Q-0135",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 2,
+    "stem": "In the PACU, a patient complains of a gritty, painful eye after general anesthesia. What is a likely cause?",
+    "options": [
+      "A cataract forming",
+      "A corneal abrasion",
+      "An allergic rash",
+      "A detached retina"
+    ],
+    "answer": 1,
+    "explanation": "Protect eyes during anesthesia; report eye complaints.",
+    "optionRationales": [
+      "Incorrect: Cataracts form slowly and aren’t painful.",
+      "Correct: Corneal abrasion is a common anesthesia-related eye injury, causing pain and a gritty feeling.",
+      "Incorrect: A rash isn’t an eye surface injury.",
+      "Incorrect: Retinal detachment causes flashes and vision loss, not grittiness."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "POS-Q-0136",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 2,
+    "stem": "After a long lithotomy case, the patient can’t lift the front of the foot. Which nerve injury is suspected?",
+    "options": [
+      "The common peroneal (fibular) nerve",
+      "The ulnar nerve at the elbow",
+      "The femoral nerve in the groin",
+      "The radial nerve in the upper arm"
+    ],
+    "answer": 0,
+    "explanation": "Report suspected nerve injuries and the position used.",
+    "optionRationales": [
+      "Correct: Pressure at the lateral knee (stirrup post) injures the peroneal nerve, causing foot drop.",
+      "Incorrect: The ulnar nerve affects the hand.",
+      "Incorrect: Femoral injury weakens hip flexion and knee extension.",
+      "Incorrect: The radial nerve affects the wrist."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "POS-Q-0137",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 2,
+    "stem": "After surgery, the patient reports numbness of the little and ring fingers. Which nerve may have been compressed?",
+    "options": [
+      "The phrenic nerve",
+      "The ulnar nerve",
+      "The sciatic nerve",
+      "The median nerve"
+    ],
+    "answer": 1,
+    "explanation": "Ulnar injury: little and ring fingers; pad elbows and supinate the forearm.",
+    "optionRationales": [
+      "Incorrect: The phrenic nerve supplies the diaphragm.",
+      "Correct: The ulnar nerve supplies the little and ring fingers and is vulnerable at the elbow.",
+      "Incorrect: The sciatic nerve is in the leg.",
+      "Incorrect: The median nerve supplies the thumb side."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "POS-Q-0138",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 3,
+    "stem": "At the end of a laparoscopic case, the patient’s oxygen saturation drops and breath sounds are reduced on one side. What may this be?",
+    "options": [
+      "A mild allergic skin rash",
+      "Low blood sugar after fasting",
+      "A pneumothorax or capnothorax",
+      "Normal post-insufflation pain"
+    ],
+    "answer": 2,
+    "explanation": "Report any change in breathing or oxygen saturation to anesthesia at once.",
+    "optionRationales": [
+      "Incorrect: A rash doesn’t cause these signs.",
+      "Incorrect: Hypoglycemia doesn’t reduce breath sounds.",
+      "Correct: Gas can track into the chest during laparoscopy, collapsing a lung; this is urgent.",
+      "Incorrect: Shoulder pain is common, but low saturation isn’t normal."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "POS-Q-0139",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 3,
+    "stem": "After a laparoscopy, the skin of the chest and neck crackles when pressed. What is this?",
+    "options": [
+      "A hematoma forming under the port sites",
+      "An allergic reaction to the skin prep that was used",
+      "A normal finding that doesn’t need reporting",
+      "Subcutaneous emphysema from trapped CO₂"
+    ],
+    "answer": 3,
+    "explanation": "Crepitus after laparoscopy = subcutaneous emphysema; report it.",
+    "optionRationales": [
+      "Incorrect: A hematoma is swelling, not crepitus.",
+      "Incorrect: Allergy doesn’t cause crackling.",
+      "Incorrect: It should be reported.",
+      "Correct: CO₂ can track into subcutaneous tissue, causing crepitus; it is reported and monitored."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "POS-Q-0140",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 3,
+    "stem": "After a femoral bypass, the foot on that side is cold, pale and has no pulse. What should happen?",
+    "options": [
+      "Raise the leg on two pillows and wait for color to return",
+      "Tell the surgeon at once, since the graft may be blocked",
+      "Massage the foot firmly to bring back the circulation",
+      "Cover the foot with a warm blanket and reassess tomorrow"
+    ],
+    "answer": 1,
+    "explanation": "Report the “6 Ps” of ischemia immediately.",
+    "optionRationales": [
+      "Incorrect: Raising the leg can worsen arterial ischemia.",
+      "Correct: Signs of acute ischemia after vascular surgery need immediate surgical attention.",
+      "Incorrect: Massage doesn’t fix a blocked graft.",
+      "Incorrect: Waiting risks limb loss."
+    ],
+    "reference": "Fuller – Surgical Technology, peripheral vascular surgery"
+  },
+  {
+    "id": "POS-Q-0141",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 2,
+    "stem": "At the end of the case, a surgical drain is filling quickly with bright red blood. What should be done?",
+    "options": [
+      "Clamp the drain so it stops filling",
+      "Remove the drain to check the wound",
+      "Empty it and write down the amount later",
+      "Report it to the surgeon right away"
+    ],
+    "answer": 3,
+    "explanation": "Watch drain output; report sudden, bright red bleeding.",
+    "optionRationales": [
+      "Incorrect: Clamping hides the problem and can cause a hematoma.",
+      "Incorrect: Only the surgeon decides on drain removal.",
+      "Incorrect: Delay risks serious bleeding.",
+      "Correct: Rapid bright red output suggests active bleeding and must be reported."
+    ],
+    "reference": "Fuller – Surgical Technology, drains"
+  },
+  {
+    "id": "POS-Q-0142",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 3,
+    "stem": "Just after extubation, the patient’s lips and tongue swell and they sound hoarse. What should happen?",
+    "options": [
+      "Give the patient a drink of cold water to help soothe it",
+      "Remove the dressing and look for a reaction at the wound",
+      "Wait until the PACU, as swelling is normal after surgery",
+      "Alert anesthesia at once, as this may be angioedema of the airway"
+    ],
+    "answer": 3,
+    "explanation": "Airway swelling after surgery is an emergency.",
+    "optionRationales": [
+      "Incorrect: Nothing is given by mouth, and it doesn’t treat the cause.",
+      "Incorrect: The airway is the priority.",
+      "Incorrect: This swelling isn’t normal.",
+      "Correct: Facial and tongue swelling can block the airway and is an emergency."
+    ],
+    "reference": "Fuller – Surgical Technology, anesthesia complications"
+  },
+  {
+    "id": "POS-Q-0143",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 1,
+    "stem": "A small skin tear is found where tape was removed. What should be done?",
+    "options": [
+      "Report and document it so it can be cared for",
+      "Rub alcohol on it to keep it from getting infected",
+      "Ignore it, since skin tears always heal by themselves",
+      "Cover it with new tape and say nothing about it"
+    ],
+    "answer": 0,
+    "explanation": "Document and report all skin injuries, however small, for follow-up care.",
+    "optionRationales": [
+      "Correct: Skin injuries are documented and treated.",
+      "Incorrect: Alcohol damages the tissue.",
+      "Incorrect: All injuries are reported.",
+      "Incorrect: Taping over it hides it and can tear more skin."
+    ],
+    "reference": "AORN Guidelines, patient safety"
+  },
+  {
+    "id": "POS-Q-0144",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 2,
+    "stem": "At the end of the case, the area around the patient’s IV site is swollen and cool. What should be done?",
+    "options": [
+      "Massage the swelling to push the fluid away",
+      "Tell anesthesia: the IV may have infiltrated",
+      "Leave it for the PACU nurse to look at later",
+      "Raise the IV bag higher to make it run in faster"
+    ],
+    "answer": 1,
+    "explanation": "Report IV site problems such as infiltration to anesthesia right away.",
+    "optionRationales": [
+      "Incorrect: Massage doesn’t help and can harm.",
+      "Correct: Swelling and coolness at the site suggest fluid entering the tissue; anesthesia must assess it.",
+      "Incorrect: It needs attention now.",
+      "Incorrect: Running faster worsens infiltration."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative care"
+  },
+  {
+    "id": "POS-Q-0145",
+    "category": "postop",
+    "subtopic": "I.C.3",
+    "difficulty": 2,
+    "stem": "A red, warm area is found on the skin under a forced-air warming blanket. What should be done?",
+    "options": [
+      "Report it as a possible thermal injury",
+      "Ignore it, since warmers can’t burn skin",
+      "Turn the warmer higher to even it out",
+      "Cover it with the blanket and move on"
+    ],
+    "answer": 0,
+    "explanation": "Report possible burns from any warming or electrical device for assessment.",
+    "optionRationales": [
+      "Correct: Warming devices can burn skin, especially if misused; the area is reported.",
+      "Incorrect: Warmers can cause burns.",
+      "Incorrect: Higher heat worsens injury.",
+      "Incorrect: It must be reported and assessed."
+    ],
+    "reference": "AORN Guidelines, hypothermia prevention"
+  },
+  {
+    "id": "POS-Q-0146",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "difficulty": 1,
+    "stem": "Topical thrombin was used on the field. What should be reported at the end of the case?",
+    "options": [
+      "Only that “some thrombin” was used",
+      "The amount used and its strength",
+      "Nothing, since it is a topical agent",
+      "The color of the thrombin solution"
+    ],
+    "answer": 1,
+    "explanation": "Report all field medications with amount and strength.",
+    "optionRationales": [
+      "Incorrect: Vague reporting isn’t enough.",
+      "Correct: Any medication used on the field is documented by amount and strength.",
+      "Incorrect: Topical agents are still documented.",
+      "Incorrect: Color isn’t relevant."
+    ],
+    "reference": "AORN Guidelines, medication safety"
+  },
+  {
+    "id": "POS-Q-0147",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "difficulty": 2,
+    "stem": "The surgeon injected 15 mL of 0.25% bupivacaine with epinephrine. What should the scrub report?",
+    "options": [
+      "The drug, strength, epinephrine and volume used",
+      "Only that a local anesthetic was injected",
+      "Only the brand name of the anesthetic used",
+      "Only the total volume of fluid used on the field"
+    ],
+    "answer": 0,
+    "explanation": "Dose = concentration × volume; report both.",
+    "optionRationales": [
+      "Correct: The record needs the drug, concentration, additives and volume to know the dose.",
+      "Incorrect: More detail is needed.",
+      "Incorrect: Brand alone isn’t enough.",
+      "Incorrect: Volume alone doesn’t give the dose."
+    ],
+    "reference": "AORN Guidelines, medication safety"
+  },
+  {
+    "id": "POS-Q-0148",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "difficulty": 2,
+    "stem": "At the end of a knee arthroscopy, the surgeon injected a steroid into the joint. What should be reported?",
+    "options": [
+      "Only the size of the needle that was used for it",
+      "Nothing, since steroids aren’t controlled",
+      "The drug, dose and injection site",
+      "Only the time the injection was given"
+    ],
+    "answer": 2,
+    "explanation": "Report every medication given from the field.",
+    "optionRationales": [
+      "Incorrect: Needle size isn’t the key information.",
+      "Incorrect: All medications are documented, controlled or not.",
+      "Correct: All medications given are documented by drug, dose and route or site.",
+      "Incorrect: Time alone isn’t enough."
+    ],
+    "reference": "AORN Guidelines, medication safety"
+  },
+  {
+    "id": "POS-Q-0149",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "difficulty": 2,
+    "stem": "A syringe of local anesthetic was drawn up but never used. How is it reported?",
+    "options": [
+      "Not at all, since it wasn’t injected",
+      "As wasted, not as given to the patient",
+      "As given, but only if it was opened on the field",
+      "As given, since it was on the field"
+    ],
+    "answer": 1,
+    "explanation": "Distinguish given from wasted medications.",
+    "optionRationales": [
+      "Incorrect: It is still accounted for.",
+      "Correct: Only what was given is charted as given; the rest is documented as wasted per policy.",
+      "Incorrect: Opening doesn’t mean it was given.",
+      "Incorrect: Reporting it as given overstates the dose."
+    ],
+    "reference": "AORN Guidelines, medication safety"
+  },
+  {
+    "id": "POS-Q-0150",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "difficulty": 2,
+    "stem": "Why is the total arthroscopy fluid used reported at the end of a long shoulder case?",
+    "options": [
+      "Fluid is charged to the surgeon at the end of each case on the list",
+      "Fluid can be absorbed and affect fluid balance",
+      "Fluid volume shows how long the case actually took",
+      "Fluid is reused in the next case if any is left over"
+    ],
+    "answer": 1,
+    "explanation": "Track irrigation and distension fluid in and out.",
+    "optionRationales": [
+      "Incorrect: Billing isn’t the clinical reason.",
+      "Correct: Large volumes can extravasate into tissues; the team tracks in and out.",
+      "Incorrect: Volume isn’t a timer.",
+      "Incorrect: Fluid isn’t reused."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "POS-Q-0151",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "difficulty": 2,
+    "stem": "During a myomectomy, dilute vasopressin was injected. Why must the total be reported?",
+    "options": [
+      "It is a hemostatic agent left in the wound",
+      "It turns the urine blue for several hours afterward",
+      "It can raise blood pressure and affect the heart",
+      "It is billed by the milliliter to the patient"
+    ],
+    "answer": 2,
+    "explanation": "Report vasoactive drugs given from the field.",
+    "optionRationales": [
+      "Incorrect: It is injected, not left as a hemostat.",
+      "Incorrect: That describes methylene blue.",
+      "Correct: Vasopressin is a powerful vasoconstrictor with cardiovascular effects; the dose is recorded.",
+      "Incorrect: Billing isn’t the clinical reason."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, vasoconstrictors"
+  },
+  {
+    "id": "POS-Q-0152",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "difficulty": 2,
+    "stem": "An antibiotic was injected into the eye at the end of cataract surgery. What should be documented?",
+    "options": [
+      "The drug, the dose and the route used",
+      "Nothing, since it was a tiny amount",
+      "Only the type of lens that was implanted in the eye",
+      "Only that the eye surgery went well"
+    ],
+    "answer": 0,
+    "explanation": "Document every medication, including intraocular ones.",
+    "optionRationales": [
+      "Correct: All medications, however small, are documented with drug, dose and route.",
+      "Incorrect: Small amounts are still documented.",
+      "Incorrect: The lens is an implant record, not a drug record.",
+      "Incorrect: Outcome isn’t medication documentation."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, ophthalmic agents"
+  },
+  {
+    "id": "POS-Q-0153",
+    "category": "postop",
+    "subtopic": "I.C.4",
+    "difficulty": 3,
+    "stem": "At the end of a case, the amount of local anesthetic left doesn’t match what was received and used. What should the scrub do?",
+    "options": [
+      "Report the discrepancy before the record is closed",
+      "Pour the leftover away and say the full amount was used",
+      "Say nothing, since small differences don’t matter",
+      "Write down the expected amount so the numbers match"
+    ],
+    "answer": 0,
+    "explanation": "Medication totals must be accurate; report discrepancies.",
+    "optionRationales": [
+      "Correct: Discrepancies are reported and resolved so the dose given is accurate.",
+      "Incorrect: Discarding hides the problem.",
+      "Incorrect: Discrepancies can matter for safety.",
+      "Incorrect: Changing numbers falsifies the record."
+    ],
+    "reference": "AORN Guidelines, medication safety"
+  },
+  {
+    "id": "POS-Q-0154",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "difficulty": 2,
+    "stem": "Before weighing bloody sponges, what must be known?",
+    "options": [
+      "Their dry weight, so it can be subtracted",
+      "Their size in inches, to estimate blood loss",
+      "Their color, to judge how much blood they hold",
+      "Their brand, to find the price for billing"
+    ],
+    "answer": 0,
+    "explanation": "QBL: wet weight − dry weight = mL of fluid (1 g ≈ 1 mL).",
+    "optionRationales": [
+      "Correct: Subtracting dry weight leaves the weight of absorbed blood and fluid.",
+      "Incorrect: Size isn’t used to calculate blood.",
+      "Incorrect: Color estimates are inaccurate.",
+      "Incorrect: Price isn’t relevant."
+    ],
+    "reference": "Fuller – Surgical Technology, blood loss measurement"
+  },
+  {
+    "id": "POS-Q-0155",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "difficulty": 3,
+    "stem": "After a cesarean, what blood loss is generally considered a postpartum hemorrhage?",
+    "options": [
+      "250 mL or more",
+      "5,000 mL or more",
+      "1,000 mL or more",
+      "100 mL or more"
+    ],
+    "answer": 2,
+    "explanation": "Postpartum hemorrhage: ≥ 1,000 mL cumulative loss; QBL helps recognize it early.",
+    "optionRationales": [
+      "Incorrect: 250 mL is normal.",
+      "Incorrect: 5,000 mL is massive hemorrhage, far beyond the threshold.",
+      "Correct: Current US definitions use a cumulative blood loss of 1,000 mL or more (or loss with signs of hypovolemia).",
+      "Incorrect: 100 mL is normal."
+    ],
+    "reference": "ACOG, postpartum hemorrhage"
+  },
+  {
+    "id": "POS-Q-0156",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "difficulty": 2,
+    "stem": "Why should bloody sponges be weighed promptly?",
+    "options": [
+      "Blood becomes heavier as it dries in the sponges",
+      "The scale only works for a few minutes after a case",
+      "Sponges can’t be counted after they have been weighed",
+      "Fluid evaporates, which makes the weight too low"
+    ],
+    "answer": 3,
+    "explanation": "Weigh sponges promptly, before evaporation, for an accurate QBL.",
+    "optionRationales": [
+      "Incorrect: Drying makes them lighter, not heavier.",
+      "Incorrect: Scales work any time.",
+      "Incorrect: Counting and weighing go together.",
+      "Correct: Evaporation over time underestimates blood loss."
+    ],
+    "reference": "Fuller – Surgical Technology, blood loss measurement"
+  },
+  {
+    "id": "POS-Q-0157",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "difficulty": 3,
+    "stem": "Some lap sponges were soaked in irrigation before being used. How does this affect QBL?",
+    "options": [
+      "It means the sponges can’t be weighed at all",
+      "It doesn’t matter, since saline weighs nothing at all on the scale",
+      "The absorbed irrigation must be accounted for",
+      "It makes the blood loss lower than it really was"
+    ],
+    "answer": 2,
+    "explanation": "Account for any non-blood fluid in sponges and canisters.",
+    "optionRationales": [
+      "Incorrect: They can still be weighed with a correction.",
+      "Incorrect: Saline has weight.",
+      "Correct: Saline in sponges adds weight that isn’t blood, so it is subtracted or the sponges are weighed dry before use.",
+      "Incorrect: Extra fluid makes it look higher, not lower."
+    ],
+    "reference": "Fuller – Surgical Technology, blood loss measurement"
+  },
+  {
+    "id": "POS-Q-0158",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "difficulty": 1,
+    "stem": "Where is the final QBL recorded?",
+    "options": [
+      "On the suction canister label only",
+      "Nowhere, as long as the surgeon knows it",
+      "In the intraop record and in the handoff",
+      "On the count board, which is then wiped clean"
+    ],
+    "answer": 2,
+    "explanation": "Document the QBL in the record and include it in the handoff report.",
+    "optionRationales": [
+      "Incorrect: A canister label isn’t the record.",
+      "Incorrect: It must be documented.",
+      "Correct: The total is documented and passed on to the next caregivers.",
+      "Incorrect: A board is erased."
+    ],
+    "reference": "Fuller – Surgical Technology, blood loss measurement"
+  },
+  {
+    "id": "POS-Q-0159",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "difficulty": 1,
+    "stem": "How should a graduated suction canister be read?",
+    "options": [
+      "From above, looking down at an angle",
+      "At eye level, on a flat surface",
+      "By guessing from how full it looks",
+      "While it is tilted to one side"
+    ],
+    "answer": 1,
+    "explanation": "Measure canisters accurately at eye level.",
+    "optionRationales": [
+      "Incorrect: Viewing from above gives a wrong reading.",
+      "Correct: Reading at eye level on a level surface gives an accurate volume.",
+      "Incorrect: Guessing isn’t measurement.",
+      "Incorrect: Tilting changes the reading."
+    ],
+    "reference": "Fuller – Surgical Technology, blood loss measurement"
+  },
+  {
+    "id": "POS-Q-0160",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "difficulty": 2,
+    "stem": "Clots are removed from the wound. How are they included in blood loss?",
+    "options": [
+      "They are ignored, since they are solid",
+      "They are counted as sponges on the sheet",
+      "They are weighed and added to the total",
+      "They are guessed at by their color"
+    ],
+    "answer": 2,
+    "explanation": "Include clots and all blood-soaked items in the QBL total.",
+    "optionRationales": [
+      "Incorrect: Ignoring them underestimates loss.",
+      "Incorrect: Clots aren’t sponges.",
+      "Correct: Clots are blood and are weighed (about 1 g ≈ 1 mL) and added to QBL.",
+      "Incorrect: Color doesn’t measure volume."
+    ],
+    "reference": "Fuller – Surgical Technology, blood loss measurement"
+  },
+  {
+    "id": "POS-Q-0161",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "difficulty": 2,
+    "stem": "How can used sponges be weighed while limiting staff exposure to blood?",
+    "options": [
+      "Held up by the corner over the scale",
+      "Placed loose and dripping on the scale",
+      "In sealed, clear bags of a known weight",
+      "Squeezed out by hand into the basin first"
+    ],
+    "answer": 2,
+    "explanation": "Contain sponges during weighing; use gloves.",
+    "optionRationales": [
+      "Incorrect: Holding them up drips blood.",
+      "Incorrect: Loose, dripping sponges contaminate the scale and staff.",
+      "Correct: Sealed bags of known weight contain the blood and keep the count visible.",
+      "Incorrect: Squeezing loses blood and exposes staff."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard"
+  },
+  {
+    "id": "POS-Q-0162",
+    "category": "postop",
+    "subtopic": "I.C.5",
+    "difficulty": 2,
+    "stem": "The suction canister contains ascitic fluid as well as blood. How does this affect the blood loss count?",
+    "options": [
+      "The non-blood fluid is accounted for separately",
+      "All fluid in the canister counts as blood loss",
+      "The canister can’t be used for any measurement now",
+      "Ascitic fluid always makes the canister weigh much less"
+    ],
+    "answer": 0,
+    "explanation": "Separate or account for non-blood fluids when calculating QBL.",
+    "optionRationales": [
+      "Correct: Ascites, amniotic fluid, urine or irrigation are separated or subtracted to estimate true blood loss.",
+      "Incorrect: Counting all of it as blood overestimates loss.",
+      "Incorrect: It can still be measured.",
+      "Incorrect: Fluid adds volume, not less."
+    ],
+    "reference": "Fuller – Surgical Technology, blood loss measurement"
+  },
+  {
+    "id": "POS-Q-0163",
+    "category": "postop",
+    "subtopic": "I.C.6",
+    "difficulty": 2,
+    "stem": "At the end of a craniotomy, the Mayfield head holder pins are removed. What is done for the pin sites?",
+    "options": [
+      "Pressure is applied and the sites checked for bleeding",
+      "The scrub removes them alone, without anesthesia present",
+      "The pin sites are left open to drain into the hair",
+      "The pins are left in place until the patient reaches the PACU"
+    ],
+    "answer": 0,
+    "explanation": "Remove head pins with the head supported; apply pressure and inspect.",
+    "optionRationales": [
+      "Correct: Pin sites can bleed; pressure is applied, and the head is controlled with anesthesia.",
+      "Incorrect: Anesthesia must control the head and airway.",
+      "Incorrect: They aren’t left open to bleed.",
+      "Incorrect: Pins are removed in the OR."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery"
+  },
+  {
+    "id": "POS-Q-0164",
+    "category": "postop",
+    "subtopic": "I.C.6",
+    "difficulty": 3,
+    "stem": "At the end of a hip pinning on a fracture table, how is the patient released?",
+    "options": [
+      "The patient is slid off the table with the traction boot still on the foot",
+      "The table is tilted head-down so the patient slides off the post",
+      "The post is pulled out first while traction is still fully applied",
+      "Traction is released, then the post removed and skin checked"
+    ],
+    "answer": 3,
+    "explanation": "Fracture table: release traction, remove post, inspect perineum, then transfer.",
+    "optionRationales": [
+      "Incorrect: The boot is removed before transfer.",
+      "Incorrect: Tilting isn’t safe.",
+      "Incorrect: Pulling the post under traction risks injury.",
+      "Correct: Releasing traction first avoids pressure injury; the perineum is checked after the post is removed."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "POS-Q-0165",
+    "category": "postop",
+    "subtopic": "I.C.6",
+    "difficulty": 1,
+    "stem": "What happens to disposable gel or foam pads after the case?",
+    "options": [
+      "They are given to the patient to take home",
+      "They are discarded, or cleaned if reusable",
+      "They are left on the table for the next patient",
+      "They are stored with the sterile supplies"
+    ],
+    "answer": 1,
+    "explanation": "Clean or discard positioning devices after each patient.",
+    "optionRationales": [
+      "Incorrect: They aren’t given to patients.",
+      "Correct: Disposables are discarded; reusable pads are cleaned and disinfected.",
+      "Incorrect: They aren’t reused without cleaning.",
+      "Incorrect: Pads aren’t sterile supplies."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "POS-Q-0166",
+    "category": "postop",
+    "subtopic": "I.C.6",
+    "difficulty": 2,
+    "stem": "At the end of a beach chair shoulder case, how is the head positioner released?",
+    "options": [
+      "By the scrub alone while anesthesia is charting",
+      "Quickly, so the patient can lie flat sooner",
+      "With anesthesia controlling the head and airway",
+      "After the patient has been moved off the table"
+    ],
+    "answer": 2,
+    "explanation": "Release head positioners in coordination with anesthesia.",
+    "optionRationales": [
+      "Incorrect: Anesthesia must control the airway.",
+      "Incorrect: Quick release risks neck and airway problems.",
+      "Correct: The head and airway are protected as the head positioner is released.",
+      "Incorrect: It is released before transfer."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "POS-Q-0167",
+    "category": "postop",
+    "subtopic": "I.C.6",
+    "difficulty": 2,
+    "stem": "After a kidney (flexed lateral) position case, what is done before the patient is turned and moved?",
+    "options": [
+      "The table is flexed further to open the flank",
+      "The kidney rest is left up until the PACU arrives",
+      "The patient is moved while the kidney rest is still raised",
+      "The kidney rest is lowered and the table flattened"
+    ],
+    "answer": 3,
+    "explanation": "Return the patient to neutral alignment before transfer.",
+    "optionRationales": [
+      "Incorrect: Further flexion isn’t needed after closure.",
+      "Incorrect: It is lowered in the OR.",
+      "Incorrect: Moving over a raised rest risks injury.",
+      "Correct: Lowering the rest and flattening the table restores alignment before turning."
+    ],
+    "reference": "Fuller – Surgical Technology, positioning"
+  },
+  {
+    "id": "POS-Q-0168",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 2,
+    "stem": "After transfer, unless anesthesia directs otherwise, how is the head of the stretcher often positioned?",
+    "options": [
+      "Tilted steeply to one side",
+      "Lowered below the level of the feet",
+      "Raised slightly to help breathing",
+      "Flat, with the neck flexed forward"
+    ],
+    "answer": 2,
+    "explanation": "Position for airway and breathing as anesthesia directs.",
+    "optionRationales": [
+      "Incorrect: Tilting isn’t routine.",
+      "Incorrect: Head-down isn’t routine.",
+      "Correct: A slight head-up position helps breathing and lowers aspiration risk in many patients.",
+      "Incorrect: A flexed neck can block the airway."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative care"
+  },
+  {
+    "id": "POS-Q-0169",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 3,
+    "stem": "A critically ill patient is going to the ICU on a ventilator. What is needed for transport?",
+    "options": [
+      "A transport ventilator or bag, oxygen and monitors",
+      "Only a blanket and a pillow for patient comfort",
+      "Only the patient’s chart and the specimen bag",
+      "Nothing extra, since the ICU is close to the OR suite"
+    ],
+    "answer": 0,
+    "explanation": "Transport critically ill patients with monitoring and airway support.",
+    "optionRationales": [
+      "Correct: Ventilated patients need airway support, oxygen and monitoring during transport.",
+      "Incorrect: Comfort items aren’t enough.",
+      "Incorrect: Paperwork isn’t life support.",
+      "Incorrect: Distance doesn’t remove the need."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative care"
+  },
+  {
+    "id": "POS-Q-0170",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 3,
+    "stem": "A patient had spinal anesthesia and can’t move their legs yet. What is important during transfer?",
+    "options": [
+      "Let the patient lift their own legs onto the stretcher unaided",
+      "Pull the patient across by the ankles to save time",
+      "Leave the legs hanging off the table during the move",
+      "Move and position the numb legs carefully by hand"
+    ],
+    "answer": 3,
+    "explanation": "Protect numb limbs after regional anesthesia.",
+    "optionRationales": [
+      "Incorrect: The patient can’t move them yet.",
+      "Incorrect: Pulling by the ankles is unsafe.",
+      "Incorrect: Hanging legs can be injured.",
+      "Correct: Numb legs can be injured without the patient knowing, so staff support and position them."
+    ],
+    "reference": "Fuller – Surgical Technology, postoperative care"
+  },
+  {
+    "id": "POS-Q-0171",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 1,
+    "stem": "A young child is moved after surgery. What is used?",
+    "options": [
+      "A parent carrying the child alone down the hall",
+      "An open adult stretcher with no side rails",
+      "A crib or stretcher with the rails raised",
+      "A wheelchair with the brakes off"
+    ],
+    "answer": 2,
+    "explanation": "Pediatric transport: rails up, warmth, monitoring as needed.",
+    "optionRationales": [
+      "Incorrect: Staff move the child safely; parents meet them per policy.",
+      "Incorrect: Rails prevent falls.",
+      "Correct: Children are moved in a crib or stretcher with rails up for safety.",
+      "Incorrect: A wheelchair isn’t used after general anesthesia."
+    ],
+    "reference": "Fuller – Surgical Technology, pediatric surgery"
+  },
+  {
+    "id": "POS-Q-0172",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 1,
+    "stem": "When should the stretcher brakes be released?",
+    "options": [
+      "As soon as the drapes are removed",
+      "Before the patient is moved onto it",
+      "While the patient is sliding across",
+      "Only when everyone is ready to move"
+    ],
+    "answer": 3,
+    "explanation": "Locked during transfer; unlocked only for transport.",
+    "optionRationales": [
+      "Incorrect: Drape removal isn’t the cue.",
+      "Incorrect: It must be locked during transfer.",
+      "Incorrect: Unlocked brakes during transfer risk a fall.",
+      "Correct: The stretcher stays locked during transfer and is unlocked only when ready to leave."
+    ],
+    "reference": "Fuller – Surgical Technology, transporting and transferring the patient"
+  },
+  {
+    "id": "POS-Q-0173",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 1,
+    "stem": "How are IV lines and bags handled during transport?",
+    "options": [
+      "Coiled loose on the patient’s chest",
+      "Secured, with the bag above the patient",
+      "Clamped and disconnected for the whole trip",
+      "Hung below the patient to save space"
+    ],
+    "answer": 1,
+    "explanation": "Secure lines; keep IV bags above the patient.",
+    "optionRationales": [
+      "Incorrect: Loose lines can catch.",
+      "Correct: IV bags hang above the patient and lines are secured so they don’t pull out.",
+      "Incorrect: Disconnecting isn’t routine.",
+      "Incorrect: Below the patient stops flow and can backflow."
+    ],
+    "reference": "Fuller – Surgical Technology, transporting and transferring the patient"
+  },
+  {
+    "id": "POS-Q-0174",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 3,
+    "stem": "After cervical spine surgery, how is the patient moved to the stretcher?",
+    "options": [
+      "By lifting the patient under the arms and sitting them up first to check",
+      "With the neck kept aligned, often in a collar, by log roll",
+      "By having the patient roll over by themselves onto the stretcher",
+      "By turning the head first, then the body, to check the incision"
+    ],
+    "answer": 1,
+    "explanation": "Maintain spinal precautions during transfer.",
+    "optionRationales": [
+      "Incorrect: Sitting up and lifting risks the repair.",
+      "Correct: Spinal alignment is maintained with neck support and coordinated movement.",
+      "Incorrect: The patient isn’t safe to roll alone.",
+      "Incorrect: Turning the head first twists the neck."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery"
+  },
+  {
+    "id": "POS-Q-0175",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 1,
+    "stem": "Why shouldn’t a patient be pulled across by the arms?",
+    "options": [
+      "It makes the patient wake up too soon",
+      "It can injure the shoulders and nerves",
+      "It is too slow for a busy schedule",
+      "It makes the drapes fall off the patient"
+    ],
+    "answer": 1,
+    "explanation": "Use a lateral transfer device and enough staff.",
+    "optionRationales": [
+      "Incorrect: Wake-up isn’t the issue.",
+      "Correct: Pulling on limbs can injure joints and the brachial plexus; use a sheet or slider.",
+      "Incorrect: Speed isn’t the issue.",
+      "Incorrect: Drapes are already off."
+    ],
+    "reference": "Fuller – Surgical Technology, transporting and transferring the patient"
+  },
+  {
+    "id": "POS-Q-0176",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 2,
+    "stem": "Before transport with a portable oxygen tank, what should be checked?",
+    "options": [
+      "That the tank is painted the correct color",
+      "That the tank is empty, for safety in the elevator",
+      "That the tank is laid flat under the mattress",
+      "That the tank has enough oxygen for the trip"
+    ],
+    "answer": 3,
+    "explanation": "Check the portable oxygen supply before every patient transport.",
+    "optionRationales": [
+      "Incorrect: Color identifies gas type but doesn’t show the amount.",
+      "Incorrect: An empty tank is useless.",
+      "Incorrect: Tanks are secured in a holder, not under the mattress.",
+      "Correct: The tank must have enough oxygen; check the gauge before leaving."
+    ],
+    "reference": "Fuller – Surgical Technology, transporting and transferring the patient"
+  },
+  {
+    "id": "POS-Q-0177",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 2,
+    "stem": "Once the patient is on the stretcher, what should be checked about drains and catheters?",
+    "options": [
+      "That they are still connected, not kinked and draining",
+      "That they are clamped for the trip to the PACU",
+      "That they have been emptied and removed",
+      "That they are hidden under the blanket and out of sight"
+    ],
+    "answer": 0,
+    "explanation": "Recheck all tubes and lines after every move.",
+    "optionRationales": [
+      "Correct: After transfer, tubes are checked for kinks, disconnection and drainage.",
+      "Incorrect: Clamping isn’t routine.",
+      "Incorrect: Drains stay in place.",
+      "Incorrect: Hidden tubes can kink unseen."
+    ],
+    "reference": "Fuller – Surgical Technology, drains"
+  },
+  {
+    "id": "POS-Q-0178",
+    "category": "postop",
+    "subtopic": "I.C.7",
+    "difficulty": 1,
+    "stem": "Before the stretcher goes through doorways, where should the patient’s arms be?",
+    "options": [
+      "Tucked under the metal stretcher frame",
+      "Stretched out above the patient’s head",
+      "Hanging over the side rails",
+      "Inside the rails, on the stretcher"
+    ],
+    "answer": 3,
+    "explanation": "Keep limbs inside the stretcher during transport.",
+    "optionRationales": [
+      "Incorrect: Under the frame isn’t possible or safe.",
+      "Incorrect: Arms above the head are unsafe.",
+      "Incorrect: Hanging arms can be injured.",
+      "Correct: Arms inside the rails can’t be caught in doors or walls."
+    ],
+    "reference": "Fuller – Surgical Technology, transporting and transferring the patient"
   }
 ]
