@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 580" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title id="t">OR fire safety</title>
+  <desc id="d">The fire triangle: ignition sources (ESU, laser, light cable), fuel (drapes, wet alcohol prep, so let the prep dry) and oxidizers (oxygen and nitrous oxide; nitrous oxide supports combustion). Take away any one side and a fire can't start. RACE: Rescue, Alarm, Confine, Extinguish. PASS for the extinguisher: Pull, Aim at the base, Squeeze, Sweep. Fire on the field: stop the gas, remove burning items, extinguish, assess. Airway fire: stop the gas, remove the ET tube, saline into the airway, ventilate. Electrical fire: CO2 (Class C) extinguisher, never water.</desc>
+  <defs>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <text x="30" y="36" font-size="22" font-weight="700" fill="#0f172a">Fire safety: the triangle, RACE and PASS</text>
+
+  <!-- ===== Fire triangle ===== -->
+  <rect x="15" y="55" width="530" height="310" rx="16" fill="#f8fafc" stroke="#cbd5e1"/>
+  <path d="M272 75 L372 250 L172 250 Z" fill="#fff7ed"/>
+  <line x1="272" y1="75" x2="172" y2="250" stroke="#ea580c" stroke-width="7" stroke-linecap="round"/>
+  <line x1="272" y1="75" x2="372" y2="250" stroke="#2563eb" stroke-width="7" stroke-linecap="round"/>
+  <line x1="172" y1="250" x2="372" y2="250" stroke="#a16207" stroke-width="7" stroke-linecap="round"/>
+  <path d="M272 228 C246 228 238 206 248 188 C252 200 260 202 262 196 C258 180 266 164 280 154 C278 172 300 182 298 206 C296 220 286 228 272 228 Z" fill="#fdba74" stroke="#ea580c" stroke-width="1.5"/>
+
+  <rect x="25" y="115" width="140" height="100" rx="12" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="40" y="140" font-size="13.5" font-weight="700" letter-spacing="1" fill="#c2410c">IGNITION</text>
+  <text x="40" y="164" font-size="14.5" fill="#334155">ESU, laser,</text>
+  <text x="40" y="185" font-size="14.5" fill="#334155">light cable</text>
+
+  <rect x="390" y="115" width="145" height="100" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="404" y="140" font-size="13.5" font-weight="700" letter-spacing="1" fill="#1d4ed8">OXIDIZER</text>
+  <text x="404" y="164" font-size="14.5" fill="#334155">O₂, N₂O</text>
+  <text x="404" y="185" font-size="14.5" fill="#334155">(N₂O supports</text>
+  <text x="404" y="205" font-size="14.5" fill="#334155">combustion)</text>
+
+  <rect x="162" y="264" width="220" height="70" rx="12" fill="#ffffff" stroke="#a16207" stroke-width="1.5"/>
+  <text x="177" y="288" font-size="13.5" font-weight="700" letter-spacing="1" fill="#a16207">FUEL</text>
+  <text x="177" y="309" font-size="14.5" fill="#334155">Drapes, wet alcohol prep</text>
+  <text x="177" y="328" font-size="14.5" font-weight="700" fill="#334155">→ let the prep dry</text>
+
+  <text x="280" y="355" font-size="14" font-style="italic" fill="#475569" text-anchor="middle">Take away any one side and a fire can't start</text>
+
+  <!-- ===== RACE ===== -->
+  <rect x="560" y="55" width="235" height="310" rx="16" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="580" y="88" font-size="20" font-weight="700" fill="#0f172a">RACE</text>
+  <g font-size="16" font-weight="700" fill="#fff" text-anchor="middle">
+    <circle cx="598" cy="130" r="18" fill="#b91c1c"/><text x="598" y="136">R</text>
+    <circle cx="598" cy="188" r="18" fill="#b91c1c"/><text x="598" y="194">A</text>
+    <circle cx="598" cy="246" r="18" fill="#b91c1c"/><text x="598" y="252">C</text>
+    <circle cx="598" cy="304" r="18" fill="#b91c1c"/><text x="598" y="310">E</text>
+  </g>
+  <g font-size="16" font-weight="600" fill="#0f172a">
+    <text x="628" y="136">Rescue</text>
+    <text x="628" y="194">Alarm</text>
+    <text x="628" y="252">Confine</text>
+    <text x="628" y="310">Extinguish</text>
+  </g>
+
+  <!-- ===== PASS ===== -->
+  <rect x="810" y="55" width="235" height="310" rx="16" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="830" y="88" font-size="20" font-weight="700" fill="#0f172a">PASS</text>
+  <text x="890" y="88" font-size="13.5" fill="#475569">(extinguisher)</text>
+  <g font-size="16" font-weight="700" fill="#fff" text-anchor="middle">
+    <circle cx="848" cy="130" r="18" fill="#1d4ed8"/><text x="848" y="136">P</text>
+    <circle cx="848" cy="188" r="18" fill="#1d4ed8"/><text x="848" y="194">A</text>
+    <circle cx="848" cy="246" r="18" fill="#1d4ed8"/><text x="848" y="252">S</text>
+    <circle cx="848" cy="304" r="18" fill="#1d4ed8"/><text x="848" y="310">S</text>
+  </g>
+  <g font-size="16" font-weight="600" fill="#0f172a">
+    <text x="878" y="136">Pull</text>
+    <text x="878" y="194">Aim at the base</text>
+    <text x="878" y="252">Squeeze</text>
+    <text x="878" y="310">Sweep</text>
+  </g>
+
+  <!-- ===== Sequences ===== -->
+  <text x="30" y="404" font-size="15.5" font-weight="700" fill="#0f172a">Fire on the field</text>
+  <text x="30" y="474" font-size="15.5" font-weight="700" fill="#0f172a">Airway fire</text>
+  <g font-size="14.5" font-weight="600" fill="#0f172a" text-anchor="middle">
+    <rect x="230" y="380" width="140" height="36" rx="10" fill="#fff7ed" stroke="#fdba74"/><text x="300" y="403">Stop the gas</text>
+    <rect x="402" y="380" width="200" height="36" rx="10" fill="#fff7ed" stroke="#fdba74"/><text x="502" y="403">Remove burning items</text>
+    <rect x="634" y="380" width="130" height="36" rx="10" fill="#fff7ed" stroke="#fdba74"/><text x="699" y="403">Extinguish</text>
+    <rect x="796" y="380" width="110" height="36" rx="10" fill="#fff7ed" stroke="#fdba74"/><text x="851" y="403">Assess</text>
+    <rect x="230" y="450" width="140" height="36" rx="10" fill="#fff7ed" stroke="#fdba74"/><text x="300" y="473">Stop the gas</text>
+    <rect x="402" y="450" width="190" height="36" rx="10" fill="#fff7ed" stroke="#fdba74"/><text x="497" y="473">Remove the ET tube</text>
+    <rect x="624" y="450" width="200" height="36" rx="10" fill="#fff7ed" stroke="#fdba74"/><text x="724" y="473">Saline into the airway</text>
+    <rect x="856" y="450" width="120" height="36" rx="10" fill="#fff7ed" stroke="#fdba74"/><text x="916" y="473">Ventilate</text>
+  </g>
+  <g stroke="#475569" stroke-width="2.5" marker-end="url(#ag)">
+    <line x1="372" y1="398" x2="398" y2="398"/>
+    <line x1="604" y1="398" x2="630" y2="398"/>
+    <line x1="766" y1="398" x2="792" y2="398"/>
+    <line x1="372" y1="468" x2="398" y2="468"/>
+    <line x1="594" y1="468" x2="620" y2="468"/>
+    <line x1="826" y1="468" x2="852" y2="468"/>
+  </g>
+
+  <rect x="15" y="510" width="1030" height="50" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="530" y="541" font-size="15" fill="#334155" text-anchor="middle"><tspan font-weight="700">Electrical fire:</tspan> CO₂ (Class C) extinguisher, never water</text>
+</svg>

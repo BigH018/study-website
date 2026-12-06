@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 545" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title id="t">Spinal vs epidural anesthesia</title>
+  <desc id="d">A side view of the lower spinal canal, with the back of the patient on the left and the vertebral bodies L1 to L5 on the right. The spinal cord ends around L1 to L2, with nerve roots continuing below. The epidural space lies outside the dura; the subarachnoid space inside it holds CSF. An epidural needle stops in the epidural space and a catheter is threaded there. A spinal needle, placed below L2, passes through the dura into the subarachnoid space. Spinal: fast; causes hypotension from the sympathetic block; a CSF leak can cause a post-spinal headache, treated with a blood patch. Epidural: outside the dura, often by catheter; slower; allows continuous dosing, as in labor. For both, the patient sits or lies on the side with the back curved forward.</desc>
+
+  <text x="30" y="36" font-size="22" font-weight="700" fill="#0f172a">Spinal vs epidural: where the drug goes</text>
+  <text x="30" y="90" font-size="13.5" font-style="italic" fill="#64748b">Back of the patient:</text>
+  <text x="30" y="108" font-size="13.5" font-style="italic" fill="#64748b">needles enter here</text>
+
+  <!-- Canal -->
+  <rect x="260" y="70" width="40" height="380" fill="#fef3c7"/>
+  <rect x="520" y="70" width="40" height="380" fill="#fef3c7"/>
+  <rect x="300" y="70" width="220" height="380" fill="#dbeafe"/>
+  <g stroke="#475569" stroke-width="4"><line x1="300" y1="70" x2="300" y2="450"/><line x1="520" y1="70" x2="520" y2="450"/></g>
+  <g stroke="#94a3b8" stroke-width="1.5"><line x1="260" y1="70" x2="260" y2="450"/><line x1="560" y1="70" x2="560" y2="450"/></g>
+  <!-- Cord and nerve roots -->
+  <g stroke="#db2777" stroke-width="1.5" fill="none">
+    <path d="M392 150 Q388 300 380 450"/>
+    <path d="M402 156 Q398 300 396 450"/>
+    <path d="M410 160 L411 450"/>
+    <path d="M418 156 Q422 300 426 450"/>
+    <path d="M428 150 Q432 300 442 450"/>
+  </g>
+  <path d="M375 70 L445 70 L445 135 Q440 150 410 160 Q380 150 375 135 Z" fill="#fbcfe8" stroke="#db2777" stroke-width="1.5"/>
+
+  <!-- Vertebral bodies -->
+  <g fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5">
+    <rect x="580" y="92" width="70" height="56" rx="10"/>
+    <rect x="580" y="162" width="70" height="56" rx="10"/>
+    <rect x="580" y="232" width="70" height="56" rx="10"/>
+    <rect x="580" y="302" width="70" height="56" rx="10"/>
+    <rect x="580" y="372" width="70" height="56" rx="10"/>
+  </g>
+  <g font-size="15" font-weight="700" fill="#334155" text-anchor="middle">
+    <text x="615" y="125">L1</text><text x="615" y="195">L2</text><text x="615" y="265">L3</text><text x="615" y="335">L4</text><text x="615" y="405">L5</text>
+  </g>
+  <text x="615" y="470" font-size="13" fill="#64748b" text-anchor="middle">Vertebral bodies</text>
+
+  <!-- Epidural needle + catheter -->
+  <rect x="95" y="216" width="20" height="18" rx="4" fill="#cbd5e1" stroke="#64748b"/>
+  <line x1="115" y1="225" x2="290" y2="225" stroke="#475569" stroke-width="4"/>
+  <path d="M290 225 Q282 195 280 150" fill="none" stroke="#ea580c" stroke-width="3"/>
+  <text x="30" y="180" font-size="14.5" font-weight="700" fill="#0f172a">Epidural needle</text>
+  <text x="30" y="199" font-size="13.5" fill="#c2410c">+ catheter (orange)</text>
+
+  <!-- Spinal needle -->
+  <rect x="95" y="356" width="20" height="18" rx="4" fill="#cbd5e1" stroke="#64748b"/>
+  <line x1="115" y1="365" x2="345" y2="365" stroke="#475569" stroke-width="3"/>
+  <text x="30" y="330" font-size="14.5" font-weight="700" fill="#0f172a">Spinal needle</text>
+  <text x="30" y="349" font-size="13.5" fill="#334155">through the dura</text>
+
+  <!-- Legend -->
+  <g font-size="13.5" fill="#334155">
+    <rect x="30" y="482" width="16" height="16" rx="3" fill="#fef3c7" stroke="#b45309"/>
+    <text x="54" y="495">Epidural space: outside the dura</text>
+    <line x1="330" y1="482" x2="330" y2="498" stroke="#475569" stroke-width="4"/>
+    <text x="344" y="495">Dura</text>
+    <rect x="30" y="508" width="16" height="16" rx="3" fill="#dbeafe" stroke="#2563eb"/>
+    <text x="54" y="521">Subarachnoid space (CSF)</text>
+    <rect x="322" y="508" width="16" height="16" rx="3" fill="#fbcfe8" stroke="#db2777"/>
+    <text x="344" y="521">Spinal cord (ends ~L1–L2), then nerve roots</text>
+  </g>
+
+  <!-- Cards -->
+  <rect x="680" y="70" width="365" height="185" rx="16" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="700" y="98" font-size="18" font-weight="700" fill="#0f172a">Spinal</text>
+  <g font-size="14.5" fill="#334155">
+    <text x="700" y="124">Into the subarachnoid space (CSF),</text>
+    <text x="700" y="145">below L2</text>
+    <text x="700" y="170">• Fast</text>
+    <text x="700" y="193">• Hypotension (sympathetic block)</text>
+    <text x="700" y="216">• Post-spinal headache: CSF leak</text>
+    <text x="713" y="237">→ blood patch</text>
+  </g>
+  <rect x="680" y="270" width="365" height="120" rx="16" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="700" y="298" font-size="18" font-weight="700" fill="#0f172a">Epidural</text>
+  <g font-size="14.5" fill="#334155">
+    <text x="700" y="324">Outside the dura, often by catheter</text>
+    <text x="700" y="349">• Slower</text>
+    <text x="700" y="372">• Continuous dosing (labor)</text>
+  </g>
+  <rect x="680" y="405" width="365" height="65" rx="16" fill="#f8fafc" stroke="#cbd5e1"/>
+  <g font-size="14.5" fill="#334155">
+    <text x="700" y="430"><tspan font-weight="700">Position for both:</tspan> sitting or lateral,</text>
+    <text x="700" y="452">back curved forward</text>
+  </g>
+</svg>

@@ -33,6 +33,8 @@
 
 ### Spaulding classification
 
+![Spaulding classification: critical, semicritical and noncritical items, what they touch and the minimum processing](svg/spaulding.svg)
+
 | Class | Contact | Minimum processing | Examples |
 |---|---|---|---|
 | **Critical** | Sterile tissue, vascular system | **Sterilization** | Surgical instruments, laparoscopes, implants |

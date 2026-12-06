@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 440" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title id="t">Quantitative blood loss</title>
+  <desc id="d">Quantitative blood loss adds three parts. Sponges: wet weight minus dry weight in grams is about the blood in mL, because 1 g is about 1 mL; for example 900 g wet minus 200 g dry is 700 mL. Suction: canister volume minus the irrigation used; for example 1,200 mL minus 700 mL of irrigation is 500 mL. Then add soaked drapes and pads; in a cesarean, amniotic fluid is suctioned separately before the placenta. Total about 700 plus 500, 1,200 mL. The circulator totals it from the scrub's information and keeps a running total so blood can be replaced in time. Visual estimates often underestimate, and irrigation used is reported so it can be subtracted from suction.</desc>
+
+  <text x="30" y="36" font-size="22" font-weight="700" fill="#0f172a">Quantitative blood loss (QBL): measure, don't guess</text>
+
+  <!-- Sponges -->
+  <g transform="translate(15 60)">
+    <rect width="320" height="250" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+    <rect x="125" y="28" width="70" height="22" rx="4" fill="#fecaca" stroke="#dc2626" stroke-width="1.5"/>
+    <rect x="105" y="50" width="110" height="10" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1.2"/>
+    <path d="M120 60 L200 60 L212 108 L108 108 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+    <rect x="133" y="74" width="54" height="22" rx="4" fill="#ffffff" stroke="#64748b"/>
+    <text x="160" y="90" font-size="13" font-weight="700" fill="#334155" text-anchor="middle">g</text>
+    <text x="160" y="140" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle">Sponges</text>
+    <text x="160" y="166" font-size="14.5" fill="#334155" text-anchor="middle">Wet weight − dry weight</text>
+    <text x="160" y="187" font-size="14.5" fill="#334155" text-anchor="middle">(grams) ≈ mL, as 1 g = 1 mL</text>
+    <rect x="16" y="200" width="288" height="30" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="160" y="220" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="middle">900 g − 200 g = 700 mL</text>
+  </g>
+  <text x="352" y="190" font-size="30" font-weight="700" fill="#475569" text-anchor="middle">+</text>
+
+  <!-- Suction -->
+  <g transform="translate(370 60)">
+    <rect width="320" height="250" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+    <rect x="135" y="26" width="50" height="84" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+    <path d="M135 62 L185 62 L185 102 Q185 110 177 110 L143 110 Q135 110 135 102 Z" fill="#fecaca" stroke="#dc2626" stroke-width="1.2"/>
+    <rect x="131" y="18" width="58" height="12" rx="3" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+    <text x="160" y="140" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle">Suction</text>
+    <text x="160" y="166" font-size="14.5" fill="#334155" text-anchor="middle">Canister volume</text>
+    <text x="160" y="187" font-size="14.5" fill="#334155" text-anchor="middle">− irrigation used</text>
+    <rect x="16" y="200" width="288" height="30" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="160" y="220" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="middle">1,200 mL − 700 mL = 500 mL</text>
+  </g>
+  <text x="707" y="190" font-size="30" font-weight="700" fill="#475569" text-anchor="middle">+</text>
+
+  <!-- The rest -->
+  <g transform="translate(725 60)">
+    <rect width="320" height="250" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+    <path d="M110 34 Q135 26 160 34 Q185 42 210 34 L210 104 Q185 112 160 104 Q135 96 110 104 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+    <ellipse cx="150" cy="66" rx="22" ry="14" fill="#fecaca" stroke="#dc2626" stroke-width="1.2"/>
+    <ellipse cx="180" cy="80" rx="12" ry="9" fill="#fecaca" stroke="#dc2626" stroke-width="1.2"/>
+    <text x="160" y="140" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle">Add the rest</text>
+    <text x="160" y="166" font-size="14.5" fill="#334155" text-anchor="middle">Soaked drapes and pads</text>
+    <text x="160" y="195" font-size="14.5" fill="#334155" text-anchor="middle"><tspan font-weight="700">Cesarean:</tspan> suction amniotic</text>
+    <text x="160" y="216" font-size="14.5" fill="#334155" text-anchor="middle">fluid separately, before</text>
+    <text x="160" y="237" font-size="14.5" fill="#334155" text-anchor="middle">the placenta</text>
+  </g>
+
+  <rect x="15" y="318" width="1030" height="50" rx="14" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="530" y="350" font-size="19" font-weight="700" fill="#0f172a" text-anchor="middle">Total QBL ≈ 700 + 500 = 1,200 mL</text>
+
+  <g font-size="14.5" fill="#334155" text-anchor="middle">
+    <text x="530" y="398">The circulator totals it from the scrub's information and keeps a running total, so blood can be replaced in time.</text>
+    <text x="530" y="420">Visual estimates often underestimate. Report irrigation used so it can be subtracted from suction.</text>
+  </g>
+</svg>

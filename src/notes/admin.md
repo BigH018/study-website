@@ -30,6 +30,8 @@
 
 ## 3. Workplace hazards
 
+![Fire safety: the fire triangle with OR examples, RACE, PASS, and what to do for a fire on the field or in the airway](svg/fire-safety.svg)
+
 | Hazard | Protection |
 |---|---|
 | **Fire** | Fire triangle (ignition, fuel, oxidizer); RACE and PASS |
@@ -41,6 +43,8 @@
 | **Radiation** | **ALARA**: less **time**, more **distance** (≥ 6 ft unshielded), **shielding** (lead apron, thyroid shield) |
 | **Waste anesthetic gases** | **Scavenging system** |
 | **Lifting** | Lift devices and good body mechanics |
+
+![Radiation safety, ALARA: less time, more distance (at least 6 ft from an unshielded source), shielding (lead apron and thyroid shield)](svg/radiation-alara.svg)
 
 [Quiz me on hazards](#/practice?cat=admin&sub=II.A.5)
 

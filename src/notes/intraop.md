@@ -223,6 +223,8 @@
 
 ## 8. Sutures, needles and staplers
 
+![Suture sizes from 10-0 to #2, needle anatomy and where to load the needle holder, and needle point shapes](svg/needles-sutures.svg)
+
 ### Suture size and properties
 
 - **USP size:** more zeros = finer (**6-0 < 2-0 < 0 < #1 < #2**). Microsurgery 9-0 to 10-0; fascia 0 to #1.

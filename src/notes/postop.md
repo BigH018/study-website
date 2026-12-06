@@ -34,6 +34,8 @@ Report to the **surgeon and circulator**, and make sure it is **documented**.
 
 ## 3. Medications, solutions and blood loss
 
+![Quantitative blood loss: sponges (wet minus dry weight) plus suction (canister minus irrigation) plus soaked drapes, with a worked example](svg/qbl.svg)
+
 - **Medications on the field:** amount received − amount left = amount used; the scrub reports it and the **circulator documents** it.
   - **Local anesthetic** totals matter (**maximum safe dose**). **Heparinized saline** and **contrast** (kidneys, allergy) are drugs too.
 - **Irrigation used** is reported so it can be subtracted from suction.
@@ -70,6 +72,8 @@ Report to the **surgeon and circulator**, and make sure it is **documented**.
 - **Needlestick:** wash with **soap and water**, **report immediately**.
 
 ### Waste
+
+![Where OR waste goes: red bag, sharps container, hazardous drug container, linen bag, regular waste and suction fluid](svg/waste-sorting.svg)
 
 | Item | Where it goes |
 |---|---|

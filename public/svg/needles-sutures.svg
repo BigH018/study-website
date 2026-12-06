@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 555" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title id="t">Suture sizes and surgical needles</title>
+  <desc id="d">Top: USP suture sizes from finest to thickest, 10-0, 9-0, 6-0, 2-0, 0, #1, #2; more zeros means finer. Microsurgery uses 9-0 to 10-0; fascia 0 to #1. Left: a curved needle with the swage (where the suture is attached), the body and the point. The needle holder grips it at the tip of the jaws, about one-third of the way from the swage. Right: point shapes in cross-section, with the inner curve on top. Taper (round body) for soft tissue such as bowel and vessels. Conventional cutting has its cutting edge on the inner curve, for tough tissue. Reverse cutting has its edge on the outer curve, for skin. Bottom: blunt needles for friable tissue such as liver and kidney, with fewer needlesticks; tapercut for dense tissue such as tendon and calcified vessels; spatula for the eye. Swaged needles are atraumatic; pop-off needles release with a controlled tug; straight (Keith) needles are used by hand.</desc>
+
+  <text x="30" y="36" font-size="22" font-weight="700" fill="#0f172a">Sutures and needles</text>
+
+  <!-- Sizes -->
+  <rect x="15" y="55" width="1030" height="120" rx="16" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="35" y="84" font-size="16" font-weight="700" fill="#0f172a">USP suture size: more zeros = finer</text>
+  <g fill="#334155">
+    <circle cx="110" cy="120" r="2.5"/><circle cx="190" cy="120" r="3.5"/><circle cx="290" cy="120" r="5"/>
+    <circle cx="400" cy="120" r="8"/><circle cx="510" cy="120" r="11"/><circle cx="620" cy="120" r="14"/><circle cx="730" cy="120" r="17"/>
+  </g>
+  <g font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="middle">
+    <text x="110" y="162">10-0</text><text x="190" y="162">9-0</text><text x="290" y="162">6-0</text>
+    <text x="400" y="162">2-0</text><text x="510" y="162">0</text><text x="620" y="162">#1</text><text x="730" y="162">#2</text>
+  </g>
+  <g font-size="14.5" fill="#334155">
+    <text x="800" y="112"><tspan font-weight="700">Microsurgery:</tspan> 9-0 to 10-0</text>
+    <text x="800" y="136"><tspan font-weight="700">Fascia:</tspan> 0 to #1</text>
+    <text x="800" y="160" font-size="13" font-style="italic" fill="#64748b">(dots not to scale)</text>
+  </g>
+
+  <!-- Needle anatomy -->
+  <rect x="15" y="190" width="515" height="260" rx="16" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="35" y="217" font-size="16" font-weight="700" fill="#0f172a">Needle anatomy</text>
+  <path d="M190 395 C178 420 150 432 110 436" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+  <path d="M190 395 A110 110 0 0 1 410 395" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="190" cy="395" r="6" fill="#334155"/>
+  <line x1="238.5" y1="288.5" x2="205.5" y2="231.3" stroke="#64748b" stroke-width="7" stroke-linecap="round"/>
+  <line x1="251.5" y1="311" x2="238.5" y2="288.5" stroke="#334155" stroke-width="10" stroke-linecap="round"/>
+  <g font-size="14.5" fill="#334155">
+    <text x="35" y="262" font-weight="700" fill="#0f172a">Needle holder:</text>
+    <text x="35" y="282">1/3 from the swage,</text>
+    <text x="35" y="302">at the tip of the jaws</text>
+    <text x="35" y="375" font-weight="700" fill="#0f172a">Swage</text>
+    <text x="35" y="394">(suture attached)</text>
+    <text x="386" y="300" font-weight="700" fill="#0f172a">Body</text>
+    <text x="422" y="400" font-weight="700" fill="#0f172a">Point</text>
+  </g>
+
+  <!-- Point shapes -->
+  <rect x="545" y="190" width="500" height="260" rx="16" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="565" y="217" font-size="16" font-weight="700" fill="#0f172a">Point shapes, in cross-section</text>
+  <g font-size="12.5" font-style="italic" fill="#64748b" text-anchor="middle">
+    <text x="628" y="252">inner curve</text><text x="795" y="252">inner curve</text><text x="962" y="252">inner curve</text>
+    <text x="628" y="338">outer curve</text><text x="795" y="338">outer curve</text><text x="962" y="338">outer curve</text>
+  </g>
+  <g fill="#e2e8f0" stroke="#334155" stroke-width="2">
+    <circle cx="628" cy="292" r="22"/>
+    <path d="M795 268 L820 312 L770 312 Z"/>
+    <path d="M937 272 L987 272 L962 316 Z"/>
+  </g>
+  <g font-size="14.5" fill="#334155" text-anchor="middle">
+    <text x="628" y="372" font-weight="700" fill="#0f172a">Taper (round)</text>
+    <text x="628" y="394">Soft tissue:</text>
+    <text x="628" y="414">bowel, vessels</text>
+    <text x="795" y="372" font-weight="700" fill="#0f172a">Conventional cutting</text>
+    <text x="795" y="394">Edge on the inner</text>
+    <text x="795" y="414">curve: tough tissue</text>
+    <text x="962" y="372" font-weight="700" fill="#0f172a">Reverse cutting</text>
+    <text x="962" y="394">Edge on the outer</text>
+    <text x="962" y="414">curve: skin</text>
+  </g>
+
+  <rect x="15" y="465" width="1030" height="75" rx="16" fill="#f8fafc" stroke="#cbd5e1"/>
+  <g font-size="14" fill="#334155">
+    <text x="35" y="495"><tspan font-weight="700">Blunt:</tspan> friable tissue (liver, kidney), fewer needlesticks · <tspan font-weight="700">Tapercut:</tspan> dense tissue (tendon, calcified vessels) · <tspan font-weight="700">Spatula:</tspan> eye</text>
+    <text x="35" y="520"><tspan font-weight="700">Swaged</tspan> = atraumatic · <tspan font-weight="700">Pop-off</tspan> = controlled release with a tug · <tspan font-weight="700">Straight (Keith)</tspan> needles are used by hand</text>
+  </g>
+</svg>

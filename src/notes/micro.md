@@ -111,6 +111,8 @@ Crystal violet → iodine → alcohol decolorizer → **safranin** counterstain.
 
 ## 4. Wound healing
 
+![Wound healing by first, second and third intention, and the three phases of healing](svg/wound-healing.svg)
+
 | Phase | When (approx.) | What happens |
 |---|---|---|
 | **Inflammatory** | Days 1–5 | Hemostasis, white cells clean up; mild redness, warmth and swelling are **normal** |

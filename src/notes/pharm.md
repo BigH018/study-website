@@ -26,6 +26,8 @@
 
 ## 2. Types of anesthesia
 
+![Spinal vs epidural: where each needle ends in the spinal canal, with the key facts for each](svg/spinal-epidural.svg)
+
 | Type | How | Notes |
 |---|---|---|
 | **General** | Unconscious; reflexes lost | Airway: **ETT** or **LMA** (sits above the larynx) |
@@ -56,6 +58,8 @@
 [Quiz me on drugs and solutions](#/practice?cat=pharm&sub=III.C.1.c)
 
 ## 4. Weights, measures and conversions
+
+![Dose math: percent to mg/mL, milligrams given, maximum mL, and the epinephrine strengths](svg/dose-math.svg)
 
 | Conversion | Value |
 |---|---|

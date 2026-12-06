@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 515" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title id="t">Wound healing</title>
+  <desc id="d">Three ways a wound heals, each drawn as a cross-section of skin. First intention: the edges are brought together at surgery, as in a sutured clean incision. Second intention: the wound is left open to fill with granulation tissue from the base, as in a packed pilonidal cyst wound. Third intention: the wound is left open and closed later (delayed primary closure), as in a contaminated trauma wound. Below, the phases of healing: inflammatory, days 1 to 5, with hemostasis and white cells cleaning up; proliferative, day 5 to week 3, with fibroblasts making collagen and granulation tissue; maturation or remodeling, week 3 to 1 to 2 years, as collagen reorganizes. Mild redness, warmth and swelling in the first days are normal, and a scar reaches only about 70 to 80% of the original strength.</desc>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <text x="30" y="36" font-size="22" font-weight="700" fill="#0f172a">Wound healing: three intentions, three phases</text>
+
+  <!-- First intention -->
+  <g transform="translate(15 55)">
+    <rect width="335" height="260" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="20" y="30" font-size="17" font-weight="700" fill="#0f172a">First intention</text>
+    <rect x="20" y="70" width="295" height="20" fill="#f5d0b0"/>
+    <rect x="20" y="90" width="295" height="55" fill="#fef3c7"/>
+    <rect x="20" y="70" width="295" height="75" fill="none" stroke="#d6a77a"/>
+    <line x1="167" y1="70" x2="167" y2="140" stroke="#92400e" stroke-width="2"/>
+    <path d="M167 60 Q150 60 152 74 L156 118 Q167 128 178 118 L182 74 Q184 60 167 60" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+    <circle cx="167" cy="60" r="3" fill="#1d4ed8"/>
+    <text x="20" y="190" font-size="14.5" fill="#334155">Edges brought together</text>
+    <text x="20" y="211" font-size="14.5" fill="#334155">at surgery</text>
+    <text x="20" y="242" font-size="14.5" fill="#334155"><tspan font-weight="700">e.g.</tspan> sutured clean incision</text>
+  </g>
+
+  <!-- Second intention -->
+  <g transform="translate(362 55)">
+    <rect width="335" height="260" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="20" y="30" font-size="17" font-weight="700" fill="#0f172a">Second intention</text>
+    <rect x="20" y="70" width="295" height="20" fill="#f5d0b0"/>
+    <rect x="20" y="90" width="295" height="55" fill="#fef3c7"/>
+    <rect x="20" y="70" width="295" height="75" fill="none" stroke="#d6a77a"/>
+    <path d="M122 70 L212 70 L190 140 L144 140 Z" fill="#ffffff" stroke="#d6a77a"/>
+    <path d="M137 122 Q147 112 157 120 Q167 110 177 120 Q187 112 196 122 L190 140 L144 140 Z" fill="#fca5a5" stroke="#dc2626"/>
+    <line x1="167" y1="106" x2="167" y2="80" stroke="#b91c1c" stroke-width="2.5" marker-end="url(#ar)"/>
+    <text x="20" y="190" font-size="14.5" fill="#334155">Left open to fill with granulation</text>
+    <text x="20" y="211" font-size="14.5" fill="#334155">tissue from the base</text>
+    <text x="20" y="242" font-size="14.5" fill="#334155"><tspan font-weight="700">e.g.</tspan> packed pilonidal cyst wound</text>
+  </g>
+
+  <!-- Third intention -->
+  <g transform="translate(709 55)">
+    <rect width="335" height="260" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="20" y="30" font-size="17" font-weight="700" fill="#0f172a">Third intention</text>
+    <rect x="20" y="70" width="295" height="20" fill="#f5d0b0"/>
+    <rect x="20" y="90" width="295" height="55" fill="#fef3c7"/>
+    <rect x="20" y="70" width="295" height="75" fill="none" stroke="#d6a77a"/>
+    <path d="M52 70 L128 70 L110 135 L70 135 Z" fill="#ffffff" stroke="#d6a77a"/>
+    <line x1="250" y1="70" x2="250" y2="140" stroke="#92400e" stroke-width="2"/>
+    <path d="M250 60 Q233 60 235 74 L239 118 Q250 128 261 118 L265 74 Q267 60 250 60" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+    <circle cx="250" cy="60" r="3" fill="#1d4ed8"/>
+    <line x1="140" y1="52" x2="212" y2="52" stroke="#475569" stroke-width="2.5" marker-end="url(#ag)"/>
+    <text x="90" y="164" font-size="13" font-style="italic" fill="#64748b" text-anchor="middle">left open</text>
+    <text x="250" y="164" font-size="13" font-style="italic" fill="#64748b" text-anchor="middle">closed later</text>
+    <text x="20" y="190" font-size="14.5" fill="#334155">Left open, closed later</text>
+    <text x="20" y="211" font-size="14.5" fill="#334155">(delayed primary closure)</text>
+    <text x="20" y="242" font-size="14.5" fill="#334155"><tspan font-weight="700">e.g.</tspan> contaminated trauma wound</text>
+  </g>
+
+  <!-- Phases -->
+  <text x="30" y="346" font-size="16" font-weight="700" fill="#0f172a">Phases of healing</text>
+  <rect x="30" y="358" width="270" height="38" rx="8" fill="#fecaca" stroke="#f87171"/>
+  <rect x="300" y="358" width="340" height="38" rx="8" fill="#fde68a" stroke="#f59e0b"/>
+  <rect x="640" y="358" width="390" height="38" rx="8" fill="#bbf7d0" stroke="#4ade80"/>
+  <g font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">
+    <text x="165" y="382">Inflammatory</text>
+    <text x="470" y="382">Proliferative</text>
+    <text x="835" y="382">Maturation (remodeling)</text>
+  </g>
+  <g font-size="14.5" fill="#334155">
+    <text x="42" y="420" font-weight="700">Days 1–5</text>
+    <text x="42" y="441">Hemostasis; white cells clean up</text>
+    <text x="312" y="420" font-weight="700">Day 5 – week 3</text>
+    <text x="312" y="441">Fibroblasts → collagen; granulation</text>
+    <text x="652" y="420" font-weight="700">Week 3 – 1–2 years</text>
+    <text x="652" y="441">Collagen reorganizes</text>
+  </g>
+  <g font-size="14.5" fill="#334155" text-anchor="middle">
+    <text x="530" y="478">Mild redness, warmth and swelling in the first days are normal.</text>
+    <text x="530" y="500">A scar reaches only ~70–80% of the original strength.</text>
+  </g>
+</svg>
