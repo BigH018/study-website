@@ -4034,5 +4034,1369 @@
       "Correct: Arms inside the rails can’t be caught in doors or walls."
     ],
     "reference": "Fuller – Surgical Technology, transporting and transferring the patient"
+  },
+  {
+    "id": "POS-Q-0179",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "difficulty": 2,
+    "stem": "Where do disposable trocars and their sharp obturators go after a laparoscopic case?",
+    "options": [
+      "Into a puncture-resistant sharps container",
+      "Into the red bag with the soiled drapes",
+      "Back into the instrument tray for reprocessing",
+      "Into the regular trash with the paper wrappers"
+    ],
+    "answer": 0,
+    "explanation": "Anything that can puncture skin goes into a sharps container.",
+    "optionRationales": [
+      "Correct: Sharp disposable obturators can cause puncture injuries and go into a sharps container.",
+      "Incorrect: Red bags aren’t puncture-resistant.",
+      "Incorrect: Disposable trocars aren’t reprocessed.",
+      "Incorrect: Regular trash isn’t puncture-resistant."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard"
+  },
+  {
+    "id": "POS-Q-0180",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "difficulty": 2,
+    "stem": "After an orthopedic case, used Kirschner wires and guide wires are left. How are they disposed of?",
+    "options": [
+      "Bent in half by hand and put in the regular trash bag",
+      "Left on the back table for the cleaning staff",
+      "Wrapped in a towel and put in the linen bag",
+      "In a sharps container, with care for their length"
+    ],
+    "answer": 3,
+    "explanation": "Wires, pins and needles are sharps; dispose of them at the point of use.",
+    "optionRationales": [
+      "Incorrect: Bending by hand risks injury, and trash isn’t safe.",
+      "Incorrect: Leaving sharps for others is unsafe.",
+      "Incorrect: Sharps in linen injure laundry staff.",
+      "Correct: Wires are sharps; long ones may need a larger container or careful placement."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard"
+  },
+  {
+    "id": "POS-Q-0181",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "difficulty": 2,
+    "stem": "How are used linear cutting stapler reloads that contain a knife disposed of?",
+    "options": [
+      "In the linen hamper",
+      "In a sharps container",
+      "In the regular trash bin",
+      "In the recycling bin"
+    ],
+    "answer": 1,
+    "explanation": "Treat stapler cartridges and reloads with blades as sharps.",
+    "optionRationales": [
+      "Incorrect: Linen staff could be injured.",
+      "Correct: Reloads with blades and staples are sharps.",
+      "Incorrect: Regular trash isn’t puncture-resistant.",
+      "Incorrect: They aren’t recyclable."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard"
+  },
+  {
+    "id": "POS-Q-0182",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "difficulty": 2,
+    "stem": "Where should a disposable needle-tip electrosurgical electrode be discarded?",
+    "options": [
+      "With the reusable pencils",
+      "In the sharps container",
+      "In the regular trash can",
+      "In the kick bucket liner"
+    ],
+    "answer": 1,
+    "explanation": "Electrode tips that can puncture are disposed of as sharps.",
+    "optionRationales": [
+      "Incorrect: Disposable tips aren’t reprocessed.",
+      "Correct: Needle-tip electrodes can puncture skin, so they are sharps.",
+      "Incorrect: Regular trash risks injury.",
+      "Incorrect: Kick buckets are for sponges."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard"
+  },
+  {
+    "id": "POS-Q-0183",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "difficulty": 1,
+    "stem": "At the end of the case, how does the scrub start clearing sharps from the field?",
+    "options": [
+      "By asking the circulator to pick sharps off the field",
+      "By leaving the sharps until the room has been cleaned",
+      "By rolling everything up together in the drapes at the same time",
+      "By collecting every sharp before breaking down the setup"
+    ],
+    "answer": 3,
+    "explanation": "The person who used or managed the sharps disposes of them.",
+    "optionRationales": [
+      "Incorrect: The scrub handles field sharps.",
+      "Incorrect: Sharps are cleared first.",
+      "Incorrect: Rolling sharps in drapes injures others.",
+      "Correct: The scrub collects all sharps first, so none are hidden in drapes or linen."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard"
+  },
+  {
+    "id": "POS-Q-0184",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "difficulty": 1,
+    "stem": "What should never be done when putting sharps into a sharps container?",
+    "options": [
+      "Drop the sharp in, point first and carefully",
+      "Use an instrument to place a loose sharp",
+      "Check the fill line before adding the sharp",
+      "Reach into the container with the hand"
+    ],
+    "answer": 3,
+    "explanation": "Never reach into a sharps container; drop sharps in carefully.",
+    "optionRationales": [
+      "Incorrect: Dropping in carefully is correct.",
+      "Incorrect: Using an instrument is safer.",
+      "Incorrect: Checking the fill line is correct.",
+      "Correct: Reaching into a sharps container risks needlesticks."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard"
+  },
+  {
+    "id": "POS-Q-0185",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "difficulty": 2,
+    "stem": "How is a magnetic needle counter handled at the end of a case?",
+    "options": [
+      "Left open on the Mayo stand so that the circulator can check it",
+      "Opened and emptied by hand into the regular trash",
+      "Rinsed under the tap and returned to the back table",
+      "Closed securely, then placed whole into a sharps container"
+    ],
+    "answer": 3,
+    "explanation": "Close needle counters and dispose of them as sharps.",
+    "optionRationales": [
+      "Incorrect: An open counter is a hazard.",
+      "Incorrect: Emptying by hand causes needlesticks.",
+      "Incorrect: Disposable counters aren’t reused.",
+      "Correct: A closed counter keeps the needles contained and goes into the sharps container."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard"
+  },
+  {
+    "id": "POS-Q-0186",
+    "category": "postop",
+    "subtopic": "I.C.8",
+    "difficulty": 2,
+    "stem": "A safety scalpel with a retractable blade has been used. What is done before disposal?",
+    "options": [
+      "Leave the blade extended so it can be seen clearly inside the container",
+      "Activate the safety feature, then put it in the sharps container",
+      "Remove the blade by hand and put it in the trash",
+      "Return it to the tray to be sharpened and reused"
+    ],
+    "answer": 1,
+    "explanation": "Use and activate safety-engineered devices as designed.",
+    "optionRationales": [
+      "Incorrect: An exposed blade is a hazard.",
+      "Correct: Engaging the safety shield protects staff during disposal.",
+      "Incorrect: Removing by hand defeats the safety design.",
+      "Incorrect: Safety scalpels are disposable."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard"
+  },
+  {
+    "id": "POS-Q-0187",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "difficulty": 2,
+    "stem": "Tissue that isn’t sent to pathology, such as placenta per policy, needs disposal. How is it handled?",
+    "options": [
+      "As pathological waste, per facility policy",
+      "Down the drain in the decontamination sink",
+      "In the regular trash with the wrappers",
+      "In the recycling bin with the blue wrap"
+    ],
+    "answer": 0,
+    "explanation": "Pathological waste follows its own disposal stream.",
+    "optionRationales": [
+      "Correct: Human tissue is pathological waste, usually incinerated.",
+      "Incorrect: It isn’t put down drains.",
+      "Incorrect: It isn’t regular trash.",
+      "Incorrect: It isn’t recyclable."
+    ],
+    "reference": "EPA and state regulated medical waste rules"
+  },
+  {
+    "id": "POS-Q-0188",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "difficulty": 3,
+    "stem": "A partly used vial of medication is left at the end of the case. Where should it go?",
+    "options": [
+      "Down the sink, flushed with plenty of running water",
+      "Into the pharmaceutical waste container per policy",
+      "Into the regular trash with the paper wrappers",
+      "Into the red biohazard bag with bloody sponges"
+    ],
+    "answer": 1,
+    "explanation": "Segregate pharmaceutical waste per policy.",
+    "optionRationales": [
+      "Incorrect: Drugs shouldn’t be poured down drains.",
+      "Correct: Unused drugs go into pharmaceutical waste so they don’t enter water or general waste.",
+      "Incorrect: Drugs aren’t put in regular trash.",
+      "Incorrect: Red bags are for biohazardous waste."
+    ],
+    "reference": "EPA hazardous pharmaceutical waste rules"
+  },
+  {
+    "id": "POS-Q-0189",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "difficulty": 1,
+    "stem": "What can often be recycled after a case, if the facility has a program?",
+    "options": [
+      "Used sharps from the needle counter",
+      "Blood-soaked sponges from the kick bucket liner",
+      "Specimen containers with formalin in them",
+      "Clean blue sterilization wrap and paper packaging"
+    ],
+    "answer": 3,
+    "explanation": "Recycle clean packaging where programs exist.",
+    "optionRationales": [
+      "Incorrect: Sharps go in sharps containers.",
+      "Incorrect: Bloody items are regulated waste.",
+      "Incorrect: Formalin is a hazardous chemical.",
+      "Correct: Clean wrap and packaging are often recyclable."
+    ],
+    "reference": "AORN Guidelines, environmental responsibility"
+  },
+  {
+    "id": "POS-Q-0190",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "difficulty": 3,
+    "stem": "Waste from a case with a radioactive seed or tracer needs disposal. What applies?",
+    "options": [
+      "Red bag waste, like any other blood-stained item",
+      "Normal trash, since the dose is very small",
+      "Radiation safety procedures set by the facility",
+      "The specimen bag, sent along to pathology"
+    ],
+    "answer": 2,
+    "explanation": "Follow radiation safety for seeds and tracers.",
+    "optionRationales": [
+      "Incorrect: Red bags aren’t the radiation stream.",
+      "Incorrect: Small doses still follow rules.",
+      "Correct: Radioactive materials are handled and disposed of under radiation safety rules.",
+      "Incorrect: Only the specimen goes to pathology, with labeling."
+    ],
+    "reference": "AORN Guidelines, radiation safety"
+  },
+  {
+    "id": "POS-Q-0191",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "difficulty": 3,
+    "stem": "Many facilities color-code waste containers. Which pairing is commonly used?",
+    "options": [
+      "Red for biohazard, yellow for trace chemotherapy, black for hazardous drugs",
+      "Blue for biohazard, red for recycling, green for sharps",
+      "Red for recycling, yellow for paper waste, black for all the regular trash",
+      "All waste goes in one black container in every OR"
+    ],
+    "answer": 0,
+    "explanation": "Know your facility’s waste streams and colors.",
+    "optionRationales": [
+      "Correct: Common schemes: red (regulated medical), yellow (trace chemo), black (RCRA hazardous pharmaceutical); check local policy.",
+      "Incorrect: That isn’t a common scheme.",
+      "Incorrect: Red isn’t used for recycling.",
+      "Incorrect: Waste is segregated."
+    ],
+    "reference": "EPA and state regulated medical waste rules"
+  },
+  {
+    "id": "POS-Q-0192",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "difficulty": 1,
+    "stem": "What should staff do after handling and bagging waste?",
+    "options": [
+      "Keep the same gloves on for the next case",
+      "Wash the gloved hands and keep the gloves on",
+      "Wipe the gloves on the scrub top and continue",
+      "Remove gloves and perform hand hygiene"
+    ],
+    "answer": 3,
+    "explanation": "Remove gloves and perform hand hygiene after every waste-handling task.",
+    "optionRationales": [
+      "Incorrect: Gloves are changed between tasks.",
+      "Incorrect: Gloves aren’t washed and reused.",
+      "Incorrect: Wiping contaminates attire.",
+      "Correct: Hand hygiene after glove removal prevents spreading contamination."
+    ],
+    "reference": "CDC, hand hygiene"
+  },
+  {
+    "id": "POS-Q-0193",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "difficulty": 2,
+    "stem": "How is leftover formalin from specimen work disposed of?",
+    "options": [
+      "In the red bag with bloody drapes",
+      "Down the scrub sink with running water",
+      "In the regular trash with the paper",
+      "As hazardous chemical waste per policy"
+    ],
+    "answer": 3,
+    "explanation": "Formaldehyde: chemical waste stream, spill kit available.",
+    "optionRationales": [
+      "Incorrect: It isn’t regulated medical waste.",
+      "Incorrect: It isn’t poured down drains.",
+      "Incorrect: It isn’t regular trash.",
+      "Correct: Formalin is a hazardous chemical with specific disposal rules."
+    ],
+    "reference": "OSHA formaldehyde standard"
+  },
+  {
+    "id": "POS-Q-0194",
+    "category": "postop",
+    "subtopic": "I.C.9",
+    "difficulty": 2,
+    "stem": "Why should staff not press down on full waste bags with their hands?",
+    "options": [
+      "It breaks the plastic, so the bags can’t be recycled",
+      "Hidden sharps or fluids can injure or splash them",
+      "It makes the bags too heavy for the carts to move",
+      "It is slower than tying the bags off loosely"
+    ],
+    "answer": 1,
+    "explanation": "Never compress waste by hand; close bags without squeezing them.",
+    "optionRationales": [
+      "Incorrect: Recycling isn’t the issue.",
+      "Correct: Compressing waste risks needlesticks and splashes.",
+      "Incorrect: Weight isn’t the main issue.",
+      "Incorrect: Safety is the issue, not speed."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard"
+  },
+  {
+    "id": "POS-Q-0195",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "difficulty": 1,
+    "stem": "What is the main purpose of a case debrief?",
+    "options": [
+      "To bill the patient for the supplies that were used",
+      "To plan the surgeon’s schedule for the next week",
+      "To learn what went well and what could be improved",
+      "To decide who was to blame for any problems"
+    ],
+    "answer": 2,
+    "explanation": "Debriefs support learning and quality improvement.",
+    "optionRationales": [
+      "Incorrect: Billing isn’t the purpose.",
+      "Incorrect: Scheduling isn’t the purpose.",
+      "Correct: Debriefs identify successes and problems to improve future care.",
+      "Incorrect: Debriefs aren’t for blame."
+    ],
+    "reference": "World Health Organization, Surgical Safety Checklist"
+  },
+  {
+    "id": "POS-Q-0196",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "difficulty": 2,
+    "stem": "Why should a debrief be non-punitive?",
+    "options": [
+      "So team members feel safe to speak up about problems",
+      "So the debrief doesn’t have to be documented",
+      "So that only the surgeon needs to say anything at all",
+      "So the team can finish it as quickly as possible"
+    ],
+    "answer": 0,
+    "explanation": "Psychological safety improves reporting and patient safety.",
+    "optionRationales": [
+      "Correct: A just, blame-free culture encourages reporting of issues and near misses.",
+      "Incorrect: Documentation still matters.",
+      "Incorrect: Everyone should speak.",
+      "Incorrect: Speed isn’t the reason."
+    ],
+    "reference": "AORN Guidelines, patient safety"
+  },
+  {
+    "id": "POS-Q-0197",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "difficulty": 2,
+    "stem": "Who usually leads the debrief?",
+    "options": [
+      "The surgeon or circulator, with all members taking part",
+      "The newest staff member, to help them learn",
+      "The patient, once they are awake in the PACU",
+      "No one, since debriefs are optional in the OR suite"
+    ],
+    "answer": 0,
+    "explanation": "All team members participate in the debrief.",
+    "optionRationales": [
+      "Correct: A designated leader guides it, but every team member contributes.",
+      "Incorrect: Any member may contribute, but leadership is designated.",
+      "Incorrect: The patient isn’t involved.",
+      "Incorrect: Debriefs are part of safety practice."
+    ],
+    "reference": "World Health Organization, Surgical Safety Checklist"
+  },
+  {
+    "id": "POS-Q-0198",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "difficulty": 3,
+    "stem": "During the case, a wrong drug was almost given but caught in time. What should happen at the debrief?",
+    "options": [
+      "Wait to see whether it happens again before reporting",
+      "Discuss it and file a near-miss report so the cause can be fixed",
+      "Blame the person who almost gave it and move on",
+      "Say nothing, since no harm actually reached the patient this time"
+    ],
+    "answer": 1,
+    "explanation": "Report near misses through the facility’s event reporting system.",
+    "optionRationales": [
+      "Incorrect: Waiting risks a real error.",
+      "Correct: Near misses are reported because they reveal system problems before harm occurs.",
+      "Incorrect: Blame discourages reporting.",
+      "Incorrect: No-harm events still need reporting."
+    ],
+    "reference": "AORN Guidelines, patient safety"
+  },
+  {
+    "id": "POS-Q-0199",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "difficulty": 3,
+    "stem": "Which item may be confirmed at the end of the case so the record is accurate?",
+    "options": [
+      "The total cost of the instruments used",
+      "The surgeon’s preferred music",
+      "The surgical wound classification",
+      "The patient’s home phone number"
+    ],
+    "answer": 2,
+    "explanation": "Confirm wound classification at the end of the procedure.",
+    "optionRationales": [
+      "Incorrect: Cost isn’t a debrief item.",
+      "Incorrect: Music isn’t a debrief item.",
+      "Correct: Wound class is confirmed at the end, since it can change during the case and affects infection surveillance.",
+      "Incorrect: Contact details aren’t debrief items."
+    ],
+    "reference": "AORN Guidelines, perioperative documentation"
+  },
+  {
+    "id": "POS-Q-0200",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "difficulty": 2,
+    "stem": "Why is it confirmed at the debrief that implants have been documented?",
+    "options": [
+      "So the surgeon can choose them again next time",
+      "So the patient can return them if unhappy",
+      "So they can be traced if there is a recall",
+      "So the vendor can bill the hospital twice"
+    ],
+    "answer": 2,
+    "explanation": "Confirm implant documentation before the patient leaves.",
+    "optionRationales": [
+      "Incorrect: Preference isn’t the reason.",
+      "Incorrect: Implants aren’t returned.",
+      "Correct: Implant records (type, lot, serial) allow tracking and recall.",
+      "Incorrect: Billing twice isn’t a purpose."
+    ],
+    "reference": "AORN Guidelines, implants"
+  },
+  {
+    "id": "POS-Q-0201",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "difficulty": 2,
+    "stem": "Which structured tool is often used to hand off information about the patient?",
+    "options": [
+      "ABCDE (airway, breathing, circulation, disability, exposure)",
+      "PASS (pull, aim, squeeze, sweep)",
+      "RACE (rescue, alarm, confine, extinguish)",
+      "SBAR (situation, background, assessment, recommendation)"
+    ],
+    "answer": 3,
+    "explanation": "Use structured handoff tools such as SBAR.",
+    "optionRationales": [
+      "Incorrect: ABCD is an emergency assessment sequence.",
+      "Incorrect: PASS is for fire extinguishers.",
+      "Incorrect: RACE is for fire response.",
+      "Correct: SBAR organizes handoff communication."
+    ],
+    "reference": "The Joint Commission, handoff communication"
+  },
+  {
+    "id": "POS-Q-0202",
+    "category": "postop",
+    "subtopic": "I.C.10",
+    "difficulty": 1,
+    "stem": "What happens to the issues raised at debriefs?",
+    "options": [
+      "They are used to improve processes",
+      "They are only told to the patient",
+      "They are kept secret from managers",
+      "They are forgotten after the case"
+    ],
+    "answer": 0,
+    "explanation": "Issues raised at debriefs drive continuous quality improvement.",
+    "optionRationales": [
+      "Correct: Debrief findings feed into quality improvement.",
+      "Incorrect: They aren’t mainly for the patient.",
+      "Incorrect: They are shared appropriately.",
+      "Incorrect: Forgetting them wastes the learning."
+    ],
+    "reference": "AORN Guidelines, patient safety"
+  },
+  {
+    "id": "POS-Q-0203",
+    "category": "postop",
+    "subtopic": "I.C.11",
+    "difficulty": 1,
+    "stem": "In turnover cleaning, which surface is usually cleaned last?",
+    "options": [
+      "The IV poles",
+      "The overhead lights",
+      "The OR table",
+      "The floor"
+    ],
+    "answer": 3,
+    "explanation": "Clean high to low, clean to dirty, floor last.",
+    "optionRationales": [
+      "Incorrect: Poles are cleaned before the floor.",
+      "Incorrect: Lights are cleaned before the floor.",
+      "Incorrect: The table is cleaned before the floor.",
+      "Correct: Cleaning top to bottom ends with the floor, which collects what falls."
+    ],
+    "reference": "AORN Guidelines, environmental cleaning"
+  },
+  {
+    "id": "POS-Q-0204",
+    "category": "postop",
+    "subtopic": "I.C.11",
+    "difficulty": 2,
+    "stem": "Which parts of the OR table need cleaning at turnover?",
+    "options": [
+      "The mattress, straps, attachments and frame",
+      "Only the parts with blood on them",
+      "Only the top of the mattress pad",
+      "Only the foot section of the OR table"
+    ],
+    "answer": 0,
+    "explanation": "Clean the whole OR table, including straps and accessories.",
+    "optionRationales": [
+      "Correct: All surfaces of the table that may be contaminated, including straps and frame, are cleaned.",
+      "Incorrect: Unseen contamination matters too.",
+      "Incorrect: More than the top is contaminated.",
+      "Incorrect: The whole table is cleaned."
+    ],
+    "reference": "AORN Guidelines, environmental cleaning"
+  },
+  {
+    "id": "POS-Q-0205",
+    "category": "postop",
+    "subtopic": "I.C.11",
+    "difficulty": 1,
+    "stem": "When are the surgical light handles and arms cleaned?",
+    "options": [
+      "Only once a month by engineers",
+      "Only when a bulb is changed",
+      "At turnover, as high-touch surfaces",
+      "Never, since they are above the field"
+    ],
+    "answer": 2,
+    "explanation": "Clean high-touch surfaces between every case.",
+    "optionRationales": [
+      "Incorrect: Monthly is too rare.",
+      "Incorrect: Bulb changes aren’t a cleaning schedule.",
+      "Correct: Lights are touched often and are cleaned between cases.",
+      "Incorrect: They are touched and contaminated."
+    ],
+    "reference": "AORN Guidelines, environmental cleaning"
+  },
+  {
+    "id": "POS-Q-0206",
+    "category": "postop",
+    "subtopic": "I.C.11",
+    "difficulty": 1,
+    "stem": "What is removed from the room before surfaces are cleaned?",
+    "options": [
+      "Trash, linen and soiled items",
+      "The OR table and the overhead lights",
+      "All of the clean supplies",
+      "The anesthesia machine"
+    ],
+    "answer": 0,
+    "explanation": "Remove waste and linen first, then clean and disinfect surfaces.",
+    "optionRationales": [
+      "Correct: Removing waste first lets surfaces be cleaned properly.",
+      "Incorrect: Fixed equipment stays and is cleaned.",
+      "Incorrect: Clean supplies are protected, not removed.",
+      "Incorrect: The machine stays and is cleaned."
+    ],
+    "reference": "AORN Guidelines, environmental cleaning"
+  },
+  {
+    "id": "POS-Q-0207",
+    "category": "postop",
+    "subtopic": "I.C.11",
+    "difficulty": 1,
+    "stem": "During turnover, blood is found splashed on a wall. What should be done?",
+    "options": [
+      "Paint over it before the next case",
+      "Spot-clean it with a disinfectant",
+      "Leave it for the yearly wall wash",
+      "Cover it with a sterile towel"
+    ],
+    "answer": 1,
+    "explanation": "Spot-clean walls and doors with disinfectant whenever they are soiled.",
+    "optionRationales": [
+      "Incorrect: Painting isn’t cleaning.",
+      "Correct: Visible soil on walls is cleaned at once.",
+      "Incorrect: Visible blood isn’t left.",
+      "Incorrect: Covering doesn’t clean it."
+    ],
+    "reference": "AORN Guidelines, environmental cleaning"
+  },
+  {
+    "id": "POS-Q-0208",
+    "category": "postop",
+    "subtopic": "I.C.11",
+    "difficulty": 1,
+    "stem": "While the floor is wet after mopping, what should be done?",
+    "options": [
+      "Open the doors to dry it fast",
+      "Put out a wet floor sign",
+      "Cover it with paper drapes",
+      "Leave it to dry without warning"
+    ],
+    "answer": 1,
+    "explanation": "Prevent slips and falls by posting wet floor signs while floors dry.",
+    "optionRationales": [
+      "Incorrect: Open doors upset air pressure.",
+      "Correct: Warning signs prevent slips.",
+      "Incorrect: Drapes on the floor are a slip hazard.",
+      "Incorrect: Unmarked wet floors cause falls."
+    ],
+    "reference": "AORN Guidelines, environmental cleaning"
+  },
+  {
+    "id": "POS-Q-0209",
+    "category": "postop",
+    "subtopic": "I.C.12",
+    "difficulty": 1,
+    "stem": "Before a portable fluid collection unit is docked, what is done with its tubing?",
+    "options": [
+      "It is cut off close to the unit",
+      "It is rinsed in the scrub sink first",
+      "It is disconnected and the ports are capped",
+      "It is left open and dripping onto the floor"
+    ],
+    "answer": 2,
+    "explanation": "Close and cap the suction system before moving or docking it.",
+    "optionRationales": [
+      "Incorrect: Tubing is disconnected, not cut.",
+      "Incorrect: Tubing isn’t rinsed in scrub sinks.",
+      "Correct: Capping closed ports stops leaks during transport and docking.",
+      "Incorrect: Open tubing leaks."
+    ],
+    "reference": "Manufacturer instructions, fluid management systems"
+  },
+  {
+    "id": "POS-Q-0210",
+    "category": "postop",
+    "subtopic": "I.C.12",
+    "difficulty": 2,
+    "stem": "What does the docking station usually do for the unit?",
+    "options": [
+      "Sterilizes it so it can be used on the sterile field",
+      "Weighs the fluid to calculate the surgeon’s fee",
+      "Empties it into the drain and runs a cleaning cycle",
+      "Freezes the fluid so it can be thrown away as ice"
+    ],
+    "answer": 2,
+    "explanation": "Closed suction docking: drain, rinse, ready for the next case.",
+    "optionRationales": [
+      "Incorrect: Docking doesn’t sterilize.",
+      "Incorrect: It doesn’t calculate fees.",
+      "Correct: Docking stations drain the fluid and clean the unit, limiting staff exposure.",
+      "Incorrect: It doesn’t freeze fluid."
+    ],
+    "reference": "Manufacturer instructions, fluid management systems"
+  },
+  {
+    "id": "POS-Q-0211",
+    "category": "postop",
+    "subtopic": "I.C.12",
+    "difficulty": 1,
+    "stem": "When is the portable suction unit docked?",
+    "options": [
+      "After each case, per the maker’s instructions",
+      "Only when the unit starts to leak fluid",
+      "Only once a week, when it is completely full",
+      "Before the case, while the patient is in the room"
+    ],
+    "answer": 0,
+    "explanation": "Dock the portable suction unit after each case, per the IFU.",
+    "optionRationales": [
+      "Correct: Units are docked after each case so they are empty and clean.",
+      "Incorrect: Waiting for leaks is unsafe.",
+      "Incorrect: Weekly is too rare.",
+      "Incorrect: Docking happens after the case."
+    ],
+    "reference": "Manufacturer instructions, fluid management systems"
+  },
+  {
+    "id": "POS-Q-0212",
+    "category": "postop",
+    "subtopic": "I.C.12",
+    "difficulty": 2,
+    "stem": "How are the filters of a closed suction unit managed?",
+    "options": [
+      "Never changed, as they last forever",
+      "Removed so suction is stronger",
+      "Changed as the maker directs",
+      "Washed in the sink after each case"
+    ],
+    "answer": 2,
+    "explanation": "Follow the manufacturer’s IFU for suction filter replacement.",
+    "optionRationales": [
+      "Incorrect: Filters wear out.",
+      "Incorrect: Removing filters risks damage and contamination.",
+      "Correct: Filters protect the unit and are replaced per the IFU.",
+      "Incorrect: Washing isn’t the method."
+    ],
+    "reference": "Manufacturer instructions, fluid management systems"
+  },
+  {
+    "id": "POS-Q-0213",
+    "category": "postop",
+    "subtopic": "I.C.13",
+    "difficulty": 2,
+    "stem": "An implant was brought into the room but not opened. What happens to it?",
+    "options": [
+      "It is returned to implant inventory and the record updated",
+      "It is opened and used in the next case to save time and waste",
+      "It is given to the patient to keep after surgery",
+      "It is thrown away, since it has been in the OR"
+    ],
+    "answer": 0,
+    "explanation": "Track implants in and out of inventory with lot and serial numbers.",
+    "optionRationales": [
+      "Correct: Unopened, intact implants are returned to inventory with tracking updated.",
+      "Incorrect: Opening it wastes it.",
+      "Incorrect: Implants aren’t given to patients.",
+      "Incorrect: Intact implants aren’t discarded."
+    ],
+    "reference": "AORN Guidelines, implants"
+  },
+  {
+    "id": "POS-Q-0214",
+    "category": "postop",
+    "subtopic": "I.C.13",
+    "difficulty": 2,
+    "stem": "Unused medications are left in the room after the case. What happens to them?",
+    "options": [
+      "They are kept in the scrub’s locker for the next case",
+      "They are poured down the sink at the end of the day",
+      "They are returned to the pharmacy or medication system per policy",
+      "They are put on the supply shelf alongside the sterile supply items"
+    ],
+    "answer": 2,
+    "explanation": "Medications follow pharmacy return processes.",
+    "optionRationales": [
+      "Incorrect: Personal storage isn’t allowed.",
+      "Incorrect: Unopened drugs are returned, not wasted.",
+      "Correct: Medications are returned through pharmacy processes for control and tracking.",
+      "Incorrect: Supply shelves aren’t for drugs."
+    ],
+    "reference": "AORN Guidelines, medication safety"
+  },
+  {
+    "id": "POS-Q-0215",
+    "category": "postop",
+    "subtopic": "I.C.13",
+    "difficulty": 3,
+    "stem": "A unit of blood was brought to the OR but not used. What should happen?",
+    "options": [
+      "Hang it anyway so it isn’t wasted at all",
+      "Keep it in the OR fridge for the next patient who needs it",
+      "Throw it away with the red bag waste",
+      "Return it to the blood bank within its time limit"
+    ],
+    "answer": 3,
+    "explanation": "Return unused blood products to the blood bank promptly.",
+    "optionRationales": [
+      "Incorrect: Blood is only given when needed.",
+      "Incorrect: OR fridges aren’t approved blood storage.",
+      "Incorrect: It may be usable if returned in time.",
+      "Correct: Unused blood is returned promptly so the blood bank can keep it if it was stored correctly."
+    ],
+    "reference": "AABB, blood product handling"
+  },
+  {
+    "id": "POS-Q-0216",
+    "category": "postop",
+    "subtopic": "I.C.13",
+    "difficulty": 2,
+    "stem": "Specialty equipment such as a laser is no longer needed. How is it returned?",
+    "options": [
+      "Left in the room until it is needed again",
+      "Pushed into the corridor with the cords trailing on the floor",
+      "Cleaned, cords coiled loosely, and stored in its place",
+      "Stored with its cords wrapped tightly around it"
+    ],
+    "answer": 2,
+    "explanation": "Clean and store specialty equipment properly.",
+    "optionRationales": [
+      "Incorrect: Leaving it clutters the room.",
+      "Incorrect: Corridors aren’t storage, and cords are a trip hazard.",
+      "Correct: Clean, stored equipment with loosely coiled cords is ready and undamaged.",
+      "Incorrect: Tight wrapping damages cords and fibers."
+    ],
+    "reference": "Fuller – Surgical Technology, equipment care"
+  },
+  {
+    "id": "POS-Q-0217",
+    "category": "postop",
+    "subtopic": "I.C.14",
+    "difficulty": 2,
+    "stem": "How should anesthesia and monitor screens be cleaned?",
+    "options": [
+      "With a dry paper towel rubbed hard",
+      "With any spray cleaner, soaked onto the screen",
+      "With a product the screen maker approves",
+      "With bleach poured over the surface"
+    ],
+    "answer": 2,
+    "explanation": "Clean electronics with compatible products, per the IFU.",
+    "optionRationales": [
+      "Incorrect: Dry rubbing doesn’t disinfect and can scratch.",
+      "Incorrect: Spraying soaks into electronics.",
+      "Correct: Some products damage screens; use the approved disinfectant.",
+      "Incorrect: Bleach can damage screens."
+    ],
+    "reference": "AORN Guidelines, environmental cleaning"
+  },
+  {
+    "id": "POS-Q-0218",
+    "category": "postop",
+    "subtopic": "I.C.14",
+    "difficulty": 1,
+    "stem": "Which item is a high-touch surface wiped between cases?",
+    "options": [
+      "Ceiling vents",
+      "IV poles",
+      "Floor drains",
+      "Window glass"
+    ],
+    "answer": 1,
+    "explanation": "Focus turnover cleaning on high-touch surfaces.",
+    "optionRationales": [
+      "Incorrect: Vents are cleaned on a schedule.",
+      "Correct: IV poles are touched often by staff.",
+      "Incorrect: Drains aren’t high-touch.",
+      "Incorrect: Windows aren’t high-touch."
+    ],
+    "reference": "AORN Guidelines, environmental cleaning"
+  },
+  {
+    "id": "POS-Q-0219",
+    "category": "postop",
+    "subtopic": "I.C.14",
+    "difficulty": 1,
+    "stem": "Which items in the room are often missed but should be wiped?",
+    "options": [
+      "The outside of the building",
+      "Ceiling tiles and the air supply ducts above",
+      "Phones, door handles and light switches",
+      "The OR scheduling board"
+    ],
+    "answer": 2,
+    "explanation": "Include phones, handles and switches in cleaning.",
+    "optionRationales": [
+      "Incorrect: Outside isn’t part of the OR.",
+      "Incorrect: Ceiling tiles are cleaned on schedule.",
+      "Correct: Phones, handles and switches are touched often and carry organisms.",
+      "Incorrect: Boards are wiped but aren’t the most missed patient-area items."
+    ],
+    "reference": "AORN Guidelines, environmental cleaning"
+  },
+  {
+    "id": "POS-Q-0220",
+    "category": "postop",
+    "subtopic": "I.C.14",
+    "difficulty": 2,
+    "stem": "How are the eyepieces and handles of the operating microscope cleaned?",
+    "options": [
+      "With a scrub brush and enzymatic soap",
+      "With a wet towel that is dripping with disinfectant",
+      "With an approved wipe for those surfaces, per the IFU",
+      "With alcohol poured over the lenses"
+    ],
+    "answer": 2,
+    "explanation": "Follow the microscope manufacturer’s IFU for cleaning its parts.",
+    "optionRationales": [
+      "Incorrect: Brushes scratch.",
+      "Incorrect: Dripping fluid can enter optics.",
+      "Correct: Microscope parts need specific products; lenses use lens cleaner.",
+      "Incorrect: Alcohol can damage some lens coatings."
+    ],
+    "reference": "Fuller – Surgical Technology, equipment care"
+  },
+  {
+    "id": "POS-Q-0221",
+    "category": "postop",
+    "subtopic": "I.C.14",
+    "difficulty": 1,
+    "stem": "What should staff wear when wiping surfaces with disinfectant?",
+    "options": [
+      "A sterile gown and a pair of sterile gloves",
+      "A lead apron and thyroid shield",
+      "Gloves, as the product label directs",
+      "No PPE, since wipes are gentle"
+    ],
+    "answer": 2,
+    "explanation": "Wear PPE listed on the disinfectant label.",
+    "optionRationales": [
+      "Incorrect: Sterile attire isn’t needed.",
+      "Incorrect: Lead isn’t needed.",
+      "Correct: Disinfectants can irritate skin; the label lists required PPE.",
+      "Incorrect: Some products need gloves."
+    ],
+    "reference": "AORN Guidelines, environmental cleaning"
+  },
+  {
+    "id": "POS-Q-0222",
+    "category": "postop",
+    "subtopic": "I.C.15",
+    "difficulty": 2,
+    "stem": "Why is the headrest of a robotic surgeon’s console wiped between cases?",
+    "options": [
+      "It is used as a shelf for the instruments",
+      "It collects the smoke from the surgical site",
+      "It is part of the sterile field over the patient’s body",
+      "The surgeon’s face touches it throughout the case"
+    ],
+    "answer": 3,
+    "explanation": "Clean console contact points (headrest, hand controls) per IFU.",
+    "optionRationales": [
+      "Incorrect: It isn’t a shelf.",
+      "Incorrect: It doesn’t collect smoke.",
+      "Incorrect: The console is outside the sterile field.",
+      "Correct: Face-contact surfaces are wiped with an approved product."
+    ],
+    "reference": "Fuller – Surgical Technology, robotic surgery"
+  },
+  {
+    "id": "POS-Q-0223",
+    "category": "postop",
+    "subtopic": "I.C.15",
+    "difficulty": 2,
+    "stem": "Before wiping a console’s touchscreen, what is often done?",
+    "options": [
+      "Cover the screen with a sterile drape first",
+      "Lock it or use cleaning mode, so nothing is pressed by mistake",
+      "Turn the whole robot off and unplug it from the wall outlet first",
+      "Spray the disinfectant straight onto the screen"
+    ],
+    "answer": 1,
+    "explanation": "Use cleaning modes on touchscreens, per the IFU.",
+    "optionRationales": [
+      "Incorrect: A drape isn’t part of cleaning.",
+      "Correct: Locking the screen prevents unintended commands while cleaning.",
+      "Incorrect: Full shutdown isn’t usually required.",
+      "Incorrect: Spraying can enter the device."
+    ],
+    "reference": "Fuller – Surgical Technology, robotic surgery"
+  },
+  {
+    "id": "POS-Q-0224",
+    "category": "postop",
+    "subtopic": "I.C.15",
+    "difficulty": 1,
+    "stem": "When wiping a console, what should be avoided?",
+    "options": [
+      "Cleaning the hand controls",
+      "Wearing gloves while cleaning",
+      "Using any disinfectant wipe on it at all",
+      "Letting liquid run into vents or seams"
+    ],
+    "answer": 3,
+    "explanation": "Wipe, never soak, electronic equipment such as consoles and screens.",
+    "optionRationales": [
+      "Incorrect: Hand controls must be cleaned.",
+      "Incorrect: Gloves are appropriate.",
+      "Incorrect: Disinfectant wipes are used.",
+      "Correct: Liquid entering vents can damage electronics."
+    ],
+    "reference": "Fuller – Surgical Technology, equipment care"
+  },
+  {
+    "id": "POS-Q-0225",
+    "category": "postop",
+    "subtopic": "I.C.16",
+    "difficulty": 1,
+    "stem": "When resetting the room, what is checked on the ESU?",
+    "options": [
+      "That it is in place, plugged in and passes its self-test",
+      "That it is turned to its maximum power setting",
+      "That the return pad is already on the OR table",
+      "That the used pencil from the last case is still attached to it"
+    ],
+    "answer": 0,
+    "explanation": "Reset and test equipment before the next patient.",
+    "optionRationales": [
+      "Correct: Equipment is placed, connected and checked for the next case.",
+      "Incorrect: Settings are set for the case, not maximum.",
+      "Incorrect: Pads are placed on the patient during the case.",
+      "Incorrect: Used pencils are discarded."
+    ],
+    "reference": "Fuller – Surgical Technology, case preparation"
+  },
+  {
+    "id": "POS-Q-0226",
+    "category": "postop",
+    "subtopic": "I.C.16",
+    "difficulty": 1,
+    "stem": "Which items are put back on the OR table at reset?",
+    "options": [
+      "Opened sterile instrument trays",
+      "The previous patient’s chart",
+      "Used drapes from the last case",
+      "Arm boards and clean padding"
+    ],
+    "answer": 3,
+    "explanation": "Reset the OR table with clean arm boards and positioning equipment.",
+    "optionRationales": [
+      "Incorrect: Sterile trays are opened only for the next case.",
+      "Incorrect: Charts leave with the patient.",
+      "Incorrect: Used drapes are removed.",
+      "Correct: Clean positioning items are placed for the next case."
+    ],
+    "reference": "Fuller – Surgical Technology, case preparation"
+  },
+  {
+    "id": "POS-Q-0227",
+    "category": "postop",
+    "subtopic": "I.C.16",
+    "difficulty": 2,
+    "stem": "The next case is an infant. What might be done when resetting the room?",
+    "options": [
+      "Raise the room temperature and prepare warming devices",
+      "Lower the room temperature to keep the staff cool and comfortable",
+      "Set up adult-sized equipment only",
+      "Remove all warming devices from the room"
+    ],
+    "answer": 0,
+    "explanation": "Reset the environment for the next patient’s needs.",
+    "optionRationales": [
+      "Correct: Infants lose heat quickly, so the room is warmed in advance.",
+      "Incorrect: A cold room harms infants.",
+      "Incorrect: Pediatric equipment is needed.",
+      "Incorrect: Warming devices are needed."
+    ],
+    "reference": "Fuller – Surgical Technology, pediatric surgery"
+  },
+  {
+    "id": "POS-Q-0228",
+    "category": "postop",
+    "subtopic": "I.C.16",
+    "difficulty": 1,
+    "stem": "What is placed in the kick buckets during reset?",
+    "options": [
+      "Sterile water",
+      "New liners",
+      "Old sponges",
+      "Clean linen"
+    ],
+    "answer": 1,
+    "explanation": "Fresh kick bucket liners at every reset.",
+    "optionRationales": [
+      "Incorrect: Water isn’t placed in them.",
+      "Correct: Kick buckets get fresh liners for the next case.",
+      "Incorrect: Old sponges are removed.",
+      "Incorrect: Linen isn’t placed in kick buckets."
+    ],
+    "reference": "Fuller – Surgical Technology, case preparation"
+  },
+  {
+    "id": "POS-Q-0229",
+    "category": "postop",
+    "subtopic": "I.C.16",
+    "difficulty": 2,
+    "stem": "How does the team know how to set up the room for the next case?",
+    "options": [
+      "By copying the setup from the case that just finished",
+      "By leaving the room empty until the surgeon arrives",
+      "By asking the next patient what they would like to have in the room",
+      "By checking the next case’s preference card and schedule"
+    ],
+    "answer": 3,
+    "explanation": "Reset the room for the next scheduled procedure and surgeon.",
+    "optionRationales": [
+      "Incorrect: The next case may be very different.",
+      "Incorrect: Waiting delays the case.",
+      "Incorrect: Patients don’t choose equipment.",
+      "Correct: The schedule and preference card guide the equipment and supplies needed."
+    ],
+    "reference": "Fuller – Surgical Technology, case preparation"
+  },
+  {
+    "id": "POS-Q-0230",
+    "category": "postop",
+    "subtopic": "I.C.17",
+    "difficulty": 2,
+    "stem": "During an inventory check of implants, what is verified?",
+    "options": [
+      "Lot numbers, sizes and expiration dates",
+      "The surgeon’s favorite brand",
+      "The name of the sales representative who sold it",
+      "The color of the implant packaging"
+    ],
+    "answer": 0,
+    "explanation": "Implant inventory: lot, size, expiry, recalls.",
+    "optionRationales": [
+      "Correct: Implants are checked for expiry and tracked by lot for recalls.",
+      "Incorrect: Preference isn’t inventory.",
+      "Incorrect: Rep names aren’t part of inventory.",
+      "Incorrect: Packaging color isn’t a check."
+    ],
+    "reference": "AORN Guidelines, implants"
+  },
+  {
+    "id": "POS-Q-0231",
+    "category": "postop",
+    "subtopic": "I.C.17",
+    "difficulty": 3,
+    "stem": "A manufacturer recalls a certain lot of a sterile product. What should staff do?",
+    "options": [
+      "Wait until an item from the lot fails in a case",
+      "Use up that lot quickly before the recall date",
+      "Remove only the items in the main storeroom",
+      "Find and remove that lot from all storage areas"
+    ],
+    "answer": 3,
+    "explanation": "Act on product recalls promptly, checking every storage location.",
+    "optionRationales": [
+      "Incorrect: Waiting risks patient harm.",
+      "Incorrect: Recalled items aren’t used.",
+      "Incorrect: Every location must be checked.",
+      "Correct: All units of the recalled lot are located and removed from use."
+    ],
+    "reference": "AORN Guidelines, product recalls"
+  },
+  {
+    "id": "POS-Q-0232",
+    "category": "postop",
+    "subtopic": "I.C.17",
+    "difficulty": 1,
+    "stem": "How do many departments track sterile inventory?",
+    "options": [
+      "With barcode or software tracking systems",
+      "By counting only once a year",
+      "By guessing from empty shelves",
+      "By memory, as long as staff are experienced"
+    ],
+    "answer": 0,
+    "explanation": "Use systems to track inventory and par levels.",
+    "optionRationales": [
+      "Correct: Electronic systems track stock levels, expiry and use.",
+      "Incorrect: Yearly counts are too rare.",
+      "Incorrect: Guessing isn’t inventory.",
+      "Incorrect: Memory isn’t reliable."
+    ],
+    "reference": "AORN Guidelines, sterile storage"
+  },
+  {
+    "id": "POS-Q-0233",
+    "category": "postop",
+    "subtopic": "I.C.17",
+    "difficulty": 3,
+    "stem": "During inventory, sterile packs are found stored on top of a cabinet near the ceiling. What should be done?",
+    "options": [
+      "Leave them there, since they are safely out of everyone’s way",
+      "Check their integrity and move them to approved storage",
+      "Push them back further on top of the cabinet",
+      "Throw them all away without checking them"
+    ],
+    "answer": 1,
+    "explanation": "Store sterile items only in approved locations.",
+    "optionRationales": [
+      "Incorrect: That location is unsuitable.",
+      "Correct: Sterile items belong in approved storage away from ceilings and sprinklers; damaged ones are reprocessed.",
+      "Incorrect: Moving them further back doesn’t help.",
+      "Incorrect: Intact items may be relocated, not discarded."
+    ],
+    "reference": "AORN Guidelines, sterile storage"
+  },
+  {
+    "id": "POS-Q-0234",
+    "category": "postop",
+    "subtopic": "I.C.17",
+    "difficulty": 2,
+    "stem": "Why is temperature and humidity monitored in sterile storage areas?",
+    "options": [
+      "It is needed for the barcode scanners to work",
+      "Extremes can damage packaging and sterility",
+      "It controls the expiration date printed on items",
+      "It keeps staff comfortable while restocking"
+    ],
+    "answer": 1,
+    "explanation": "Monitor sterile storage conditions per policy.",
+    "optionRationales": [
+      "Incorrect: Scanners aren’t the reason.",
+      "Correct: Moisture and heat can compromise packaging and support microbial growth.",
+      "Incorrect: Printed dates don’t change.",
+      "Incorrect: Comfort isn’t the main reason."
+    ],
+    "reference": "AORN Guidelines, sterile storage"
+  },
+  {
+    "id": "POS-Q-0235",
+    "category": "postop",
+    "subtopic": "I.C.17",
+    "difficulty": 2,
+    "stem": "A sterile single-use item is found with a damaged package. What happens to it?",
+    "options": [
+      "It is taped closed and put back on the shelf",
+      "It is discarded or returned per policy, not reprocessed in-house",
+      "It is used carefully in the next case on the list",
+      "It is rewrapped and steam sterilized in the department for reuse"
+    ],
+    "answer": 1,
+    "explanation": "Damaged single-use items: discard or return; never in-house reprocessing.",
+    "optionRationales": [
+      "Incorrect: Tape doesn’t restore sterility.",
+      "Correct: Single-use items aren’t resterilized in-house; damaged ones are discarded or returned to the vendor.",
+      "Incorrect: Compromised items aren’t used.",
+      "Incorrect: In-house reprocessing isn’t allowed."
+    ],
+    "reference": "AORN Guidelines, sterile storage"
+  },
+  {
+    "id": "POS-Q-0236",
+    "category": "postop",
+    "subtopic": "I.C.18",
+    "difficulty": 3,
+    "stem": "Why are certain ORs stocked and ready at the end of the day for emergencies?",
+    "options": [
+      "So urgent cases at night can start without delay",
+      "So the rooms look full for visitors and managers",
+      "So supplies can be counted only once a week",
+      "So day staff don’t need to restock the next morning"
+    ],
+    "answer": 0,
+    "explanation": "Keep emergency-ready rooms stocked at all times.",
+    "optionRationales": [
+      "Correct: Ready rooms allow emergency cases to start quickly after hours.",
+      "Incorrect: Looks aren’t the reason.",
+      "Incorrect: Counting frequency isn’t the reason.",
+      "Incorrect: Morning restocking still happens."
+    ],
+    "reference": "Fuller – Surgical Technology, case preparation"
+  },
+  {
+    "id": "POS-Q-0237",
+    "category": "postop",
+    "subtopic": "I.C.18",
+    "difficulty": 1,
+    "stem": "What helps make sure every room is restocked the same way?",
+    "options": [
+      "A standard restock checklist",
+      "Whatever supplies happen to be left",
+      "The surgeon’s instructions",
+      "Each person’s own memory"
+    ],
+    "answer": 0,
+    "explanation": "Standardize restocking with checklists and par levels.",
+    "optionRationales": [
+      "Correct: Checklists standardize restocking.",
+      "Incorrect: Leftovers aren’t a standard.",
+      "Incorrect: Surgeons don’t direct general restocking.",
+      "Incorrect: Memory varies."
+    ],
+    "reference": "Fuller – Surgical Technology, supplies"
+  },
+  {
+    "id": "POS-Q-0238",
+    "category": "postop",
+    "subtopic": "I.C.18",
+    "difficulty": 2,
+    "stem": "At the end of the day, which equipment should be checked so the room is safe for an emergency?",
+    "options": [
+      "The music system is turned to low volume",
+      "The OR table is locked in its lowest position",
+      "The surgical lights are turned off at the wall",
+      "Suction and oxygen sources are working"
+    ],
+    "answer": 3,
+    "explanation": "Verify suction and oxygen readiness in every room.",
+    "optionRationales": [
+      "Incorrect: Music isn’t relevant.",
+      "Incorrect: Table position isn’t the safety check.",
+      "Incorrect: Lights must work but aren’t the key check here.",
+      "Correct: Working suction and oxygen are essential for any emergency case."
+    ],
+    "reference": "Fuller – Surgical Technology, case preparation"
+  },
+  {
+    "id": "POS-Q-0239",
+    "category": "postop",
+    "subtopic": "I.C.18",
+    "difficulty": 1,
+    "stem": "After the room is cleaned and restocked at the end of the day, what is often done with the doors?",
+    "options": [
+      "They are removed",
+      "They are taped shut",
+      "They are kept closed",
+      "They are propped open"
+    ],
+    "answer": 2,
+    "explanation": "Keep clean, ready rooms closed to protect them from dust and traffic.",
+    "optionRationales": [
+      "Incorrect: Doors aren’t removed.",
+      "Incorrect: Taping isn’t needed.",
+      "Correct: Closed doors keep the room clean and protect positive pressure.",
+      "Incorrect: Open doors let in dust and traffic."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical environment"
+  },
+  {
+    "id": "POS-Q-0240",
+    "category": "postop",
+    "subtopic": "I.C.18",
+    "difficulty": 2,
+    "stem": "How can end-of-day restocking be planned for the next day?",
+    "options": [
+      "By leaving restocking to the first case of the morning",
+      "By checking the next day’s schedule for special supplies",
+      "By ordering the same items every day, whatever the cases",
+      "By stocking only the items that are cheapest"
+    ],
+    "answer": 1,
+    "explanation": "Use the next day’s schedule to plan special supplies and equipment.",
+    "optionRationales": [
+      "Incorrect: Morning restocking delays cases.",
+      "Correct: The schedule shows which special items (e.g. warming blankets, implants) will be needed.",
+      "Incorrect: Needs vary by case.",
+      "Incorrect: Cost isn’t the planning basis."
+    ],
+    "reference": "Fuller – Surgical Technology, supplies"
   }
 ]
