@@ -1838,5 +1838,1765 @@
     ],
     "reference": "Fuller – Surgical Technology, pharmacology math – local anesthetic maximum doses",
     "reviewed": "2026-12-05"
+  },
+  {
+    "id": "PHA-Q-0081",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 1,
+    "stem": "Which type of drug is rocuronium?",
+    "options": [
+      "A depolarizing neuromuscular blocking agent",
+      "A nondepolarizing neuromuscular blocker",
+      "An opioid analgesic for severe pain",
+      "An inhaled general anesthetic gas"
+    ],
+    "answer": 1,
+    "explanation": "Nondepolarizers: rocuronium, vecuronium, cisatracurium.",
+    "optionRationales": [
+      "Incorrect: Succinylcholine is the depolarizing blocker.",
+      "Correct: Rocuronium blocks acetylcholine receptors without depolarizing them.",
+      "Incorrect: It isn’t an opioid.",
+      "Incorrect: It isn’t inhaled."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, neuromuscular blockers"
+  },
+  {
+    "id": "PHA-Q-0082",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "Which drug is commonly used to reverse a nondepolarizing neuromuscular block at the end of a case?",
+    "options": [
+      "Neostigmine",
+      "Naloxone",
+      "Dantrolene",
+      "Flumazenil"
+    ],
+    "answer": 0,
+    "explanation": "Reversal: neostigmine (+ glycopyrrolate) or sugammadex.",
+    "optionRationales": [
+      "Correct: Neostigmine raises acetylcholine levels to overcome the block (sugammadex is another option).",
+      "Incorrect: Naloxone reverses opioids.",
+      "Incorrect: Dantrolene treats MH.",
+      "Incorrect: Flumazenil reverses benzodiazepines."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, neuromuscular blockers"
+  },
+  {
+    "id": "PHA-Q-0083",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 3,
+    "stem": "Why is glycopyrrolate given together with neostigmine?",
+    "options": [
+      "To keep the patient deeply asleep and still while the block wears off",
+      "To make the neostigmine work twice as quickly",
+      "To prevent the slow heart rate and secretions neostigmine causes",
+      "To reverse any opioid given during the case"
+    ],
+    "answer": 2,
+    "explanation": "Anticholinesterase + anticholinergic given together.",
+    "optionRationales": [
+      "Incorrect: It isn’t a sedative.",
+      "Incorrect: It doesn’t speed reversal.",
+      "Correct: Neostigmine also stimulates muscarinic receptors; glycopyrrolate blocks those effects.",
+      "Incorrect: It doesn’t reverse opioids."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, neuromuscular blockers"
+  },
+  {
+    "id": "PHA-Q-0084",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "What is a key feature of dexmedetomidine (Precedex) for sedation?",
+    "options": [
+      "It is a strong opioid for severe pain",
+      "It sedates with little depression of breathing",
+      "It is an inhaled gas for induction",
+      "It paralyzes the muscles quickly for intubation and surgery"
+    ],
+    "answer": 1,
+    "explanation": "Dexmedetomidine: calm sedation, minimal respiratory depression, may slow heart rate.",
+    "optionRationales": [
+      "Incorrect: It isn’t an opioid.",
+      "Correct: Dexmedetomidine is an alpha-2 agonist that preserves respiratory drive.",
+      "Incorrect: It is given IV.",
+      "Incorrect: It doesn’t paralyze."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, sedatives"
+  },
+  {
+    "id": "PHA-Q-0085",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 3,
+    "stem": "Why isn’t desflurane used for inhalational (mask) induction?",
+    "options": [
+      "It is only available as an IV injection",
+      "It is banned for use in all children",
+      "It works far too slowly to put any patient to sleep by mask alone",
+      "It irritates the airway, causing coughing and breath-holding"
+    ],
+    "answer": 3,
+    "explanation": "Desflurane: rapid onset and emergence, airway irritant.",
+    "optionRationales": [
+      "Incorrect: It is an inhaled agent.",
+      "Incorrect: It isn’t banned but isn’t used for induction.",
+      "Incorrect: It acts quickly.",
+      "Correct: Desflurane is pungent and irritating, so sevoflurane is used for mask induction."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, inhalation anesthetics"
+  },
+  {
+    "id": "PHA-Q-0086",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 3,
+    "stem": "Why must propofol be drawn up with strict aseptic technique and used promptly?",
+    "options": [
+      "It loses all its effect once it is opened",
+      "Its lipid emulsion supports bacterial growth",
+      "It turns toxic when exposed to room light",
+      "It crystallizes in the syringe within minutes"
+    ],
+    "answer": 1,
+    "explanation": "Propofol: aseptic handling, discard per label time limits.",
+    "optionRationales": [
+      "Incorrect: It doesn’t lose effect at once.",
+      "Correct: Propofol’s fat emulsion is a growth medium; contaminated propofol has caused infections.",
+      "Incorrect: Light isn’t the main concern.",
+      "Incorrect: It doesn’t crystallize quickly."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, IV anesthetics"
+  },
+  {
+    "id": "PHA-Q-0087",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 1,
+    "stem": "What is the most serious side effect of opioids?",
+    "options": [
+      "High blood sugar",
+      "Muscle rigidity of the jaw",
+      "Increased alertness",
+      "Respiratory depression"
+    ],
+    "answer": 3,
+    "explanation": "Watch breathing after opioids; naloxone reverses them.",
+    "optionRationales": [
+      "Incorrect: They don’t raise blood sugar.",
+      "Incorrect: Jaw rigidity suggests MH after succinylcholine.",
+      "Incorrect: They sedate, not alert.",
+      "Correct: Opioids can slow or stop breathing."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, opioids"
+  },
+  {
+    "id": "PHA-Q-0088",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "Which opioid is ultra-short-acting and given by continuous infusion?",
+    "options": [
+      "Remifentanil",
+      "Morphine",
+      "Methadone",
+      "Hydromorphone"
+    ],
+    "answer": 0,
+    "explanation": "Remifentanil: rapid offset; plan postoperative pain control.",
+    "optionRationales": [
+      "Correct: Remifentanil is broken down quickly by blood esterases, so its effect ends within minutes.",
+      "Incorrect: Morphine lasts hours.",
+      "Incorrect: Methadone is very long-acting.",
+      "Incorrect: Hydromorphone lasts hours."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, opioids"
+  },
+  {
+    "id": "PHA-Q-0089",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "Ketorolac (Toradol) is given for pain. What risk should be kept in mind?",
+    "options": [
+      "It triggers malignant hyperthermia",
+      "It must be reversed with naloxone after surgery",
+      "It causes severe respiratory depression",
+      "It can increase bleeding and affect the kidneys"
+    ],
+    "answer": 3,
+    "explanation": "Multimodal analgesia uses NSAIDs to reduce opioid needs.",
+    "optionRationales": [
+      "Incorrect: It isn’t an MH trigger.",
+      "Incorrect: Naloxone doesn’t reverse it.",
+      "Incorrect: It isn’t an opioid.",
+      "Correct: As an NSAID, ketorolac affects platelets and kidney function."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, analgesics"
+  },
+  {
+    "id": "PHA-Q-0090",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 1,
+    "stem": "Why is IV acetaminophen often given during surgery?",
+    "options": [
+      "To raise the patient’s blood pressure",
+      "To reverse the effects of sedation",
+      "To paralyze the muscles for intubation",
+      "To reduce pain and the need for opioids"
+    ],
+    "answer": 3,
+    "explanation": "Multimodal analgesia combines different pain drugs.",
+    "optionRationales": [
+      "Incorrect: It doesn’t raise BP.",
+      "Incorrect: It doesn’t reverse sedation.",
+      "Incorrect: It isn’t a paralytic.",
+      "Correct: Acetaminophen is part of multimodal pain control."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, analgesics"
+  },
+  {
+    "id": "PHA-Q-0091",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "Besides ondansetron, which drug is often given to prevent postoperative nausea and vomiting?",
+    "options": [
+      "Heparin",
+      "Dexamethasone",
+      "Succinylcholine",
+      "Protamine"
+    ],
+    "answer": 1,
+    "explanation": "PONV prevention often combines drugs from different classes.",
+    "optionRationales": [
+      "Incorrect: Heparin is an anticoagulant.",
+      "Correct: Dexamethasone is an effective antiemetic for PONV prevention.",
+      "Incorrect: Succinylcholine is a muscle relaxant.",
+      "Incorrect: Protamine reverses heparin."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antiemetics"
+  },
+  {
+    "id": "PHA-Q-0092",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "Which drug is given as a skin patch behind the ear to prevent nausea?",
+    "options": [
+      "Fentanyl",
+      "Lidocaine",
+      "Nitroglycerin",
+      "Scopolamine"
+    ],
+    "answer": 3,
+    "explanation": "Scopolamine patch: anticholinergic antiemetic; wash hands after handling.",
+    "optionRationales": [
+      "Incorrect: Fentanyl patches are for chronic pain.",
+      "Incorrect: Lidocaine patches are for local pain.",
+      "Incorrect: Nitroglycerin patches are for angina.",
+      "Correct: Transdermal scopolamine prevents PONV and motion sickness."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antiemetics"
+  },
+  {
+    "id": "PHA-Q-0093",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "A patient is susceptible to malignant hyperthermia. Which anesthetic is considered safe?",
+    "options": [
+      "Sevoflurane",
+      "Succinylcholine",
+      "Propofol",
+      "Desflurane"
+    ],
+    "answer": 2,
+    "explanation": "MH-safe: TIVA with propofol, opioids, nondepolarizing relaxants, local anesthetics.",
+    "optionRationales": [
+      "Incorrect: Sevoflurane is a volatile trigger.",
+      "Incorrect: Succinylcholine is a trigger.",
+      "Correct: Propofol (with opioids and nondepolarizers) is a non-triggering technique.",
+      "Incorrect: Desflurane is a volatile trigger."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, malignant hyperthermia"
+  },
+  {
+    "id": "PHA-Q-0094",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 3,
+    "stem": "Why is succinylcholine avoided in patients with recent major burns or crush injuries?",
+    "options": [
+      "It can cause a dangerous rise in blood potassium",
+      "It doesn’t work in patients with burns",
+      "It can cause a sudden and severe fall in blood sugar",
+      "It makes burn wounds bleed heavily"
+    ],
+    "answer": 0,
+    "explanation": "Succinylcholine hyperkalemia risk: burns, crush, denervation, prolonged immobility.",
+    "optionRationales": [
+      "Correct: Damaged muscle has extra receptors, so succinylcholine releases large amounts of potassium, risking arrest.",
+      "Incorrect: It still paralyzes burn patients; the problem is the potassium surge, not lack of effect.",
+      "Incorrect: Succinylcholine has no effect on blood glucose; the danger is potassium release.",
+      "Incorrect: It doesn’t affect clotting or make burn wounds bleed."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, neuromuscular blockers"
+  },
+  {
+    "id": "PHA-Q-0095",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "What causes the brief muscle twitching (fasciculations) seen right after succinylcholine?",
+    "options": [
+      "It means the dose was far too low",
+      "It shows the patient is waking up",
+      "It depolarizes the muscles before paralyzing them",
+      "It is an early allergic reaction to the injected drug"
+    ],
+    "answer": 2,
+    "explanation": "Fasciculations, then paralysis, are typical of succinylcholine.",
+    "optionRationales": [
+      "Incorrect: They occur with normal doses.",
+      "Incorrect: They don’t mean waking.",
+      "Correct: As a depolarizing blocker, it first triggers contractions, then paralysis.",
+      "Incorrect: Fasciculations aren’t allergy."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, neuromuscular blockers"
+  },
+  {
+    "id": "PHA-Q-0096",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "What is “balanced anesthesia”?",
+    "options": [
+      "Combining drugs for sleep, pain relief and relaxation",
+      "Giving equal doses of every drug on the cart",
+      "Using only one inhaled gas for the whole of the procedure",
+      "Keeping the patient half awake during the surgery"
+    ],
+    "answer": 0,
+    "explanation": "Balanced anesthesia: hypnotic + analgesic + relaxant as needed.",
+    "optionRationales": [
+      "Correct: Combining agents lets each be used at lower doses with fewer side effects.",
+      "Incorrect: Doses aren’t equal.",
+      "Incorrect: One agent alone isn’t balanced anesthesia.",
+      "Incorrect: That describes sedation."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, general anesthesia"
+  },
+  {
+    "id": "PHA-Q-0097",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "What does the minimum alveolar concentration (MAC) of an inhaled anesthetic describe?",
+    "options": [
+      "Its cost: the price of the amount of agent needed for one full hour of anesthesia",
+      "Its safety: the highest amount that can be given before toxicity",
+      "Its speed: how many minutes it takes to put a patient to sleep",
+      "Its potency: the concentration that stops movement to incision in half of patients"
+    ],
+    "answer": 3,
+    "explanation": "MAC compares inhaled agent potency: the lower the MAC, the more potent the agent.",
+    "optionRationales": [
+      "Incorrect: MAC isn’t cost.",
+      "Incorrect: MAC isn’t a toxicity limit.",
+      "Incorrect: MAC isn’t onset time.",
+      "Correct: MAC is a measure of potency; a lower MAC means a more potent agent."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, inhalation anesthetics"
+  },
+  {
+    "id": "PHA-Q-0098",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 3,
+    "stem": "Local anesthetics are either esters or amides. Why does this matter for allergies?",
+    "options": [
+      "Only esters can be used in patients with any allergy",
+      "Amide allergies are very common, so they are rarely used",
+      "Ester allergies (linked to PABA) are more common than amide allergies",
+      "Esters and amides cause exactly the same allergic reactions in every patient"
+    ],
+    "answer": 2,
+    "explanation": "Amides have two “i”s (lidocaine, bupivacaine); esters have one (procaine, tetracaine).",
+    "optionRationales": [
+      "Incorrect: Amides rarely cause true allergy, so they are often the safe alternative to esters.",
+      "Incorrect: Amide allergy is rare, which is why amides are so widely used.",
+      "Correct: Esters are metabolized to PABA, which causes more allergic reactions; amides rarely cause true allergy.",
+      "Incorrect: Allergy rates differ, because only esters break down to PABA."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+  },
+  {
+    "id": "PHA-Q-0099",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 1,
+    "stem": "Which class of local anesthetic is lidocaine?",
+    "options": [
+      "Ester",
+      "Barbiturate",
+      "Opioid",
+      "Amide"
+    ],
+    "answer": 3,
+    "explanation": "Lidocaine and bupivacaine are amides; amides are metabolized by the liver.",
+    "optionRationales": [
+      "Incorrect: Esters include procaine and tetracaine.",
+      "Incorrect: It isn’t a barbiturate.",
+      "Incorrect: It isn’t an opioid.",
+      "Correct: Lidocaine is an amide local anesthetic."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+  },
+  {
+    "id": "PHA-Q-0100",
+    "category": "pharm",
+    "subtopic": "III.C.1.a",
+    "difficulty": 2,
+    "stem": "About how much more potent than morphine is fentanyl?",
+    "options": [
+      "About 2 times more potent",
+      "About 100 times more potent",
+      "About half as potent",
+      "About the same potency"
+    ],
+    "answer": 1,
+    "explanation": "Potent opioids are dosed in micrograms; check units carefully.",
+    "optionRationales": [
+      "Incorrect: It is much more than twice as potent.",
+      "Correct: Fentanyl is roughly 50–100 times as potent as morphine, so it is dosed in micrograms.",
+      "Incorrect: It is far more potent.",
+      "Incorrect: It is much more potent."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, opioids"
+  },
+  {
+    "id": "PHA-Q-0101",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 2,
+    "stem": "In the classic stages of general anesthesia, which stage is the excitement stage?",
+    "options": [
+      "Stage 2",
+      "Stage 1",
+      "Stage 3",
+      "Stage 4"
+    ],
+    "answer": 0,
+    "explanation": "Guedel stages: 1 analgesia, 2 excitement, 3 surgical, 4 overdose.",
+    "optionRationales": [
+      "Correct: Stage 2 can bring excitement, movement and vomiting, so the room stays quiet.",
+      "Incorrect: Stage 1 is analgesia.",
+      "Incorrect: Stage 3 is surgical anesthesia.",
+      "Incorrect: Stage 4 is overdose."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, general anesthesia"
+  },
+  {
+    "id": "PHA-Q-0102",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 1,
+    "stem": "Local anesthetic is injected directly into the tissue around a small incision. What is this called?",
+    "options": [
+      "Spinal anesthesia",
+      "Local infiltration",
+      "General anesthesia",
+      "Epidural anesthesia"
+    ],
+    "answer": 1,
+    "explanation": "Local methods: topical, infiltration, field block, nerve block.",
+    "optionRationales": [
+      "Incorrect: Spinal is into the CSF.",
+      "Correct: Infiltration numbs the area by injecting into the tissue itself.",
+      "Incorrect: General makes the patient unconscious.",
+      "Incorrect: Epidural is into the epidural space."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+  },
+  {
+    "id": "PHA-Q-0103",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 3,
+    "stem": "Which regional block is common in children for lower-body surgery, given through the sacral hiatus?",
+    "options": [
+      "Interscalene block",
+      "Bier block",
+      "Caudal block",
+      "Retrobulbar block"
+    ],
+    "answer": 2,
+    "explanation": "Caudal: pediatric pain control for lower abdomen and legs.",
+    "optionRationales": [
+      "Incorrect: Interscalene blocks the shoulder.",
+      "Incorrect: Bier block is IV regional for a limb.",
+      "Correct: A caudal block is an epidural injection through the sacral hiatus.",
+      "Incorrect: Retrobulbar is for the eye."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia"
+  },
+  {
+    "id": "PHA-Q-0104",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 2,
+    "stem": "Which spinal technique limits anesthesia mainly to the perineum, while the patient sits?",
+    "options": [
+      "A field block",
+      "A caudal block",
+      "A Bier block",
+      "A saddle block"
+    ],
+    "answer": 3,
+    "explanation": "Saddle block: low spinal for perineal procedures.",
+    "optionRationales": [
+      "Incorrect: A field block surrounds an incision site.",
+      "Incorrect: Caudal is through the sacral hiatus, often in children.",
+      "Incorrect: A Bier block is an IV regional block of a limb.",
+      "Correct: A saddle block with the patient sitting numbs the area that would touch a saddle."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia"
+  },
+  {
+    "id": "PHA-Q-0105",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 3,
+    "stem": "How may a severe headache from a spinal puncture be treated if it doesn’t settle?",
+    "options": [
+      "More spinal anesthetic",
+      "A second lumbar puncture",
+      "An epidural blood patch",
+      "An IV muscle relaxant"
+    ],
+    "answer": 2,
+    "explanation": "Post-dural puncture headache: fluids, caffeine, rest, then blood patch.",
+    "optionRationales": [
+      "Incorrect: More anesthetic doesn’t help.",
+      "Incorrect: Another puncture could worsen it.",
+      "Correct: Injecting the patient’s own blood into the epidural space seals the CSF leak.",
+      "Incorrect: Muscle relaxants don’t seal the leak."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia"
+  },
+  {
+    "id": "PHA-Q-0106",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 3,
+    "stem": "Soon after a spinal or epidural, the patient can’t breathe or speak and the blood pressure falls sharply. What may have happened?",
+    "options": [
+      "A normal response to the block",
+      "A high or total spinal block",
+      "An allergy to the skin prep",
+      "A mild post-spinal headache"
+    ],
+    "answer": 1,
+    "explanation": "High or total spinal is an emergency: airway, breathing, blood pressure support.",
+    "optionRationales": [
+      "Incorrect: It isn’t normal.",
+      "Correct: Anesthetic spreading too high blocks breathing and sympathetic tone; airway and BP support are needed.",
+      "Incorrect: The signs fit a high block, not prep allergy.",
+      "Incorrect: A headache comes later and is mild by comparison."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia"
+  },
+  {
+    "id": "PHA-Q-0107",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 2,
+    "stem": "Which block is often used to anesthetize the eye for cataract or retinal surgery?",
+    "options": [
+      "A caudal epidural block",
+      "A saddle spinal block",
+      "A retrobulbar or peribulbar block",
+      "An interscalene brachial plexus block"
+    ],
+    "answer": 2,
+    "explanation": "Eye blocks: retrobulbar, peribulbar, sub-Tenon; topical for some cases.",
+    "optionRationales": [
+      "Incorrect: Caudal is for the lower body.",
+      "Incorrect: Saddle is for the perineum.",
+      "Correct: Injection behind or around the globe numbs and immobilizes the eye.",
+      "Incorrect: Interscalene is for the shoulder."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia"
+  },
+  {
+    "id": "PHA-Q-0108",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 2,
+    "stem": "Why is a rapid-sequence induction (RSI) used?",
+    "options": [
+      "To let the patient keep breathing on their own throughout the case",
+      "To slowly deepen anesthesia with mask ventilation",
+      "To avoid using any muscle relaxant at all",
+      "To secure the airway quickly when aspiration risk is high"
+    ],
+    "answer": 3,
+    "explanation": "RSI: preoxygenate, fast induction and relaxant, intubate quickly.",
+    "optionRationales": [
+      "Incorrect: Patients are intubated and ventilated.",
+      "Incorrect: RSI avoids prolonged mask ventilation.",
+      "Incorrect: A fast-acting relaxant is used.",
+      "Correct: RSI quickly intubates patients with a full stomach to limit aspiration."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, general anesthesia"
+  },
+  {
+    "id": "PHA-Q-0109",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 3,
+    "stem": "For a patient with a known very difficult airway, which technique may be planned?",
+    "options": [
+      "Rapid induction with no airway plan",
+      "Mask anesthesia for the whole case",
+      "A spinal block in the neck",
+      "Awake fiberoptic intubation"
+    ],
+    "answer": 3,
+    "explanation": "Difficult airway: plan, equipment ready, awake techniques.",
+    "optionRationales": [
+      "Incorrect: Proceeding without a plan is unsafe.",
+      "Incorrect: Mask anesthesia may fail in a difficult airway.",
+      "Incorrect: That isn’t an airway technique.",
+      "Correct: Intubating while the patient breathes spontaneously keeps the airway safe until it is secured."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, general anesthesia"
+  },
+  {
+    "id": "PHA-Q-0110",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 3,
+    "stem": "Why might an interscalene block for shoulder surgery make breathing harder on one side?",
+    "options": [
+      "It numbs the lung tissue itself so that air can’t enter the lung",
+      "It causes a pneumothorax in every case",
+      "It often blocks the phrenic nerve, weakening the diaphragm",
+      "It paralyzes the muscles of the larynx"
+    ],
+    "answer": 2,
+    "explanation": "Interscalene blocks: phrenic nerve palsy is common.",
+    "optionRationales": [
+      "Incorrect: Lung tissue isn’t numbed.",
+      "Incorrect: Pneumothorax is rare.",
+      "Correct: The phrenic nerve lies close by and is commonly blocked, paralyzing half the diaphragm.",
+      "Incorrect: The larynx isn’t blocked this way."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia"
+  },
+  {
+    "id": "PHA-Q-0111",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 2,
+    "stem": "What is deep sedation?",
+    "options": [
+      "The patient is hard to rouse and may need help keeping the airway open",
+      "The patient feels no pain in one limb but is awake",
+      "The patient is unconscious with no response to any pain",
+      "The patient is relaxed but fully awake and can answer questions normally"
+    ],
+    "answer": 0,
+    "explanation": "Sedation continuum: minimal, moderate, deep, general anesthesia.",
+    "optionRationales": [
+      "Correct: Deep sedation responds only to repeated or painful stimulation and may need airway support.",
+      "Incorrect: That is regional anesthesia.",
+      "Incorrect: That is general anesthesia.",
+      "Incorrect: That is minimal sedation."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, sedation"
+  },
+  {
+    "id": "PHA-Q-0112",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 1,
+    "stem": "What is commonly used to guide the needle when placing a peripheral nerve block?",
+    "options": [
+      "Fluoroscopy only",
+      "Ultrasound",
+      "A gamma probe",
+      "A Doppler pencil"
+    ],
+    "answer": 1,
+    "explanation": "Ultrasound-guided regional anesthesia is standard.",
+    "optionRationales": [
+      "Incorrect: Fluoroscopy isn’t usual for peripheral blocks.",
+      "Correct: Ultrasound shows the nerve and needle, improving accuracy and safety.",
+      "Incorrect: A gamma probe detects radioactivity.",
+      "Incorrect: Doppler detects blood flow."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia"
+  },
+  {
+    "id": "PHA-Q-0113",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 1,
+    "stem": "What is an advantage of regional anesthesia?",
+    "options": [
+      "The patient is always fully unconscious and completely still",
+      "It needs no monitoring during surgery",
+      "It never has any side effects at all",
+      "The patient can stay awake with less systemic drug"
+    ],
+    "answer": 3,
+    "explanation": "Regional anesthesia can reduce airway and systemic drug risks.",
+    "optionRationales": [
+      "Incorrect: Patients may be awake.",
+      "Incorrect: Monitoring is required.",
+      "Incorrect: It has side effects.",
+      "Correct: Regional anesthesia numbs an area while limiting whole-body drug effects."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia"
+  },
+  {
+    "id": "PHA-Q-0114",
+    "category": "pharm",
+    "subtopic": "III.C.1.b",
+    "difficulty": 3,
+    "stem": "Which local anesthetic is usually used for an IV regional (Bier) block?",
+    "options": [
+      "Lidocaine without epinephrine",
+      "Bupivacaine without epinephrine",
+      "Lidocaine with epinephrine",
+      "Bupivacaine with epinephrine"
+    ],
+    "answer": 0,
+    "explanation": "Bier block: plain lidocaine, double tourniquet, careful timing.",
+    "optionRationales": [
+      "Correct: Plain lidocaine is used; bupivacaine is too cardiotoxic if the tourniquet fails, and epinephrine isn’t used IV this way.",
+      "Incorrect: Bupivacaine is too cardiotoxic.",
+      "Incorrect: Epinephrine isn’t used in a Bier block.",
+      "Incorrect: Bupivacaine is too cardiotoxic."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia"
+  },
+  {
+    "id": "PHA-Q-0115",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Why is vancomycin infused slowly?",
+    "options": [
+      "Fast infusion makes the drug turn into a solid inside the IV line",
+      "Slow infusion is only needed in children",
+      "Slow infusion makes it work as a sedative",
+      "Fast infusion can cause flushing and low blood pressure"
+    ],
+    "answer": 3,
+    "explanation": "Vancomycin: MRSA coverage; start early enough to infuse slowly.",
+    "optionRationales": [
+      "Incorrect: It doesn’t solidify.",
+      "Incorrect: It applies to adults too.",
+      "Incorrect: It isn’t a sedative.",
+      "Correct: Rapid vancomycin causes histamine release (flushing, hypotension), so it runs over at least an hour."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antibiotics"
+  },
+  {
+    "id": "PHA-Q-0116",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 1,
+    "stem": "Which IV solution is used with a blood transfusion?",
+    "options": [
+      "Lactated Ringer’s",
+      "Dextrose 5% in water",
+      "Sterile water",
+      "0.9% normal saline"
+    ],
+    "answer": 3,
+    "explanation": "Blood is given only with 0.9% normal saline, never with LR or dextrose solutions.",
+    "optionRationales": [
+      "Incorrect: The calcium in LR can cause clotting in the line.",
+      "Incorrect: D5W can cause red cell damage.",
+      "Incorrect: Sterile water causes hemolysis.",
+      "Correct: Normal saline is compatible with red cells."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, IV solutions"
+  },
+  {
+    "id": "PHA-Q-0117",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Why isn’t dextrose 5% in water (D5W) used to replace large blood or fluid losses?",
+    "options": [
+      "It clots blood in the IV line immediately",
+      "It is a colloid that stays only in the blood vessels for many hours",
+      "Once its glucose is used, it acts like free water and enters cells",
+      "It contains too much sodium for most patients"
+    ],
+    "answer": 2,
+    "explanation": "Use isotonic crystalloids (NS, LR) for volume replacement.",
+    "optionRationales": [
+      "Incorrect: It doesn’t clot blood immediately.",
+      "Incorrect: It isn’t a colloid.",
+      "Correct: D5W becomes hypotonic in the body, so little stays in the circulation.",
+      "Incorrect: It has no sodium."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, IV solutions"
+  },
+  {
+    "id": "PHA-Q-0118",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "What is albumin used for in surgery?",
+    "options": [
+      "As an antibiotic against MRSA",
+      "As a colloid to expand blood volume",
+      "As a local anesthetic for blocks",
+      "As a hemostatic agent on bone"
+    ],
+    "answer": 1,
+    "explanation": "Colloids (albumin) vs crystalloids (NS, LR).",
+    "optionRationales": [
+      "Incorrect: It isn’t an antibiotic.",
+      "Correct: Albumin is a protein colloid that helps keep fluid in vessels.",
+      "Incorrect: It isn’t an anesthetic.",
+      "Incorrect: It isn’t a hemostat."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, IV solutions"
+  },
+  {
+    "id": "PHA-Q-0119",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 3,
+    "stem": "Carboprost (Hemabate) is used for postpartum hemorrhage. In which patient should it be used with caution?",
+    "options": [
+      "A patient with type 2 diabetes",
+      "A patient with asthma",
+      "A patient with a latex allergy",
+      "A patient with high blood pressure"
+    ],
+    "answer": 1,
+    "explanation": "Uterotonics: oxytocin, methylergonovine (avoid in hypertension), carboprost (avoid in asthma), misoprostol.",
+    "optionRationales": [
+      "Incorrect: Diabetes isn’t the main concern.",
+      "Correct: Carboprost can cause bronchospasm, so asthma is a relative contraindication.",
+      "Incorrect: Latex allergy isn’t related.",
+      "Incorrect: High BP is the concern with methylergonovine."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, uterotonics"
+  },
+  {
+    "id": "PHA-Q-0120",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 1,
+    "stem": "What does tranexamic acid (TXA) do?",
+    "options": [
+      "It thins the blood to prevent clots forming in the veins",
+      "It slows the breakdown of clots to reduce bleeding",
+      "It raises blood pressure during hemorrhage",
+      "It reverses the effects of heparin quickly"
+    ],
+    "answer": 1,
+    "explanation": "TXA is used in orthopedic, trauma, obstetric and cardiac surgery.",
+    "optionRationales": [
+      "Incorrect: It doesn’t thin blood.",
+      "Correct: TXA is an antifibrinolytic that stabilizes clots.",
+      "Incorrect: It isn’t a vasopressor.",
+      "Incorrect: Protamine reverses heparin."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, hemostatic drugs"
+  },
+  {
+    "id": "PHA-Q-0121",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 3,
+    "stem": "A patient with von Willebrand disease is bleeding. Which drug may help release clotting factors?",
+    "options": [
+      "Desmopressin (DDAVP)",
+      "Alteplase",
+      "Enoxaparin",
+      "Heparin sodium infusion"
+    ],
+    "answer": 0,
+    "explanation": "Desmopressin helps some bleeding disorders.",
+    "optionRationales": [
+      "Correct: Desmopressin releases von Willebrand factor and factor VIII from stores.",
+      "Incorrect: Alteplase breaks down clots.",
+      "Incorrect: Enoxaparin is an anticoagulant.",
+      "Incorrect: Heparin is an anticoagulant."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, hemostatic drugs"
+  },
+  {
+    "id": "PHA-Q-0122",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 3,
+    "stem": "Why is hyaluronidase sometimes added to local anesthetic for eye blocks?",
+    "options": [
+      "It turns the anesthetic into a visible dye for marking",
+      "It stops the eye from bleeding during surgery",
+      "It makes the anesthetic last for several days",
+      "It helps the anesthetic spread through the tissue"
+    ],
+    "answer": 3,
+    "explanation": "Hyaluronidase: spreading agent in ophthalmic blocks.",
+    "optionRationales": [
+      "Incorrect: It isn’t a dye.",
+      "Incorrect: It isn’t a hemostat.",
+      "Incorrect: It doesn’t prolong action that much.",
+      "Correct: Hyaluronidase breaks down tissue ground substance, improving spread."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, ophthalmic agents"
+  },
+  {
+    "id": "PHA-Q-0123",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Which vasopressor raises both blood pressure and heart rate?",
+    "options": [
+      "Ephedrine",
+      "Phenylephrine",
+      "Nitroglycerin",
+      "Esmolol"
+    ],
+    "answer": 0,
+    "explanation": "Pressors: ephedrine (↑BP, ↑HR), phenylephrine (↑BP, reflex ↓HR).",
+    "optionRationales": [
+      "Correct: Ephedrine stimulates the heart and vessels, raising BP and heart rate.",
+      "Incorrect: Phenylephrine raises BP and may slow the heart.",
+      "Incorrect: Nitroglycerin lowers BP.",
+      "Incorrect: Esmolol lowers heart rate."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, vasopressors"
+  },
+  {
+    "id": "PHA-Q-0124",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Which drug is a short-acting beta blocker used to slow a fast heart rate during surgery?",
+    "options": [
+      "Atropine",
+      "Epinephrine",
+      "Ephedrine",
+      "Esmolol"
+    ],
+    "answer": 3,
+    "explanation": "Beta blockers: esmolol, labetalol, metoprolol.",
+    "optionRationales": [
+      "Incorrect: Atropine speeds the heart.",
+      "Incorrect: Epinephrine speeds the heart.",
+      "Incorrect: Ephedrine speeds the heart.",
+      "Correct: Esmolol is a fast, short-acting beta blocker."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, cardiovascular drugs"
+  },
+  {
+    "id": "PHA-Q-0125",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Which drug dilates blood vessels and may be used to lower blood pressure or treat chest pain?",
+    "options": [
+      "Phenylephrine",
+      "Vasopressin",
+      "Ephedrine",
+      "Nitroglycerin"
+    ],
+    "answer": 3,
+    "explanation": "Vasodilators lower BP; vasoconstrictors raise it.",
+    "optionRationales": [
+      "Incorrect: Phenylephrine constricts vessels.",
+      "Incorrect: Vasopressin constricts vessels.",
+      "Incorrect: Ephedrine raises BP.",
+      "Correct: Nitroglycerin is a vasodilator."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, cardiovascular drugs"
+  },
+  {
+    "id": "PHA-Q-0126",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 3,
+    "stem": "Which drug is given IV to treat dangerously high potassium or low calcium?",
+    "options": [
+      "Sodium chloride 0.45%",
+      "Calcium chloride or calcium gluconate",
+      "Magnesium hydroxide",
+      "Potassium chloride by slow IV infusion"
+    ],
+    "answer": 1,
+    "explanation": "Hyperkalemia (e.g. MH): calcium, insulin with glucose, bicarbonate as directed.",
+    "optionRationales": [
+      "Incorrect: Half-normal saline doesn’t treat this.",
+      "Correct: IV calcium stabilizes the heart in hyperkalemia and corrects hypocalcemia.",
+      "Incorrect: Magnesium hydroxide is an antacid or laxative.",
+      "Incorrect: Potassium would worsen hyperkalemia."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, electrolytes"
+  },
+  {
+    "id": "PHA-Q-0127",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "During a malignant hyperthermia crisis, what is sodium bicarbonate used for?",
+    "options": [
+      "To reverse the anesthetic",
+      "To cool the patient’s body",
+      "To relax the rigid muscles",
+      "To treat metabolic acidosis"
+    ],
+    "answer": 3,
+    "explanation": "MH treatment: dantrolene, cooling, bicarbonate, treat hyperkalemia and arrhythmias.",
+    "optionRationales": [
+      "Incorrect: It doesn’t reverse anesthetics.",
+      "Incorrect: Cooling uses cold fluids and ice.",
+      "Incorrect: Dantrolene relaxes the muscles.",
+      "Correct: MH causes severe acidosis, which bicarbonate helps correct."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, malignant hyperthermia"
+  },
+  {
+    "id": "PHA-Q-0128",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 3,
+    "stem": "During an intraoperative cholangiogram, why might glucagon be given?",
+    "options": [
+      "To stop the gallbladder from bleeding after removal",
+      "To raise the blood sugar before the contrast dye is injected into the duct",
+      "To relax the sphincter of Oddi so contrast flows into the duodenum",
+      "To make the contrast show up brighter on the x-ray"
+    ],
+    "answer": 2,
+    "explanation": "Glucagon is a smooth muscle relaxant in biliary imaging.",
+    "optionRationales": [
+      "Incorrect: It isn’t a hemostat.",
+      "Incorrect: Blood sugar isn’t the reason here.",
+      "Correct: Glucagon relaxes smooth muscle, including the sphincter of Oddi.",
+      "Incorrect: It doesn’t change contrast density."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, diagnostic agents"
+  },
+  {
+    "id": "PHA-Q-0129",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Why might antibiotic-loaded bone cement be used in joint replacement?",
+    "options": [
+      "To deliver antibiotic locally and reduce infection risk",
+      "To make the cement much easier to see on postoperative x-rays",
+      "To make the cement set much more quickly",
+      "To replace the need for any skin prep"
+    ],
+    "answer": 0,
+    "explanation": "Antibiotic cement is common in revisions and high-risk patients.",
+    "optionRationales": [
+      "Correct: Cement containing antibiotics such as gentamicin or tobramycin releases them at the implant site.",
+      "Incorrect: Radiopacity comes from another additive.",
+      "Incorrect: It doesn’t speed setting.",
+      "Incorrect: Skin prep is still needed."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antibiotics"
+  },
+  {
+    "id": "PHA-Q-0130",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Which topical drug is commonly used on burn wounds?",
+    "options": [
+      "Silver sulfadiazine cream",
+      "Lidocaine with epinephrine",
+      "Topical thrombin",
+      "Bone wax"
+    ],
+    "answer": 0,
+    "explanation": "Burn care uses topical antimicrobials because burned skin no longer protects against infection.",
+    "optionRationales": [
+      "Correct: Silver sulfadiazine is an antimicrobial burn cream.",
+      "Incorrect: Lidocaine with epinephrine isn’t a burn dressing.",
+      "Incorrect: Thrombin is a hemostat.",
+      "Incorrect: Bone wax is for bone."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, topical agents"
+  },
+  {
+    "id": "PHA-Q-0131",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 1,
+    "stem": "Which cream may be applied to a child’s skin before an IV is started to reduce pain?",
+    "options": [
+      "A topical anesthetic such as EMLA",
+      "An antibiotic ointment",
+      "A steroid cream",
+      "A silver sulfadiazine burn cream"
+    ],
+    "answer": 0,
+    "explanation": "Topical anesthetics reduce pain from needles in children.",
+    "optionRationales": [
+      "Correct: EMLA (lidocaine and prilocaine) numbs the skin.",
+      "Incorrect: Antibiotic ointment doesn’t numb.",
+      "Incorrect: Steroid cream doesn’t numb.",
+      "Incorrect: Silver sulfadiazine is for burns."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+  },
+  {
+    "id": "PHA-Q-0132",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Which dye is used to examine the eye surface or retinal blood vessels?",
+    "options": [
+      "Gentian violet",
+      "Methylene blue",
+      "Fluorescein",
+      "Indigo carmine"
+    ],
+    "answer": 2,
+    "explanation": "Know the main surgical dyes and their uses.",
+    "optionRationales": [
+      "Incorrect: Gentian violet marks skin.",
+      "Incorrect: Methylene blue has other uses.",
+      "Correct: Fluorescein glows under blue light, showing corneal defects and retinal vessels.",
+      "Incorrect: Indigo carmine is used to check the ureters."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, diagnostic agents"
+  },
+  {
+    "id": "PHA-Q-0133",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "What is a typical adult dose of cefazolin for surgical prophylaxis?",
+    "options": [
+      "20 g IV given over five minutes",
+      "2 g IV (3 g for patients 120 kg or more)",
+      "2 mg IV just after the incision",
+      "200 mg by mouth the night before the surgery"
+    ],
+    "answer": 1,
+    "explanation": "Weight-based cefazolin dosing, given before incision.",
+    "optionRationales": [
+      "Incorrect: 20 g is a massive overdose.",
+      "Correct: Guidelines recommend 2 g, or 3 g for very heavy patients, within 60 minutes before incision.",
+      "Incorrect: 2 mg is far too little and too late.",
+      "Incorrect: Oral doses the night before aren’t prophylaxis."
+    ],
+    "reference": "ASHP/IDSA, antimicrobial prophylaxis in surgery"
+  },
+  {
+    "id": "PHA-Q-0134",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Which serious side effects are associated with gentamicin?",
+    "options": [
+      "High blood sugar and weight gain",
+      "Kidney damage and hearing loss",
+      "Bleeding and low platelets",
+      "Hair loss and skin rash only"
+    ],
+    "answer": 1,
+    "explanation": "Aminoglycosides: monitor kidneys and hearing.",
+    "optionRationales": [
+      "Incorrect: Those aren’t the key effects.",
+      "Correct: Aminoglycosides like gentamicin are nephrotoxic and ototoxic.",
+      "Incorrect: Those aren’t the key effects.",
+      "Incorrect: Those aren’t the key effects."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antibiotics"
+  },
+  {
+    "id": "PHA-Q-0135",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 1,
+    "stem": "Which drug is often given for itching or a mild allergic reaction?",
+    "options": [
+      "Protamine sulfate injection",
+      "Oxytocin",
+      "Diphenhydramine (Benadryl)",
+      "Succinylcholine"
+    ],
+    "answer": 2,
+    "explanation": "Antihistamines treat mild allergic reactions; epinephrine treats anaphylaxis.",
+    "optionRationales": [
+      "Incorrect: Protamine reverses heparin.",
+      "Incorrect: Oxytocin contracts the uterus.",
+      "Correct: Diphenhydramine is an antihistamine.",
+      "Incorrect: Succinylcholine is a relaxant."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antihistamines"
+  },
+  {
+    "id": "PHA-Q-0136",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "Why might famotidine be given before induction?",
+    "options": [
+      "To speed up waking after the surgery",
+      "To relax the muscles before intubation",
+      "To reduce stomach acid in case of aspiration",
+      "To prevent clots in the legs during surgery"
+    ],
+    "answer": 2,
+    "explanation": "Aspiration prophylaxis: H₂ blockers, metoclopramide, antacids.",
+    "optionRationales": [
+      "Incorrect: It doesn’t affect waking.",
+      "Incorrect: It isn’t a relaxant.",
+      "Correct: H₂ blockers lower gastric acidity, lessening lung damage if aspiration occurs.",
+      "Incorrect: It isn’t an anticoagulant."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, gastrointestinal drugs"
+  },
+  {
+    "id": "PHA-Q-0137",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 2,
+    "stem": "What does metoclopramide (Reglan) do before surgery?",
+    "options": [
+      "It thins the blood",
+      "It raises the blood sugar level",
+      "It speeds stomach emptying",
+      "It reverses opioids"
+    ],
+    "answer": 2,
+    "explanation": "Metoclopramide: gastric emptying and antiemetic.",
+    "optionRationales": [
+      "Incorrect: It isn’t an anticoagulant.",
+      "Incorrect: It doesn’t raise blood sugar.",
+      "Correct: Metoclopramide increases gastric motility, reducing stomach contents.",
+      "Incorrect: Naloxone reverses opioids."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, gastrointestinal drugs"
+  },
+  {
+    "id": "PHA-Q-0138",
+    "category": "pharm",
+    "subtopic": "III.C.1.c",
+    "difficulty": 1,
+    "stem": "Bacitracin is sometimes added to irrigation. What type of drug is it?",
+    "options": [
+      "An antibiotic",
+      "A diuretic",
+      "An anticoagulant",
+      "An anesthetic"
+    ],
+    "answer": 0,
+    "explanation": "Label antibiotic irrigation with drug and strength.",
+    "optionRationales": [
+      "Correct: Bacitracin is a topical antibiotic.",
+      "Incorrect: It isn’t a diuretic.",
+      "Incorrect: It isn’t an anticoagulant.",
+      "Incorrect: It isn’t an anesthetic."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antibiotics"
+  },
+  {
+    "id": "PHA-Q-0139",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 2,
+    "stem": "A child weighs 88 lb. What is the weight in kilograms?",
+    "options": [
+      "88 kg",
+      "20 kg",
+      "40 kg",
+      "194 kg"
+    ],
+    "answer": 2,
+    "explanation": "To convert pounds to kilograms, divide by 2.2 (1 kg = 2.2 lb).",
+    "optionRationales": [
+      "Incorrect: Pounds and kilograms differ.",
+      "Incorrect: That halves the weight.",
+      "Correct: 88 ÷ 2.2 = 40 kg.",
+      "Incorrect: That multiplies instead of divides."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+  },
+  {
+    "id": "PHA-Q-0140",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 1,
+    "stem": "What is 37 °C in Fahrenheit?",
+    "options": [
+      "37 °F",
+      "98.6 °F",
+      "100.4 °F",
+      "212 °F"
+    ],
+    "answer": 1,
+    "explanation": "Normal body temperature: 37 °C = 98.6 °F.",
+    "optionRationales": [
+      "Incorrect: 37 °F would be near freezing.",
+      "Correct: °F = (°C × 9/5) + 32 = 98.6 °F.",
+      "Incorrect: 100.4 °F is 38 °C.",
+      "Incorrect: 212 °F is boiling."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+  },
+  {
+    "id": "PHA-Q-0141",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 1,
+    "stem": "About how many milliliters are in 1 teaspoon?",
+    "options": [
+      "5 mL",
+      "30 mL",
+      "1 mL",
+      "15 mL"
+    ],
+    "answer": 0,
+    "explanation": "1 tsp ≈ 5 mL; 1 tbsp ≈ 15 mL; 1 fl oz ≈ 30 mL.",
+    "optionRationales": [
+      "Correct: One teaspoon is about 5 mL.",
+      "Incorrect: 30 mL is a fluid ounce.",
+      "Incorrect: 1 mL is too little.",
+      "Incorrect: 15 mL is a tablespoon."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+  },
+  {
+    "id": "PHA-Q-0142",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 2,
+    "stem": "How much epinephrine is in each mL of a 1:1,000 solution?",
+    "options": [
+      "10 mg",
+      "0.01 mg",
+      "0.1 mg",
+      "1 mg"
+    ],
+    "answer": 3,
+    "explanation": "Ratio strength: 1:1,000 = 1 mg/mL; 1:10,000 = 0.1 mg/mL.",
+    "optionRationales": [
+      "Incorrect: 10 mg/mL would be 1:100.",
+      "Incorrect: 0.01 mg/mL is 1:100,000.",
+      "Incorrect: 0.1 mg/mL is 1:10,000.",
+      "Correct: 1:1,000 = 1 g in 1,000 mL = 1 mg/mL."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+  },
+  {
+    "id": "PHA-Q-0143",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 3,
+    "stem": "Lidocaine with epinephrine 1:200,000 is passed to the field. How many micrograms of epinephrine does each mL contain?",
+    "options": [
+      "200 mcg",
+      "0.5 mcg",
+      "50 mcg",
+      "5 mcg"
+    ],
+    "answer": 3,
+    "explanation": "1:200,000 epinephrine (5 mcg/mL) is common in local anesthetics.",
+    "optionRationales": [
+      "Incorrect: 200 mcg/mL would be 1:5,000.",
+      "Incorrect: 0.5 mcg/mL would be 1:2,000,000.",
+      "Incorrect: 50 mcg/mL would be 1:20,000.",
+      "Correct: 1:200,000 = 1 g in 200,000 mL = 0.005 mg/mL = 5 mcg/mL."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+  },
+  {
+    "id": "PHA-Q-0144",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 2,
+    "stem": "How many milligrams per mL are in 0.25% bupivacaine?",
+    "options": [
+      "2.5 mg/mL",
+      "25 mg/mL",
+      "0.25 mg/mL",
+      "250 mg/mL"
+    ],
+    "answer": 0,
+    "explanation": "A percent strength multiplied by 10 gives mg/mL (1% = 10 mg/mL).",
+    "optionRationales": [
+      "Correct: 0.25% = 0.25 g/100 mL = 250 mg/100 mL = 2.5 mg/mL.",
+      "Incorrect: 25 mg/mL is 2.5%.",
+      "Incorrect: 0.25 mg/mL is 0.025%.",
+      "Incorrect: 250 mg/mL is 25%."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+  },
+  {
+    "id": "PHA-Q-0145",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 2,
+    "stem": "How many grams of dextrose are in 100 mL of D5W?",
+    "options": [
+      "5 g",
+      "0.5 g",
+      "50 g",
+      "500 g"
+    ],
+    "answer": 0,
+    "explanation": "A percent solution means grams of drug per 100 mL of solution.",
+    "optionRationales": [
+      "Correct: 5% means 5 g per 100 mL.",
+      "Incorrect: 0.5 g would be 0.5%.",
+      "Incorrect: 50 g would be 50%.",
+      "Incorrect: 500 g is impossible here."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+  },
+  {
+    "id": "PHA-Q-0146",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 1,
+    "stem": "About how much does 1 liter of saline weigh?",
+    "options": [
+      "About 10 kilograms",
+      "About 1 gram",
+      "About 1 kilogram",
+      "About 100 grams"
+    ],
+    "answer": 2,
+    "explanation": "This is why weighing sponges estimates blood loss (1 g ≈ 1 mL).",
+    "optionRationales": [
+      "Incorrect: 10 kg is 10 L.",
+      "Incorrect: 1 g is the weight of only about 1 mL of saline, not a liter.",
+      "Correct: Water-based fluids weigh about 1 g per mL, so 1 L ≈ 1 kg.",
+      "Incorrect: 100 g is 100 mL."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+  },
+  {
+    "id": "PHA-Q-0147",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 2,
+    "stem": "How many milligrams are in 10 mL of 0.25% bupivacaine?",
+    "options": [
+      "2.5 mg",
+      "25 mg",
+      "250 mg",
+      "0.25 mg"
+    ],
+    "answer": 1,
+    "explanation": "Total dose in mg = concentration (mg/mL) × volume (mL).",
+    "optionRationales": [
+      "Incorrect: 2.5 mg is just 1 mL.",
+      "Correct: 2.5 mg/mL × 10 mL = 25 mg.",
+      "Incorrect: 250 mg would need 100 mL.",
+      "Incorrect: 0.25 mg is far too little."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+  },
+  {
+    "id": "PHA-Q-0148",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 1,
+    "stem": "In 24-hour (military) time, what is 1500?",
+    "options": [
+      "3:00 p.m.",
+      "1:50 p.m.",
+      "3:00 a.m.",
+      "5:00 p.m."
+    ],
+    "answer": 0,
+    "explanation": "Medical records use 24-hour time: subtract 1200 for afternoon hours.",
+    "optionRationales": [
+      "Correct: 1500 − 1200 = 3:00 p.m.",
+      "Incorrect: 1350 is 1:50 p.m.",
+      "Incorrect: 0300 is 3:00 a.m.",
+      "Incorrect: 1700 is 5:00 p.m."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+  },
+  {
+    "id": "PHA-Q-0149",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 1,
+    "stem": "How many millimeters are in 1 centimeter?",
+    "options": [
+      "2.54",
+      "10",
+      "100",
+      "1,000"
+    ],
+    "answer": 1,
+    "explanation": "Metric length: 10 mm = 1 cm, 100 cm = 1 m, and 1 inch = 2.54 cm.",
+    "optionRationales": [
+      "Incorrect: 2.54 is cm per inch.",
+      "Correct: One centimeter is divided into 10 millimeters.",
+      "Incorrect: 100 is the number of centimeters in a meter, not millimeters in a centimeter.",
+      "Incorrect: 1,000 mm is a meter."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+  },
+  {
+    "id": "PHA-Q-0150",
+    "category": "pharm",
+    "subtopic": "III.C.1.d",
+    "difficulty": 2,
+    "stem": "About how many milliliters are in 2 tablespoons?",
+    "options": [
+      "2 mL",
+      "10 mL",
+      "30 mL",
+      "60 mL"
+    ],
+    "answer": 2,
+    "explanation": "Household-to-metric: 1 tsp ≈ 5 mL, 1 tbsp ≈ 15 mL, 1 fl oz ≈ 30 mL.",
+    "optionRationales": [
+      "Incorrect: 2 mL is far too little.",
+      "Incorrect: 10 mL is 2 teaspoons.",
+      "Correct: One tablespoon ≈ 15 mL, so 2 ≈ 30 mL.",
+      "Incorrect: 60 mL is 4 tablespoons."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+  },
+  {
+    "id": "PHA-Q-0151",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "difficulty": 2,
+    "stem": "What is a commonly cited maximum dose of bupivacaine with epinephrine for an adult?",
+    "options": [
+      "About 3 mg/kg, up to about 225 mg",
+      "About 15 mg/kg, up to about 1,000 mg",
+      "About 7 mg/kg, up to about 500 mg",
+      "About 0.5 mg/kg, up to about 35 mg"
+    ],
+    "answer": 0,
+    "explanation": "Know the common limits; follow facility references and the anesthesia provider.",
+    "optionRationales": [
+      "Correct: Bupivacaine with epinephrine is often limited to about 3 mg/kg (225 mg).",
+      "Incorrect: That would be toxic.",
+      "Incorrect: 7 mg/kg is lidocaine with epinephrine.",
+      "Incorrect: That is too low to be the usual limit."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+  },
+  {
+    "id": "PHA-Q-0152",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "difficulty": 3,
+    "stem": "A 50 kg patient is to receive plain 0.25% bupivacaine. Using 2.5 mg/kg, what is the maximum volume?",
+    "options": [
+      "12.5 mL",
+      "25 mL",
+      "125 mL",
+      "50 mL"
+    ],
+    "answer": 3,
+    "explanation": "Maximum volume = (mg/kg limit × weight in kg) ÷ concentration in mg/mL.",
+    "optionRationales": [
+      "Incorrect: 12.5 mL is far below the maximum.",
+      "Incorrect: 25 mL is only half the maximum.",
+      "Incorrect: 125 is the mg, not mL.",
+      "Correct: 2.5 mg/kg × 50 kg = 125 mg; 125 mg ÷ 2.5 mg/mL = 50 mL."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+  },
+  {
+    "id": "PHA-Q-0153",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "difficulty": 3,
+    "stem": "About what dose of heparin is typically given before cardiopulmonary bypass?",
+    "options": [
+      "About 1 unit/kg, with no monitoring needed",
+      "About 5,000 units/kg, checked by bleeding time",
+      "About 300–400 units/kg, checked with ACT",
+      "About 5 units/kg, checked with a glucose test"
+    ],
+    "answer": 2,
+    "explanation": "Bypass heparin dosing is high and ACT-guided.",
+    "optionRationales": [
+      "Incorrect: 1 unit/kg is ineffective.",
+      "Incorrect: 5,000 units/kg is a massive overdose.",
+      "Correct: Full anticoagulation for bypass uses about 300–400 units/kg, confirmed by activated clotting time.",
+      "Incorrect: 5 units/kg is far too little."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, anticoagulants"
+  },
+  {
+    "id": "PHA-Q-0154",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "difficulty": 1,
+    "stem": "Which test is commonly used in the OR to monitor high-dose heparin?",
+    "options": [
+      "Serum potassium",
+      "Activated clotting time (ACT)",
+      "Fingerstick blood glucose level",
+      "Hemoglobin A1c"
+    ],
+    "answer": 1,
+    "explanation": "ACT is used during bypass and vascular surgery.",
+    "optionRationales": [
+      "Incorrect: Potassium isn’t a clotting test.",
+      "Correct: ACT gives a quick bedside measure of heparin effect.",
+      "Incorrect: Glucose isn’t a clotting test.",
+      "Incorrect: A1c reflects long-term glucose."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, anticoagulants"
+  },
+  {
+    "id": "PHA-Q-0155",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "difficulty": 3,
+    "stem": "Why may the maximum local anesthetic dose be reduced in older adults or patients with liver disease?",
+    "options": [
+      "They clear the drug more slowly, so toxic levels build up",
+      "They absorb the drug more slowly, so it never reaches the blood",
+      "They are always allergic to amide local anesthetics",
+      "They need higher doses for the drug to have an effect"
+    ],
+    "answer": 0,
+    "explanation": "Adjust local anesthetic doses for age, liver and heart disease.",
+    "optionRationales": [
+      "Correct: Amides are metabolized by the liver; slower clearance raises toxicity risk.",
+      "Incorrect: Absorption still occurs.",
+      "Incorrect: They aren’t always allergic.",
+      "Incorrect: They usually need less."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+  },
+  {
+    "id": "PHA-Q-0156",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "difficulty": 2,
+    "stem": "Two different local anesthetics are mixed for a block. How is the risk of toxicity viewed?",
+    "options": [
+      "Only the stronger drug counts toward toxicity",
+      "Each has its own separate full limit",
+      "Their toxic effects add together",
+      "Mixing makes both of them nontoxic"
+    ],
+    "answer": 2,
+    "explanation": "Consider combined doses when mixing local anesthetics.",
+    "optionRationales": [
+      "Incorrect: Both drugs add to the total toxic load, not just the more potent one.",
+      "Incorrect: The limits aren’t separate: each drug uses up part of one shared safe total.",
+      "Correct: Toxicity is additive, so the combined dose must stay within safe limits.",
+      "Incorrect: Mixing doesn’t remove toxicity; each drug keeps its own toxic effects."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+  },
+  {
+    "id": "PHA-Q-0157",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "difficulty": 2,
+    "stem": "Why may epinephrine in local anesthetic be limited in some patients with heart disease?",
+    "options": [
+      "It can raise heart rate and blood pressure",
+      "It can cause a severe skin allergy",
+      "It can lower the blood sugar to dangerous levels",
+      "It can stop the local from working"
+    ],
+    "answer": 0,
+    "explanation": "Consider cardiac status when using epinephrine-containing solutions.",
+    "optionRationales": [
+      "Correct: Absorbed epinephrine stimulates the heart, which may be unsafe in some cardiac patients.",
+      "Incorrect: Allergy isn’t the usual concern.",
+      "Incorrect: It doesn’t lower blood sugar.",
+      "Incorrect: It prolongs, not stops, the local."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+  },
+  {
+    "id": "PHA-Q-0158",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "difficulty": 3,
+    "stem": "About what IV dose of heparin is often given before clamping during peripheral vascular surgery?",
+    "options": [
+      "About 10 units total",
+      "About 70–100 units/kg",
+      "About 1,000 units/kg",
+      "About 1 unit/kg"
+    ],
+    "answer": 1,
+    "explanation": "Vascular heparin is lower than bypass dosing; follow the order.",
+    "optionRationales": [
+      "Incorrect: 10 units total is ineffective.",
+      "Correct: Moderate systemic heparin (about 70–100 units/kg) is common before vascular clamping (surgeon’s order).",
+      "Incorrect: 1,000 units/kg is far too high.",
+      "Incorrect: 1 unit/kg is ineffective."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, anticoagulants"
+  },
+  {
+    "id": "PHA-Q-0159",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "difficulty": 3,
+    "stem": "Why are toxic blood levels reached faster after intercostal nerve blocks than after subcutaneous injection?",
+    "options": [
+      "The intercostal nerves make the drug more potent",
+      "The area is very vascular, so the drug is absorbed faster",
+      "The area has almost no blood supply, so the drug pools there",
+      "The ribs dissolve the drug into the bloodstream"
+    ],
+    "answer": 1,
+    "explanation": "Site matters: intercostal > epidural > subcutaneous absorption.",
+    "optionRationales": [
+      "Incorrect: Nerves don’t increase potency.",
+      "Correct: Absorption depends on blood flow; intercostal sites absorb quickly, raising peak levels.",
+      "Incorrect: The area is very vascular.",
+      "Incorrect: Ribs don’t dissolve drugs."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+  },
+  {
+    "id": "PHA-Q-0160",
+    "category": "pharm",
+    "subtopic": "III.C.2",
+    "difficulty": 2,
+    "stem": "Before injecting a local anesthetic, why does the surgeon pull back on the syringe plunger?",
+    "options": [
+      "To remove any air bubbles from the tissue around the needle",
+      "To warm the drug before it is injected",
+      "To make sure the needle isn’t inside a blood vessel",
+      "To check that the drug is the right one"
+    ],
+    "answer": 2,
+    "explanation": "Aspirate, inject slowly, and track the total dose.",
+    "optionRationales": [
+      "Incorrect: It isn’t for air in tissue.",
+      "Incorrect: It doesn’t warm the drug.",
+      "Correct: Aspirating before injection helps avoid accidental intravascular injection and toxicity.",
+      "Incorrect: Drug checks are done earlier."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
   }
 ]
