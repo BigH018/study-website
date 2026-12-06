@@ -7348,5 +7348,1083 @@
       "Incorrect: Opening doesn’t immediately weaken most sutures (gut is the exception and is used promptly)."
     ],
     "reference": "Fuller – Surgical Technology, case preparation"
+  },
+  {
+    "id": "PRE-Q-0326",
+    "category": "preop",
+    "subtopic": "I.A.18",
+    "difficulty": 2,
+    "stem": "A patient with an IV line and a Foley catheter is moved from the stretcher to the OR table. What should be done with them?",
+    "options": [
+      "Hold the Foley bag above the bladder so it doesn’t drain on the floor",
+      "Secure them and move them with the patient so nothing pulls loose",
+      "Leave the drainage bag hanging on the stretcher until the move ends",
+      "Clamp and disconnect the IV line so it can’t catch during the move"
+    ],
+    "answer": 1,
+    "explanation": "During transfers, control and move all lines, tubes and drains with the patient.",
+    "optionRationales": [
+      "Incorrect: Lifting the bag above the bladder lets urine flow back.",
+      "Correct: Lines and drains are controlled and moved with the patient to prevent dislodgement.",
+      "Incorrect: A bag left on the stretcher pulls on the catheter as the patient moves.",
+      "Incorrect: Disconnecting IV lines isn’t routine and risks contamination."
+    ],
+    "reference": "AORN Guidelines, patient safety"
+  },
+  {
+    "id": "PRE-Q-0327",
+    "category": "preop",
+    "subtopic": "I.A.18",
+    "difficulty": 1,
+    "stem": "An awake patient is moving from the stretcher to the OR table. Where should staff stand?",
+    "options": [
+      "Only at the head, to talk the patient through the move",
+      "Only at the foot, to guide the patient’s legs across",
+      "Away from the table, so the patient has room to move",
+      "On both sides, including the far side of the OR table"
+    ],
+    "answer": 3,
+    "explanation": "Transfers: brakes locked, surfaces level, staff on both sides, patient never left alone on the table.",
+    "optionRationales": [
+      "Incorrect: One person at the head can’t stop a fall.",
+      "Incorrect: One person at the foot can’t stop a fall.",
+      "Incorrect: Standing back leaves the patient unprotected.",
+      "Correct: Staff on the far side stop the patient rolling off the narrow table; the near side steadies the stretcher."
+    ],
+    "reference": "AORN Guidelines, patient safety"
+  },
+  {
+    "id": "PRE-Q-0328",
+    "category": "preop",
+    "subtopic": "I.A.18",
+    "difficulty": 2,
+    "stem": "A patient with a fractured hip is moved to the OR table. How is the injured leg handled?",
+    "options": [
+      "Rotated outward so the patient feels more comfortable",
+      "Supported and moved in line with the body, as a unit",
+      "Left to hang off the edge so the patient isn’t hurt",
+      "Lifted by the foot alone to keep the leg straight"
+    ],
+    "answer": 1,
+    "explanation": "Support injured limbs and move the patient in alignment, with enough staff.",
+    "optionRationales": [
+      "Incorrect: Rotation moves the fracture.",
+      "Correct: Supporting the limb and moving the patient as a unit limits pain and further injury.",
+      "Incorrect: An unsupported limb moves the fracture.",
+      "Incorrect: Lifting by the foot alone strains the fracture site."
+    ],
+    "reference": "Fuller – Surgical Technology, transporting and transferring the patient"
+  },
+  {
+    "id": "PRE-Q-0329",
+    "category": "preop",
+    "subtopic": "I.A.18",
+    "difficulty": 3,
+    "stem": "An anesthetized patient is turned from the stretcher to the prone position on the OR table. How is this done?",
+    "options": [
+      "Lifted by the arms and legs and placed face down on the OR table",
+      "Log-rolled with the body aligned, anesthesia controlling the head and airway",
+      "Rolled by two people quickly, while anesthesia disconnects the monitors",
+      "Turned in stages, first the legs and then the trunk about a minute later"
+    ],
+    "answer": 1,
+    "explanation": "Prone turns: enough staff, log roll, anesthesia controls head and airway and calls the move.",
+    "optionRationales": [
+      "Incorrect: Lifting by limbs injures joints and nerves.",
+      "Correct: A coordinated log roll keeps the spine aligned while anesthesia protects the airway and gives the signal.",
+      "Incorrect: Two people are too few, and monitoring is kept where possible.",
+      "Incorrect: Turning in stages twists the spine."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0330",
+    "category": "preop",
+    "subtopic": "I.A.18",
+    "difficulty": 1,
+    "stem": "When moving a patient, which practice best protects the staff’s backs?",
+    "options": [
+      "Using a transfer device, enough staff and good body mechanics",
+      "Having one strong person lift the patient across the gap",
+      "Twisting at the waist while holding the patient’s weight",
+      "Pulling the patient across quickly by the draw sheet alone, with no device"
+    ],
+    "answer": 0,
+    "explanation": "Safe patient handling protects both patient and staff.",
+    "optionRationales": [
+      "Correct: Friction-reducing devices, enough people and using the legs, not the back, reduce injury.",
+      "Incorrect: One person lifting causes injuries.",
+      "Incorrect: Twisting while loaded injures the back.",
+      "Incorrect: Pulling alone with no device strains staff."
+    ],
+    "reference": "Fuller – Surgical Technology, transporting and transferring the patient"
+  },
+  {
+    "id": "PRE-Q-0331",
+    "category": "preop",
+    "subtopic": "I.A.18",
+    "difficulty": 1,
+    "stem": "After the patient is on the OR table, how is their privacy protected before the prep?",
+    "options": [
+      "Nothing is needed once the patient is fully asleep",
+      "Their gown is removed at once to save time later on",
+      "They are kept covered, with only the needed area exposed",
+      "The door is propped open so that staff can see in"
+    ],
+    "answer": 2,
+    "explanation": "Maintain privacy and warmth; expose only what is needed, when it is needed.",
+    "optionRationales": [
+      "Incorrect: Privacy matters for anesthetized patients too.",
+      "Incorrect: Exposing them early is unnecessary.",
+      "Correct: Covering the patient protects dignity and helps prevent heat loss.",
+      "Incorrect: An open door exposes them and increases traffic."
+    ],
+    "reference": "Fuller – Surgical Technology, patient care"
+  },
+  {
+    "id": "PRE-Q-0332",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "difficulty": 2,
+    "stem": "In the lateral position, where is the safety strap usually placed?",
+    "options": [
+      "Across the hip, often with tape over the hip as policy directs",
+      "Across the neck, so the head can’t move at all during the case",
+      "Under the patient, so that it doesn’t press on the skin at all",
+      "Around both ankles, so the legs can’t slide off the table"
+    ],
+    "answer": 0,
+    "explanation": "Lateral: strap across the hip, supported by positioning devices.",
+    "optionRationales": [
+      "Correct: A strap across the hip (with tape per policy) holds the patient in the lateral position.",
+      "Incorrect: A strap on the neck is dangerous.",
+      "Incorrect: A strap under the patient doesn’t secure anything.",
+      "Incorrect: Ankles don’t stabilize the trunk."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0333",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "difficulty": 2,
+    "stem": "An arm is to be tucked at the patient’s side. How is it secured?",
+    "options": [
+      "With the draw sheet tucked under the mattress, so that the arm is held very tightly",
+      "With the palm facing down and the fingers near the table break",
+      "With the draw sheet tucked under the patient, palm facing the thigh, elbow padded",
+      "With tape wrapped around the arm and table, so it can’t move at all"
+    ],
+    "answer": 2,
+    "explanation": "Tucked arms: neutral position, padded elbow, fingers clear of breaks, sheet tucked under the patient.",
+    "optionRationales": [
+      "Incorrect: Under the mattress can let the arm slip or put pressure on it.",
+      "Incorrect: Fingers near the table break can be crushed.",
+      "Correct: Tucking the sheet under the patient holds the arm without pressure; neutral palm and padding protect nerves.",
+      "Incorrect: Taping around the arm can constrict it."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0334",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "difficulty": 2,
+    "stem": "In the lateral position, which areas on the down side need padding?",
+    "options": [
+      "The sacrum and both of the heels only",
+      "The forehead, the chin and the chest",
+      "The back of the head and the elbows",
+      "The ear, shoulder, hip, knee and ankle"
+    ],
+    "answer": 3,
+    "explanation": "Pressure points change with each position; pad the dependent bony prominences.",
+    "optionRationales": [
+      "Incorrect: Those are the supine pressure points.",
+      "Incorrect: Those are prone pressure points.",
+      "Incorrect: Those are mostly supine pressure points.",
+      "Correct: The dependent ear, shoulder, hip, knee and ankle carry pressure in lateral."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0335",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "difficulty": 2,
+    "stem": "A patient is in reverse Trendelenburg. What helps stop them sliding down the table?",
+    "options": [
+      "A padded wrist restraint",
+      "A rolled shoulder bolster",
+      "A padded footboard",
+      "A gel head ring"
+    ],
+    "answer": 2,
+    "explanation": "Reverse Trendelenburg: padded footboard and safety strap.",
+    "optionRationales": [
+      "Incorrect: Wrist restraints don’t prevent sliding.",
+      "Incorrect: A shoulder roll extends the neck.",
+      "Correct: A padded footboard supports the feet in a head-up tilt.",
+      "Incorrect: A head ring supports the head."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0336",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "difficulty": 2,
+    "stem": "In the prone position, where is the safety strap usually placed?",
+    "options": [
+      "Around the neck area",
+      "Across both shoulders",
+      "Across the thighs",
+      "Across the lower back"
+    ],
+    "answer": 2,
+    "explanation": "Prone: strap across the thighs; chest supports leave the abdomen free.",
+    "optionRationales": [
+      "Incorrect: The neck is never strapped.",
+      "Incorrect: Shoulders aren’t the strap site.",
+      "Correct: For prone patients, the strap is placed across the thighs.",
+      "Incorrect: Over the lower back it can press on the operative area and breathing."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0337",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "difficulty": 2,
+    "stem": "How are the heels protected during a long supine case?",
+    "options": [
+      "Lifted off the table with support under the calves",
+      "Strapped to the table with a padded strap",
+      "Resting flat on the mattress with a folded towel on top",
+      "Raised by a rolled towel placed under the heels"
+    ],
+    "answer": 0,
+    "explanation": "Offload the heels by supporting the calves; avoid pressure on the Achilles tendon.",
+    "optionRationales": [
+      "Correct: “Floating” the heels with support along the calves removes pressure from them.",
+      "Incorrect: Strapping doesn’t relieve pressure.",
+      "Incorrect: Flat on the mattress keeps pressure on the heels.",
+      "Incorrect: A roll under the heels concentrates pressure on them."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0338",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "difficulty": 3,
+    "stem": "Before a long case, the team uses a validated tool to score the patient’s risk of pressure injury. What is an example?",
+    "options": [
+      "The Glasgow coma scale",
+      "The ASA physical status",
+      "The Apgar score",
+      "The Munro scale"
+    ],
+    "answer": 3,
+    "explanation": "Assess pressure injury risk perioperatively (e.g. Munro scale) and plan positioning and padding.",
+    "optionRationales": [
+      "Incorrect: The Glasgow scale measures consciousness.",
+      "Incorrect: ASA status classifies anesthetic risk.",
+      "Incorrect: Apgar scores newborns.",
+      "Correct: The Munro scale is designed for perioperative pressure injury risk."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0339",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "difficulty": 2,
+    "stem": "In the prone position, which areas must be kept free of pressure?",
+    "options": [
+      "The ears and the tips of the toes only",
+      "The breasts and the genitalia",
+      "The heels and the elbows",
+      "The palms and the soles of the feet"
+    ],
+    "answer": 1,
+    "explanation": "Prone: eyes, breasts and genitalia free; chest rolls from clavicle to iliac crest.",
+    "optionRationales": [
+      "Incorrect: Toes need care, but the breasts and genitalia are the key areas.",
+      "Correct: The breasts and male genitalia must be free of pressure from the frame or rolls.",
+      "Incorrect: Heels aren’t weight-bearing prone.",
+      "Incorrect: Palms and soles aren’t the main concern prone."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0340",
+    "category": "preop",
+    "subtopic": "I.A.19",
+    "difficulty": 1,
+    "stem": "Why is a small pillow often placed under the knees of a supine patient?",
+    "options": [
+      "To ease strain on the lower back",
+      "To raise the legs above the heart",
+      "To hold the patient on the table",
+      "To keep the heels on the mattress"
+    ],
+    "answer": 0,
+    "explanation": "Supine comfort and safety: knee support, padded heels, strap above the knees.",
+    "optionRationales": [
+      "Correct: Slight knee flexion relaxes the lower back.",
+      "Incorrect: It doesn’t raise the legs that much.",
+      "Incorrect: A pillow doesn’t secure the patient.",
+      "Incorrect: The goal is to offload the heels, not press them down."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0341",
+    "category": "preop",
+    "subtopic": "I.A.20",
+    "difficulty": 2,
+    "stem": "Graduated compression stockings are applied with SCDs. How should the stockings look?",
+    "options": [
+      "Loose, so they can be pulled up later",
+      "Folded over at the toes for comfort",
+      "Rolled at the top to hold them in place",
+      "Smooth, with no wrinkles or rolled tops"
+    ],
+    "answer": 3,
+    "explanation": "Apply stockings smoothly, correctly sized; check for wrinkles before SCD sleeves go on.",
+    "optionRationales": [
+      "Incorrect: Loose stockings don’t provide graduated compression.",
+      "Incorrect: Folds cause pressure points.",
+      "Incorrect: Rolled tops constrict the leg.",
+      "Correct: Wrinkles or rolled edges act like tourniquets and can cause pressure injury."
+    ],
+    "reference": "AORN Guidelines, VTE prevention"
+  },
+  {
+    "id": "PRE-Q-0342",
+    "category": "preop",
+    "subtopic": "I.A.20",
+    "difficulty": 1,
+    "stem": "After SCD sleeves are applied, what should be checked?",
+    "options": [
+      "That the sleeves are taped securely to the OR table",
+      "That the sleeves are fully covered by the drapes",
+      "That the pump is turned off until the skin incision",
+      "That the tubing is connected and the pump is cycling"
+    ],
+    "answer": 3,
+    "explanation": "Confirm SCDs are connected, on and cycling.",
+    "optionRationales": [
+      "Incorrect: Taping isn’t needed.",
+      "Incorrect: Drapes don’t make it work.",
+      "Incorrect: It should be running before induction.",
+      "Correct: The pump must be connected and running to compress the legs."
+    ],
+    "reference": "AORN Guidelines, VTE prevention"
+  },
+  {
+    "id": "PRE-Q-0343",
+    "category": "preop",
+    "subtopic": "I.A.20",
+    "difficulty": 2,
+    "stem": "How is the right SCD sleeve size chosen?",
+    "options": [
+      "By measuring the leg as the manufacturer directs",
+      "By using the largest size, which fits every leg",
+      "By the patient’s shoe size on the admission form",
+      "By the patient’s height as recorded in the chart"
+    ],
+    "answer": 0,
+    "explanation": "Size SCD sleeves by leg measurement for effective compression.",
+    "optionRationales": [
+      "Correct: Sleeves are sized by leg circumference (calf or thigh) per the manufacturer.",
+      "Incorrect: A too-large sleeve doesn’t compress properly.",
+      "Incorrect: Shoe size doesn’t determine sleeve size.",
+      "Incorrect: Height alone isn’t used."
+    ],
+    "reference": "AORN Guidelines, VTE prevention"
+  },
+  {
+    "id": "PRE-Q-0344",
+    "category": "preop",
+    "subtopic": "I.A.20",
+    "difficulty": 2,
+    "stem": "Besides mechanical devices, what other DVT prevention may be ordered for a surgical patient?",
+    "options": [
+      "A cold room to slow the patient’s circulation",
+      "Keeping the legs crossed to support the veins",
+      "Extra IV fluids to thin out the patient’s blood",
+      "An anticoagulant, such as subcutaneous heparin"
+    ],
+    "answer": 3,
+    "explanation": "DVT prophylaxis: mechanical (stockings, SCDs) and pharmacologic (heparin, enoxaparin), plus early mobility.",
+    "optionRationales": [
+      "Incorrect: Cold slows blood flow and raises clotting risk.",
+      "Incorrect: Crossed legs impede venous return.",
+      "Incorrect: IV fluids aren’t DVT prophylaxis.",
+      "Correct: Pharmacologic prophylaxis (e.g. heparin or enoxaparin) may be ordered with or instead of SCDs."
+    ],
+    "reference": "AORN Guidelines, VTE prevention"
+  },
+  {
+    "id": "PRE-Q-0345",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 1,
+    "stem": "In semi-Fowler’s position, about how high is the head of the bed raised?",
+    "options": [
+      "Lowered below the feet",
+      "About 5 to 10 degrees",
+      "Fully upright at 90 degrees",
+      "About 30 to 45 degrees"
+    ],
+    "answer": 3,
+    "explanation": "Fowler’s positions: semi (≈30–45°), Fowler (≈45–60°), high/sitting (≈90°).",
+    "optionRationales": [
+      "Incorrect: Head lower than feet is Trendelenburg.",
+      "Incorrect: That is barely raised.",
+      "Incorrect: Upright is high Fowler’s or sitting.",
+      "Correct: Semi-Fowler’s raises the head about 30–45°."
+    ],
+    "reference": "Fuller – Surgical Technology, positioning"
+  },
+  {
+    "id": "PRE-Q-0346",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "For lumbar spine surgery, the patient is placed prone on a Wilson frame. What does the frame do?",
+    "options": [
+      "It raises the legs above the level of the heart",
+      "It flexes the spine and keeps the abdomen free",
+      "It holds the head with pins in a fixed position",
+      "It rotates the patient onto the side for access"
+    ],
+    "answer": 1,
+    "explanation": "Prone frames (Wilson, Jackson) free the abdomen and support the chest and pelvis.",
+    "optionRationales": [
+      "Incorrect: It doesn’t raise the legs.",
+      "Correct: The curved frame opens the lumbar spaces and lets the abdomen hang free, lowering venous pressure.",
+      "Incorrect: Pins are part of a skull clamp.",
+      "Incorrect: It doesn’t rotate the patient."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0347",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "In the kidney (lateral) position, what is done to open the space between the ribs and the hip?",
+    "options": [
+      "The foot of the table is lowered all the way down",
+      "The patient’s arms are tucked along the sides",
+      "The head of the table is raised to sitting height",
+      "The kidney rest is raised and the table is flexed"
+    ],
+    "answer": 3,
+    "explanation": "Kidney position: lateral, kidney rest under the iliac crest raised, table flexed; return to flat before closure.",
+    "optionRationales": [
+      "Incorrect: Lowering the foot alone doesn’t open the flank.",
+      "Incorrect: Arm position doesn’t open the flank.",
+      "Incorrect: Raising the head doesn’t open the flank.",
+      "Correct: Raising the kidney rest and flexing the table widens the flank for access."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0348",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "In the lateral position, how are the arms usually supported?",
+    "options": [
+      "The upper arm hanging freely over the edge of the OR table",
+      "On a double arm board, with the upper arm padded and supported",
+      "Both arms raised above the head and strapped to the frame",
+      "Both tucked under the patient’s body to keep them out of the way"
+    ],
+    "answer": 1,
+    "explanation": "Lateral: lower arm forward on an arm board, upper arm on a padded support, both under 90°.",
+    "optionRationales": [
+      "Incorrect: A hanging arm stretches nerves.",
+      "Correct: A double arm board supports both arms at less than 90° and keeps the upper arm from pulling on the shoulder.",
+      "Incorrect: Arms above the head stretch the brachial plexus.",
+      "Incorrect: Arms under the body are compressed."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0349",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "Which type of stirrup supports the whole lower leg and reduces pressure on the peroneal nerve?",
+    "options": [
+      "Boot-type (e.g. Allen) stirrups",
+      "Candy-cane stirrups with slings",
+      "Knee crutch stirrups only",
+      "A simple foot loop on a post"
+    ],
+    "answer": 0,
+    "explanation": "Lithotomy: boot stirrups reduce point pressure; keep the leg off the post.",
+    "optionRationales": [
+      "Correct: Boot stirrups cradle the calf and foot, spreading pressure away from the lateral knee.",
+      "Incorrect: Candy-cane slings support only the feet and allow leg contact with the post.",
+      "Incorrect: Knee crutches press behind the knee.",
+      "Incorrect: A foot loop gives little support."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0350",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 3,
+    "stem": "At the end of a lithotomy case, the legs are lowered. What should the team watch for?",
+    "options": [
+      "A slower breathing rate from the change in position",
+      "A drop in blood pressure as blood shifts to the legs",
+      "A sudden rise in blood pressure from the leg movement",
+      "A rise in body temperature from the drapes coming off"
+    ],
+    "answer": 1,
+    "explanation": "Raise and lower legs slowly and together; anesthesia watches the blood pressure.",
+    "optionRationales": [
+      "Incorrect: Breathing isn’t the main concern.",
+      "Correct: Lowering the legs lets blood pool in them, which can cause hypotension; legs are lowered slowly together.",
+      "Incorrect: BP usually falls, not rises.",
+      "Incorrect: Temperature doesn’t rise from this."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0351",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 3,
+    "stem": "In the beach chair position for shoulder surgery, why does anesthesia pay close attention to blood pressure?",
+    "options": [
+      "Low pressure can reduce blood flow to the brain in the upright position",
+      "Low pressure makes the arthroscopy fluid pump stop working",
+      "High pressure forces air into the shoulder joint during the surgery",
+      "High pressure can make the shoulder joint bleed far more than usual"
+    ],
+    "answer": 0,
+    "explanation": "Beach chair: risk of cerebral hypoperfusion and venous air embolism; protect the head and neck.",
+    "optionRationales": [
+      "Correct: With the head above the heart, hypotension can mean poor cerebral perfusion; BP is assessed at brain level.",
+      "Incorrect: BP doesn’t affect the pump.",
+      "Incorrect: BP doesn’t force air into the joint.",
+      "Incorrect: Bleeding is a concern, but brain perfusion is the danger."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0352",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "In the prone position, how are the arms often placed?",
+    "options": [
+      "On arm boards, under 90 degrees, elbows bent and padded",
+      "Straight up above the head with the elbows locked",
+      "Under the chest so that they help support the patient’s weight",
+      "Hanging down toward the floor from both of the shoulders"
+    ],
+    "answer": 0,
+    "explanation": "Prone arms: on boards, < 90° abduction, elbows flexed and padded, or tucked at the sides.",
+    "optionRationales": [
+      "Correct: The “swimmer’s” position keeps the shoulders abducted under 90° with padded elbows.",
+      "Incorrect: Locked arms over the head stretch the plexus.",
+      "Incorrect: Arms under the chest are compressed.",
+      "Incorrect: Hanging arms stretch nerves and swell."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0353",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 3,
+    "stem": "For a hip pinning on a fracture table, how is the patient positioned?",
+    "options": [
+      "Supine against a padded perineal post, with traction on the injured leg",
+      "Sitting up, with the injured leg hanging down off the end of the table",
+      "Lateral, with the injured side down on a vacuum bean bag positioner",
+      "Prone on chest rolls, with both of the legs flexed up into lithotomy stirrups"
+    ],
+    "answer": 0,
+    "explanation": "Fracture table: padded perineal post, traction boot on the injured leg, well leg positioned for the C-arm.",
+    "optionRationales": [
+      "Correct: The fracture table uses a padded post and foot traction to reduce the fracture; the well leg is moved out of the way for imaging.",
+      "Incorrect: Sitting isn’t used.",
+      "Incorrect: The injured side isn’t placed down.",
+      "Incorrect: Prone isn’t used for hip pinning on a fracture table."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "PRE-Q-0354",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "Why are position changes made slowly under anesthesia?",
+    "options": [
+      "So that the room temperature doesn’t change too fast",
+      "So that the drapes don’t move off the operative site",
+      "So the body can adjust and blood pressure stays stable",
+      "So the surgeon has time to finish the skin prep"
+    ],
+    "answer": 2,
+    "explanation": "Move anesthetized patients slowly and with anesthesia’s agreement.",
+    "optionRationales": [
+      "Incorrect: Room temperature isn’t affected.",
+      "Incorrect: Drapes usually aren’t on during big repositioning.",
+      "Correct: Anesthesia blunts the body’s reflexes, so rapid moves can cause big BP changes.",
+      "Incorrect: Prep timing isn’t the reason."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0355",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "A patient with obesity is placed supine. What may be needed?",
+    "options": [
+      "No changes, since the standard table fits all",
+      "Table width extensions and arm board sleds",
+      "A child-sized head ring for neck support",
+      "Narrower arm boards to keep the arms close"
+    ],
+    "answer": 1,
+    "explanation": "Bariatric positioning: weight-rated table, width extensions, extra padding and straps.",
+    "optionRationales": [
+      "Incorrect: Standard tables may not be wide or strong enough.",
+      "Correct: Extensions keep the patient fully supported and the arms from falling off the table.",
+      "Incorrect: Child-sized devices don’t fit.",
+      "Incorrect: Narrow boards don’t support the arms."
+    ],
+    "reference": "Fuller – Surgical Technology, bariatric surgery"
+  },
+  {
+    "id": "PRE-Q-0356",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 3,
+    "stem": "Why might a deep tissue pressure injury from surgery not be noticed in the PACU?",
+    "options": [
+      "It is always hidden under the surgical dressing",
+      "It only appears after the sutures are removed",
+      "It can take 48–72 hours to appear on the skin",
+      "It shows up only while the patient is asleep"
+    ],
+    "answer": 2,
+    "explanation": "Positioning injuries may appear days later; good padding and documentation matter.",
+    "optionRationales": [
+      "Incorrect: It isn’t necessarily under the dressing.",
+      "Incorrect: Suture removal isn’t related.",
+      "Correct: Deep tissue injury may look like normal skin at first and appear days later.",
+      "Incorrect: It shows when it shows, asleep or awake."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0357",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "In the lateral position, how is the head supported?",
+    "options": [
+      "With the head hanging off the table so the airway stays open",
+      "On a pillow or support that keeps the neck in line with the spine",
+      "With no support, since the shoulder holds the head up by itself",
+      "With the head turned to face the floor for better drainage"
+    ],
+    "answer": 1,
+    "explanation": "Lateral: head in line with the spine, dependent ear and eye protected.",
+    "optionRationales": [
+      "Incorrect: A hanging head strains the neck.",
+      "Correct: Head support keeps the cervical spine neutral and the dependent ear and eye free of pressure.",
+      "Incorrect: Without support the neck bends sideways.",
+      "Incorrect: Turning to the floor twists the neck and presses the face."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0358",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "For a thyroidectomy, what is placed under the shoulders?",
+    "options": [
+      "A footboard, to stop the patient sliding",
+      "A kidney rest, to open the flank",
+      "A chest roll, to free the abdomen",
+      "A shoulder roll, to extend the neck"
+    ],
+    "answer": 3,
+    "explanation": "Thyroid/neck surgery: supine, shoulder roll, head ring, often slight reverse Trendelenburg.",
+    "optionRationales": [
+      "Incorrect: A footboard goes at the feet.",
+      "Incorrect: A kidney rest is for the flank.",
+      "Incorrect: Chest rolls are for prone.",
+      "Correct: A roll under the shoulders extends the neck and brings the thyroid forward."
+    ],
+    "reference": "Fuller – Surgical Technology, endocrine surgery"
+  },
+  {
+    "id": "PRE-Q-0359",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "During a total knee arthroplasty, what device may be clamped to the table to hold the knee bent at set angles?",
+    "options": [
+      "A Wilson spinal frame and pads",
+      "A kidney rest elevator bar",
+      "A foot positioner (leg holder)",
+      "A Mayfield three-pin skull clamp"
+    ],
+    "answer": 2,
+    "explanation": "TKA: supine, tourniquet, foot positioner or leg holder.",
+    "optionRationales": [
+      "Incorrect: A Wilson frame is for prone spine cases.",
+      "Incorrect: A kidney rest is for flank cases.",
+      "Correct: A foot positioner or leg holder keeps the knee flexed at chosen angles during the case.",
+      "Incorrect: A Mayfield is for the head."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "PRE-Q-0360",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "The patient is now in candy-cane stirrups for a cystoscopy. Which leg setup is correct?",
+    "options": [
+      "At the same height, with the hips not over-abducted",
+      "As wide apart as the stirrups will possibly allow",
+      "One higher than the other, for better surgical exposure",
+      "Crossed at the ankles to keep them both stable"
+    ],
+    "answer": 0,
+    "explanation": "Lithotomy: legs symmetrical, moved together, hips not over-abducted.",
+    "optionRationales": [
+      "Correct: Symmetrical legs with limited abduction protect the hips, nerves and back.",
+      "Incorrect: Over-abduction injures hips and nerves.",
+      "Incorrect: Uneven legs strain the pelvis and back.",
+      "Incorrect: Crossing the ankles isn’t possible or safe in stirrups."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0361",
+    "category": "preop",
+    "subtopic": "I.A.21",
+    "difficulty": 2,
+    "stem": "In reverse Trendelenburg, what happens to the blood in the legs, and what helps?",
+    "options": [
+      "It doesn’t move at all; nothing extra is needed",
+      "It pools in the arms; padded arm boards help",
+      "It rushes up to the head; a gel head ring helps",
+      "It pools in the legs; SCDs help venous return"
+    ],
+    "answer": 3,
+    "explanation": "Reverse Trendelenburg: venous pooling and hypotension risk; use SCDs and a footboard.",
+    "optionRationales": [
+      "Incorrect: Gravity does move blood.",
+      "Incorrect: The arms aren’t the main pooling site.",
+      "Incorrect: Head-down, not head-up, sends blood to the head.",
+      "Correct: Head-up tilt lets blood pool in the legs, lowering return to the heart; compression helps."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "PRE-Q-0362",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 2,
+    "stem": "If hair must be clipped, where and when should it be done?",
+    "options": [
+      "A week before surgery, so the skin has time to heal",
+      "Inside the OR after the sterile field has been fully set up",
+      "As close to surgery as possible, outside the OR if possible",
+      "The night before surgery, at home by the patient using a razor"
+    ],
+    "answer": 2,
+    "explanation": "Clip (don’t shave) only if needed, close to surgery, away from the sterile field.",
+    "optionRationales": [
+      "Incorrect: A week early defeats the purpose.",
+      "Incorrect: Loose hair contaminates an open sterile field.",
+      "Correct: Clipping close to surgery, away from open sterile supplies, limits contamination from loose hair.",
+      "Incorrect: Earlier removal increases SSI risk."
+    ],
+    "reference": "AORN Guidelines, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0363",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 2,
+    "stem": "In a vaginal and perineal prep, which area is prepped last?",
+    "options": [
+      "The labia",
+      "The inner thighs",
+      "The pubic area",
+      "The anus"
+    ],
+    "answer": 3,
+    "explanation": "Prep from clean to dirty; the anus is last and each sponge is discarded after it.",
+    "optionRationales": [
+      "Incorrect: Labia are prepped before the anus.",
+      "Incorrect: Thighs are prepped before the anus.",
+      "Incorrect: The pubic area is prepped early.",
+      "Correct: The anus is the most contaminated area, so it is prepped last with a sponge then discarded."
+    ],
+    "reference": "AORN Guidelines, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0364",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 3,
+    "stem": "A trauma patient has a dirty open wound in the operative area. How is it usually managed during the prep?",
+    "options": [
+      "The wound is scrubbed hard with a stiff brush and CHG before any irrigation is done",
+      "The wound is left alone, and the drapes are placed over it with no prep at all",
+      "The wound is filled with alcohol-based prep and left to dry fully before draping",
+      "The wound is irrigated with saline as the surgeon directs, then the skin around it is prepped"
+    ],
+    "answer": 3,
+    "explanation": "Traumatic wounds: irrigation per surgeon, gentle handling, antiseptic on intact skin.",
+    "optionRationales": [
+      "Incorrect: Harsh scrubbing damages tissue.",
+      "Incorrect: The skin around the wound still needs antisepsis.",
+      "Incorrect: Alcohol in an open wound damages tissue and is a fire risk.",
+      "Correct: Debris is irrigated out per the surgeon’s orders, and antiseptic prep is used on the surrounding skin, avoiding harsh agents in the wound."
+    ],
+    "reference": "AORN Guidelines, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0365",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 2,
+    "stem": "Which antiseptic is commonly used for an eye prep?",
+    "options": [
+      "Povidone-iodine 5% ophthalmic solution",
+      "Hydrogen peroxide 3% topical solution",
+      "Isopropyl alcohol 70% prep pad wipes",
+      "Chlorhexidine 2% in 70% isopropyl alcohol"
+    ],
+    "answer": 0,
+    "explanation": "Eye prep: povidone-iodine 5% (unless allergic); avoid CHG-alcohol near the eyes.",
+    "optionRationales": [
+      "Correct: Dilute povidone-iodine is safe for the eye and conjunctiva.",
+      "Incorrect: Peroxide isn’t used for eye prep.",
+      "Incorrect: Alcohol injures the eye.",
+      "Incorrect: CHG-alcohol can injure the cornea."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic surgery"
+  },
+  {
+    "id": "PRE-Q-0366",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 2,
+    "stem": "For hand surgery, how far does the prep usually extend?",
+    "options": [
+      "Only the palm, since that is where the incision is going to be made",
+      "From the wrist to the shoulder, leaving the hand itself for last",
+      "Only the back of the hand, leaving all of the fingers unprepped",
+      "Circumferentially, from the fingertips to above the elbow or tourniquet"
+    ],
+    "answer": 3,
+    "explanation": "Extremity preps are circumferential and cover all areas exposed by the drapes.",
+    "optionRationales": [
+      "Incorrect: The prep must cover the whole area that will be exposed.",
+      "Incorrect: The hand is part of the field and isn’t left out.",
+      "Incorrect: The fingers are part of the field.",
+      "Correct: The whole hand and forearm are prepped all the way around, up to the tourniquet."
+    ],
+    "reference": "AORN Guidelines, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0367",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 3,
+    "stem": "A CHG-alcohol prep is used on hairless skin. How long must it dry before draping, according to typical product instructions?",
+    "options": [
+      "Exactly 30 minutes, whatever the prep area",
+      "At least 3 minutes, and longer in hair",
+      "About 10 seconds, then drape at once",
+      "No time, as the drapes absorb it"
+    ],
+    "answer": 1,
+    "explanation": "Follow the prep product’s dry time; alcohol must dry before draping and ESU use.",
+    "optionRationales": [
+      "Incorrect: A fixed 30 minutes isn’t the instruction.",
+      "Correct: Labels typically require at least 3 minutes on hairless skin and up to an hour in hair, so vapors clear before drapes and ignition sources.",
+      "Incorrect: 10 seconds leaves flammable liquid.",
+      "Incorrect: Draping over wet alcohol traps flammable vapors."
+    ],
+    "reference": "AORN Guidelines, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0368",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 2,
+    "stem": "A gowned and gloved scrub has done the skin prep. What should they do before handling the drapes?",
+    "options": [
+      "Wash their gloves in saline",
+      "Change their gloves",
+      "Wipe their gloves dry",
+      "Nothing, gloves stay sterile"
+    ],
+    "answer": 1,
+    "explanation": "After prepping, change gloves before draping or touching the sterile field.",
+    "optionRationales": [
+      "Incorrect: Rinsing doesn’t restore sterility.",
+      "Correct: Gloves that touched the patient’s skin during prep are no longer sterile for handling drapes.",
+      "Incorrect: Wiping doesn’t restore sterility.",
+      "Incorrect: The skin isn’t sterile, so the gloves are contaminated."
+    ],
+    "reference": "AORN Guidelines, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0369",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 2,
+    "stem": "The skin at the site is heavily soiled with grease. What is done before the antiseptic prep?",
+    "options": [
+      "The soil is cleaned off first",
+      "The antiseptic is applied over it",
+      "The area is shaved with a razor",
+      "The area is covered with a drape"
+    ],
+    "answer": 0,
+    "explanation": "Remove gross contamination before applying the antiseptic.",
+    "optionRationales": [
+      "Correct: Gross soil and oils reduce antiseptic effect, so the skin is cleaned first.",
+      "Incorrect: Soil inactivates antiseptics.",
+      "Incorrect: Shaving isn’t cleaning and raises SSI risk.",
+      "Incorrect: Covering doesn’t clean it."
+    ],
+    "reference": "AORN Guidelines, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0370",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 3,
+    "stem": "Which caution applies when using CHG skin prep on very premature infants?",
+    "options": [
+      "It must be heated to body heat before use",
+      "It can cause skin irritation and chemical burns",
+      "It must be mixed with sterile water to dilute it",
+      "It works only if left on the skin for an hour"
+    ],
+    "answer": 1,
+    "explanation": "Neonates: choose prep agents carefully; avoid pooling and use the least amount needed.",
+    "optionRationales": [
+      "Incorrect: Heating isn’t the caution.",
+      "Correct: Premature infants’ thin skin is vulnerable to irritation and burns from CHG; use with care per the label.",
+      "Incorrect: It isn’t diluted on the field.",
+      "Incorrect: There is no hour-long requirement."
+    ],
+    "reference": "AORN Guidelines, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0371",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 2,
+    "stem": "After the prep, the surgical site marking should be:",
+    "options": [
+      "Redrawn by the scrub after it",
+      "Covered over by the drapes",
+      "Still visible after the prep",
+      "Washed off during the prep"
+    ],
+    "answer": 2,
+    "explanation": "Use marking that survives the prep; it must be visible at the time-out.",
+    "optionRationales": [
+      "Incorrect: The mark is made by the surgeon, not redrawn by the scrub.",
+      "Incorrect: The mark must be visible in the draped field.",
+      "Correct: The site mark must remain visible through prep and draping for the time-out.",
+      "Incorrect: Washing it off defeats its purpose."
+    ],
+    "reference": "The Joint Commission, Universal Protocol"
+  },
+  {
+    "id": "PRE-Q-0372",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 1,
+    "stem": "How wet should a prep sponge be when it is applied?",
+    "options": [
+      "Wrung out until it is dry",
+      "Moist, but not dripping",
+      "Completely dry to touch",
+      "Soaked and dripping wet"
+    ],
+    "answer": 1,
+    "explanation": "Avoid excess prep solution; prevent pooling.",
+    "optionRationales": [
+      "Incorrect: Wrung dry applies too little.",
+      "Correct: A moist sponge applies antiseptic without causing pools under the patient.",
+      "Incorrect: A dry sponge applies no antiseptic.",
+      "Incorrect: Dripping causes pooling and burns."
+    ],
+    "reference": "AORN Guidelines, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0373",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 1,
+    "stem": "What supplies are used for the skin prep?",
+    "options": [
+      "Any sponges left over from the last case",
+      "Clean towels and clean exam gloves",
+      "A sterile prep kit and sterile gloves",
+      "Unsterile gauze from the anesthesia cart"
+    ],
+    "answer": 2,
+    "explanation": "Skin prep uses sterile supplies and technique.",
+    "optionRationales": [
+      "Incorrect: Leftover sponges aren’t sterile or counted for this.",
+      "Incorrect: Clean supplies aren’t used for prep.",
+      "Correct: Skin prep is done with sterile supplies and sterile gloves.",
+      "Incorrect: Unsterile gauze isn’t used."
+    ],
+    "reference": "AORN Guidelines, patient skin antisepsis"
+  },
+  {
+    "id": "PRE-Q-0374",
+    "category": "preop",
+    "subtopic": "I.A.22",
+    "difficulty": 1,
+    "stem": "What is documented about the skin prep?",
+    "options": [
+      "Only that a prep was done, with no other details",
+      "The number of sponges used for the prep",
+      "The agent, the area prepped and who did it",
+      "The cost of the prep kit used for the patient"
+    ],
+    "answer": 2,
+    "explanation": "Record the prep agent, area, person and skin condition before and after.",
+    "optionRationales": [
+      "Incorrect: More detail is needed.",
+      "Incorrect: Prep sponge numbers aren’t routinely documented.",
+      "Correct: Documentation includes the agent, area, person performing it and skin condition.",
+      "Incorrect: Cost isn’t documented in the record."
+    ],
+    "reference": "AORN Guidelines, patient skin antisepsis"
   }
 ]
