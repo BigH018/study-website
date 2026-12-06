@@ -1838,5 +1838,1765 @@
     ],
     "reference": "CDC Guideline for the Prevention of Surgical Site Infection (2017); AORN Guidelines for Perioperative Practice, patient skin antisepsis",
     "reviewed": "2026-12-05"
+  },
+  {
+    "id": "MIC-Q-0081",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "difficulty": 1,
+    "stem": "A Gram stain shows Gram-positive cocci in chains. Which genus is most likely?",
+    "options": [
+      "Escherichia",
+      "Staphylococcus",
+      "Clostridium",
+      "Streptococcus"
+    ],
+    "answer": 3,
+    "explanation": "Cocci in chains = streptococci; cocci in clusters = staphylococci.",
+    "optionRationales": [
+      "Incorrect: Escherichia are Gram-negative rods.",
+      "Incorrect: Staphylococci form grape-like clusters.",
+      "Incorrect: Clostridium are Gram-positive rods.",
+      "Correct: Streptococci form chains of cocci."
+    ],
+    "reference": "Tortora – Microbiology: An Introduction, bacterial morphology"
+  },
+  {
+    "id": "MIC-Q-0082",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "difficulty": 1,
+    "stem": "What shape are spirilla and spirochetes?",
+    "options": [
+      "Round, in grape-like clusters",
+      "Spiral or corkscrew-shaped",
+      "Straight rods with flat ends",
+      "Comma-shaped curved rods only"
+    ],
+    "answer": 1,
+    "explanation": "Basic shapes: cocci (round), bacilli (rods), spirals.",
+    "optionRationales": [
+      "Incorrect: Round clusters are staphylococci.",
+      "Correct: Spiral bacteria include spirilla and spirochetes.",
+      "Incorrect: Rods are bacilli.",
+      "Incorrect: Comma shapes are vibrios."
+    ],
+    "reference": "Tortora – Microbiology: An Introduction, bacterial morphology"
+  },
+  {
+    "id": "MIC-Q-0083",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "difficulty": 1,
+    "stem": "Which Gram-negative rod is a normal gut organism and a common cause of urinary tract infections?",
+    "options": [
+      "Escherichia coli",
+      "Candida albicans",
+      "Staphylococcus aureus",
+      "Streptococcus pyogenes"
+    ],
+    "answer": 0,
+    "explanation": "E. coli: Gram-negative rod, gut flora, UTIs and abdominal wound infections.",
+    "optionRationales": [
+      "Correct: E. coli is a Gram-negative bowel organism and the leading cause of UTIs.",
+      "Incorrect: Candida is a yeast.",
+      "Incorrect: Staph aureus is a Gram-positive coccus.",
+      "Incorrect: Strep pyogenes is a Gram-positive coccus."
+    ],
+    "reference": "Tortora – Microbiology: An Introduction, enteric bacteria"
+  },
+  {
+    "id": "MIC-Q-0084",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "difficulty": 2,
+    "stem": "What is a facultative anaerobe?",
+    "options": [
+      "An organism that can grow with or without oxygen",
+      "An organism that needs very high oxygen levels",
+      "An organism that dies in the presence of any oxygen",
+      "An organism that only grows inside other cells"
+    ],
+    "answer": 0,
+    "explanation": "Oxygen needs: obligate aerobes, obligate anaerobes, facultative anaerobes.",
+    "optionRationales": [
+      "Correct: Facultative anaerobes switch between aerobic and anaerobic metabolism.",
+      "Incorrect: That is an obligate aerobe.",
+      "Incorrect: That is an obligate anaerobe.",
+      "Incorrect: That is an obligate intracellular organism."
+    ],
+    "reference": "Tortora – Microbiology: An Introduction, microbial growth"
+  },
+  {
+    "id": "MIC-Q-0085",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "difficulty": 2,
+    "stem": "What makes prions different from all other infectious agents?",
+    "options": [
+      "They are fungi that form spores in the soil",
+      "They are viruses that only infect animals",
+      "They are bacteria with very thick, waxy cell walls",
+      "They are misfolded proteins with no DNA"
+    ],
+    "answer": 3,
+    "explanation": "Prions (e.g. CJD) resist standard sterilization.",
+    "optionRationales": [
+      "Incorrect: They aren’t fungi.",
+      "Incorrect: They aren’t viruses.",
+      "Incorrect: They aren’t bacteria.",
+      "Correct: Prions are abnormal proteins that cause other proteins to misfold."
+    ],
+    "reference": "Tortora – Microbiology: An Introduction, prions"
+  },
+  {
+    "id": "MIC-Q-0086",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "difficulty": 2,
+    "stem": "Which mold can cause serious lung infections in immunocompromised patients?",
+    "options": [
+      "Treponema",
+      "Lactobacillus",
+      "Streptococcus",
+      "Aspergillus"
+    ],
+    "answer": 3,
+    "explanation": "Opportunistic fungi: Candida (yeast), Aspergillus (mold).",
+    "optionRationales": [
+      "Incorrect: Treponema is a spirochete.",
+      "Incorrect: Lactobacillus is a normal bacterium.",
+      "Incorrect: Streptococcus is a bacterium.",
+      "Correct: Aspergillus spores in the air can infect people with weak immunity."
+    ],
+    "reference": "Tortora – Microbiology: An Introduction, fungi"
+  },
+  {
+    "id": "MIC-Q-0087",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "difficulty": 2,
+    "stem": "Which anaerobe is a major part of normal colon flora and is often found in intra-abdominal abscesses?",
+    "options": [
+      "Neisseria gonorrhoeae",
+      "Bacteroides fragilis",
+      "Mycobacterium tuberculosis",
+      "Streptococcus pneumoniae"
+    ],
+    "answer": 1,
+    "explanation": "Colon surgery: cover Gram-negatives and anaerobes such as Bacteroides.",
+    "optionRationales": [
+      "Incorrect: N. gonorrhoeae is a sexually transmitted pathogen.",
+      "Correct: Bacteroides fragilis is a common anaerobe in colon-related infections.",
+      "Incorrect: M. tuberculosis is a respiratory pathogen.",
+      "Incorrect: S. pneumoniae is a respiratory pathogen."
+    ],
+    "reference": "Tortora – Microbiology: An Introduction, anaerobes"
+  },
+  {
+    "id": "MIC-Q-0088",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "difficulty": 2,
+    "stem": "What is the difference between pathogenicity and virulence?",
+    "options": [
+      "Pathogenicity is the ability to cause disease; virulence is how severe it is",
+      "Pathogenicity applies to viruses; virulence applies only to bacteria",
+      "They mean exactly the same thing in microbiology",
+      "Pathogenicity is how severe the disease is; virulence is the ability to cause it"
+    ],
+    "answer": 0,
+    "explanation": "Virulence factors include toxins, capsules and enzymes.",
+    "optionRationales": [
+      "Correct: A pathogen can cause disease; virulence describes the degree of that ability.",
+      "Incorrect: Both apply to all microbes.",
+      "Incorrect: They are related but distinct terms: one is ability, the other is degree.",
+      "Incorrect: This reverses them."
+    ],
+    "reference": "Tortora – Microbiology: An Introduction, pathogenicity"
+  },
+  {
+    "id": "MIC-Q-0089",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "difficulty": 3,
+    "stem": "How do exotoxins differ from endotoxins?",
+    "options": [
+      "Exotoxins are secreted proteins; endotoxins are in Gram-negative walls",
+      "Exotoxins come only from viruses; endotoxins come only from fungi in soil",
+      "Exotoxins are harmless; endotoxins are the only toxins that cause disease",
+      "Exotoxins are part of Gram-negative walls; endotoxins are secreted proteins"
+    ],
+    "answer": 0,
+    "explanation": "Endotoxin → fever and septic shock; exotoxins → specific effects (tetanus, botulism).",
+    "optionRationales": [
+      "Correct: Exotoxins (e.g. tetanus toxin) are released proteins; endotoxin is lipid A of the Gram-negative outer membrane.",
+      "Incorrect: Both are bacterial.",
+      "Incorrect: Exotoxins can be deadly.",
+      "Incorrect: This reverses them."
+    ],
+    "reference": "Tortora – Microbiology: An Introduction, toxins"
+  },
+  {
+    "id": "MIC-Q-0090",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "difficulty": 1,
+    "stem": "What is a healthcare-associated infection (HAI)?",
+    "options": [
+      "An infection that can’t be treated at all",
+      "An infection acquired while receiving care",
+      "An infection only staff can catch at work",
+      "An infection the patient already had before admission"
+    ],
+    "answer": 1,
+    "explanation": "Surgical site infections are among the most common healthcare-associated infections.",
+    "optionRationales": [
+      "Incorrect: Many HAIs are treatable.",
+      "Correct: HAIs develop in connection with healthcare, such as SSIs.",
+      "Incorrect: HAIs affect patients.",
+      "Incorrect: Pre-existing infections aren’t HAIs."
+    ],
+    "reference": "CDC, healthcare-associated infections"
+  },
+  {
+    "id": "MIC-Q-0091",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "difficulty": 2,
+    "stem": "What does a bacterial capsule do for the bacterium?",
+    "options": [
+      "It lets it make energy without any oxygen at all",
+      "It turns it purple in the Gram stain",
+      "It lets it swim using a whip-like tail",
+      "It helps it resist being engulfed"
+    ],
+    "answer": 3,
+    "explanation": "Capsules increase virulence by resisting phagocytosis.",
+    "optionRationales": [
+      "Incorrect: Metabolism isn’t the capsule’s role.",
+      "Incorrect: The cell wall determines Gram reaction.",
+      "Incorrect: Flagella give motility.",
+      "Correct: Capsules are antiphagocytic, increasing virulence."
+    ],
+    "reference": "Tortora – Microbiology: An Introduction, bacterial structures"
+  },
+  {
+    "id": "MIC-Q-0092",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "difficulty": 2,
+    "stem": "Why is a culture and sensitivity test ordered on a wound sample?",
+    "options": [
+      "To identify the organism and effective antibiotics",
+      "To measure how much blood was lost from the wound site",
+      "To show how old the wound is",
+      "To sterilize the wound before it is closed again"
+    ],
+    "answer": 0,
+    "explanation": "Collect cultures before antibiotics when possible.",
+    "optionRationales": [
+      "Correct: C&S identifies the pathogen and its antibiotic susceptibility.",
+      "Incorrect: It doesn’t measure blood loss.",
+      "Incorrect: It doesn’t date wounds.",
+      "Incorrect: Testing doesn’t sterilize."
+    ],
+    "reference": "Tortora – Microbiology: An Introduction, laboratory diagnosis"
+  },
+  {
+    "id": "MIC-Q-0093",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "difficulty": 2,
+    "stem": "Which bloodborne virus has no vaccine available?",
+    "options": [
+      "Hepatitis C virus",
+      "Measles virus",
+      "Influenza virus",
+      "Hepatitis B virus"
+    ],
+    "answer": 0,
+    "explanation": "Bloodborne pathogens: HBV (vaccine), HCV (no vaccine), HIV (no vaccine).",
+    "optionRationales": [
+      "Correct: There is no vaccine for hepatitis C.",
+      "Incorrect: Measles has a vaccine and isn’t bloodborne.",
+      "Incorrect: Influenza has a vaccine and isn’t bloodborne.",
+      "Incorrect: A hepatitis B vaccine exists and is offered to staff."
+    ],
+    "reference": "CDC, bloodborne pathogens"
+  },
+  {
+    "id": "MIC-Q-0094",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "difficulty": 2,
+    "stem": "How well does HIV survive outside the body?",
+    "options": [
+      "It survives steam sterilization unharmed",
+      "Very well; it lasts for years on dry surfaces in the OR",
+      "Poorly; common disinfectants kill it",
+      "It survives only in sterile water basins"
+    ],
+    "answer": 2,
+    "explanation": "Enveloped viruses are among the easiest organisms to kill.",
+    "optionRationales": [
+      "Incorrect: Steam kills it.",
+      "Incorrect: It doesn’t last for years.",
+      "Correct: HIV is an enveloped virus that is easily inactivated.",
+      "Incorrect: That isn’t true."
+    ],
+    "reference": "CDC, bloodborne pathogens"
+  },
+  {
+    "id": "MIC-Q-0095",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "difficulty": 2,
+    "stem": "Which organism appears as Gram-negative diplococci?",
+    "options": [
+      "Neisseria gonorrhoeae",
+      "Escherichia coli",
+      "Clostridium difficile",
+      "Staphylococcus aureus"
+    ],
+    "answer": 0,
+    "explanation": "Diplococci are cocci that occur in pairs, like Neisseria.",
+    "optionRationales": [
+      "Correct: Neisseria are Gram-negative diplococci.",
+      "Incorrect: E. coli is a Gram-negative rod.",
+      "Incorrect: C. diff is a Gram-positive rod.",
+      "Incorrect: Staph are Gram-positive clusters."
+    ],
+    "reference": "Tortora – Microbiology: An Introduction, Gram-negative cocci"
+  },
+  {
+    "id": "MIC-Q-0096",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "difficulty": 1,
+    "stem": "Which organism is the most common cause of surgical site infections?",
+    "options": [
+      "Clostridium tetani",
+      "Mycobacterium tuberculosis",
+      "Staphylococcus aureus",
+      "Treponema pallidum"
+    ],
+    "answer": 2,
+    "explanation": "S. aureus (including MRSA) is the top SSI organism.",
+    "optionRationales": [
+      "Incorrect: Tetanus is rare in surgical wounds.",
+      "Incorrect: TB rarely causes SSIs.",
+      "Correct: Staph aureus, often from the patient’s own skin or nose, is the leading SSI pathogen.",
+      "Incorrect: Treponema causes syphilis."
+    ],
+    "reference": "CDC, surgical site infection"
+  },
+  {
+    "id": "MIC-Q-0097",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "difficulty": 2,
+    "stem": "Joseph Lister is known for which contribution to surgery?",
+    "options": [
+      "The discovery of penicillin",
+      "The first vaccine against smallpox virus",
+      "Antiseptic surgery with carbolic acid",
+      "The invention of the microscope"
+    ],
+    "answer": 2,
+    "explanation": "History: Semmelweis (handwashing), Lister (antisepsis), Halsted (gloves, tissue handling).",
+    "optionRationales": [
+      "Incorrect: Penicillin was Fleming.",
+      "Incorrect: Smallpox vaccination was Jenner.",
+      "Correct: Lister introduced antisepsis with carbolic acid (phenol) in the 1860s.",
+      "Incorrect: Early microscopes were van Leeuwenhoek and others."
+    ],
+    "reference": "Tortora – Microbiology: An Introduction, history of microbiology"
+  },
+  {
+    "id": "MIC-Q-0098",
+    "category": "micro",
+    "subtopic": "III.B.1.a",
+    "difficulty": 2,
+    "stem": "Ignaz Semmelweis reduced deaths from childbed fever by introducing what?",
+    "options": [
+      "Steam sterilization of all instruments",
+      "Handwashing with chlorinated lime",
+      "Antibiotics before delivery",
+      "Surgical masks for all staff"
+    ],
+    "answer": 1,
+    "explanation": "Hand hygiene remains the most important infection-control measure.",
+    "optionRationales": [
+      "Incorrect: Steam sterilization came later.",
+      "Correct: He required physicians to wash hands in chlorinated lime, cutting deaths sharply.",
+      "Incorrect: Antibiotics came much later.",
+      "Incorrect: Masks came later."
+    ],
+    "reference": "Tortora – Microbiology: An Introduction, history of microbiology"
+  },
+  {
+    "id": "MIC-Q-0099",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "difficulty": 1,
+    "stem": "A patient has MRSA in a wound. Which transmission-based precautions are used?",
+    "options": [
+      "Airborne precautions with an N95",
+      "No precautions beyond hand hygiene",
+      "Droplet precautions with a surgical mask only",
+      "Contact precautions (gloves, gown)"
+    ],
+    "answer": 3,
+    "explanation": "Contact precautions: MRSA, VRE, C. diff.",
+    "optionRationales": [
+      "Incorrect: MRSA isn’t airborne.",
+      "Incorrect: Contact precautions are added to standard ones.",
+      "Incorrect: It isn’t mainly droplet-spread.",
+      "Correct: MRSA spreads by contact; gloves and gowns are used."
+    ],
+    "reference": "CDC, isolation precautions"
+  },
+  {
+    "id": "MIC-Q-0100",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "difficulty": 2,
+    "stem": "Which precautions are used for a patient with influenza?",
+    "options": [
+      "No precautions, since influenza isn’t contagious",
+      "Droplet precautions, including a surgical mask",
+      "Contact precautions with gloves only",
+      "Airborne precautions with a negative-pressure room only"
+    ],
+    "answer": 1,
+    "explanation": "Droplet precautions: influenza, pertussis, some meningitis.",
+    "optionRationales": [
+      "Incorrect: Influenza is contagious.",
+      "Correct: Influenza spreads mainly by large droplets; a mask is worn close to the patient.",
+      "Incorrect: Gloves alone don’t protect from droplets.",
+      "Incorrect: Influenza is usually droplet, not airborne, precautions."
+    ],
+    "reference": "CDC, isolation precautions"
+  },
+  {
+    "id": "MIC-Q-0101",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "difficulty": 3,
+    "stem": "Must a patient with MRSA always be scheduled as the last case of the day?",
+    "options": [
+      "Yes; the room must be closed for 24 hours afterward",
+      "No; the surgery should be postponed instead",
+      "Yes; the room needs a full terminal clean first",
+      "No; standard cleaning between cases works"
+    ],
+    "answer": 3,
+    "explanation": "All rooms are cleaned to the same standard; scheduling last isn’t required.",
+    "optionRationales": [
+      "Incorrect: Closing the room isn’t required.",
+      "Incorrect: Surgery isn’t postponed for MRSA alone.",
+      "Incorrect: Routine turnover cleaning is sufficient.",
+      "Correct: Thorough standard cleaning and disinfection make scheduling order unnecessary."
+    ],
+    "reference": "AORN Guidelines, environmental cleaning"
+  },
+  {
+    "id": "MIC-Q-0102",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "difficulty": 2,
+    "stem": "According to WHO, which is one of the “5 moments” for hand hygiene?",
+    "options": [
+      "After leaving the hospital",
+      "Before touching a patient",
+      "After using the phone at home",
+      "Before reading a chart"
+    ],
+    "answer": 1,
+    "explanation": "Hand hygiene at the 5 moments prevents HAIs.",
+    "optionRationales": [
+      "Incorrect: That isn’t one of the moments.",
+      "Correct: The 5 moments: before patient contact, before aseptic tasks, after body fluid exposure, after patient contact, after touching patient surroundings.",
+      "Incorrect: That isn’t a clinical moment.",
+      "Incorrect: That isn’t one of the moments."
+    ],
+    "reference": "World Health Organization, 5 Moments for Hand Hygiene"
+  },
+  {
+    "id": "MIC-Q-0103",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "difficulty": 2,
+    "stem": "Why are artificial nails banned for perioperative staff?",
+    "options": [
+      "They make the surgical gloves slip off the hands",
+      "They change the color of the surgical skin prep solution",
+      "They make the surgical scrub take much longer",
+      "They harbor Gram-negative bacteria"
+    ],
+    "answer": 3,
+    "explanation": "Keep natural nails short; no artificial nails.",
+    "optionRationales": [
+      "Incorrect: Glove slipping isn’t the main reason.",
+      "Incorrect: Prep color isn’t affected.",
+      "Incorrect: Scrub time isn’t the issue.",
+      "Correct: Artificial nails have been linked to outbreaks of Gram-negative infections."
+    ],
+    "reference": "AORN Guidelines, hand hygiene"
+  },
+  {
+    "id": "MIC-Q-0104",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "difficulty": 2,
+    "stem": "Which organism is a common resident (normal) flora of the skin?",
+    "options": [
+      "Clostridium tetani",
+      "Mycobacterium tuberculosis",
+      "Staphylococcus epidermidis",
+      "Salmonella typhi"
+    ],
+    "answer": 2,
+    "explanation": "Resident skin flora can still cause infection, especially of implants.",
+    "optionRationales": [
+      "Incorrect: C. tetani lives in soil.",
+      "Incorrect: TB isn’t normal flora.",
+      "Correct: S. epidermidis lives on normal skin and can infect implants.",
+      "Incorrect: Salmonella isn’t skin flora."
+    ],
+    "reference": "Tortora – Microbiology: An Introduction, normal microbiota"
+  },
+  {
+    "id": "MIC-Q-0105",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "difficulty": 2,
+    "stem": "How do transient flora differ from resident flora on the hands?",
+    "options": [
+      "Transient flora are only found on the feet, not the hands",
+      "Transient flora are picked up by contact and removed by hand hygiene",
+      "Transient flora live deep in the skin and can’t be removed by any method at all",
+      "Transient flora are always harmless and never cause infection"
+    ],
+    "answer": 1,
+    "explanation": "Hand hygiene removes transient flora; surgical scrub also reduces resident flora.",
+    "optionRationales": [
+      "Incorrect: They are found on hands.",
+      "Correct: Transient organisms sit on the surface and are removed by washing; resident flora live deeper.",
+      "Incorrect: That describes resident flora more.",
+      "Incorrect: Transient flora include many pathogens."
+    ],
+    "reference": "Tortora – Microbiology: An Introduction, normal microbiota"
+  },
+  {
+    "id": "MIC-Q-0106",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "difficulty": 1,
+    "stem": "What does “asepsis” mean?",
+    "options": [
+      "The absence of disease-causing microbes",
+      "The killing of all bacterial spores",
+      "The use of antibiotics before surgery",
+      "The presence of only a few harmless bacteria"
+    ],
+    "answer": 0,
+    "explanation": "Aseptic technique prevents contamination by pathogens.",
+    "optionRationales": [
+      "Correct: Asepsis is freedom from pathogenic microorganisms.",
+      "Incorrect: That is sterilization.",
+      "Incorrect: That is antibiotic prophylaxis.",
+      "Incorrect: That isn’t asepsis."
+    ],
+    "reference": "Fuller – Surgical Technology, aseptic technique"
+  },
+  {
+    "id": "MIC-Q-0107",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "difficulty": 2,
+    "stem": "How does sterile technique differ from clean technique?",
+    "options": [
+      "Sterile technique uses no gloves at all; clean technique uses sterile gloves",
+      "Clean technique is stricter and is used for surgery",
+      "They are the same and the terms can always be swapped",
+      "Sterile technique keeps items free of microbes; clean technique reduces them"
+    ],
+    "answer": 3,
+    "explanation": "Surgery requires sterile technique, not just clean technique.",
+    "optionRationales": [
+      "Incorrect: Sterile technique uses sterile gloves.",
+      "Incorrect: Surgery uses sterile technique.",
+      "Incorrect: They differ in strictness; surgery needs fully sterile technique.",
+      "Correct: Sterile technique uses sterile items and fields; clean technique limits contamination."
+    ],
+    "reference": "Fuller – Surgical Technology, aseptic technique"
+  },
+  {
+    "id": "MIC-Q-0108",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "difficulty": 1,
+    "stem": "What is “bioburden”?",
+    "options": [
+      "The amount of blood lost during an operation",
+      "The cost of treating a surgical site infection",
+      "The number of microbes on an item before sterilizing",
+      "The weight of an instrument tray after it has been washed"
+    ],
+    "answer": 2,
+    "explanation": "Lower bioburden makes sterilization more reliable.",
+    "optionRationales": [
+      "Incorrect: It isn’t blood loss.",
+      "Incorrect: It isn’t cost.",
+      "Correct: Bioburden is the microbial load on a device; cleaning reduces it.",
+      "Incorrect: It isn’t weight."
+    ],
+    "reference": "Fuller – Surgical Technology, sterilization"
+  },
+  {
+    "id": "MIC-Q-0109",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "difficulty": 2,
+    "stem": "What is a biofilm, and why does it matter for instruments?",
+    "options": [
+      "A plastic film placed over sterile trays for storage",
+      "A slimy layer of microbes that resists cleaning",
+      "A layer of lubricant that protects instrument hinges",
+      "A thin film of steam left on instruments after a sterilizer cycle"
+    ],
+    "answer": 1,
+    "explanation": "Prevent biofilms by keeping instruments moist and cleaning promptly.",
+    "optionRationales": [
+      "Incorrect: That is a dust cover.",
+      "Correct: Biofilms protect bacteria and form when soil is left; prompt cleaning prevents them.",
+      "Incorrect: That is instrument milk.",
+      "Incorrect: That is condensate."
+    ],
+    "reference": "Tortora – Microbiology: An Introduction, biofilms"
+  },
+  {
+    "id": "MIC-Q-0110",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "difficulty": 3,
+    "stem": "Why are infections of implants such as joint replacements so hard to treat?",
+    "options": [
+      "Bacteria form biofilms on the implant that antibiotics can’t reach",
+      "Implants are made of a metal that destroys all antibiotics nearby",
+      "Implants make the patient allergic to every antibiotic",
+      "Implants always contain bacteria from the factory"
+    ],
+    "answer": 0,
+    "explanation": "Strict asepsis is critical in implant surgery.",
+    "optionRationales": [
+      "Correct: Biofilm on the implant protects bacteria, often requiring removal of the device.",
+      "Incorrect: Metal doesn’t destroy antibiotics.",
+      "Incorrect: Implants don’t cause universal allergy.",
+      "Incorrect: Implants are sterile when made."
+    ],
+    "reference": "Tortora – Microbiology: An Introduction, biofilms"
+  },
+  {
+    "id": "MIC-Q-0111",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "difficulty": 1,
+    "stem": "How do Standard Precautions relate to transmission-based precautions?",
+    "options": [
+      "Transmission-based precautions replace Standard Precautions",
+      "Standard Precautions are only for those patients with known infections",
+      "Transmission-based precautions are added on top of Standard ones",
+      "Neither is used in the operating room"
+    ],
+    "answer": 2,
+    "explanation": "Standard for all; add contact, droplet or airborne as needed.",
+    "optionRationales": [
+      "Incorrect: They don’t replace them.",
+      "Incorrect: Standard Precautions apply to all patients.",
+      "Correct: Standard Precautions apply to everyone; extra precautions are layered on as needed.",
+      "Incorrect: Both are used in the OR."
+    ],
+    "reference": "CDC, isolation precautions"
+  },
+  {
+    "id": "MIC-Q-0112",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "difficulty": 2,
+    "stem": "What is vancomycin-resistant Enterococcus (VRE)?",
+    "options": [
+      "A fungus resistant to every antifungal drug",
+      "A gut bacterium resistant to vancomycin; contact precautions",
+      "A virus that causes pneumonia and needs full airborne isolation",
+      "A skin bacterium that is harmless to all patients"
+    ],
+    "answer": 1,
+    "explanation": "Multidrug-resistant organisms: MRSA, VRE, CRE; contact precautions.",
+    "optionRationales": [
+      "Incorrect: It isn’t a fungus.",
+      "Correct: VRE is a resistant enterococcus spread by contact.",
+      "Incorrect: It isn’t a virus.",
+      "Incorrect: It can cause serious infections."
+    ],
+    "reference": "CDC, multidrug-resistant organisms"
+  },
+  {
+    "id": "MIC-Q-0113",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "difficulty": 1,
+    "stem": "When should hand hygiene be performed in relation to putting on clean gloves?",
+    "options": [
+      "Only after taking gloves off at the end of the day",
+      "Never, since gloves replace the need for hand hygiene",
+      "Only if the gloves were visibly soiled",
+      "Before putting gloves on and after taking them off"
+    ],
+    "answer": 3,
+    "explanation": "Hand hygiene before and after glove use.",
+    "optionRationales": [
+      "Incorrect: It is needed more often.",
+      "Incorrect: Gloves can have defects and hands get contaminated removing them.",
+      "Incorrect: It is needed every time.",
+      "Correct: Gloves don’t replace hand hygiene; it is done before and after use."
+    ],
+    "reference": "CDC, hand hygiene"
+  },
+  {
+    "id": "MIC-Q-0114",
+    "category": "micro",
+    "subtopic": "III.B.1.b",
+    "difficulty": 3,
+    "stem": "A surgical technologist has herpetic whitlow (a herpes infection) on a finger. What is appropriate?",
+    "options": [
+      "They can scrub if the lesion is covered with a bandage",
+      "They can scrub as long as they wear two pairs of sterile gloves",
+      "They should avoid direct patient contact until it heals",
+      "They should only work on patients who have herpes"
+    ],
+    "answer": 2,
+    "explanation": "Staff with active infections follow occupational health restrictions.",
+    "optionRationales": [
+      "Incorrect: A bandage isn’t enough.",
+      "Incorrect: Double gloving isn’t enough.",
+      "Correct: Active herpetic lesions on the hands are a transmission risk, so direct patient care is restricted.",
+      "Incorrect: That isn’t an acceptable approach."
+    ],
+    "reference": "CDC, infection control in healthcare personnel"
+  },
+  {
+    "id": "MIC-Q-0115",
+    "category": "micro",
+    "subtopic": "III.B.1.c",
+    "difficulty": 1,
+    "stem": "Which is one of Halsted’s principles?",
+    "options": [
+      "Leaving dead space open",
+      "Large, tight sutures",
+      "Meticulous hemostasis",
+      "Using dry sponges on bowel"
+    ],
+    "answer": 2,
+    "explanation": "Halsted: gentle handling, hemostasis, blood supply, asepsis, minimal tension, accurate approximation, close dead space.",
+    "optionRationales": [
+      "Incorrect: Dead space should be closed.",
+      "Incorrect: Large, tight sutures strangle tissue.",
+      "Correct: Careful control of bleeding prevents hematoma and infection.",
+      "Incorrect: Dry sponges injure bowel."
+    ],
+    "reference": "Fuller – Surgical Technology, tissue handling"
+  },
+  {
+    "id": "MIC-Q-0116",
+    "category": "micro",
+    "subtopic": "III.B.1.c",
+    "difficulty": 1,
+    "stem": "Why does the surgeon try to preserve the blood supply to tissue?",
+    "options": [
+      "Tissue needs oxygen and nutrients to heal and resist infection",
+      "It shortens the length of the operation",
+      "Blood makes the tissue easier to see in the surgical field",
+      "Blood vessels hold the sutures in place"
+    ],
+    "answer": 0,
+    "explanation": "Preserve the blood supply to tissue so it can heal and resist infection.",
+    "optionRationales": [
+      "Correct: Well-perfused tissue heals and fights infection.",
+      "Incorrect: It isn’t about time.",
+      "Incorrect: Visibility isn’t the reason.",
+      "Incorrect: Vessels don’t hold sutures."
+    ],
+    "reference": "Fuller – Surgical Technology, tissue handling"
+  },
+  {
+    "id": "MIC-Q-0117",
+    "category": "micro",
+    "subtopic": "III.B.1.c",
+    "difficulty": 1,
+    "stem": "Which Halsted principle relates to keeping microbes out of the wound?",
+    "options": [
+      "Large incisions for every case",
+      "Rapid surgery at any cost",
+      "Strict aseptic technique",
+      "Avoiding all wound drains"
+    ],
+    "answer": 2,
+    "explanation": "Strict aseptic technique is one of Halsted’s principles of tissue handling.",
+    "optionRationales": [
+      "Incorrect: Incisions should fit the need.",
+      "Incorrect: Speed at any cost isn’t a principle.",
+      "Correct: Asepsis prevents contamination of the wound.",
+      "Incorrect: Drains are used when indicated."
+    ],
+    "reference": "Fuller – Surgical Technology, tissue handling"
+  },
+  {
+    "id": "MIC-Q-0118",
+    "category": "micro",
+    "subtopic": "III.B.1.c",
+    "difficulty": 2,
+    "stem": "Why are tissue layers closed so that they line up accurately?",
+    "options": [
+      "It makes the wound drain more fluid into the outer dressing",
+      "Accurate approximation helps it heal strongly with less scarring",
+      "It allows the skin to be closed with tape only",
+      "It lets the surgeon use fewer sutures than usual"
+    ],
+    "answer": 1,
+    "explanation": "Approximate tissue layer to layer without tension.",
+    "optionRationales": [
+      "Incorrect: Good closure doesn’t increase drainage.",
+      "Correct: Matching layers restores anatomy and supports strong healing.",
+      "Incorrect: Closure method depends on the wound.",
+      "Incorrect: Fewer sutures isn’t the goal."
+    ],
+    "reference": "Fuller – Surgical Technology, tissue handling"
+  },
+  {
+    "id": "MIC-Q-0119",
+    "category": "micro",
+    "subtopic": "III.B.1.c",
+    "difficulty": 2,
+    "stem": "Why should exposed tissues not be left to dry under the OR lights?",
+    "options": [
+      "Drying stops the tissue from bleeding forever",
+      "Drying makes the sutures absorb faster",
+      "Drying damages and kills surface cells",
+      "Drying makes the tissue easier to cut"
+    ],
+    "answer": 2,
+    "explanation": "Keep exposed tissue moist with warm saline.",
+    "optionRationales": [
+      "Incorrect: It doesn’t provide hemostasis.",
+      "Incorrect: It doesn’t affect suture absorption.",
+      "Correct: Desiccated tissue dies, raising infection and adhesion risk; tissue is kept moist.",
+      "Incorrect: Drying doesn’t help cutting."
+    ],
+    "reference": "Fuller – Surgical Technology, tissue handling"
+  },
+  {
+    "id": "MIC-Q-0120",
+    "category": "micro",
+    "subtopic": "III.B.1.c",
+    "difficulty": 2,
+    "stem": "Why are crushing clamps such as Kochers avoided on tissue that will remain in the patient?",
+    "options": [
+      "They are too short to reach the deep tissue",
+      "They can’t be sterilized in steam",
+      "They are only for holding drapes",
+      "They damage tissue and its blood supply"
+    ],
+    "answer": 3,
+    "explanation": "Use atraumatic instruments on tissue that stays.",
+    "optionRationales": [
+      "Incorrect: Length isn’t the issue.",
+      "Incorrect: They can be steam sterilized.",
+      "Incorrect: Towel clips hold drapes.",
+      "Correct: Crushing injures tissue that must heal; atraumatic instruments are used instead."
+    ],
+    "reference": "Fuller – Surgical Technology, tissue handling"
+  },
+  {
+    "id": "MIC-Q-0121",
+    "category": "micro",
+    "subtopic": "III.B.1.c",
+    "difficulty": 3,
+    "stem": "Why are large “mass” ligatures that bundle a lot of tissue avoided?",
+    "options": [
+      "They strangle tissue, leaving dead tissue that can get infected",
+      "They take too long to tie and slow down the whole case",
+      "They are harder for the scrub to count",
+      "They use up suture that could be saved"
+    ],
+    "answer": 0,
+    "explanation": "Ligate precisely, with minimal tissue in each tie.",
+    "optionRationales": [
+      "Correct: Mass ligatures cause ischemic necrosis; small bites are used.",
+      "Incorrect: Time isn’t the main concern.",
+      "Incorrect: Counting isn’t the issue.",
+      "Incorrect: Saving suture isn’t the reason."
+    ],
+    "reference": "Fuller – Surgical Technology, tissue handling"
+  },
+  {
+    "id": "MIC-Q-0122",
+    "category": "micro",
+    "subtopic": "III.B.1.c",
+    "difficulty": 1,
+    "stem": "Why is excessive traction on tissue avoided?",
+    "options": [
+      "It can tear tissue and damage vessels",
+      "It reduces the need for retractors",
+      "It helps the anesthetic work faster",
+      "It makes the tissue heal much more quickly"
+    ],
+    "answer": 0,
+    "explanation": "Use gentle, controlled traction to avoid tearing tissue and vessels.",
+    "optionRationales": [
+      "Correct: Too much pulling injures tissue and vessels.",
+      "Incorrect: Retractors are still needed.",
+      "Incorrect: It doesn’t affect anesthesia.",
+      "Incorrect: It doesn’t speed healing."
+    ],
+    "reference": "Fuller – Surgical Technology, tissue handling"
+  },
+  {
+    "id": "MIC-Q-0123",
+    "category": "micro",
+    "subtopic": "III.B.1.c",
+    "difficulty": 2,
+    "stem": "Why is excess foreign material, such as extra suture or hemostatic agent, avoided in the wound?",
+    "options": [
+      "Foreign bodies make the wound heal faster",
+      "Foreign bodies help the patient feel less pain",
+      "Foreign bodies increase the risk of infection",
+      "Foreign bodies are needed for scar formation"
+    ],
+    "answer": 2,
+    "explanation": "Leave as little foreign material as possible.",
+    "optionRationales": [
+      "Incorrect: It doesn’t speed healing.",
+      "Incorrect: It doesn’t relieve pain.",
+      "Correct: Foreign material lowers the number of bacteria needed to cause infection.",
+      "Incorrect: It isn’t needed for scarring."
+    ],
+    "reference": "Fuller – Surgical Technology, tissue handling"
+  },
+  {
+    "id": "MIC-Q-0124",
+    "category": "micro",
+    "subtopic": "III.B.1.c",
+    "difficulty": 2,
+    "stem": "When closing skin, why are the edges usually everted (turned slightly outward)?",
+    "options": [
+      "Everted edges let the wound drain into the skin",
+      "Everted edges make the sutures easier to remove",
+      "Everted edges heal with a flatter, stronger scar",
+      "Inverted edges are always less painful for patients"
+    ],
+    "answer": 2,
+    "explanation": "Evert the skin edges during closure for the best healing and a flat scar.",
+    "optionRationales": [
+      "Incorrect: Eversion isn’t for drainage.",
+      "Incorrect: Suture removal isn’t the reason.",
+      "Correct: Eversion brings the dermis together and avoids a depressed scar.",
+      "Incorrect: Inverted edges heal poorly."
+    ],
+    "reference": "Fuller – Surgical Technology, wound closure"
+  },
+  {
+    "id": "MIC-Q-0125",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "difficulty": 2,
+    "stem": "About how long does the inflammatory phase of wound healing last?",
+    "options": [
+      "Only the first 5 minutes after injury",
+      "About 6 months to 1 year",
+      "About 3 to 4 weeks",
+      "About the first 3–5 days"
+    ],
+    "answer": 3,
+    "explanation": "Healing phases: inflammatory (days), proliferative (to ~3 weeks), maturation (up to 1–2 years).",
+    "optionRationales": [
+      "Incorrect: Hemostasis is immediate, but inflammation lasts longer.",
+      "Incorrect: That is the maturation phase.",
+      "Incorrect: That overlaps the proliferative phase.",
+      "Correct: Inflammation starts at injury and lasts several days."
+    ],
+    "reference": "Fuller – Surgical Technology, wound healing"
+  },
+  {
+    "id": "MIC-Q-0126",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "difficulty": 2,
+    "stem": "How long can the maturation (remodeling) phase of wound healing last?",
+    "options": [
+      "About 1 week",
+      "About 2 days",
+      "About 24 hours in all",
+      "Up to 1–2 years"
+    ],
+    "answer": 3,
+    "explanation": "Scars keep remodeling and gaining strength for a year or more.",
+    "optionRationales": [
+      "Incorrect: A week is too short.",
+      "Incorrect: Two days is too short.",
+      "Incorrect: 24 hours is far too short.",
+      "Correct: Collagen remodels and the scar strengthens for months to years."
+    ],
+    "reference": "Fuller – Surgical Technology, wound healing"
+  },
+  {
+    "id": "MIC-Q-0127",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "difficulty": 1,
+    "stem": "What is wound dehiscence?",
+    "options": [
+      "Excess scar tissue growing above the skin",
+      "Protrusion of organs out through an open wound",
+      "Partial or complete separation of the wound",
+      "A collection of blood under the incision"
+    ],
+    "answer": 2,
+    "explanation": "Dehiscence may lead to evisceration, a surgical emergency.",
+    "optionRationales": [
+      "Incorrect: That is a keloid or hypertrophic scar.",
+      "Incorrect: That is evisceration.",
+      "Correct: Dehiscence is the wound coming apart.",
+      "Incorrect: That is a hematoma."
+    ],
+    "reference": "Fuller – Surgical Technology, wound healing"
+  },
+  {
+    "id": "MIC-Q-0128",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "difficulty": 2,
+    "stem": "Why does a low serum albumin (protein deficiency) delay wound healing?",
+    "options": [
+      "Protein is needed to build tissue and collagen",
+      "Protein causes the wound to bleed more",
+      "Protein makes the sutures dissolve much too quickly",
+      "Protein lowers the patient’s oxygen levels"
+    ],
+    "answer": 0,
+    "explanation": "Nutrition (protein, vitamin C, zinc) supports healing.",
+    "optionRationales": [
+      "Correct: Collagen synthesis and immune function need protein.",
+      "Incorrect: It doesn’t cause bleeding.",
+      "Incorrect: It doesn’t affect suture dissolution like that.",
+      "Incorrect: It doesn’t lower oxygen."
+    ],
+    "reference": "Fuller – Surgical Technology, wound healing"
+  },
+  {
+    "id": "MIC-Q-0129",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "difficulty": 2,
+    "stem": "Why are obese patients at higher risk of wound complications?",
+    "options": [
+      "Fatty tissue has a poor blood supply",
+      "Fatty tissue produces extra collagen far too quickly",
+      "Fatty tissue blocks the effect of skin prep",
+      "Fatty tissue makes antibiotics work too well"
+    ],
+    "answer": 0,
+    "explanation": "Obesity: higher SSI and dehiscence risk.",
+    "optionRationales": [
+      "Correct: Adipose tissue is poorly vascularized; dead space and tension raise infection and dehiscence risk.",
+      "Incorrect: Collagen overproduction isn’t the issue.",
+      "Incorrect: Prep still works on skin.",
+      "Incorrect: Antibiotic dosing may need adjusting, not working too well."
+    ],
+    "reference": "Fuller – Surgical Technology, wound healing"
+  },
+  {
+    "id": "MIC-Q-0130",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "difficulty": 2,
+    "stem": "How does prior radiation therapy to an area affect surgical wound healing?",
+    "options": [
+      "It has no effect after a few weeks",
+      "It damages small vessels, slowing healing",
+      "It makes the skin heal with no scar",
+      "It speeds healing by sterilizing all of the tissue"
+    ],
+    "answer": 1,
+    "explanation": "Irradiated tissue heals poorly and infects more easily.",
+    "optionRationales": [
+      "Incorrect: Effects can last years.",
+      "Correct: Radiation causes fibrosis and poor blood supply, impairing healing.",
+      "Incorrect: It doesn’t prevent scarring.",
+      "Incorrect: It doesn’t speed healing."
+    ],
+    "reference": "Fuller – Surgical Technology, wound healing"
+  },
+  {
+    "id": "MIC-Q-0131",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "difficulty": 3,
+    "stem": "How does a hypertrophic scar differ from a keloid?",
+    "options": [
+      "A hypertrophic scar stays within the edges; a keloid grows beyond",
+      "A hypertrophic scar is flat; a keloid is sunken below the skin",
+      "They are the same and the terms mean the same thing",
+      "A hypertrophic scar grows beyond the edges; a keloid stays within them"
+    ],
+    "answer": 0,
+    "explanation": "Keloids extend beyond the wound and often recur.",
+    "optionRationales": [
+      "Correct: Hypertrophic scars are raised but confined; keloids extend past the original wound.",
+      "Incorrect: Both are raised.",
+      "Incorrect: They differ in whether the scar spreads past the wound edges.",
+      "Incorrect: This reverses them."
+    ],
+    "reference": "Fuller – Surgical Technology, wound healing"
+  },
+  {
+    "id": "MIC-Q-0132",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "difficulty": 3,
+    "stem": "About how soon is a clean, closed incision sealed by new epithelium?",
+    "options": [
+      "Only after about 6 months",
+      "Within about 24 to 48 hours",
+      "Only after about 3 to 4 weeks",
+      "Never, until sutures are removed"
+    ],
+    "answer": 1,
+    "explanation": "Keep the dressing on to protect the incision while it seals.",
+    "optionRationales": [
+      "Incorrect: That is far too long.",
+      "Correct: Epithelial cells bridge a well-approximated incision within 1–2 days, which is why dressings protect it early.",
+      "Incorrect: Sealing occurs much sooner.",
+      "Incorrect: Epithelialization doesn’t wait for suture removal."
+    ],
+    "reference": "Fuller – Surgical Technology, wound healing"
+  },
+  {
+    "id": "MIC-Q-0133",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "difficulty": 1,
+    "stem": "What does healthy granulation tissue look like?",
+    "options": [
+      "Red, moist, beefy",
+      "Yellow, stringy and soft",
+      "White and shiny",
+      "Black and dry"
+    ],
+    "answer": 0,
+    "explanation": "Granulation tissue fills wounds healing by second intention.",
+    "optionRationales": [
+      "Correct: Healthy granulation tissue is red and moist with new capillaries.",
+      "Incorrect: Yellow, stringy tissue suggests slough.",
+      "Incorrect: White and shiny suggests poor perfusion or tendon.",
+      "Incorrect: Black and dry suggests necrosis (eschar)."
+    ],
+    "reference": "Fuller – Surgical Technology, wound healing"
+  },
+  {
+    "id": "MIC-Q-0134",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "difficulty": 2,
+    "stem": "In a wound healing by second intention, what helps pull the wound edges together?",
+    "options": [
+      "Steri-Strips placed across the open wound",
+      "Sutures placed every few days",
+      "Contraction by myofibroblasts",
+      "Skin staples placed after one week"
+    ],
+    "answer": 2,
+    "explanation": "Second intention: granulation, contraction, epithelialization.",
+    "optionRationales": [
+      "Incorrect: Strips don’t close open wounds.",
+      "Incorrect: Second intention wounds aren’t sutured.",
+      "Correct: Myofibroblasts contract the wound, shrinking it as it fills.",
+      "Incorrect: Staples aren’t used."
+    ],
+    "reference": "Fuller – Surgical Technology, wound healing"
+  },
+  {
+    "id": "MIC-Q-0135",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "difficulty": 1,
+    "stem": "How does age usually affect wound healing?",
+    "options": [
+      "Only children heal slowly",
+      "Older adults always heal much faster",
+      "Age has no effect on healing",
+      "Older adults tend to heal slower"
+    ],
+    "answer": 3,
+    "explanation": "Advanced age is a risk factor for delayed healing.",
+    "optionRationales": [
+      "Incorrect: Children usually heal quickly.",
+      "Incorrect: They don’t heal faster.",
+      "Incorrect: Age does affect healing through circulation and cell turnover.",
+      "Correct: Aging slows cell turnover, circulation and immunity."
+    ],
+    "reference": "Fuller – Surgical Technology, wound healing"
+  },
+  {
+    "id": "MIC-Q-0136",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "difficulty": 2,
+    "stem": "Why does poor oxygen delivery (from anemia or poor circulation) delay healing?",
+    "options": [
+      "Oxygen makes the scar too thick and raised",
+      "Oxygen stops the wound from closing properly at all",
+      "Oxygen is only needed in the first hour",
+      "Cells need oxygen to make collagen and kill bacteria"
+    ],
+    "answer": 3,
+    "explanation": "Good perfusion and oxygenation support healing.",
+    "optionRationales": [
+      "Incorrect: Oxygen doesn’t cause thick scars.",
+      "Incorrect: Oxygen helps closure.",
+      "Incorrect: Oxygen is needed throughout healing.",
+      "Correct: Oxygen is required for collagen synthesis and white-cell killing of bacteria."
+    ],
+    "reference": "Fuller – Surgical Technology, wound healing"
+  },
+  {
+    "id": "MIC-Q-0137",
+    "category": "micro",
+    "subtopic": "III.B.1.d",
+    "difficulty": 1,
+    "stem": "How can chemotherapy affect wound healing?",
+    "options": [
+      "It slows cell division, impairing healing",
+      "It makes scars disappear completely",
+      "It speeds healing by killing all of the bacteria",
+      "It has no effect on surgical wounds"
+    ],
+    "answer": 0,
+    "explanation": "Timing of surgery and chemotherapy is planned to protect healing.",
+    "optionRationales": [
+      "Correct: Chemotherapy targets dividing cells, including those that repair wounds.",
+      "Incorrect: It doesn’t erase scars.",
+      "Incorrect: It doesn’t speed healing.",
+      "Incorrect: It affects healing."
+    ],
+    "reference": "Fuller – Surgical Technology, wound healing"
+  },
+  {
+    "id": "MIC-Q-0138",
+    "category": "micro",
+    "subtopic": "III.B.1.e",
+    "difficulty": 2,
+    "stem": "What is the wound class for an uncomplicated cesarean section?",
+    "options": [
+      "Class III – Contaminated",
+      "Class II – Clean-contaminated",
+      "Class IV – Dirty/infected",
+      "Class I – Clean"
+    ],
+    "answer": 1,
+    "explanation": "Entering GI, respiratory, genital or urinary tracts under control = Class II.",
+    "optionRationales": [
+      "Incorrect: No gross spillage or break occurred.",
+      "Correct: The genital tract is entered under controlled conditions.",
+      "Incorrect: There is no existing infection.",
+      "Incorrect: Class I doesn’t enter a tract."
+    ],
+    "reference": "CDC, surgical wound classification"
+  },
+  {
+    "id": "MIC-Q-0139",
+    "category": "micro",
+    "subtopic": "III.B.1.e",
+    "difficulty": 2,
+    "stem": "A cystoscopy is done on a patient with sterile urine. What is the wound class?",
+    "options": [
+      "Class I – Clean",
+      "Class IV – Dirty/infected",
+      "Class III – Contaminated",
+      "Class II – Clean-contaminated"
+    ],
+    "answer": 3,
+    "explanation": "A cystoscopy in a patient with infected urine would raise the wound class.",
+    "optionRationales": [
+      "Incorrect: Class I doesn’t enter a tract.",
+      "Incorrect: Class IV needs an existing infection, which isn’t present.",
+      "Incorrect: No spillage or infected urine.",
+      "Correct: The urinary tract is entered without infection."
+    ],
+    "reference": "CDC, surgical wound classification"
+  },
+  {
+    "id": "MIC-Q-0140",
+    "category": "micro",
+    "subtopic": "III.B.1.e",
+    "difficulty": 1,
+    "stem": "What is the wound class for an excisional breast biopsy?",
+    "options": [
+      "Class III – Contaminated",
+      "Class I – Clean",
+      "Class IV – Dirty/infected",
+      "Class II – Clean-contaminated"
+    ],
+    "answer": 1,
+    "explanation": "Class I: no tract entered, no inflammation, no break in technique.",
+    "optionRationales": [
+      "Incorrect: No contamination occurred.",
+      "Correct: No hollow tract is entered and there is no inflammation.",
+      "Incorrect: Class IV needs an existing infection, which isn’t present.",
+      "Incorrect: Class II needs a tract to be entered, which doesn’t happen here."
+    ],
+    "reference": "CDC, surgical wound classification"
+  },
+  {
+    "id": "MIC-Q-0141",
+    "category": "micro",
+    "subtopic": "III.B.1.e",
+    "difficulty": 2,
+    "stem": "What is the wound class for a tonsillectomy?",
+    "options": [
+      "Class III – Contaminated",
+      "Class II – Clean-contaminated",
+      "Class I – Clean",
+      "Class IV – Dirty/infected"
+    ],
+    "answer": 1,
+    "explanation": "Entering the oropharynx under controlled conditions is Class II.",
+    "optionRationales": [
+      "Incorrect: There is no gross spillage.",
+      "Correct: The oropharynx (respiratory/alimentary tract) is entered.",
+      "Incorrect: Class I doesn’t enter a tract, but this procedure does.",
+      "Incorrect: No acute infection is present in an elective case."
+    ],
+    "reference": "CDC, surgical wound classification"
+  },
+  {
+    "id": "MIC-Q-0142",
+    "category": "micro",
+    "subtopic": "III.B.1.e",
+    "difficulty": 1,
+    "stem": "What is the wound class for an elective total knee arthroplasty?",
+    "options": [
+      "Class IV – Dirty/infected",
+      "Class I – Clean",
+      "Class II – Clean-contaminated",
+      "Class III – Contaminated"
+    ],
+    "answer": 1,
+    "explanation": "Most elective orthopedic implant cases are Class I.",
+    "optionRationales": [
+      "Incorrect: Class IV needs an existing infection or pus, which isn’t present.",
+      "Correct: No tract is entered and there is no infection.",
+      "Incorrect: Class II needs a tract to be entered, which doesn’t happen here.",
+      "Incorrect: Class III needs gross contamination, which didn’t occur."
+    ],
+    "reference": "CDC, surgical wound classification"
+  },
+  {
+    "id": "MIC-Q-0143",
+    "category": "micro",
+    "subtopic": "III.B.1.e",
+    "difficulty": 1,
+    "stem": "An abscess is incised and drained. What is the wound class?",
+    "options": [
+      "Class I – Clean",
+      "Class III – Contaminated",
+      "Class II – Clean-contaminated",
+      "Class IV – Dirty/infected"
+    ],
+    "answer": 3,
+    "explanation": "Pus or an existing infection at the site makes the wound Class IV.",
+    "optionRationales": [
+      "Incorrect: Class I can’t apply when infection is present.",
+      "Incorrect: Pus makes it Class IV.",
+      "Incorrect: It isn’t a controlled tract entry.",
+      "Correct: An existing infection (pus) makes it Class IV."
+    ],
+    "reference": "CDC, surgical wound classification"
+  },
+  {
+    "id": "MIC-Q-0144",
+    "category": "micro",
+    "subtopic": "III.B.1.e",
+    "difficulty": 3,
+    "stem": "During an elective clean case, a non-sterile instrument is used inside the wound before anyone notices. How may this affect the wound class?",
+    "options": [
+      "It makes the wound Class IV because it is dirty",
+      "It makes the wound Class II because a tract was entered",
+      "It doesn’t matter, so the wound stays Class I",
+      "It is a major break in technique, making it Class III"
+    ],
+    "answer": 3,
+    "explanation": "Report breaks in technique; they can change the wound class.",
+    "optionRationales": [
+      "Incorrect: Class IV needs existing infection.",
+      "Incorrect: No tract was entered.",
+      "Incorrect: Major breaks change the class.",
+      "Correct: A major break in sterile technique raises the class to contaminated."
+    ],
+    "reference": "CDC, surgical wound classification"
+  },
+  {
+    "id": "MIC-Q-0145",
+    "category": "micro",
+    "subtopic": "III.B.1.e",
+    "difficulty": 2,
+    "stem": "What is the wound class for an uncomplicated lobectomy of the lung?",
+    "options": [
+      "Class III – Contaminated",
+      "Class IV – Dirty/infected",
+      "Class II – Clean-contaminated",
+      "Class I – Clean"
+    ],
+    "answer": 2,
+    "explanation": "Entering the respiratory tract = Class II.",
+    "optionRationales": [
+      "Incorrect: Class III needs gross spillage or a major break in technique, which didn’t happen.",
+      "Incorrect: Class IV needs an existing infection or pus, which isn’t present.",
+      "Correct: The respiratory tract (bronchus) is entered under control.",
+      "Incorrect: Class I doesn’t enter a tract, but this procedure does."
+    ],
+    "reference": "CDC, surgical wound classification"
+  },
+  {
+    "id": "MIC-Q-0146",
+    "category": "micro",
+    "subtopic": "III.B.1.e",
+    "difficulty": 1,
+    "stem": "An elective bowel resection is done with no spillage or break in technique. What is the wound class?",
+    "options": [
+      "Class I – Clean",
+      "Class III – Contaminated",
+      "Class IV – Dirty/infected",
+      "Class II – Clean-contaminated"
+    ],
+    "answer": 3,
+    "explanation": "Gross spillage from the bowel would make the wound Class III.",
+    "optionRationales": [
+      "Incorrect: Class I doesn’t enter a tract, but the bowel is opened here.",
+      "Incorrect: Class III needs gross spillage, which didn’t occur.",
+      "Incorrect: Class IV needs an existing infection or pus, which isn’t present.",
+      "Correct: The GI tract is entered under controlled conditions."
+    ],
+    "reference": "CDC, surgical wound classification"
+  },
+  {
+    "id": "MIC-Q-0147",
+    "category": "micro",
+    "subtopic": "III.B.1.e",
+    "difficulty": 2,
+    "stem": "A necrotic, infected diabetic foot ulcer is debrided. What is the wound class?",
+    "options": [
+      "Class II – Clean-contaminated",
+      "Class IV – Dirty/infected",
+      "Class III – Contaminated",
+      "Class I – Clean"
+    ],
+    "answer": 1,
+    "explanation": "Devitalized, infected tissue = Class IV.",
+    "optionRationales": [
+      "Incorrect: It isn’t a controlled tract entry.",
+      "Correct: Existing infection with devitalized tissue is Class IV.",
+      "Incorrect: Existing infection makes it IV.",
+      "Incorrect: Class I can’t apply to an infected wound."
+    ],
+    "reference": "CDC, surgical wound classification"
+  },
+  {
+    "id": "MIC-Q-0148",
+    "category": "micro",
+    "subtopic": "III.B.1.e",
+    "difficulty": 2,
+    "stem": "How does wound class affect antibiotic decisions?",
+    "options": [
+      "Wound class has no effect on antibiotic use at all in surgery",
+      "Class IV wounds never receive antibiotics",
+      "Higher classes carry more risk and may need treatment",
+      "Only Class I wounds receive any antibiotics"
+    ],
+    "answer": 2,
+    "explanation": "Wound class predicts SSI risk and guides antibiotics.",
+    "optionRationales": [
+      "Incorrect: Wound class guides antibiotic use.",
+      "Incorrect: Infected wounds are treated.",
+      "Correct: Clean-contaminated and higher wounds carry more risk; dirty wounds are treated as infections.",
+      "Incorrect: Prophylaxis use isn’t limited to Class I."
+    ],
+    "reference": "CDC, surgical site infection"
+  },
+  {
+    "id": "MIC-Q-0149",
+    "category": "micro",
+    "subtopic": "III.B.2",
+    "difficulty": 3,
+    "stem": "During a long case, when is a prophylactic dose of cefazolin usually repeated?",
+    "options": [
+      "About every 4 hours, or after heavy bleeding",
+      "Only once the case is completely finished and closed",
+      "Every 30 minutes for the whole case",
+      "Never, since one dose lasts for 24 hours"
+    ],
+    "answer": 0,
+    "explanation": "Redose prophylactic antibiotics in long cases or with heavy blood loss.",
+    "optionRationales": [
+      "Correct: Redosing keeps tissue levels adequate (cefazolin about every 4 hours, or after blood loss over about 1,500 mL).",
+      "Incorrect: After the case is too late for prophylaxis.",
+      "Incorrect: Every 30 minutes is too often.",
+      "Incorrect: One dose doesn’t cover long cases."
+    ],
+    "reference": "CDC, surgical site infection"
+  },
+  {
+    "id": "MIC-Q-0150",
+    "category": "micro",
+    "subtopic": "III.B.2",
+    "difficulty": 2,
+    "stem": "Why is blood glucose controlled around the time of surgery?",
+    "options": [
+      "Glucose control only matters for children",
+      "High glucose makes the sutures dissolve more quickly",
+      "Low glucose makes the anesthetic work too well",
+      "High glucose impairs white cells, raising SSI risk"
+    ],
+    "answer": 3,
+    "explanation": "Perioperative glycemic control lowers SSI risk.",
+    "optionRationales": [
+      "Incorrect: It matters for adults too.",
+      "Incorrect: It doesn’t affect suture dissolution.",
+      "Incorrect: That isn’t the reason.",
+      "Correct: Hyperglycemia weakens immune function; glucose is kept below about 200 mg/dL."
+    ],
+    "reference": "CDC, surgical site infection"
+  },
+  {
+    "id": "MIC-Q-0151",
+    "category": "micro",
+    "subtopic": "III.B.2",
+    "difficulty": 2,
+    "stem": "Why might a patient who carries Staph aureus in the nose be given nasal mupirocin before surgery?",
+    "options": [
+      "To treat an allergy to the skin prep",
+      "To stop nosebleeds during the surgery",
+      "To reduce the patient’s own Staph aureus",
+      "To numb the nose before the endotracheal tube is inserted"
+    ],
+    "answer": 2,
+    "explanation": "Decolonization targets endogenous S. aureus.",
+    "optionRationales": [
+      "Incorrect: It isn’t for allergy.",
+      "Incorrect: It isn’t for bleeding.",
+      "Correct: Decolonization lowers the risk of SSI from the patient’s own S. aureus.",
+      "Incorrect: Mupirocin isn’t an anesthetic."
+    ],
+    "reference": "CDC, surgical site infection"
+  },
+  {
+    "id": "MIC-Q-0152",
+    "category": "micro",
+    "subtopic": "III.B.2",
+    "difficulty": 1,
+    "stem": "In the chain of infection, what is the surgical incision?",
+    "options": [
+      "A portal of exit",
+      "A portal of entry",
+      "A reservoir",
+      "A mode of transmission"
+    ],
+    "answer": 1,
+    "explanation": "Chain: agent, reservoir, portal of exit, transmission, portal of entry, susceptible host.",
+    "optionRationales": [
+      "Incorrect: A portal of exit is where they leave.",
+      "Correct: Organisms enter the body through the incision.",
+      "Incorrect: A reservoir is where organisms live.",
+      "Incorrect: Transmission is how they travel."
+    ],
+    "reference": "CDC, chain of infection"
+  },
+  {
+    "id": "MIC-Q-0153",
+    "category": "micro",
+    "subtopic": "III.B.2",
+    "difficulty": 2,
+    "stem": "Why are drains often brought out through a separate stab wound rather than the incision?",
+    "options": [
+      "To let the incision be closed with tape only",
+      "To lower infection risk in the main incision",
+      "To make the drain drain more slowly",
+      "To make the drain easier for the patient to see and empty"
+    ],
+    "answer": 1,
+    "explanation": "Drains through separate sites reduce wound contamination.",
+    "optionRationales": [
+      "Incorrect: Closure method isn’t the reason.",
+      "Correct: A drain through the incision can act as a pathway for bacteria into the wound.",
+      "Incorrect: Speed of drainage isn’t the reason.",
+      "Incorrect: Visibility isn’t the reason."
+    ],
+    "reference": "Fuller – Surgical Technology, drains"
+  },
+  {
+    "id": "MIC-Q-0154",
+    "category": "micro",
+    "subtopic": "III.B.2",
+    "difficulty": 2,
+    "stem": "A patient scheduled for elective joint replacement has an active urinary tract infection. What is usually recommended?",
+    "options": [
+      "Cancel joint replacement permanently",
+      "Proceed, but skip the prophylactic antibiotic",
+      "Treat the infection before the elective surgery",
+      "Proceed, since the infection is far from the knee"
+    ],
+    "answer": 2,
+    "explanation": "Treat remote infections before elective surgery.",
+    "optionRationales": [
+      "Incorrect: Surgery can proceed after treatment.",
+      "Incorrect: Prophylaxis would still be needed.",
+      "Correct: Remote infections raise SSI risk and are treated before elective surgery.",
+      "Incorrect: Remote infection can seed the implant."
+    ],
+    "reference": "CDC, surgical site infection"
+  },
+  {
+    "id": "MIC-Q-0155",
+    "category": "micro",
+    "subtopic": "III.B.2",
+    "difficulty": 2,
+    "stem": "Why does a long hospital stay before surgery increase infection risk?",
+    "options": [
+      "The patient’s skin becomes too clean to protect itself",
+      "The patient becomes colonized with hospital organisms",
+      "The patient’s blood type changes in the hospital",
+      "The patient’s antibiotics stop working after a week"
+    ],
+    "answer": 1,
+    "explanation": "Shorter preoperative stays lower SSI risk.",
+    "optionRationales": [
+      "Incorrect: Skin doesn’t become “too clean”.",
+      "Correct: Longer preoperative stays allow colonization with resistant hospital flora.",
+      "Incorrect: Blood type doesn’t change.",
+      "Incorrect: Antibiotics don’t stop working this way."
+    ],
+    "reference": "CDC, surgical site infection"
+  },
+  {
+    "id": "MIC-Q-0156",
+    "category": "micro",
+    "subtopic": "III.B.2",
+    "difficulty": 3,
+    "stem": "About how many bacteria per gram of tissue is classically thought to overwhelm a wound and cause infection?",
+    "options": [
+      "About 100,000 (10⁵)",
+      "About 100",
+      "About 1,000,000,000,000",
+      "About 10"
+    ],
+    "answer": 0,
+    "explanation": "Lower bacterial load (cleaning, irrigation, asepsis) reduces infection.",
+    "optionRationales": [
+      "Correct: Around 10⁵ organisms per gram of tissue is the classic threshold for infection.",
+      "Incorrect: 100 is too few.",
+      "Incorrect: The threshold is far lower than this.",
+      "Incorrect: Ten is too few."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical site infection"
+  },
+  {
+    "id": "MIC-Q-0157",
+    "category": "micro",
+    "subtopic": "III.B.2",
+    "difficulty": 3,
+    "stem": "How long is prophylactic antibiotic therapy usually continued after a clean surgery?",
+    "options": [
+      "Usually not beyond 24 hours after surgery",
+      "Until the sutures or staples are removed",
+      "For as long as the patient is in the hospital",
+      "For at least 2 weeks after every surgery"
+    ],
+    "answer": 0,
+    "explanation": "Short-course prophylaxis prevents resistance and C. diff.",
+    "optionRationales": [
+      "Correct: Prolonged prophylaxis doesn’t lower SSI and promotes resistance.",
+      "Incorrect: Suture removal isn’t the guide.",
+      "Incorrect: Hospital stay isn’t the guide.",
+      "Incorrect: Two weeks is excessive."
+    ],
+    "reference": "CDC, surgical site infection"
+  },
+  {
+    "id": "MIC-Q-0158",
+    "category": "micro",
+    "subtopic": "III.B.2",
+    "difficulty": 3,
+    "stem": "Why does a foreign body, such as suture or mesh, change the risk of infection?",
+    "options": [
+      "It makes bacteria unable to survive in the wound",
+      "It increases blood flow so that infection is less likely",
+      "Far fewer bacteria are needed to cause infection",
+      "It has no effect on the risk of infection at all"
+    ],
+    "answer": 2,
+    "explanation": "Minimize foreign material; use strict asepsis with implants.",
+    "optionRationales": [
+      "Incorrect: It doesn’t kill bacteria.",
+      "Incorrect: It doesn’t increase blood flow.",
+      "Correct: Foreign material sharply lowers the infecting dose of bacteria.",
+      "Incorrect: It increases risk."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical site infection"
+  },
+  {
+    "id": "MIC-Q-0159",
+    "category": "micro",
+    "subtopic": "III.B.2",
+    "difficulty": 2,
+    "stem": "Why do laparoscopic procedures often have lower wound infection rates than open ones?",
+    "options": [
+      "Laparoscopic cases are always much shorter",
+      "Laparoscopic cases never need any antibiotics at all",
+      "Smaller incisions expose less tissue",
+      "The CO₂ used sterilizes the whole abdomen"
+    ],
+    "answer": 2,
+    "explanation": "Minimally invasive approaches lower SSI risk.",
+    "optionRationales": [
+      "Incorrect: They aren’t always shorter.",
+      "Incorrect: Antibiotics may still be needed.",
+      "Correct: Small incisions reduce tissue exposure and trauma.",
+      "Incorrect: CO₂ doesn’t sterilize."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "MIC-Q-0160",
+    "category": "micro",
+    "subtopic": "III.B.2",
+    "difficulty": 1,
+    "stem": "Compared with elective surgery, what is the infection risk of emergency surgery?",
+    "options": [
+      "Close to zero",
+      "Usually lower",
+      "Exactly the same",
+      "Usually higher"
+    ],
+    "answer": 3,
+    "explanation": "Emergency surgery is a risk factor for SSI.",
+    "optionRationales": [
+      "Incorrect: It isn’t near zero.",
+      "Incorrect: It is higher, not lower.",
+      "Incorrect: It isn’t the same.",
+      "Correct: Emergency cases have less preparation and more contamination."
+    ],
+    "reference": "CDC, surgical site infection"
   }
 ]

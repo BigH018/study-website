@@ -61,7 +61,7 @@ export const CATEGORIES: CategoryConfig[] = [
   { id: 'admin', num: 4, eco: 'II.A', name: 'Administrative & Personnel', short: 'Admin', examItems: 7, bankTarget: 200, colorName: 'grey', color: '#6B7280', prefix: 'ADM' },
   { id: 'equipment', num: 5, eco: 'II.B', name: 'Equipment, Sterilization & Maintenance', short: 'Sterilization', examItems: 16, bankTarget: 360, colorName: 'green', color: '#16A34A', prefix: 'EQP' },
   { id: 'anatomy', num: 6, eco: 'III.A', name: 'Anatomy & Physiology', short: 'A&P', examItems: 18, bankTarget: 400, colorName: 'blue', color: '#2563EB', prefix: 'ANA' },
-  { id: 'micro', num: 7, eco: 'III.B', name: 'Microbiology', short: 'Micro', examItems: 6, bankTarget: 80, colorName: 'pink', color: '#DB2777', prefix: 'MIC' },
+  { id: 'micro', num: 7, eco: 'III.B', name: 'Microbiology', short: 'Micro', examItems: 6, bankTarget: 160, colorName: 'pink', color: '#DB2777', prefix: 'MIC' },
   { id: 'pharm', num: 8, eco: 'III.C', name: 'Surgical Pharmacology', short: 'Pharm', examItems: 6, bankTarget: 80, colorName: 'purple', color: '#9333EA', prefix: 'PHA' },
 ];
 
