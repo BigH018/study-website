@@ -8360,5 +8360,643 @@
       "Incorrect: Growth plates build bone."
     ],
     "reference": "Tortora – Principles of Anatomy and Physiology, joints"
+  },
+  {
+    "id": "ANA-Q-0372",
+    "category": "anatomy",
+    "subtopic": "III.A.4.a",
+    "difficulty": 1,
+    "stem": "A cleft lip or palate results from what?",
+    "options": [
+      "Too much growth of the upper jaw bone",
+      "Failure of facial parts to fuse before birth",
+      "An injury to the face during a vaginal delivery",
+      "An infection of the mouth in early childhood"
+    ],
+    "answer": 1,
+    "explanation": "Cleft lip and palate are congenital fusion defects repaired in staged surgery.",
+    "optionRationales": [
+      "Incorrect: They aren’t overgrowth.",
+      "Correct: Clefts form when the lip or palate fails to fuse during fetal development.",
+      "Incorrect: They aren’t birth injuries.",
+      "Incorrect: They aren’t infections."
+    ],
+    "reference": "Robbins Basic Pathology, congenital anomalies"
+  },
+  {
+    "id": "ANA-Q-0373",
+    "category": "anatomy",
+    "subtopic": "III.A.4.a",
+    "difficulty": 2,
+    "stem": "What is a patent ductus arteriosus?",
+    "options": [
+      "A hole between the two atria that fails to close after the birth",
+      "A valve between the right ventricle and lungs that is too narrow",
+      "A fetal vessel between the pulmonary artery and aorta that stays open",
+      "A narrowing of the aorta just beyond the left subclavian artery origin"
+    ],
+    "answer": 2,
+    "explanation": "PDA may be closed with drugs, a catheter device or surgical ligation.",
+    "optionRationales": [
+      "Incorrect: That is an atrial septal defect (or patent foramen ovale).",
+      "Incorrect: That is pulmonary stenosis.",
+      "Correct: The ductus normally closes after birth; if it stays open, blood shunts from the aorta to the pulmonary artery.",
+      "Incorrect: That is coarctation of the aorta."
+    ],
+    "reference": "Robbins Basic Pathology, congenital heart disease"
+  },
+  {
+    "id": "ANA-Q-0374",
+    "category": "anatomy",
+    "subtopic": "III.A.4.a",
+    "difficulty": 3,
+    "stem": "Which four defects make up tetralogy of Fallot?",
+    "options": [
+      "ASD, mitral stenosis, aortic coarctation, and left ventricular hypertrophy",
+      "VSD, pulmonary stenosis, overriding aorta, right ventricular hypertrophy",
+      "PDA, tricuspid atresia, aortic stenosis, a single coronary artery",
+      "VSD, ASD, PDA, and transposition of the great arteries"
+    ],
+    "answer": 1,
+    "explanation": "Tetralogy of Fallot causes cyanosis; repaired surgically in infancy.",
+    "optionRationales": [
+      "Incorrect: These aren’t the tetralogy.",
+      "Correct: Tetralogy: ventricular septal defect, pulmonary (outflow) stenosis, overriding aorta, RV hypertrophy.",
+      "Incorrect: These aren’t the tetralogy.",
+      "Incorrect: These are separate defects."
+    ],
+    "reference": "Robbins Basic Pathology, congenital heart disease"
+  },
+  {
+    "id": "ANA-Q-0375",
+    "category": "anatomy",
+    "subtopic": "III.A.4.a",
+    "difficulty": 2,
+    "stem": "Where does a direct inguinal hernia push through?",
+    "options": [
+      "The deep inguinal ring, lateral to the inferior epigastric vessels",
+      "Hesselbach’s triangle, medial to the inferior epigastric vessels",
+      "The femoral canal, below the inguinal ligament",
+      "The umbilical ring, at the center of the abdominal wall"
+    ],
+    "answer": 1,
+    "explanation": "Direct: medial, acquired. Indirect: lateral, through the deep ring. Femoral: below the ligament.",
+    "optionRationales": [
+      "Incorrect: That describes an indirect hernia.",
+      "Correct: A direct hernia bulges through the weak floor of Hesselbach’s triangle, medial to the epigastric vessels.",
+      "Incorrect: That describes a femoral hernia.",
+      "Incorrect: That describes an umbilical hernia."
+    ],
+    "reference": "Fuller – Surgical Technology, hernia repair"
+  },
+  {
+    "id": "ANA-Q-0376",
+    "category": "anatomy",
+    "subtopic": "III.A.4.a",
+    "difficulty": 3,
+    "stem": "What is a Meckel’s diverticulum?",
+    "options": [
+      "A leftover pouch of the fetal yolk stalk on the ileum",
+      "An outpouching of the sigmoid colon seen in older adults",
+      "A cyst of the bile duct found at birth",
+      "A pouch of the lower esophagus just above the stomach"
+    ],
+    "answer": 0,
+    "explanation": "Meckel’s “rule of 2s”: ~2% of people, ~2 ft from the ileocecal valve, ~2 in long.",
+    "optionRationales": [
+      "Correct: A Meckel’s diverticulum is a remnant of the vitelline duct, about 2 feet from the ileocecal valve.",
+      "Incorrect: Sigmoid diverticula are acquired.",
+      "Incorrect: That is a choledochal cyst.",
+      "Incorrect: That is an esophageal diverticulum."
+    ],
+    "reference": "Robbins Basic Pathology, congenital anomalies"
+  },
+  {
+    "id": "ANA-Q-0377",
+    "category": "anatomy",
+    "subtopic": "III.A.4.a",
+    "difficulty": 2,
+    "stem": "What is spina bifida?",
+    "options": [
+      "A neural tube defect where the vertebral arch doesn’t close",
+      "A fracture of the spine caused by a difficult vaginal birth",
+      "A narrowing of the spinal canal seen in older adults",
+      "A sideways curve of the spine that develops in teenagers"
+    ],
+    "answer": 0,
+    "explanation": "Myelomeningocele is closed surgically soon after birth (or prenatally).",
+    "optionRationales": [
+      "Correct: In spina bifida the vertebral arches fail to close; the cord or meninges may protrude (myelomeningocele).",
+      "Incorrect: It isn’t a birth injury.",
+      "Incorrect: That is spinal stenosis.",
+      "Incorrect: That is scoliosis."
+    ],
+    "reference": "Robbins Basic Pathology, congenital anomalies"
+  },
+  {
+    "id": "ANA-Q-0378",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "difficulty": 2,
+    "stem": "What is the classic pattern of pain in acute appendicitis?",
+    "options": [
+      "Pain near the umbilicus that moves to the right lower quadrant",
+      "Pain in the left upper quadrant that spreads up to the shoulder",
+      "Pain in the right upper quadrant after a fatty meal",
+      "Pain in the back that spreads down into the groin"
+    ],
+    "answer": 0,
+    "explanation": "Appendicitis: periumbilical pain → RLQ, fever, raised WBC.",
+    "optionRationales": [
+      "Correct: Early visceral pain is periumbilical; it moves to McBurney’s point as the peritoneum becomes inflamed.",
+      "Incorrect: That suggests spleen problems.",
+      "Incorrect: That suggests gallbladder disease.",
+      "Incorrect: That suggests a kidney stone."
+    ],
+    "reference": "Robbins Basic Pathology, gastrointestinal tract"
+  },
+  {
+    "id": "ANA-Q-0379",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "difficulty": 3,
+    "stem": "How does Crohn’s disease differ from ulcerative colitis?",
+    "options": [
+      "Crohn’s affects only the rectum and colon, in the lining, without any gaps",
+      "Crohn’s affects only children, while colitis affects only older adults",
+      "Crohn’s is caused by gallstones, while colitis is caused by a single virus",
+      "Crohn’s can affect any part of the GI tract in patches through the full wall"
+    ],
+    "answer": 3,
+    "explanation": "Crohn’s: transmural, skip lesions, fistulas. UC: colon, continuous, mucosal.",
+    "optionRationales": [
+      "Incorrect: That describes ulcerative colitis.",
+      "Incorrect: Both occur across ages.",
+      "Incorrect: Neither is caused by gallstones or a single virus.",
+      "Correct: Crohn’s is transmural with skip lesions anywhere from mouth to anus; UC is continuous, mucosal and limited to the colon."
+    ],
+    "reference": "Robbins Basic Pathology, inflammatory bowel disease"
+  },
+  {
+    "id": "ANA-Q-0380",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "difficulty": 2,
+    "stem": "What is intussusception?",
+    "options": [
+      "One segment of bowel telescoping into the next",
+      "A narrowing of the pylorus from thickened muscle",
+      "A twisting of the bowel around its own mesentery",
+      "An outpouching of the bowel wall at a weak spot"
+    ],
+    "answer": 0,
+    "explanation": "Intussusception: often reduced by enema; surgery if that fails or bowel is compromised.",
+    "optionRationales": [
+      "Correct: Intussusception, most common in young children, telescopes bowel and can block blood flow.",
+      "Incorrect: That is pyloric stenosis.",
+      "Incorrect: Twisting is volvulus.",
+      "Incorrect: Outpouching is a diverticulum."
+    ],
+    "reference": "Robbins Basic Pathology, gastrointestinal tract"
+  },
+  {
+    "id": "ANA-Q-0381",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "difficulty": 3,
+    "stem": "Long-standing GERD can change the lower esophageal lining. What is this condition called?",
+    "options": [
+      "Esophageal varices",
+      "Zenker’s diverticulum",
+      "Barrett’s esophagus",
+      "Achalasia"
+    ],
+    "answer": 2,
+    "explanation": "GERD → Barrett’s → risk of adenocarcinoma; Nissen fundoplication treats reflux.",
+    "optionRationales": [
+      "Incorrect: Varices come from portal hypertension.",
+      "Incorrect: Zenker’s is a pouch in the upper esophagus.",
+      "Correct: Barrett’s esophagus is metaplasia from acid exposure and raises cancer risk.",
+      "Incorrect: Achalasia is a failure of the lower sphincter to relax."
+    ],
+    "reference": "Robbins Basic Pathology, esophagus"
+  },
+  {
+    "id": "ANA-Q-0382",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "difficulty": 2,
+    "stem": "What are the two most common causes of peptic ulcers?",
+    "options": [
+      "Gallstones and a high-fiber diet",
+      "Low stomach acid and a lack of vitamin B12",
+      "Helicobacter pylori infection and NSAID use",
+      "Viral hepatitis and alcohol in small amounts"
+    ],
+    "answer": 2,
+    "explanation": "Perforated ulcer is a surgical emergency (free air under the diaphragm).",
+    "optionRationales": [
+      "Incorrect: Gallstones and fiber don’t cause ulcers.",
+      "Incorrect: Ulcers relate to acid, not low acid.",
+      "Correct: H. pylori and NSAIDs damage the stomach and duodenal lining.",
+      "Incorrect: Hepatitis isn’t a cause."
+    ],
+    "reference": "Robbins Basic Pathology, stomach"
+  },
+  {
+    "id": "ANA-Q-0383",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "difficulty": 2,
+    "stem": "What usually causes acute cholecystitis?",
+    "options": [
+      "A virus infecting the liver cells",
+      "A gallstone blocking the cystic duct",
+      "A tumor in the head of the pancreas gland",
+      "A blockage of the appendix lumen by a fecalith"
+    ],
+    "answer": 1,
+    "explanation": "Cholecystitis: RUQ pain, fever, positive Murphy sign; treated with cholecystectomy.",
+    "optionRationales": [
+      "Incorrect: That is hepatitis.",
+      "Correct: A stone in the cystic duct traps bile, leading to inflammation of the gallbladder.",
+      "Incorrect: A pancreatic tumor blocks the CBD and causes jaundice.",
+      "Incorrect: That causes appendicitis."
+    ],
+    "reference": "Robbins Basic Pathology, gallbladder"
+  },
+  {
+    "id": "ANA-Q-0384",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "difficulty": 2,
+    "stem": "What is a volvulus?",
+    "options": [
+      "A tear in the lining of the esophagus from vomiting",
+      "An inflammation of the small pouches in the sigmoid colon",
+      "A telescoping of one part of the bowel into the next part of it",
+      "A twisting of a loop of bowel that can cut off its blood supply"
+    ],
+    "answer": 3,
+    "explanation": "Volvulus: obstruction and ischemia risk; may need detorsion or resection.",
+    "optionRationales": [
+      "Incorrect: That is a Mallory-Weiss tear.",
+      "Incorrect: That is diverticulitis.",
+      "Incorrect: That is intussusception.",
+      "Correct: Volvulus (often sigmoid or cecal) twists the bowel and can strangulate it."
+    ],
+    "reference": "Robbins Basic Pathology, gastrointestinal tract"
+  },
+  {
+    "id": "ANA-Q-0385",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "difficulty": 1,
+    "stem": "Which condition, wearing away the joint cartilage, is the most common reason for a total knee arthroplasty?",
+    "options": [
+      "Osteoporosis",
+      "Osteomyelitis",
+      "Osteosarcoma of the femur",
+      "Osteoarthritis"
+    ],
+    "answer": 3,
+    "explanation": "Know the “osteo” terms: arthritis (joint), porosis (thin bone), myelitis (infection), sarcoma (cancer).",
+    "optionRationales": [
+      "Incorrect: Osteoporosis is low bone density.",
+      "Incorrect: Osteomyelitis is bone infection.",
+      "Incorrect: Osteosarcoma is a bone cancer.",
+      "Correct: Osteoarthritis is degenerative loss of cartilage and the main reason for joint replacement."
+    ],
+    "reference": "Robbins Basic Pathology, joints"
+  },
+  {
+    "id": "ANA-Q-0386",
+    "category": "anatomy",
+    "subtopic": "III.A.4.b",
+    "difficulty": 2,
+    "stem": "What is hydronephrosis?",
+    "options": [
+      "Formation of stones in the urinary bladder",
+      "Infection of the bladder from a urinary catheter",
+      "Swelling of the kidney from blocked urine flow",
+      "Loss of kidney function from high blood pressure"
+    ],
+    "answer": 2,
+    "explanation": "Hydronephrosis is relieved by stent or nephrostomy.",
+    "optionRationales": [
+      "Incorrect: That is bladder stone formation.",
+      "Incorrect: That is cystitis.",
+      "Correct: Obstruction (e.g. stone or stricture) makes urine back up and dilate the renal pelvis and calyces.",
+      "Incorrect: That is hypertensive nephropathy."
+    ],
+    "reference": "Robbins Basic Pathology, kidney"
+  },
+  {
+    "id": "ANA-Q-0387",
+    "category": "anatomy",
+    "subtopic": "III.A.4.c",
+    "difficulty": 1,
+    "stem": "What is a sarcoma?",
+    "options": [
+      "A benign growth of fat cells found under the skin",
+      "A cancer of connective tissue such as bone or muscle",
+      "A cancer of the lining cells of organs and skin",
+      "A cancer of the white blood cells in the bone marrow"
+    ],
+    "answer": 1,
+    "explanation": "Carcinoma (epithelium), sarcoma (connective tissue), lymphoma, leukemia.",
+    "optionRationales": [
+      "Incorrect: That is a lipoma.",
+      "Correct: Sarcomas arise from mesenchymal tissue: bone, cartilage, muscle, fat.",
+      "Incorrect: That is carcinoma.",
+      "Incorrect: That is leukemia."
+    ],
+    "reference": "Robbins Basic Pathology, neoplasia"
+  },
+  {
+    "id": "ANA-Q-0388",
+    "category": "anatomy",
+    "subtopic": "III.A.4.c",
+    "difficulty": 3,
+    "stem": "What is the difference between tumor grade and stage?",
+    "options": [
+      "Grade is the size in centimeters; stage is the patient’s age group at diagnosis",
+      "Grade and stage mean the same thing and are used interchangeably by pathologists",
+      "Grade is how far the cancer has spread; stage is how the cells look",
+      "Grade is how abnormal the cells look; stage is how far the cancer has spread"
+    ],
+    "answer": 3,
+    "explanation": "Grade: cell appearance. Stage: tumor size, nodes, metastasis.",
+    "optionRationales": [
+      "Incorrect: Neither is defined this way.",
+      "Incorrect: They are different.",
+      "Incorrect: This reverses them.",
+      "Correct: Grade describes differentiation under the microscope; stage (e.g. TNM) describes size and spread."
+    ],
+    "reference": "Robbins Basic Pathology, neoplasia"
+  },
+  {
+    "id": "ANA-Q-0389",
+    "category": "anatomy",
+    "subtopic": "III.A.4.c",
+    "difficulty": 2,
+    "stem": "What is the difference between an excisional and an incisional biopsy?",
+    "options": [
+      "Excisional is done in the lab; incisional is done at the bedside",
+      "Excisional uses a needle; incisional uses a laser to take the tissue",
+      "Excisional removes only part of the lesion; incisional removes all of it",
+      "Excisional removes the whole lesion; incisional removes only part of it"
+    ],
+    "answer": 3,
+    "explanation": "Biopsy types: excisional, incisional, needle (core/FNA), frozen section for quick results.",
+    "optionRationales": [
+      "Incorrect: Both are surgical procedures.",
+      "Incorrect: Needle biopsy is a separate type.",
+      "Incorrect: This reverses them.",
+      "Correct: An excisional biopsy takes the whole lesion; an incisional biopsy samples part of a large lesion."
+    ],
+    "reference": "Robbins Basic Pathology, neoplasia"
+  },
+  {
+    "id": "ANA-Q-0390",
+    "category": "anatomy",
+    "subtopic": "III.A.4.c",
+    "difficulty": 2,
+    "stem": "Most colon cancers are which type?",
+    "options": [
+      "Adenocarcinoma",
+      "Squamous cell carcinoma",
+      "Sarcoma",
+      "Lymphoma"
+    ],
+    "answer": 0,
+    "explanation": "Adenocarcinoma = cancer of glandular epithelium.",
+    "optionRationales": [
+      "Correct: Colon cancers usually arise from glandular epithelium: adenocarcinoma.",
+      "Incorrect: Squamous cancers arise in squamous lining (e.g. anus, esophagus).",
+      "Incorrect: Sarcomas arise in connective tissue.",
+      "Incorrect: Lymphomas arise in lymphoid tissue."
+    ],
+    "reference": "Robbins Basic Pathology, colon"
+  },
+  {
+    "id": "ANA-Q-0391",
+    "category": "anatomy",
+    "subtopic": "III.A.4.c",
+    "difficulty": 2,
+    "stem": "What does “carcinoma in situ” mean?",
+    "options": [
+      "A benign tumor that has no chance of ever becoming cancer",
+      "Cancer that has spread only to the nearby lymph nodes",
+      "Cancer cells that haven’t invaded beyond the basement membrane",
+      "Cancer that has spread to distant organs through the blood"
+    ],
+    "answer": 2,
+    "explanation": "In situ: non-invasive; still treated to prevent invasion (e.g. DCIS).",
+    "optionRationales": [
+      "Incorrect: In situ is malignant cells, not benign.",
+      "Incorrect: That is regional nodal spread.",
+      "Correct: In situ means confined to the epithelium, not yet invasive.",
+      "Incorrect: That is metastatic disease."
+    ],
+    "reference": "Robbins Basic Pathology, neoplasia"
+  },
+  {
+    "id": "ANA-Q-0392",
+    "category": "anatomy",
+    "subtopic": "III.A.4.c",
+    "difficulty": 1,
+    "stem": "What is a lymphoma?",
+    "options": [
+      "A cancer of the glandular cells of the breast",
+      "A benign swelling of a lymph node from infection",
+      "A cancer of the skin’s pigment cells",
+      "A cancer of lymphocytes in lymphoid tissue"
+    ],
+    "answer": 3,
+    "explanation": "Lymph node biopsies for lymphoma are sent fresh for special studies.",
+    "optionRationales": [
+      "Incorrect: That is breast adenocarcinoma.",
+      "Incorrect: A reactive node isn’t cancer.",
+      "Incorrect: That is melanoma.",
+      "Correct: Lymphomas (Hodgkin and non-Hodgkin) arise from lymphocytes."
+    ],
+    "reference": "Robbins Basic Pathology, neoplasia"
+  },
+  {
+    "id": "ANA-Q-0393",
+    "category": "anatomy",
+    "subtopic": "III.A.4.c",
+    "difficulty": 2,
+    "stem": "What does it mean when the pathologist reports “clear margins”?",
+    "options": [
+      "No tumor cells are seen at the cut edges of the specimen",
+      "The specimen arrived at the lab without any blood on it",
+      "The lymph nodes were removed without any bleeding at all",
+      "The tumor was too small to be seen on any of the slides"
+    ],
+    "answer": 0,
+    "explanation": "Positive margins may mean re-excision; orientation sutures help locate them.",
+    "optionRationales": [
+      "Correct: Clear margins mean the tumor was removed with healthy tissue all around.",
+      "Incorrect: Margins aren’t about blood on the specimen.",
+      "Incorrect: Margins aren’t about nodes or bleeding.",
+      "Incorrect: Margins are about the edges, not tumor size."
+    ],
+    "reference": "Robbins Basic Pathology, neoplasia"
+  },
+  {
+    "id": "ANA-Q-0394",
+    "category": "anatomy",
+    "subtopic": "III.A.4.d",
+    "difficulty": 1,
+    "stem": "What is a comminuted fracture?",
+    "options": [
+      "A fracture on one side only of a child’s bone",
+      "A crack in the bone with no movement of the broken ends",
+      "A fracture with the bone broken into several pieces",
+      "A fracture where the bone pierces through the skin"
+    ],
+    "answer": 2,
+    "explanation": "Fracture types: open, closed, comminuted, greenstick, spiral, transverse, pathologic.",
+    "optionRationales": [
+      "Incorrect: That is a greenstick fracture.",
+      "Incorrect: That is a nondisplaced fracture.",
+      "Correct: Comminuted fractures have multiple fragments.",
+      "Incorrect: That is an open (compound) fracture."
+    ],
+    "reference": "Robbins Basic Pathology, bone"
+  },
+  {
+    "id": "ANA-Q-0395",
+    "category": "anatomy",
+    "subtopic": "III.A.4.d",
+    "difficulty": 2,
+    "stem": "A trauma patient has blood in the pleural space. What is it called, and how is it usually treated?",
+    "options": [
+      "Pneumothorax, treated with a nasal cannula",
+      "Empyema, treated with oral antibiotics alone",
+      "Hemothorax, treated with a chest tube",
+      "Pericardial effusion, treated with a cast"
+    ],
+    "answer": 2,
+    "explanation": "Massive hemothorax may need thoracotomy.",
+    "optionRationales": [
+      "Incorrect: Pneumothorax is air.",
+      "Incorrect: Empyema is pus.",
+      "Correct: Blood in the pleural space is a hemothorax, drained by chest tube (thoracotomy if massive).",
+      "Incorrect: Pericardial effusion is around the heart."
+    ],
+    "reference": "Robbins Basic Pathology, chest trauma"
+  },
+  {
+    "id": "ANA-Q-0396",
+    "category": "anatomy",
+    "subtopic": "III.A.4.d",
+    "difficulty": 3,
+    "stem": "An older patient on blood thinners becomes confused days after a minor fall. Which bleed is most likely?",
+    "options": [
+      "An epidural hematoma from the middle meningeal artery",
+      "A splenic rupture from the fall",
+      "A hemothorax from a broken rib",
+      "A subdural hematoma from torn bridging veins"
+    ],
+    "answer": 3,
+    "explanation": "Subdural: venous, slow, older adults. Epidural: arterial, lucid interval, fast.",
+    "optionRationales": [
+      "Incorrect: Epidural bleeds are arterial and rapid, usually with a skull fracture.",
+      "Incorrect: Confusion points to the head, not the spleen.",
+      "Incorrect: Confusion points to the head, not the chest.",
+      "Correct: Subdural bleeds come from bridging veins and often develop slowly in older or anticoagulated patients."
+    ],
+    "reference": "Robbins Basic Pathology, central nervous system"
+  },
+  {
+    "id": "ANA-Q-0397",
+    "category": "anatomy",
+    "subtopic": "III.A.4.d",
+    "difficulty": 2,
+    "stem": "Which burn depth typically causes blisters and is very painful?",
+    "options": [
+      "Full-thickness (third-degree)",
+      "Partial-thickness (second-degree)",
+      "Fourth-degree, down to bone",
+      "Superficial (first-degree)"
+    ],
+    "answer": 1,
+    "explanation": "Burn depth guides treatment; full-thickness burns need grafting.",
+    "optionRationales": [
+      "Incorrect: Full-thickness burns destroy nerves and are often painless.",
+      "Correct: Partial-thickness burns damage epidermis and part of the dermis, forming painful blisters.",
+      "Incorrect: Fourth-degree burns reach muscle or bone.",
+      "Incorrect: Superficial burns are red without blisters."
+    ],
+    "reference": "Robbins Basic Pathology, burns"
+  },
+  {
+    "id": "ANA-Q-0398",
+    "category": "anatomy",
+    "subtopic": "III.A.4.d",
+    "difficulty": 3,
+    "stem": "Several adjacent ribs are each broken in two places, and that part of the chest moves inward when the patient breathes in. What is this?",
+    "options": [
+      "Flail chest",
+      "Cardiac tamponade",
+      "Sternal dislocation",
+      "Tension pneumothorax"
+    ],
+    "answer": 0,
+    "explanation": "Flail chest: paradoxical chest wall motion; may need ventilation or rib fixation.",
+    "optionRationales": [
+      "Correct: A free-floating segment moves paradoxically (in on inspiration); it impairs breathing and usually means lung contusion.",
+      "Incorrect: Tamponade compresses the heart.",
+      "Incorrect: Sternal dislocation is a different injury.",
+      "Incorrect: Tension pneumothorax shifts the mediastinum."
+    ],
+    "reference": "Robbins Basic Pathology, chest trauma"
+  },
+  {
+    "id": "ANA-Q-0399",
+    "category": "anatomy",
+    "subtopic": "III.A.4.d",
+    "difficulty": 2,
+    "stem": "Why can a pelvic fracture be life-threatening?",
+    "options": [
+      "It causes the lungs to collapse from the raised pressure",
+      "It can tear large pelvic vessels and cause major bleeding",
+      "It always damages the spinal cord at the same time as well",
+      "It stops the kidneys from making any urine within hours"
+    ],
+    "answer": 1,
+    "explanation": "Pelvic fractures: binder, external fixation, embolization or packing for bleeding.",
+    "optionRationales": [
+      "Incorrect: The lungs aren’t directly affected.",
+      "Correct: The pelvis is surrounded by large vessels and venous plexuses; bleeding can be massive.",
+      "Incorrect: Spinal cord injury isn’t always present.",
+      "Incorrect: Urine production isn’t stopped directly."
+    ],
+    "reference": "Robbins Basic Pathology, trauma"
+  },
+  {
+    "id": "ANA-Q-0400",
+    "category": "anatomy",
+    "subtopic": "III.A.4.d",
+    "difficulty": 3,
+    "stem": "After a stab wound to the chest, a patient has low blood pressure, distended neck veins and muffled heart sounds. What is most likely?",
+    "options": [
+      "Simple pneumothorax",
+      "Cardiac tamponade",
+      "Flail chest",
+      "Rib contusion"
+    ],
+    "answer": 1,
+    "explanation": "Tamponade: pericardiocentesis or surgical pericardial window/thoracotomy.",
+    "optionRationales": [
+      "Incorrect: A simple pneumothorax doesn’t muffle heart sounds.",
+      "Correct: Blood in the pericardium compresses the heart: Beck’s triad of hypotension, JVD and muffled heart sounds.",
+      "Incorrect: Flail chest is a rib injury.",
+      "Incorrect: A contusion doesn’t cause this triad."
+    ],
+    "reference": "Robbins Basic Pathology, chest trauma"
   }
 ]
