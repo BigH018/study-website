@@ -19688,5 +19688,1281 @@
       "Correct: Longer instruments reach the depths without the hand blocking the view."
     ],
     "reference": "Fuller – Surgical Technology, passing instruments"
+  },
+  {
+    "id": "INT-Q-0871",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "How does chromic gut differ from plain gut?",
+    "options": [
+      "It is coated with silver, so it resists infection in contaminated wounds",
+      "It is made from a synthetic polymer, so it is absorbed by hydrolysis instead",
+      "It is nonabsorbable, so it is used where permanent strength is needed",
+      "It is treated with chromium salts, so it lasts longer and causes less reaction"
+    ],
+    "answer": 3,
+    "explanation": "Plain gut absorbs fastest; chromic gut is tanned to last longer with less reaction.",
+    "optionRationales": [
+      "Incorrect: It isn’t silver-coated.",
+      "Incorrect: Chromic gut is still natural collagen, absorbed by enzymes.",
+      "Incorrect: Chromic gut is absorbable.",
+      "Correct: Chromium salt treatment slows absorption and reduces tissue reaction compared with plain gut."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0872",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "Why might a surgeon choose a triclosan-coated absorbable suture?",
+    "options": [
+      "To reduce bacterial colonization of the suture",
+      "To make the suture stronger than steel wire",
+      "To make the suture fully absorb within 2 days",
+      "To make the suture easy to see on an x-ray"
+    ],
+    "answer": 0,
+    "explanation": "Antibacterial-coated sutures (triclosan) help reduce SSI risk.",
+    "optionRationales": [
+      "Correct: Triclosan is an antibacterial coating that helps reduce colonization and surgical site infection.",
+      "Incorrect: Coating doesn’t make it stronger than steel.",
+      "Incorrect: It doesn’t speed absorption that much.",
+      "Incorrect: The coating isn’t radiopaque."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0873",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "How are synthetic absorbable sutures such as polyglactin 910 broken down?",
+    "options": [
+      "By the kidneys, filtering intact strands",
+      "By enzymes, with marked tissue reaction",
+      "By hydrolysis, with little tissue reaction",
+      "By the liver, after the knots dissolve"
+    ],
+    "answer": 2,
+    "explanation": "Synthetic absorbables: hydrolysis (predictable, low reaction). Gut: enzymatic (more reaction).",
+    "optionRationales": [
+      "Incorrect: Sutures aren’t filtered by the kidneys.",
+      "Incorrect: Enzymatic digestion with more reaction describes gut.",
+      "Correct: Water breaks down synthetic absorbables steadily (hydrolysis), with little inflammation.",
+      "Incorrect: The liver doesn’t break down sutures."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0874",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "Which suture has small barbs along the strand so it holds tissue without knots?",
+    "options": [
+      "Braided silk",
+      "Barbed suture",
+      "Plain gut",
+      "Stainless steel"
+    ],
+    "answer": 1,
+    "explanation": "Barbed (knotless) sutures anchor along their length; handle with care so barbs don’t catch the drapes or gloves.",
+    "optionRationales": [
+      "Incorrect: Silk is smooth and needs knots.",
+      "Correct: Barbs anchor in tissue so a running closure needs no knots.",
+      "Incorrect: Gut needs knots.",
+      "Incorrect: Steel wire is twisted or knotted."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0875",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "Which suture size is commonly used to close adult abdominal fascia?",
+    "options": [
+      "4-0 or 5-0",
+      "0 or #1",
+      "9-0 or 10-0",
+      "6-0 or 7-0"
+    ],
+    "answer": 1,
+    "explanation": "Size runs from heavy (#5, #1, 0) to fine (2-0 … 11-0); fascia needs 0 or #1.",
+    "optionRationales": [
+      "Incorrect: 4-0 and 5-0 are for skin or fine work.",
+      "Correct: Strong fascia closure needs heavy sutures such as 0 or #1.",
+      "Incorrect: 9-0 and 10-0 are microsurgical.",
+      "Incorrect: 6-0 and 7-0 are for vessels or the face."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0876",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "The surgeon is closing a laceration on the face. Which suture size is most likely?",
+    "options": [
+      "5-0 or 6-0",
+      "0 or #1",
+      "2-0 or 3-0",
+      "#2 or #5"
+    ],
+    "answer": 0,
+    "explanation": "Face: fine sutures (5-0/6-0), removed early.",
+    "optionRationales": [
+      "Correct: Fine 5-0 or 6-0 sutures leave smaller marks on the face.",
+      "Incorrect: These are fascia sizes.",
+      "Incorrect: 2-0 and 3-0 are too heavy for the face.",
+      "Incorrect: These are very heavy sutures."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0877",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 3,
+    "stem": "Why are absorbable sutures used inside the bladder rather than nonabsorbable ones?",
+    "options": [
+      "Absorbable suture is stronger than any nonabsorbable suture",
+      "Nonabsorbable suture in urine can become a nidus for stones",
+      "Absorbable suture is the only kind that can be dyed blue",
+      "Nonabsorbable suture dissolves too fast when it is in urine"
+    ],
+    "answer": 1,
+    "explanation": "Urinary and biliary tracts: use absorbable suture to avoid stone formation.",
+    "optionRationales": [
+      "Incorrect: Absorbables aren’t stronger than all permanent sutures.",
+      "Correct: Permanent material in contact with urine can form a core for stone formation.",
+      "Incorrect: Dyeing isn’t the reason.",
+      "Incorrect: Nonabsorbable suture doesn’t dissolve."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0878",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 1,
+    "stem": "What does the tensile strength of a suture describe?",
+    "options": [
+      "The pull it can withstand before it breaks",
+      "The time it takes to be fully absorbed",
+      "The ease with which it slides through tissue",
+      "The way it returns to its packed shape"
+    ],
+    "answer": 0,
+    "explanation": "Know the terms: tensile strength, memory, capillarity, pliability, knot security.",
+    "optionRationales": [
+      "Correct: Tensile strength is the force a strand can take before breaking.",
+      "Incorrect: Absorption time is different.",
+      "Incorrect: That is drag or smoothness.",
+      "Incorrect: That is memory."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0879",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 1,
+    "stem": "Which information is printed on a suture packet?",
+    "options": [
+      "The surgeon’s preferred knot and tail length",
+      "The patient’s name and medical record number",
+      "Material, size, length, needle type and expiry",
+      "The tray it belongs to and the sterilizer load"
+    ],
+    "answer": 2,
+    "explanation": "Read the packet: material, size, needle, length and expiry date.",
+    "optionRationales": [
+      "Incorrect: Surgeon preferences are on the card, not the packet.",
+      "Incorrect: Patient details aren’t on suture packs.",
+      "Correct: Packets show material, size, length, needle shape and point, lot and expiry.",
+      "Incorrect: Sterilizer load info is for reprocessed trays."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0880",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "Why shouldn’t a needle holder grasp a needle at the swage?",
+    "options": [
+      "The swage is the weakest point and may bend or break",
+      "The swage is the sharpest point and cuts the glove",
+      "The swage is coated with a lubricant and slips off",
+      "The swage is magnetic and sticks to the holder jaws"
+    ],
+    "answer": 0,
+    "explanation": "Grasp the needle about one-third from the swage, never at the swage or the point.",
+    "optionRationales": [
+      "Correct: The swage (where the suture attaches) is weak and can bend or release the suture.",
+      "Incorrect: The point, not the swage, is sharp.",
+      "Incorrect: Slipping isn’t the reason.",
+      "Incorrect: Needles aren’t magnetic for this reason."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0881",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 1,
+    "stem": "Which straight needle is used by hand, without a needle holder, often to secure drains to skin?",
+    "options": [
+      "Keith needle",
+      "Taper needle",
+      "Spatula needle",
+      "Blunt needle"
+    ],
+    "answer": 0,
+    "explanation": "Keith needles: straight, cutting, used by hand on skin.",
+    "optionRationales": [
+      "Correct: The Keith is a straight cutting needle used by hand.",
+      "Incorrect: A curved taper needle is used with a holder.",
+      "Incorrect: Spatula needles are for the eye.",
+      "Incorrect: A blunt needle is curved and used with a holder."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0882",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "Which needle curvature is best in a deep, confined space such as the pelvis?",
+    "options": [
+      "Half-curved",
+      "5/8 circle",
+      "1/4 circle",
+      "Straight"
+    ],
+    "answer": 1,
+    "explanation": "Deeper, tighter spaces need more curvature (1/2 and 5/8 circle).",
+    "optionRationales": [
+      "Incorrect: Half-curved (ski) needles aren’t for deep spaces.",
+      "Correct: A 5/8 circle needle turns sharply, so it can be driven in tight, deep spaces.",
+      "Incorrect: A 1/4 circle is shallow, used in the eye.",
+      "Incorrect: Straight needles are for accessible tissue like skin."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0883",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "Which needle has a cutting tip with a round taper body, for tough tissue like tendon or calcified vessels?",
+    "options": [
+      "Spatula needle",
+      "Blunt-point needle",
+      "Taper-cut needle",
+      "Keith needle"
+    ],
+    "answer": 2,
+    "explanation": "Taper-cut: penetrates dense tissue without enlarging the track like a cutting needle.",
+    "optionRationales": [
+      "Incorrect: Spatula needles are for eye layers.",
+      "Incorrect: A blunt needle can’t penetrate tough tissue easily.",
+      "Correct: A taper-cut has a small cutting tip to penetrate, then a round body that doesn’t cut further.",
+      "Incorrect: A Keith is a straight cutting skin needle."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0884",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "How is tissue adhesive (2-octyl cyanoacrylate) used for skin closure?",
+    "options": [
+      "Mixed with saline first to make it easier to spread",
+      "Poured inside the wound to seal all of its deeper layers",
+      "On dry skin edges held together, not inside the wound",
+      "Applied over wet skin so it sets more evenly"
+    ],
+    "answer": 2,
+    "explanation": "Skin adhesive: hemostasis, dry edges, approximate, thin layers on top, keep out of the wound and eyes.",
+    "optionRationales": [
+      "Incorrect: It isn’t mixed with saline.",
+      "Incorrect: Adhesive inside the wound prevents healing.",
+      "Correct: The edges are held together and the adhesive goes on the surface; it must not enter the wound.",
+      "Incorrect: Moisture makes it set too fast or poorly."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0885",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "Before skin closure strips (e.g. Steri-Strips) are applied, what is often put on the skin beside the wound?",
+    "options": [
+      "Tincture of benzoin, to help them stick",
+      "Lidocaine jelly, to numb the incision",
+      "Antibiotic ointment, to prevent infection",
+      "Povidone-iodine scrub, to sterilize it"
+    ],
+    "answer": 0,
+    "explanation": "Skin tapes: benzoin beside the wound (not in it), strips across the incision.",
+    "optionRationales": [
+      "Correct: Benzoin makes the skin tacky so the strips adhere; it isn’t put into the wound.",
+      "Incorrect: Lidocaine jelly isn’t used for this.",
+      "Incorrect: Ointment would stop the strips sticking.",
+      "Incorrect: Prep solution isn’t used this way."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0886",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 1,
+    "stem": "Which stapler places staple rows and cuts between them in one firing?",
+    "options": [
+      "Ligating clip applier",
+      "Disposable skin stapler",
+      "TA (linear, non-cutting) stapler",
+      "GIA (linear cutting) stapler"
+    ],
+    "answer": 3,
+    "explanation": "GIA: staple and divide. TA: staple only. EEA: circular anastomosis.",
+    "optionRationales": [
+      "Incorrect: A clip applier places single clips.",
+      "Incorrect: A skin stapler closes skin.",
+      "Incorrect: The TA staples but doesn’t cut.",
+      "Correct: The GIA places double rows of staples and cuts between them."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0887",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 3,
+    "stem": "Before a circular (EEA) anastomosis, the surgeon wants a purse-string placed quickly around the open bowel end. What may be used?",
+    "options": [
+      "A ligating clip applier loaded with large titanium clips",
+      "A purse-string clamp (device) with a straight needle",
+      "A skin stapler fired around the bowel edge",
+      "A TA stapler fired across the open bowel end"
+    ],
+    "answer": 1,
+    "explanation": "Purse-string device: places an even purse-string to tie the EEA anvil in place.",
+    "optionRationales": [
+      "Incorrect: Clips don’t make a purse-string.",
+      "Correct: A purse-string device clamps the bowel and guides a straight needle and suture through it evenly.",
+      "Incorrect: Skin staplers aren’t used on bowel.",
+      "Incorrect: A TA would close the bowel end, leaving no opening for the anvil."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0888",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "Which pretied loop with a slip knot is used to ligate the appendix base during laparoscopy?",
+    "options": [
+      "An endoloop",
+      "A vessel loop",
+      "A barbed suture",
+      "A Penrose drain"
+    ],
+    "answer": 0,
+    "explanation": "Endoloops: pretied slip-knot ligatures for laparoscopy.",
+    "optionRationales": [
+      "Correct: An endoloop is passed over the structure and the knot pushed down to tighten it.",
+      "Incorrect: A vessel loop retracts vessels.",
+      "Incorrect: A barbed suture is for running closure.",
+      "Incorrect: A Penrose is a drain."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0889",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "In laparoscopy, the surgeon ties a knot outside the body. What is used to slide it down to the tissue?",
+    "options": [
+      "A knot pusher",
+      "A clip applier",
+      "A suction tip",
+      "A Veress needle"
+    ],
+    "answer": 0,
+    "explanation": "Extracorporeal knots are tied outside and pushed down with a knot pusher.",
+    "optionRationales": [
+      "Correct: A knot pusher slides each extracorporeal throw down the port to the tissue.",
+      "Incorrect: A clip applier places clips.",
+      "Incorrect: Suction tips remove fluid.",
+      "Incorrect: A Veress needle insufflates."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0890",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "Why is a double-armed suture (a needle at each end) often used for vascular anastomoses?",
+    "options": [
+      "So the suture can be cut in half and used for two patients",
+      "So one needle can be kept as a spare if the first one breaks",
+      "So the strand doesn’t need a knot at the end of the closure",
+      "So the surgeon can sew from the middle out in both directions"
+    ],
+    "answer": 3,
+    "explanation": "Double-armed sutures (e.g. polypropylene) are standard for vascular anastomoses.",
+    "optionRationales": [
+      "Incorrect: Suture is never shared between patients.",
+      "Incorrect: The second needle isn’t a spare.",
+      "Incorrect: The two ends are tied together at the end.",
+      "Correct: A needle at each end lets the surgeon run the suture both ways around the anastomosis."
+    ],
+    "reference": "Fuller – Surgical Technology, peripheral vascular surgery"
+  },
+  {
+    "id": "INT-Q-0891",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "Retention sutures are placed. What is threaded onto them to keep them from cutting into the skin?",
+    "options": [
+      "Pledgets of Teflon felt",
+      "Vessel loops",
+      "Bolsters (bumpers)",
+      "Skin staples"
+    ],
+    "answer": 2,
+    "explanation": "Retention sutures use bridges or bolsters to protect the skin.",
+    "optionRationales": [
+      "Incorrect: Felt pledgets buttress vascular sutures.",
+      "Incorrect: Vessel loops are for retraction.",
+      "Correct: Plastic or rubber bolsters spread the pressure on the skin.",
+      "Incorrect: Staples don’t protect retention sutures."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0892",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "Which material is used for the tension band around a patella fracture?",
+    "options": [
+      "Plain gut suture",
+      "Stainless steel wire",
+      "Polyglactin 910 suture",
+      "Poliglecaprone 25 suture"
+    ],
+    "answer": 1,
+    "explanation": "Steel wire: sternal closure, tension bands, cerclage.",
+    "optionRationales": [
+      "Incorrect: Plain gut absorbs within days.",
+      "Correct: Steel wire provides strong, lasting fixation around bone.",
+      "Incorrect: Polyglactin loses strength too soon.",
+      "Incorrect: Poliglecaprone is a fine absorbable for skin."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-0893",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 3,
+    "stem": "What is true about the strength of an absorbable suture compared with how long it takes to be absorbed?",
+    "options": [
+      "It is absorbed fully before any strength is lost",
+      "It gains strength while it is absorbed by the body",
+      "It loses its strength well before it is fully absorbed",
+      "It keeps full strength until the last of it is absorbed"
+    ],
+    "answer": 2,
+    "explanation": "Absorbable suture: strength loss comes well before complete absorption.",
+    "optionRationales": [
+      "Incorrect: Strength is lost first, then mass.",
+      "Incorrect: Sutures don’t gain strength.",
+      "Correct: Most absorbables lose useful tensile strength weeks before the material disappears.",
+      "Incorrect: Strength fades steadily, not all at once at the end."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0894",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "Which suture is commonly chosen for oral mucosa, so it doesn’t need removal?",
+    "options": [
+      "A heavy braided polyester suture on a cutting needle",
+      "A steel wire suture twisted together at the ends",
+      "A permanent suture such as polypropylene",
+      "A fast-absorbing suture such as chromic gut"
+    ],
+    "answer": 3,
+    "explanation": "Mucosa: fast-absorbing suture (chromic or fast-absorbing synthetic).",
+    "optionRationales": [
+      "Incorrect: Polyester is permanent and stiff.",
+      "Incorrect: Wire isn’t used on mucosa.",
+      "Incorrect: Permanent sutures would need removal.",
+      "Correct: Fast-absorbing sutures dissolve in the mouth and don’t need removal."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0895",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 3,
+    "stem": "Why is undyed (clear) absorbable suture often chosen for a subcuticular skin closure?",
+    "options": [
+      "Dyed suture may show through the thin skin",
+      "Undyed suture is absorbed in a few hours",
+      "Dyed suture causes allergic reactions",
+      "Undyed suture is stronger than dyed suture"
+    ],
+    "answer": 0,
+    "explanation": "Subcuticular closures often use undyed absorbable suture.",
+    "optionRationales": [
+      "Correct: A dark strand just under the skin can show through, so clear suture gives a better result.",
+      "Incorrect: It isn’t absorbed in hours.",
+      "Incorrect: Dye allergy isn’t the usual reason.",
+      "Incorrect: Dye doesn’t change strength."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0896",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 1,
+    "stem": "What is a multifilament suture?",
+    "options": [
+      "Several strands braided or twisted together",
+      "A single solid strand with no spaces in it",
+      "A strand that has a needle at both of its ends",
+      "A strand that dissolves in a few days in tissue"
+    ],
+    "answer": 0,
+    "explanation": "Multifilament: good handling and knot security, more capillarity. Monofilament: smooth, less drag.",
+    "optionRationales": [
+      "Correct: Multifilament sutures are made of many fibers braided or twisted.",
+      "Incorrect: That describes monofilament.",
+      "Incorrect: That describes double-armed.",
+      "Incorrect: Absorption time isn’t what multifilament means."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0897",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "Why are many braided sutures coated?",
+    "options": [
+      "To make them absorb in only a few hours",
+      "To show the suture size by its colour",
+      "To reduce drag as they pass through tissue",
+      "To keep them sterile after the packet is opened"
+    ],
+    "answer": 2,
+    "explanation": "Coatings reduce tissue drag of braided sutures.",
+    "optionRationales": [
+      "Incorrect: Coating doesn’t make absorption that fast.",
+      "Incorrect: Size is printed, not shown by coating.",
+      "Correct: A coating smooths the braid so it slides through tissue more easily.",
+      "Incorrect: Coating doesn’t preserve sterility."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0898",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "How is the size of a circular (EEA) stapler chosen for the bowel?",
+    "options": [
+      "From the length of the specimen removed",
+      "From the patient’s height and weight",
+      "With sizers passed into the bowel lumen",
+      "By the colour of the staple cartridge"
+    ],
+    "answer": 2,
+    "explanation": "Choose the circular stapler diameter with lumen sizers passed into the bowel.",
+    "optionRationales": [
+      "Incorrect: Specimen length doesn’t set lumen size.",
+      "Incorrect: Body size doesn’t decide it.",
+      "Correct: Lumen sizers show the largest stapler that will fit safely.",
+      "Incorrect: Cartridge colour shows staple height, not diameter."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0899",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "What is a looped suture (two strands joined at the needle) commonly used for?",
+    "options": [
+      "A tie on a small skin vessel",
+      "A running closure of the abdominal fascia",
+      "A microvascular anastomosis under the scope",
+      "A subcuticular closure of facial skin"
+    ],
+    "answer": 1,
+    "explanation": "Looped sutures: fast, strong running fascial closure.",
+    "optionRationales": [
+      "Incorrect: A single tie isn’t looped.",
+      "Correct: Looped heavy sutures (e.g. looped PDS or nylon) are used for running mass fascial closure.",
+      "Incorrect: Microvascular work uses very fine sutures.",
+      "Incorrect: Facial skin needs fine single sutures."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0900",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 3,
+    "stem": "A hernia repair is done in a contaminated field. Which mesh may the surgeon choose to lower the risk of a permanent infected implant?",
+    "options": [
+      "A stainless steel wire mesh",
+      "A heavyweight polypropylene mesh",
+      "A braided silk mesh patch",
+      "A biologic or absorbable mesh"
+    ],
+    "answer": 3,
+    "explanation": "Contaminated fields: consider biologic or absorbable mesh.",
+    "optionRationales": [
+      "Incorrect: Steel mesh isn’t used for hernias.",
+      "Incorrect: Permanent heavyweight mesh can become chronically infected.",
+      "Incorrect: There is no silk mesh for hernias.",
+      "Correct: Biologic or absorbable mesh is often preferred where contamination makes permanent synthetic mesh risky."
+    ],
+    "reference": "Fuller – Surgical Technology, hernia repair"
+  },
+  {
+    "id": "INT-Q-0901",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 1,
+    "stem": "Ligating clips come in small, medium and large sizes. How is the size chosen?",
+    "options": [
+      "By the expected length of the operation",
+      "By the clip colour the surgeon likes",
+      "To match the size of the vessel or duct",
+      "By the length of the skin incision"
+    ],
+    "answer": 2,
+    "explanation": "Choose clip size to fit the structure being ligated.",
+    "optionRationales": [
+      "Incorrect: Case length doesn’t matter.",
+      "Incorrect: Preference doesn’t override fit.",
+      "Correct: The clip must fully close across the structure without being too large.",
+      "Incorrect: Incision length doesn’t matter."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0902",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "Why might a surgeon use a suture ligature (stick tie) instead of a free tie on a large vessel?",
+    "options": [
+      "It is anchored through the tissue so it won’t slip off",
+      "It doesn’t need a needle holder or a clamp to place",
+      "It is quicker to tie than any free tie would ever be",
+      "It is absorbed faster, so the vessel reopens later"
+    ],
+    "answer": 0,
+    "explanation": "Stick ties (suture ligatures) are used on large or slippery pedicles.",
+    "optionRationales": [
+      "Correct: Passing the needle through the tissue anchors the tie and prevents slipping.",
+      "Incorrect: It needs a needle holder.",
+      "Incorrect: It isn’t quicker.",
+      "Incorrect: The vessel isn’t meant to reopen."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0903",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 1,
+    "stem": "Which suture is commonly used to secure a drain to the skin?",
+    "options": [
+      "Plain gut on a blunt-tip needle for skin",
+      "Fine absorbable polyglactin on a taper needle",
+      "Steel wire on a heavy taper needle",
+      "Nonabsorbable nylon or silk on a cutting needle"
+    ],
+    "answer": 3,
+    "explanation": "Drain sutures: nonabsorbable (nylon or silk), cutting needle, removed with the drain.",
+    "optionRationales": [
+      "Incorrect: Plain gut absorbs quickly.",
+      "Incorrect: Absorbable suture can let go early.",
+      "Incorrect: Wire isn’t used to secure drains.",
+      "Correct: Drains are sutured with nonabsorbable suture that is removed with the drain."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0904",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 1,
+    "stem": "What is a ligature reel?",
+    "options": [
+      "A clip applier loaded with many clips",
+      "A reel of tape for securing drains",
+      "Suture wound on a spool for many ties",
+      "A spool of suture for skin closure only"
+    ],
+    "answer": 2,
+    "explanation": "Ligature reels: quick repeated ties in superficial layers.",
+    "optionRationales": [
+      "Incorrect: Clip appliers aren’t reels.",
+      "Incorrect: It isn’t tape.",
+      "Correct: A reel holds a continuous strand so the surgeon can tie many small vessels quickly.",
+      "Incorrect: Reels are for ties, not skin closure."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0905",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 3,
+    "stem": "In a patient with infection or fever, which suture is absorbed faster than expected?",
+    "options": [
+      "Nylon",
+      "Surgical gut",
+      "Polypropylene",
+      "Stainless steel"
+    ],
+    "answer": 1,
+    "explanation": "Gut absorbs faster in infection, fever and protein deficiency.",
+    "optionRationales": [
+      "Incorrect: Nylon is effectively permanent.",
+      "Correct: Gut is digested by enzymes, which speed up with infection and fever.",
+      "Incorrect: Polypropylene isn’t absorbed.",
+      "Incorrect: Steel isn’t absorbed."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0906",
+    "category": "intraop",
+    "subtopic": "I.B.14",
+    "difficulty": 2,
+    "stem": "How does the gauge number of stainless steel wire relate to its thickness?",
+    "options": [
+      "The gauge only shows the length of the wire",
+      "A higher gauge number means a thicker wire",
+      "The gauge only shows how stiff the wire is",
+      "A higher gauge number means a thinner wire"
+    ],
+    "answer": 3,
+    "explanation": "Wire gauge: bigger number, thinner wire.",
+    "optionRationales": [
+      "Incorrect: Gauge isn’t length.",
+      "Incorrect: It is the reverse.",
+      "Incorrect: Gauge describes diameter.",
+      "Correct: As with many wire scales, the larger the gauge number, the thinner the wire."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0907",
+    "category": "intraop",
+    "subtopic": "I.B.15",
+    "difficulty": 2,
+    "stem": "The surgeon is left-handed. How should a curved needle be loaded for a forehand stitch?",
+    "options": [
+      "At the very tip of the swage so it can spin easily",
+      "With the needle point aimed down toward the surgeon’s palm",
+      "The same as for a right-handed surgeon, with no change at all",
+      "Mirror-image to a right-handed load, with the point toward the left thumb"
+    ],
+    "answer": 3,
+    "explanation": "Load needles for the surgeon’s dominant hand and stitch direction.",
+    "optionRationales": [
+      "Incorrect: The swage is the weakest point.",
+      "Incorrect: A point facing the palm is awkward and unsafe.",
+      "Incorrect: A right-handed load is awkward for a left-handed surgeon.",
+      "Correct: For a left-handed surgeon, the curve is reversed so the point faces the left thumb."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0908",
+    "category": "intraop",
+    "subtopic": "I.B.15",
+    "difficulty": 2,
+    "stem": "Why should instruments not clamp the working length of a suture strand?",
+    "options": [
+      "Clamping makes the suture absorb faster",
+      "Clamping can crush and weaken the suture",
+      "Clamping turns the suture into a sharp",
+      "Clamping removes the suture coating"
+    ],
+    "answer": 1,
+    "explanation": "Clamp only suture ends, ideally with rubber-shod clamps.",
+    "optionRationales": [
+      "Incorrect: Clamping doesn’t change absorption.",
+      "Correct: Crushed suture can break when tied or under load.",
+      "Incorrect: A suture strand isn’t a sharp.",
+      "Incorrect: Coating loss isn’t the main concern."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0909",
+    "category": "intraop",
+    "subtopic": "I.B.15",
+    "difficulty": 1,
+    "stem": "Which part of the scissors is used to cut suture?",
+    "options": [
+      "The base of the blades",
+      "The tips",
+      "The ring handles",
+      "The box lock"
+    ],
+    "answer": 1,
+    "explanation": "Cut suture with the tips, seeing both blades.",
+    "optionRationales": [
+      "Incorrect: Cutting at the base risks cutting tissue beyond the knot.",
+      "Correct: Cutting with the tips keeps other tissue out of the blades.",
+      "Incorrect: Handles don’t cut.",
+      "Incorrect: The box lock is the joint."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0910",
+    "category": "intraop",
+    "subtopic": "I.B.15",
+    "difficulty": 2,
+    "stem": "The surgeon wants an 18-inch tie cut into shorter ties. How is this usually done?",
+    "options": [
+      "Torn by hand into pieces at the halfway point",
+      "Left whole, since all ties are used full length",
+      "Cut into 1-inch pieces so many ties are ready",
+      "Cut into halves or thirds, as the surgeon prefers"
+    ],
+    "answer": 3,
+    "explanation": "Prepare ties to the length the surgeon prefers (often halves or thirds).",
+    "optionRationales": [
+      "Incorrect: Suture is cut with scissors, not torn.",
+      "Incorrect: Full-length ties are awkward in shallow fields.",
+      "Incorrect: One-inch pieces are too short to tie.",
+      "Correct: Standard lengths are halved or cut into thirds depending on the depth and preference."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0911",
+    "category": "intraop",
+    "subtopic": "I.B.15",
+    "difficulty": 2,
+    "stem": "A double-armed suture is loaded. What should be done with the second needle?",
+    "options": [
+      "Cut it off and discard it to keep things simple",
+      "Give it to the circulator for the count",
+      "Let it hang free off the edge of the field",
+      "Secure it so it is controlled and can’t be lost"
+    ],
+    "answer": 3,
+    "explanation": "Double-armed sutures: control and track both needles.",
+    "optionRationales": [
+      "Incorrect: It is needed for the other half of the anastomosis.",
+      "Incorrect: The circulator can’t hold a sterile needle.",
+      "Incorrect: A hanging needle is lost or contaminated.",
+      "Correct: The second needle is controlled (e.g. in a rubber-shod clamp) for later use and the count."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0912",
+    "category": "intraop",
+    "subtopic": "I.B.15",
+    "difficulty": 1,
+    "stem": "The surgeon is placing a series of interrupted stitches. What should the scrub do?",
+    "options": [
+      "Ask the circulator to load the next one",
+      "Load every suture at once at the start of closure",
+      "Wait until each stitch is tied before loading the next",
+      "Have the next suture loaded before it is asked for"
+    ],
+    "answer": 3,
+    "explanation": "Anticipate: have the next suture loaded and ready.",
+    "optionRationales": [
+      "Incorrect: The circulator is unsterile.",
+      "Incorrect: Loading everything at once clutters the field and risks needlesticks.",
+      "Incorrect: Waiting slows the surgeon.",
+      "Correct: Having the next one ready keeps the closure moving."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0913",
+    "category": "intraop",
+    "subtopic": "I.B.15",
+    "difficulty": 2,
+    "stem": "How should surgical gut be handled after it is opened?",
+    "options": [
+      "Use it soon, without soaking it",
+      "Rinse it under hot sterile water",
+      "Soak it in saline for 10 minutes",
+      "Stretch it hard to remove kinks"
+    ],
+    "answer": 0,
+    "explanation": "Gut: use promptly after opening; don’t soak or stretch it hard.",
+    "optionRationales": [
+      "Correct: Gut is used promptly; soaking weakens it.",
+      "Incorrect: Hot water damages gut.",
+      "Incorrect: Soaking reduces its strength.",
+      "Incorrect: Hard stretching weakens it."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0914",
+    "category": "intraop",
+    "subtopic": "I.B.15",
+    "difficulty": 2,
+    "stem": "If the surgeon asks the scrub to tie a knot, which knot is the basic secure knot?",
+    "options": [
+      "A slip knot, left loose for later",
+      "A square knot, with throws laid flat",
+      "A single throw, held with a clamp",
+      "A granny knot, tightened very hard"
+    ],
+    "answer": 1,
+    "explanation": "The square knot, laid flat, is the basic secure knot.",
+    "optionRationales": [
+      "Incorrect: A slip knot isn’t a secure final knot.",
+      "Correct: A square knot with flat throws is secure.",
+      "Incorrect: One throw won’t hold.",
+      "Incorrect: A granny knot can slip."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0915",
+    "category": "intraop",
+    "subtopic": "I.B.15",
+    "difficulty": 3,
+    "stem": "The surgeon places buried absorbable sutures in the subcutaneous layer and says, “Cut on the knot.” Why?",
+    "options": [
+      "To let the scrub reuse the leftover strand",
+      "To leave long tails that can be found later",
+      "To leave as little foreign material as possible",
+      "To help the knot dissolve before the skin heals"
+    ],
+    "answer": 2,
+    "explanation": "Buried absorbables: cut close to the knot when asked.",
+    "optionRationales": [
+      "Incorrect: Suture isn’t reused.",
+      "Incorrect: Buried sutures aren’t retrieved later.",
+      "Correct: Short tails on buried sutures reduce foreign material and palpable knots.",
+      "Incorrect: Cutting short doesn’t change absorption timing in a meaningful way."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0916",
+    "category": "intraop",
+    "subtopic": "I.B.15",
+    "difficulty": 1,
+    "stem": "How should a needle be taken out of the suture packet?",
+    "options": [
+      "Picked out with a pair of tissue forceps",
+      "Grasped with the needle holder, not the fingers",
+      "Pulled out by the strand with the fingertips",
+      "Tipped out onto the Mayo stand cover"
+    ],
+    "answer": 1,
+    "explanation": "Mount the needle directly from the packet with the needle holder.",
+    "optionRationales": [
+      "Incorrect: Forceps can damage the needle and are less secure.",
+      "Correct: The needle holder takes the needle so fingers stay away from the point.",
+      "Incorrect: Pulling by the strand can drop the needle or detach it.",
+      "Incorrect: Loose needles get lost."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0917",
+    "category": "intraop",
+    "subtopic": "I.B.15",
+    "difficulty": 1,
+    "stem": "While passing a loaded needle holder, what should the scrub do with the suture strand?",
+    "options": [
+      "Wrap it around the needle holder ring handle",
+      "Let it hang down off the side of the Mayo stand",
+      "Cut it short first so it is easier to control on the way",
+      "Hold the free end so it doesn’t drag across the field"
+    ],
+    "answer": 3,
+    "explanation": "Control the strand as the needle holder is passed.",
+    "optionRationales": [
+      "Incorrect: Wrapping it around the rings tangles it.",
+      "Incorrect: A hanging strand becomes contaminated.",
+      "Incorrect: Cutting it shortens the usable suture.",
+      "Correct: Controlling the strand keeps it from dragging, tangling or hanging off the field."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0918",
+    "category": "intraop",
+    "subtopic": "I.B.15",
+    "difficulty": 2,
+    "stem": "While loading, the scrub notices the needle is bent. What should be done?",
+    "options": [
+      "Hand it to the surgeon to decide",
+      "Straighten it with the needle holder",
+      "Use it, since it will still pass",
+      "Replace it with a new suture"
+    ],
+    "answer": 3,
+    "explanation": "Never straighten a bent needle; replace it and keep it for the count.",
+    "optionRationales": [
+      "Incorrect: The scrub replaces damaged needles.",
+      "Incorrect: Straightening weakens it further.",
+      "Incorrect: A bent needle can break in tissue.",
+      "Correct: A bent needle is weaker and may break; it is replaced and kept for the count."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0919",
+    "category": "intraop",
+    "subtopic": "I.B.16",
+    "difficulty": 3,
+    "stem": "Before firing a linear cutting stapler across thick tissue, why may the surgeon hold the jaws closed for several seconds?",
+    "options": [
+      "To warm the staples so that they bend more easily",
+      "To let the knife cool after the last firing",
+      "To let the circulator record the cartridge used",
+      "To let tissue fluid move out so staples form properly"
+    ],
+    "answer": 3,
+    "explanation": "Pre-compression before firing improves staple formation in thick tissue.",
+    "optionRationales": [
+      "Incorrect: Staples aren’t warmed.",
+      "Incorrect: The knife doesn’t need cooling.",
+      "Incorrect: Documentation doesn’t require waiting with closed jaws.",
+      "Correct: Pre-compression lets thick tissue thin out so the staples form fully."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0920",
+    "category": "intraop",
+    "subtopic": "I.B.16",
+    "difficulty": 2,
+    "stem": "After a TA stapler is fired across the bowel, what is done before the stapler is released?",
+    "options": [
+      "The stapler is fired a second time to be sure",
+      "The tissue is cut along the stapler’s edge with a knife",
+      "The tissue is cauterized with the ESU over the staples",
+      "The jaws are reopened and fired again lower down"
+    ],
+    "answer": 1,
+    "explanation": "TA: fire, then cut along the stapler edge, then release.",
+    "optionRationales": [
+      "Incorrect: A second fire isn’t routine.",
+      "Correct: The TA doesn’t cut, so the surgeon cuts along its edge while it is still closed.",
+      "Incorrect: Cautery over staples can damage the line.",
+      "Incorrect: Reopening loses the staple line position."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0921",
+    "category": "intraop",
+    "subtopic": "I.B.16",
+    "difficulty": 3,
+    "stem": "Before an EEA stapler is fired for a low colorectal anastomosis in a woman, what must be checked?",
+    "options": [
+      "That the cartridge color matches the skin stapler on the field",
+      "That the anvil has been removed from the proximal bowel",
+      "That no vaginal wall is caught between the anvil and cartridge",
+      "That the patient has been turned prone for the firing"
+    ],
+    "answer": 2,
+    "explanation": "Before EEA firing: check no adjacent tissue (vagina, bladder) is trapped.",
+    "optionRationales": [
+      "Incorrect: Skin stapler color doesn’t matter.",
+      "Incorrect: The anvil must be in place to fire.",
+      "Correct: Catching the posterior vaginal wall would cause a rectovaginal fistula.",
+      "Incorrect: The patient isn’t turned."
+    ],
+    "reference": "Fuller – Surgical Technology, colorectal surgery"
+  },
+  {
+    "id": "INT-Q-0922",
+    "category": "intraop",
+    "subtopic": "I.B.16",
+    "difficulty": 2,
+    "stem": "A stapler misfires and the staple line is incomplete. What should be done with the device?",
+    "options": [
+      "Keep it and report it per policy",
+      "Clean it and return it to the shelf",
+      "Throw it away with the trash at once",
+      "Reload it and use it for the next case"
+    ],
+    "answer": 0,
+    "explanation": "Device failures: keep the device, report it, and document.",
+    "optionRationales": [
+      "Correct: A malfunctioning device is kept with its packaging and reported (e.g. to risk management and the maker).",
+      "Incorrect: A faulty device isn’t returned to stock.",
+      "Incorrect: Discarding loses evidence for investigation.",
+      "Incorrect: It isn’t reused after a misfire."
+    ],
+    "reference": "Fuller – Surgical Technology, equipment safety"
+  },
+  {
+    "id": "INT-Q-0923",
+    "category": "intraop",
+    "subtopic": "I.B.16",
+    "difficulty": 2,
+    "stem": "Before an articulating endoscopic stapler is removed from the port, what must be done?",
+    "options": [
+      "Straighten the head and close the jaws",
+      "Disconnect the insufflation from the port",
+      "Open the jaws as wide as they will go",
+      "Fire it once more to clear the cartridge"
+    ],
+    "answer": 0,
+    "explanation": "Endoscopic staplers: straighten and close before withdrawal.",
+    "optionRationales": [
+      "Correct: A bent head or open jaws can catch on the port or injure tissue.",
+      "Incorrect: Insufflation isn’t disconnected for this.",
+      "Incorrect: Open jaws can catch tissue.",
+      "Incorrect: An extra firing isn’t needed."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0924",
+    "category": "intraop",
+    "subtopic": "I.B.16",
+    "difficulty": 2,
+    "stem": "The surgeon is about to staple across a mesenteric vessel. Which reload is chosen?",
+    "options": [
+      "A skin stapler cartridge loaded sideways",
+      "A thick-tissue reload with tall staples",
+      "A vascular reload with shorter staples",
+      "Any reload, since all reloads seal vessels"
+    ],
+    "answer": 2,
+    "explanation": "Match staple height to tissue: vascular (short), standard, thick (tall).",
+    "optionRationales": [
+      "Incorrect: Skin staplers aren’t used internally.",
+      "Incorrect: Tall staples won’t compress a thin vessel enough.",
+      "Correct: Vascular reloads use small, short staples to compress and seal vessels.",
+      "Incorrect: Reload choice matters for tissue thickness."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0925",
+    "category": "intraop",
+    "subtopic": "I.B.16",
+    "difficulty": 2,
+    "stem": "Which device is commonly used for a wedge resection of the lung?",
+    "options": [
+      "A ligating clip applier",
+      "A disposable skin stapler",
+      "A circular (EEA) stapler",
+      "A linear cutting stapler"
+    ],
+    "answer": 3,
+    "explanation": "Lung wedge resection: linear cutting staplers (endoscopic in VATS).",
+    "optionRationales": [
+      "Incorrect: Clips don’t seal a line of lung.",
+      "Incorrect: A skin stapler is for skin.",
+      "Incorrect: A circular stapler is for round anastomoses.",
+      "Correct: A linear cutter seals and divides the lung tissue in one step."
+    ],
+    "reference": "Fuller – Surgical Technology, thoracic surgery"
+  },
+  {
+    "id": "INT-Q-0926",
+    "category": "intraop",
+    "subtopic": "I.B.16",
+    "difficulty": 3,
+    "stem": "Which stapler is used in a stapled hemorrhoidopexy (procedure for prolapse and hemorrhoids)?",
+    "options": [
+      "A TA linear stapler",
+      "A skin stapler",
+      "A circular stapler",
+      "A clip applier"
+    ],
+    "answer": 2,
+    "explanation": "Stapled hemorrhoidopexy uses a circular stapler with a purse-string.",
+    "optionRationales": [
+      "Incorrect: A TA closes straight lines.",
+      "Incorrect: A skin stapler is external.",
+      "Correct: A circular stapler removes a ring of mucosa above the hemorrhoids and lifts them.",
+      "Incorrect: Clips aren’t used."
+    ],
+    "reference": "Fuller – Surgical Technology, colorectal surgery"
+  },
+  {
+    "id": "INT-Q-0927",
+    "category": "intraop",
+    "subtopic": "I.B.16",
+    "difficulty": 2,
+    "stem": "Why must stapler reloads match the stapler brand and model?",
+    "options": [
+      "Mismatched reloads are a slightly different color",
+      "Mismatched reloads may not fit or may misfire",
+      "Mismatched reloads cost the hospital more",
+      "Mismatched reloads can’t be documented on the record"
+    ],
+    "answer": 1,
+    "explanation": "Use only reloads designed for the stapler in use.",
+    "optionRationales": [
+      "Incorrect: Color isn’t the issue.",
+      "Correct: Reloads are designed for specific devices; the wrong one can malfunction.",
+      "Incorrect: Cost isn’t the safety issue.",
+      "Incorrect: Documentation isn’t the issue."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
+  },
+  {
+    "id": "INT-Q-0928",
+    "category": "intraop",
+    "subtopic": "I.B.16",
+    "difficulty": 3,
+    "stem": "On a TA stapler, what is pushed in before firing to hold the tissue in the jaws?",
+    "options": [
+      "The retaining (alignment) pin",
+      "The articulation control knob",
+      "The knife safety lock lever",
+      "The anvil shaft and trocar"
+    ],
+    "answer": 0,
+    "explanation": "TA: place, push in the retaining pin, close, fire, cut, release.",
+    "optionRationales": [
+      "Correct: The pin closes the end of the jaws so tissue can’t slip out and aligns the cartridge and anvil.",
+      "Incorrect: TA staplers don’t articulate like endoscopic ones.",
+      "Incorrect: A TA has no knife.",
+      "Incorrect: The anvil shaft belongs to the EEA."
+    ],
+    "reference": "Fuller – Surgical Technology, sutures, needles and stapling devices"
   }
 ]
