@@ -7216,5 +7216,1149 @@
       "Incorrect: Both occur throughout the skeleton."
     ],
     "reference": "Tortora – Principles of Anatomy and Physiology, bone tissue"
+  },
+  {
+    "id": "ANA-Q-0320",
+    "category": "anatomy",
+    "subtopic": "III.A.3.a",
+    "difficulty": 2,
+    "stem": "Which is an example of positive feedback in the body?",
+    "options": [
+      "Oxytocin release that strengthens labor contractions",
+      "Insulin release that lowers a high blood glucose level",
+      "Shivering that raises a low core body temperature",
+      "Sweating that lowers a raised core body temperature"
+    ],
+    "answer": 0,
+    "explanation": "Most body controls are negative feedback; positive feedback examples are labor and clotting.",
+    "optionRationales": [
+      "Correct: In labor, contractions trigger more oxytocin, which strengthens contractions until delivery: a positive loop.",
+      "Incorrect: Insulin reverses a change: negative feedback.",
+      "Incorrect: Shivering reverses a change: negative feedback.",
+      "Incorrect: Sweating reverses a change: negative feedback."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, homeostasis"
+  },
+  {
+    "id": "ANA-Q-0321",
+    "category": "anatomy",
+    "subtopic": "III.A.3.a",
+    "difficulty": 1,
+    "stem": "Which part of the cell makes most of its energy (ATP)?",
+    "options": [
+      "The nucleus",
+      "The ribosomes",
+      "The mitochondria",
+      "The cell membrane"
+    ],
+    "answer": 2,
+    "explanation": "Mitochondria are the cell’s power source, producing most of its ATP.",
+    "optionRationales": [
+      "Incorrect: The nucleus holds DNA.",
+      "Incorrect: Ribosomes make proteins.",
+      "Correct: Mitochondria produce most ATP through cellular respiration.",
+      "Incorrect: The membrane controls what enters and leaves."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, cells"
+  },
+  {
+    "id": "ANA-Q-0322",
+    "category": "anatomy",
+    "subtopic": "III.A.3.a",
+    "difficulty": 2,
+    "stem": "What is normal core body temperature, and at what core temperature is a surgical patient considered hypothermic?",
+    "options": [
+      "About 100.4 °F (38 °C); hypothermic below 98.6 °F (37 °C)",
+      "About 95 °F (35 °C); hypothermic below 91.4 °F (33 °C)",
+      "About 96.8 °F (36 °C); hypothermic below 93.2 °F (34 °C)",
+      "About 98.6 °F (37 °C); hypothermic below 96.8 °F (36 °C)"
+    ],
+    "answer": 3,
+    "explanation": "Keep patients normothermic (≥ 36 °C / 96.8 °F) to lower infection, bleeding and cardiac risk.",
+    "optionRationales": [
+      "Incorrect: 38 °C is a low-grade fever.",
+      "Incorrect: 35 °C is already hypothermic.",
+      "Incorrect: Normal core temperature is higher than 36 °C.",
+      "Correct: Normal is about 37 °C; perioperative hypothermia is a core temperature below 36 °C."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, thermoregulation"
+  },
+  {
+    "id": "ANA-Q-0323",
+    "category": "anatomy",
+    "subtopic": "III.A.3.a",
+    "difficulty": 2,
+    "stem": "What is the normal pH range of arterial blood?",
+    "options": [
+      "7.55 to 7.65",
+      "7.35 to 7.45",
+      "6.85 to 6.95",
+      "7.00 to 7.10"
+    ],
+    "answer": 1,
+    "explanation": "pH < 7.35 = acidosis; > 7.45 = alkalosis (e.g. MH causes acidosis).",
+    "optionRationales": [
+      "Incorrect: This would be alkalosis.",
+      "Correct: Blood pH is kept between 7.35 and 7.45.",
+      "Incorrect: This would be severe acidosis.",
+      "Incorrect: This would be severe acidosis."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, acid–base balance"
+  },
+  {
+    "id": "ANA-Q-0324",
+    "category": "anatomy",
+    "subtopic": "III.A.3.b",
+    "difficulty": 1,
+    "stem": "On an ECG, what does the P wave represent?",
+    "options": [
+      "Atrial depolarization",
+      "Ventricular depolarization",
+      "Ventricular repolarization",
+      "Atrial repolarization"
+    ],
+    "answer": 0,
+    "explanation": "ECG: P (atria), QRS (ventricles depolarize), T (ventricles repolarize).",
+    "optionRationales": [
+      "Correct: The P wave is the electrical activation of the atria.",
+      "Incorrect: Ventricular depolarization is the QRS.",
+      "Incorrect: Ventricular repolarization is the T wave.",
+      "Incorrect: Atrial repolarization is hidden in the QRS."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, cardiac conduction"
+  },
+  {
+    "id": "ANA-Q-0325",
+    "category": "anatomy",
+    "subtopic": "III.A.3.b",
+    "difficulty": 2,
+    "stem": "What is afterload?",
+    "options": [
+      "The number of heartbeats in one minute",
+      "The volume of blood left in the ventricle after each beat",
+      "The amount of blood returning to the right heart",
+      "The resistance the ventricle must pump against"
+    ],
+    "answer": 3,
+    "explanation": "Preload = filling/stretch; afterload = resistance to ejection.",
+    "optionRationales": [
+      "Incorrect: That is heart rate.",
+      "Incorrect: That is end-systolic volume.",
+      "Incorrect: That is venous return and preload.",
+      "Correct: Afterload is the pressure or resistance the ventricle must overcome to eject blood."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, cardiac output"
+  },
+  {
+    "id": "ANA-Q-0326",
+    "category": "anatomy",
+    "subtopic": "III.A.3.b",
+    "difficulty": 3,
+    "stem": "Why does anesthesia often aim to keep the mean arterial pressure (MAP) above about 65 mmHg?",
+    "options": [
+      "Below this, the ESU stops working properly on the cut tissue",
+      "Below this, blood flow to organs such as the kidneys and brain may fall",
+      "Above this, the blood vessels may burst open at the incision site",
+      "Above this, the patient wakes from the general anesthetic early"
+    ],
+    "answer": 1,
+    "explanation": "MAP ≈ diastolic + ⅓(systolic − diastolic); organs need adequate MAP for perfusion.",
+    "optionRationales": [
+      "Incorrect: ESU function isn’t related to MAP.",
+      "Correct: A MAP of about 65 mmHg is a common lower target to keep organs perfused.",
+      "Incorrect: Normal pressures don’t burst vessels.",
+      "Incorrect: BP doesn’t control anesthetic depth like that."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, blood pressure"
+  },
+  {
+    "id": "ANA-Q-0327",
+    "category": "anatomy",
+    "subtopic": "III.A.3.b",
+    "difficulty": 2,
+    "stem": "In what order does the heart’s electrical impulse normally travel?",
+    "options": [
+      "SA node, AV node, bundle of His, bundle branches, Purkinje fibers",
+      "AV node, SA node, Purkinje fibers, bundle branches, bundle of His",
+      "Bundle of His, SA node, AV node, Purkinje fibers, bundle branches",
+      "Purkinje fibers, bundle of His, AV node, SA node, bundle branches"
+    ],
+    "answer": 0,
+    "explanation": "Conduction: SA → AV → His → bundle branches → Purkinje.",
+    "optionRationales": [
+      "Correct: The impulse starts at the SA node and passes through the AV node, His bundle, bundle branches and Purkinje fibers.",
+      "Incorrect: The SA node starts it.",
+      "Incorrect: The SA node is first.",
+      "Incorrect: This reverses the order."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, cardiac conduction"
+  },
+  {
+    "id": "ANA-Q-0328",
+    "category": "anatomy",
+    "subtopic": "III.A.3.b",
+    "difficulty": 1,
+    "stem": "What is bradycardia in an adult?",
+    "options": [
+      "A heart rate above 100 beats per minute",
+      "A heart rate below 60 beats per minute",
+      "A blood pressure below 90 systolic",
+      "An irregular beat with no P waves"
+    ],
+    "answer": 1,
+    "explanation": "In adults, bradycardia is below 60 bpm and tachycardia above 100 bpm.",
+    "optionRationales": [
+      "Incorrect: Above 100 is tachycardia.",
+      "Correct: Bradycardia is a heart rate under 60 bpm.",
+      "Incorrect: That is hypotension.",
+      "Incorrect: That suggests atrial fibrillation."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, heart rate"
+  },
+  {
+    "id": "ANA-Q-0329",
+    "category": "anatomy",
+    "subtopic": "III.A.3.b",
+    "difficulty": 1,
+    "stem": "Which part of the blood carries most of the oxygen?",
+    "options": [
+      "Albumin dissolved in the blood plasma",
+      "Hemoglobin in the red blood cells",
+      "White blood cells in the lymph",
+      "Platelets in the clotting system"
+    ],
+    "answer": 1,
+    "explanation": "Oxygen transport depends on hemoglobin; anemia lowers oxygen-carrying capacity.",
+    "optionRationales": [
+      "Incorrect: Albumin carries other substances.",
+      "Correct: Most oxygen is bound to hemoglobin in red blood cells.",
+      "Incorrect: White cells fight infection.",
+      "Incorrect: Platelets help clotting."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, blood"
+  },
+  {
+    "id": "ANA-Q-0330",
+    "category": "anatomy",
+    "subtopic": "III.A.3.b",
+    "difficulty": 2,
+    "stem": "About how much blood does an average adult have?",
+    "options": [
+      "About 12 liters (around 170 mL/kg)",
+      "About 1 liter (around 15 mL/kg)",
+      "About 2.5 liters (around 35 mL/kg)",
+      "About 5 liters (around 70 mL/kg)"
+    ],
+    "answer": 3,
+    "explanation": "Blood volume ≈ 70 mL/kg adult; children have more per kg but less in total.",
+    "optionRationales": [
+      "Incorrect: Twelve liters is far too much.",
+      "Incorrect: One liter is far too little.",
+      "Incorrect: 2.5 L is too little for an adult.",
+      "Correct: An adult has roughly 5 L of blood, about 70 mL per kg."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, blood"
+  },
+  {
+    "id": "ANA-Q-0331",
+    "category": "anatomy",
+    "subtopic": "III.A.3.c",
+    "difficulty": 3,
+    "stem": "After a total gastrectomy, why does the patient need vitamin B12 injections?",
+    "options": [
+      "The stomach made B12 from protein, and it can no longer be made",
+      "The stomach’s parietal cells made the intrinsic factor needed to absorb B12",
+      "The stomach’s acid destroyed B12, so the patient now has too much of it",
+      "The stomach stored all of the body’s B12, and that store is now completely gone"
+    ],
+    "answer": 1,
+    "explanation": "Parietal cells: HCl and intrinsic factor; gastrectomy or ileal resection → B12 deficiency.",
+    "optionRationales": [
+      "Incorrect: The body doesn’t make B12 from protein.",
+      "Correct: Intrinsic factor from parietal cells is needed for B12 absorption in the ileum.",
+      "Incorrect: Acid doesn’t cause excess B12.",
+      "Incorrect: The liver stores B12, not the stomach."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, stomach"
+  },
+  {
+    "id": "ANA-Q-0332",
+    "category": "anatomy",
+    "subtopic": "III.A.3.c",
+    "difficulty": 2,
+    "stem": "Why might a patient with severe liver disease bleed more during surgery?",
+    "options": [
+      "The liver breaks down all of the heparin given",
+      "The liver makes most of the clotting factors",
+      "The liver makes most of the red blood cells",
+      "The liver stores most of the body’s platelets"
+    ],
+    "answer": 1,
+    "explanation": "Liver: clotting factors, albumin, bile, detoxification, glycogen storage.",
+    "optionRationales": [
+      "Incorrect: Heparin metabolism isn’t the main issue.",
+      "Correct: Most clotting factors are made in the liver, so liver failure prolongs clotting.",
+      "Incorrect: Red cells are made in the marrow.",
+      "Incorrect: Platelets are stored mainly in the spleen."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, liver"
+  },
+  {
+    "id": "ANA-Q-0333",
+    "category": "anatomy",
+    "subtopic": "III.A.3.c",
+    "difficulty": 1,
+    "stem": "What is the main function of the large intestine?",
+    "options": [
+      "Absorbing most of the nutrients",
+      "Digesting proteins with enzymes",
+      "Producing bile for fat digestion",
+      "Absorbing water and electrolytes"
+    ],
+    "answer": 3,
+    "explanation": "Large intestine: water and electrolyte absorption, stool formation.",
+    "optionRationales": [
+      "Incorrect: Most nutrients are absorbed in the small intestine.",
+      "Incorrect: Protein digestion is mainly in the stomach and small intestine.",
+      "Incorrect: Bile is made by the liver.",
+      "Correct: The colon absorbs water and electrolytes and forms stool."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, large intestine"
+  },
+  {
+    "id": "ANA-Q-0334",
+    "category": "anatomy",
+    "subtopic": "III.A.3.c",
+    "difficulty": 1,
+    "stem": "What is peristalsis?",
+    "options": [
+      "Waves of muscle contraction that move food along",
+      "The chemical breakdown of food by digestive enzymes",
+      "The release of stored bile from the gallbladder",
+      "The absorption of nutrients into the blood"
+    ],
+    "answer": 0,
+    "explanation": "Peristalsis moves contents; it slows after abdominal surgery (ileus).",
+    "optionRationales": [
+      "Correct: Peristalsis is rhythmic smooth muscle contraction moving contents through the gut.",
+      "Incorrect: That is chemical digestion.",
+      "Incorrect: That is gallbladder contraction.",
+      "Incorrect: That is absorption."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, digestive system"
+  },
+  {
+    "id": "ANA-Q-0335",
+    "category": "anatomy",
+    "subtopic": "III.A.3.c",
+    "difficulty": 2,
+    "stem": "What is a postoperative ileus?",
+    "options": [
+      "A temporary loss of bowel movement after surgery",
+      "A twisting of the bowel around its own mesentery",
+      "A leak from a new bowel anastomosis",
+      "An infection of the abdominal skin incision"
+    ],
+    "answer": 0,
+    "explanation": "Ileus: functional, temporary; managed with bowel rest, NG decompression and early mobility.",
+    "optionRationales": [
+      "Correct: After abdominal surgery, peristalsis can stop for a time, causing distension and no bowel function.",
+      "Incorrect: Twisting is volvulus.",
+      "Incorrect: A leak is an anastomotic leak.",
+      "Incorrect: An incision infection is a wound infection."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, digestive system"
+  },
+  {
+    "id": "ANA-Q-0336",
+    "category": "anatomy",
+    "subtopic": "III.A.3.d",
+    "difficulty": 1,
+    "stem": "Where in the nephron is blood first filtered?",
+    "options": [
+      "In the glomerulus",
+      "In the renal pelvis",
+      "In the loop of Henle",
+      "In the collecting duct"
+    ],
+    "answer": 0,
+    "explanation": "Nephron: glomerulus (filtration) → tubules (reabsorption/secretion) → collecting duct.",
+    "optionRationales": [
+      "Correct: Filtration happens across the glomerular capillaries into Bowman’s capsule.",
+      "Incorrect: The renal pelvis collects urine.",
+      "Incorrect: The loop of Henle concentrates urine.",
+      "Incorrect: The collecting duct adjusts water."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, kidneys"
+  },
+  {
+    "id": "ANA-Q-0337",
+    "category": "anatomy",
+    "subtopic": "III.A.3.d",
+    "difficulty": 2,
+    "stem": "Why can a patient in kidney failure develop a dangerously high potassium level?",
+    "options": [
+      "The kidneys normally make potassium from sodium",
+      "The kidneys normally turn potassium into glucose",
+      "The kidneys normally excrete most of the potassium",
+      "The kidneys normally store potassium in the bladder"
+    ],
+    "answer": 2,
+    "explanation": "Renal failure: high potassium, fluid overload, acidosis.",
+    "optionRationales": [
+      "Incorrect: Kidneys don’t make potassium.",
+      "Incorrect: Potassium isn’t converted to glucose.",
+      "Correct: Failing kidneys can’t remove potassium, which builds up and can cause arrhythmias.",
+      "Incorrect: Potassium isn’t stored in the bladder."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, kidneys"
+  },
+  {
+    "id": "ANA-Q-0338",
+    "category": "anatomy",
+    "subtopic": "III.A.3.d",
+    "difficulty": 2,
+    "stem": "Which hormone made by the kidneys stimulates red blood cell production?",
+    "options": [
+      "Insulin",
+      "Calcitonin",
+      "Erythropoietin",
+      "Aldosterone"
+    ],
+    "answer": 2,
+    "explanation": "Kidney failure often causes anemia (low erythropoietin).",
+    "optionRationales": [
+      "Incorrect: Insulin is from the pancreas.",
+      "Incorrect: Calcitonin is from the thyroid.",
+      "Correct: The kidneys release erythropoietin when oxygen delivery is low.",
+      "Incorrect: Aldosterone is from the adrenal cortex."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, kidneys"
+  },
+  {
+    "id": "ANA-Q-0339",
+    "category": "anatomy",
+    "subtopic": "III.A.3.d",
+    "difficulty": 3,
+    "stem": "Why might a patient be unable to urinate after spinal anesthesia?",
+    "options": [
+      "The nerves controlling the bladder are temporarily blocked",
+      "The IV fluids stop the kidneys from making any urine",
+      "The anesthetic drug crystallizes inside the bladder lumen",
+      "The spinal needle punctures the ureter during insertion"
+    ],
+    "answer": 0,
+    "explanation": "Watch for urinary retention after spinal anesthesia; bladder scan or catheterize as ordered.",
+    "optionRationales": [
+      "Correct: Spinal anesthesia blocks the sacral nerves of the micturition reflex, so the bladder may fill without emptying.",
+      "Incorrect: IV fluids increase urine output.",
+      "Incorrect: Drugs don’t crystallize in the bladder.",
+      "Incorrect: The needle doesn’t reach the ureter."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, urinary bladder"
+  },
+  {
+    "id": "ANA-Q-0340",
+    "category": "anatomy",
+    "subtopic": "III.A.3.d",
+    "difficulty": 3,
+    "stem": "How do the kidneys help correct acidosis?",
+    "options": [
+      "By excreting hydrogen ions and reabsorbing bicarbonate",
+      "By making more red blood cells to carry the extra acid",
+      "By storing acid in the bladder wall until it is voided",
+      "By breathing off carbon dioxide through the alveoli"
+    ],
+    "answer": 0,
+    "explanation": "Acid–base: lungs act fast (CO₂), kidneys act slowly (H⁺, HCO₃⁻).",
+    "optionRationales": [
+      "Correct: The kidneys excrete acid and conserve bicarbonate, a slower but powerful correction.",
+      "Incorrect: Red cell production isn’t how acid is corrected.",
+      "Incorrect: The bladder doesn’t store acid.",
+      "Incorrect: Breathing off CO₂ is the lungs’ role."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, acid–base balance"
+  },
+  {
+    "id": "ANA-Q-0341",
+    "category": "anatomy",
+    "subtopic": "III.A.3.e",
+    "difficulty": 1,
+    "stem": "Which vitamin does the skin make when exposed to sunlight?",
+    "options": [
+      "Vitamin K",
+      "Vitamin D",
+      "Vitamin B12",
+      "Vitamin C"
+    ],
+    "answer": 1,
+    "explanation": "Skin functions: protection, temperature control, sensation, vitamin D synthesis.",
+    "optionRationales": [
+      "Incorrect: Vitamin K comes from diet and gut bacteria.",
+      "Correct: UV light helps the skin make a precursor of vitamin D.",
+      "Incorrect: B12 comes from diet.",
+      "Incorrect: Vitamin C comes from diet."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, integumentary system"
+  },
+  {
+    "id": "ANA-Q-0342",
+    "category": "anatomy",
+    "subtopic": "III.A.3.e",
+    "difficulty": 1,
+    "stem": "What does melanin do in the skin?",
+    "options": [
+      "It protects deeper cells from UV light",
+      "It makes the skin fully waterproof to fluid",
+      "It helps blood clot after an injury",
+      "It produces sweat to cool the body"
+    ],
+    "answer": 0,
+    "explanation": "Melanocytes make melanin, which shields deeper skin cells from UV light.",
+    "optionRationales": [
+      "Correct: Melanin absorbs UV light and protects the cells beneath.",
+      "Incorrect: Keratin and lipids waterproof the skin.",
+      "Incorrect: Clotting involves platelets and factors.",
+      "Incorrect: Sweat glands cool the body."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, integumentary system"
+  },
+  {
+    "id": "ANA-Q-0343",
+    "category": "anatomy",
+    "subtopic": "III.A.3.e",
+    "difficulty": 3,
+    "stem": "Why are patients with large burns at high risk of infection and fluid loss?",
+    "options": [
+      "The burn triggers the bone marrow to stop making white blood cells",
+      "The heat sterilizes the wound, so normal flora can’t protect it",
+      "The burn makes the kidneys stop filtering the blood straight away",
+      "The skin barrier that holds in fluid and keeps out microbes is lost"
+    ],
+    "answer": 3,
+    "explanation": "Burn care: fluid resuscitation, infection prevention, temperature control.",
+    "optionRationales": [
+      "Incorrect: Marrow doesn’t stop at once.",
+      "Incorrect: Burns aren’t sterile for long and lose the barrier.",
+      "Incorrect: Kidney problems can follow, but the barrier loss is the cause here.",
+      "Correct: Intact skin is the first defense against infection and prevents fluid and heat loss."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, integumentary system"
+  },
+  {
+    "id": "ANA-Q-0344",
+    "category": "anatomy",
+    "subtopic": "III.A.3.f",
+    "difficulty": 1,
+    "stem": "What do lymph nodes do?",
+    "options": [
+      "Make the bile that is stored in the gallbladder",
+      "Produce the hormones that control body growth",
+      "Pump blood back up to the heart from the legs",
+      "Filter lymph and hold lymphocytes that fight infection"
+    ],
+    "answer": 3,
+    "explanation": "Nodes filter lymph; cancer spread to nodes affects staging.",
+    "optionRationales": [
+      "Incorrect: The liver makes bile.",
+      "Incorrect: Endocrine glands make growth hormones.",
+      "Incorrect: Veins and muscles return blood.",
+      "Correct: Nodes filter lymph and trap microbes and cancer cells."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, lymphatic system"
+  },
+  {
+    "id": "ANA-Q-0345",
+    "category": "anatomy",
+    "subtopic": "III.A.3.f",
+    "difficulty": 2,
+    "stem": "What is the difference between B cells and T cells?",
+    "options": [
+      "B cells attack infected cells; T cells make the antibodies",
+      "B cells live only in bone; T cells live only in the skin",
+      "B cells make antibodies; T cells attack infected cells directly",
+      "B cells carry oxygen; T cells help the blood to clot normally"
+    ],
+    "answer": 2,
+    "explanation": "B cells: antibodies. T cells: cell-mediated (matured in the thymus).",
+    "optionRationales": [
+      "Incorrect: This reverses them.",
+      "Incorrect: Both circulate and live in lymphatic tissue.",
+      "Correct: B cells produce antibodies (humoral immunity); T cells give cell-mediated immunity.",
+      "Incorrect: Red cells carry oxygen and platelets clot."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, immune system"
+  },
+  {
+    "id": "ANA-Q-0346",
+    "category": "anatomy",
+    "subtopic": "III.A.3.f",
+    "difficulty": 3,
+    "stem": "What are lacteals?",
+    "options": [
+      "Glands in the stomach that produce digestive acid",
+      "Milk ducts in the breast that carry milk to the nipple",
+      "Lymph vessels in intestinal villi that absorb fats",
+      "Small veins in the liver that drain into the portal vein"
+    ],
+    "answer": 2,
+    "explanation": "Chyle comes from lacteals; a chyle leak shows milky drainage.",
+    "optionRationales": [
+      "Incorrect: Gastric glands produce acid.",
+      "Incorrect: Milk ducts are lactiferous ducts.",
+      "Correct: Lacteals absorb dietary fat, forming milky chyle that drains toward the thoracic duct.",
+      "Incorrect: Liver veins are sinusoids and hepatic veins."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, lymphatic system"
+  },
+  {
+    "id": "ANA-Q-0347",
+    "category": "anatomy",
+    "subtopic": "III.A.3.g",
+    "difficulty": 1,
+    "stem": "Where is smooth muscle found?",
+    "options": [
+      "Only in the small muscles of the face",
+      "Attached to bones by tendons across the joints",
+      "Only in the muscular wall of the heart",
+      "In the walls of hollow organs such as the intestines"
+    ],
+    "answer": 3,
+    "explanation": "Muscle types: skeletal (voluntary), cardiac (heart), smooth (hollow organs, vessels).",
+    "optionRationales": [
+      "Incorrect: Facial muscles are skeletal.",
+      "Incorrect: That is skeletal muscle.",
+      "Incorrect: The heart is cardiac muscle.",
+      "Correct: Smooth (involuntary) muscle lines hollow organs and blood vessels."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, muscle tissue"
+  },
+  {
+    "id": "ANA-Q-0348",
+    "category": "anatomy",
+    "subtopic": "III.A.3.g",
+    "difficulty": 3,
+    "stem": "Why must a patient given a neuromuscular blocking drug be ventilated?",
+    "options": [
+      "It closes the airway by making the vocal cords go into spasm",
+      "It stops the heart muscle, so oxygen can’t be pumped around to the lungs",
+      "It blocks acetylcholine at the muscle, paralyzing the breathing muscles",
+      "It makes the lungs fill with fluid, so that they can’t take in air"
+    ],
+    "answer": 2,
+    "explanation": "Paralytics act at the neuromuscular junction; the patient needs ventilation until reversed.",
+    "optionRationales": [
+      "Incorrect: They relax, not tighten, the cords.",
+      "Incorrect: Cardiac muscle isn’t blocked.",
+      "Correct: Blockers prevent acetylcholine from activating skeletal muscle, including the diaphragm.",
+      "Incorrect: They don’t cause pulmonary edema."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, neuromuscular junction"
+  },
+  {
+    "id": "ANA-Q-0349",
+    "category": "anatomy",
+    "subtopic": "III.A.3.g",
+    "difficulty": 2,
+    "stem": "What is the direct energy source for muscle contraction?",
+    "options": [
+      "ATP",
+      "Oxygen",
+      "Glucose",
+      "Lactic acid"
+    ],
+    "answer": 0,
+    "explanation": "Muscle uses ATP; calcium triggers contraction.",
+    "optionRationales": [
+      "Correct: ATP powers the cross-bridge cycle.",
+      "Incorrect: Oxygen helps make ATP aerobically.",
+      "Incorrect: Glucose is broken down to make ATP.",
+      "Incorrect: Lactic acid is a by-product."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, muscle contraction"
+  },
+  {
+    "id": "ANA-Q-0350",
+    "category": "anatomy",
+    "subtopic": "III.A.3.h",
+    "difficulty": 1,
+    "stem": "What does the sympathetic (“fight or flight”) nervous system do?",
+    "options": [
+      "Lowers blood sugar and slows breathing",
+      "Slows heart rate and constricts the pupils",
+      "Raises heart rate and dilates the pupils",
+      "Speeds digestion and increases salivation"
+    ],
+    "answer": 2,
+    "explanation": "Sympathetic: fight or flight. Parasympathetic: rest and digest.",
+    "optionRationales": [
+      "Incorrect: Sympathetic raises blood sugar.",
+      "Incorrect: That is parasympathetic.",
+      "Correct: Sympathetic activation speeds the heart, dilates pupils and airways.",
+      "Incorrect: That is parasympathetic."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, autonomic nervous system"
+  },
+  {
+    "id": "ANA-Q-0351",
+    "category": "anatomy",
+    "subtopic": "III.A.3.h",
+    "difficulty": 2,
+    "stem": "What is the blood–brain barrier?",
+    "options": [
+      "The skull bones that protect the brain from outside injury",
+      "The tough layer of dura that covers the brain surface",
+      "Tight capillary walls that limit what passes into the brain",
+      "The clear fluid that fills the ventricles of the brain"
+    ],
+    "answer": 2,
+    "explanation": "The blood–brain barrier affects which drugs reach the brain.",
+    "optionRationales": [
+      "Incorrect: The skull is a physical barrier, not this.",
+      "Incorrect: The dura is a membrane.",
+      "Correct: Tightly joined capillary cells restrict many drugs and substances from entering brain tissue.",
+      "Incorrect: CSF fills the ventricles."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, brain"
+  },
+  {
+    "id": "ANA-Q-0352",
+    "category": "anatomy",
+    "subtopic": "III.A.3.h",
+    "difficulty": 1,
+    "stem": "Which lobe of the brain mainly processes vision?",
+    "options": [
+      "The frontal lobe",
+      "The parietal lobes",
+      "The occipital lobe",
+      "The temporal lobe"
+    ],
+    "answer": 2,
+    "explanation": "Lobes: frontal (motor), parietal (sensory), temporal (hearing), occipital (vision).",
+    "optionRationales": [
+      "Incorrect: The frontal lobe handles movement and planning.",
+      "Incorrect: The parietal lobe handles sensation.",
+      "Correct: The occipital lobe at the back of the brain processes vision.",
+      "Incorrect: The temporal lobe handles hearing and memory."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, brain"
+  },
+  {
+    "id": "ANA-Q-0353",
+    "category": "anatomy",
+    "subtopic": "III.A.3.h",
+    "difficulty": 2,
+    "stem": "In a neuron, which part carries the impulse away from the cell body?",
+    "options": [
+      "The axon",
+      "The synapse",
+      "The nucleus",
+      "The dendrite"
+    ],
+    "answer": 0,
+    "explanation": "Neuron: dendrites in, axon out; myelin speeds conduction.",
+    "optionRationales": [
+      "Correct: The axon conducts impulses away; myelin speeds conduction.",
+      "Incorrect: A synapse is the junction between cells.",
+      "Incorrect: The nucleus is in the cell body.",
+      "Incorrect: Dendrites receive signals."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, nervous tissue"
+  },
+  {
+    "id": "ANA-Q-0354",
+    "category": "anatomy",
+    "subtopic": "III.A.3.i",
+    "difficulty": 2,
+    "stem": "How does the eye focus on a near object?",
+    "options": [
+      "The retina moves closer to the back of the lens",
+      "The cornea changes its curve with each new look",
+      "The ciliary muscle changes the shape of the lens",
+      "The iris moves the lens forward and back again"
+    ],
+    "answer": 2,
+    "explanation": "Accommodation is done by the ciliary muscle and lens; it weakens with age.",
+    "optionRationales": [
+      "Incorrect: The retina doesn’t move.",
+      "Incorrect: The cornea’s shape is fixed.",
+      "Correct: Accommodation: ciliary muscle contraction lets the lens become rounder for near vision.",
+      "Incorrect: The iris controls the pupil."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, eye"
+  },
+  {
+    "id": "ANA-Q-0355",
+    "category": "anatomy",
+    "subtopic": "III.A.3.i",
+    "difficulty": 1,
+    "stem": "Which photoreceptors give color vision?",
+    "options": [
+      "Lenses",
+      "Pupils",
+      "Rods",
+      "Cones"
+    ],
+    "answer": 3,
+    "explanation": "Rods: dim light. Cones: color, concentrated in the macula.",
+    "optionRationales": [
+      "Incorrect: The lens focuses light.",
+      "Incorrect: The pupil is an opening.",
+      "Incorrect: Rods work in dim light.",
+      "Correct: Cones detect color and fine detail."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, eye"
+  },
+  {
+    "id": "ANA-Q-0356",
+    "category": "anatomy",
+    "subtopic": "III.A.3.j",
+    "difficulty": 2,
+    "stem": "What is the path of sound through the ear?",
+    "options": [
+      "Oval window, eardrum, cochlea, ossicles",
+      "Eardrum, ossicles, oval window, cochlea",
+      "Ossicles, eardrum, cochlea, oval window",
+      "Cochlea, oval window, ossicles, eardrum"
+    ],
+    "answer": 1,
+    "explanation": "Conductive hearing loss: outer/middle ear; sensorineural: cochlea or nerve.",
+    "optionRationales": [
+      "Incorrect: The eardrum is first.",
+      "Correct: Sound vibrates the eardrum, the ossicles amplify it, and the stapes moves the oval window, sending waves into the cochlea.",
+      "Incorrect: The eardrum is first.",
+      "Incorrect: This is reversed."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, ear"
+  },
+  {
+    "id": "ANA-Q-0357",
+    "category": "anatomy",
+    "subtopic": "III.A.3.j",
+    "difficulty": 1,
+    "stem": "What does the nasal cavity do to inhaled air?",
+    "options": [
+      "Removes carbon dioxide from it",
+      "Adds oxygen to it before the lungs",
+      "Cools, dries and sterilizes it",
+      "Warms, humidifies and filters it"
+    ],
+    "answer": 3,
+    "explanation": "Bypassing the nose (e.g. tracheostomy) means air needs humidifying.",
+    "optionRationales": [
+      "Incorrect: CO₂ is removed in the lungs.",
+      "Incorrect: Oxygen is added in the lungs.",
+      "Incorrect: It does the opposite of drying.",
+      "Correct: The nasal mucosa and turbinates warm, moisten and filter air."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, respiratory system"
+  },
+  {
+    "id": "ANA-Q-0358",
+    "category": "anatomy",
+    "subtopic": "III.A.3.k",
+    "difficulty": 1,
+    "stem": "How do artery walls differ from vein walls?",
+    "options": [
+      "Arteries and veins have identical walls and pressures",
+      "Arteries have no muscle and rely on calf muscle pumping",
+      "Arteries have thicker, more muscular walls for higher pressure",
+      "Arteries have thinner walls and one-way valves inside them"
+    ],
+    "answer": 2,
+    "explanation": "Arteries: thick, elastic, high pressure. Veins: thin, valves, low pressure.",
+    "optionRationales": [
+      "Incorrect: Their walls differ because arteries carry blood at much higher pressure.",
+      "Incorrect: Muscle pumping by the calf describes how veins return blood.",
+      "Correct: Arteries carry blood at high pressure and have thick muscular, elastic walls.",
+      "Incorrect: Veins are thinner and have valves."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, blood vessels"
+  },
+  {
+    "id": "ANA-Q-0359",
+    "category": "anatomy",
+    "subtopic": "III.A.3.k",
+    "difficulty": 1,
+    "stem": "Where does exchange of oxygen and nutrients with the tissues happen?",
+    "options": [
+      "In the heart chambers",
+      "In the large arteries",
+      "In the capillaries",
+      "In the large veins"
+    ],
+    "answer": 2,
+    "explanation": "Capillaries, one cell thick, are where exchange with the tissues happens.",
+    "optionRationales": [
+      "Incorrect: The heart pumps; it doesn’t exchange with tissues.",
+      "Incorrect: Arteries are too thick-walled.",
+      "Correct: Capillary walls are one cell thick, allowing exchange.",
+      "Incorrect: Veins are too thick-walled."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, blood vessels"
+  },
+  {
+    "id": "ANA-Q-0360",
+    "category": "anatomy",
+    "subtopic": "III.A.3.k",
+    "difficulty": 2,
+    "stem": "Which vessels hold most of the body’s blood at any moment?",
+    "options": [
+      "The arteries",
+      "The veins",
+      "The heart chambers",
+      "The capillaries"
+    ],
+    "answer": 1,
+    "explanation": "Veins are capacitance vessels; pooling (e.g. head-up positions) lowers return to the heart.",
+    "optionRationales": [
+      "Incorrect: Arteries hold much less.",
+      "Correct: Veins hold about 60–70% of blood volume, acting as a reservoir.",
+      "Incorrect: The heart holds a small share.",
+      "Incorrect: Capillaries hold a small share."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, blood vessels"
+  },
+  {
+    "id": "ANA-Q-0361",
+    "category": "anatomy",
+    "subtopic": "III.A.3.l",
+    "difficulty": 2,
+    "stem": "How is most oxygen carried in the blood?",
+    "options": [
+      "Carried as bicarbonate",
+      "Bound to hemoglobin",
+      "Attached to platelets",
+      "Dissolved in plasma"
+    ],
+    "answer": 1,
+    "explanation": "Oxygen: mostly on hemoglobin. CO₂: mostly as bicarbonate.",
+    "optionRationales": [
+      "Incorrect: Bicarbonate carries CO₂.",
+      "Correct: About 98% of oxygen is bound to hemoglobin.",
+      "Incorrect: Platelets don’t carry oxygen.",
+      "Incorrect: Only a little is dissolved."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, respiration"
+  },
+  {
+    "id": "ANA-Q-0362",
+    "category": "anatomy",
+    "subtopic": "III.A.3.l",
+    "difficulty": 1,
+    "stem": "What is a normal oxygen saturation (SpO₂) on room air for a healthy adult?",
+    "options": [
+      "About 85–88% only",
+      "About 95–100%",
+      "About 50–60%",
+      "About 75–80%"
+    ],
+    "answer": 1,
+    "explanation": "An SpO₂ below about 90% is low and needs prompt attention.",
+    "optionRationales": [
+      "Incorrect: 85–88% is low.",
+      "Correct: A healthy adult usually reads 95–100%.",
+      "Incorrect: 50–60% is life-threatening.",
+      "Incorrect: 75–80% is severe hypoxemia."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, respiration"
+  },
+  {
+    "id": "ANA-Q-0363",
+    "category": "anatomy",
+    "subtopic": "III.A.3.l",
+    "difficulty": 2,
+    "stem": "About how much air moves in and out with each normal resting breath (tidal volume) in an adult?",
+    "options": [
+      "About 6,000 mL",
+      "About 50 mL",
+      "About 3,000 mL",
+      "About 500 mL"
+    ],
+    "answer": 3,
+    "explanation": "Lung volumes: tidal ≈ 500 mL; total capacity ≈ 6 L.",
+    "optionRationales": [
+      "Incorrect: 6,000 mL is near total lung capacity.",
+      "Incorrect: 50 mL is too little.",
+      "Incorrect: 3,000 mL is near inspiratory capacity.",
+      "Correct: Tidal volume is about 500 mL in an adult at rest."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, pulmonary ventilation"
+  },
+  {
+    "id": "ANA-Q-0364",
+    "category": "anatomy",
+    "subtopic": "III.A.3.l",
+    "difficulty": 3,
+    "stem": "Why does the lung collapse when air enters the pleural space?",
+    "options": [
+      "The air in the pleural space makes the alveoli produce less surfactant",
+      "The diaphragm stops contracting as soon as air enters the chest",
+      "The main bronchi close off automatically to protect the airway",
+      "The negative pressure that holds the lung against the chest wall is lost"
+    ],
+    "answer": 3,
+    "explanation": "Pneumothorax: loss of negative intrapleural pressure; chest tube restores it.",
+    "optionRationales": [
+      "Incorrect: Surfactant isn’t the immediate cause.",
+      "Incorrect: The diaphragm still contracts.",
+      "Incorrect: The bronchi don’t close off.",
+      "Correct: Normally the pleural space has negative pressure; air entering it lets the lung’s elastic recoil collapse it."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, pulmonary ventilation"
+  },
+  {
+    "id": "ANA-Q-0365",
+    "category": "anatomy",
+    "subtopic": "III.A.3.l",
+    "difficulty": 2,
+    "stem": "What is a normal end-tidal CO₂ reading?",
+    "options": [
+      "About 80–100 mmHg",
+      "About 5–10 mmHg",
+      "About 120–140 mmHg",
+      "About 35–45 mmHg"
+    ],
+    "answer": 3,
+    "explanation": "Rising ETCO₂ is an early MH sign; a sudden fall can mean embolism or disconnection.",
+    "optionRationales": [
+      "Incorrect: High values suggest hypoventilation or MH.",
+      "Incorrect: Very low values suggest poor perfusion or a disconnected tube.",
+      "Incorrect: This is far too high.",
+      "Correct: Normal ETCO₂ is about 35–45 mmHg."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, respiration"
+  },
+  {
+    "id": "ANA-Q-0366",
+    "category": "anatomy",
+    "subtopic": "III.A.3.m",
+    "difficulty": 2,
+    "stem": "What triggers ovulation?",
+    "options": [
+      "A fall in human chorionic gonadotropin",
+      "A rise in prolactin from the pituitary",
+      "A surge of luteinizing hormone (LH)",
+      "A rise in oxytocin from the hypothalamus"
+    ],
+    "answer": 2,
+    "explanation": "Ovulation follows the LH surge, around day 14 of a 28-day cycle.",
+    "optionRationales": [
+      "Incorrect: hCG is made in pregnancy.",
+      "Incorrect: Prolactin stimulates milk production.",
+      "Correct: A mid-cycle LH surge causes the follicle to release the egg.",
+      "Incorrect: Oxytocin causes contractions and milk let-down."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, female reproductive cycle"
+  },
+  {
+    "id": "ANA-Q-0367",
+    "category": "anatomy",
+    "subtopic": "III.A.3.m",
+    "difficulty": 2,
+    "stem": "Which cells produce testosterone?",
+    "options": [
+      "The interstitial (Leydig) cells of the testes",
+      "The cells of the prostate gland",
+      "The cells of the seminal vesicles",
+      "The Sertoli cells lining the seminiferous tubules"
+    ],
+    "answer": 0,
+    "explanation": "Leydig cells: testosterone. Sertoli cells: support spermatogenesis.",
+    "optionRationales": [
+      "Correct: Leydig cells between the tubules make testosterone.",
+      "Incorrect: The prostate makes fluid.",
+      "Incorrect: Seminal vesicles make fluid.",
+      "Incorrect: Sertoli cells support sperm production."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, male reproductive system"
+  },
+  {
+    "id": "ANA-Q-0368",
+    "category": "anatomy",
+    "subtopic": "III.A.3.m",
+    "difficulty": 1,
+    "stem": "In a typical 28-day menstrual cycle, around which day does ovulation occur?",
+    "options": [
+      "Around day 1",
+      "Around day 14",
+      "Around day 26",
+      "Around day 5"
+    ],
+    "answer": 1,
+    "explanation": "Cycle: menstrual, follicular, ovulation (~day 14), luteal phases.",
+    "optionRationales": [
+      "Incorrect: Day 1 is the start of menstruation.",
+      "Correct: Ovulation usually occurs mid-cycle, about day 14.",
+      "Incorrect: Day 26 is late in the luteal phase.",
+      "Incorrect: Day 5 is near the end of menstruation."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, female reproductive cycle"
+  },
+  {
+    "id": "ANA-Q-0369",
+    "category": "anatomy",
+    "subtopic": "III.A.3.n",
+    "difficulty": 1,
+    "stem": "Which cells break down bone?",
+    "options": [
+      "Osteoblasts",
+      "Osteoclasts",
+      "Chondrocytes",
+      "Osteocytes"
+    ],
+    "answer": 1,
+    "explanation": "Bone remodeling balances osteoclasts and osteoblasts.",
+    "optionRationales": [
+      "Incorrect: Osteoblasts build bone.",
+      "Correct: Osteoclasts resorb bone.",
+      "Incorrect: Chondrocytes make cartilage.",
+      "Incorrect: Osteocytes maintain mature bone."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, bone tissue"
+  },
+  {
+    "id": "ANA-Q-0370",
+    "category": "anatomy",
+    "subtopic": "III.A.3.n",
+    "difficulty": 2,
+    "stem": "How does parathyroid hormone (PTH) affect blood calcium?",
+    "options": [
+      "It raises it by stopping the gut absorbing calcium",
+      "It lowers it by increasing calcium loss in urine",
+      "It lowers it by storing more calcium in the bones",
+      "It raises it, partly by releasing calcium from bone"
+    ],
+    "answer": 3,
+    "explanation": "Removing or damaging parathyroids causes low calcium (tingling, cramps).",
+    "optionRationales": [
+      "Incorrect: PTH increases gut absorption indirectly.",
+      "Incorrect: PTH reduces calcium loss in urine.",
+      "Incorrect: Calcitonin lowers calcium.",
+      "Correct: PTH raises blood calcium through bone resorption, kidney reabsorption and vitamin D activation."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, endocrine system"
+  },
+  {
+    "id": "ANA-Q-0371",
+    "category": "anatomy",
+    "subtopic": "III.A.3.n",
+    "difficulty": 1,
+    "stem": "What does synovial fluid do?",
+    "options": [
+      "Lubricates and nourishes the joint",
+      "Carries oxygen to the bone marrow",
+      "Forms the hard shell of long bones",
+      "Builds new bone at the growth plate"
+    ],
+    "answer": 0,
+    "explanation": "Synovial joints: capsule, synovial membrane and fluid, articular cartilage.",
+    "optionRationales": [
+      "Correct: Synovial fluid reduces friction and feeds the articular cartilage.",
+      "Incorrect: Blood carries oxygen.",
+      "Incorrect: Cortical bone forms the shell.",
+      "Incorrect: Growth plates build bone."
+    ],
+    "reference": "Tortora – Principles of Anatomy and Physiology, joints"
   }
 ]
