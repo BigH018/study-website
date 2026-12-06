@@ -12,6 +12,27 @@ Format:
 
 ---
 
+## 2026-12-06 — Stage 4 review: Equipment, Sterilization & Maintenance (independent reviewer subagent)
+
+Reviewed 180 items: **166 passed, 14 fixed, 0 deleted**. All passing and fixed items were stamped `reviewed: 2026-12-06`.
+
+| Item ID | Action | Severity | Problem found | Change made | Basis |
+|---|---|---|---|---|---|
+| EQP-Q-0187 | fix | minor | Option D gives a pressure of "20" with no unit. | `options[3]` → Raise the insufflation pressure to 20 mm Hg | US convention: pressure units (mm Hg) |
+| EQP-Q-0201 | fix | minor | Reference cites AAMI ST79 (steam) for hydrogen peroxide gas plasma; low-temperature/chemical sterilization is covered by AAMI ST58. | `reference` → AAMI ST58, hydrogen peroxide gas plasma sterilization | AAMI ST58 scope |
+| EQP-Q-0211 | fix | minor | Water quality for device processing (utility vs critical water) is now set out in AAMI ST108, not ST79. | `reference` → AAMI ST108, water quality for processing medical devices | ANSI/AAMI ST108:2023 |
+| EQP-Q-0212 | fix | minor | Flexible endoscope processing is covered by AAMI ST91, not ST79. | `reference` → AAMI ST91, flexible endoscope processing | ANSI/AAMI ST91 |
+| EQP-Q-0217 | fix | minor | Rationale for option B does not say why the option is wrong (household detergents are not too gentle; the issue is foam, residue and lack of validation). | `optionRationales[1]` → Incorrect: Gentleness isn’t the problem; household detergents do remove ordinary soil but aren’t validated for medical devices. | AAMI ST79, cleaning agents |
+| EQP-Q-0230 | fix | minor | Flexible endoscope reprocessing time limits are covered by AAMI ST91, not ST79. | `reference` → AAMI ST91, flexible endoscope processing | ANSI/AAMI ST91 |
+| EQP-Q-0239 | fix | minor | Liquid chemical sterilant (peracetic acid) processing is covered by AAMI ST58 (chemical sterilization and HLD), not ST79. | `reference` → AAMI ST58, liquid chemical sterilization | AAMI ST58; CDC Guideline for Disinfection and Sterilization |
+| EQP-Q-0240 | fix | minor | AER use and manual cleaning of flexible endoscopes are covered by AAMI ST91, not ST79. | `reference` → AAMI ST91, flexible endoscope processing | ANSI/AAMI ST91 |
+| EQP-Q-0241 | fix | minor | Flexible endoscope processing is governed by AAMI ST91, not ST79; reference cites the wrong standard. | `reference` → AAMI ST91, flexible endoscope drying and storage | AAMI ST91 flexible and semi-rigid endoscope processing |
+| EQP-Q-0251 | fix | minor | CDC guidance applies the 1:10 dilution as the first germicide application before cleaning for large spills; the key's "after the blood is soaked up" misstates the cited CDC sequence. Restate the key as the dilution/strength only and give the small-spill comparison. | `options[2]` → About 1:10, or about 5,000 ppm chlorine; `optionRationales[2]` → Correct: The CDC recommends a 1:10 dilution of household bleach (about 5,000 ppm available chlorine) for large blood spills; 1:100 is used for small spills on noncritical surfaces.; `explanation` → Blood spills: wear PPE, contain the spill, and disinfect with 1:10 bleach for large spills (1:100 for small ones) or an EPA-registered product, per policy. | CDC Guideline for Disinfection and Sterilization, chlorine and spills of blood |
+| EQP-Q-0267 | fix | minor | Temperature given in °F only; project convention (§7 rule 10) is °F with °C. | `options[0]` → Steam sterilization at 270 °F (132 °C) after each patient | Content rule 10 (US conventions, °F with °C) |
+| EQP-Q-0307 | fix | minor | Rationale for option B calls 320 °F for 60 minutes a dry-heat parameter, but the standard dry-heat cycle at 320 °F (160 °C) is 2 hours (340 °F/170 °C is 1 hour). The rationale states a wrong fact. | `optionRationales[1]` → Incorrect: 320 °F (160 °C) is a dry-heat temperature (where it needs about 2 hours), not a steam IUSS cycle. | CDC Guideline for Disinfection and Sterilization, dry heat; AAMI ST79, immediate-use steam sterilization |
+| EQP-Q-0337 | fix | minor | Rationale for option C says survivors aren’t allowed, but an SAL is a probability, so it does not mean zero survivors are guaranteed; the wording misstates the concept the question is teaching. | `optionRationales[2]` → Incorrect: An SAL is a probability of a single surviving organism, not a permitted number of survivors per item. | CDC Guideline for Disinfection and Sterilization, sterility assurance level |
+| EQP-Q-0359 | fix | minor | Reference cites AAMI ST79 (steam) for a dry-heat biological indicator; ST79 does not cover dry heat. | `reference` → CDC Guideline for Disinfection and Sterilization, biological indicators | CDC Guideline for Disinfection and Sterilization, dry heat and biological indicators |
+
 ## 2026-12-06 — Stage 4 review: Anatomy & Physiology (independent reviewer subagent)
 
 Reviewed 200 items: **183 passed, 17 fixed, 0 deleted**. All passing and fixed items were stamped `reviewed: 2026-12-06`.
