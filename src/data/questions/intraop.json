@@ -23318,5 +23318,1435 @@
       "Incorrect: Neatness isn’t the main reason."
     ],
     "reference": "Fuller – Surgical Technology, irrigation and suction"
+  },
+  {
+    "id": "INT-Q-1036",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "Right after succinylcholine is given, the patient’s jaw becomes rigid and the mouth can’t be opened. What may this be an early sign of?",
+    "options": [
+      "Latex anaphylaxis reaction",
+      "Local anesthetic toxicity",
+      "Malignant hyperthermia",
+      "Venous air embolism"
+    ],
+    "answer": 2,
+    "explanation": "MH early signs: rising ETCO₂, tachycardia, masseter rigidity, muscle rigidity. Fever is late.",
+    "optionRationales": [
+      "Incorrect: Anaphylaxis shows hives, wheeze and hypotension.",
+      "Incorrect: LAST causes neurologic and cardiac signs, not jaw rigidity after succinylcholine.",
+      "Correct: Masseter muscle rigidity after succinylcholine can be an early sign of MH.",
+      "Incorrect: Air embolism shows a drop in end-tidal CO₂ and hypotension."
+    ],
+    "reference": "Fuller – Surgical Technology, malignant hyperthermia"
+  },
+  {
+    "id": "INT-Q-1037",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "Which sign of malignant hyperthermia usually appears late?",
+    "options": [
+      "A rising end-tidal CO₂ level",
+      "Rigid jaw (masseter) muscles",
+      "A rising body temperature",
+      "A fast, rising heart rate"
+    ],
+    "answer": 2,
+    "explanation": "Don’t wait for fever to suspect MH; rising ETCO₂ is often the earliest sign.",
+    "optionRationales": [
+      "Incorrect: Rising ETCO₂ is an early sign.",
+      "Incorrect: Masseter rigidity can be early.",
+      "Correct: Temperature rise is often a late sign; early signs are rising ETCO₂ and tachycardia.",
+      "Incorrect: Tachycardia is early."
+    ],
+    "reference": "Fuller – Surgical Technology, malignant hyperthermia"
+  },
+  {
+    "id": "INT-Q-1038",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 3,
+    "stem": "What is the usual starting dose of dantrolene for a malignant hyperthermia crisis?",
+    "options": [
+      "25 mg/kg IV, given only once",
+      "2.5 mg in total, given by mouth",
+      "0.25 mg/kg IV, given only once",
+      "2.5 mg/kg IV, repeated as needed"
+    ],
+    "answer": 3,
+    "explanation": "MH: dantrolene 2.5 mg/kg IV, repeated as needed (MHAUS guidance).",
+    "optionRationales": [
+      "Incorrect: 25 mg/kg is ten times too much as a first dose.",
+      "Incorrect: Dantrolene for MH is given IV, by weight.",
+      "Incorrect: 0.25 mg/kg is too little.",
+      "Correct: The initial dose is 2.5 mg/kg IV, repeated until the signs settle."
+    ],
+    "reference": "Fuller – Surgical Technology, malignant hyperthermia"
+  },
+  {
+    "id": "INT-Q-1039",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "MH is suspected during a case. What is done first?",
+    "options": [
+      "Call for help, stop trigger agents and give 100% oxygen at high flow",
+      "Finish the operation first, then treat the patient later in the PACU",
+      "Raise the room temperature to stop the patient shivering",
+      "Give succinylcholine to relax the rigid muscles as quickly as possible"
+    ],
+    "answer": 0,
+    "explanation": "MH response: call for help and the MH cart, stop triggers, 100% O₂, dantrolene, cool, treat acidosis and hyperkalemia.",
+    "optionRationales": [
+      "Correct: Stopping triggers, hyperventilating with 100% O₂ and getting dantrolene are the first steps.",
+      "Incorrect: Treatment can’t wait until after surgery.",
+      "Incorrect: The patient is overheating; the room is cooled.",
+      "Incorrect: Succinylcholine is a trigger."
+    ],
+    "reference": "Fuller – Surgical Technology, malignant hyperthermia"
+  },
+  {
+    "id": "INT-Q-1040",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 1,
+    "stem": "Which organization runs a 24-hour hotline for help during a malignant hyperthermia crisis?",
+    "options": [
+      "OSHA",
+      "MHAUS",
+      "The CDC",
+      "AAMI"
+    ],
+    "answer": 1,
+    "explanation": "MHAUS: MH hotline and guidelines; post the number on the MH cart.",
+    "optionRationales": [
+      "Incorrect: OSHA is workplace safety.",
+      "Correct: The Malignant Hyperthermia Association of the United States provides a 24-hour hotline.",
+      "Incorrect: The CDC handles infection control and public health.",
+      "Incorrect: AAMI sets device and sterilization standards."
+    ],
+    "reference": "Fuller – Surgical Technology, malignant hyperthermia"
+  },
+  {
+    "id": "INT-Q-1041",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "MH occurs and the surgeon decides to finish quickly. What should the scrub prepare?",
+    "options": [
+      "A new full instrument set for the rest of the planned case",
+      "Extra drapes to cover the patient for added warmth",
+      "The specimen containers for the frozen section results",
+      "Supplies for a fast closure, while helping to cool if asked"
+    ],
+    "answer": 3,
+    "explanation": "During MH, the operation is stopped or finished as quickly as safely possible.",
+    "optionRationales": [
+      "Incorrect: A new set isn’t needed.",
+      "Incorrect: The patient needs cooling, not warming.",
+      "Incorrect: Specimens aren’t the priority.",
+      "Correct: The procedure is ended or shortened; the scrub gets closure ready and assists with cooling."
+    ],
+    "reference": "Fuller – Surgical Technology, malignant hyperthermia"
+  },
+  {
+    "id": "INT-Q-1042",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 1,
+    "stem": "During CPR on an adult, what is the chest compression rate?",
+    "options": [
+      "30–40 per minute",
+      "100–120 per minute",
+      "60–80 per minute",
+      "140–160 per minute"
+    ],
+    "answer": 1,
+    "explanation": "Adult CPR: 100–120/min, at least 2 in (5 cm) deep, full recoil, minimal pauses.",
+    "optionRationales": [
+      "Incorrect: This is far too slow.",
+      "Correct: Current guidelines call for 100–120 compressions per minute.",
+      "Incorrect: This is too slow.",
+      "Incorrect: This is too fast for effective filling."
+    ],
+    "reference": "American Heart Association, BLS guidelines"
+  },
+  {
+    "id": "INT-Q-1043",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "How deep should chest compressions be for an adult?",
+    "options": [
+      "About 4 inches (10 cm), for the strongest blood flow",
+      "About 1 inch (2.5 cm), to avoid any rib fractures",
+      "At least 2 inches (5 cm), not over 2.4 inches (6 cm)",
+      "As deep as possible, with no upper limit"
+    ],
+    "answer": 2,
+    "explanation": "Push hard and fast: 5–6 cm, 100–120/min.",
+    "optionRationales": [
+      "Incorrect: Four inches risks injury and isn’t recommended.",
+      "Incorrect: One inch is too shallow to circulate blood.",
+      "Correct: Adult compressions are 2–2.4 inches (5–6 cm) deep.",
+      "Incorrect: There is an upper limit of about 2.4 inches."
+    ],
+    "reference": "American Heart Association, BLS guidelines"
+  },
+  {
+    "id": "INT-Q-1044",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 3,
+    "stem": "During open-heart surgery, internal paddles are used to defibrillate. How does the energy compare with external defibrillation?",
+    "options": [
+      "Zero, because internal paddles don’t deliver a shock",
+      "The same, because the heart always needs the same shock",
+      "Much lower, because the paddles touch the heart directly",
+      "Much higher, because the chest is open to the room air"
+    ],
+    "answer": 2,
+    "explanation": "Internal defibrillation uses low energy; keep sterile internal paddles available in cardiac cases.",
+    "optionRationales": [
+      "Incorrect: Internal paddles do deliver a shock.",
+      "Incorrect: Direct contact needs less energy.",
+      "Correct: Applied directly to the heart, internal shocks need far less energy (e.g. 10–20 J).",
+      "Incorrect: Open chest doesn’t raise the energy needed."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery"
+  },
+  {
+    "id": "INT-Q-1045",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 1,
+    "stem": "Before a defibrillator shock is delivered, what must everyone do?",
+    "options": [
+      "Keep holding the retractors firmly in place",
+      "Keep the compressions going during the shock",
+      "Stand clear and not touch the patient or bed",
+      "Hold the patient’s arms down on the armboards"
+    ],
+    "answer": 2,
+    "explanation": "Call “clear” and confirm no one is touching the patient before each shock.",
+    "optionRationales": [
+      "Incorrect: Retractors conduct current to the holder.",
+      "Incorrect: Compressions pause for the shock.",
+      "Correct: Anyone touching the patient or table could be shocked.",
+      "Incorrect: Touching the patient during a shock is dangerous."
+    ],
+    "reference": "American Heart Association, ACLS guidelines"
+  },
+  {
+    "id": "INT-Q-1046",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "During a cardiac arrest, which drug is given every 3–5 minutes?",
+    "options": [
+      "Protamine sulfate",
+      "Epinephrine",
+      "Dantrolene",
+      "Oxytocin"
+    ],
+    "answer": 1,
+    "explanation": "Cardiac arrest: CPR, defibrillation for shockable rhythms, epinephrine every 3–5 min.",
+    "optionRationales": [
+      "Incorrect: Protamine reverses heparin.",
+      "Correct: Epinephrine is given every 3–5 minutes in cardiac arrest.",
+      "Incorrect: Dantrolene treats MH.",
+      "Incorrect: Oxytocin contracts the uterus."
+    ],
+    "reference": "American Heart Association, ACLS guidelines"
+  },
+  {
+    "id": "INT-Q-1047",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "During the time-out, the fire risk is assessed. Which three factors make a case high risk?",
+    "options": [
+      "A laparoscopic case, CO₂ insufflation, and a camera",
+      "Patient over 65, a long case, and general anesthesia being used",
+      "A prone patient, a thigh tourniquet, and bone cement being used",
+      "Site above the xiphoid, open oxygen source, and an ignition source"
+    ],
+    "answer": 3,
+    "explanation": "Fire risk assessment: surgical site above xiphoid + open O₂ source + ignition source = high risk.",
+    "optionRationales": [
+      "Incorrect: CO₂ doesn’t support combustion.",
+      "Incorrect: Age and duration aren’t the fire risk factors.",
+      "Incorrect: These aren’t fire triangle elements.",
+      "Correct: Surgery above the xiphoid with open oxygen and an ignition source (ESU, laser) is the classic high-risk combination."
+    ],
+    "reference": "AORN Guidelines, fire safety"
+  },
+  {
+    "id": "INT-Q-1048",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 3,
+    "stem": "For a face procedure under sedation with oxygen by nasal cannula, the surgeon will use the ESU. What reduces fire risk?",
+    "options": [
+      "Using an alcohol prep right before the ESU is used",
+      "The lowest O₂ needed, or stopping O₂ about a minute before ESU use",
+      "Increasing the O₂ flow so that the patient stays well oxygenated",
+      "Placing dry towels around the face to absorb the extra oxygen"
+    ],
+    "answer": 1,
+    "explanation": "Open O₂ near the face: lowest FiO₂, tent drapes to vent, stop O₂ before ESU when possible.",
+    "optionRationales": [
+      "Incorrect: Wet alcohol is fuel and must dry fully.",
+      "Correct: Lowering or briefly stopping open oxygen lets it disperse before an ignition source is used.",
+      "Incorrect: More oxygen raises the fire risk.",
+      "Incorrect: Dry towels are fuel."
+    ],
+    "reference": "AORN Guidelines, fire safety"
+  },
+  {
+    "id": "INT-Q-1049",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "Which type of portable fire extinguisher is generally recommended for a fire on the patient or drapes in the OR?",
+    "options": [
+      "Wet chemical agent",
+      "Carbon dioxide (CO₂)",
+      "Dry chemical powder",
+      "Aqueous foam"
+    ],
+    "answer": 1,
+    "explanation": "OR fires on the patient: water/saline or CO₂ extinguisher; avoid dry powder in wounds.",
+    "optionRationales": [
+      "Incorrect: Wet chemical is for kitchen fires.",
+      "Correct: CO₂ extinguishers put out fire without leaving residue in the wound.",
+      "Incorrect: Dry powder contaminates the wound and airway.",
+      "Incorrect: Foam isn’t the OR choice."
+    ],
+    "reference": "AORN Guidelines, fire safety"
+  },
+  {
+    "id": "INT-Q-1050",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "For surgery near the head, why may the patient’s hair near the site be coated with a water-soluble gel?",
+    "options": [
+      "To improve the antiseptic skin prep",
+      "To keep the hair completely dry",
+      "To make the hair less flammable",
+      "To hold the drapes firmly in place"
+    ],
+    "answer": 2,
+    "explanation": "Reduce fuels: dampen hair near the site, let prep dry, tent drapes to avoid O₂ pooling.",
+    "optionRationales": [
+      "Incorrect: It doesn’t improve prep.",
+      "Incorrect: The aim is to dampen it.",
+      "Correct: Hair is fuel; wetting it with gel reduces the chance it will ignite.",
+      "Incorrect: Gel isn’t for drapes."
+    ],
+    "reference": "AORN Guidelines, fire safety"
+  },
+  {
+    "id": "INT-Q-1051",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 3,
+    "stem": "During perianal surgery with the ESU, why may a moist sponge be placed in the rectum?",
+    "options": [
+      "It keeps the ESU pad from slipping off",
+      "It warms the rectum during the case",
+      "Bowel gases such as methane can ignite",
+      "It stops stool from contaminating the field"
+    ],
+    "answer": 2,
+    "explanation": "Bowel gas is a fuel: moist packing in the rectum during perianal ESU or laser use.",
+    "optionRationales": [
+      "Incorrect: The pad is elsewhere.",
+      "Incorrect: Warming isn’t the reason.",
+      "Correct: Intestinal gases (methane, hydrogen) are flammable; a moist sponge reduces escape of gas near the ignition source.",
+      "Incorrect: Contamination isn’t the main reason here."
+    ],
+    "reference": "AORN Guidelines, fire safety"
+  },
+  {
+    "id": "INT-Q-1052",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "When an OR must be evacuated, which direction is usually first?",
+    "options": [
+      "Horizontal, through fire doors to a safe area on the same floor",
+      "Into the substerile room, closing the door behind them",
+      "Vertical, down the stairs to the street outside at once",
+      "Up to the roof, where the smoke can’t reach anyone"
+    ],
+    "answer": 0,
+    "explanation": "Evacuation: horizontal first, then vertical if needed.",
+    "optionRationales": [
+      "Correct: Horizontal evacuation to the next smoke compartment is quickest and safest with patients on tables.",
+      "Incorrect: The substerile room is within the same fire area.",
+      "Incorrect: Vertical evacuation is used if horizontal isn’t enough.",
+      "Incorrect: Smoke rises, so the roof isn’t a refuge."
+    ],
+    "reference": "Fuller – Surgical Technology, fire safety"
+  },
+  {
+    "id": "INT-Q-1053",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 3,
+    "stem": "Signs of local anesthetic systemic toxicity progress to seizures and cardiac instability. Which treatment may be given?",
+    "options": [
+      "20% lipid emulsion IV",
+      "Protamine sulfate IV",
+      "Dantrolene IV push",
+      "Topical thrombin spray"
+    ],
+    "answer": 0,
+    "explanation": "LAST: stop the local, call for help, airway, seizure control, 20% lipid emulsion.",
+    "optionRationales": [
+      "Correct: Lipid emulsion therapy binds the local anesthetic and is the specific treatment for LAST.",
+      "Incorrect: Protamine reverses heparin.",
+      "Incorrect: Dantrolene treats MH.",
+      "Incorrect: Thrombin is a topical hemostat, never IV."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+  },
+  {
+    "id": "INT-Q-1054",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "The OR loses main power. Which outlets keep working from the emergency generator?",
+    "options": [
+      "The red (emergency) outlets",
+      "Every outlet in the room",
+      "The outlets on the ceiling boom",
+      "None until main power returns"
+    ],
+    "answer": 0,
+    "explanation": "Power failure: battery backups, emergency (red) outlets, flashlights, keep the field safe.",
+    "optionRationales": [
+      "Correct: Red outlets are on emergency power, so critical equipment should be plugged into them.",
+      "Incorrect: Not every outlet is on the generator.",
+      "Incorrect: Location doesn’t decide it; the circuit does.",
+      "Incorrect: Emergency power comes on within seconds."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical environment"
+  },
+  {
+    "id": "INT-Q-1055",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "When a patient has a cardiac arrest in the OR, who usually directs the resuscitation?",
+    "options": [
+      "The surgical resident",
+      "The scrub technologist",
+      "The anesthesia provider",
+      "The circulating nurse"
+    ],
+    "answer": 2,
+    "explanation": "OR code roles: anesthesia leads, circulator calls and records, scrub protects the field and assists.",
+    "optionRationales": [
+      "Incorrect: A resident doesn’t routinely lead it.",
+      "Incorrect: The scrub protects the field and helps as directed.",
+      "Correct: Anesthesia typically leads the code in the OR, managing the airway and drugs.",
+      "Incorrect: The circulator gets help, the crash cart and records."
+    ],
+    "reference": "Fuller – Surgical Technology, emergency situations"
+  },
+  {
+    "id": "INT-Q-1056",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 3,
+    "stem": "Under general anesthesia, which signs might suggest a reaction to a blood transfusion?",
+    "options": [
+      "Hypotension, dark or red urine and new diffuse oozing",
+      "Falling ETCO₂, a mill-wheel murmur and hypotension",
+      "High blood pressure, a slow heart and pale urine",
+      "Rigid jaw, rising ETCO₂ and a sharp temperature rise"
+    ],
+    "answer": 0,
+    "explanation": "Suspected transfusion reaction: stop the transfusion, tell anesthesia, keep the bag and tubing.",
+    "optionRationales": [
+      "Correct: Under anesthesia, a hemolytic reaction may show only as low BP, hemoglobinuria and bleeding.",
+      "Incorrect: These suggest air embolism.",
+      "Incorrect: These aren’t transfusion reaction signs.",
+      "Incorrect: These suggest MH."
+    ],
+    "reference": "Fuller – Surgical Technology, emergency situations"
+  },
+  {
+    "id": "INT-Q-1057",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "After a fire on the drapes is put out, what should be done with the burned items?",
+    "options": [
+      "Give them to the patient’s family",
+      "Throw them away straight away",
+      "Keep them for the investigation",
+      "Send them to the laundry as usual"
+    ],
+    "answer": 2,
+    "explanation": "After an OR fire: care for the patient, keep the materials, report the event.",
+    "optionRationales": [
+      "Incorrect: They aren’t given to the patient.",
+      "Incorrect: Discarding loses evidence.",
+      "Correct: Items and equipment involved are kept so the cause can be investigated and reported.",
+      "Incorrect: They aren’t laundered."
+    ],
+    "reference": "AORN Guidelines, fire safety"
+  },
+  {
+    "id": "INT-Q-1058",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 1,
+    "stem": "Which device is the most common ignition source in OR fires?",
+    "options": [
+      "The blood pressure cuff",
+      "The pulse oximeter probe",
+      "The electrosurgical unit",
+      "The suction regulator"
+    ],
+    "answer": 2,
+    "explanation": "Ignition sources: ESU, lasers, light cables, drills, defibrillators.",
+    "optionRationales": [
+      "Incorrect: BP cuffs don’t ignite.",
+      "Incorrect: Oximeters rarely cause fires.",
+      "Correct: ESU active electrodes cause most surgical fires.",
+      "Incorrect: Suction isn’t an ignition source."
+    ],
+    "reference": "AORN Guidelines, fire safety"
+  },
+  {
+    "id": "INT-Q-1059",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 2,
+    "stem": "Besides oxygen, which anesthetic gas also supports combustion?",
+    "options": [
+      "Nitrous oxide",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Argon"
+    ],
+    "answer": 0,
+    "explanation": "Oxidizers in the OR: oxygen and nitrous oxide.",
+    "optionRationales": [
+      "Correct: Nitrous oxide breaks down and releases oxygen, so it is an oxidizer.",
+      "Incorrect: CO₂ doesn’t support combustion.",
+      "Incorrect: Nitrogen is inert.",
+      "Incorrect: Argon is inert."
+    ],
+    "reference": "AORN Guidelines, fire safety"
+  },
+  {
+    "id": "INT-Q-1060",
+    "category": "intraop",
+    "subtopic": "I.B.25",
+    "difficulty": 1,
+    "stem": "What is the first-line drug for anaphylaxis during surgery?",
+    "options": [
+      "Diphenhydramine",
+      "Epinephrine",
+      "Dantrolene",
+      "Lidocaine"
+    ],
+    "answer": 1,
+    "explanation": "Anaphylaxis: remove the trigger, epinephrine, airway, fluids; then antihistamines and steroids.",
+    "optionRationales": [
+      "Incorrect: Antihistamines help but aren’t first-line.",
+      "Correct: Epinephrine reverses the life-threatening effects of anaphylaxis.",
+      "Incorrect: Dantrolene treats MH.",
+      "Incorrect: Lidocaine isn’t a treatment for anaphylaxis."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, emergency drugs"
+  },
+  {
+    "id": "INT-Q-1061",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 1,
+    "stem": "Under general anesthesia, why are the patient’s eyes taped closed?",
+    "options": [
+      "To prevent corneal abrasion and drying",
+      "To stop the patient from waking early",
+      "To keep the eyelashes off the drape",
+      "To keep the light out of the eyes"
+    ],
+    "answer": 0,
+    "explanation": "Protect the eyes under anesthesia: tape closed, avoid pressure.",
+    "optionRationales": [
+      "Correct: Anesthetized patients may not close their eyes fully, so the cornea can dry or be scratched.",
+      "Incorrect: Taping doesn’t affect anesthesia depth.",
+      "Incorrect: Eyelashes aren’t the concern.",
+      "Incorrect: Light isn’t the main reason."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "INT-Q-1062",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 2,
+    "stem": "Why must the patient’s skin not touch metal parts of the OR table when monopolar ESU is used?",
+    "options": [
+      "Metal contact makes the patient far too cold during surgery",
+      "Metal contact stops the ESU generator from turning on at all",
+      "Current can exit through the contact point and cause a burn",
+      "Metal makes the dispersive pad stick less to the skin"
+    ],
+    "answer": 2,
+    "explanation": "Prevent alternate-site burns: no skin contact with metal; remove jewelry.",
+    "optionRationales": [
+      "Incorrect: Cold isn’t the main issue.",
+      "Incorrect: It doesn’t stop the generator.",
+      "Correct: Contact with grounded metal can give current an alternate path, burning the skin at that point.",
+      "Incorrect: It doesn’t affect pad adhesion."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "INT-Q-1063",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 2,
+    "stem": "How are the legs placed into lithotomy stirrups?",
+    "options": [
+      "Either leg first, as long as they both end up level",
+      "Both legs raised quickly to save time in the room",
+      "One leg at a time, quickly, by just one person",
+      "Both legs raised and lowered slowly at the same time"
+    ],
+    "answer": 3,
+    "explanation": "Lithotomy: two people, legs up and down together, slowly.",
+    "optionRationales": [
+      "Incorrect: Order and speed both matter.",
+      "Incorrect: Speed causes hemodynamic and joint problems.",
+      "Incorrect: One at a time strains the hips and back.",
+      "Correct: Moving both legs together slowly prevents hip strain, dislocation and back injury."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "INT-Q-1064",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 2,
+    "stem": "In the prone position, why is it critical that the eyes are free of pressure?",
+    "options": [
+      "Pressure on the eyes lowers the blood pressure",
+      "Pressure on the eyes makes them water",
+      "Pressure on the eyes speeds up healing",
+      "Pressure on the eyes can cause blindness"
+    ],
+    "answer": 3,
+    "explanation": "Prone: use a head support that keeps pressure off the eyes; check them during the case.",
+    "optionRationales": [
+      "Incorrect: BP isn’t the main concern.",
+      "Incorrect: Tearing isn’t the danger.",
+      "Incorrect: It doesn’t help healing.",
+      "Correct: Pressure on the globe can cause retinal ischemia and permanent vision loss."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "INT-Q-1065",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 3,
+    "stem": "During steep Trendelenburg for robotic surgery, why are shoulder braces avoided where possible?",
+    "options": [
+      "They can compress the brachial plexus",
+      "They interfere with the robot docking",
+      "They make the drapes slide off the patient",
+      "They prevent the arms being tucked"
+    ],
+    "answer": 0,
+    "explanation": "Steep Trendelenburg: prevent sliding with non-slip padding rather than shoulder braces.",
+    "optionRationales": [
+      "Correct: Shoulder braces can press on and stretch the brachial plexus; non-slip pads are often used instead.",
+      "Incorrect: Docking isn’t the main reason.",
+      "Incorrect: Drape sliding isn’t the reason.",
+      "Incorrect: Arms can still be tucked."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "INT-Q-1066",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 2,
+    "stem": "How is the arm placed on an armboard to protect the ulnar nerve?",
+    "options": [
+      "Palm up, with the elbow padded",
+      "Hanging off the edge of the board",
+      "Palm down, with the elbow on metal",
+      "Over 90 degrees, with the palm down"
+    ],
+    "answer": 0,
+    "explanation": "Armboards: less than 90°, palm up, elbow padded.",
+    "optionRationales": [
+      "Correct: Supinating the forearm and padding the elbow keep pressure off the ulnar nerve.",
+      "Incorrect: Hanging arms risk nerve and joint injury.",
+      "Incorrect: Palm down presses the ulnar groove; metal contact is unsafe.",
+      "Incorrect: Over 90° stretches the brachial plexus."
+    ],
+    "reference": "AORN Guidelines, positioning the patient"
+  },
+  {
+    "id": "INT-Q-1067",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 1,
+    "stem": "Before the patient is moved from the stretcher to the OR table, what must be done?",
+    "options": [
+      "Raise the table higher than the stretcher",
+      "Lock both the stretcher and the table",
+      "Remove the safety strap from the table",
+      "Ask the patient to move over alone"
+    ],
+    "answer": 1,
+    "explanation": "Safe transfer: lock both, level surfaces, enough staff.",
+    "optionRationales": [
+      "Incorrect: Surfaces should be level.",
+      "Correct: Locked wheels stop the surfaces separating during transfer.",
+      "Incorrect: The strap is applied after transfer.",
+      "Incorrect: Enough staff assist; the patient isn’t left to move alone."
+    ],
+    "reference": "AORN Guidelines, patient safety"
+  },
+  {
+    "id": "INT-Q-1068",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 3,
+    "stem": "The line isolation monitor (LIM) alarms after a piece of equipment is plugged in. What does this suggest?",
+    "options": [
+      "The ESU power setting is set too high",
+      "That device may be faulty and leaking current",
+      "The patient has just been connected to the pad",
+      "The room’s main power supply is about to fail"
+    ],
+    "answer": 1,
+    "explanation": "LIM alarm: unplug the last device connected and take it out of service for checking.",
+    "optionRationales": [
+      "Incorrect: It isn’t an ESU setting alarm.",
+      "Correct: A LIM alarm after a device is plugged in suggests a fault in that device; unplug it and have it checked.",
+      "Incorrect: Pad connection doesn’t trigger the LIM.",
+      "Incorrect: It doesn’t predict power failure."
+    ],
+    "reference": "Fuller – Surgical Technology, electrical safety"
+  },
+  {
+    "id": "INT-Q-1069",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 1,
+    "stem": "Before using electrical equipment, what should be checked on it?",
+    "options": [
+      "A current biomedical safety inspection sticker",
+      "The color of the power cord and its plug",
+      "The brand name and model number shown on the front",
+      "The date the equipment was first bought"
+    ],
+    "answer": 0,
+    "explanation": "Use only inspected equipment; remove damaged or uninspected items.",
+    "optionRationales": [
+      "Correct: A current inspection label shows the device has been safety-tested.",
+      "Incorrect: Cord color isn’t a safety check.",
+      "Incorrect: Brand doesn’t show safety.",
+      "Incorrect: Purchase date doesn’t show safety."
+    ],
+    "reference": "Fuller – Surgical Technology, electrical safety"
+  },
+  {
+    "id": "INT-Q-1070",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 2,
+    "stem": "During fluoroscopy, what is the simplest way for staff to reduce their radiation dose?",
+    "options": [
+      "Look away from the C-arm while it fires",
+      "Stand closer to watch the images",
+      "Wear a mask under the lead apron",
+      "Increase their distance from the beam"
+    ],
+    "answer": 3,
+    "explanation": "Radiation safety: time, distance, shielding.",
+    "optionRationales": [
+      "Incorrect: Looking away doesn’t reduce dose.",
+      "Incorrect: Closer means more dose.",
+      "Incorrect: A mask doesn’t shield radiation.",
+      "Correct: Dose falls sharply with distance (inverse square law), along with time and shielding."
+    ],
+    "reference": "Fuller – Surgical Technology, diagnostic imaging in surgery"
+  },
+  {
+    "id": "INT-Q-1071",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 2,
+    "stem": "Why shouldn’t warmed bags of IV fluid be placed against the patient’s skin to warm them?",
+    "options": [
+      "They might burst open",
+      "They make noise",
+      "They can cause burns",
+      "They cool too quickly"
+    ],
+    "answer": 2,
+    "explanation": "Use approved warming devices; never improvise with warmed fluid bags.",
+    "optionRationales": [
+      "Incorrect: Bursting isn’t the main concern.",
+      "Incorrect: Noise isn’t a concern.",
+      "Correct: Warmed fluid bags against the skin can cause burns, especially in anesthetized patients.",
+      "Incorrect: Cooling speed isn’t the danger."
+    ],
+    "reference": "AORN Guidelines, patient safety"
+  },
+  {
+    "id": "INT-Q-1072",
+    "category": "intraop",
+    "subtopic": "I.B.26",
+    "difficulty": 2,
+    "stem": "Why is unnecessary conversation limited during counts and the time-out?",
+    "options": [
+      "Talking uses up the oxygen in the room air",
+      "Conversation spreads infection by direct touch",
+      "The patient may hear it and become upset",
+      "Distractions cause errors at critical moments"
+    ],
+    "answer": 3,
+    "explanation": "Limit noise and distraction during counts, time-outs and critical steps.",
+    "optionRationales": [
+      "Incorrect: Talking doesn’t use up oxygen.",
+      "Incorrect: Conversation isn’t spread by touch.",
+      "Incorrect: The patient is usually asleep; errors are the concern.",
+      "Correct: A “quiet” or sterile-cockpit approach reduces mistakes during critical tasks."
+    ],
+    "reference": "AORN Guidelines, patient safety"
+  },
+  {
+    "id": "INT-Q-1073",
+    "category": "intraop",
+    "subtopic": "I.B.27",
+    "difficulty": 2,
+    "stem": "When should a Hemovac or JP drain be emptied?",
+    "options": [
+      "Never; the drain is removed when it is full",
+      "When it is about half full, as suction weakens",
+      "Only when it is completely full to the top",
+      "Only once, at the end of each day on the unit"
+    ],
+    "answer": 1,
+    "explanation": "Empty closed-suction drains when about half full, record output, recompress.",
+    "optionRationales": [
+      "Incorrect: Drains are emptied and recorded.",
+      "Correct: As the reservoir fills, suction decreases, so it is emptied and recompressed at about half full or as ordered.",
+      "Incorrect: A full drain has no suction.",
+      "Incorrect: Emptying depends on volume, not time alone."
+    ],
+    "reference": "Fuller – Surgical Technology, drains"
+  },
+  {
+    "id": "INT-Q-1074",
+    "category": "intraop",
+    "subtopic": "I.B.27",
+    "difficulty": 3,
+    "stem": "A negative-pressure wound therapy unit is set up. What is a typical continuous pressure setting?",
+    "options": [
+      "About −500 mmHg, as ordered",
+      "About −125 mmHg, as ordered",
+      "About −20 mmHg, as ordered",
+      "About +125 mmHg, as ordered"
+    ],
+    "answer": 1,
+    "explanation": "NPWT: commonly −125 mmHg continuous, sealed dressing, check for leaks.",
+    "optionRationales": [
+      "Incorrect: −500 mmHg is far too high.",
+      "Correct: Wound vac pressure is commonly around −125 mmHg.",
+      "Incorrect: −20 is a chest tube suction level (in cm H₂O).",
+      "Incorrect: Positive pressure isn’t used."
+    ],
+    "reference": "Fuller – Surgical Technology, wound management"
+  },
+  {
+    "id": "INT-Q-1075",
+    "category": "intraop",
+    "subtopic": "I.B.27",
+    "difficulty": 2,
+    "stem": "The surgeon orders a chest tube “to water seal.” What does this mean?",
+    "options": [
+      "It is clamped off until the next morning",
+      "It is connected to high continuous wall suction",
+      "It is removed from the drainage unit entirely",
+      "It drains by gravity with no wall suction"
+    ],
+    "answer": 3,
+    "explanation": "Chest drain orders: suction (e.g. −20 cm H₂O) or water seal (no suction).",
+    "optionRationales": [
+      "Incorrect: It isn’t clamped.",
+      "Incorrect: No wall suction is applied.",
+      "Incorrect: It stays connected.",
+      "Correct: Water seal means the unit is connected but suction is off; drainage is by gravity and breathing."
+    ],
+    "reference": "Fuller – Surgical Technology, thoracic surgery"
+  },
+  {
+    "id": "INT-Q-1076",
+    "category": "intraop",
+    "subtopic": "I.B.27",
+    "difficulty": 2,
+    "stem": "Why might drain tubing be “stripped” or “milked”?",
+    "options": [
+      "To clear clots so the drain keeps flowing, as ordered",
+      "To remove the drain without any pain to the patient",
+      "To make the drain longer so it reaches the bed",
+      "To check the drain for holes along all of the tubing"
+    ],
+    "answer": 0,
+    "explanation": "Keep drains patent; strip only as ordered and per policy.",
+    "optionRationales": [
+      "Correct: Stripping moves clots along so the tubing doesn’t block; it is done only as ordered.",
+      "Incorrect: It isn’t a removal technique.",
+      "Incorrect: It doesn’t lengthen tubing.",
+      "Incorrect: It isn’t a leak test."
+    ],
+    "reference": "Fuller – Surgical Technology, drains"
+  },
+  {
+    "id": "INT-Q-1077",
+    "category": "intraop",
+    "subtopic": "I.B.27",
+    "difficulty": 1,
+    "stem": "Before a drain is connected to wall suction, what is checked?",
+    "options": [
+      "That the patient has already been extubated",
+      "That the canister is already completely full",
+      "That the drain has been removed from the wound",
+      "That the regulator is set to the ordered level"
+    ],
+    "answer": 3,
+    "explanation": "Set wall suction to the ordered level before connecting drains.",
+    "optionRationales": [
+      "Incorrect: Extubation isn’t related.",
+      "Incorrect: A full canister won’t work.",
+      "Incorrect: The drain must be in place.",
+      "Correct: Suction is set to the level the surgeon ordered before connecting."
+    ],
+    "reference": "Fuller – Surgical Technology, drains"
+  },
+  {
+    "id": "INT-Q-1078",
+    "category": "intraop",
+    "subtopic": "I.B.27",
+    "difficulty": 2,
+    "stem": "A patient has two drains from different sites. What should be done?",
+    "options": [
+      "Label each drain by site so outputs are recorded separately",
+      "Join them with a Y-connector into one single bulb reservoir",
+      "Leave them unlabeled, since the nursing staff can trace them",
+      "Record only the larger of the two drain outputs on the chart"
+    ],
+    "answer": 0,
+    "explanation": "Label multiple drains by site and record each separately.",
+    "optionRationales": [
+      "Correct: Labeling lets each site’s output be tracked separately.",
+      "Incorrect: Combining hides which site is draining.",
+      "Incorrect: Unlabeled drains cause errors.",
+      "Incorrect: Both outputs matter."
+    ],
+    "reference": "Fuller – Surgical Technology, drains"
+  },
+  {
+    "id": "INT-Q-1079",
+    "category": "intraop",
+    "subtopic": "I.B.27",
+    "difficulty": 1,
+    "stem": "Where should a drain bulb be secured after the case?",
+    "options": [
+      "Loose in the bed right beside the patient",
+      "Taped over the dressing at the incision",
+      "Above the wound, hanging from the IV pole",
+      "Below the wound, pinned so it doesn’t pull"
+    ],
+    "answer": 3,
+    "explanation": "Secure drains to prevent dislodgement and keep reservoirs below the wound.",
+    "optionRationales": [
+      "Incorrect: A loose bulb can pull the drain out.",
+      "Incorrect: Taping on the dressing hides the incision and can pull.",
+      "Incorrect: Above the wound hinders drainage.",
+      "Correct: Securing it below the wound helps drainage and prevents traction on the drain."
+    ],
+    "reference": "Fuller – Surgical Technology, drains"
+  },
+  {
+    "id": "INT-Q-1080",
+    "category": "intraop",
+    "subtopic": "I.B.27",
+    "difficulty": 3,
+    "stem": "Why must an external ventricular drain never be connected to wall suction?",
+    "options": [
+      "Suction would make the drain collection bag burst open",
+      "Suction would push the CSF back into the patient’s brain tissue",
+      "Suction would make the drain fill up with air bubbles quickly",
+      "Suction would drain CSF too fast and can collapse the ventricles"
+    ],
+    "answer": 3,
+    "explanation": "EVDs drain by gravity at a set height, never to suction.",
+    "optionRationales": [
+      "Incorrect: Bursting isn’t the concern.",
+      "Incorrect: Suction pulls, it doesn’t push.",
+      "Incorrect: Air isn’t the main danger.",
+      "Correct: CSF drainage is controlled by height only; suction can over-drain and cause brain injury or bleeding."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery"
+  },
+  {
+    "id": "INT-Q-1081",
+    "category": "intraop",
+    "subtopic": "I.B.28",
+    "difficulty": 1,
+    "stem": "What are the three layers of a standard surgical dressing?",
+    "options": [
+      "Sterile, clean and dirty outer layers",
+      "Contact, absorbent and securing layers",
+      "Inner, middle and outer drape layers",
+      "Skin, fat and deep fascia layers"
+    ],
+    "answer": 1,
+    "explanation": "Dressing layers: contact (non-adherent), absorbent, securing (tape, binder, wrap).",
+    "optionRationales": [
+      "Incorrect: These aren’t dressing layers.",
+      "Correct: A dressing has a contact (primary) layer, an absorbent (intermediate) layer and an outer securing layer.",
+      "Incorrect: Drapes aren’t part of the dressing.",
+      "Incorrect: These are tissue layers."
+    ],
+    "reference": "Fuller – Surgical Technology, wound dressings"
+  },
+  {
+    "id": "INT-Q-1082",
+    "category": "intraop",
+    "subtopic": "I.B.28",
+    "difficulty": 2,
+    "stem": "Why might a pressure dressing be applied after surgery?",
+    "options": [
+      "To make the incision easy to inspect often",
+      "To reduce dead space and prevent a hematoma",
+      "To let the patient move the area freely afterward",
+      "To keep the wound dry by letting air in"
+    ],
+    "answer": 1,
+    "explanation": "Pressure dressings: hematoma and seroma prevention, e.g. after breast or neck surgery.",
+    "optionRationales": [
+      "Incorrect: They make inspection harder.",
+      "Correct: Even pressure limits bleeding and fluid build-up in the wound.",
+      "Incorrect: They often restrict movement.",
+      "Incorrect: Pressure dressings don’t aerate the wound."
+    ],
+    "reference": "Fuller – Surgical Technology, wound dressings"
+  },
+  {
+    "id": "INT-Q-1083",
+    "category": "intraop",
+    "subtopic": "I.B.28",
+    "difficulty": 1,
+    "stem": "After eye surgery, what is commonly placed over the eye?",
+    "options": [
+      "A pressure bolster with sutures",
+      "An eye pad and a protective shield",
+      "A transparent film with no padding",
+      "An ABD pad and an elastic wrap"
+    ],
+    "answer": 1,
+    "explanation": "Eye dressings: eye pad + shield, taped from forehead to cheek.",
+    "optionRationales": [
+      "Incorrect: A bolster is for skin grafts.",
+      "Correct: An eye pad with a rigid shield protects the eye from pressure and rubbing.",
+      "Incorrect: Film alone doesn’t protect the eye.",
+      "Incorrect: An ABD pad is too large and heavy."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic surgery"
+  },
+  {
+    "id": "INT-Q-1084",
+    "category": "intraop",
+    "subtopic": "I.B.28",
+    "difficulty": 1,
+    "stem": "After nasal surgery, what is taped under the nose to catch drainage?",
+    "options": [
+      "A transparent film dressing",
+      "An elastic compression bandage wrap",
+      "A Montgomery strap dressing",
+      "A drip pad (mustache dressing)"
+    ],
+    "answer": 3,
+    "explanation": "Nasal surgery: drip pad, changed as needed.",
+    "optionRationales": [
+      "Incorrect: Film isn’t absorbent.",
+      "Incorrect: Elastic wraps go around limbs.",
+      "Incorrect: Montgomery straps are for abdominal wounds.",
+      "Correct: A folded gauze drip pad under the nostrils catches blood and mucus."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery"
+  },
+  {
+    "id": "INT-Q-1085",
+    "category": "intraop",
+    "subtopic": "I.B.28",
+    "difficulty": 2,
+    "stem": "Which item holds perineal pads in place after perineal surgery?",
+    "options": [
+      "An elastic abdominal binder",
+      "Mesh underpants or a T-binder",
+      "A tubular elastic head net",
+      "A sling and swathe for the arm"
+    ],
+    "answer": 1,
+    "explanation": "Choose the securing layer for the body area.",
+    "optionRationales": [
+      "Incorrect: An abdominal binder supports the abdomen.",
+      "Correct: Mesh pants or a T-binder keep perineal dressings in place.",
+      "Incorrect: A head net holds a head dressing.",
+      "Incorrect: A sling and swathe support the arm."
+    ],
+    "reference": "Fuller – Surgical Technology, wound dressings"
+  },
+  {
+    "id": "INT-Q-1086",
+    "category": "intraop",
+    "subtopic": "I.B.28",
+    "difficulty": 3,
+    "stem": "Before negative-pressure wound therapy foam is applied, what is done?",
+    "options": [
+      "The foam is soaked in saline first so it fills every space",
+      "The foam is folded over several times to fit under the dressing",
+      "The foam is placed over the whole area, including skin",
+      "The foam is cut to fit inside the wound, not over intact skin"
+    ],
+    "answer": 3,
+    "explanation": "NPWT: cut foam to the wound, protect the edges, seal with drape, connect and check the seal.",
+    "optionRationales": [
+      "Incorrect: Foam isn’t soaked before applying.",
+      "Incorrect: Folding isn’t the method; it is cut to shape.",
+      "Incorrect: Foam on intact skin can damage it.",
+      "Correct: Foam goes only in the wound; skin around it is protected so it isn’t macerated."
+    ],
+    "reference": "Fuller – Surgical Technology, wound management"
+  },
+  {
+    "id": "INT-Q-1087",
+    "category": "intraop",
+    "subtopic": "I.B.28",
+    "difficulty": 2,
+    "stem": "Which dressing forms a gel when it absorbs wound fluid?",
+    "options": [
+      "Paper tape",
+      "Xeroform gauze",
+      "Hydrocolloid",
+      "Dry gauze sponge"
+    ],
+    "answer": 2,
+    "explanation": "Hydrocolloid: moist healing, gel formation, low to moderate exudate.",
+    "optionRationales": [
+      "Incorrect: Tape is a securing layer.",
+      "Incorrect: Xeroform is petrolatum gauze.",
+      "Correct: Hydrocolloids absorb exudate and form a moist gel over the wound.",
+      "Incorrect: Dry gauze doesn’t form a gel."
+    ],
+    "reference": "Fuller – Surgical Technology, wound dressings"
+  },
+  {
+    "id": "INT-Q-1088",
+    "category": "intraop",
+    "subtopic": "I.B.28",
+    "difficulty": 2,
+    "stem": "Why might a silver-impregnated dressing be chosen?",
+    "options": [
+      "For its ability to show up clearly on an x-ray",
+      "For its strength in holding the edges",
+      "For its cooling effect on a fresh burn",
+      "For its antimicrobial effect on the wound"
+    ],
+    "answer": 3,
+    "explanation": "Silver-impregnated dressings release silver ions that are antimicrobial.",
+    "optionRationales": [
+      "Incorrect: X-ray visibility isn’t the purpose.",
+      "Incorrect: They don’t hold wound edges.",
+      "Incorrect: Cooling isn’t their main purpose.",
+      "Correct: Silver dressings release silver ions that reduce bacteria in the wound."
+    ],
+    "reference": "Fuller – Surgical Technology, wound dressings"
+  },
+  {
+    "id": "INT-Q-1089",
+    "category": "intraop",
+    "subtopic": "I.B.28",
+    "difficulty": 2,
+    "stem": "Which tape is gentlest on fragile skin, such as an older adult’s?",
+    "options": [
+      "Cloth tape",
+      "Paper tape",
+      "Waterproof plastic tape",
+      "Elastic adhesive tape"
+    ],
+    "answer": 1,
+    "explanation": "Choose tape for the skin: paper for fragile skin, avoid tension.",
+    "optionRationales": [
+      "Incorrect: Cloth tape is strong and harder to remove.",
+      "Correct: Paper tape is less adhesive and less likely to tear fragile skin.",
+      "Incorrect: Plastic tape is strongly adhesive.",
+      "Incorrect: Elastic adhesive tape can tear thin skin."
+    ],
+    "reference": "Fuller – Surgical Technology, wound dressings"
+  },
+  {
+    "id": "INT-Q-1090",
+    "category": "intraop",
+    "subtopic": "I.B.28",
+    "difficulty": 2,
+    "stem": "How should tape be applied over a dressing?",
+    "options": [
+      "Pulled tight to hold firmly",
+      "Wrapped fully around the body",
+      "Laid on without stretching it",
+      "Placed along the incision line"
+    ],
+    "answer": 2,
+    "explanation": "Apply tape without tension, across the dressing.",
+    "optionRationales": [
+      "Incorrect: Pulling it tight causes skin tears and blisters.",
+      "Incorrect: Circumferential tape can constrict.",
+      "Correct: Stretched tape pulls on the skin and causes blisters.",
+      "Incorrect: Tape isn’t placed along the incision."
+    ],
+    "reference": "Fuller – Surgical Technology, wound dressings"
+  },
+  {
+    "id": "INT-Q-1091",
+    "category": "intraop",
+    "subtopic": "I.B.28",
+    "difficulty": 1,
+    "stem": "After breast surgery, what is often placed to support the chest and dressings?",
+    "options": [
+      "A surgical bra or compression garment",
+      "A cervical collar and a chest strap",
+      "A rigid back brace with straps",
+      "A pressure cuff inflated to 200 mmHg around it"
+    ],
+    "answer": 0,
+    "explanation": "Breast surgery: surgical bra or binder over the dressings.",
+    "optionRationales": [
+      "Correct: A surgical bra supports the breasts, holds dressings and gives gentle compression.",
+      "Incorrect: Collars are for the neck.",
+      "Incorrect: Back braces aren’t used.",
+      "Incorrect: Pressure cuffs aren’t dressings."
+    ],
+    "reference": "Fuller – Surgical Technology, breast surgery"
+  },
+  {
+    "id": "INT-Q-1092",
+    "category": "intraop",
+    "subtopic": "I.B.28",
+    "difficulty": 1,
+    "stem": "After a laparotomy, what wide elastic band may be wrapped around the abdomen?",
+    "options": [
+      "An abdominal binder",
+      "A perineal T-binder",
+      "A sling and swathe",
+      "A Montgomery strap"
+    ],
+    "answer": 0,
+    "explanation": "Abdominal binder: support and comfort after abdominal surgery.",
+    "optionRationales": [
+      "Correct: An abdominal binder supports the incision and holds dressings.",
+      "Incorrect: A T-binder holds perineal dressings.",
+      "Incorrect: A sling and swathe immobilize the arm.",
+      "Incorrect: Montgomery straps tie over a dressing for frequent changes."
+    ],
+    "reference": "Fuller – Surgical Technology, wound dressings"
+  },
+  {
+    "id": "INT-Q-1093",
+    "category": "intraop",
+    "subtopic": "I.B.29",
+    "difficulty": 2,
+    "stem": "How is cast padding applied?",
+    "options": [
+      "Laid on in single strips along the whole length of the limb",
+      "Rolled on tightly, with no overlap between the turns",
+      "Rolled on smoothly, overlapping each turn by about half",
+      "Applied only over the bony points and nowhere else"
+    ],
+    "answer": 2,
+    "explanation": "Cast padding: smooth, even, ~50% overlap, extra over bony prominences.",
+    "optionRationales": [
+      "Incorrect: Strips leave gaps.",
+      "Incorrect: Tight padding constricts and gaps leave unprotected skin.",
+      "Correct: Even, smooth padding overlapped by about 50% protects the skin evenly.",
+      "Incorrect: The whole area under the cast is padded, with extra over bony points."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-1094",
+    "category": "intraop",
+    "subtopic": "I.B.29",
+    "difficulty": 2,
+    "stem": "Why isn’t a freshly applied plaster cast covered with blankets?",
+    "options": [
+      "It must be seen by the surgeon for the whole day",
+      "It gives off heat as it sets and needs air to dry",
+      "It needs light to harden properly all the way through",
+      "It gets too cold and cracks if it is covered up"
+    ],
+    "answer": 1,
+    "explanation": "Fresh plaster: exothermic, leave uncovered, handle with palms, elevate on pillows.",
+    "optionRationales": [
+      "Incorrect: Visibility isn’t the reason.",
+      "Correct: Setting plaster releases heat; covering it can trap heat and slow drying.",
+      "Incorrect: Light doesn’t harden plaster.",
+      "Incorrect: Cold isn’t the issue."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-1095",
+    "category": "intraop",
+    "subtopic": "I.B.29",
+    "difficulty": 1,
+    "stem": "After a cast is applied, how is swelling reduced?",
+    "options": [
+      "Elevating the limb",
+      "Wrapping it tightly",
+      "Warming the cast",
+      "Lowering the limb"
+    ],
+    "answer": 0,
+    "explanation": "Elevate casted limbs and check circulation, sensation and movement.",
+    "optionRationales": [
+      "Correct: Raising the limb above heart level reduces swelling.",
+      "Incorrect: Tight wrapping can cause constriction.",
+      "Incorrect: Heat doesn’t reduce swelling.",
+      "Incorrect: Lowering increases swelling."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-1096",
+    "category": "intraop",
+    "subtopic": "I.B.29",
+    "difficulty": 3,
+    "stem": "A cast is too tight because the limb has swollen. What may the surgeon do?",
+    "options": [
+      "Wait until the next clinic visit to check",
+      "Wrap an elastic bandage over the cast",
+      "Add another layer of plaster over it",
+      "Bivalve (split) the cast and padding"
+    ],
+    "answer": 3,
+    "explanation": "Tight cast: bivalve to relieve pressure; watch for compartment syndrome.",
+    "optionRationales": [
+      "Incorrect: Waiting risks serious injury.",
+      "Incorrect: Elastic wrap adds pressure.",
+      "Incorrect: More plaster adds pressure.",
+      "Correct: Splitting the cast and padding on both sides relieves pressure and prevents compartment syndrome."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-1097",
+    "category": "intraop",
+    "subtopic": "I.B.29",
+    "difficulty": 2,
+    "stem": "Why is the stockinette folded back over the edge of the cast?",
+    "options": [
+      "To mark the side of the body that was cast",
+      "To make the cast lighter for the patient to carry",
+      "To make the cast set faster at its edges",
+      "To make a smooth edge that won’t rub the skin"
+    ],
+    "answer": 3,
+    "explanation": "Finish cast edges smoothly to prevent skin irritation.",
+    "optionRationales": [
+      "Incorrect: It isn’t a side marker.",
+      "Incorrect: It doesn’t reduce weight.",
+      "Incorrect: It doesn’t speed setting.",
+      "Correct: Folding the stockinette back gives a padded, smooth edge."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-1098",
+    "category": "intraop",
+    "subtopic": "I.B.29",
+    "difficulty": 3,
+    "stem": "Which splint wraps from the hand, around the elbow and back, to control forearm rotation after a wrist fracture?",
+    "options": [
+      "Volar finger splint",
+      "Posterior ankle splint",
+      "Sugar-tong splint",
+      "Thumb spica splint"
+    ],
+    "answer": 2,
+    "explanation": "Sugar-tong: forearm/wrist fractures, limits pronation and supination.",
+    "optionRationales": [
+      "Incorrect: A finger splint is for fingers.",
+      "Incorrect: A posterior ankle splint is for the lower leg.",
+      "Correct: A sugar-tong splint runs along both sides of the forearm around the elbow, limiting rotation.",
+      "Incorrect: A thumb spica immobilizes the thumb."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-1099",
+    "category": "intraop",
+    "subtopic": "I.B.29",
+    "difficulty": 1,
+    "stem": "After shoulder surgery, which device may support and immobilize the arm against the body?",
+    "options": [
+      "Sling and swathe",
+      "Abduction pillow",
+      "Knee immobilizer",
+      "Cervical collar"
+    ],
+    "answer": 0,
+    "explanation": "Shoulder: sling (and swathe or shoulder immobilizer).",
+    "optionRationales": [
+      "Correct: A sling supports the arm and the swathe holds it against the body.",
+      "Incorrect: An abduction pillow is used between the legs after hip surgery.",
+      "Incorrect: A knee immobilizer is for the knee.",
+      "Incorrect: A collar is for the neck."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-1100",
+    "category": "intraop",
+    "subtopic": "I.B.29",
+    "difficulty": 2,
+    "stem": "How does an oscillating cast saw cut the cast without cutting the skin?",
+    "options": [
+      "The blade is cooled with water as it cuts through the cast",
+      "The blade vibrates back and forth rather than spinning",
+      "The blade spins far too slowly to cut through skin",
+      "The blade is made of plastic that only cuts plaster"
+    ],
+    "answer": 1,
+    "explanation": "Cast saws oscillate; they can still burn or cut if misused.",
+    "optionRationales": [
+      "Incorrect: It isn’t water-cooled.",
+      "Correct: The oscillating blade cuts rigid material, while soft skin moves with it; care is still needed to avoid burns and cuts.",
+      "Incorrect: It doesn’t spin.",
+      "Incorrect: The blade is metal."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
   }
 ]
