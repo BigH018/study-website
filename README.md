@@ -169,13 +169,17 @@ Results show your score against the pass mark (scaled for shorter mocks), a brea
 
 High-yield summaries for all 8 categories, with comparison tables and memory aids. Every section ends with **"Quiz me on this subtopic"**, which starts a practice session on exactly that outline task.
 
+The notes include **original diagrams** for the topics that are easiest to learn as a picture: the instrument cycle (dirty → clean → sterile), surgical suite traffic areas, the sterile field of a gowned scrub and back table, positioning pressure points and nerves, and wound classes I–IV. They switch to dark colours in dark mode and are checked for accuracy like the rest of the content.
+
+![Study notes diagram: positioning pressure points and nerves](docs/images/notes-diagram-desktop.png)
+
 ### Printables (PDF workbooks)
 
 ![Printables](docs/images/printables-desktop.png)
 
 PDF workbooks for writing on in GoodNotes with an Apple Pencil:
 - **Question workbooks** (one per category): A–D bubbles to circle and space to write, the answer key and every explanation at the back, and tap-through links from each question to its answer and back.
-- **Study-notes PDFs** (one per category) with bookmarks for every section.
+- **Study-notes PDFs** (one per category) with bookmarks for every section, and the notes diagrams drawn as sharp vectors you can zoom into.
 - **Three full 150-question mock exams**, in exam proportions, with no question repeated between them.
 
 They're generated from the same reviewed content as the site, so a correction fixes both. On the iPad: open a PDF, tap Share, then "Open in GoodNotes".
@@ -309,6 +313,7 @@ src/notes/<category>.md           study notes
 src/lib/                          scheduling, daily plan, scoring, matching, sync merging, theme, content loading
 src/sync/                         Google sign-in + cloud sync (Firebase, loaded only when used)
 src/pages/, src/components/       the app
+public/svg/                        notes diagrams (original SVGs, embedded in the notes and the notes PDFs)
 scripts/                          validator, batch merge, review tools, PDF generator
 public/brand/                     logo and home-screen icon
 docs/                             content outline summary, review log, screenshots
