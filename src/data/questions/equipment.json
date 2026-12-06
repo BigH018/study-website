@@ -4138,5 +4138,1215 @@
     ],
     "reference": "Fuller – Surgical Technology, low-temperature sterilization",
     "reviewed": "2026-12-05"
+  },
+  {
+    "id": "EQP-Q-0181",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "The bipolar forceps won’t coagulate when the surgeon presses the pedal. What should be checked?",
+    "options": [
+      "The tips, the cord connection and that the bipolar output is set",
+      "The return electrode pad on the patient’s thigh for good contact",
+      "The suction canister level and the tubing for kinks or clots",
+      "The insufflator pressure and the CO₂ tank level on the cart"
+    ],
+    "answer": 0,
+    "explanation": "Bipolar troubleshooting: clean tips, secure cord, correct output and pedal, power setting.",
+    "optionRationales": [
+      "Correct: Charred tips, a loose cord or a wrong output or pedal setting stop bipolar from working.",
+      "Incorrect: Bipolar doesn’t use a return pad.",
+      "Incorrect: Suction doesn’t affect bipolar.",
+      "Incorrect: Insufflation doesn’t affect bipolar."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "EQP-Q-0182",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 3,
+    "stem": "An ultrasonic (harmonic) device shows a handpiece or blade error at the start of a case. What is a common fix?",
+    "options": [
+      "Soak the handpiece in saline for a few minutes, then try again",
+      "Turn the generator power to the highest level to overcome the error",
+      "Re-tighten the blade with its torque wrench, or replace the handpiece",
+      "Tape over the error light so that the case can start on time as planned"
+    ],
+    "answer": 2,
+    "explanation": "Follow the manufacturer’s troubleshooting steps for energy devices.",
+    "optionRationales": [
+      "Incorrect: Soaking can damage it.",
+      "Incorrect: Power level doesn’t fix a connection error.",
+      "Correct: A loose blade or faulty handpiece triggers errors; tightening with the supplied wrench or changing the handpiece usually resolves it.",
+      "Incorrect: Ignoring an error is unsafe."
+    ],
+    "reference": "Fuller – Surgical Technology, energy devices"
+  },
+  {
+    "id": "EQP-Q-0183",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "A pneumatic drill is running weakly. What should be checked?",
+    "options": [
+      "The light source intensity and the fiber-optic cable",
+      "The gas supply pressure, regulator setting and hose",
+      "The battery charge level and the battery latch on the handle",
+      "The ESU return pad and its connection to the generator"
+    ],
+    "answer": 1,
+    "explanation": "Pneumatic power: tank or wall supply, regulator pressure, hose integrity.",
+    "optionRationales": [
+      "Incorrect: The light source isn’t related.",
+      "Correct: Pneumatic tools depend on correct pressure and an intact, unkinked hose.",
+      "Incorrect: Pneumatic drills don’t use batteries.",
+      "Incorrect: The ESU isn’t related."
+    ],
+    "reference": "Fuller – Surgical Technology, power equipment"
+  },
+  {
+    "id": "EQP-Q-0184",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "The drill bit wobbles as the drill runs. What is the likely cause?",
+    "options": [
+      "The bone is too soft for the size of drill bit that was chosen",
+      "The bit isn’t fully seated and locked in the chuck",
+      "The drill speed is set too low for that bit",
+      "The irrigation is cooling the bit too quickly"
+    ],
+    "answer": 1,
+    "explanation": "Seat and lock bits and blades fully; test before passing.",
+    "optionRationales": [
+      "Incorrect: Bone density isn’t the cause.",
+      "Correct: A bit not fully inserted and locked will wobble and can break or fly out.",
+      "Incorrect: Speed doesn’t cause wobble like this.",
+      "Incorrect: Irrigation doesn’t make a bit wobble."
+    ],
+    "reference": "Fuller – Surgical Technology, power equipment"
+  },
+  {
+    "id": "EQP-Q-0185",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "During a total joint case, the saw blade is cutting slowly and getting very hot. What should be done?",
+    "options": [
+      "Stop irrigating so the blade cuts better",
+      "Press harder on the saw to cut faster",
+      "Replace the dull blade with a new one",
+      "Raise the air pressure to the maximum"
+    ],
+    "answer": 2,
+    "explanation": "Dull blades: replace; use irrigation to reduce thermal injury.",
+    "optionRationales": [
+      "Incorrect: Irrigation cools bone and blade.",
+      "Incorrect: More force increases heat and risk.",
+      "Correct: A dull blade cuts poorly and generates heat that can damage bone; it is replaced.",
+      "Incorrect: Raising pressure above the IFU is unsafe."
+    ],
+    "reference": "Fuller – Surgical Technology, power equipment"
+  },
+  {
+    "id": "EQP-Q-0186",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "The laparoscopic monitor shows “no signal.” What should be checked first?",
+    "options": [
+      "The patient’s position and the camera port placement on the abdomen",
+      "The insufflator’s pressure setting and gas flow rate",
+      "The video cable connections and the monitor’s input setting",
+      "The light cable and the brightness of the light source"
+    ],
+    "answer": 2,
+    "explanation": "Video chain: camera head → camera control unit → cable → monitor input.",
+    "optionRationales": [
+      "Incorrect: Position doesn’t cause a lost signal.",
+      "Incorrect: Insufflation doesn’t affect the video signal.",
+      "Correct: “No signal” means the monitor isn’t receiving video: check camera cables and the selected input.",
+      "Incorrect: A light problem gives a dark image, not “no signal.”"
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "EQP-Q-0187",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 1,
+    "stem": "The laparoscopic image is blurry. What is a quick first check?",
+    "options": [
+      "Raise the OR table height a little",
+      "Change the ESU power settings",
+      "Adjust the focus and clean the lens",
+      "Turn up the insufflation pressure to 20"
+    ],
+    "answer": 2,
+    "explanation": "Blurry image: focus, lens cleanliness, fogging.",
+    "optionRationales": [
+      "Incorrect: Table height doesn’t affect focus.",
+      "Incorrect: ESU settings don’t affect focus.",
+      "Correct: Focus and a clean, unfogged lens usually fix blur.",
+      "Incorrect: Pressure doesn’t focus the image."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "EQP-Q-0188",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 3,
+    "stem": "The insufflator’s tubing filter becomes wet with fluid during a case. What should be done?",
+    "options": [
+      "Raise the flow rate to blow the fluid back into the abdomen",
+      "Replace the tubing and filter, since fluid may flow back toward the unit",
+      "Keep using it, since the filter is designed to hold fluid",
+      "Disconnect the wet filter and connect the tubing straight to the port instead"
+    ],
+    "answer": 1,
+    "explanation": "Prevent backflow: keep the insufflator above the patient and replace wet filters.",
+    "optionRationales": [
+      "Incorrect: Blowing fluid back is unsafe.",
+      "Correct: A wet filter means fluid has backed up; it is replaced to protect the patient and the insufflator.",
+      "Incorrect: A wet filter isn’t meant to keep working.",
+      "Incorrect: Removing the filter risks contamination and damage."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "EQP-Q-0189",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "The light source bulb fails during a laparoscopy. What is the usual response?",
+    "options": [
+      "Continue the case using the OR overhead lights",
+      "Shine a headlight into the port to light the abdomen",
+      "Turn up the camera gain to make up for the light loss",
+      "Switch to the backup lamp or replace the light source"
+    ],
+    "answer": 3,
+    "explanation": "Know where backup lamps and spare units are before the case.",
+    "optionRationales": [
+      "Incorrect: Overhead lights can’t light the inside of the abdomen.",
+      "Incorrect: A headlight can’t light the abdomen through a port.",
+      "Incorrect: Camera gain can’t replace the light source.",
+      "Correct: Many units have a backup lamp; otherwise a working unit is brought in."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "EQP-Q-0190",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "The surgeon presses the laser footswitch, but the laser won’t fire. What should be checked?",
+    "options": [
+      "That the smoke evacuator is off, since it blocks the beam",
+      "That the room lights are off, since bright room light stops the laser beam",
+      "That it is in ready mode, the fiber is connected and the key is on",
+      "That it is in standby mode, which is needed to fire the beam"
+    ],
+    "answer": 2,
+    "explanation": "Laser modes: standby (safe) and ready (fires on footswitch).",
+    "optionRationales": [
+      "Incorrect: The evacuator doesn’t block the beam.",
+      "Incorrect: Room lighting doesn’t stop it.",
+      "Correct: Lasers fire only from ready mode with a connected fiber and enabled key; standby prevents firing.",
+      "Incorrect: Standby stops firing."
+    ],
+    "reference": "AORN Guidelines, laser safety"
+  },
+  {
+    "id": "EQP-Q-0191",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 3,
+    "stem": "Before a holmium laser case, the fiber tip looks chipped. Why does this matter?",
+    "options": [
+      "A damaged tip only matters if the patient is awake",
+      "A damaged tip makes the laser fire at a much lower wavelength than set",
+      "A damaged tip can scatter energy, damaging the scope or tissue",
+      "A damaged tip turns the laser into a cutting ESU blade"
+    ],
+    "answer": 2,
+    "explanation": "Inspect laser fibers before use; never use a damaged fiber.",
+    "optionRationales": [
+      "Incorrect: It matters in every case.",
+      "Incorrect: Wavelength doesn’t change.",
+      "Correct: Damaged fibers deliver energy unpredictably and can burn the scope channel or tissue; inspect, cleave or replace per the maker.",
+      "Incorrect: It doesn’t become an ESU."
+    ],
+    "reference": "AORN Guidelines, laser safety"
+  },
+  {
+    "id": "EQP-Q-0192",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "During a robotic case, the system doesn’t recognize an instrument that has been inserted. What should be done?",
+    "options": [
+      "Use the instrument anyway, since it is the right one",
+      "Force it further into the robotic arm until it finally clicks into place",
+      "Turn the whole robot off and back on during the case",
+      "Remove and reseat it, then follow the on-screen instructions"
+    ],
+    "answer": 3,
+    "explanation": "Know the robot’s basic troubleshooting and emergency undocking.",
+    "optionRationales": [
+      "Incorrect: An unrecognized instrument can’t be controlled safely.",
+      "Incorrect: Forcing can damage the arm.",
+      "Incorrect: A full restart isn’t the first step.",
+      "Correct: Reseating usually fixes recognition; follow the system prompts and the maker’s troubleshooting."
+    ],
+    "reference": "Fuller – Surgical Technology, robotic surgery"
+  },
+  {
+    "id": "EQP-Q-0193",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 3,
+    "stem": "A blanket warming cabinet reads well above its usual set point. What should be done?",
+    "options": [
+      "Turn the cabinet off and then use the blankets on the patient right away",
+      "Use the blankets, since warmer is better for the patient",
+      "Don’t use the blankets, and report the cabinet for repair",
+      "Wrap the blankets around the patient’s head first"
+    ],
+    "answer": 2,
+    "explanation": "Warming cabinets: set limits per policy and manufacturer, with temperature logs.",
+    "optionRationales": [
+      "Incorrect: The blankets may still be too hot.",
+      "Incorrect: Too-hot blankets cause burns.",
+      "Correct: Overheated blankets can burn patients; the cabinet is taken out of service and checked.",
+      "Incorrect: The head is especially at risk."
+    ],
+    "reference": "AORN Guidelines, hypothermia prevention"
+  },
+  {
+    "id": "EQP-Q-0194",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "A team member feels a tingle or shock when touching a piece of equipment. What should be done?",
+    "options": [
+      "Wipe it with alcohol to remove the static and carry on",
+      "Move it to a different outlet and keep using it for the case",
+      "Keep using it, but only while wearing two pairs of gloves for protection",
+      "Stop using it, unplug it, tag it and report it to biomedical engineering"
+    ],
+    "answer": 3,
+    "explanation": "Remove any device that shocks, sparks or smells hot; tag and report it.",
+    "optionRationales": [
+      "Incorrect: Alcohol is flammable and doesn’t fix a fault.",
+      "Incorrect: Another outlet doesn’t fix a faulty device.",
+      "Incorrect: Gloves don’t make faulty equipment safe.",
+      "Correct: A shock suggests current leakage; the device is removed from service immediately."
+    ],
+    "reference": "Fuller – Surgical Technology, electrical safety"
+  },
+  {
+    "id": "EQP-Q-0195",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "Why are household extension cords not used in the OR?",
+    "options": [
+      "They are too short to reach the back of the OR",
+      "They can overheat, cause trips and lack hospital-grade safety",
+      "They make the equipment work faster than intended",
+      "They interfere with the overhead surgical lights and the video monitors"
+    ],
+    "answer": 1,
+    "explanation": "Use hospital-grade plugs and cords; avoid extension cords and cord clutter.",
+    "optionRationales": [
+      "Incorrect: Length isn’t the issue.",
+      "Correct: Non–hospital-grade cords add fire, shock and trip hazards.",
+      "Incorrect: They don’t speed equipment.",
+      "Incorrect: Interference isn’t the main issue."
+    ],
+    "reference": "Fuller – Surgical Technology, electrical safety"
+  },
+  {
+    "id": "EQP-Q-0196",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "Irrigation fluid spills onto an electrical unit during a case. What should be done?",
+    "options": [
+      "Turn up its power so that it dries out more quickly inside",
+      "Wipe the top dry and keep using it as before",
+      "Turn it off, unplug it and have it checked before use",
+      "Cover it with a towel and continue the case"
+    ],
+    "answer": 2,
+    "explanation": "Liquids and electrical devices: power off, unplug, inspect.",
+    "optionRationales": [
+      "Incorrect: More power raises the risk.",
+      "Incorrect: Fluid may have entered the unit.",
+      "Correct: Fluid can short-circuit electronics and cause shock or fire; the unit is checked first.",
+      "Incorrect: Covering it doesn’t remove the hazard."
+    ],
+    "reference": "Fuller – Surgical Technology, electrical safety"
+  },
+  {
+    "id": "EQP-Q-0197",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "During knee arthroscopy, the joint isn’t distending well. What should be checked?",
+    "options": [
+      "The patient’s blood pressure cuff and its tubing",
+      "The light source bulb and the white balance",
+      "The ESU return pad on the thigh and the ESU power settings",
+      "The fluid bags, clamps, pump pressure and outflow"
+    ],
+    "answer": 3,
+    "explanation": "Arthroscopy fluid: bags, inflow tubing, pump settings, outflow.",
+    "optionRationales": [
+      "Incorrect: The BP cuff isn’t related.",
+      "Incorrect: Light doesn’t distend the joint.",
+      "Incorrect: ESU doesn’t distend the joint.",
+      "Correct: Poor distension comes from empty bags, closed clamps, low pressure or too much outflow."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "EQP-Q-0198",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "An endoscopic stapler won’t fire. What should be checked first?",
+    "options": [
+      "The insufflator pressure and the port valve settings on the trocars",
+      "The camera focus and the light cable connection",
+      "The safety lock and that the cartridge is loaded correctly",
+      "The patient’s position and the table tilt angle"
+    ],
+    "answer": 2,
+    "explanation": "Know each stapler’s safety and reload steps.",
+    "optionRationales": [
+      "Incorrect: Insufflation doesn’t affect firing.",
+      "Incorrect: Camera settings don’t affect firing.",
+      "Correct: A safety lock or an improperly seated cartridge prevents firing.",
+      "Incorrect: Position doesn’t affect firing."
+    ],
+    "reference": "Fuller – Surgical Technology, stapling devices"
+  },
+  {
+    "id": "EQP-Q-0199",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 1,
+    "stem": "A clip applier jams with a clip in its jaws. What should be done?",
+    "options": [
+      "Hit the applier on the Mayo stand to clear it",
+      "Force the handle closed to free the jammed clip",
+      "Pass it to the surgeon and let them free the jammed clip",
+      "Remove it from the field and reload or replace it"
+    ],
+    "answer": 3,
+    "explanation": "Never force a jammed device; replace it.",
+    "optionRationales": [
+      "Incorrect: Striking it can damage it or drop the clip.",
+      "Incorrect: Forcing can misfire or drop clips.",
+      "Incorrect: The scrub manages it off the field.",
+      "Correct: A jammed applier is removed, cleared or replaced without forcing it in the patient."
+    ],
+    "reference": "Fuller – Surgical Technology, stapling devices"
+  },
+  {
+    "id": "EQP-Q-0200",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 3,
+    "stem": "An electric dermatome is cutting an uneven skin graft. What may help?",
+    "options": [
+      "Check the blade is installed correctly and the skin is lubricated",
+      "Wet the dermatome motor with saline to cool it down",
+      "Turn the thickness setting up to its very maximum setting on the dial",
+      "Press the dermatome very hard into the donor skin"
+    ],
+    "answer": 0,
+    "explanation": "Dermatome: correct blade, thickness and width settings, mineral oil, taut skin.",
+    "optionRationales": [
+      "Correct: A correctly seated blade, set thickness and lubricated, taut skin give an even graft.",
+      "Incorrect: Wetting the motor can damage it.",
+      "Incorrect: Maximum thickness changes graft depth, not evenness.",
+      "Incorrect: Too much pressure gives irregular depth."
+    ],
+    "reference": "Fuller – Surgical Technology, plastic surgery"
+  },
+  {
+    "id": "EQP-Q-0201",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 3,
+    "stem": "A hydrogen peroxide gas plasma cycle cancels. What is a common cause?",
+    "options": [
+      "Moisture or cellulose (paper, linen) in the load",
+      "Using Tyvek pouches instead of cotton wrappers",
+      "Loading the chamber with heat-sensitive items",
+      "Too many stainless steel instruments in the load"
+    ],
+    "answer": 0,
+    "explanation": "Low-temperature H₂O₂: dry items, no cellulose (linen, paper, gauze), approved packaging.",
+    "optionRationales": [
+      "Correct: Moisture and cellulose absorb peroxide and cancel cycles; items must be dry and cellulose-free.",
+      "Incorrect: Tyvek is the correct packaging.",
+      "Incorrect: Heat-sensitive items are what this method is for.",
+      "Incorrect: Steel isn’t the usual cause."
+    ],
+    "reference": "AAMI ST79, low-temperature sterilization"
+  },
+  {
+    "id": "EQP-Q-0202",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 1,
+    "stem": "An intraoperative Doppler gives no signal. What is a simple first check?",
+    "options": [
+      "The microscope’s balance and its brake locks",
+      "Sterile gel on the probe and the unit’s volume and battery",
+      "The ESU power setting and the return pad placed on the patient’s leg",
+      "The CO₂ tank on the insufflator and its regulator"
+    ],
+    "answer": 1,
+    "explanation": "Doppler: gel, battery, volume, probe angle.",
+    "optionRationales": [
+      "Incorrect: The microscope isn’t related.",
+      "Correct: Doppler needs coupling gel, a charged unit and the volume turned up.",
+      "Incorrect: ESU isn’t related.",
+      "Incorrect: Insufflation isn’t related."
+    ],
+    "reference": "Fuller – Surgical Technology, peripheral vascular surgery"
+  },
+  {
+    "id": "EQP-Q-0203",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 1,
+    "stem": "A headlight is dim at the start of a case. What should be checked?",
+    "options": [
+      "The suction tubing and the canister level",
+      "The ESU return pad and its contact on the skin",
+      "The surgeon’s glove size and how well it fits on the hand",
+      "The light cable, the source intensity and the bulb"
+    ],
+    "answer": 3,
+    "explanation": "Check headlights and spare bulbs before the surgeon scrubs.",
+    "optionRationales": [
+      "Incorrect: Suction isn’t related.",
+      "Incorrect: The ESU isn’t related.",
+      "Incorrect: Gloves aren’t related.",
+      "Correct: Headlights depend on the cable, source and bulb, like other fiber-optic lights."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical lights"
+  },
+  {
+    "id": "EQP-Q-0204",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "During a thyroidectomy, the nerve monitor suddenly shows no response. What equipment problem should be checked?",
+    "options": [
+      "That the overhead lights aren’t shining on the monitor",
+      "That the insufflator has enough gas pressure for the endotracheal tube",
+      "That the ESU power is high enough to stimulate the nerve",
+      "That the electrodes on the tube or skin are still connected"
+    ],
+    "answer": 3,
+    "explanation": "Nerve monitoring: check leads, tube position, ground and stimulator.",
+    "optionRationales": [
+      "Incorrect: Lighting doesn’t affect the signal.",
+      "Incorrect: There is no insufflation.",
+      "Incorrect: The ESU doesn’t stimulate nerves for monitoring.",
+      "Correct: Lost signal often means a displaced tube electrode or a loose lead; the surgeon and anesthesia are told."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery"
+  },
+  {
+    "id": "EQP-Q-0205",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 1,
+    "stem": "An overhead surgical light keeps drifting out of position. What should be done?",
+    "options": [
+      "Adjust the arm tension if allowed, or report it for repair",
+      "Tape the light handle up to the ceiling boom so that it stays put",
+      "Have the circulator hold it for the case",
+      "Ignore it, since lights always move"
+    ],
+    "answer": 0,
+    "explanation": "Report equipment that won’t stay positioned.",
+    "optionRationales": [
+      "Correct: Drifting lights need arm adjustment or biomedical repair.",
+      "Incorrect: Tape isn’t a fix.",
+      "Incorrect: Holding a light all case isn’t practical.",
+      "Incorrect: A drifting light is a fault."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical lights"
+  },
+  {
+    "id": "EQP-Q-0206",
+    "category": "equipment",
+    "subtopic": "II.B.1",
+    "difficulty": 2,
+    "stem": "A water-circulating warming mattress isn’t warming. What should be checked?",
+    "options": [
+      "The ESU return pad and the power cord leading to the ESU unit",
+      "The patient’s gown and the blanket over the legs",
+      "The water level, the hose connections and the setting",
+      "The OR thermostat and the air vent in the ceiling"
+    ],
+    "answer": 2,
+    "explanation": "Check warming devices before the patient lies on them.",
+    "optionRationales": [
+      "Incorrect: The ESU isn’t related.",
+      "Incorrect: Linen doesn’t heat the mattress.",
+      "Correct: These units need enough water, connected hoses and the right setting.",
+      "Incorrect: Room temperature doesn’t heat the mattress."
+    ],
+    "reference": "AORN Guidelines, hypothermia prevention"
+  },
+  {
+    "id": "EQP-Q-0207",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 2,
+    "stem": "Which enzymes in an enzymatic cleaner break down fats and starches?",
+    "options": [
+      "Lipase (fats) and amylase (starches)",
+      "Amylase (fats) and protease (starches)",
+      "Protease (fats) and lipase (starches)",
+      "Catalase (fats) and pepsin (starches)"
+    ],
+    "answer": 0,
+    "explanation": "Enzymes: protease (protein/blood), lipase (fat), amylase (starch).",
+    "optionRationales": [
+      "Correct: Lipase digests fats; amylase digests starches; protease digests proteins.",
+      "Incorrect: This mixes them up.",
+      "Incorrect: Protease digests protein.",
+      "Incorrect: These aren’t typical cleaner enzymes for these soils."
+    ],
+    "reference": "AAMI ST79, cleaning agents"
+  },
+  {
+    "id": "EQP-Q-0208",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 2,
+    "stem": "Why are enzymatic detergents for instruments usually close to neutral pH?",
+    "options": [
+      "To clean without corroding or staining instruments",
+      "To dissolve any rust that is on the instruments",
+      "To make the solution foam up as much as it possibly can",
+      "To sterilize the instruments while they soak"
+    ],
+    "answer": 0,
+    "explanation": "Use cleaning agents compatible with instrument materials, per the IFU.",
+    "optionRationales": [
+      "Correct: Neutral pH protects instrument metal and finishes while enzymes work.",
+      "Incorrect: They aren’t rust removers.",
+      "Incorrect: High foam isn’t wanted.",
+      "Incorrect: Cleaners don’t sterilize."
+    ],
+    "reference": "AAMI ST79, cleaning agents"
+  },
+  {
+    "id": "EQP-Q-0209",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 2,
+    "stem": "Why are low-foaming detergents preferred for manual cleaning?",
+    "options": [
+      "So that more of the solution clings to the instrument surface",
+      "So the detergent also disinfects as it foams up",
+      "So instruments can be seen under the water while brushing",
+      "So the solution lasts for several days in the sink"
+    ],
+    "answer": 2,
+    "explanation": "Low-foam detergents improve visibility and safety in the sink.",
+    "optionRationales": [
+      "Incorrect: Foam isn’t needed for contact.",
+      "Incorrect: Foam doesn’t disinfect.",
+      "Correct: Foam hides instruments and sharps and reduces brushing effectiveness.",
+      "Incorrect: Solutions are changed per the IFU."
+    ],
+    "reference": "AAMI ST79, manual cleaning"
+  },
+  {
+    "id": "EQP-Q-0210",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 3,
+    "stem": "Why shouldn’t an enzymatic solution be mixed with very hot water?",
+    "options": [
+      "High heat can deactivate the enzymes",
+      "High heat makes the solution too foamy",
+      "High heat makes it safe to skip rinsing",
+      "High heat makes the enzymes sterilize"
+    ],
+    "answer": 0,
+    "explanation": "Use enzymatic solutions at the temperature on the label.",
+    "optionRationales": [
+      "Correct: Enzymes are proteins and lose activity above their recommended temperature range.",
+      "Incorrect: Foaming isn’t the main issue.",
+      "Incorrect: Rinsing is always needed.",
+      "Incorrect: Heat doesn’t make them sterilize."
+    ],
+    "reference": "AAMI ST79, cleaning agents"
+  },
+  {
+    "id": "EQP-Q-0211",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 3,
+    "stem": "After cleaning with detergent, what water is often recommended for the final rinse of instruments?",
+    "options": [
+      "Normal saline, to match the patient’s tissue fluids",
+      "Tap water that has been left standing in the sink basin overnight",
+      "Hydrogen peroxide, to remove the last of the detergent",
+      "Treated (critical) water, such as deionized or RO water"
+    ],
+    "answer": 3,
+    "explanation": "Water quality matters at each stage of processing (AAMI guidance).",
+    "optionRationales": [
+      "Incorrect: Saline corrodes instruments.",
+      "Incorrect: Standing water may grow microbes.",
+      "Incorrect: Peroxide isn’t a rinse.",
+      "Correct: Treated water avoids leaving minerals or residues that spot and stain instruments."
+    ],
+    "reference": "AAMI ST79, water quality"
+  },
+  {
+    "id": "EQP-Q-0212",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 2,
+    "stem": "Right after a flexible endoscope is used, what pre-cleaning is done at the bedside?",
+    "options": [
+      "Wipe the outside and suction enzymatic solution through the channels",
+      "Put the scope straight into the steam sterilizer as it is",
+      "Soak the whole scope in a basin of normal saline until it reaches decontamination",
+      "Coil the scope tightly and leave it dry until the next morning"
+    ],
+    "answer": 0,
+    "explanation": "Flexible endoscopes: bedside pre-clean, leak test, manual clean, HLD or sterilization per IFU.",
+    "optionRationales": [
+      "Correct: Immediate pre-cleaning keeps soil from drying in the channels.",
+      "Incorrect: Most flexible scopes can’t be steam sterilized, and must be cleaned first.",
+      "Incorrect: Saline isn’t used and can damage it.",
+      "Incorrect: Drying soil is the problem to avoid."
+    ],
+    "reference": "AAMI ST79, flexible endoscope processing"
+  },
+  {
+    "id": "EQP-Q-0213",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 2,
+    "stem": "What happens if an enzymatic cleaner is mixed too weak or too strong?",
+    "options": [
+      "Too weak cleans poorly; too strong can leave residue",
+      "Too weak sterilizes; too strong disinfects only",
+      "Too weak foams very heavily; too strong never foams at all",
+      "Both strengths work equally well in all cases"
+    ],
+    "answer": 0,
+    "explanation": "Measure detergents accurately per the IFU.",
+    "optionRationales": [
+      "Correct: Incorrect dilution reduces cleaning or leaves residue on instruments.",
+      "Incorrect: Neither strength sterilizes.",
+      "Incorrect: Foaming isn’t the main effect.",
+      "Incorrect: Dilution matters."
+    ],
+    "reference": "AAMI ST79, cleaning agents"
+  },
+  {
+    "id": "EQP-Q-0214",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 2,
+    "stem": "Which brushes are used to clean instrument lumens?",
+    "options": [
+      "Wire brushes that scrape out the lumen firmly",
+      "Soft brushes sized to fit the lumen",
+      "Any brush at all, as long as it is stiff",
+      "Toothbrushes bought from the gift shop"
+    ],
+    "answer": 1,
+    "explanation": "Match brush diameter and length to the lumen; clean or replace brushes per policy.",
+    "optionRationales": [
+      "Incorrect: Wire brushes damage instruments.",
+      "Correct: Brushes must be the right size and material to reach the whole lumen without damage.",
+      "Incorrect: Wrong-size brushes miss soil.",
+      "Incorrect: Household brushes aren’t appropriate."
+    ],
+    "reference": "AAMI ST79, manual cleaning"
+  },
+  {
+    "id": "EQP-Q-0215",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 2,
+    "stem": "Why must detergent be rinsed thoroughly off instruments?",
+    "options": [
+      "Residue can cause tissue reactions and staining",
+      "Residue makes instruments sterile for longer",
+      "Residue makes the box locks open more easily",
+      "Residue helps steam reach the instrument faster"
+    ],
+    "answer": 0,
+    "explanation": "Rinse thoroughly after cleaning to remove all detergent.",
+    "optionRationales": [
+      "Correct: Leftover detergent can react with tissue or interfere with sterilization.",
+      "Incorrect: Residue doesn’t extend sterility.",
+      "Incorrect: Lubricant, not detergent, helps hinges.",
+      "Incorrect: Residue can block steam contact."
+    ],
+    "reference": "AAMI ST79, manual cleaning"
+  },
+  {
+    "id": "EQP-Q-0216",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 1,
+    "stem": "What should be checked on an enzymatic product before it is used?",
+    "options": [
+      "The color of the bottle and the brand logo",
+      "The expiration date and the storage conditions",
+      "Whether it is the cheapest one available on the shelf",
+      "Whether it smells strong enough to work"
+    ],
+    "answer": 1,
+    "explanation": "Follow product expiry and storage instructions for cleaning agents.",
+    "optionRationales": [
+      "Incorrect: Color and branding don’t show effectiveness.",
+      "Correct: Expired or poorly stored enzymes may not work.",
+      "Incorrect: Price isn’t a check.",
+      "Incorrect: Smell isn’t a quality check."
+    ],
+    "reference": "AAMI ST79, cleaning agents"
+  },
+  {
+    "id": "EQP-Q-0217",
+    "category": "equipment",
+    "subtopic": "II.B.3",
+    "difficulty": 2,
+    "stem": "Why are household dish detergents not used on surgical instruments?",
+    "options": [
+      "They sterilize the instruments too quickly to be safe for the staff",
+      "They are too gentle to remove any kind of soil at all",
+      "They are only approved for use on glassware in the lab",
+      "They may foam too much and aren’t made for instrument materials"
+    ],
+    "answer": 3,
+    "explanation": "Use detergents validated for medical devices and compatible with the instruments.",
+    "optionRationales": [
+      "Incorrect: They don’t sterilize.",
+      "Incorrect: Effectiveness on medical soil isn’t validated.",
+      "Incorrect: That isn’t the reason.",
+      "Correct: Medical detergents are formulated for instrument materials and low foam; household products aren’t validated."
+    ],
+    "reference": "AAMI ST79, cleaning agents"
+  },
+  {
+    "id": "EQP-Q-0218",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "difficulty": 2,
+    "stem": "At the end of a case, what should be done with multi-part instruments before they go into the basin?",
+    "options": [
+      "Tape the parts together so they stay in one set",
+      "Leave them on the back table to be sorted later",
+      "Keep them fully assembled to avoid losing parts",
+      "Take them apart so all surfaces can be cleaned"
+    ],
+    "answer": 3,
+    "explanation": "Disassemble instruments as far as the IFU directs; keep parts together in the set.",
+    "optionRationales": [
+      "Incorrect: Tape traps soil.",
+      "Incorrect: They go to decontamination with the set.",
+      "Incorrect: Assembled parts hide soil.",
+      "Correct: Disassembly exposes all surfaces for cleaning, per the IFU."
+    ],
+    "reference": "AAMI ST79, point-of-use treatment"
+  },
+  {
+    "id": "EQP-Q-0219",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "difficulty": 2,
+    "stem": "How should a power drill handpiece be handled at the end of a case?",
+    "options": [
+      "Thrown away, since power tools are single-use",
+      "Wiped clean, not immersed, and kept with its set",
+      "Rinsed under running water at the scrub sink",
+      "Soaked in the instrument basin along with all of the others"
+    ],
+    "answer": 1,
+    "explanation": "Powered equipment: follow the IFU; usually no immersion.",
+    "optionRationales": [
+      "Incorrect: Most are reusable.",
+      "Correct: Most powered handpieces must not be immersed; wipe and send per the IFU.",
+      "Incorrect: Running water can enter the motor.",
+      "Incorrect: Immersion damages motors."
+    ],
+    "reference": "AAMI ST79, point-of-use treatment"
+  },
+  {
+    "id": "EQP-Q-0220",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "difficulty": 1,
+    "stem": "How should sharp instruments such as scissors and osteotomes be placed after the case?",
+    "options": [
+      "Mixed in loosely with the sponges",
+      "Placed so their edges are protected from damage",
+      "Piled on top with the heavy retractors",
+      "Stood upright in the water basin"
+    ],
+    "answer": 1,
+    "explanation": "Protect sharp edges and delicate tips when sorting instruments.",
+    "optionRationales": [
+      "Incorrect: Sponges don’t go with instruments.",
+      "Correct: Protecting cutting edges preserves them and prevents injury.",
+      "Incorrect: Heavy items damage edges.",
+      "Incorrect: Standing them upright is unstable and risky."
+    ],
+    "reference": "AAMI ST79, point-of-use treatment"
+  },
+  {
+    "id": "EQP-Q-0221",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "difficulty": 2,
+    "stem": "Instruments from a vendor’s loaner set were used. How are they handled after the case?",
+    "options": [
+      "Wiped on the back table and left there ready for the next case",
+      "Given straight back to the vendor without cleaning",
+      "Mixed into the facility’s trays so nothing is lost",
+      "Kept with their own set and sent for full decontamination"
+    ],
+    "answer": 3,
+    "explanation": "Loaner sets: decontaminate before return; keep counts and inventory.",
+    "optionRationales": [
+      "Incorrect: They must be processed.",
+      "Incorrect: Contaminated items aren’t handed to vendors.",
+      "Incorrect: Mixing loses track of instruments.",
+      "Correct: Loaner sets stay intact and are decontaminated before they leave the facility."
+    ],
+    "reference": "AORN Guidelines, instrument processing"
+  },
+  {
+    "id": "EQP-Q-0222",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "difficulty": 2,
+    "stem": "Some instruments were opened but never used during the case. How are they handled?",
+    "options": [
+      "They are rewrapped in the OR and used the next day",
+      "They go to decontamination with the used instruments",
+      "They are wiped down and left on the back table",
+      "They are returned to the sterile supply shelf as they are"
+    ],
+    "answer": 1,
+    "explanation": "Everything opened on the field goes for reprocessing.",
+    "optionRationales": [
+      "Incorrect: Rewrapping doesn’t sterilize.",
+      "Correct: Opened instruments are considered contaminated and reprocessed.",
+      "Incorrect: They must be reprocessed.",
+      "Incorrect: Opened items aren’t sterile."
+    ],
+    "reference": "AORN Guidelines, instrument processing"
+  },
+  {
+    "id": "EQP-Q-0223",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "difficulty": 2,
+    "stem": "Why are instruments counted back into their set before leaving the room?",
+    "options": [
+      "To make sure none are lost or left behind",
+      "To make the tray heavier for transport",
+      "To check whether they are still sterile",
+      "To decide which ones can be thrown away"
+    ],
+    "answer": 0,
+    "explanation": "Reassemble sets and check them against the count sheet after the case.",
+    "optionRationales": [
+      "Correct: Checking the set against its list catches missing instruments before transport.",
+      "Incorrect: Weight isn’t the purpose.",
+      "Incorrect: Used instruments aren’t sterile.",
+      "Incorrect: It isn’t a disposal check."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument handling"
+  },
+  {
+    "id": "EQP-Q-0224",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "difficulty": 1,
+    "stem": "What happens to single-use items at the end of a case?",
+    "options": [
+      "They are discarded, not mixed with reusable instruments",
+      "They are sent to decontamination to be reprocessed",
+      "They are saved in a drawer for the next case",
+      "They are put in the basin with the reusable instruments"
+    ],
+    "answer": 0,
+    "explanation": "Separate disposables from reusables at the point of use.",
+    "optionRationales": [
+      "Correct: Single-use items are discarded properly so they don’t enter reprocessing.",
+      "Incorrect: They aren’t reprocessed in-house.",
+      "Incorrect: They aren’t reused.",
+      "Incorrect: They don’t belong in the reusable set."
+    ],
+    "reference": "AAMI ST79, point-of-use treatment"
+  },
+  {
+    "id": "EQP-Q-0225",
+    "category": "equipment",
+    "subtopic": "II.B.4",
+    "difficulty": 3,
+    "stem": "An instrument’s IFU says it must not be soaked. How should it be handled at the end of the case?",
+    "options": [
+      "Rinse it in saline at the sink and wrap it straight away",
+      "Follow the IFU, such as wiping it and keeping it moist another way",
+      "Leave it to dry fully so that the soil can be brushed off more easily later",
+      "Soak it anyway, since soaking is best for every instrument"
+    ],
+    "answer": 1,
+    "explanation": "Always follow the device IFU for point-of-use care.",
+    "optionRationales": [
+      "Incorrect: Saline corrodes, and items aren’t wrapped before decontamination.",
+      "Correct: The manufacturer’s instructions override general practice for that device.",
+      "Incorrect: Dry soil is harder to remove.",
+      "Incorrect: Soaking can damage some devices."
+    ],
+    "reference": "AAMI ST79, point-of-use treatment"
+  },
+  {
+    "id": "EQP-Q-0226",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "difficulty": 2,
+    "stem": "Before pushing a closed cart of soiled instruments, what should staff do with their gloves?",
+    "options": [
+      "Wash the gloved hands at the scrub sink and keep them on",
+      "Keep the same soiled gloves on so the bare hands don’t touch the soiled cart handle",
+      "Remove them and perform hand hygiene, so they don’t contaminate surfaces",
+      "Put a second pair on top of the first pair for extra protection"
+    ],
+    "answer": 2,
+    "explanation": "Transport: closed container, then clean hands for handles and buttons.",
+    "optionRationales": [
+      "Incorrect: Washing gloves isn’t appropriate.",
+      "Incorrect: Soiled gloves contaminate everything touched.",
+      "Correct: Clean hands on the cart handle and elevator buttons prevent spreading contamination.",
+      "Incorrect: Extra gloves don’t prevent spreading soil."
+    ],
+    "reference": "AORN Guidelines, instrument processing"
+  },
+  {
+    "id": "EQP-Q-0227",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "difficulty": 1,
+    "stem": "Should specimens be sent to decontamination with the instruments?",
+    "options": [
+      "No, specimens go to pathology separately",
+      "Yes, if they fit in the same container",
+      "No, specimens are thrown away after the case",
+      "Yes, to keep them with the case items"
+    ],
+    "answer": 0,
+    "explanation": "Specimens and instruments follow separate routes.",
+    "optionRationales": [
+      "Correct: Specimens are labeled and sent to pathology, never with instruments.",
+      "Incorrect: Containers aren’t shared.",
+      "Incorrect: Specimens are sent, not discarded.",
+      "Incorrect: Mixing risks losing the specimen."
+    ],
+    "reference": "AORN Guidelines, specimen management"
+  },
+  {
+    "id": "EQP-Q-0228",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "difficulty": 3,
+    "stem": "A vendor wants to take a used loaner set straight from the OR. What should happen?",
+    "options": [
+      "The scrub rinses it in the sink and hands it over",
+      "The set is decontaminated by the facility before it is released",
+      "The vendor wipes it in the corridor and takes it",
+      "The vendor takes it away as it is, since the set belongs to the vendor"
+    ],
+    "answer": 1,
+    "explanation": "Loaner instrument policies require decontamination before return.",
+    "optionRationales": [
+      "Incorrect: A rinse isn’t decontamination.",
+      "Correct: Contaminated loaners are processed (at least decontaminated) before leaving.",
+      "Incorrect: Wiping in the corridor spreads contamination.",
+      "Incorrect: Soiled sets pose a hazard to others."
+    ],
+    "reference": "AORN Guidelines, instrument processing"
+  },
+  {
+    "id": "EQP-Q-0229",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "difficulty": 1,
+    "stem": "How should linen and trash be transported compared with soiled instruments?",
+    "options": [
+      "Inside the instrument basin",
+      "On top of the instrument tray",
+      "Separately, in their own bags or carts",
+      "In the same container as instruments"
+    ],
+    "answer": 2,
+    "explanation": "Separate instruments, linen, regular trash and regulated waste.",
+    "optionRationales": [
+      "Incorrect: Basins are for instruments.",
+      "Incorrect: Linen on trays isn’t contained.",
+      "Correct: Each waste stream is contained and transported separately.",
+      "Incorrect: Mixing loses instruments and spreads contamination."
+    ],
+    "reference": "AORN Guidelines, environmental cleaning"
+  },
+  {
+    "id": "EQP-Q-0230",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "difficulty": 3,
+    "stem": "After a flexible endoscope is pre-cleaned, why is the time until full reprocessing watched?",
+    "options": [
+      "The enzymatic solution turns slowly into a high-level disinfectant over time",
+      "Soil can dry in the channels if reprocessing is delayed beyond the IFU limit",
+      "The scope must be used again on the same patient",
+      "The scope becomes sterile on its own after an hour"
+    ],
+    "answer": 1,
+    "explanation": "Follow endoscope IFU time limits between use and cleaning.",
+    "optionRationales": [
+      "Incorrect: Enzymes don’t become disinfectants.",
+      "Correct: If manual cleaning is delayed past the manufacturer’s limit, extended soaking or special steps are needed.",
+      "Incorrect: It isn’t reused on the same patient.",
+      "Incorrect: Scopes don’t self-sterilize."
+    ],
+    "reference": "AAMI ST79, flexible endoscope processing"
+  },
+  {
+    "id": "EQP-Q-0231",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "difficulty": 1,
+    "stem": "Why should a transport cart not be overloaded?",
+    "options": [
+      "It slows down the room’s turnover cleaning",
+      "It uses up too much space in the soiled elevator",
+      "It makes the cart look untidy to the visitors",
+      "Items can fall, crush or damage instruments"
+    ],
+    "answer": 3,
+    "explanation": "Load carts so items are secure and protected.",
+    "optionRationales": [
+      "Incorrect: Turnover isn’t the main issue.",
+      "Incorrect: Space isn’t the main issue.",
+      "Incorrect: Looks aren’t the issue.",
+      "Correct: Overloading damages instruments and risks spills."
+    ],
+    "reference": "Fuller – Surgical Technology, instrument handling"
+  },
+  {
+    "id": "EQP-Q-0232",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "difficulty": 2,
+    "stem": "Why are instrument trays often scanned when they leave the OR and arrive in decontamination?",
+    "options": [
+      "To weigh the trays for shipping, inventory and billing purposes",
+      "To sterilize them with the light of the scanner",
+      "To show the surgeon which trays were most used",
+      "To track sets and link them to the patient and their processing"
+    ],
+    "answer": 3,
+    "explanation": "Instrument tracking links sets, patients and sterilization loads.",
+    "optionRationales": [
+      "Incorrect: Scanning isn’t weighing.",
+      "Incorrect: Scanners don’t sterilize.",
+      "Incorrect: It isn’t for the surgeon’s preference data.",
+      "Correct: Tracking systems record each tray’s path and support recalls and investigations."
+    ],
+    "reference": "AAMI ST79, quality control"
+  },
+  {
+    "id": "EQP-Q-0233",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "difficulty": 2,
+    "stem": "A container of soiled instruments spills in the corridor. What should be done?",
+    "options": [
+      "Pick up the instruments by hand and carry on",
+      "Mop the area with water and leave it to dry",
+      "Leave it for environmental services staff to find and clean up later",
+      "Contain it with a spill kit and PPE, then report it"
+    ],
+    "answer": 3,
+    "explanation": "Biohazard spills: PPE, contain, disinfect, report.",
+    "optionRationales": [
+      "Incorrect: Bare-handed pickup risks injury and exposure.",
+      "Incorrect: Water alone doesn’t disinfect.",
+      "Incorrect: Leaving it exposes others.",
+      "Correct: Spills of contaminated material are contained and cleaned with PPE, and reported."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard"
+  },
+  {
+    "id": "EQP-Q-0234",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "difficulty": 2,
+    "stem": "While waiting for pickup, where should soiled case carts be kept?",
+    "options": [
+      "Closed, in the soiled holding area, away from clean supplies",
+      "In the corridor beside the door to the sterile storage room",
+      "Open, in the clean core so they are easy to reach",
+      "Inside the next OR until that case is finished"
+    ],
+    "answer": 0,
+    "explanation": "Keep clean and soiled flows separate at all times.",
+    "optionRationales": [
+      "Correct: Soiled items stay contained in designated soiled areas, apart from clean and sterile items.",
+      "Incorrect: Next to sterile storage risks contamination.",
+      "Incorrect: Soiled carts never go in the clean core.",
+      "Incorrect: Soiled carts don’t go into another OR."
+    ],
+    "reference": "AORN Guidelines, instrument processing"
+  },
+  {
+    "id": "EQP-Q-0235",
+    "category": "equipment",
+    "subtopic": "II.B.5",
+    "difficulty": 1,
+    "stem": "What should be done with a full sharps container before it is moved?",
+    "options": [
+      "Push the sharps down further",
+      "Close and lock it securely",
+      "Carry it open with care",
+      "Empty it into another bin"
+    ],
+    "answer": 1,
+    "explanation": "Seal sharps containers before moving them.",
+    "optionRationales": [
+      "Incorrect: Pushing sharps down causes injuries.",
+      "Correct: A closed, locked lid keeps sharps contained.",
+      "Incorrect: An open container risks spills.",
+      "Incorrect: Emptying causes injuries."
+    ],
+    "reference": "OSHA Bloodborne Pathogens Standard"
   }
 ]
