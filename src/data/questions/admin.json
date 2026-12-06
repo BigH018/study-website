@@ -3398,5 +3398,1105 @@
       "Incorrect: Readability isn’t the issue."
     ],
     "reference": "Fuller – Surgical Technology, electricity"
+  },
+  {
+    "id": "ADM-Q-0151",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "How does assault differ from battery?",
+    "options": [
+      "Assault is a threat of harm; battery is actual unwanted touching",
+      "Assault and battery mean exactly the same thing in law",
+      "Assault is unwanted touching; battery is only a spoken threat",
+      "Assault is a crime only outside hospitals; battery only inside them"
+    ],
+    "answer": 0,
+    "explanation": "Assault = threat; battery = touching without consent.",
+    "optionRationales": [
+      "Correct: Assault is causing fear of harmful contact; battery is the contact itself without consent.",
+      "Incorrect: They are distinct torts.",
+      "Incorrect: This reverses them.",
+      "Incorrect: Both can occur anywhere."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0152",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 1,
+    "stem": "What is libel?",
+    "options": [
+      "True written statements about a patient’s care and treatment",
+      "False spoken statements that damage someone’s reputation",
+      "Keeping a patient in a room against their will",
+      "False written statements that damage a reputation"
+    ],
+    "answer": 3,
+    "explanation": "Defamation: libel (written), slander (spoken).",
+    "optionRationales": [
+      "Incorrect: True statements aren’t defamation.",
+      "Incorrect: Spoken defamation is slander.",
+      "Incorrect: That is false imprisonment.",
+      "Correct: Libel is written defamation."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0153",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 1,
+    "stem": "Which ethical principle means “do good” for the patient?",
+    "options": [
+      "Justice",
+      "Nonmaleficence",
+      "Autonomy",
+      "Beneficence"
+    ],
+    "answer": 3,
+    "explanation": "Core ethics: beneficence, nonmaleficence, autonomy, justice, veracity, fidelity.",
+    "optionRationales": [
+      "Incorrect: Justice is fairness.",
+      "Incorrect: Nonmaleficence means do no harm.",
+      "Incorrect: Autonomy is self-determination.",
+      "Correct: Beneficence is acting for the patient’s good."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0154",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "Which ethical principle is about treating patients fairly and sharing resources equitably?",
+    "options": [
+      "Veracity",
+      "Autonomy",
+      "Fidelity",
+      "Justice"
+    ],
+    "answer": 3,
+    "explanation": "Justice means fair and equal treatment and fair use of resources.",
+    "optionRationales": [
+      "Incorrect: Veracity is telling the truth.",
+      "Incorrect: Autonomy is the patient’s right to decide.",
+      "Incorrect: Fidelity is keeping promises.",
+      "Correct: Justice is fairness in care and distribution of resources."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0155",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "Which ethical principle requires honesty with patients and colleagues?",
+    "options": [
+      "Justice",
+      "Fidelity",
+      "Veracity",
+      "Beneficence"
+    ],
+    "answer": 2,
+    "explanation": "Veracity: tell the truth, including about errors.",
+    "optionRationales": [
+      "Incorrect: Justice is fairness.",
+      "Incorrect: Fidelity is faithfulness to commitments.",
+      "Correct: Veracity is truthfulness.",
+      "Incorrect: Beneficence is doing good."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0156",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "Which ethical principle means keeping promises and being faithful to commitments?",
+    "options": [
+      "Nonmaleficence",
+      "Veracity",
+      "Justice",
+      "Fidelity"
+    ],
+    "answer": 3,
+    "explanation": "Fidelity: keep promises and professional commitments.",
+    "optionRationales": [
+      "Incorrect: Nonmaleficence is avoiding harm.",
+      "Incorrect: Veracity is truthfulness.",
+      "Incorrect: Justice is fairness.",
+      "Correct: Fidelity is loyalty and keeping commitments."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0157",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "What is malpractice?",
+    "options": [
+      "A crime that is always punished with a prison sentence",
+      "Any accident that happens anywhere in a hospital",
+      "Negligence by a professional in their role",
+      "A disagreement between two staff members at work"
+    ],
+    "answer": 2,
+    "explanation": "Malpractice is professional negligence: failing the standard of care.",
+    "optionRationales": [
+      "Incorrect: It is usually a civil matter.",
+      "Incorrect: Not every accident is malpractice.",
+      "Correct: Malpractice is professional negligence: failing the standard of care in one’s role.",
+      "Incorrect: It isn’t a staff disagreement."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0158",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "Restraining a competent adult patient without consent or a valid reason could be which tort?",
+    "options": [
+      "Libel",
+      "Patient abandonment",
+      "False imprisonment",
+      "Fidelity"
+    ],
+    "answer": 2,
+    "explanation": "Restraints need a valid reason and order per policy.",
+    "optionRationales": [
+      "Incorrect: Libel is written defamation.",
+      "Incorrect: Abandonment is leaving a patient in your care.",
+      "Correct: Unjustified restraint or confinement is false imprisonment.",
+      "Incorrect: Fidelity is an ethical principle."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0159",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "A staff member takes a photo of an open abdomen on a personal phone to show friends. What has happened?",
+    "options": [
+      "An acceptable teaching activity",
+      "A normal part of documentation",
+      "A breach of patient privacy (HIPAA)",
+      "A breach only if the patient’s face is shown"
+    ],
+    "answer": 2,
+    "explanation": "Never photograph or share patient information without authorization.",
+    "optionRationales": [
+      "Incorrect: Teaching photos need consent and approved processes.",
+      "Incorrect: Personal phones aren’t documentation.",
+      "Correct: Unauthorized photos and sharing of patient information violate privacy rules and policy.",
+      "Incorrect: Any identifiable or unauthorized use can breach privacy."
+    ],
+    "reference": "HIPAA Privacy Rule"
+  },
+  {
+    "id": "ADM-Q-0160",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 3,
+    "stem": "What did the old “captain of the ship” doctrine say?",
+    "options": [
+      "The surgeon was liable for everyone’s acts in the OR",
+      "The anesthesia provider was liable for every OR error",
+      "The hospital could never be held liable for staff",
+      "The patient was responsible for any errors made"
+    ],
+    "answer": 0,
+    "explanation": "Modern practice: personal accountability plus employer liability.",
+    "optionRationales": [
+      "Correct: The doctrine held the surgeon responsible for all team members; today each person and the employer are responsible.",
+      "Incorrect: It referred to the surgeon, not anesthesia.",
+      "Incorrect: Hospitals can be liable (respondeat superior).",
+      "Incorrect: Patients aren’t liable for staff errors."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0161",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 1,
+    "stem": "What is meant by “if it wasn’t documented, it wasn’t done”?",
+    "options": [
+      "Care is only provable through accurate records",
+      "Records are only needed when a patient complains",
+      "Staff should only document things they did not do",
+      "Documentation can be added weeks later from memory"
+    ],
+    "answer": 0,
+    "explanation": "Document accurately, promptly and objectively.",
+    "optionRationales": [
+      "Correct: The legal record is the main proof of care given.",
+      "Incorrect: Records are always required.",
+      "Incorrect: Documenting care not given is falsification.",
+      "Incorrect: Late entries follow strict rules and should be timely."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0162",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "What is a statute of limitations?",
+    "options": [
+      "The number of staff allowed in an OR",
+      "The maximum length of a surgical procedure",
+      "The time limit for filing a lawsuit",
+      "The limit on how many cases a surgeon can do"
+    ],
+    "answer": 2,
+    "explanation": "Statutes of limitations vary by state and claim type.",
+    "optionRationales": [
+      "Incorrect: It isn’t a staffing limit.",
+      "Incorrect: It isn’t a time limit on surgery.",
+      "Correct: It sets how long a person has to bring a legal claim.",
+      "Incorrect: It isn’t a caseload limit."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0163",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "What do Good Samaritan laws generally do?",
+    "options": [
+      "Require all staff to give care to anyone they meet",
+      "Protect staff from any lawsuit while at work",
+      "Protect people giving reasonable emergency help in good faith",
+      "Allow staff to work outside their scope at any time they choose"
+    ],
+    "answer": 2,
+    "explanation": "Good Samaritan laws vary by state; they don’t protect gross negligence.",
+    "optionRationales": [
+      "Incorrect: They don’t usually require aid.",
+      "Incorrect: They don’t cover on-duty care.",
+      "Correct: They protect volunteers giving reasonable emergency aid outside their job.",
+      "Incorrect: They don’t expand scope of practice."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0164",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "During surgery, a staff member sees injuries in a child that suggest abuse. What is required?",
+    "options": [
+      "Ignore it, since it isn’t related to the planned surgery",
+      "Confront the parents in the waiting room",
+      "Post about it to raise awareness online",
+      "Report it per mandatory reporting laws"
+    ],
+    "answer": 3,
+    "explanation": "Know mandatory reporting duties (child abuse, elder abuse, certain injuries).",
+    "optionRationales": [
+      "Incorrect: Suspected abuse must be reported.",
+      "Incorrect: Confrontation isn’t the process.",
+      "Incorrect: Posting violates privacy.",
+      "Correct: Healthcare workers are mandated reporters of suspected child abuse."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0165",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "How is the CST credential maintained?",
+    "options": [
+      "It never needs renewing once the exam has been passed",
+      "By working a set number of hours in any job",
+      "By paying a fee to the hospital each year",
+      "Through CE credits or re-examination, per NBSTSA"
+    ],
+    "answer": 3,
+    "explanation": "Certification shows professional competence and must be maintained.",
+    "optionRationales": [
+      "Incorrect: It must be renewed.",
+      "Incorrect: Hours alone don’t renew it.",
+      "Incorrect: Hospitals don’t issue it.",
+      "Correct: NBSTSA requires periodic renewal through CE credits or retesting."
+    ],
+    "reference": "NBSTSA certification renewal"
+  },
+  {
+    "id": "ADM-Q-0166",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 3,
+    "stem": "A scrub suspects a colleague is working while impaired by drugs. What is the appropriate action?",
+    "options": [
+      "Report it through the proper channel",
+      "Ignore it, since reporting would harm their friendship",
+      "Wait until a patient is harmed before acting",
+      "Confront the colleague publicly in the OR"
+    ],
+    "answer": 0,
+    "explanation": "Report suspected impairment; many facilities have assistance programs.",
+    "optionRationales": [
+      "Correct: Patient safety and professional ethics require reporting per policy.",
+      "Incorrect: Silence risks patient harm.",
+      "Incorrect: Waiting for harm is unacceptable.",
+      "Incorrect: Public confrontation is unprofessional and unsafe."
+    ],
+    "reference": "AST Code of Ethics"
+  },
+  {
+    "id": "ADM-Q-0167",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "What is a tort?",
+    "options": [
+      "A crime that is always prosecuted by the state",
+      "A civil wrong that causes harm and can be sued for",
+      "An ethical principle about telling the truth",
+      "A type of surgical instrument used for holding tissue"
+    ],
+    "answer": 1,
+    "explanation": "Torts can be intentional (battery) or unintentional (negligence).",
+    "optionRationales": [
+      "Incorrect: Crimes are prosecuted by the state.",
+      "Correct: Torts are civil wrongs, such as negligence, battery or defamation.",
+      "Incorrect: That is veracity.",
+      "Incorrect: It isn’t an instrument."
+    ],
+    "reference": "Fuller – Surgical Technology, legal and ethical issues"
+  },
+  {
+    "id": "ADM-Q-0168",
+    "category": "admin",
+    "subtopic": "II.A.7",
+    "difficulty": 2,
+    "stem": "A vendor offers a surgical technologist an expensive gift. What does professional ethics suggest?",
+    "options": [
+      "Follow facility policy, which usually limits gifts",
+      "Ask the vendor for a larger gift next time",
+      "Accept it, but only if no one else finds out",
+      "Accept it, since the vendor offered it to them freely"
+    ],
+    "answer": 0,
+    "explanation": "Avoid conflicts of interest with vendors.",
+    "optionRationales": [
+      "Correct: Gifts can create conflicts of interest; facility policy governs them.",
+      "Incorrect: Soliciting gifts is unethical.",
+      "Incorrect: Hiding it is unethical.",
+      "Incorrect: Gifts can influence decisions."
+    ],
+    "reference": "AST Code of Ethics"
+  },
+  {
+    "id": "ADM-Q-0169",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "difficulty": 3,
+    "stem": "In TeamSTEPPS, what is the “CUS” phrase used to raise a safety concern?",
+    "options": [
+      "“Count, Unpack, Sterilize” all the instruments in the set",
+      "“Call, Untie, Stop” the procedure at once",
+      "“Check, Update, Sign” the surgical safety checklist",
+      "“I’m Concerned, I’m Uncomfortable, this is a Safety issue”"
+    ],
+    "answer": 3,
+    "explanation": "CUS and the two-challenge rule help staff speak up.",
+    "optionRationales": [
+      "Incorrect: That isn’t CUS.",
+      "Incorrect: That isn’t CUS.",
+      "Incorrect: That isn’t CUS.",
+      "Correct: CUS gives staff escalating words that signal a real safety concern."
+    ],
+    "reference": "AHRQ TeamSTEPPS"
+  },
+  {
+    "id": "ADM-Q-0170",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "difficulty": 3,
+    "stem": "What is the TeamSTEPPS “two-challenge rule”?",
+    "options": [
+      "Only two team members may question the surgeon in a case",
+      "Voice a concern twice, then escalate if it is ignored",
+      "Two counts must be done before closure, at minimum",
+      "Each staff member may be challenged twice before any discipline"
+    ],
+    "answer": 1,
+    "explanation": "Two-challenge rule: speak up, repeat the concern, then escalate.",
+    "optionRationales": [
+      "Incorrect: Anyone can raise concerns.",
+      "Correct: If a concern is dismissed, restate it; if still ignored, escalate to a supervisor.",
+      "Incorrect: It isn’t a count rule.",
+      "Incorrect: It isn’t about discipline."
+    ],
+    "reference": "AHRQ TeamSTEPPS"
+  },
+  {
+    "id": "ADM-Q-0171",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "difficulty": 1,
+    "stem": "Why does nonverbal communication matter in the OR?",
+    "options": [
+      "Body language and tone can support or undermine words",
+      "It only matters with patients who are fully awake",
+      "It has no effect on teamwork at all",
+      "It replaces the need for any spoken words"
+    ],
+    "answer": 0,
+    "explanation": "Be aware of the nonverbal messages your body language and tone send.",
+    "optionRationales": [
+      "Correct: Posture, tone and expression affect how messages are received.",
+      "Incorrect: It matters with colleagues too.",
+      "Incorrect: It strongly affects teamwork.",
+      "Incorrect: Clear speech is still needed."
+    ],
+    "reference": "Fuller – Surgical Technology, communication"
+  },
+  {
+    "id": "ADM-Q-0172",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "difficulty": 2,
+    "stem": "What is “groupthink,” and why is it a risk?",
+    "options": [
+      "Members agree to avoid conflict, so problems go unraised",
+      "Members work alone, so the group never meets",
+      "Members disagree so much that no decision is ever made",
+      "Members follow written rules and never think"
+    ],
+    "answer": 0,
+    "explanation": "Encourage all team members to voice concerns.",
+    "optionRationales": [
+      "Correct: Groupthink suppresses dissent and can let errors pass.",
+      "Incorrect: That isn’t groupthink.",
+      "Incorrect: That is gridlock.",
+      "Incorrect: Following rules isn’t groupthink."
+    ],
+    "reference": "Fuller – Surgical Technology, communication"
+  },
+  {
+    "id": "ADM-Q-0173",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "difficulty": 2,
+    "stem": "Which conflict-resolution approach usually gives the best long-term result?",
+    "options": [
+      "Avoidance, ignoring the conflict until it fades away",
+      "Accommodation, always giving in to others",
+      "Forcing, where one person imposes their view",
+      "Collaboration, working together on a solution"
+    ],
+    "answer": 3,
+    "explanation": "Seek collaborative solutions focused on patient safety.",
+    "optionRationales": [
+      "Incorrect: Avoidance lets problems grow.",
+      "Incorrect: Always giving in leaves issues unsolved.",
+      "Incorrect: Forcing breeds resentment.",
+      "Correct: Collaborating addresses everyone’s concerns."
+    ],
+    "reference": "Fuller – Surgical Technology, communication"
+  },
+  {
+    "id": "ADM-Q-0174",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "difficulty": 1,
+    "stem": "Which is a healthy way to manage stress in the OR?",
+    "options": [
+      "Skipping meals to finish cases faster",
+      "Taking frustrations out on the most junior staff",
+      "Using breaks, teamwork and support resources",
+      "Avoiding all communication with others"
+    ],
+    "answer": 2,
+    "explanation": "Manage stress to protect yourself and patients.",
+    "optionRationales": [
+      "Incorrect: Skipping meals worsens stress and safety.",
+      "Incorrect: Taking it out on others harms the team.",
+      "Correct: Breaks, mutual support and employee resources reduce stress.",
+      "Incorrect: Isolation increases stress."
+    ],
+    "reference": "Fuller – Surgical Technology, communication"
+  },
+  {
+    "id": "ADM-Q-0175",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "difficulty": 2,
+    "stem": "Why does a team briefing before the case help teamwork?",
+    "options": [
+      "It builds a shared understanding of the plan",
+      "It lets the surgeon skip the time out later in the case",
+      "It replaces the need for a preference card",
+      "It decides who will go on break first"
+    ],
+    "answer": 0,
+    "explanation": "TeamSTEPPS team events: brief before, huddle during, debrief after.",
+    "optionRationales": [
+      "Correct: A brief creates a shared mental model: plan, roles, equipment, concerns.",
+      "Incorrect: The time out is still required.",
+      "Incorrect: Cards are still used.",
+      "Incorrect: Breaks aren’t the purpose."
+    ],
+    "reference": "AHRQ TeamSTEPPS"
+  },
+  {
+    "id": "ADM-Q-0176",
+    "category": "admin",
+    "subtopic": "II.A.8",
+    "difficulty": 2,
+    "stem": "In TeamSTEPPS, what is a “call-out”?",
+    "options": [
+      "Calling for a break when the case is running long",
+      "Calling a colleague out for a mistake in front of others",
+      "Calling the next patient into the OR from the waiting room",
+      "Announcing critical information aloud to the whole team"
+    ],
+    "answer": 3,
+    "explanation": "Call-outs and check-backs support clear communication.",
+    "optionRationales": [
+      "Incorrect: It isn’t a break request.",
+      "Incorrect: It isn’t public criticism.",
+      "Incorrect: It isn’t calling patients.",
+      "Correct: A call-out shares key information (e.g. vital signs) so everyone hears it at once."
+    ],
+    "reference": "AHRQ TeamSTEPPS"
+  },
+  {
+    "id": "ADM-Q-0177",
+    "category": "admin",
+    "subtopic": "II.A.9",
+    "difficulty": 3,
+    "stem": "A Muslim patient asks to keep her head covered on the way to surgery. What is a respectful approach?",
+    "options": [
+      "Allow it, using a clean or disposable cover, per policy",
+      "Ask the family to make the decision for the patient",
+      "Refuse surgery until the patient agrees to remove it",
+      "Remove it at admission, since it isn’t part of the hospital attire"
+    ],
+    "answer": 0,
+    "explanation": "Accommodate religious and cultural needs where safe.",
+    "optionRationales": [
+      "Correct: Religious coverings can usually be accommodated with a clean covering under the OR cap.",
+      "Incorrect: The competent patient decides.",
+      "Incorrect: Refusing care is inappropriate.",
+      "Incorrect: Removing it without need ignores her beliefs."
+    ],
+    "reference": "Fuller – Surgical Technology, cultural diversity"
+  },
+  {
+    "id": "ADM-Q-0178",
+    "category": "admin",
+    "subtopic": "II.A.9",
+    "difficulty": 2,
+    "stem": "A patient avoids eye contact with staff. What is an appropriate interpretation?",
+    "options": [
+      "The patient is definitely lying about their history",
+      "The patient is confused and can’t give consent",
+      "In some cultures it is a sign of respect",
+      "The patient is angry and should be left alone"
+    ],
+    "answer": 2,
+    "explanation": "Don’t interpret behavior through one cultural lens.",
+    "optionRationales": [
+      "Incorrect: Assuming dishonesty is a stereotype.",
+      "Incorrect: It doesn’t show confusion.",
+      "Correct: Eye contact norms vary; it may be a sign of respect, not evasion.",
+      "Incorrect: It doesn’t mean anger."
+    ],
+    "reference": "Fuller – Surgical Technology, cultural diversity"
+  },
+  {
+    "id": "ADM-Q-0179",
+    "category": "admin",
+    "subtopic": "II.A.9",
+    "difficulty": 2,
+    "stem": "In some cultures, touching the head is considered disrespectful. How can staff respond?",
+    "options": [
+      "Ask a family member to do all of the touching",
+      "Avoid all care that involves touching the patient’s head",
+      "Explain and ask permission before touching",
+      "Touch the head without explaining, to save time"
+    ],
+    "answer": 2,
+    "explanation": "Communicate and seek permission for personal care.",
+    "optionRationales": [
+      "Incorrect: Staff provide care.",
+      "Incorrect: Needed care can’t be avoided.",
+      "Correct: Explaining and asking respects the patient while allowing needed care.",
+      "Incorrect: Unexplained touching is disrespectful."
+    ],
+    "reference": "Fuller – Surgical Technology, cultural diversity"
+  },
+  {
+    "id": "ADM-Q-0180",
+    "category": "admin",
+    "subtopic": "II.A.9",
+    "difficulty": 3,
+    "stem": "A patient’s religion requires burial of an amputated limb. How should this be handled?",
+    "options": [
+      "Discard the limb with the regular waste after pathology is done",
+      "Give the limb to the family in the waiting room",
+      "Tell the family that limbs can never be returned",
+      "Follow policy for releasing body parts to a funeral home"
+    ],
+    "answer": 3,
+    "explanation": "Respect religious practices within legal and policy processes.",
+    "optionRationales": [
+      "Incorrect: Disregarding beliefs isn’t acceptable when release is possible.",
+      "Incorrect: Release follows a formal, safe process.",
+      "Incorrect: Release is often possible.",
+      "Correct: Many facilities have a process to release limbs after pathology to a funeral home per law."
+    ],
+    "reference": "Fuller – Surgical Technology, cultural diversity"
+  },
+  {
+    "id": "ADM-Q-0181",
+    "category": "admin",
+    "subtopic": "II.A.9",
+    "difficulty": 2,
+    "stem": "In some cultures, families make medical decisions together. How should staff respond?",
+    "options": [
+      "Let the family consent instead of the competent patient",
+      "Respect this, while confirming the patient’s own consent",
+      "Proceed without any consent from anyone at all",
+      "Exclude the family from all discussions"
+    ],
+    "answer": 1,
+    "explanation": "Respect family roles while protecting patient autonomy.",
+    "optionRationales": [
+      "Incorrect: The patient must consent.",
+      "Correct: Family involvement can be respected, but a competent adult’s consent is still required.",
+      "Incorrect: Consent is always required.",
+      "Incorrect: Excluding family may be culturally insensitive."
+    ],
+    "reference": "Fuller – Surgical Technology, cultural diversity"
+  },
+  {
+    "id": "ADM-Q-0182",
+    "category": "admin",
+    "subtopic": "II.A.9",
+    "difficulty": 2,
+    "stem": "A patient dies in the OR and the family requests specific religious rituals. What should the team do?",
+    "options": [
+      "Refuse, since religious rituals aren’t allowed in hospitals",
+      "Accommodate them as far as policy allows",
+      "Perform the rituals themselves without asking",
+      "Ignore the request until the body is released"
+    ],
+    "answer": 1,
+    "explanation": "Honor end-of-life customs where possible.",
+    "optionRationales": [
+      "Incorrect: Rituals are often allowed.",
+      "Correct: Teams try to honor end-of-life practices within policy and medical examiner rules.",
+      "Incorrect: Staff don’t perform rituals unasked.",
+      "Incorrect: Ignoring requests is disrespectful."
+    ],
+    "reference": "Fuller – Surgical Technology, death and dying"
+  },
+  {
+    "id": "ADM-Q-0183",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "difficulty": 2,
+    "stem": "What does brain death mean?",
+    "options": [
+      "A coma in which the patient can still breathe alone",
+      "Damage to one lobe with other areas still working",
+      "Loss of consciousness that will return within a few days",
+      "Irreversible loss of all brain function, including brainstem"
+    ],
+    "answer": 3,
+    "explanation": "Brain death is death; organs may be supported for donation.",
+    "optionRationales": [
+      "Incorrect: Spontaneous breathing means the brainstem works.",
+      "Incorrect: Partial damage isn’t brain death.",
+      "Incorrect: Recoverable states aren’t brain death.",
+      "Correct: Brain death is legal death: all brain and brainstem function is irreversibly lost."
+    ],
+    "reference": "Fuller – Surgical Technology, death and dying"
+  },
+  {
+    "id": "ADM-Q-0184",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "difficulty": 3,
+    "stem": "In donation after circulatory death (DCD), what happens before organs are recovered?",
+    "options": [
+      "Organs are removed while the heart is still beating normally",
+      "A wait after the heart stops, before death is declared",
+      "The patient is moved to the ICU for several days",
+      "The surgical team declares death themselves"
+    ],
+    "answer": 1,
+    "explanation": "DCD: separation of the declaring physician from the recovery team.",
+    "optionRationales": [
+      "Incorrect: That describes brain-dead donation.",
+      "Correct: After withdrawal of support and cardiac arrest, a set observation period passes before death is declared by a physician not on the recovery team.",
+      "Incorrect: Recovery follows promptly after declaration.",
+      "Incorrect: The recovery team doesn’t declare death."
+    ],
+    "reference": "Fuller – Surgical Technology, organ procurement"
+  },
+  {
+    "id": "ADM-Q-0185",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "difficulty": 1,
+    "stem": "In postmortem care (not a medical examiner case), how is the body identified?",
+    "options": [
+      "By leaving the chart open on the chest",
+      "With ID tags, per facility policy",
+      "No identification is needed after death",
+      "By writing the name on the skin with a marker"
+    ],
+    "answer": 1,
+    "explanation": "Postmortem care follows policy: identification, cleaning, positioning.",
+    "optionRationales": [
+      "Incorrect: Charts don’t identify bodies.",
+      "Correct: Bodies are tagged per policy for correct identification.",
+      "Incorrect: Identification is essential.",
+      "Incorrect: Writing on skin isn’t the method."
+    ],
+    "reference": "Fuller – Surgical Technology, death and dying"
+  },
+  {
+    "id": "ADM-Q-0186",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "difficulty": 2,
+    "stem": "A family wants to see their loved one who died in the OR. How should the team prepare?",
+    "options": [
+      "Leave everything exactly as it was during the surgery",
+      "Make the body and room presentable, with privacy",
+      "Allow viewing only in the hospital morgue",
+      "Ask the family to wait until the next day"
+    ],
+    "answer": 1,
+    "explanation": "Support families with dignity and privacy.",
+    "optionRationales": [
+      "Incorrect: Leaving the scene untouched can distress the family, unless the ME requires it.",
+      "Correct: Preparing the body and space with privacy supports grieving families (within ME rules).",
+      "Incorrect: Viewing can often happen nearby.",
+      "Incorrect: Delaying isn’t necessary."
+    ],
+    "reference": "Fuller – Surgical Technology, death and dying"
+  },
+  {
+    "id": "ADM-Q-0187",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "difficulty": 3,
+    "stem": "Which death after surgery is typically reported to the medical examiner or coroner?",
+    "options": [
+      "An unexpected death during or soon after surgery",
+      "An expected death in hospice, years after surgery",
+      "No deaths are ever reported to the medical examiner",
+      "A death from old age at home with a physician present at the time"
+    ],
+    "answer": 0,
+    "explanation": "Know which deaths are reportable; preserve lines and tubes if so.",
+    "optionRationales": [
+      "Correct: Unexpected deaths related to surgery or anesthesia are usually reportable (rules vary by state).",
+      "Incorrect: Expected hospice deaths usually aren’t.",
+      "Incorrect: Many deaths must be reported.",
+      "Incorrect: Expected natural deaths usually aren’t."
+    ],
+    "reference": "Fuller – Surgical Technology, death and dying"
+  },
+  {
+    "id": "ADM-Q-0188",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "difficulty": 3,
+    "stem": "A patient isn’t eligible for organ donation. Could tissues still be donated?",
+    "options": [
+      "Yes, tissues such as corneas or bone may be donated",
+      "Only if the patient is under 18 years of age",
+      "No, if organs can’t be donated then nothing else can be",
+      "Only if the family pays for the tissue recovery"
+    ],
+    "answer": 0,
+    "explanation": "The OPO evaluates every death for organ and tissue donation.",
+    "optionRationales": [
+      "Correct: Tissue donation has different criteria and may be possible when organ donation isn’t.",
+      "Incorrect: Age rules differ but aren’t that limit.",
+      "Incorrect: Tissue donation may still be possible.",
+      "Incorrect: Families don’t pay for donation."
+    ],
+    "reference": "Fuller – Surgical Technology, organ procurement"
+  },
+  {
+    "id": "ADM-Q-0189",
+    "category": "admin",
+    "subtopic": "II.A.10",
+    "difficulty": 2,
+    "stem": "Who usually approaches the family about donation?",
+    "options": [
+      "The patient’s insurance company representative",
+      "Trained OPO staff or designated requestors",
+      "The surgical technologist who scrubbed in on the case",
+      "Any staff member who happens to be nearby"
+    ],
+    "answer": 1,
+    "explanation": "Donation requests are made by trained, designated staff.",
+    "optionRationales": [
+      "Incorrect: Insurers aren’t involved.",
+      "Correct: Trained requestors improve consent rates and support families.",
+      "Incorrect: The scrub isn’t the designated requestor.",
+      "Incorrect: Untrained requests are discouraged."
+    ],
+    "reference": "Fuller – Surgical Technology, organ procurement"
+  },
+  {
+    "id": "ADM-Q-0190",
+    "category": "admin",
+    "subtopic": "II.A.11",
+    "difficulty": 1,
+    "stem": "How does a preceptor usually track a student’s progress?",
+    "options": [
+      "With a competency checklist and objectives",
+      "By guessing at the end of the rotation",
+      "By asking the patients to rate the student each day",
+      "By counting the student’s hours only"
+    ],
+    "answer": 0,
+    "explanation": "Use objectives and checklists to evaluate learners.",
+    "optionRationales": [
+      "Correct: Checklists and objectives give a fair, consistent record.",
+      "Incorrect: Guessing isn’t fair evaluation.",
+      "Incorrect: Patients don’t rate students.",
+      "Incorrect: Hours don’t show competence."
+    ],
+    "reference": "Fuller – Surgical Technology, professional practice"
+  },
+  {
+    "id": "ADM-Q-0191",
+    "category": "admin",
+    "subtopic": "II.A.11",
+    "difficulty": 2,
+    "stem": "Can a surgical technology student be counted as a staff member in the room?",
+    "options": [
+      "Yes, if the case is a short one",
+      "Yes, if the preceptor leaves the room",
+      "Yes, once they have scrubbed in for one full week",
+      "No; students are supervised and don’t replace staff"
+    ],
+    "answer": 3,
+    "explanation": "Students are supervised learners, not staff.",
+    "optionRationales": [
+      "Incorrect: Case length doesn’t matter.",
+      "Incorrect: They mustn’t be left unsupervised.",
+      "Incorrect: Time alone doesn’t change their status.",
+      "Correct: Students learn under direct supervision and aren’t a substitute for qualified staff."
+    ],
+    "reference": "AST, clinical education guidelines"
+  },
+  {
+    "id": "ADM-Q-0192",
+    "category": "admin",
+    "subtopic": "II.A.11",
+    "difficulty": 1,
+    "stem": "Which teaching approach works well for adult learners in the OR?",
+    "options": [
+      "Watching silently, with no questions",
+      "Hands-on practice, with the reasons explained",
+      "Lectures only, with no hands-on practice at all",
+      "Learning from mistakes made on patients"
+    ],
+    "answer": 1,
+    "explanation": "Adult learners do best when hands-on practice is combined with explanation.",
+    "optionRationales": [
+      "Incorrect: Questions help learning.",
+      "Correct: Adults learn best by doing, with reasons explained.",
+      "Incorrect: Lectures alone are less effective.",
+      "Incorrect: Patient safety comes first."
+    ],
+    "reference": "Fuller – Surgical Technology, professional practice"
+  },
+  {
+    "id": "ADM-Q-0193",
+    "category": "admin",
+    "subtopic": "II.A.11",
+    "difficulty": 1,
+    "stem": "How can a preceptor make it easier for a student to learn?",
+    "options": [
+      "Avoid answering questions during cases",
+      "Expect the student to know everything from the first day",
+      "Criticize mistakes in front of the whole team",
+      "Encourage questions in a respectful setting"
+    ],
+    "answer": 3,
+    "explanation": "Create a safe, respectful learning environment that welcomes questions.",
+    "optionRationales": [
+      "Incorrect: Questions should be answered when safe.",
+      "Incorrect: Learning takes time.",
+      "Incorrect: Public criticism discourages learning.",
+      "Correct: A respectful, open environment supports learning and safety."
+    ],
+    "reference": "Fuller – Surgical Technology, professional practice"
+  },
+  {
+    "id": "ADM-Q-0194",
+    "category": "admin",
+    "subtopic": "II.A.12",
+    "difficulty": 1,
+    "stem": "Before leaving to help in another room, what should a scrub do?",
+    "options": [
+      "Take supplies from their room without asking",
+      "Wait until someone notices they are gone",
+      "Tell the charge nurse or their own team",
+      "Leave quietly without telling anyone"
+    ],
+    "answer": 2,
+    "explanation": "Communicate before moving between rooms.",
+    "optionRationales": [
+      "Incorrect: Supplies are taken through proper channels.",
+      "Incorrect: Others shouldn’t have to notice.",
+      "Correct: Communication keeps staffing and safety clear.",
+      "Incorrect: Leaving silently causes confusion."
+    ],
+    "reference": "Fuller – Surgical Technology, professional practice"
+  },
+  {
+    "id": "ADM-Q-0195",
+    "category": "admin",
+    "subtopic": "II.A.12",
+    "difficulty": 1,
+    "stem": "When helping set up in another room, whose preferences guide the setup?",
+    "options": [
+      "That room’s preference card for the case",
+      "Whatever is quickest to open",
+      "The last surgeon the helper worked with that day",
+      "The helper’s own favorite setup"
+    ],
+    "answer": 0,
+    "explanation": "Follow the room’s card and sterile technique.",
+    "optionRationales": [
+      "Correct: The case’s card guides setup in any room.",
+      "Incorrect: Speed doesn’t override the card.",
+      "Incorrect: Another surgeon’s preferences don’t apply.",
+      "Incorrect: Personal preference isn’t the guide."
+    ],
+    "reference": "Fuller – Surgical Technology, preference cards"
+  },
+  {
+    "id": "ADM-Q-0196",
+    "category": "admin",
+    "subtopic": "II.A.12",
+    "difficulty": 2,
+    "stem": "A code is called in another OR. How should available staff respond?",
+    "options": [
+      "Wait outside the door until the code is over",
+      "Ignore it, since it is not their assigned room",
+      "Go if available and follow the leader’s direction",
+      "Everyone runs to help, leaving their own patients alone"
+    ],
+    "answer": 2,
+    "explanation": "Respond to emergencies when you can safely do so.",
+    "optionRationales": [
+      "Incorrect: Waiting outside doesn’t help.",
+      "Incorrect: Help is needed if available.",
+      "Correct: Available staff help as directed without leaving their own patients unsafe.",
+      "Incorrect: Patients can’t be left unattended."
+    ],
+    "reference": "Fuller – Surgical Technology, emergency situations"
+  },
+  {
+    "id": "ADM-Q-0197",
+    "category": "admin",
+    "subtopic": "II.A.13",
+    "difficulty": 1,
+    "stem": "What helps make sure a new staff member’s orientation is complete?",
+    "options": [
+      "Letting them learn by trial and error alone",
+      "An orientation checklist reviewed with them",
+      "Assigning them to the hardest cases first",
+      "Skipping orientation if they have prior experience elsewhere"
+    ],
+    "answer": 1,
+    "explanation": "Structured orientation supports safe practice.",
+    "optionRationales": [
+      "Incorrect: Trial and error is unsafe.",
+      "Correct: A checklist makes sure key items are covered.",
+      "Incorrect: Hard cases first is risky.",
+      "Incorrect: Experienced staff still need facility orientation."
+    ],
+    "reference": "Fuller – Surgical Technology, professional practice"
+  },
+  {
+    "id": "ADM-Q-0198",
+    "category": "admin",
+    "subtopic": "II.A.13",
+    "difficulty": 3,
+    "stem": "Before a traveling surgical technologist is assigned to cases, what is verified?",
+    "options": [
+      "Their favorite music to play in the OR",
+      "Their credentials and competency",
+      "Their home address and hobbies",
+      "Their preferred lunch time"
+    ],
+    "answer": 1,
+    "explanation": "Verify credentials and competencies for all staff.",
+    "optionRationales": [
+      "Incorrect: Music isn’t relevant.",
+      "Correct: Facilities verify certification and competency before assignments.",
+      "Incorrect: Personal details aren’t competency.",
+      "Incorrect: Lunch time isn’t relevant."
+    ],
+    "reference": "Fuller – Surgical Technology, professional practice"
+  },
+  {
+    "id": "ADM-Q-0199",
+    "category": "admin",
+    "subtopic": "II.A.13",
+    "difficulty": 3,
+    "stem": "Why should a mentor explain facility-specific policies to a traveling CST?",
+    "options": [
+      "Travelers aren’t allowed to read the facility’s policy manual",
+      "It replaces the need for the time out",
+      "Practices such as count policies differ between facilities",
+      "Policies are the same everywhere, so it is quick"
+    ],
+    "answer": 2,
+    "explanation": "Orient new and traveling staff to local policies, which differ by facility.",
+    "optionRationales": [
+      "Incorrect: Travelers can read policies, but orientation highlights key ones.",
+      "Incorrect: The time out is always required.",
+      "Correct: Policies vary; knowing local rules prevents errors.",
+      "Incorrect: Policies differ."
+    ],
+    "reference": "Fuller – Surgical Technology, professional practice"
+  },
+  {
+    "id": "ADM-Q-0200",
+    "category": "admin",
+    "subtopic": "II.A.13",
+    "difficulty": 1,
+    "stem": "What kind of relationship helps a mentee learn best?",
+    "options": [
+      "One where the mentee never asks anything",
+      "One where questions are asked without judgment",
+      "One where any mistakes are hidden from the mentor",
+      "One where the mentor only gives orders"
+    ],
+    "answer": 1,
+    "explanation": "Mentoring is a two-way, supportive relationship that welcomes questions.",
+    "optionRationales": [
+      "Incorrect: Questions are part of learning.",
+      "Correct: Open, supportive relationships help learning and safety.",
+      "Incorrect: Hidden mistakes are unsafe.",
+      "Incorrect: Only giving orders limits learning."
+    ],
+    "reference": "Fuller – Surgical Technology, professional practice"
   }
 ]
