@@ -17048,5 +17048,1215 @@
       "Correct: The medial parapatellar arthrotomy opens the knee beside the patella for TKA."
     ],
     "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-0751",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 1,
+    "stem": "Which knife blade is small with a curved cutting edge, used for short, precise incisions such as in plastic or pediatric surgery?",
+    "options": [
+      "#20 blade",
+      "#11 blade",
+      "#10 blade",
+      "#15 blade"
+    ],
+    "answer": 3,
+    "explanation": "Blades: #10 general skin, #15 small precise, #11 pointed stab, #12 hooked, #20–25 large on #4 handle.",
+    "optionRationales": [
+      "Incorrect: The #20 is a large blade on a #4 handle.",
+      "Incorrect: The #11 is pointed, for stab incisions.",
+      "Incorrect: The #10 is larger, used for long skin incisions.",
+      "Correct: The #15 is a small curved blade for short, delicate incisions."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0752",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "Which knife blade has a hooked (crescent) shape and is often used in ENT and oral procedures?",
+    "options": [
+      "#15 blade",
+      "#22 blade",
+      "#12 blade",
+      "#10 blade"
+    ],
+    "answer": 2,
+    "explanation": "The #12 hooked blade is used for tonsil, palate and similar work.",
+    "optionRationales": [
+      "Incorrect: The #15 is small and curved but not hooked.",
+      "Incorrect: The #22 is a large belly blade.",
+      "Correct: The #12 blade is hooked, cutting on its inner curve, useful in the mouth and throat.",
+      "Incorrect: The #10 is a general skin blade."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0753",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "The surgeon needs a knife to reach deep into the pelvis with a small blade. Which handle should the scrub load?",
+    "options": [
+      "A #4 handle with a #20 blade",
+      "A #4 handle with a #11 blade",
+      "A #7 handle with a #15 blade",
+      "A #3 handle with a #22 blade"
+    ],
+    "answer": 2,
+    "explanation": "#3 and #7 handles take #10–15 blades; #7 is longer and slimmer for deep work. #4 takes #20–25.",
+    "optionRationales": [
+      "Incorrect: A #20 is too large for deep, fine work.",
+      "Incorrect: A #4 handle takes only #20–25 blades.",
+      "Correct: The #7 handle is long and slender, takes #10–15 blades, and suits deep, narrow areas.",
+      "Incorrect: A #3 handle doesn’t take #22 blades."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0754",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "Which small, specialty blades on a pencil-like handle are often used in eye and hand surgery?",
+    "options": [
+      "Liston amputation",
+      "Bard-Parker #20s",
+      "Gigli wire saws",
+      "Beaver blades"
+    ],
+    "answer": 3,
+    "explanation": "Beaver blades: small precise blades for ophthalmic, hand and plastic surgery.",
+    "optionRationales": [
+      "Incorrect: A Liston knife is a large amputation knife.",
+      "Incorrect: #20 blades are large belly blades.",
+      "Incorrect: A Gigli saw cuts bone.",
+      "Correct: Beaver blades are tiny blades on a round handle, designed for fine, precise cuts."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0755",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 1,
+    "stem": "Which small, sharp scissors are used for delicate work in eye and plastic surgery?",
+    "options": [
+      "Jorgenson scissors",
+      "Lister scissors",
+      "Iris scissors",
+      "Mayo scissors"
+    ],
+    "answer": 2,
+    "explanation": "Iris and tenotomy scissors: fine work; Metzenbaum: delicate dissection; Mayo: heavy tissue/suture.",
+    "optionRationales": [
+      "Incorrect: Jorgenson scissors cut heavy tissue such as the vaginal cuff.",
+      "Incorrect: Lister scissors cut bandages.",
+      "Correct: Iris scissors are small with sharp tips for fine tissue.",
+      "Incorrect: Mayo scissors are heavy, for tough tissue or suture."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0756",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 1,
+    "stem": "Which scissors have a blunt, flattened tip on one blade so they can slide under a dressing without cutting the skin?",
+    "options": [
+      "Potts vascular scissors",
+      "Iris scissors",
+      "Lister bandage scissors",
+      "Metzenbaum scissors"
+    ],
+    "answer": 2,
+    "explanation": "Lister bandage scissors have a blunt lower blade for cutting dressings safely.",
+    "optionRationales": [
+      "Incorrect: Potts scissors are for vessels.",
+      "Incorrect: Iris scissors are sharp-tipped.",
+      "Correct: The blunt lower blade of Lister scissors protects the skin when cutting dressings.",
+      "Incorrect: Metzenbaums are for tissue dissection."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0757",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "The surgeon is tying a series of sutures and says, “Cut.” Which scissors does the scrub hand to the assistant for cutting suture?",
+    "options": [
+      "Straight Mayo scissors",
+      "Fine iris scissors",
+      "Curved Metzenbaum scissors",
+      "Potts-Smith scissors"
+    ],
+    "answer": 0,
+    "explanation": "Use straight Mayo scissors for suture; keep tissue scissors for tissue.",
+    "optionRationales": [
+      "Correct: Straight Mayo scissors are the standard suture scissors.",
+      "Incorrect: Iris scissors are for fine tissue, not routine suture.",
+      "Incorrect: Metzenbaums are for tissue and are dulled by suture.",
+      "Incorrect: Potts scissors are for vessels."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0758",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "At the end of a sternotomy, the surgeon has twisted the sternal wires. Which instrument cuts the excess wire?",
+    "options": [
+      "Wire cutters",
+      "Metzenbaum scissors",
+      "Mayo scissors",
+      "Bone rongeur"
+    ],
+    "answer": 0,
+    "explanation": "Never cut wire with scissors; use wire cutters.",
+    "optionRationales": [
+      "Correct: Wire cutters are made to cut steel wire without damaging other instruments.",
+      "Incorrect: Metzenbaums would be ruined.",
+      "Incorrect: Mayo scissors would be damaged by steel wire.",
+      "Incorrect: A rongeur bites bone, not wire."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery"
+  },
+  {
+    "id": "INT-Q-0759",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "Which instrument cuts small bones such as ribs or phalanges with a strong scissor-like action?",
+    "options": [
+      "Adson tissue forceps",
+      "Leksell double-action rongeur",
+      "Liston bone-cutting forceps",
+      "Allis tissue clamp"
+    ],
+    "answer": 2,
+    "explanation": "Bone cutters (Liston) cut through bone; rongeurs (Leksell, Kerrison) remove bites of bone.",
+    "optionRationales": [
+      "Incorrect: Adson forceps hold tissue.",
+      "Incorrect: A Leksell rongeur bites out pieces of bone rather than cutting through it.",
+      "Correct: Liston bone cutters have heavy blades to cut through small bones.",
+      "Incorrect: An Allis clamp grasps tissue."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic instrumentation"
+  },
+  {
+    "id": "INT-Q-0760",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "The surgeon needs to remove larger bites of bone, such as trimming a rib end. Which double-action instrument fits?",
+    "options": [
+      "Kerrison rongeur",
+      "Liston bone cutter",
+      "Leksell rongeur",
+      "Pituitary rongeur"
+    ],
+    "answer": 2,
+    "explanation": "Leksell: big bites; Kerrison: small controlled bites; pituitary: soft disc material.",
+    "optionRationales": [
+      "Incorrect: The Kerrison takes small, controlled bites near the dura.",
+      "Incorrect: A Liston cuts through bone rather than taking bites.",
+      "Correct: The Leksell is a double-action rongeur with cupped jaws for larger bites of bone.",
+      "Incorrect: The pituitary rongeur removes disc material."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic instrumentation"
+  },
+  {
+    "id": "INT-Q-0761",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 1,
+    "stem": "Which instrument smooths rough bone edges, such as after an amputation?",
+    "options": [
+      "Bone hook",
+      "Bone rasp",
+      "Bone tamp",
+      "Bone awl"
+    ],
+    "answer": 1,
+    "explanation": "Rasps and files smooth bone; awls start holes; tamps impact; hooks pull.",
+    "optionRationales": [
+      "Incorrect: A bone hook pulls or holds bone.",
+      "Correct: A rasp (file) smooths rough bone edges.",
+      "Incorrect: A bone tamp impacts graft or implants.",
+      "Incorrect: A bone awl makes a starter hole."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic instrumentation"
+  },
+  {
+    "id": "INT-Q-0762",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "The surgeon positions an osteotome on the bone and holds out a hand. What should be passed?",
+    "options": [
+      "A drill",
+      "A mallet",
+      "A rasp",
+      "A curette"
+    ],
+    "answer": 1,
+    "explanation": "Osteotomes, chisels and gouges are struck with a mallet.",
+    "optionRationales": [
+      "Incorrect: A drill makes holes.",
+      "Correct: An osteotome is driven with a mallet.",
+      "Incorrect: A rasp smooths bone and isn’t used with an osteotome.",
+      "Incorrect: A curette scrapes bone."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic instrumentation"
+  },
+  {
+    "id": "INT-Q-0763",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "Which instrument is designed to cut through a rib during a thoracotomy?",
+    "options": [
+      "Finochietto spreader",
+      "Bailey approximator",
+      "Duval lung clamp",
+      "Bethune rib shears"
+    ],
+    "answer": 3,
+    "explanation": "Thoracic set: rib shears (cut), Doyen raspatory (strip), Finochietto (spread), Bailey (approximate).",
+    "optionRationales": [
+      "Incorrect: The Finochietto spreads ribs apart.",
+      "Incorrect: The Bailey brings ribs together.",
+      "Incorrect: A Duval grasps lung tissue.",
+      "Correct: Rib shears cut the rib."
+    ],
+    "reference": "Fuller – Surgical Technology, thoracic surgery"
+  },
+  {
+    "id": "INT-Q-0764",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 3,
+    "stem": "Before a rib is cut, which curved instrument is passed around the rib to strip the periosteum from its underside?",
+    "options": [
+      "Hohmann retractor",
+      "Cobb spinal elevator",
+      "Penfield dissector",
+      "Doyen rib raspatory"
+    ],
+    "answer": 3,
+    "explanation": "Doyen raspatory: strips periosteum from the underside of ribs.",
+    "optionRationales": [
+      "Incorrect: A Hohmann levers around bone for exposure, not stripping.",
+      "Incorrect: A Cobb strips muscle from the spine.",
+      "Incorrect: A Penfield is a fine neurosurgical dissector.",
+      "Correct: The Doyen’s hooked shape fits around the rib to strip the inner periosteum."
+    ],
+    "reference": "Fuller – Surgical Technology, thoracic surgery"
+  },
+  {
+    "id": "INT-Q-0765",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "During a thyroidectomy, which instrument grasps and lifts the thyroid lobe?",
+    "options": [
+      "Babcock intestinal clamp",
+      "Lahey thyroid tenaculum",
+      "Single-tooth tenaculum",
+      "Backhaus towel clip"
+    ],
+    "answer": 1,
+    "explanation": "Thyroid set: Lahey tenaculum, Green retractor, small vascular clamps.",
+    "optionRationales": [
+      "Incorrect: A Babcock grasps tubular structures.",
+      "Correct: The Lahey thyroid tenaculum holds the gland firmly for retraction.",
+      "Incorrect: The single-tooth tenaculum grasps the cervix.",
+      "Incorrect: A towel clip holds drapes."
+    ],
+    "reference": "Fuller – Surgical Technology, endocrine surgery"
+  },
+  {
+    "id": "INT-Q-0766",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "Which heavy tissue forceps have strong teeth and are used on dense tissue such as fascia?",
+    "options": [
+      "DeBakey forceps",
+      "Russian forceps",
+      "Bishop-Harmon forceps",
+      "Ferris-Smith forceps"
+    ],
+    "answer": 3,
+    "explanation": "Ferris-Smith: heavy toothed. DeBakey: atraumatic. Adson: fine.",
+    "optionRationales": [
+      "Incorrect: DeBakeys are atraumatic.",
+      "Incorrect: Russian forceps have a rounded, serrated tip.",
+      "Incorrect: Bishop-Harmons are fine forceps for delicate tissue.",
+      "Correct: Ferris-Smith forceps are heavy, toothed forceps for thick tissue."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0767",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "Which forceps have a broad, rounded, serrated tip and are often used in gynecologic surgery?",
+    "options": [
+      "Adson forceps",
+      "Bayonet forceps",
+      "Russian forceps",
+      "Jeweler’s forceps"
+    ],
+    "answer": 2,
+    "explanation": "Russian forceps: round, serrated tip; common in GYN.",
+    "optionRationales": [
+      "Incorrect: Adsons are small and fine.",
+      "Incorrect: Bayonets have an offset handle.",
+      "Correct: Russian forceps have a wide, round, serrated tip to grip tissue well.",
+      "Incorrect: Jeweler’s forceps are very fine."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0768",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "Which forceps have many fine interlocking teeth along the tip edges and are used on skin and delicate tissue?",
+    "options": [
+      "Brown-Adson forceps",
+      "Ferris-Smith forceps",
+      "Russian forceps",
+      "Sponge forceps"
+    ],
+    "answer": 0,
+    "explanation": "Brown-Adson: multiple fine teeth for gentle holding of skin.",
+    "optionRationales": [
+      "Correct: Brown-Adsons have rows of tiny teeth that grip with little trauma.",
+      "Incorrect: Ferris-Smiths are heavy with large teeth.",
+      "Incorrect: Russian forceps have a broad round tip.",
+      "Incorrect: Sponge forceps hold sponges."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0769",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "Which large straight or curved clamp with horizontal serrations is used on large vessels or heavy tissue?",
+    "options": [
+      "Bulldog spring clamp",
+      "Babcock clamp",
+      "Pean (Rochester-Pean)",
+      "Mosquito hemostat"
+    ],
+    "answer": 2,
+    "explanation": "Clamp sizes: mosquito < Crile/Kelly < Pean (Rochester-Pean).",
+    "optionRationales": [
+      "Incorrect: A bulldog is a small spring clamp.",
+      "Incorrect: A Babcock is atraumatic.",
+      "Correct: The Pean is a large crushing clamp for heavy tissue and large vessels.",
+      "Incorrect: A mosquito is for tiny vessels."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0770",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "Which clamp has longitudinal (lengthwise) serrations and is used to clamp tissue pedicles, such as in a hysterectomy?",
+    "options": [
+      "Allis clamp",
+      "Crile clamp",
+      "Kelly clamp",
+      "Carmalt clamp"
+    ],
+    "answer": 3,
+    "explanation": "Carmalt: lengthwise serrations for pedicles; Heaney: heavy pedicle clamp in GYN.",
+    "optionRationales": [
+      "Incorrect: An Allis has teeth for grasping tissue edges.",
+      "Incorrect: A Crile has crosswise serrations.",
+      "Incorrect: A Kelly has crosswise serrations at the tips.",
+      "Correct: The Carmalt’s lengthwise serrations let the tie slide off the tip as it is removed."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0771",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "During a tonsillectomy, the surgeon clamps a bleeding vessel deep in the tonsil bed. Which long curved clamp is used?",
+    "options": [
+      "Schnidt tonsil hemostat",
+      "Halsted mosquito clamp",
+      "Allis tissue clamp",
+      "Backhaus towel clip"
+    ],
+    "answer": 0,
+    "explanation": "Tonsil set: Crowe-Davis gag, Schnidt clamps, tonsil snare, suction cautery.",
+    "optionRationales": [
+      "Correct: The Schnidt is a long, curved clamp designed for the tonsil bed.",
+      "Incorrect: A mosquito is too short to reach.",
+      "Incorrect: An Allis grasps tissue rather than vessels.",
+      "Incorrect: A towel clip holds drapes."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery"
+  },
+  {
+    "id": "INT-Q-0772",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "During an open aortic aneurysm repair, which clamp completely occludes the aorta?",
+    "options": [
+      "A small bulldog clamp",
+      "An aortic cross-clamp such as a DeBakey",
+      "A long Kocher clamp with toothed jaws",
+      "A Satinsky side-biting vascular clamp"
+    ],
+    "answer": 1,
+    "explanation": "Vascular clamps are atraumatic: cross-clamps (full), Satinsky (partial), bulldogs (small vessels).",
+    "optionRationales": [
+      "Incorrect: Bulldogs are for small vessels.",
+      "Correct: An atraumatic aortic cross-clamp stops all flow above the aneurysm.",
+      "Incorrect: A Kocher has teeth and would injure the aorta.",
+      "Incorrect: A Satinsky partially occludes a vessel."
+    ],
+    "reference": "Fuller – Surgical Technology, peripheral vascular surgery"
+  },
+  {
+    "id": "INT-Q-0773",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 3,
+    "stem": "Which device is made by threading an umbilical tape around a vessel and through a short rubber tube, then clamping it?",
+    "options": [
+      "Vessel loop sling",
+      "Rummel tourniquet",
+      "Penrose drain",
+      "Fogarty catheter"
+    ],
+    "answer": 1,
+    "explanation": "Rummel tourniquet: umbilical tape + rubber tube + clamp, used in vascular and cardiac surgery.",
+    "optionRationales": [
+      "Incorrect: A vessel loop alone retracts but doesn’t cinch with a tube.",
+      "Correct: A Rummel tourniquet tightens the tape around the vessel to occlude it, then is released when needed.",
+      "Incorrect: A Penrose drain is a soft drain.",
+      "Incorrect: A Fogarty catheter removes clots."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery"
+  },
+  {
+    "id": "INT-Q-0774",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "Which small needle holder with fine jaws is often used in plastic surgery for small needles?",
+    "options": [
+      "Webster needle holder",
+      "Mayo-Hegar needle holder",
+      "Heaney needle holder",
+      "Wire twister"
+    ],
+    "answer": 0,
+    "explanation": "Needle holder size matches the needle: Webster (fine), Mayo-Hegar (general), Heaney (deep pelvic).",
+    "optionRationales": [
+      "Correct: The Webster is a short, fine needle holder for small needles.",
+      "Incorrect: A Mayo-Hegar is a general needle holder for larger needles.",
+      "Incorrect: A Heaney is curved for deep pelvic work.",
+      "Incorrect: A wire twister handles steel wire."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0775",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "During sternal closure, which instrument twists the steel wires tight?",
+    "options": [
+      "A Webster needle holder",
+      "A Mayo scissors",
+      "A Kocher clamp",
+      "A wire twister"
+    ],
+    "answer": 3,
+    "explanation": "Sternal wires: heavy wire needle holder, wire twister, wire cutter.",
+    "optionRationales": [
+      "Incorrect: A fine needle holder would be damaged.",
+      "Incorrect: Scissors don’t twist wire.",
+      "Incorrect: A Kocher isn’t designed to twist wire.",
+      "Correct: A wire twister grips and twists the wire ends."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery"
+  },
+  {
+    "id": "INT-Q-0776",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 3,
+    "stem": "Deep in the pelvis, the surgeon needs to pass a ligature around a vessel that can’t be reached with a clamp. Which instrument carries the ligature around it?",
+    "options": [
+      "A Bakes common duct dilator",
+      "A Deschamps ligature carrier",
+      "A Yankauer suction tip",
+      "A Randall stone forceps"
+    ],
+    "answer": 1,
+    "explanation": "Ligature carriers (Deschamps) pass ties around deep vessels.",
+    "optionRationales": [
+      "Incorrect: Bakes dilators dilate the bile duct.",
+      "Correct: A ligature carrier (Deschamps) has an eye at the curved tip to pass a tie around deep structures.",
+      "Incorrect: A Yankauer suctions the oropharynx.",
+      "Incorrect: Randall forceps remove kidney stones."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0777",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "The scrub needs to secure suction tubing to the drape without making a hole in it. What should be used?",
+    "options": [
+      "A Backhaus perforating towel clip",
+      "A nonperforating towel clip",
+      "A Kocher clamp",
+      "A safety pin through both layers"
+    ],
+    "answer": 1,
+    "explanation": "Use nonperforating clips on drapes; perforating clips break the barrier.",
+    "optionRationales": [
+      "Incorrect: A Backhaus perforates the drape.",
+      "Correct: Nonperforating clips hold tubing without piercing the drape, so the barrier stays intact.",
+      "Incorrect: A Kocher has teeth that can damage the drape.",
+      "Incorrect: A safety pin perforates too and isn’t sterile instrumentation."
+    ],
+    "reference": "Fuller – Surgical Technology, draping"
+  },
+  {
+    "id": "INT-Q-0778",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 1,
+    "stem": "Which handheld retractor with a wide, slightly curved blade is used to retract the abdominal wall?",
+    "options": [
+      "Army-Navy retractor",
+      "Gelpi retractor",
+      "Senn retractor",
+      "Richardson retractor"
+    ],
+    "answer": 3,
+    "explanation": "Hand-held retractors by size: Senn < Army-Navy < Richardson < Deaver.",
+    "optionRationales": [
+      "Incorrect: An Army-Navy is small, for shallow incisions.",
+      "Incorrect: A Gelpi is self-retaining.",
+      "Incorrect: A Senn is small, for superficial layers.",
+      "Correct: The Richardson has a broad blade for the abdominal wall."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0779",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "During fascial closure, the surgeon wants to protect the bowel from the needle. Which retractor can be bent to shape and placed under the fascia?",
+    "options": [
+      "Gelpi retractor",
+      "Volkmann rake retractor",
+      "Malleable (ribbon) retractor",
+      "Weitlaner self-retainer"
+    ],
+    "answer": 2,
+    "explanation": "The malleable (ribbon) retractor bends to shape and protects underlying structures.",
+    "optionRationales": [
+      "Incorrect: A Gelpi has sharp tips.",
+      "Incorrect: A rake has sharp prongs.",
+      "Correct: A malleable is a flat, bendable strip that shields bowel during closure.",
+      "Incorrect: A Weitlaner is self-retaining with prongs."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0780",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "Which handheld retractor has several sharp or blunt prongs, like a rake?",
+    "options": [
+      "Deaver retractor",
+      "Harrington retractor",
+      "Richardson retractor",
+      "Volkmann retractor"
+    ],
+    "answer": 3,
+    "explanation": "Rakes (Volkmann) grip tissue; smooth blades (Deaver, Richardson) push it aside.",
+    "optionRationales": [
+      "Incorrect: A Deaver has a smooth curved blade.",
+      "Incorrect: A Harrington has a heart-shaped blade.",
+      "Incorrect: A Richardson has a smooth blade.",
+      "Correct: The Volkmann is a rake retractor with multiple prongs."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0781",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 1,
+    "stem": "Which small, double-ended handheld retractor is used in shallow incisions?",
+    "options": [
+      "Army-Navy",
+      "Balfour",
+      "Deaver",
+      "Harrington"
+    ],
+    "answer": 0,
+    "explanation": "Army-Navy: small double-ended handheld retractor.",
+    "optionRationales": [
+      "Correct: The Army-Navy is a small, double-ended retractor for shallow areas.",
+      "Incorrect: A Balfour is self-retaining.",
+      "Incorrect: A Deaver is for deep abdominal work.",
+      "Incorrect: A Harrington is a large deep retractor."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0782",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "Which self-retaining retractor has a single sharp point on each arm and is used in small, deep incisions?",
+    "options": [
+      "Bookwalter retractor",
+      "Weitlaner retractor",
+      "Gelpi retractor",
+      "Balfour retractor"
+    ],
+    "answer": 2,
+    "explanation": "Gelpi: single-point self-retainer; Weitlaner: multi-prong self-retainer.",
+    "optionRationales": [
+      "Incorrect: A Bookwalter is table-mounted.",
+      "Incorrect: A Weitlaner has rake-like prongs.",
+      "Correct: The Gelpi has one sharp point on each arm, suiting small, deep wounds.",
+      "Incorrect: A Balfour is for the abdomen."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0783",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 3,
+    "stem": "Which large handheld retractor with a heart-shaped blade is often used to retract the liver or spleen?",
+    "options": [
+      "Harrington (sweetheart) retractor",
+      "Army-Navy retractor",
+      "Senn double-ended rake retractor",
+      "Volkmann multi-prong rake retractor"
+    ],
+    "answer": 0,
+    "explanation": "Harrington (sweetheart): large organ retraction in the upper abdomen.",
+    "optionRationales": [
+      "Correct: The Harrington’s broad, heart-shaped blade holds back large organs.",
+      "Incorrect: An Army-Navy is small.",
+      "Incorrect: A Senn is small.",
+      "Incorrect: A rake would tear the liver."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0784",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 3,
+    "stem": "Which handheld retractor with a toothed blade is used to retract muscles in spinal surgery?",
+    "options": [
+      "Deaver retractor",
+      "Meyerding retractor",
+      "Heaney vaginal retractor",
+      "Senn retractor"
+    ],
+    "answer": 1,
+    "explanation": "Spine set: Cobb elevators, Meyerding, Taylor, Kerrison and pituitary rongeurs.",
+    "optionRationales": [
+      "Incorrect: A Deaver is abdominal.",
+      "Correct: The Meyerding has a blade with teeth at the end to hold paraspinal muscles.",
+      "Incorrect: A Heaney is a vaginal retractor.",
+      "Incorrect: A Senn is small, for superficial layers."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery"
+  },
+  {
+    "id": "INT-Q-0785",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "Which right-angled retractor is used to retract the vaginal wall during a vaginal hysterectomy?",
+    "options": [
+      "Meyerding retractor",
+      "Heaney retractor",
+      "Senn retractor",
+      "Richardson retractor"
+    ],
+    "answer": 1,
+    "explanation": "Vaginal set: weighted speculum, Heaney retractors, Heaney clamps and needle holder.",
+    "optionRationales": [
+      "Incorrect: A Meyerding is a spinal retractor.",
+      "Correct: The Heaney is a right-angled vaginal retractor.",
+      "Incorrect: A Senn is too small.",
+      "Incorrect: A Richardson is an abdominal retractor."
+    ],
+    "reference": "Fuller – Surgical Technology, gynecologic surgery"
+  },
+  {
+    "id": "INT-Q-0786",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 3,
+    "stem": "Which tapered cervical dilators are designed to dilate more gradually than blunt-ended Hegar dilators?",
+    "options": [
+      "Maloney bougies",
+      "Bakes dilators",
+      "Pratt dilators",
+      "Van Buren sounds"
+    ],
+    "answer": 2,
+    "explanation": "Dilators: Hegar and Pratt (cervix), Van Buren (urethra), Bakes (bile duct), Maloney (esophagus).",
+    "optionRationales": [
+      "Incorrect: Maloney bougies dilate the esophagus.",
+      "Incorrect: Bakes dilators are for the bile duct.",
+      "Correct: Pratt dilators have a long taper that dilates the cervix gradually.",
+      "Incorrect: Van Buren sounds dilate the urethra."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0787",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "Which curved metal instruments are used to dilate the male urethra?",
+    "options": [
+      "Van Buren sounds",
+      "Bakes bile duct dilators",
+      "Bowman probes",
+      "Hegar dilators"
+    ],
+    "answer": 0,
+    "explanation": "Van Buren sounds: male urethral dilation.",
+    "optionRationales": [
+      "Correct: Van Buren sounds are curved to follow the male urethra.",
+      "Incorrect: Bakes dilators are for the bile duct.",
+      "Incorrect: Bowman probes are for the tear duct.",
+      "Incorrect: Hegar dilators are for the cervix."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery"
+  },
+  {
+    "id": "INT-Q-0788",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "Which weighted, tapered dilators are used to dilate the esophagus?",
+    "options": [
+      "Hegar dilators",
+      "Van Buren sounds",
+      "Pratt dilators",
+      "Maloney bougies"
+    ],
+    "answer": 3,
+    "explanation": "Esophageal dilators: Maloney (tapered, weighted), Savary (over a guidewire).",
+    "optionRationales": [
+      "Incorrect: Hegar dilators are cervical.",
+      "Incorrect: Van Buren sounds are urethral.",
+      "Incorrect: Pratt dilators are cervical.",
+      "Correct: Maloney bougies are mercury- or tungsten-weighted esophageal dilators, also used to size a fundoplication."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0789",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 3,
+    "stem": "Which fine probes are used to probe and dilate the tear duct (lacrimal system)?",
+    "options": [
+      "Bakes dilators",
+      "Bowman probes",
+      "Hegar dilators",
+      "Fistula probes"
+    ],
+    "answer": 1,
+    "explanation": "Bowman probes are used to probe and dilate the lacrimal (tear) duct.",
+    "optionRationales": [
+      "Incorrect: Bakes dilators are for the bile duct.",
+      "Correct: Bowman lacrimal probes are fine, double-ended probes for the tear duct.",
+      "Incorrect: Hegar dilators are cervical.",
+      "Incorrect: Fistula probes trace anal tracts."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic surgery"
+  },
+  {
+    "id": "INT-Q-0790",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "The surgeon wants to look into the nose to place pledgets. Which instrument opens the nostril?",
+    "options": [
+      "Crowe-Davis gag",
+      "Lid speculum",
+      "Graves vaginal speculum",
+      "Vienna nasal speculum"
+    ],
+    "answer": 3,
+    "explanation": "Specula match the opening: nasal, vaginal, ear, lid.",
+    "optionRationales": [
+      "Incorrect: A Crowe-Davis opens the mouth.",
+      "Incorrect: A lid speculum opens the eyelids.",
+      "Incorrect: A Graves speculum is vaginal.",
+      "Correct: A nasal speculum (e.g. Vienna or Killian) spreads the nostril."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery"
+  },
+  {
+    "id": "INT-Q-0791",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 1,
+    "stem": "Which bivalve speculum is used to see the cervix?",
+    "options": [
+      "Graves speculum",
+      "Lid speculum",
+      "Vienna speculum",
+      "Hill-Ferguson"
+    ],
+    "answer": 0,
+    "explanation": "Graves (or Pederson) bivalve speculum for vaginal exposure.",
+    "optionRationales": [
+      "Correct: The Graves is a bivalve vaginal speculum.",
+      "Incorrect: A lid speculum is for the eye.",
+      "Incorrect: Vienna is nasal.",
+      "Incorrect: Hill-Ferguson is an anal retractor."
+    ],
+    "reference": "Fuller – Surgical Technology, gynecologic surgery"
+  },
+  {
+    "id": "INT-Q-0792",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 1,
+    "stem": "Which instrument holds the eyelids open during eye surgery?",
+    "options": [
+      "Lid speculum",
+      "Bowman probe",
+      "Castroviejo holder",
+      "Iris scissors"
+    ],
+    "answer": 0,
+    "explanation": "Eye surgery: lid speculum, fine forceps, Castroviejo needle holder.",
+    "optionRationales": [
+      "Correct: A lid speculum keeps the eyelids apart.",
+      "Incorrect: A Bowman probe is for the tear duct.",
+      "Incorrect: A Castroviejo holds fine needles.",
+      "Incorrect: Iris scissors cut tissue."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic surgery"
+  },
+  {
+    "id": "INT-Q-0793",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "Which instrument is used to drive a bone graft or implant firmly into place?",
+    "options": [
+      "Bone tamp (impactor)",
+      "Bone rasp (file)",
+      "Screw depth gauge",
+      "Bone hook"
+    ],
+    "answer": 0,
+    "explanation": "Impactors (tamps) seat graft and implants.",
+    "optionRationales": [
+      "Correct: A tamp or impactor is struck with a mallet to seat graft or implants.",
+      "Incorrect: A rasp smooths bone.",
+      "Incorrect: A depth gauge measures.",
+      "Incorrect: A hook pulls bone."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic instrumentation"
+  },
+  {
+    "id": "INT-Q-0794",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "Which smooth pin is larger in diameter than a Kirschner wire and is used for skeletal traction or fixation?",
+    "options": [
+      "Bone awl",
+      "Steinmann pin",
+      "Cerclage wire",
+      "Rush rod"
+    ],
+    "answer": 1,
+    "explanation": "K-wires are thin; Steinmann pins are larger. Both are inserted with a power driver.",
+    "optionRationales": [
+      "Incorrect: An awl makes a starter hole.",
+      "Correct: Steinmann pins are larger smooth pins used for traction and fixation.",
+      "Incorrect: Cerclage wire goes around bone.",
+      "Incorrect: A Rush rod is an intramedullary rod."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic instrumentation"
+  },
+  {
+    "id": "INT-Q-0795",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 3,
+    "stem": "During a lumbar discectomy, which instrument gently holds the nerve root aside?",
+    "options": [
+      "A nerve root retractor",
+      "A Hohmann retractor",
+      "A small Gelpi retractor",
+      "A Cobb elevator"
+    ],
+    "answer": 0,
+    "explanation": "Nerve root retractors protect the root during discectomy.",
+    "optionRationales": [
+      "Correct: A nerve root retractor (e.g. Love or Sachs) protects the root while the disc is removed.",
+      "Incorrect: A Hohmann levers around bone.",
+      "Incorrect: A Gelpi has sharp points.",
+      "Incorrect: A Cobb strips muscle."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery"
+  },
+  {
+    "id": "INT-Q-0796",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "After a median sternotomy, which instrument spreads the sternal edges apart?",
+    "options": [
+      "A Gelpi retractor",
+      "A sternal retractor",
+      "A rib shear",
+      "A Bailey approximator"
+    ],
+    "answer": 1,
+    "explanation": "Sternotomy: sternal saw, bone wax, sternal retractor.",
+    "optionRationales": [
+      "Incorrect: A Gelpi is too small and sharp.",
+      "Correct: A sternal retractor holds the split sternum open.",
+      "Incorrect: A rib shear cuts rib.",
+      "Incorrect: A Bailey brings ribs together."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery"
+  },
+  {
+    "id": "INT-Q-0797",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 3,
+    "stem": "During a CABG, which instrument makes a round hole in the aorta for the vein graft?",
+    "options": [
+      "Satinsky clamp",
+      "Potts scissors",
+      "Aortic punch",
+      "Bulldog clamp"
+    ],
+    "answer": 2,
+    "explanation": "Proximal graft: partial clamp (Satinsky) or device, aortic punch, then anastomosis.",
+    "optionRationales": [
+      "Incorrect: A Satinsky partly clamps the aorta while the punch is used.",
+      "Incorrect: Potts scissors extend an arteriotomy but don’t cut round holes.",
+      "Correct: The aortic punch cuts a neat circular hole for the proximal anastomosis.",
+      "Incorrect: A bulldog occludes small vessels."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery"
+  },
+  {
+    "id": "INT-Q-0798",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "Which instrument is used to retract the liver in laparoscopic upper abdominal surgery?",
+    "options": [
+      "A fan (or Nathanson) liver retractor",
+      "A claw extraction grasper",
+      "A suction-irrigator wand and tip",
+      "A curved Maryland dissector"
+    ],
+    "answer": 0,
+    "explanation": "Lap upper-GI: liver retractor, atraumatic graspers, energy device.",
+    "optionRationales": [
+      "Correct: A fan or Nathanson retractor holds the liver up to expose the hiatus or stomach.",
+      "Incorrect: A claw grasper extracts tissue.",
+      "Incorrect: A suction-irrigator removes fluid.",
+      "Incorrect: A Maryland dissects."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0799",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "Which very fine, straight forceps are used for microvascular anastomosis under the microscope?",
+    "options": [
+      "Jeweler’s forceps",
+      "Ferris-Smith forceps",
+      "Russian forceps",
+      "Sponge forceps"
+    ],
+    "answer": 0,
+    "explanation": "Microsurgery: jeweler’s forceps, Castroviejo holder, micro scissors.",
+    "optionRationales": [
+      "Correct: Jeweler’s (micro) forceps have tiny tips to handle fine suture and vessels.",
+      "Incorrect: Ferris-Smiths are heavy.",
+      "Incorrect: Russian forceps are broad.",
+      "Incorrect: Sponge forceps hold sponges."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0800",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 2,
+    "stem": "Which instrument is used to scrape adenoid tissue from the nasopharynx?",
+    "options": [
+      "Iris scissors",
+      "Bowman probe",
+      "Tonsil wire snare",
+      "Adenoid curette"
+    ],
+    "answer": 3,
+    "explanation": "Adenoidectomy: mouth gag, adenoid curette (or suction cautery), packs for hemostasis.",
+    "optionRationales": [
+      "Incorrect: Iris scissors aren’t used for adenoids.",
+      "Incorrect: A Bowman probe is for the tear duct.",
+      "Incorrect: A tonsil snare removes tonsils.",
+      "Correct: The adenoid curette has a basket-shaped blade to scrape the adenoids."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery"
+  },
+  {
+    "id": "INT-Q-0801",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 3,
+    "stem": "Which instrument takes a punch biopsy of the cervix?",
+    "options": [
+      "Single-tooth tenaculum",
+      "Tischler biopsy forceps",
+      "Uterine sound",
+      "Pratt dilator"
+    ],
+    "answer": 1,
+    "explanation": "Cervical biopsy: Tischler punch, endocervical curette (Kevorkian).",
+    "optionRationales": [
+      "Incorrect: A tenaculum steadies the cervix.",
+      "Correct: Tischler forceps have cutting jaws to take a small cervical biopsy.",
+      "Incorrect: A sound measures the uterus.",
+      "Incorrect: A Pratt dilates the cervix."
+    ],
+    "reference": "Fuller – Surgical Technology, gynecologic surgery"
+  },
+  {
+    "id": "INT-Q-0802",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 1,
+    "stem": "In which instrument category does a needle holder belong?",
+    "options": [
+      "Dilating",
+      "Retracting",
+      "Suturing",
+      "Cutting"
+    ],
+    "answer": 2,
+    "explanation": "Instrument categories: cutting, grasping/holding, clamping, retracting, suturing, suctioning, dilating/probing, measuring.",
+    "optionRationales": [
+      "Incorrect: Dilators enlarge openings.",
+      "Incorrect: Retractors expose the site.",
+      "Correct: Needle holders are suturing instruments.",
+      "Incorrect: Cutting instruments include scissors and blades."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0803",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 1,
+    "stem": "A Kelly hemostat belongs to which category of instrument?",
+    "options": [
+      "Cutting and dissecting",
+      "Suctioning",
+      "Measuring",
+      "Clamping and occluding"
+    ],
+    "answer": 3,
+    "explanation": "Hemostats are clamping/occluding instruments.",
+    "optionRationales": [
+      "Incorrect: Scissors and knives are cutting.",
+      "Incorrect: Suction tips are suctioning.",
+      "Incorrect: Rulers and depth gauges measure.",
+      "Correct: Hemostats clamp and occlude vessels."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0804",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 1,
+    "stem": "Which part of a hemostat joins the two halves and acts as the pivot?",
+    "options": [
+      "The jaw serrations",
+      "The ratchet",
+      "The box lock",
+      "The ring handle"
+    ],
+    "answer": 2,
+    "explanation": "Hemostat parts: jaws, box lock, shanks, ratchet, ring handles.",
+    "optionRationales": [
+      "Incorrect: Serrations are on the jaws.",
+      "Incorrect: The ratchet locks the handles closed.",
+      "Correct: The box lock is the joint where the shanks cross.",
+      "Incorrect: Rings are the finger holes."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0805",
+    "category": "intraop",
+    "subtopic": "I.B.9",
+    "difficulty": 1,
+    "stem": "What is the purpose of the ratchet on a hemostat?",
+    "options": [
+      "To show the size of the instrument",
+      "To make the jaws cut through the tissue",
+      "To keep the box lock from rusting",
+      "To lock the jaws closed at set pressures"
+    ],
+    "answer": 3,
+    "explanation": "The ratchet locks the jaws; instruments are stored and sterilized unlatched or on the first ratchet.",
+    "optionRationales": [
+      "Incorrect: Size isn’t shown by the ratchet.",
+      "Incorrect: Hemostats clamp; they don’t cut.",
+      "Incorrect: Rust prevention isn’t its job.",
+      "Correct: The ratchet holds the clamp closed at different degrees of pressure."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
   }
 ]
