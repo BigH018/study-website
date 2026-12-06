@@ -14078,5 +14078,1545 @@
       "Incorrect: Leaving the room is too late."
     ],
     "reference": "AORN Guidelines, prevention of retained surgical items"
+  },
+  {
+    "id": "INT-Q-0616",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "During a laparoscopic totally extraperitoneal (TEP) inguinal hernia repair, what device is used to create the working space before the mesh is placed?",
+    "options": [
+      "A self-retaining Weitlaner in the groin incision",
+      "A balloon dissector in the preperitoneal space",
+      "A Veress needle placed in the peritoneal cavity",
+      "A Deaver retractor through the umbilical port"
+    ],
+    "answer": 1,
+    "explanation": "TEP hernia repair: balloon dissection of the preperitoneal space, then CO₂ to keep it open, then mesh.",
+    "optionRationales": [
+      "Incorrect: There is no open groin incision for a Weitlaner in TEP.",
+      "Correct: In TEP the balloon dissector opens the preperitoneal plane without entering the peritoneal cavity.",
+      "Incorrect: TEP stays outside the peritoneum, so the cavity isn’t insufflated with a Veress needle.",
+      "Incorrect: A Deaver is an open hand-held retractor, not a laparoscopic space maker."
+    ],
+    "reference": "Fuller – Surgical Technology, hernia repair"
+  },
+  {
+    "id": "INT-Q-0617",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "During a laparoscopic Nissen fundoplication, the anesthesia provider is asked to pass an esophageal bougie. Why?",
+    "options": [
+      "To drain the stomach before the ports go in",
+      "To measure the acid in the lower esophagus",
+      "To size the wrap so it isn’t made too tight",
+      "To give contrast for an x-ray of the hiatus"
+    ],
+    "answer": 2,
+    "explanation": "Nissen: hiatal dissection → crural closure → fundus wrapped around the esophagus over a bougie to avoid a tight wrap.",
+    "optionRationales": [
+      "Incorrect: Stomach decompression is done with an orogastric tube, earlier.",
+      "Incorrect: pH testing is a separate preoperative study.",
+      "Correct: A bougie in the esophagus calibrates the wrap and hiatal closure so the patient can still swallow.",
+      "Incorrect: The bougie isn’t used to give contrast."
+    ],
+    "reference": "Fuller – Surgical Technology, gastrointestinal surgery"
+  },
+  {
+    "id": "INT-Q-0618",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 3,
+    "stem": "A laparoscopic sleeve gastrectomy staple line has been completed. What is often done next to check it?",
+    "options": [
+      "A cholangiogram through the cystic duct to check the bile ducts",
+      "A frozen section of the staple line sent to pathology",
+      "A pulsatile lavage of the staple line with antibiotic irrigation",
+      "A leak test with air or methylene blue through an orogastric tube"
+    ],
+    "answer": 3,
+    "explanation": "Sleeve gastrectomy: stapled along a bougie, then leak-tested (air under saline or methylene blue).",
+    "optionRationales": [
+      "Incorrect: A cholangiogram studies the bile ducts, not the stomach.",
+      "Incorrect: Frozen section checks tissue, not leaks.",
+      "Incorrect: Pulsatile lavage is used in orthopedics, not to check staple lines.",
+      "Correct: Air (under saline) or dye is introduced into the sleeve to look for a staple-line leak."
+    ],
+    "reference": "Fuller – Surgical Technology, bariatric surgery"
+  },
+  {
+    "id": "INT-Q-0619",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "After the breast tissue is removed during a mastectomy, what is usually placed before the skin is closed?",
+    "options": [
+      "A nasogastric tube to decompress the stomach",
+      "Closed-suction drains, brought out through stab wounds",
+      "A Penrose drain sutured to the edge of the incision",
+      "A chest tube connected to a water-seal drainage unit"
+    ],
+    "answer": 1,
+    "explanation": "Mastectomy: flaps raised, specimen oriented and sent, closed-suction drains placed, then closure.",
+    "optionRationales": [
+      "Incorrect: An NG tube isn’t needed for a mastectomy.",
+      "Correct: Closed-suction drains (e.g. Jackson-Pratt) under the flaps remove fluid and help prevent seroma.",
+      "Incorrect: A passive Penrose drain isn’t the usual choice under large flaps.",
+      "Incorrect: The pleura isn’t entered, so no chest tube is needed."
+    ],
+    "reference": "Fuller – Surgical Technology, breast surgery"
+  },
+  {
+    "id": "INT-Q-0620",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 3,
+    "stem": "In a low anterior resection using an end-to-end anastomosis (EEA) stapler, where is the anvil placed?",
+    "options": [
+      "In the rectal stump, passed up through the anus first",
+      "On the stapler body, before it is passed through the anus",
+      "In the proximal colon, tied in with a purse-string suture",
+      "In the small bowel, secured with a running suture line"
+    ],
+    "answer": 2,
+    "explanation": "LAR with EEA: anvil purse-stringed into the proximal colon, stapler passed transanally, the two mated and fired, then donuts checked.",
+    "optionRationales": [
+      "Incorrect: The stapler body, not the anvil, goes through the anus into the rectal stump.",
+      "Incorrect: The anvil is separated from the body and placed in the colon before joining them.",
+      "Correct: The anvil is secured in the end of the proximal colon with a purse-string; the stapler body is passed transanally and joined to it.",
+      "Incorrect: The anastomosis is colon to rectum, not small bowel."
+    ],
+    "reference": "Fuller – Surgical Technology, colorectal surgery"
+  },
+  {
+    "id": "INT-Q-0621",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 3,
+    "stem": "After a colorectal anastomosis low in the pelvis, the pelvis is filled with saline and air is introduced through a proctoscope. What is being tested?",
+    "options": [
+      "Whether the bladder was entered during the resection",
+      "Whether the ureters were injured during dissection",
+      "Whether the stapler fired the right number of rows",
+      "Whether the anastomosis leaks, shown by bubbles"
+    ],
+    "answer": 3,
+    "explanation": "Air leak test: saline in the pelvis, air through the rectum, bubbles mean a leak.",
+    "optionRationales": [
+      "Incorrect: Bladder injury is tested differently, e.g. by filling the bladder.",
+      "Incorrect: Ureter injury isn’t tested by rectal air.",
+      "Incorrect: Staple rows are checked by the tissue donuts, not by air.",
+      "Correct: Bubbles in the saline show an air leak at the anastomosis, which is then repaired."
+    ],
+    "reference": "Fuller – Surgical Technology, colorectal surgery"
+  },
+  {
+    "id": "INT-Q-0622",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 3,
+    "stem": "During a parathyroidectomy, after the suspected adenoma is removed, why is blood drawn about 10 minutes later?",
+    "options": [
+      "To check that the thyroid hormone level is unchanged",
+      "To check the hemoglobin for unseen blood loss",
+      "To check that the serum calcium has fallen below normal",
+      "To check that the parathyroid hormone level has dropped"
+    ],
+    "answer": 3,
+    "explanation": "Intraoperative PTH: drawn before and about 10 minutes after excision to confirm cure.",
+    "optionRationales": [
+      "Incorrect: Thyroid hormone isn’t the marker for this surgery.",
+      "Incorrect: Hemoglobin isn’t the purpose of this timed draw.",
+      "Incorrect: Calcium falls more slowly and isn’t the intraoperative test.",
+      "Correct: A fall in intraoperative PTH (usually by more than half) confirms the overactive gland was removed."
+    ],
+    "reference": "Fuller – Surgical Technology, endocrine surgery"
+  },
+  {
+    "id": "INT-Q-0623",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "During a laparoscopic appendectomy, how is the appendix usually removed from the abdomen after it is divided?",
+    "options": [
+      "Pulled bare through the smallest 5 mm port site",
+      "Left in place until the end, then grasped",
+      "In a specimen retrieval bag through a port site",
+      "Morcellated into small pieces inside the abdomen"
+    ],
+    "answer": 2,
+    "explanation": "Lap appendectomy: base divided with stapler or endoloops, specimen removed in a bag.",
+    "optionRationales": [
+      "Incorrect: Pulling an inflamed appendix bare through a small port risks rupture and wound infection.",
+      "Incorrect: It is removed once divided, in a bag.",
+      "Correct: A retrieval bag prevents contamination of the port site and loss of tissue.",
+      "Incorrect: An appendix is not morcellated."
+    ],
+    "reference": "Fuller – Surgical Technology, appendectomy"
+  },
+  {
+    "id": "INT-Q-0624",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "Before a total laparoscopic hysterectomy starts, what is usually placed through the vagina?",
+    "options": [
+      "A Foley catheter in the cervix",
+      "A uterine manipulator",
+      "A tenaculum left on the vaginal wall",
+      "A weighted vaginal speculum for the case"
+    ],
+    "answer": 1,
+    "explanation": "Lap hysterectomy: bladder catheter and uterine manipulator first, then ports.",
+    "optionRationales": [
+      "Incorrect: The Foley goes in the bladder, not the cervix.",
+      "Correct: The uterine manipulator lets the uterus be moved and outlines the vaginal fornices for the colpotomy.",
+      "Incorrect: A tenaculum grasps the cervix briefly to place the manipulator; it isn’t left on the vaginal wall.",
+      "Incorrect: A weighted speculum is used for vaginal procedures, not left during a lap hysterectomy."
+    ],
+    "reference": "Fuller – Surgical Technology, gynecologic surgery"
+  },
+  {
+    "id": "INT-Q-0625",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 1,
+    "stem": "During a hysteroscopy, what must be done before the hysteroscope can be inserted?",
+    "options": [
+      "The abdomen is insufflated",
+      "The bladder is distended",
+      "The cervix is dilated",
+      "The uterus is incised"
+    ],
+    "answer": 2,
+    "explanation": "Hysteroscopy: speculum, tenaculum, cervical dilation, then the scope with distension fluid.",
+    "optionRationales": [
+      "Incorrect: Hysteroscopy is done through the cervix, not the abdomen.",
+      "Incorrect: The bladder isn’t filled for hysteroscopy.",
+      "Correct: The cervix is dilated with graduated dilators to fit the hysteroscope sheath.",
+      "Incorrect: No incision is made in the uterus."
+    ],
+    "reference": "Fuller – Surgical Technology, gynecologic surgery"
+  },
+  {
+    "id": "INT-Q-0626",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 1,
+    "stem": "Which retractor is placed in the vagina at the start of a vaginal hysterectomy?",
+    "options": [
+      "A weighted (Auvard) speculum",
+      "A Gelpi retractor",
+      "A Finochietto rib retractor",
+      "A Balfour retractor"
+    ],
+    "answer": 0,
+    "explanation": "Vaginal surgery: lithotomy, weighted speculum, tenaculum on the cervix.",
+    "optionRationales": [
+      "Correct: The weighted speculum sits in the posterior vagina and holds it open without a hand.",
+      "Incorrect: A Gelpi is used in small, deep wounds, not to open the vagina.",
+      "Incorrect: A Finochietto is a rib spreader.",
+      "Incorrect: A Balfour is an abdominal retractor."
+    ],
+    "reference": "Fuller – Surgical Technology, gynecologic surgery"
+  },
+  {
+    "id": "INT-Q-0627",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 1,
+    "stem": "At a cesarean section, the baby has been delivered and the cord clamped and cut. What is delivered next?",
+    "options": [
+      "The ovaries",
+      "The placenta",
+      "The bladder flap",
+      "The fundus"
+    ],
+    "answer": 1,
+    "explanation": "C-section: baby → cord → placenta → uterine closure.",
+    "optionRationales": [
+      "Incorrect: The ovaries aren’t removed.",
+      "Correct: The placenta is delivered after the baby, then the uterus is checked and closed.",
+      "Incorrect: The bladder flap is created before the uterine incision.",
+      "Incorrect: The fundus is part of the uterus, not delivered."
+    ],
+    "reference": "Fuller – Surgical Technology, obstetric surgery"
+  },
+  {
+    "id": "INT-Q-0628",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "During an intramedullary nailing of a femur fracture, the guide wire has been passed across the fracture. What usually comes next?",
+    "options": [
+      "Reaming the canal over the guide wire",
+      "Inserting the distal locking screws",
+      "Closing the fascia over the entry site",
+      "Applying a plate along the shaft"
+    ],
+    "answer": 0,
+    "explanation": "IM nailing: entry → guide wire → ream → measure → nail → proximal and distal locking screws.",
+    "optionRationales": [
+      "Correct: The canal is reamed in sequence over the guide wire to the size needed for the nail.",
+      "Incorrect: Locking screws go in after the nail is placed.",
+      "Incorrect: Closure comes at the end.",
+      "Incorrect: An IM nail is used instead of a plate."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-0629",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 3,
+    "stem": "How are the distal locking screws of an intramedullary nail usually placed?",
+    "options": [
+      "By feel, using a probe to find each hole through the skin",
+      "Through the proximal jig, which lines up with every distal hole",
+      "Freehand, using fluoroscopy to line up the holes as perfect circles",
+      "Under direct vision, through a long open incision on the thigh"
+    ],
+    "answer": 2,
+    "explanation": "Distal locking: perfect-circle technique under fluoroscopy.",
+    "optionRationales": [
+      "Incorrect: Placing the screws by feel isn’t reliable.",
+      "Incorrect: A proximal jig usually doesn’t reach distal holes accurately, because the nail can bend.",
+      "Correct: The C-arm is aligned until the nail’s holes appear as perfect circles; then the drill is placed freehand.",
+      "Incorrect: A long open incision defeats the purpose of nailing."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-0630",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "During an arthroscopic rotator cuff repair, what is placed in the bone to reattach the tendon?",
+    "options": [
+      "Suture anchors",
+      "An intramedullary nail",
+      "Kirschner wires",
+      "Cortical screws with washers"
+    ],
+    "answer": 0,
+    "explanation": "Rotator cuff repair: debride, prepare the footprint, place suture anchors, pass and tie sutures.",
+    "optionRationales": [
+      "Correct: Suture anchors are inserted into the humeral head; their sutures are passed through the tendon and tied.",
+      "Incorrect: An IM nail treats long-bone fractures.",
+      "Incorrect: K-wires don’t hold a tendon to bone.",
+      "Incorrect: Screws with washers are not the usual arthroscopic cuff repair."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-0631",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 3,
+    "stem": "During a below-knee amputation, how is the fibula usually cut compared with the tibia?",
+    "options": [
+      "At exactly the same level as the tibia",
+      "A little shorter than the tibia",
+      "A little longer than the tibia",
+      "It is left uncut and kept whole"
+    ],
+    "answer": 1,
+    "explanation": "BKA: tibia cut and beveled anteriorly, fibula cut slightly shorter, posterior myocutaneous flap closed over the end.",
+    "optionRationales": [
+      "Incorrect: Cutting at the same level leaves a fibular prominence.",
+      "Correct: The fibula is cut 1–2 cm shorter so it doesn’t form a painful prominence at the end of the stump.",
+      "Incorrect: A longer fibula would press on the stump end.",
+      "Incorrect: The fibula is divided with the tibia in a BKA."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-0632",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "During a ventriculoperitoneal shunt, the cranial end is in place. How is the tubing brought to the abdomen?",
+    "options": [
+      "Through a separate incision every few centimeters",
+      "Through a subcutaneous tunnel made with a shunt passer",
+      "Through the jugular vein using a guide wire and sheath",
+      "Through the spinal canal using a lumbar needle"
+    ],
+    "answer": 1,
+    "explanation": "VP shunt: burr hole and ventricular catheter, valve, subcutaneous tunneling, peritoneal end placed.",
+    "optionRationales": [
+      "Incorrect: Small incisions every few cm aren’t needed with a tunneler.",
+      "Correct: A long tunneling device passes the catheter under the skin from the head to the abdomen.",
+      "Incorrect: A VP shunt doesn’t run through the vein; that would be a different shunt.",
+      "Incorrect: The catheter isn’t passed through the spinal canal."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery"
+  },
+  {
+    "id": "INT-Q-0633",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "In an anterior cervical discectomy and fusion (ACDF), the disc has been removed. What usually follows?",
+    "options": [
+      "The facet joints are fused through a posterior midline incision",
+      "A bone flap is replaced and fixed with small titanium plates",
+      "The lamina is removed, then the dura is opened and inspected",
+      "An interbody graft or cage is placed, then an anterior plate"
+    ],
+    "answer": 3,
+    "explanation": "ACDF: anterior neck approach, retraction, discectomy, graft or cage, anterior plate.",
+    "optionRationales": [
+      "Incorrect: ACDF is done from the front, not posteriorly.",
+      "Incorrect: Bone flaps belong to craniotomy.",
+      "Incorrect: Laminectomy is a posterior procedure, not part of ACDF.",
+      "Correct: The disc space is filled with a graft or cage, then a plate is fixed across the level."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery"
+  },
+  {
+    "id": "INT-Q-0634",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "In a phacoemulsification cataract surgery, the nucleus and cortex have been removed. What is the next step?",
+    "options": [
+      "Viscoelastic is placed, then the intraocular lens goes in the capsular bag",
+      "The cornea is removed and a donor cornea is sewn into the opening with fine nylon",
+      "The capsular bag is removed and the incision is sutured",
+      "The vitreous is removed and the eye is filled with silicone oil instead"
+    ],
+    "answer": 0,
+    "explanation": "Phaco: incision → capsulorhexis → phaco of the nucleus → I/A of cortex → viscoelastic → IOL → remove viscoelastic.",
+    "optionRationales": [
+      "Correct: Viscoelastic keeps the space open while the folded IOL is injected into the capsular bag.",
+      "Incorrect: Corneal replacement is a keratoplasty, not cataract surgery.",
+      "Incorrect: The capsular bag is kept to hold the IOL.",
+      "Incorrect: Vitrectomy isn’t part of routine phaco."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic surgery"
+  },
+  {
+    "id": "INT-Q-0635",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "Before functional endoscopic sinus surgery begins, what is usually placed in the nose?",
+    "options": [
+      "Nasal packing soaked in antibiotic ointment for drainage",
+      "A Foley catheter in each nostril to tamponade bleeding",
+      "Pledgets soaked in a vasoconstrictor such as oxymetazoline",
+      "Silicone splints sewn to the septum with fine suture"
+    ],
+    "answer": 2,
+    "explanation": "FESS: decongest with vasoconstrictor pledgets (counted), then endoscopic surgery.",
+    "optionRationales": [
+      "Incorrect: Packing is placed, if at all, at the end.",
+      "Incorrect: Foley tamponade is for severe posterior epistaxis, not FESS setup.",
+      "Correct: Vasoconstrictor pledgets shrink the mucosa and reduce bleeding before the endoscope goes in.",
+      "Incorrect: Splints are placed at the end of septal work."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery"
+  },
+  {
+    "id": "INT-Q-0636",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "During a parotidectomy, what equipment helps the surgeon find and protect the facial nerve?",
+    "options": [
+      "A gamma probe in a sterile cover",
+      "A Doppler probe in a long sterile sleeve",
+      "A fiberoptic headlight worn by the scrub",
+      "A nerve monitor with a stimulator probe"
+    ],
+    "answer": 3,
+    "explanation": "Parotidectomy: facial nerve monitoring and careful dissection of the nerve branches.",
+    "optionRationales": [
+      "Incorrect: A gamma probe finds radioactive nodes.",
+      "Incorrect: A Doppler finds blood flow, not nerves.",
+      "Incorrect: A headlight improves lighting but doesn’t locate the nerve.",
+      "Correct: Facial nerve monitoring with a stimulator helps identify and preserve the nerve branches."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery"
+  },
+  {
+    "id": "INT-Q-0637",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 3,
+    "stem": "In an in-situ saphenous vein femoral-popliteal bypass, the vein stays in its bed. Which instrument is needed to make blood flow the right way through it?",
+    "options": [
+      "A tunneler to pass the vein to the knee",
+      "An endarterectomy spatula for plaque",
+      "A Fogarty catheter to remove clots",
+      "A valvulotome to cut the vein valves"
+    ],
+    "answer": 3,
+    "explanation": "In-situ bypass: vein left in place, valves cut with a valvulotome, branches ligated; a reversed graft doesn’t need valve lysis.",
+    "optionRationales": [
+      "Incorrect: The vein isn’t tunneled in an in-situ bypass; it stays in place.",
+      "Incorrect: An endarterectomy spatula removes plaque from an artery.",
+      "Incorrect: A Fogarty catheter removes emboli or clots.",
+      "Correct: In situ, the vein isn’t reversed, so its valves must be disrupted with a valvulotome."
+    ],
+    "reference": "Fuller – Surgical Technology, peripheral vascular surgery"
+  },
+  {
+    "id": "INT-Q-0638",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "In a radiocephalic arteriovenous fistula for dialysis access, what is joined to what?",
+    "options": [
+      "The radial artery to the ulnar artery",
+      "The basilic vein to the cephalic vein",
+      "A synthetic graft to the radial nerve",
+      "The cephalic vein to the radial artery"
+    ],
+    "answer": 3,
+    "explanation": "AV fistula: vein-to-artery anastomosis with fine monofilament (e.g. 6-0 or 7-0 polypropylene).",
+    "optionRationales": [
+      "Incorrect: Joining two arteries doesn’t make dialysis access.",
+      "Incorrect: Vein to vein doesn’t create arterial flow.",
+      "Incorrect: Grafts are never joined to nerves.",
+      "Correct: The cephalic vein is sewn to the radial artery at the wrist so the vein enlarges for dialysis."
+    ],
+    "reference": "Fuller – Surgical Technology, peripheral vascular surgery"
+  },
+  {
+    "id": "INT-Q-0639",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "Near the end of a CABG, the patient is off bypass and the cannulas are out. What drug is given to reverse the heparin?",
+    "options": [
+      "Desmopressin",
+      "Aminocaproic acid",
+      "Vitamin K",
+      "Protamine sulfate"
+    ],
+    "answer": 3,
+    "explanation": "Off bypass: decannulate, give protamine to reverse heparin, then hemostasis, chest tubes and pacing wires.",
+    "optionRationales": [
+      "Incorrect: Desmopressin helps platelet function, not heparin reversal.",
+      "Incorrect: Aminocaproic acid is an antifibrinolytic, not a heparin reversal.",
+      "Incorrect: Vitamin K reverses warfarin, slowly.",
+      "Correct: Protamine binds and neutralizes heparin after bypass."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery"
+  },
+  {
+    "id": "INT-Q-0640",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "For a VATS lobectomy, what does anesthesia use so the lung on the operative side can be collapsed?",
+    "options": [
+      "A laryngeal mask airway (LMA)",
+      "A double-lumen endotracheal tube",
+      "A nasal cannula with high flow",
+      "A standard single-lumen tube only"
+    ],
+    "answer": 1,
+    "explanation": "Thoracic surgery: one-lung ventilation via a double-lumen tube or bronchial blocker.",
+    "optionRationales": [
+      "Incorrect: An LMA can’t isolate one lung.",
+      "Correct: A double-lumen tube allows one-lung ventilation so the operative lung can deflate.",
+      "Incorrect: A nasal cannula doesn’t secure the airway or isolate a lung.",
+      "Incorrect: A single-lumen tube alone ventilates both lungs."
+    ],
+    "reference": "Fuller – Surgical Technology, thoracic surgery"
+  },
+  {
+    "id": "INT-Q-0641",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "At the end of a posterolateral thoracotomy, which instrument brings the ribs together for closure?",
+    "options": [
+      "A Finochietto rib spreader",
+      "A Doyen rib raspatory",
+      "A Bailey rib approximator",
+      "A Bethune rib shear"
+    ],
+    "answer": 2,
+    "explanation": "Thoracotomy closure: chest tubes, rib approximator, pericostal sutures, muscle layers, skin.",
+    "optionRationales": [
+      "Incorrect: A Finochietto spreads ribs apart.",
+      "Incorrect: A Doyen raspatory strips periosteum from the rib.",
+      "Correct: The Bailey approximator pulls the ribs together while pericostal sutures are tied.",
+      "Incorrect: A Bethune shear cuts rib."
+    ],
+    "reference": "Fuller – Surgical Technology, thoracic surgery"
+  },
+  {
+    "id": "INT-Q-0642",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "During a transurethral resection of the prostate (TURP), how are the resected chips removed from the bladder?",
+    "options": [
+      "With an Ellik evacuator",
+      "With a pituitary rongeur",
+      "With a Randall stone forceps",
+      "With a ureteral basket"
+    ],
+    "answer": 0,
+    "explanation": "TURP: resect with the loop, evacuate chips with an Ellik, then place a three-way Foley for irrigation.",
+    "optionRationales": [
+      "Correct: The Ellik evacuator flushes and collects the chips through the resectoscope sheath.",
+      "Incorrect: A pituitary rongeur is a spinal instrument.",
+      "Incorrect: Randall forceps remove kidney stones in open surgery.",
+      "Incorrect: A basket retrieves ureteral stones."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery"
+  },
+  {
+    "id": "INT-Q-0643",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "At the start of a ureteroscopy for a stone, what is usually passed up the ureter first?",
+    "options": [
+      "A guidewire under fluoroscopy",
+      "A ureteral stent with a curl",
+      "A basket loaded with a stone",
+      "A three-way Foley catheter"
+    ],
+    "answer": 0,
+    "explanation": "Ureteroscopy: cystoscopy, guidewire under fluoroscopy, scope, stone treatment, stent if needed.",
+    "optionRationales": [
+      "Correct: A safety guidewire is placed first so the ureter can be accessed safely.",
+      "Incorrect: A stent is placed at the end if needed.",
+      "Incorrect: The basket is used once the stone is seen.",
+      "Incorrect: A Foley goes in the bladder, not the ureter."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery"
+  },
+  {
+    "id": "INT-Q-0644",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "In a laparoscopic nephrectomy, how are the renal artery and vein usually divided?",
+    "options": [
+      "With bone wax and firm pressure on the cut ends of each vessel",
+      "With a vascular endoscopic stapler or locking clips",
+      "With a single silk tie and scissors on each",
+      "With monopolar hook cautery applied along the vessels"
+    ],
+    "answer": 1,
+    "explanation": "Lap nephrectomy: mobilize colon, find ureter, control the hilum (artery before vein) with stapler or clips.",
+    "optionRationales": [
+      "Incorrect: Bone wax is for bleeding bone.",
+      "Correct: Large hilar vessels are sealed with a vascular stapler load or locking clips before division.",
+      "Incorrect: A single tie applied laparoscopically isn’t secure for the renal hilum.",
+      "Incorrect: Monopolar hook cautery isn’t safe for major vessels."
+    ],
+    "reference": "Fuller – Surgical Technology, genitourinary surgery"
+  },
+  {
+    "id": "INT-Q-0645",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "A split-thickness skin graft has been harvested. The surgeon wants it to cover a larger area. What is used?",
+    "options": [
+      "A Padgett dermatome blade",
+      "A Brown dermatome guard",
+      "An electric dermatome",
+      "A skin graft mesher"
+    ],
+    "answer": 3,
+    "explanation": "STSG: donor site prepped, graft harvested with a dermatome, meshed, applied and secured.",
+    "optionRationales": [
+      "Incorrect: A dermatome blade cuts the graft, it doesn’t mesh it.",
+      "Incorrect: A dermatome guard sets the depth, not the coverage.",
+      "Incorrect: The dermatome harvests the graft; it doesn’t expand it.",
+      "Correct: A mesher cuts a pattern of slits so the graft can expand and let fluid drain."
+    ],
+    "reference": "Fuller – Surgical Technology, plastic surgery"
+  },
+  {
+    "id": "INT-Q-0646",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 3,
+    "stem": "During a pyloromyotomy for an infant with pyloric stenosis, the muscle has been split. What is checked next?",
+    "options": [
+      "That the mucosa bulges intact, with no leak",
+      "That the mucosa is fully cut through to the lumen",
+      "That the pylorus has been removed completely",
+      "That the stomach has been stapled closed"
+    ],
+    "answer": 0,
+    "explanation": "Pyloromyotomy: split the hypertrophied muscle, leave the mucosa intact, check for leaks.",
+    "optionRationales": [
+      "Correct: The muscle is split down to bulging, intact mucosa; air may be passed through an NG tube to check for a leak.",
+      "Incorrect: Cutting the mucosa would perforate the bowel.",
+      "Incorrect: The pylorus isn’t removed; only its muscle is split.",
+      "Incorrect: No stapling is done in a pyloromyotomy."
+    ],
+    "reference": "Fuller – Surgical Technology, pediatric surgery"
+  },
+  {
+    "id": "INT-Q-0647",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "During a robotic-assisted procedure, when is the robot docked to the ports?",
+    "options": [
+      "After the surgeon finishes closing the skin incisions",
+      "Before the patient enters the room, to save docking time",
+      "After the patient is positioned and the ports are placed",
+      "Before the patient is draped, so the arms are ready"
+    ],
+    "answer": 2,
+    "explanation": "Robotic flow: position, prep and drape, ports, dock, console surgery, undock, close.",
+    "optionRationales": [
+      "Incorrect: The robot is undocked before closure.",
+      "Incorrect: The robot is draped before but docked after the patient is in position.",
+      "Correct: Final positioning is done first because the patient can’t be moved with the robot docked; then ports, then docking.",
+      "Incorrect: The patient is prepped and draped before the robot is docked."
+    ],
+    "reference": "Fuller – Surgical Technology, robotic surgery"
+  },
+  {
+    "id": "INT-Q-0648",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 2,
+    "stem": "At the end of a laparoscopic case, how are the ports usually removed?",
+    "options": [
+      "Blindly, while the abdomen is still insufflated",
+      "After the abdomen is fully closed in layers, then pulled",
+      "All at once, quickly, before the camera is taken out",
+      "Under direct vision, watching each site for bleeding"
+    ],
+    "answer": 3,
+    "explanation": "Lap closure: check hemostasis, remove ports under vision, desufflate, close fascia at large ports, then skin.",
+    "optionRationales": [
+      "Incorrect: Removal is done under vision, not blindly.",
+      "Incorrect: The ports come out before the port sites are closed.",
+      "Incorrect: Removing them all first leaves the sites unchecked.",
+      "Correct: Ports are removed while the camera watches each site for bleeding, then CO₂ is released."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0649",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 3,
+    "stem": "During a sliding hip screw fixation of an intertrochanteric fracture, the guide pin is placed. What is the order of the next steps?",
+    "options": [
+      "Measure, ream with the triple reamer, tap, insert the lag screw, apply the side plate",
+      "Insert the lag screw, then measure, then ream the femoral canal with flexible reamers",
+      "Ream with flexible reamers, insert an IM nail, then place the distal locking screws",
+      "Apply the side plate, then drill and ream, then insert the lag screw through it"
+    ],
+    "answer": 0,
+    "explanation": "Sliding hip screw: guide pin under fluoro → measure → triple ream → tap → lag screw → side plate → cortical screws.",
+    "optionRationales": [
+      "Correct: After the guide pin: measure its length, ream with the combination (triple) reamer, tap if needed, insert the lag screw, then slide on the plate.",
+      "Incorrect: The screw can’t go in before measuring and reaming.",
+      "Incorrect: That describes an IM nail, not a sliding hip screw.",
+      "Incorrect: The plate slides over the lag screw, so the screw goes in first."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-0650",
+    "category": "intraop",
+    "subtopic": "I.B.3",
+    "difficulty": 1,
+    "stem": "At the end of a septoplasty, what may be placed in the nose to support the septum?",
+    "options": [
+      "A weighted vaginal speculum",
+      "Silicone splints or nasal packing",
+      "A chest tube on suction",
+      "A tracheostomy tube and its ties"
+    ],
+    "answer": 1,
+    "explanation": "Septoplasty ends with splints or packing, which are counted and documented.",
+    "optionRationales": [
+      "Incorrect: A weighted speculum is for vaginal surgery.",
+      "Correct: Splints or packing support the septum and limit bleeding and hematoma.",
+      "Incorrect: A chest tube drains the pleural space.",
+      "Incorrect: A tracheostomy isn’t part of septoplasty."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery"
+  },
+  {
+    "id": "INT-Q-0651",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 3,
+    "stem": "Why might a surgeon prefer recombinant or human thrombin over bovine thrombin?",
+    "options": [
+      "Recombinant thrombin needs no label when it is on the field",
+      "Bovine thrombin only works when it is mixed with bone wax first on the field",
+      "Bovine thrombin can cause antibodies that lead to bleeding problems",
+      "Human thrombin can be injected into a vessel without any risk"
+    ],
+    "answer": 2,
+    "explanation": "Thrombin sources: bovine (antibody risk), human (pooled plasma), recombinant. All topical only, never injected.",
+    "optionRationales": [
+      "Incorrect: Every medication on the field is labeled.",
+      "Incorrect: Bovine thrombin is used alone or with gelatin, not bone wax.",
+      "Correct: Bovine thrombin can trigger antibodies to clotting factors, rarely causing serious coagulopathy.",
+      "Incorrect: No thrombin may ever be injected into a vessel."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0652",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 3,
+    "stem": "A cell saver (autotransfusion) is running during a spine case. Why should blood near a microfibrillar collagen hemostat not be suctioned into it?",
+    "options": [
+      "The hemostat clogs the suction tubing and stops the suction from working",
+      "The hemostat changes the blood type of the cells collected in the reservoir",
+      "The hemostat dilutes the blood and lowers the hematocrit",
+      "The hemostat can pass the filter and cause clotting in the patient"
+    ],
+    "answer": 3,
+    "explanation": "Use a separate (wall) suction near topical hemostats when a cell saver is in use.",
+    "optionRationales": [
+      "Incorrect: Clogging isn’t the main danger; reinfusion is.",
+      "Incorrect: Hemostats don’t change blood type.",
+      "Incorrect: Dilution isn’t the concern.",
+      "Correct: Topical hemostats can get through the cell-saver filters and cause clotting or embolism when the blood is returned."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0653",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 2,
+    "stem": "How is a gelatin-thrombin matrix (e.g. Floseal) prepared?",
+    "options": [
+      "The thrombin is injected into the patient while the gelatin goes on the site",
+      "The powder is sprinkled dry onto the bleeding site straight from its bottle by the surgeon",
+      "Thrombin is reconstituted, added to the gelatin, and mixed by passing between syringes",
+      "The gelatin is soaked in saline in a basin and then squeezed dry by hand to remove air"
+    ],
+    "answer": 2,
+    "explanation": "Flowable gelatin-thrombin matrix: reconstitute thrombin, mix with gelatin between syringes, attach the tip, label it.",
+    "optionRationales": [
+      "Incorrect: Thrombin is never injected into the patient.",
+      "Incorrect: Dry powder application describes agents like Arista.",
+      "Correct: The thrombin solution and gelatin matrix are combined by passing them back and forth between syringes, then the applicator is attached.",
+      "Incorrect: Squeezing gelatin dry describes Gelfoam, not a flowable matrix."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0654",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 2,
+    "stem": "After Arista (polysaccharide hemospheres) has stopped the bleeding, what is done with the excess powder?",
+    "options": [
+      "It is removed with bone wax",
+      "It is scraped off with a curette",
+      "It is gently irrigated away",
+      "It is left in thick layers"
+    ],
+    "answer": 2,
+    "explanation": "Arista: apply dry to the bleeding site, hold pressure if needed, irrigate away the excess.",
+    "optionRationales": [
+      "Incorrect: Bone wax isn’t used to remove powder.",
+      "Incorrect: Scraping could restart the bleeding.",
+      "Correct: Excess powder that isn’t part of the clot is irrigated away; the rest absorbs within days.",
+      "Incorrect: Large excess amounts aren’t left."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0655",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 1,
+    "stem": "A fibrin sealant contains which two main components?",
+    "options": [
+      "Cellulose and calcium",
+      "Gelatin and collagen",
+      "Fibrinogen and thrombin",
+      "Heparin and protamine"
+    ],
+    "answer": 2,
+    "explanation": "Fibrin sealant = fibrinogen + thrombin (two components mixed as they are applied).",
+    "optionRationales": [
+      "Incorrect: Oxidized cellulose is a separate agent.",
+      "Incorrect: Gelatin and collagen are mechanical hemostats.",
+      "Correct: Fibrinogen plus thrombin forms a fibrin clot at the site, like the last step of coagulation.",
+      "Incorrect: Heparin and protamine are an anticoagulant and its reversal."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0656",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 2,
+    "stem": "An absorbable hemostat is left in the patient at the end of a case. What should be done?",
+    "options": [
+      "Record the agent and amount in the intraop record",
+      "Tell only the recovery room nurse about it verbally",
+      "Nothing, because it will be absorbed by the body",
+      "Count it with the sponges on the count sheet"
+    ],
+    "answer": 0,
+    "explanation": "Document hemostatic agents left in the wound (type and amount).",
+    "optionRationales": [
+      "Correct: Agents left in the body are documented so later imaging and care can account for them.",
+      "Incorrect: Documentation is in the record, not only verbal.",
+      "Incorrect: Being absorbable doesn’t remove the need to document.",
+      "Incorrect: Hemostats aren’t counted like sponges."
+    ],
+    "reference": "AORN Guidelines, perioperative documentation"
+  },
+  {
+    "id": "INT-Q-0657",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 1,
+    "stem": "Which hemostatic agent works biologically by converting fibrinogen to fibrin?",
+    "options": [
+      "Bone wax",
+      "Thrombin",
+      "Gelatin sponge",
+      "Oxidized cellulose"
+    ],
+    "answer": 1,
+    "explanation": "Active hemostat: thrombin. Mechanical/passive: gelatin, collagen, cellulose, bone wax.",
+    "optionRationales": [
+      "Incorrect: Bone wax is a mechanical plug.",
+      "Correct: Thrombin is an active agent that converts fibrinogen to fibrin.",
+      "Incorrect: Gelatin sponge is a mechanical framework.",
+      "Incorrect: Oxidized cellulose forms a gel and acts mechanically."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0658",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 2,
+    "stem": "After a cervical biopsy, the gynecologist asks for a chemical agent to control superficial oozing. What is commonly used?",
+    "options": [
+      "Silver nitrate sticks or ferric subsulfate (Monsel’s)",
+      "Floseal injected deep into the cervical stroma",
+      "Bone wax pressed firmly onto the cervical surface",
+      "A felt pledget sutured with polypropylene"
+    ],
+    "answer": 0,
+    "explanation": "Chemical hemostasis for superficial bleeding: silver nitrate, ferric subsulfate (Monsel’s).",
+    "optionRationales": [
+      "Correct: Silver nitrate or Monsel’s solution chemically cauterizes superficial bleeding.",
+      "Incorrect: Floseal is never injected.",
+      "Incorrect: Bone wax is for bone.",
+      "Incorrect: A pledget suture isn’t used for superficial cervical ooze."
+    ],
+    "reference": "Fuller – Surgical Technology, gynecologic surgery"
+  },
+  {
+    "id": "INT-Q-0659",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 3,
+    "stem": "A surgeon asks for gelatin powder mixed into a paste. What is it most often used for?",
+    "options": [
+      "To close a skin incision instead of suture",
+      "To control oozing from bone surfaces",
+      "To seal a large arterial anastomosis",
+      "To reverse heparin at the end of a case"
+    ],
+    "answer": 1,
+    "explanation": "Gelatin powder paste is used on bleeding bone or cancellous surfaces.",
+    "optionRationales": [
+      "Incorrect: Gelatin paste isn’t a skin closure.",
+      "Correct: Gelatin powder mixed with saline or thrombin makes a paste that is pressed onto oozing bone.",
+      "Incorrect: Large arterial bleeding needs sutures, not paste.",
+      "Incorrect: Protamine reverses heparin."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0660",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 3,
+    "stem": "The scrub reconstitutes 20,000 units of thrombin powder with 20 mL of diluent. What is the concentration?",
+    "options": [
+      "20 units/mL",
+      "1,000 units/mL",
+      "10,000 units/mL",
+      "100 units/mL"
+    ],
+    "answer": 1,
+    "explanation": "Concentration = total units ÷ total mL; label the thrombin with its strength.",
+    "optionRationales": [
+      "Incorrect: This confuses the volume with the dose.",
+      "Correct: 20,000 units ÷ 20 mL = 1,000 units per mL.",
+      "Incorrect: This would need only 2 mL of diluent.",
+      "Incorrect: This would need 200 mL of diluent."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0661",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 2,
+    "stem": "After a gelatin-thrombin matrix is applied to a bleeding site, what is usually done next?",
+    "options": [
+      "A moist sponge is held over it for about 2 minutes",
+      "Bone wax is pressed over it to seal the surface",
+      "Monopolar current is used to bake it into place",
+      "The site is suctioned dry at once to check it"
+    ],
+    "answer": 0,
+    "explanation": "Flowable matrix: apply, cover with moist gauze ~2 minutes, then irrigate the excess gently.",
+    "optionRationales": [
+      "Correct: Gentle approximation with a saline-moistened sponge for about 2 minutes lets it work with the blood.",
+      "Incorrect: Bone wax isn’t used over it.",
+      "Incorrect: Cautery isn’t used to fix it in place.",
+      "Incorrect: Immediate suction would remove it."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0662",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 3,
+    "stem": "A patient will not accept porcine (pig) products for religious reasons. Which hemostatic agent should the scrub raise with the surgeon?",
+    "options": [
+      "Absorbable gelatin sponge (Gelfoam)",
+      "Bone wax made from beeswax",
+      "Polysaccharide hemospheres (Arista)",
+      "Oxidized regenerated cellulose"
+    ],
+    "answer": 0,
+    "explanation": "Know hemostat sources: gelatin (often porcine), collagen (bovine), cellulose and hemospheres (plant).",
+    "optionRationales": [
+      "Correct: Gelfoam is made from purified porcine gelatin, so the surgeon may choose another agent.",
+      "Incorrect: Bone wax is beeswax-based, not porcine.",
+      "Incorrect: Arista hemospheres are plant-based.",
+      "Incorrect: Oxidized cellulose is plant-based."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0663",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 2,
+    "stem": "A patient has a documented allergy to bovine collagen. Which agent should be avoided?",
+    "options": [
+      "Oxidized regenerated cellulose",
+      "Polysaccharide hemospheres",
+      "Silver nitrate applicators",
+      "Microfibrillar collagen (Avitene)"
+    ],
+    "answer": 3,
+    "explanation": "Microfibrillar collagen is bovine in origin; check allergies before use.",
+    "optionRationales": [
+      "Incorrect: Oxidized cellulose is plant-derived.",
+      "Incorrect: Hemospheres are plant starch.",
+      "Incorrect: Silver nitrate is a chemical cautery, not collagen.",
+      "Correct: Avitene is made from bovine collagen."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0664",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 1,
+    "stem": "Which form of bleeding is bone wax used to control?",
+    "options": [
+      "Bleeding from the liver",
+      "Oozing from cut bone",
+      "Bleeding from large arteries",
+      "Capillary bleeding in skin"
+    ],
+    "answer": 1,
+    "explanation": "Bone wax: mechanical hemostasis of bone (sternum, skull, iliac crest).",
+    "optionRationales": [
+      "Incorrect: Liver bleeding needs other hemostats or sutures.",
+      "Correct: Bone wax mechanically plugs bleeding channels in cut bone.",
+      "Incorrect: Large arteries need ligation or repair.",
+      "Incorrect: Skin ooze is controlled by pressure or cautery."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0665",
+    "category": "intraop",
+    "subtopic": "I.B.5",
+    "difficulty": 2,
+    "stem": "The surgeon asks for oxidized regenerated cellulose for a liver bed. How is it applied?",
+    "options": [
+      "Dry, cut to size, laid on the oozing surface",
+      "Soaked in thrombin first, then laid on the bed",
+      "Rolled into a pledget and sewn to the vessel",
+      "Mixed into a paste with saline in a basin"
+    ],
+    "answer": 0,
+    "explanation": "Oxidized cellulose is used dry and cut to size; don’t combine it with thrombin.",
+    "optionRationales": [
+      "Correct: Oxidized cellulose is applied dry, cut to size, and held in place until hemostasis.",
+      "Incorrect: Its low pH inactivates thrombin.",
+      "Incorrect: It is laid on, not sewn into a vessel.",
+      "Incorrect: It isn’t mixed into a paste."
+    ],
+    "reference": "Fuller – Surgical Technology, hemostasis"
+  },
+  {
+    "id": "INT-Q-0666",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "The preference card says lidocaine 0.5%, but the circulator brings lidocaine 1% to the field. What should the scrub do?",
+    "options": [
+      "Accept it, because the surgeon will inject less of the stronger solution",
+      "Point out the difference and confirm the strength with the surgeon before accepting it",
+      "Accept it, but label the syringe 0.5% to match what the card says",
+      "Accept the 1% and dilute it with an equal volume of saline on the back table"
+    ],
+    "answer": 1,
+    "explanation": "Verify drug and strength against the order; any mismatch is resolved before the drug reaches the field.",
+    "optionRationales": [
+      "Incorrect: Assuming the surgeon will adjust is unsafe; the strength must be confirmed.",
+      "Correct: A mismatch in strength is clarified before the drug is accepted, so the right dose is given.",
+      "Incorrect: A label must state what is actually in the syringe.",
+      "Incorrect: The scrub doesn’t change a drug’s strength by improvising a dilution."
+    ],
+    "reference": "AORN Guidelines, medication safety"
+  },
+  {
+    "id": "INT-Q-0667",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 3,
+    "stem": "The surgeon has injected 20 mL of 1% lidocaine. How many milligrams have been given?",
+    "options": [
+      "2 mg",
+      "20 mg",
+      "200 mg",
+      "2,000 mg"
+    ],
+    "answer": 2,
+    "explanation": "Dose (mg) = volume (mL) × concentration (mg/mL); report totals to the circulator for documentation.",
+    "optionRationales": [
+      "Incorrect: 2 mg is far too low.",
+      "Incorrect: 20 mg would be 2 mL of 1%.",
+      "Correct: 20 mL × 10 mg/mL = 200 mg.",
+      "Incorrect: 2,000 mg would be 200 mL of 1%."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+  },
+  {
+    "id": "INT-Q-0668",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 1,
+    "stem": "Why is epinephrine often added to a local anesthetic?",
+    "options": [
+      "It prevents allergic reactions to the anesthetic",
+      "It makes the solution sterile for the field",
+      "It speeds the patient’s recovery from sedation",
+      "It prolongs the anesthetic and reduces bleeding"
+    ],
+    "answer": 3,
+    "explanation": "Epinephrine in local anesthetic: longer action, less bleeding, lower peak blood levels.",
+    "optionRationales": [
+      "Incorrect: It doesn’t prevent allergy.",
+      "Incorrect: Sterility doesn’t come from adding epinephrine.",
+      "Incorrect: It doesn’t affect recovery from sedation.",
+      "Correct: Vasoconstriction keeps the drug in place longer and reduces bleeding at the site."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+  },
+  {
+    "id": "INT-Q-0669",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 1,
+    "stem": "Compared with lidocaine, how does bupivacaine (Marcaine) act?",
+    "options": [
+      "It lasts longer",
+      "It is not a local",
+      "It works faster",
+      "It is shorter acting"
+    ],
+    "answer": 0,
+    "explanation": "Lidocaine: fast onset, medium duration. Bupivacaine: slower onset, long duration.",
+    "optionRationales": [
+      "Correct: Bupivacaine has a slower onset but a much longer duration than lidocaine.",
+      "Incorrect: Bupivacaine is a local anesthetic.",
+      "Incorrect: Lidocaine has the faster onset.",
+      "Incorrect: Bupivacaine is longer acting, not shorter."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+  },
+  {
+    "id": "INT-Q-0670",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 1,
+    "stem": "Which list matches the “rights” of medication administration?",
+    "options": [
+      "Drug, color, bottle size, brand, price, date",
+      "Dose, nurse, pharmacy, shelf, lot, barcode",
+      "Patient, drug, dose, route, time, documentation",
+      "Patient, surgeon, room, case, time, signature"
+    ],
+    "answer": 2,
+    "explanation": "Medication rights: patient, drug, dose, route, time, documentation.",
+    "optionRationales": [
+      "Incorrect: Color, brand and price aren’t safety checks.",
+      "Incorrect: These aren’t the rights.",
+      "Correct: The rights are right patient, drug, dose, route, time and documentation.",
+      "Incorrect: The surgeon and room aren’t the rights of medication administration."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, medication safety"
+  },
+  {
+    "id": "INT-Q-0671",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "Why should the original medication containers stay in the room until the end of the case?",
+    "options": [
+      "So the leftover drug can be used for the next case",
+      "So the drug and strength can be rechecked if needed",
+      "So they can be sent back to the pharmacy for credit",
+      "So the circulator can throw them away all at once"
+    ],
+    "answer": 1,
+    "explanation": "Keep original containers in the room until the end of the case for verification.",
+    "optionRationales": [
+      "Incorrect: Leftover drug is never used for another patient.",
+      "Correct: Keeping the vials lets the team recheck what was given if a question or reaction occurs.",
+      "Incorrect: Pharmacy credit isn’t the reason.",
+      "Incorrect: Disposal timing isn’t the reason."
+    ],
+    "reference": "AORN Guidelines, medication safety"
+  },
+  {
+    "id": "INT-Q-0672",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 1,
+    "stem": "At the end of a case, what is done with the medications left on the sterile field?",
+    "options": [
+      "They are poured back into the vial",
+      "They are saved for the next patient",
+      "They go to the PACU with the patient",
+      "They are discarded"
+    ],
+    "answer": 3,
+    "explanation": "Field medications are single-patient: discard at the end of the case.",
+    "optionRationales": [
+      "Incorrect: Nothing is returned to a vial.",
+      "Incorrect: They are never used for another patient.",
+      "Incorrect: Field drugs don’t go to the PACU.",
+      "Correct: Medications on the field are for one patient only and are discarded at the end."
+    ],
+    "reference": "AORN Guidelines, medication safety"
+  },
+  {
+    "id": "INT-Q-0673",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 1,
+    "stem": "How are medication labels for the sterile field obtained?",
+    "options": [
+      "Handwritten on tape by the circulator, then passed",
+      "From a sterile label set with a sterile marker",
+      "Written on the drape next to the medicine cup",
+      "Cut from the vial’s own outer label with sterile scissors"
+    ],
+    "answer": 1,
+    "explanation": "Use sterile labels and markers to label every container on the field.",
+    "optionRationales": [
+      "Incorrect: Unsterile tape can’t go on the field.",
+      "Correct: Sterile labels and a sterile marker are opened onto the field so the scrub can label everything.",
+      "Incorrect: Writing on the drape doesn’t label the container.",
+      "Incorrect: The vial label is unsterile."
+    ],
+    "reference": "AORN Guidelines, medication safety"
+  },
+  {
+    "id": "INT-Q-0674",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "The surgeon gives a verbal request: “Give me 10 mL of 0.25% bupivacaine.” What should the scrub do?",
+    "options": [
+      "Repeat the drug, strength and amount back before passing it",
+      "Wait until the circulator writes it down first",
+      "Ask anesthesia to draw it up for the surgeon",
+      "Pass the syringe without speaking, to avoid distracting the surgeon"
+    ],
+    "answer": 0,
+    "explanation": "Read back verbal medication requests: name, strength, amount.",
+    "optionRationales": [
+      "Correct: Read-back confirms the drug, strength and amount before it is given.",
+      "Incorrect: Passing a drug isn’t delayed for documentation.",
+      "Incorrect: The scrub prepares it from the labeled supply on the field.",
+      "Incorrect: Silence skips an important check."
+    ],
+    "reference": "AORN Guidelines, medication safety"
+  },
+  {
+    "id": "INT-Q-0675",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 3,
+    "stem": "Methylene blue is given IV during a case to check the ureters. What may the anesthesia provider notice afterward?",
+    "options": [
+      "A sudden rise in body temperature",
+      "A false alarm on the fire detector",
+      "A rise in the end-tidal CO₂ reading",
+      "A falsely low pulse oximeter reading"
+    ],
+    "answer": 3,
+    "explanation": "IV dyes (methylene blue, indigo carmine, isosulfan blue) can falsely lower pulse oximetry readings.",
+    "optionRationales": [
+      "Incorrect: It doesn’t cause hyperthermia.",
+      "Incorrect: It has nothing to do with fire alarms.",
+      "Incorrect: It doesn’t affect end-tidal CO₂.",
+      "Correct: Blue dye in the blood interferes with pulse oximetry and makes the SpO₂ read falsely low for a while."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, diagnostic agents"
+  },
+  {
+    "id": "INT-Q-0676",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "An x-ray with iodinated contrast is planned during the case. The patient has a documented contrast allergy. What should the scrub do?",
+    "options": [
+      "Use the contrast, since only intravenous contrast causes allergic reactions",
+      "Dilute the contrast with saline so that any reaction is milder",
+      "Bring it to the attention of the surgeon and team before it is used",
+      "Give the contrast as planned, but draw it up in a smaller syringe"
+    ],
+    "answer": 2,
+    "explanation": "Verify patient allergies before any medication, including contrast, is used on the field.",
+    "optionRationales": [
+      "Incorrect: Reactions can happen with contrast given by other routes.",
+      "Incorrect: Diluting doesn’t prevent an allergic reaction.",
+      "Correct: Any allergy to a drug that is about to be used must be raised before it is given.",
+      "Incorrect: Syringe size doesn’t change the allergy risk."
+    ],
+    "reference": "AORN Guidelines, medication safety"
+  },
+  {
+    "id": "INT-Q-0677",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "On the label of a heparin syringe, why should the word “units” be written out rather than “U”?",
+    "options": [
+      "“U” is reserved for insulin and can’t be used for heparin",
+      "“U” is the abbreviation for urine and confuses the lab",
+      "“Units” makes the label easier to read under the lights",
+      "“U” can be misread as a 0 or 4, causing a tenfold error"
+    ],
+    "answer": 3,
+    "explanation": "Do-not-use abbreviations: write “units”, not “U”; “International Unit”, not “IU”.",
+    "optionRationales": [
+      "Incorrect: “U” is prohibited for all drugs, including insulin.",
+      "Incorrect: Urine isn’t the reason.",
+      "Incorrect: It’s about error, not readability under lights.",
+      "Correct: “U” is on the Joint Commission do-not-use list because it can look like 0 or 4."
+    ],
+    "reference": "The Joint Commission, do-not-use list"
+  },
+  {
+    "id": "INT-Q-0678",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 3,
+    "stem": "Why should hydrogen peroxide not be used to irrigate a closed or confined cavity?",
+    "options": [
+      "It releases oxygen gas that can cause a gas embolism",
+      "It dissolves absorbable sutures within minutes",
+      "It turns blue and stains the tissue for pathology",
+      "It is too cold and causes shivering in the patient"
+    ],
+    "answer": 0,
+    "explanation": "Hydrogen peroxide: never in closed cavities or under pressure, due to oxygen embolism risk.",
+    "optionRationales": [
+      "Correct: Hydrogen peroxide breaks down into oxygen; in a closed space the gas can enter vessels and cause embolism.",
+      "Incorrect: It doesn’t dissolve sutures in minutes.",
+      "Incorrect: It doesn’t turn blue.",
+      "Incorrect: Temperature isn’t the problem."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, irrigation solutions"
+  },
+  {
+    "id": "INT-Q-0679",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "During a vascular case, the surgeon asks for a drug to relieve spasm of a small artery. Which drug is commonly used?",
+    "options": [
+      "Protamine",
+      "Oxytocin",
+      "Glucagon",
+      "Papaverine"
+    ],
+    "answer": 3,
+    "explanation": "Papaverine relieves arterial spasm; it is labeled on the field like any drug.",
+    "optionRationales": [
+      "Incorrect: Protamine reverses heparin.",
+      "Incorrect: Oxytocin contracts the uterus.",
+      "Incorrect: Glucagon isn’t used for vasospasm.",
+      "Correct: Papaverine is a smooth-muscle relaxant applied topically to relieve vasospasm."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, vascular agents"
+  },
+  {
+    "id": "INT-Q-0680",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "Topical cocaine was used for nasal surgery. What must happen to the unused portion?",
+    "options": [
+      "It is wasted with a witness and documented",
+      "It is given to the patient to take home",
+      "It is returned to the vial for later use",
+      "It is poured down the sink by the scrub"
+    ],
+    "answer": 0,
+    "explanation": "Controlled substances on the field: track the amount used and waste the rest with a witness.",
+    "optionRationales": [
+      "Correct: Cocaine is a controlled substance, so waste is witnessed and recorded.",
+      "Incorrect: Controlled drugs are never given out this way.",
+      "Incorrect: Nothing is returned to a vial.",
+      "Incorrect: Controlled substances aren’t discarded without a witness."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, controlled substances"
+  },
+  {
+    "id": "INT-Q-0681",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 3,
+    "stem": "During cataract surgery, the surgeon asks for acetylcholine (Miochol-E) to constrict the pupil. When should it be reconstituted?",
+    "options": [
+      "At the start of setup, so it is ready on the back table",
+      "It comes ready to use and never needs mixing",
+      "Immediately before use, as it is unstable once mixed",
+      "The day before surgery, and kept in the refrigerator"
+    ],
+    "answer": 2,
+    "explanation": "Miochol-E: reconstitute right before instillation; label it like any field drug.",
+    "optionRationales": [
+      "Incorrect: Mixing early lets it break down.",
+      "Incorrect: It comes as a powder and diluent that must be mixed.",
+      "Correct: Acetylcholine solution breaks down after mixing, so it is reconstituted right before it is used.",
+      "Incorrect: It isn’t mixed the day before."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic surgery"
+  },
+  {
+    "id": "INT-Q-0682",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 3,
+    "stem": "Mitomycin C is used on the field during a glaucoma procedure. What special handling is needed?",
+    "options": [
+      "Keep it warm in a blanket warmer until the surgeon is ready to use it",
+      "Handle it like saline, since only small amounts are used",
+      "Handle it as a hazardous drug and dispose of it as chemo waste",
+      "Dilute it with sterile water to make it safe to touch"
+    ],
+    "answer": 2,
+    "explanation": "Cytotoxic drugs on the field (mitomycin C, 5-FU): hazardous-drug handling and chemo waste.",
+    "optionRationales": [
+      "Incorrect: Warming isn’t the issue.",
+      "Incorrect: Small amounts are still hazardous.",
+      "Correct: Mitomycin is an antineoplastic (cytotoxic) drug, so hazardous-drug precautions and chemo waste disposal apply.",
+      "Incorrect: Dilution doesn’t make it safe to handle."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic surgery"
+  },
+  {
+    "id": "INT-Q-0683",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "A drug comes in a glass ampule. What should be used to draw it up?",
+    "options": [
+      "A tuberculin syringe with no needle on it",
+      "A large-bore needle, to draw it up faster",
+      "A filter needle, to keep out glass pieces",
+      "A blunt cannula, to prevent needlesticks"
+    ],
+    "answer": 2,
+    "explanation": "Ampules: draw up with a filter needle, then change to a regular needle to inject.",
+    "optionRationales": [
+      "Incorrect: Drawing without a needle risks glass.",
+      "Incorrect: Bore size doesn’t remove glass.",
+      "Correct: Breaking an ampule can leave glass particles, so a filter needle is used to draw up the drug.",
+      "Incorrect: A blunt cannula isn’t a filter."
+    ],
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, drug handling"
+  },
+  {
+    "id": "INT-Q-0684",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "Only one medication is on the sterile field. Does its syringe still need a label?",
+    "options": [
+      "Yes, every medication container on the field is labeled",
+      "No, a single drug can’t be confused with anything else",
+      "Only if the case is expected to last over an hour",
+      "No, unless the surgeon asks to see the label"
+    ],
+    "answer": 0,
+    "explanation": "Label all medications and solutions on the field, without exception.",
+    "optionRationales": [
+      "Correct: Every medication and solution on the field is labeled, even if it is the only one.",
+      "Incorrect: Saline, water and other clear fluids are always present and can be confused.",
+      "Incorrect: Case length doesn’t matter.",
+      "Incorrect: Labeling isn’t done on request."
+    ],
+    "reference": "The Joint Commission, National Patient Safety Goals"
+  },
+  {
+    "id": "INT-Q-0685",
+    "category": "intraop",
+    "subtopic": "I.B.6",
+    "difficulty": 2,
+    "stem": "Before the surgeon adds an antibiotic to the irrigation, what should be checked?",
+    "options": [
+      "The irrigation tubing size",
+      "The patient’s allergies",
+      "The surgeon’s preference card",
+      "The room temperature"
+    ],
+    "answer": 1,
+    "explanation": "Check allergies before any medication, including antibiotic irrigation, is used.",
+    "optionRationales": [
+      "Incorrect: Tubing size isn’t a safety check for the drug.",
+      "Correct: A drug in the irrigation can still cause an allergic reaction, so allergies are checked first.",
+      "Incorrect: The card says what the surgeon wants, not whether the patient can have it.",
+      "Incorrect: Room temperature doesn’t affect this."
+    ],
+    "reference": "AORN Guidelines, medication safety"
   }
 ]
