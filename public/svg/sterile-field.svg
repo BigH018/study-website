@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 600" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
   <title id="t">The sterile field</title>
-  <desc id="d">A gowned and gloved scrub next to a draped back table. Sterile: the gown front from chest to table level, the sleeves from 2 inches above the elbow to the cuff, the gloves, and the table top. Unsterile: the head, neckline, shoulders and armpits, the gown back, the gown below table level, and the drape hanging below the table edge. A list of sterile field rules is shown alongside.</desc>
+  <desc id="d">A gowned and gloved scrub next to a draped back table. Sterile: the gown front from chest to table level, the sleeves from 2 inches above the elbow to the cuff, the gloves, and the table top. Unsterile: the head, neckline, shoulders and armpits, the gown back, the gown below table level, the table edges, and the drape hanging below them. A list of sterile field rules is shown alongside.</desc>
   <defs>
     <clipPath id="body"><path d="M110 160 Q160 150 210 160 L228 172 L238 540 L82 540 L92 172 Z"/></clipPath>
   </defs>
@@ -43,9 +43,10 @@
   <text x="22" y="418" font-size="12" font-weight="700" letter-spacing="1" fill="#334155">LEVEL</text>
 
   <!-- Back table: sterile top, items, unsterile drape overhang, legs -->
+  <path d="M386 370 L594 370 L608 380 L372 380 Z" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.5"/>
   <rect x="405" y="352" width="80" height="28" rx="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.5"/>
   <path d="M505 380 L515 356 L575 356 L585 380 Z" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.5"/>
-  <rect x="372" y="380" width="236" height="10" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="372" y="380" width="236" height="10" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
   <path d="M372 390 L608 390 L608 470 L372 470 Z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
   <g stroke="#94a3b8" stroke-width="1"><line x1="392" y1="392" x2="392" y2="468"/><line x1="588" y1="392" x2="588" y2="468"/></g>
   <g stroke="#94a3b8" stroke-width="6" stroke-linecap="round"><line x1="395" y1="472" x2="395" y2="540"/><line x1="585" y1="472" x2="585" y2="540"/></g>
@@ -81,11 +82,11 @@
     <text x="693" y="220">through: keep them under the gloves</text>
     <text x="680" y="249">• Gown back is unsterile: scrubbed staff</text>
     <text x="693" y="270">pass face to face or back to back</text>
-    <text x="680" y="299">• Only the table top is sterile; anything</text>
-    <text x="693" y="320">dropped below it is contaminated</text>
+    <text x="680" y="299">• Only the table top is sterile; its edges</text>
+    <text x="693" y="320">and anything below it are not</text>
     <text x="680" y="349">• Unscrubbed staff stay ≥ 12 in away, never</text>
     <text x="693" y="370">reach over, never walk between fields</text>
-    <text x="680" y="399">• Sitting or standing: stay at one level</text>
+    <text x="680" y="399">• Sit or stand, but don't switch mid-case</text>
     <text x="680" y="428">• Watch the field at all times:</text>
     <text x="693" y="449">unattended = contaminated</text>
     <text x="680" y="478">• Mask on for everyone once sterile</text>
@@ -93,5 +94,5 @@
     <text x="680" y="528" font-weight="700" fill="#0f172a">• If in doubt, throw it out</text>
   </g>
 
-  <text x="530" y="585" font-size="13.5" fill="#64748b" text-anchor="middle">Strike-through (a wet cloth drape) is contaminated: cover it with an impervious sterile drape.</text>
+  <text x="530" y="585" font-size="13.5" fill="#64748b" text-anchor="middle">Strike-through (soaked gown or cloth drape) is contaminated: change the gown; cover a wet drape with an impervious sterile drape.</text>
 </svg>

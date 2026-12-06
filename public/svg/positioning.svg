@@ -34,7 +34,7 @@
   <ellipse cx="192" cy="174" rx="16" ry="12" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
   <ellipse cx="192" cy="336" rx="16" ry="12" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
   <!-- Safety strap -->
-  <rect x="420" y="204" width="16" height="102" rx="3" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+  <rect x="380" y="204" width="16" height="102" rx="3" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
 
   <!-- Angle under 90 degrees -->
   <line x1="165" y1="214" x2="165" y2="104" stroke="#334155" stroke-width="1.5" stroke-dasharray="5 4"/>
@@ -56,15 +56,15 @@
   <g stroke="#64748b" stroke-width="1.5">
     <line x1="296" y1="146" x2="229" y2="186"/>
     <line x1="296" y1="390" x2="212" y2="350"/>
-    <line x1="428" y1="308" x2="428" y2="318"/>
+    <line x1="388" y1="308" x2="388" y2="318"/>
   </g>
   <g font-size="14.5" fill="#334155">
     <text x="302" y="142" font-weight="700" fill="#0f172a">Arm board under 90°</text>
-    <text x="302" y="163">palms up (brachial plexus)</text>
-    <text x="302" y="390" font-weight="700" fill="#0f172a">Elbows padded</text>
+    <text x="302" y="163">protects the brachial plexus</text>
+    <text x="302" y="390" font-weight="700" fill="#0f172a">Elbows padded, palms up</text>
     <text x="302" y="411">(ulnar nerve)</text>
-    <text x="428" y="337" text-anchor="middle" font-weight="700" fill="#0f172a">Safety strap ~2 in above the knees</text>
-    <text x="428" y="358" text-anchor="middle">over a blanket, snug, not tight</text>
+    <text x="388" y="337" text-anchor="middle" font-weight="700" fill="#0f172a">Safety strap ~2 in above the knees</text>
+    <text x="388" y="358" text-anchor="middle">over a blanket, snug, not tight</text>
     <text x="585" y="190" text-anchor="end" font-weight="700" fill="#0f172a">Legs uncrossed</text>
   </g>
 

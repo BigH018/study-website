@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 560" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
   <title id="t">Surgical wound classification</title>
-  <desc id="d">Four wound classes with rising infection risk. Class I clean: no tract entered. Class II clean-contaminated: a tract entered under control. Class III contaminated: gross GI spillage, a major break in technique, a fresh traumatic wound, acute non-purulent inflammation, or infected urine or bile. Class IV dirty or infected: existing infection, pus, perforated viscus, or old trauma with dead tissue.</desc>
+  <desc id="d">Four wound classes with rising infection risk. Class I clean: no inflammation, and the respiratory, GI, genital or urinary tract is not entered. Class II clean-contaminated: one of those tracts entered under control with no unusual contamination, or the GU tract entered with sterile urine. Class III contaminated: gross GI spillage, a major break in technique, a fresh traumatic wound, acute non-purulent inflammation, or the GU or biliary tract entered with infected urine or bile. Class IV dirty or infected: existing infection, pus, perforated viscus, or old trauma with dead tissue.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#334155"/>
@@ -29,8 +29,8 @@
     <circle cx="304" cy="86" r="16" fill="#a16207"/><text x="304" y="92" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">II</text>
     <text x="330" y="83" font-size="18" font-weight="700" fill="#0f172a">Clean-</text>
     <text x="330" y="104" font-size="18" font-weight="700" fill="#0f172a">contaminated</text>
-    <text x="290" y="140">• A tract entered under</text>
-    <text x="303" y="161">control</text>
+    <text x="290" y="140">• Resp/GI/GU tract entered</text>
+    <text x="303" y="161">under control</text>
     <text x="290" y="184">• No unusual contamination</text>
     <text x="290" y="207">• GU entered with sterile</text>
     <text x="303" y="228">urine</text>

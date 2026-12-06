@@ -420,3 +420,24 @@ Reviewed 43 text elements (every heading, bullet, caption, the `<desc>` and the 
 | Step 1 "• Keep soil moist; flush lumens" | fix | minor | Never mentions enzymatic pre-cleaning (ECO II.B.3, in the notes). | → "• Keep moist (water/enzyme); flush lumens" | Equipment notes: point-of-use basin with sterile water or enzymatic product. |
 | Step 4 "• Set ≤ 25 lb" | fix | minor | "Prep & pack" had no packaging line. | → "• Wrap, pouch or container; set ≤ 25 lb" | AAMI ST79 25 lb limit; packaging choices in the notes. |
 | Step 5 "• Chemical: Bowie-Dick daily, empty / prevac chamber, before 1st load" | fix | minor | Implied chemical monitoring is a once-a-day test only; chemical indicators are used on and in every package. | → "• Chemical: CI in every pack; Bowie-Dick / daily, empty prevac, before 1st load" | AAMI ST79 chemical monitoring; Equipment notes. |
+
+## 2026-12-06 — Review: 4 notes diagrams (independent reviewer subagents, one per diagram)
+
+Findings in `content-batches/review/diagram-<name>-r1.json`. Totals: **140 elements, 125 passed, 15 fixed (2 major), 0 deleted**. One follow-up consistency edit to the Preop notes.
+
+| Item | Action | Severity | Problem found | Change made | Basis |
+|---|---|---|---|---|---|
+| positioning.svg "palms up (brachial plexus)" | fix | **major** | Paired palms up with the wrong nerve. Arm boards under 90° protect the brachial plexus; palms up protects the ulnar nerve. Contradicted the notes (notes were right). | → "protects the brachial plexus" under "Arm board under 90°"; elbow callout → "Elbows padded, palms up" / "(ulnar nerve)" | Preop notes §9; AORN positioning guideline. |
+| positioning.svg DRAWING: safety strap | fix | minor | Strap at x=420–436 read as being on the knees, contradicting "~2 in above the knees". | Strap moved to x=380–396 (distal thigh); leader and labels moved to x=388. | Preop notes §9. |
+| sterile-field.svg DRAWING: back-table edge band | fix | **major** | The front edge of the table (below the table-level line) was shaded sterile; table edges and overhang are unsterile. | Edge band grey; sterile top surface drawn as a strip above the table-level line. | Preop notes §6 ("Table edges and overhang are unsterile"); AORN sterile technique. |
+| sterile-field.svg `<desc>` | fix | minor | Didn't list the table edges as unsterile. | Adds "the table edges". | As above. |
+| sterile-field.svg "• Only the table top is sterile; anything / dropped below it is contaminated" | fix | minor | Didn't mention the edges. | → "• Only the table top is sterile; its edges / and anything below it are not" | As above. |
+| sterile-field.svg "• Sitting or standing: stay at one level" | fix | minor | Vague. | → "• Sit or stand, but don't switch mid-case" | Intraop notes §1. |
+| sterile-field.svg footer | fix | minor | Covered only wet drapes, though it sits under a gowned scrub (a wet gown is changed). | → "Strike-through (soaked gown or cloth drape) is contaminated: change the gown; cover a wet drape with an impervious sterile drape." | Preop notes §7; Intraop notes §1. |
+| traffic-areas.svg "• ORs where sterile supplies / are open" | fix | minor | Defined the restricted area by when a mask is needed; ORs, procedure rooms and the clean core are restricted at all times. | → "• ORs, procedure rooms, clean core" / "(mask where sterile items are open)" | AORN / FGI traffic patterns; Fuller. |
+| traffic-areas.svg `<desc>` | fix | minor | Same location-versus-mask wording. | Rewritten to match. | As above. |
+| traffic-areas.svg "• ≥ 20 air exchanges an hour" | fix | minor | Left out the fresh-air minimum given in the notes. | → "• ≥ 20 air exchanges/hr (≥ 4 fresh)" | Preop notes §3. |
+| traffic-areas.svg footer "Exception: a negative-pressure room…" | fix | minor | "Exception" under "Inside the OR" suggested the OR is switched to negative pressure for TB. | → "Contrast: an airborne-isolation (negative-pressure) room pulls air in to keep TB from escaping." | Preop notes §3; CDC airborne isolation. |
+| preop.md §3 traffic-areas bullet (consistency edit) | fix | minor | Same short wording as the diagram ("restricted … ORs with open sterile supplies"); reviewer judged it consistent but suggested matching. | → "**restricted** (scrubs and head cover: ORs, procedure rooms, clean core; **mask** wherever sterile supplies are open)" | As above. |
+| wound-classes.svg "• A tract entered under / control" | fix | minor | "A tract" is vague when the diagram is read on its own (e.g. in the PDF). | → "• Resp/GI/GU tract entered" / "under control" | CDC wound classification; Micro notes §5. |
+| wound-classes.svg `<desc>` | fix | minor | Less complete than the visible diagram (tracts not named; Class I/II qualifiers missing). | Full rewrite naming the tracts and qualifiers. | As above. |

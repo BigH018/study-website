@@ -60,7 +60,7 @@
 | Air exchanges | **≥ 20 per hour**, ≥ 4 of fresh air |
 | Before the first case | **Damp dust** horizontal surfaces, lights and furniture |
 
-- **Traffic areas:** **unrestricted** (street clothes: locker room, desk) → **semi-restricted** (scrubs and head cover: corridors, clean and sterile supply storerooms) → **restricted** (scrubs, head cover **and mask**: ORs with open sterile supplies).
+- **Traffic areas:** **unrestricted** (street clothes: locker room, desk) → **semi-restricted** (scrubs and head cover: corridors, clean and sterile supply storerooms) → **restricted** (scrubs and head cover: ORs, procedure rooms, clean core; **mask** wherever sterile supplies are open).
 - **Negative-pressure** rooms contain **airborne** infections (TB).
 - A room that is **too warm** makes staff sweat onto the field.
 - **Case cart:** check it against the pick list and preference card **before** the case. **Emergency C-section** packs stay ready in the OB OR.
