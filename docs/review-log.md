@@ -12,6 +12,19 @@ Format:
 
 ---
 
+## 2026-12-06 — Stage 4 review: Surgical Pharmacology (independent reviewer subagent)
+
+Reviewed 80 items: **74 passed, 6 fixed, 0 deleted**. All passing and fixed items were stamped `reviewed: 2026-12-06`.
+
+| Item ID | Action | Severity | Problem found | Change made | Basis |
+|---|---|---|---|---|---|
+| PHA-Q-0087 | fix | minor | Rationale for option B (jaw rigidity) implies muscle rigidity is unrelated to opioids, but potent opioids given rapidly (fentanyl, remifentanil) can cause chest wall and jaw rigidity. The key is still correct (respiratory depression is the most serious and most common dangerous effect); only the rationale is misleading. | `optionRationales[1]` → Incorrect: Potent opioids given rapidly can cause chest wall rigidity, but this is uncommon; respiratory depression is the most frequent and most serious danger. Masseter (jaw) rigidity is classically an early MH sign after succinylcholine. | Snyder & Keegan, opioids (opioid-induced muscle rigidity; respiratory depression) |
+| PHA-Q-0119 | fix | minor | Stem asks in which patient carboprost should be "used with caution"; the carboprost (Hemabate) labeling lists caution in asthma but also in hypertension and diabetes, so options A and D are arguably defensible under that wording. Asking for the main relative contraindication leaves asthma as the only defensible answer; distractor rationales updated to say why. | `stem` → Carboprost (Hemabate) is used for postpartum hemorrhage. Which patient condition is its main relative contraindication?; `optionRationales[0]` → Incorrect: Diabetes isn’t the main concern with carboprost; the classic risk is bronchospasm, so asthma is the key contraindication.; `optionRationales[3]` → Incorrect: Hypertension is the classic contraindication to methylergonovine (Methergine), not the main contraindication to carboprost. | Snyder & Keegan, uterotonics; carboprost tromethamine prescribing information (precautions) |
+| PHA-Q-0122 | fix | minor | Rationale for option C is vague ("doesn't prolong action that much"); hyaluronidase does not prolong the block at all, and faster spread can even shorten it. | `optionRationales[2]` → Incorrect: It does not prolong the block; by speeding spread it may even shorten its duration slightly. | Snyder & Keegan, ophthalmic agents (hyaluronidase as a spreading agent) |
+| PHA-Q-0132 | fix | minor | Methylene blue rationale ("has other uses") does not say why it is wrong. | `optionRationales[1]` → Incorrect: Methylene blue marks tissue or shows leaks and fistulas; it is not used to stain the cornea or image retinal vessels. | Snyder & Keegan, diagnostic agents (dyes) |
+| PHA-Q-0134 | fix | minor | All three distractor rationales are the same generic line and do not say why each is wrong. | `optionRationales[0]` → Incorrect: High blood sugar and weight gain are typical of corticosteroids, not aminoglycosides.; `optionRationales[2]` → Incorrect: Bleeding and low platelets are linked to anticoagulants such as heparin (HIT), not gentamicin.; `optionRationales[3]` → Incorrect: Hair loss is a chemotherapy effect; gentamicin's key toxicities are to the kidneys and inner ear. | Snyder & Keegan, antibiotics (aminoglycoside nephrotoxicity and ototoxicity) |
+| PHA-Q-0139 | fix | minor | Rationale for 20 kg says "That halves the weight", but half of 88 is 44; 20 kg is what you get by dividing by about 4.4 (20 kg = 44 lb). | `optionRationales[1]` → Incorrect: 20 kg is only 44 lb; it comes from dividing by 4.4 instead of 2.2. | Dosage calculation: 1 kg = 2.2 lb |
+
 ## 2026-12-06 — Stage 4 review: Microbiology (independent reviewer subagent)
 
 Reviewed 80 items: **66 passed, 14 fixed, 0 deleted**. All passing and fixed items were stamped `reviewed: 2026-12-06`.

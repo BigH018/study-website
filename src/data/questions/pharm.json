@@ -1859,7 +1859,8 @@
       "Incorrect: It isn’t an opioid.",
       "Incorrect: It isn’t inhaled."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, neuromuscular blockers"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, neuromuscular blockers",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0082",
@@ -1881,7 +1882,8 @@
       "Incorrect: Dantrolene treats MH.",
       "Incorrect: Flumazenil reverses benzodiazepines."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, neuromuscular blockers"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, neuromuscular blockers",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0083",
@@ -1903,7 +1905,8 @@
       "Correct: Neostigmine also stimulates muscarinic receptors; glycopyrrolate blocks those effects.",
       "Incorrect: It doesn’t reverse opioids."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, neuromuscular blockers"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, neuromuscular blockers",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0084",
@@ -1925,7 +1928,8 @@
       "Incorrect: It is given IV.",
       "Incorrect: It doesn’t paralyze."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, sedatives"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, sedatives",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0085",
@@ -1947,7 +1951,8 @@
       "Incorrect: It acts quickly.",
       "Correct: Desflurane is pungent and irritating, so sevoflurane is used for mask induction."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, inhalation anesthetics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, inhalation anesthetics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0086",
@@ -1969,7 +1974,8 @@
       "Incorrect: Light isn’t the main concern.",
       "Incorrect: It doesn’t crystallize quickly."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, IV anesthetics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, IV anesthetics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0087",
@@ -1987,11 +1993,12 @@
     "explanation": "Watch breathing after opioids; naloxone reverses them.",
     "optionRationales": [
       "Incorrect: They don’t raise blood sugar.",
-      "Incorrect: Jaw rigidity suggests MH after succinylcholine.",
+      "Incorrect: Potent opioids given rapidly can cause chest wall rigidity, but this is uncommon; respiratory depression is the most frequent and most serious danger. Masseter (jaw) rigidity is classically an early MH sign after succinylcholine.",
       "Incorrect: They sedate, not alert.",
       "Correct: Opioids can slow or stop breathing."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, opioids"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, opioids",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0088",
@@ -2013,7 +2020,8 @@
       "Incorrect: Methadone is very long-acting.",
       "Incorrect: Hydromorphone lasts hours."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, opioids"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, opioids",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0089",
@@ -2035,7 +2043,8 @@
       "Incorrect: It isn’t an opioid.",
       "Correct: As an NSAID, ketorolac affects platelets and kidney function."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, analgesics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, analgesics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0090",
@@ -2057,7 +2066,8 @@
       "Incorrect: It isn’t a paralytic.",
       "Correct: Acetaminophen is part of multimodal pain control."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, analgesics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, analgesics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0091",
@@ -2079,7 +2089,8 @@
       "Incorrect: Succinylcholine is a muscle relaxant.",
       "Incorrect: Protamine reverses heparin."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antiemetics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antiemetics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0092",
@@ -2101,7 +2112,8 @@
       "Incorrect: Nitroglycerin patches are for angina.",
       "Correct: Transdermal scopolamine prevents PONV and motion sickness."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antiemetics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antiemetics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0093",
@@ -2123,7 +2135,8 @@
       "Correct: Propofol (with opioids and nondepolarizers) is a non-triggering technique.",
       "Incorrect: Desflurane is a volatile trigger."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, malignant hyperthermia"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, malignant hyperthermia",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0094",
@@ -2145,7 +2158,8 @@
       "Incorrect: Succinylcholine has no effect on blood glucose; the danger is potassium release.",
       "Incorrect: It doesn’t affect clotting or make burn wounds bleed."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, neuromuscular blockers"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, neuromuscular blockers",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0095",
@@ -2167,7 +2181,8 @@
       "Correct: As a depolarizing blocker, it first triggers contractions, then paralysis.",
       "Incorrect: Fasciculations aren’t allergy."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, neuromuscular blockers"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, neuromuscular blockers",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0096",
@@ -2189,7 +2204,8 @@
       "Incorrect: One agent alone isn’t balanced anesthesia.",
       "Incorrect: That describes sedation."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, general anesthesia"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, general anesthesia",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0097",
@@ -2211,7 +2227,8 @@
       "Incorrect: MAC isn’t onset time.",
       "Correct: MAC is a measure of potency; a lower MAC means a more potent agent."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, inhalation anesthetics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, inhalation anesthetics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0098",
@@ -2233,7 +2250,8 @@
       "Correct: Esters are metabolized to PABA, which causes more allergic reactions; amides rarely cause true allergy.",
       "Incorrect: Allergy rates differ, because only esters break down to PABA."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0099",
@@ -2255,7 +2273,8 @@
       "Incorrect: It isn’t an opioid.",
       "Correct: Lidocaine is an amide local anesthetic."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0100",
@@ -2277,7 +2296,8 @@
       "Incorrect: It is far more potent.",
       "Incorrect: It is much more potent."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, opioids"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, opioids",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0101",
@@ -2299,7 +2319,8 @@
       "Incorrect: Stage 3 is surgical anesthesia.",
       "Incorrect: Stage 4 is overdose."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, general anesthesia"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, general anesthesia",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0102",
@@ -2321,7 +2342,8 @@
       "Incorrect: General makes the patient unconscious.",
       "Incorrect: Epidural is into the epidural space."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0103",
@@ -2343,7 +2365,8 @@
       "Correct: A caudal block is an epidural injection through the sacral hiatus.",
       "Incorrect: Retrobulbar is for the eye."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0104",
@@ -2365,7 +2388,8 @@
       "Incorrect: A Bier block is an IV regional block of a limb.",
       "Correct: A saddle block with the patient sitting numbs the area that would touch a saddle."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0105",
@@ -2387,7 +2411,8 @@
       "Correct: Injecting the patient’s own blood into the epidural space seals the CSF leak.",
       "Incorrect: Muscle relaxants don’t seal the leak."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0106",
@@ -2409,7 +2434,8 @@
       "Incorrect: The signs fit a high block, not prep allergy.",
       "Incorrect: A headache comes later and is mild by comparison."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0107",
@@ -2431,7 +2457,8 @@
       "Correct: Injection behind or around the globe numbs and immobilizes the eye.",
       "Incorrect: Interscalene is for the shoulder."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0108",
@@ -2453,7 +2480,8 @@
       "Incorrect: A fast-acting relaxant is used.",
       "Correct: RSI quickly intubates patients with a full stomach to limit aspiration."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, general anesthesia"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, general anesthesia",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0109",
@@ -2475,7 +2503,8 @@
       "Incorrect: That isn’t an airway technique.",
       "Correct: Intubating while the patient breathes spontaneously keeps the airway safe until it is secured."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, general anesthesia"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, general anesthesia",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0110",
@@ -2497,7 +2526,8 @@
       "Correct: The phrenic nerve lies close by and is commonly blocked, paralyzing half the diaphragm.",
       "Incorrect: The larynx isn’t blocked this way."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0111",
@@ -2519,7 +2549,8 @@
       "Incorrect: That is general anesthesia.",
       "Incorrect: That is minimal sedation."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, sedation"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, sedation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0112",
@@ -2541,7 +2572,8 @@
       "Incorrect: A gamma probe detects radioactivity.",
       "Incorrect: Doppler detects blood flow."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0113",
@@ -2563,7 +2595,8 @@
       "Incorrect: It has side effects.",
       "Correct: Regional anesthesia numbs an area while limiting whole-body drug effects."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0114",
@@ -2585,7 +2618,8 @@
       "Incorrect: Epinephrine isn’t used in a Bier block.",
       "Incorrect: Bupivacaine is too cardiotoxic."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, regional anesthesia",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0115",
@@ -2607,7 +2641,8 @@
       "Incorrect: It isn’t a sedative.",
       "Correct: Rapid vancomycin causes histamine release (flushing, hypotension), so it runs over at least an hour."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antibiotics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antibiotics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0116",
@@ -2629,7 +2664,8 @@
       "Incorrect: Sterile water causes hemolysis.",
       "Correct: Normal saline is compatible with red cells."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, IV solutions"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, IV solutions",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0117",
@@ -2651,7 +2687,8 @@
       "Correct: D5W becomes hypotonic in the body, so little stays in the circulation.",
       "Incorrect: It has no sodium."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, IV solutions"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, IV solutions",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0118",
@@ -2673,14 +2710,15 @@
       "Incorrect: It isn’t an anesthetic.",
       "Incorrect: It isn’t a hemostat."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, IV solutions"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, IV solutions",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0119",
     "category": "pharm",
     "subtopic": "III.C.1.c",
     "difficulty": 3,
-    "stem": "Carboprost (Hemabate) is used for postpartum hemorrhage. In which patient should it be used with caution?",
+    "stem": "Carboprost (Hemabate) is used for postpartum hemorrhage. Which patient condition is its main relative contraindication?",
     "options": [
       "A patient with type 2 diabetes",
       "A patient with asthma",
@@ -2690,12 +2728,13 @@
     "answer": 1,
     "explanation": "Uterotonics: oxytocin, methylergonovine (avoid in hypertension), carboprost (avoid in asthma), misoprostol.",
     "optionRationales": [
-      "Incorrect: Diabetes isn’t the main concern.",
+      "Incorrect: Diabetes isn’t the main concern with carboprost; the classic risk is bronchospasm, so asthma is the key contraindication.",
       "Correct: Carboprost can cause bronchospasm, so asthma is a relative contraindication.",
       "Incorrect: Latex allergy isn’t related.",
-      "Incorrect: High BP is the concern with methylergonovine."
+      "Incorrect: Hypertension is the classic contraindication to methylergonovine (Methergine), not the main contraindication to carboprost."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, uterotonics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, uterotonics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0120",
@@ -2717,7 +2756,8 @@
       "Incorrect: It isn’t a vasopressor.",
       "Incorrect: Protamine reverses heparin."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, hemostatic drugs"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, hemostatic drugs",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0121",
@@ -2739,7 +2779,8 @@
       "Incorrect: Enoxaparin is an anticoagulant.",
       "Incorrect: Heparin is an anticoagulant."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, hemostatic drugs"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, hemostatic drugs",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0122",
@@ -2758,10 +2799,11 @@
     "optionRationales": [
       "Incorrect: It isn’t a dye.",
       "Incorrect: It isn’t a hemostat.",
-      "Incorrect: It doesn’t prolong action that much.",
+      "Incorrect: It does not prolong the block; by speeding spread it may even shorten its duration slightly.",
       "Correct: Hyaluronidase breaks down tissue ground substance, improving spread."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, ophthalmic agents"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, ophthalmic agents",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0123",
@@ -2783,7 +2825,8 @@
       "Incorrect: Nitroglycerin lowers BP.",
       "Incorrect: Esmolol lowers heart rate."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, vasopressors"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, vasopressors",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0124",
@@ -2805,7 +2848,8 @@
       "Incorrect: Ephedrine speeds the heart.",
       "Correct: Esmolol is a fast, short-acting beta blocker."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, cardiovascular drugs"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, cardiovascular drugs",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0125",
@@ -2827,7 +2871,8 @@
       "Incorrect: Ephedrine raises BP.",
       "Correct: Nitroglycerin is a vasodilator."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, cardiovascular drugs"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, cardiovascular drugs",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0126",
@@ -2849,7 +2894,8 @@
       "Incorrect: Magnesium hydroxide is an antacid or laxative.",
       "Incorrect: Potassium would worsen hyperkalemia."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, electrolytes"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, electrolytes",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0127",
@@ -2871,7 +2917,8 @@
       "Incorrect: Dantrolene relaxes the muscles.",
       "Correct: MH causes severe acidosis, which bicarbonate helps correct."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, malignant hyperthermia"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, malignant hyperthermia",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0128",
@@ -2893,7 +2940,8 @@
       "Correct: Glucagon relaxes smooth muscle, including the sphincter of Oddi.",
       "Incorrect: It doesn’t change contrast density."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, diagnostic agents"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, diagnostic agents",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0129",
@@ -2915,7 +2963,8 @@
       "Incorrect: It doesn’t speed setting.",
       "Incorrect: Skin prep is still needed."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antibiotics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antibiotics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0130",
@@ -2937,7 +2986,8 @@
       "Incorrect: Thrombin is a hemostat.",
       "Incorrect: Bone wax is for bone."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, topical agents"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, topical agents",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0131",
@@ -2959,7 +3009,8 @@
       "Incorrect: Steroid cream doesn’t numb.",
       "Incorrect: Silver sulfadiazine is for burns."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0132",
@@ -2977,11 +3028,12 @@
     "explanation": "Know the main surgical dyes and their uses.",
     "optionRationales": [
       "Incorrect: Gentian violet marks skin.",
-      "Incorrect: Methylene blue has other uses.",
+      "Incorrect: Methylene blue marks tissue or shows leaks and fistulas; it is not used to stain the cornea or image retinal vessels.",
       "Correct: Fluorescein glows under blue light, showing corneal defects and retinal vessels.",
       "Incorrect: Indigo carmine is used to check the ureters."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, diagnostic agents"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, diagnostic agents",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0133",
@@ -3003,7 +3055,8 @@
       "Incorrect: 2 mg is far too little and too late.",
       "Incorrect: Oral doses the night before aren’t prophylaxis."
     ],
-    "reference": "ASHP/IDSA, antimicrobial prophylaxis in surgery"
+    "reference": "ASHP/IDSA, antimicrobial prophylaxis in surgery",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0134",
@@ -3020,12 +3073,13 @@
     "answer": 1,
     "explanation": "Aminoglycosides: monitor kidneys and hearing.",
     "optionRationales": [
-      "Incorrect: Those aren’t the key effects.",
+      "Incorrect: High blood sugar and weight gain are typical of corticosteroids, not aminoglycosides.",
       "Correct: Aminoglycosides like gentamicin are nephrotoxic and ototoxic.",
-      "Incorrect: Those aren’t the key effects.",
-      "Incorrect: Those aren’t the key effects."
+      "Incorrect: Bleeding and low platelets are linked to anticoagulants such as heparin (HIT), not gentamicin.",
+      "Incorrect: Hair loss is a chemotherapy effect; gentamicin's key toxicities are to the kidneys and inner ear."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antibiotics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antibiotics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0135",
@@ -3047,7 +3101,8 @@
       "Correct: Diphenhydramine is an antihistamine.",
       "Incorrect: Succinylcholine is a relaxant."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antihistamines"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antihistamines",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0136",
@@ -3069,7 +3124,8 @@
       "Correct: H₂ blockers lower gastric acidity, lessening lung damage if aspiration occurs.",
       "Incorrect: It isn’t an anticoagulant."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, gastrointestinal drugs"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, gastrointestinal drugs",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0137",
@@ -3091,7 +3147,8 @@
       "Correct: Metoclopramide increases gastric motility, reducing stomach contents.",
       "Incorrect: Naloxone reverses opioids."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, gastrointestinal drugs"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, gastrointestinal drugs",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0138",
@@ -3113,7 +3170,8 @@
       "Incorrect: It isn’t an anticoagulant.",
       "Incorrect: It isn’t an anesthetic."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antibiotics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, antibiotics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0139",
@@ -3131,11 +3189,12 @@
     "explanation": "To convert pounds to kilograms, divide by 2.2 (1 kg = 2.2 lb).",
     "optionRationales": [
       "Incorrect: Pounds and kilograms differ.",
-      "Incorrect: That halves the weight.",
+      "Incorrect: 20 kg is only 44 lb; it comes from dividing by 4.4 instead of 2.2.",
       "Correct: 88 ÷ 2.2 = 40 kg.",
       "Incorrect: That multiplies instead of divides."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0140",
@@ -3157,7 +3216,8 @@
       "Incorrect: 100.4 °F is 38 °C.",
       "Incorrect: 212 °F is boiling."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0141",
@@ -3179,7 +3239,8 @@
       "Incorrect: 1 mL is too little.",
       "Incorrect: 15 mL is a tablespoon."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0142",
@@ -3201,7 +3262,8 @@
       "Incorrect: 0.1 mg/mL is 1:10,000.",
       "Correct: 1:1,000 = 1 g in 1,000 mL = 1 mg/mL."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0143",
@@ -3223,7 +3285,8 @@
       "Incorrect: 50 mcg/mL would be 1:20,000.",
       "Correct: 1:200,000 = 1 g in 200,000 mL = 0.005 mg/mL = 5 mcg/mL."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0144",
@@ -3245,7 +3308,8 @@
       "Incorrect: 0.25 mg/mL is 0.025%.",
       "Incorrect: 250 mg/mL is 25%."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0145",
@@ -3267,7 +3331,8 @@
       "Incorrect: 50 g would be 50%.",
       "Incorrect: 500 g is impossible here."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0146",
@@ -3289,7 +3354,8 @@
       "Correct: Water-based fluids weigh about 1 g per mL, so 1 L ≈ 1 kg.",
       "Incorrect: 100 g is 100 mL."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0147",
@@ -3311,7 +3377,8 @@
       "Incorrect: 250 mg would need 100 mL.",
       "Incorrect: 0.25 mg is far too little."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0148",
@@ -3333,7 +3400,8 @@
       "Incorrect: 0300 is 3:00 a.m.",
       "Incorrect: 1700 is 5:00 p.m."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0149",
@@ -3355,7 +3423,8 @@
       "Incorrect: 100 is the number of centimeters in a meter, not millimeters in a centimeter.",
       "Incorrect: 1,000 mm is a meter."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0150",
@@ -3377,7 +3446,8 @@
       "Correct: One tablespoon ≈ 15 mL, so 2 ≈ 30 mL.",
       "Incorrect: 60 mL is 4 tablespoons."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0151",
@@ -3399,7 +3469,8 @@
       "Incorrect: 7 mg/kg is lidocaine with epinephrine.",
       "Incorrect: That is too low to be the usual limit."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0152",
@@ -3421,7 +3492,8 @@
       "Incorrect: 125 is the mg, not mL.",
       "Correct: 2.5 mg/kg × 50 kg = 125 mg; 125 mg ÷ 2.5 mg/mL = 50 mL."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, dosage calculation",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0153",
@@ -3443,7 +3515,8 @@
       "Correct: Full anticoagulation for bypass uses about 300–400 units/kg, confirmed by activated clotting time.",
       "Incorrect: 5 units/kg is far too little."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, anticoagulants"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, anticoagulants",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0154",
@@ -3465,7 +3538,8 @@
       "Incorrect: Glucose isn’t a clotting test.",
       "Incorrect: A1c reflects long-term glucose."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, anticoagulants"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, anticoagulants",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0155",
@@ -3487,7 +3561,8 @@
       "Incorrect: They aren’t always allergic.",
       "Incorrect: They usually need less."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0156",
@@ -3509,7 +3584,8 @@
       "Correct: Toxicity is additive, so the combined dose must stay within safe limits.",
       "Incorrect: Mixing doesn’t remove toxicity; each drug keeps its own toxic effects."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0157",
@@ -3531,7 +3607,8 @@
       "Incorrect: It doesn’t lower blood sugar.",
       "Incorrect: It prolongs, not stops, the local."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0158",
@@ -3553,7 +3630,8 @@
       "Incorrect: 1,000 units/kg is far too high.",
       "Incorrect: 1 unit/kg is ineffective."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, anticoagulants"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, anticoagulants",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0159",
@@ -3575,7 +3653,8 @@
       "Incorrect: The area is very vascular.",
       "Incorrect: Ribs don’t dissolve drugs."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "PHA-Q-0160",
@@ -3597,6 +3676,7 @@
       "Correct: Aspirating before injection helps avoid accidental intravascular injection and toxicity.",
       "Incorrect: Drug checks are done earlier."
     ],
-    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics"
+    "reference": "Snyder & Keegan – Pharmacology for the Surgical Technologist, local anesthetics",
+    "reviewed": "2026-12-06"
   }
 ]
