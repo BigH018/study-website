@@ -18258,5 +18258,1435 @@
       "Correct: The ratchet holds the clamp closed at different degrees of pressure."
     ],
     "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0806",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 2,
+    "stem": "During a laparoscopy, the video image becomes very dark. What should the scrub check first?",
+    "options": [
+      "The suction canister level and the suction tubing connections",
+      "The ESU return electrode and the generator alarm display panel",
+      "The insufflator pressure setting and the CO₂ tank level",
+      "The light cable connections and the light source intensity"
+    ],
+    "answer": 3,
+    "explanation": "Dark image: check cable connections at both ends, light source setting, and cable fibers.",
+    "optionRationales": [
+      "Incorrect: Suction doesn’t affect brightness.",
+      "Incorrect: The ESU doesn’t control the image.",
+      "Incorrect: Insufflation affects the space, not image brightness.",
+      "Correct: A dark image usually comes from a loose light cable, a low light setting or damaged fibers."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0807",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 2,
+    "stem": "How can the scrub check a fiber-optic light cable for broken fibers before use?",
+    "options": [
+      "Plug it into the camera head and check the white balance on screen",
+      "Bend it into a tight loop and listen closely for a cracking sound",
+      "Hold one end to a light and look for dark spots at the other end",
+      "Soak it in sterile water and look for bubbles from the cable"
+    ],
+    "answer": 2,
+    "explanation": "Inspect light cables for broken fibers; handle them in loose coils, never kinked.",
+    "optionRationales": [
+      "Incorrect: White balance doesn’t show broken fibers.",
+      "Incorrect: Tight bending damages fibers.",
+      "Correct: Dark dots at the far end show broken fibers, which reduce light delivered.",
+      "Incorrect: Soaking doesn’t test fibers."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0808",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 2,
+    "stem": "A 5 mm instrument is passed through a 10 mm port, and gas is leaking around it. What fixes this?",
+    "options": [
+      "A larger 12 mm port at the same site",
+      "A higher pressure on the insufflator",
+      "A wet lap sponge around the port",
+      "A reducer cap or converter on the port"
+    ],
+    "answer": 3,
+    "explanation": "Use reducers when a smaller instrument goes through a larger port.",
+    "optionRationales": [
+      "Incorrect: A bigger port makes the leak worse.",
+      "Incorrect: Raising pressure doesn’t stop a leak.",
+      "Incorrect: A sponge doesn’t seal a port valve.",
+      "Correct: A reducer seals the port around the smaller instrument."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0809",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 2,
+    "stem": "During a laparoscopy, the insufflator alarms and shows that the CO₂ supply is empty. What should be done?",
+    "options": [
+      "The scrub opens all of the port stopcocks",
+      "The circulator changes to a full CO₂ tank",
+      "The scrub connects room air from the wall outlet",
+      "The surgeon converts the case to an open one"
+    ],
+    "answer": 1,
+    "explanation": "Check CO₂ supply before laparoscopy and keep a full spare tank available.",
+    "optionRationales": [
+      "Incorrect: Opening stopcocks lets the abdomen deflate.",
+      "Correct: A full backup tank is connected; tank levels should be checked before the case.",
+      "Incorrect: Room air must never be used to insufflate.",
+      "Incorrect: An empty tank doesn’t require conversion."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0810",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 3,
+    "stem": "The insufflator shows high gas flow, but the abdomen won’t stay inflated. What is the most likely cause?",
+    "options": [
+      "A leak, such as an open stopcock or a dislodged port",
+      "A preset pressure that has been set too high",
+      "An empty CO₂ tank on the back of the insufflator",
+      "A kinked insufflation tube between the tank and port"
+    ],
+    "answer": 0,
+    "explanation": "High flow + low pressure = leak; low flow + high pressure = obstruction (closed stopcock, kink).",
+    "optionRationales": [
+      "Correct: High flow with low pressure means gas is escaping, for example through an open valve or a port that has slipped out.",
+      "Incorrect: A high pressure setting would distend the abdomen more.",
+      "Incorrect: An empty tank gives no flow.",
+      "Incorrect: A kink causes high pressure and low flow."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0811",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 1,
+    "stem": "How is a non-sterile laparoscopic camera head prepared for use on the sterile field?",
+    "options": [
+      "It is wrapped in a sterile towel with tape",
+      "It is covered with a sterile camera sleeve",
+      "It is held by the circulator throughout",
+      "It is wiped with alcohol before the case"
+    ],
+    "answer": 1,
+    "explanation": "Non-sterile camera heads and cords are covered with sterile sleeves.",
+    "optionRationales": [
+      "Incorrect: A towel and tape isn’t a secure barrier.",
+      "Correct: A sterile sleeve covers the camera head and cable so they can be used on the field.",
+      "Incorrect: The circulator can’t hold items on the field.",
+      "Incorrect: Alcohol doesn’t sterilize the camera."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0812",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 2,
+    "stem": "The image on the monitor is tilted so that the surgeon’s view is off level. How is it usually corrected?",
+    "options": [
+      "Rotate the camera head on the scope until the image is level",
+      "Rotate the trocar in the abdominal wall to level it",
+      "Rotate the monitor on its arm until the picture looks level",
+      "Rotate the light post until the picture straightens out"
+    ],
+    "answer": 0,
+    "explanation": "Camera head controls the horizon; the light post aims an angled scope.",
+    "optionRationales": [
+      "Correct: The camera head orientation sets the horizon; keeping its buttons up usually keeps the image level.",
+      "Incorrect: Rotating the trocar doesn’t level the image.",
+      "Incorrect: Turning the monitor doesn’t fix the camera orientation.",
+      "Incorrect: The light post changes the view direction of an angled scope, not the horizon."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0813",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 1,
+    "stem": "Where should the video monitor usually be placed for a laparoscopic case?",
+    "options": [
+      "Opposite the surgeon, in a direct line of sight",
+      "Anywhere, as long as the scrub can see it",
+      "Behind the surgeon, so the screen is out of the way",
+      "Next to the anesthesia machine, at head height"
+    ],
+    "answer": 0,
+    "explanation": "Monitors go opposite the operating surgeon, in line with the target organ.",
+    "optionRationales": [
+      "Correct: The monitor should face the surgeon across the patient so the surgeon looks straight ahead.",
+      "Incorrect: The surgeon’s view matters most.",
+      "Incorrect: Behind the surgeon would mean turning away from the field.",
+      "Incorrect: Near anesthesia may not be in line with the surgeon."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0814",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 3,
+    "stem": "During laparoscopy with monopolar instruments, why is the insulation on each instrument inspected and why are all-metal ports preferred over metal-plastic hybrid ports?",
+    "options": [
+      "To make sure the light cable stays cool enough at the tip of the laparoscope",
+      "To stop the camera image from flickering whenever the ESU is activated",
+      "To keep CO₂ from leaking through gaps around the instrument shafts",
+      "To prevent stray-current burns from insulation failure or capacitive coupling"
+    ],
+    "answer": 3,
+    "explanation": "Laparoscopic monopolar safety: inspect insulation, avoid hybrid trocars, use the lowest power, active electrode monitoring if available.",
+    "optionRationales": [
+      "Incorrect: Insulation isn’t about light cable heat.",
+      "Incorrect: Image interference isn’t the reason.",
+      "Incorrect: Insulation isn’t a gas seal.",
+      "Correct: Damaged insulation and capacitive coupling can send current to unseen bowel; hybrid ports trap charge that can’t dissipate."
+    ],
+    "reference": "Fuller – Surgical Technology, electrosurgery"
+  },
+  {
+    "id": "INT-Q-0815",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 2,
+    "stem": "The laparoscope is taken out of the abdomen to be cleaned. What should be done with the light source?",
+    "options": [
+      "Turn it to maximum",
+      "Put it on standby",
+      "Leave it on the drape",
+      "Unplug it from the wall"
+    ],
+    "answer": 1,
+    "explanation": "Put the light source on standby whenever the scope isn’t in the patient.",
+    "optionRationales": [
+      "Incorrect: Maximum makes the tip hotter.",
+      "Correct: Standby prevents the hot cable tip from burning the drapes or patient while the scope is out.",
+      "Incorrect: A lit scope on the drape can start a fire.",
+      "Incorrect: Unplugging isn’t needed; standby is enough."
+    ],
+    "reference": "AORN Guidelines, fire safety"
+  },
+  {
+    "id": "INT-Q-0816",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 3,
+    "stem": "After the operating microscope is draped and its accessories are attached, why is it balanced?",
+    "options": [
+      "So the light source cools down more quickly",
+      "So the drape is pulled tight over the objective lens",
+      "So it stays where it is placed without drifting",
+      "So the eyepieces match the surgeon’s eye spacing"
+    ],
+    "answer": 2,
+    "explanation": "Balance the microscope after draping and adding accessories, and lock the brakes.",
+    "optionRationales": [
+      "Incorrect: Balancing doesn’t affect cooling.",
+      "Incorrect: Drape tension isn’t the reason.",
+      "Correct: Adding the drape and attachments changes the weight; balancing keeps the head from drifting or falling.",
+      "Incorrect: Eyepieces are set separately."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic and microsurgery"
+  },
+  {
+    "id": "INT-Q-0817",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 2,
+    "stem": "Where is the microscope foot pedal placed?",
+    "options": [
+      "Under the anesthesia machine, out of the way",
+      "Beside the scrub, near the Mayo stand",
+      "Right next to the ESU foot pedal for the team",
+      "Where the surgeon’s foot can reach it"
+    ],
+    "answer": 3,
+    "explanation": "Position foot pedals for the user and keep different pedals clearly separated.",
+    "optionRationales": [
+      "Incorrect: Anesthesia doesn’t use it.",
+      "Incorrect: The scrub doesn’t operate it.",
+      "Incorrect: Placing it next to the ESU pedal can cause the wrong pedal to be pressed.",
+      "Correct: The surgeon controls zoom and focus with the pedal, so it goes by their foot."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic and microsurgery"
+  },
+  {
+    "id": "INT-Q-0818",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 2,
+    "stem": "How should the operating microscope be moved into the room?",
+    "options": [
+      "Rolled with all of its brakes on for safety",
+      "Moved by one person holding the lens head",
+      "With the arms locked, pushed by the handles",
+      "Pulled along by the binocular eyepieces"
+    ],
+    "answer": 2,
+    "explanation": "Move the microscope with arms folded and locked, using the base handles; lock brakes when positioned.",
+    "optionRationales": [
+      "Incorrect: Brakes are released to move it, then locked in place.",
+      "Incorrect: Holding the lens can damage the optics.",
+      "Correct: Locking the arms and pushing by the base handles prevents damage to the optics.",
+      "Incorrect: Pulling by the eyepieces can damage them."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic and microsurgery"
+  },
+  {
+    "id": "INT-Q-0819",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 2,
+    "stem": "Right after the harmonic scalpel has been used, what should the scrub keep in mind?",
+    "options": [
+      "The device needs a grounding pad on the patient",
+      "The active blade stays hot and can burn tissue",
+      "The device must be rinsed in saline after every use",
+      "The device can only be used on bone surfaces"
+    ],
+    "answer": 1,
+    "explanation": "Ultrasonic blades stay hot after use; rest them in a safe place.",
+    "optionRationales": [
+      "Incorrect: Ultrasonic energy doesn’t need a dispersive pad.",
+      "Correct: The blade can stay hot for some time after activation, so it isn’t rested on the patient or drapes.",
+      "Incorrect: Routine rinsing in saline isn’t required after each use.",
+      "Incorrect: It is used on soft tissue and vessels, not bone."
+    ],
+    "reference": "Fuller – Surgical Technology, energy devices"
+  },
+  {
+    "id": "INT-Q-0820",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 2,
+    "stem": "Which device fragments and suctions tissue, for example for tumor removal in the brain or liver?",
+    "options": [
+      "A harmonic scalpel with shears",
+      "A CO₂ laser on an articulated arm",
+      "An ultrasonic aspirator (CUSA)",
+      "A bipolar forceps with irrigation"
+    ],
+    "answer": 2,
+    "explanation": "CUSA: ultrasonic fragmentation, irrigation and aspiration; spares vessels and nerves more than cutting.",
+    "optionRationales": [
+      "Incorrect: A harmonic scalpel cuts and coagulates but doesn’t aspirate.",
+      "Incorrect: A CO₂ laser vaporizes tissue but doesn’t aspirate it.",
+      "Correct: An ultrasonic surgical aspirator breaks up tissue with vibration and suctions it away with irrigation.",
+      "Incorrect: Bipolar forceps coagulate."
+    ],
+    "reference": "Fuller – Surgical Technology, energy devices"
+  },
+  {
+    "id": "INT-Q-0821",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 2,
+    "stem": "Compared with monopolar electrosurgery, what is an advantage of the harmonic scalpel?",
+    "options": [
+      "It cools tissue, so no burns are possible with it",
+      "It cuts bone faster than a sagittal saw does",
+      "No electrical current passes through the patient",
+      "It needs no power source or generator to work at all"
+    ],
+    "answer": 2,
+    "explanation": "Harmonic: mechanical vibration, coagulation at lower temperature, less lateral spread, no current through the patient.",
+    "optionRationales": [
+      "Incorrect: It still produces heat and can burn.",
+      "Incorrect: It isn’t used for bone.",
+      "Correct: Ultrasonic energy doesn’t send current through the patient, so no pad is needed and stray-current risk is avoided.",
+      "Incorrect: It needs a generator."
+    ],
+    "reference": "Fuller – Surgical Technology, energy devices"
+  },
+  {
+    "id": "INT-Q-0822",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 2,
+    "stem": "During a TKA, which power saw makes the flat bone cuts with a blade that moves side to side?",
+    "options": [
+      "Reciprocating saw",
+      "Gigli wire saw",
+      "Craniotome",
+      "Sagittal saw"
+    ],
+    "answer": 3,
+    "explanation": "Sagittal: side to side (TKA cuts). Reciprocating: back and forth (sternum). Oscillating: arc-like.",
+    "optionRationales": [
+      "Incorrect: A reciprocating saw moves in and out.",
+      "Incorrect: A Gigli saw is a manual wire saw.",
+      "Incorrect: A craniotome cuts the skull.",
+      "Correct: The sagittal saw blade oscillates side to side in the plane of the blade for flat cuts."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic instrumentation"
+  },
+  {
+    "id": "INT-Q-0823",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 2,
+    "stem": "Which power saw with a foot plate guard is used to split the sternum?",
+    "options": [
+      "Sagittal saw",
+      "Reciprocating sternal saw",
+      "Oscillating cast-removal saw",
+      "Pneumatic craniotome"
+    ],
+    "answer": 1,
+    "explanation": "Sternotomy uses a reciprocating saw with a protective foot plate.",
+    "optionRationales": [
+      "Incorrect: A sagittal saw isn’t used to split the sternum.",
+      "Correct: A reciprocating sternal saw has a guard that protects the structures behind the sternum.",
+      "Incorrect: A cast saw removes casts.",
+      "Incorrect: A craniotome is for the skull."
+    ],
+    "reference": "Fuller – Surgical Technology, cardiac surgery"
+  },
+  {
+    "id": "INT-Q-0824",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 3,
+    "stem": "Before a split-thickness skin graft is harvested, what must be checked on the electric dermatome?",
+    "options": [
+      "The thickness setting and the width guard",
+      "The insulation on the cord and the pad site",
+      "The suction tubing and the foot pedal",
+      "The battery level and the irrigation flow"
+    ],
+    "answer": 0,
+    "explanation": "Check the dermatome thickness and width settings with the surgeon before harvesting.",
+    "optionRationales": [
+      "Correct: The thickness (in thousandths of an inch) and the width plate set the size of the graft.",
+      "Incorrect: A dermatome doesn’t use a dispersive pad.",
+      "Incorrect: Dermatomes don’t use suction.",
+      "Incorrect: Dermatomes don’t use irrigation."
+    ],
+    "reference": "Fuller – Surgical Technology, plastic surgery"
+  },
+  {
+    "id": "INT-Q-0825",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 2,
+    "stem": "How is a pneumatic drill’s pressure set before use?",
+    "options": [
+      "As high as the regulator allows, for power",
+      "As low as possible, to reduce noise",
+      "To whatever the last case was set to",
+      "To the pressure the manufacturer specifies"
+    ],
+    "answer": 3,
+    "explanation": "Set pneumatic pressure to the maker’s specification, and inspect hoses.",
+    "optionRationales": [
+      "Incorrect: Too high can damage the tool or cause injury.",
+      "Incorrect: Too low won’t power the tool properly.",
+      "Incorrect: Settings must be checked for each tool and case.",
+      "Correct: The regulator is set to the manufacturer’s recommended pressure for that tool."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic instrumentation"
+  },
+  {
+    "id": "INT-Q-0826",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 2,
+    "stem": "During a robotic case, what should the scrub or bedside assistant watch for outside the patient?",
+    "options": [
+      "The CO₂ tank level stored in the next room",
+      "The room temperature shown on the wall display",
+      "Robot arms colliding with each other or the patient",
+      "The surgeon’s posture and comfort at the console"
+    ],
+    "answer": 2,
+    "explanation": "Bedside team: watch arms, patient contact points and instruments entering the body.",
+    "optionRationales": [
+      "Incorrect: The next room’s supply isn’t relevant.",
+      "Incorrect: Room temperature isn’t the main concern.",
+      "Correct: External arm collisions can injure the patient or cause instrument problems, so the bedside team watches for them.",
+      "Incorrect: Console posture isn’t their job."
+    ],
+    "reference": "Fuller – Surgical Technology, robotic surgery"
+  },
+  {
+    "id": "INT-Q-0827",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 3,
+    "stem": "During a robotic case, the bedside assistant changes an instrument. How is the new instrument safely brought back to where the old one was?",
+    "options": [
+      "Using the system’s guided tool change, watching on the monitor",
+      "Pushing it in quickly while the camera is turned away",
+      "Asking the circulator to guide it in from outside the field",
+      "Inserting it fully before the surgeon looks at the screen"
+    ],
+    "answer": 0,
+    "explanation": "Robotic instrument exchange: use guided tool change and insert under vision.",
+    "optionRationales": [
+      "Correct: Guided tool change returns the instrument to the last position, and insertion is watched on the monitor.",
+      "Incorrect: Blind fast insertion can injure organs.",
+      "Incorrect: The circulator is unsterile.",
+      "Incorrect: Insertion must be under vision."
+    ],
+    "reference": "Fuller – Surgical Technology, robotic surgery"
+  },
+  {
+    "id": "INT-Q-0828",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 2,
+    "stem": "Which laser is commonly used to break up urinary stones during ureteroscopy?",
+    "options": [
+      "Carbon dioxide laser",
+      "Excimer laser",
+      "Argon gas laser",
+      "Holmium:YAG laser"
+    ],
+    "answer": 3,
+    "explanation": "Holmium:YAG: lithotripsy via fiber; CO₂: surface tissue; Nd:YAG: deep coagulation.",
+    "optionRationales": [
+      "Incorrect: The CO₂ laser can’t pass through a fiber and is absorbed by water.",
+      "Incorrect: Excimer lasers are used for corneal surgery.",
+      "Incorrect: Argon lasers are used mainly in eye and skin work.",
+      "Correct: The holmium:YAG laser passes through a fine fiber and fragments stones."
+    ],
+    "reference": "Fuller – Surgical Technology, laser surgery"
+  },
+  {
+    "id": "INT-Q-0829",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 1,
+    "stem": "During laser use, what is done with the windows of the OR doors?",
+    "options": [
+      "They are left open so the room is well ventilated",
+      "They are covered if the laser can pass through them",
+      "They are taped across with a red warning stripe",
+      "They are cleaned so staff outside can see in"
+    ],
+    "answer": 1,
+    "explanation": "Laser safety: warning signs, covered windows when needed, matched eyewear, standby when not firing.",
+    "optionRationales": [
+      "Incorrect: OR windows aren’t opened.",
+      "Correct: Covering windows keeps laser light from reaching people outside the room.",
+      "Incorrect: Tape doesn’t block the beam.",
+      "Incorrect: Visibility isn’t the concern."
+    ],
+    "reference": "AORN Guidelines, laser safety"
+  },
+  {
+    "id": "INT-Q-0830",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 2,
+    "stem": "Which device freezes tissue, for example in retinal surgery or treatment of cervical lesions?",
+    "options": [
+      "An argon beam coagulator",
+      "A bipolar electrosurgical unit",
+      "A cryotherapy unit and probe",
+      "A harmonic scalpel handpiece"
+    ],
+    "answer": 2,
+    "explanation": "Cryotherapy: probe cooled by gas or liquid nitrogen; check the gas supply before the case.",
+    "optionRationales": [
+      "Incorrect: Argon beam uses electrical energy.",
+      "Incorrect: Bipolar uses current.",
+      "Correct: Cryotherapy uses very cold gas (e.g. nitrous oxide or CO₂) through a probe to freeze tissue.",
+      "Incorrect: Harmonic scalpels use vibration."
+    ],
+    "reference": "Fuller – Surgical Technology, energy devices"
+  },
+  {
+    "id": "INT-Q-0831",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 2,
+    "stem": "During a vascular case, the surgeon wants to check blood flow in a vessel. What should be prepared?",
+    "options": [
+      "A Doppler probe in a sterile cover with sterile gel",
+      "A gamma probe in a sterile cover with saline",
+      "A nerve stimulator with a sterile disposable probe tip",
+      "A fiber-optic headlight with a sterile handle cover"
+    ],
+    "answer": 0,
+    "explanation": "Doppler: sterile probe cover and sterile gel; the unit is set up off the field.",
+    "optionRationales": [
+      "Correct: A sterile Doppler probe with sterile acoustic gel detects flow.",
+      "Incorrect: A gamma probe detects radioactivity.",
+      "Incorrect: A nerve stimulator tests nerves.",
+      "Incorrect: A headlight improves light only."
+    ],
+    "reference": "Fuller – Surgical Technology, peripheral vascular surgery"
+  },
+  {
+    "id": "INT-Q-0832",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 2,
+    "stem": "What does a cell saver (intraoperative autotransfusion) device do?",
+    "options": [
+      "Collects, washes and returns the patient’s own red cells",
+      "Stores donor blood at the right temperature for transfusion",
+      "Removes air bubbles from IV lines during the case",
+      "Measures blood loss by weighing the used sponges"
+    ],
+    "answer": 0,
+    "explanation": "Cell saver: anticoagulated suction, reservoir, wash, reinfuse red cells. Keep topical hemostats out of it.",
+    "optionRationales": [
+      "Correct: The cell saver suctions shed blood, washes it and returns red cells to the patient.",
+      "Incorrect: Donor blood is stored in a blood bank refrigerator.",
+      "Incorrect: Air removal isn’t its role.",
+      "Incorrect: Weighing sponges is done separately."
+    ],
+    "reference": "Fuller – Surgical Technology, blood conservation"
+  },
+  {
+    "id": "INT-Q-0833",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 3,
+    "stem": "Facial or recurrent laryngeal nerve monitoring will be used. Why does anesthesia avoid long-acting muscle relaxants?",
+    "options": [
+      "They interfere with the electrosurgical return electrode",
+      "They block the muscle response the monitor depends on",
+      "They make the patient wake up before the end of the case",
+      "They raise the patient’s temperature during monitoring"
+    ],
+    "answer": 1,
+    "explanation": "Nerve monitoring needs a patient who isn’t paralyzed after intubation.",
+    "optionRationales": [
+      "Incorrect: They don’t affect the ESU pad.",
+      "Correct: The monitor detects muscle response to nerve stimulation, which paralysis would block.",
+      "Incorrect: Relaxants don’t cause early waking.",
+      "Incorrect: They don’t raise temperature."
+    ],
+    "reference": "Fuller – Surgical Technology, otorhinolaryngologic surgery"
+  },
+  {
+    "id": "INT-Q-0834",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 3,
+    "stem": "During an image-guided (navigation) spine or sinus case, the reference frame attached to the patient is bumped. Why does this matter?",
+    "options": [
+      "Navigation becomes inaccurate and must be re-registered",
+      "The patient must be repositioned and fully re-prepped",
+      "The drape becomes unsterile and the case must be stopped",
+      "The camera loses power and needs a new battery at once"
+    ],
+    "answer": 0,
+    "explanation": "Navigation: never bump the reference array; tell the surgeon at once if it moves.",
+    "optionRationales": [
+      "Correct: Registration depends on the frame staying fixed; if it moves, the image no longer matches the patient.",
+      "Incorrect: Repositioning and re-prepping aren’t required.",
+      "Incorrect: A bump doesn’t necessarily break sterility.",
+      "Incorrect: Power isn’t affected."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery"
+  },
+  {
+    "id": "INT-Q-0835",
+    "category": "intraop",
+    "subtopic": "I.B.10",
+    "difficulty": 2,
+    "stem": "During knee arthroscopy with a fluid pump, what should the team watch on the fluid bags?",
+    "options": [
+      "That they stay cold so the knee doesn’t swell",
+      "That they don’t run dry and let air into the joint",
+      "That they are changed only after the case is over",
+      "That they hang below the patient for better flow"
+    ],
+    "answer": 1,
+    "explanation": "Arthroscopy fluids: hang enough, change before empty, track inflow and outflow.",
+    "optionRationales": [
+      "Incorrect: Temperature isn’t the reason to watch.",
+      "Correct: Running dry lets air into the tubing and joint, spoiling the view; bags are changed before they empty.",
+      "Incorrect: Bags are changed as they empty during the case.",
+      "Incorrect: Pumps or gravity need bags above the joint."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-0836",
+    "category": "intraop",
+    "subtopic": "I.B.11",
+    "difficulty": 2,
+    "stem": "A Bookwalter retractor is being assembled. After the post is attached to the table rail, what goes on next?",
+    "options": [
+      "The blades, then the ring (or frame)",
+      "The drape, then the post again",
+      "The wing nuts, then the rail clamp",
+      "The ring (or frame), then the blades"
+    ],
+    "answer": 3,
+    "explanation": "Bookwalter: rail clamp → post → crossbar/ring → blades (with moist laps under them).",
+    "optionRationales": [
+      "Incorrect: Blades attach to the ring, so it goes on first.",
+      "Incorrect: The drape is already in place.",
+      "Incorrect: The rail clamp is already on.",
+      "Correct: The ring is fixed to the post, then the blades are attached to the ring with their ratchets."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0837",
+    "category": "intraop",
+    "subtopic": "I.B.11",
+    "difficulty": 2,
+    "stem": "Which self-retaining retractor is often used for pelvic and gynecologic abdominal surgery?",
+    "options": [
+      "Finochietto spreader",
+      "O’Sullivan-O’Connor",
+      "Weitlaner retractor",
+      "Gelpi retractor"
+    ],
+    "answer": 1,
+    "explanation": "Abdominal self-retainers: Balfour, O’Sullivan-O’Connor, Bookwalter.",
+    "optionRationales": [
+      "Incorrect: Finochietto is a rib spreader.",
+      "Correct: The O’Sullivan-O’Connor is an abdominal self-retainer designed for pelvic surgery.",
+      "Incorrect: Weitlaners are small, for shallow wounds.",
+      "Incorrect: Gelpis are small and pointed."
+    ],
+    "reference": "Fuller – Surgical Technology, gynecologic surgery"
+  },
+  {
+    "id": "INT-Q-0838",
+    "category": "intraop",
+    "subtopic": "I.B.11",
+    "difficulty": 2,
+    "stem": "The surgeon is working near nerves and vessels in a shallow wound. Which Weitlaner prongs are safer?",
+    "options": [
+      "Single points",
+      "Hooked teeth",
+      "Blunt prongs",
+      "Sharp prongs"
+    ],
+    "answer": 2,
+    "explanation": "Choose blunt retractor tips near nerves and vessels.",
+    "optionRationales": [
+      "Incorrect: A single point is a Gelpi, and it is sharp.",
+      "Incorrect: Hooked teeth can catch structures.",
+      "Correct: Blunt prongs grip tissue with less risk of puncturing nearby vessels or nerves.",
+      "Incorrect: Sharp prongs can pierce vessels."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0839",
+    "category": "intraop",
+    "subtopic": "I.B.11",
+    "difficulty": 2,
+    "stem": "How should a rib spreader be opened?",
+    "options": [
+      "Quickly, to get exposure as soon as possible",
+      "Fully at once, then backed off if it is tight",
+      "Gradually, turning the crank a little at a time",
+      "By pulling the blades apart with both hands"
+    ],
+    "answer": 2,
+    "explanation": "Open rib spreaders slowly to avoid rib fractures.",
+    "optionRationales": [
+      "Incorrect: Fast opening can break ribs.",
+      "Incorrect: Full opening at once can fracture ribs.",
+      "Correct: Opening slowly lets the ribs and tissues stretch and reduces fractures.",
+      "Incorrect: The crank is used, not the hands."
+    ],
+    "reference": "Fuller – Surgical Technology, thoracic surgery"
+  },
+  {
+    "id": "INT-Q-0840",
+    "category": "intraop",
+    "subtopic": "I.B.11",
+    "difficulty": 2,
+    "stem": "How should a self-retaining retractor be removed at the end of its use?",
+    "options": [
+      "Release the ratchet and close it before lifting it out",
+      "Lift it straight out while it is still open",
+      "Cut the tissue around the blades to free the retractor",
+      "Pull out one blade first, then the other one a little later"
+    ],
+    "answer": 0,
+    "explanation": "Release and close a self-retainer before removing it.",
+    "optionRationales": [
+      "Correct: Closing the arms first frees the tissue so it isn’t torn when the retractor comes out.",
+      "Incorrect: Lifting it out open can tear tissue.",
+      "Incorrect: Tissue is never cut to remove a retractor.",
+      "Incorrect: Pulling one arm at a time can tear tissue."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0841",
+    "category": "intraop",
+    "subtopic": "I.B.11",
+    "difficulty": 3,
+    "stem": "Which retractor system uses elastic stays with hooks attached to a ring, often in anorectal or vaginal surgery?",
+    "options": [
+      "Balfour retractor",
+      "Bookwalter retractor",
+      "Lone Star retractor",
+      "Finochietto retractor"
+    ],
+    "answer": 2,
+    "explanation": "Lone Star: ring with elastic hooked stays for perineal exposure.",
+    "optionRationales": [
+      "Incorrect: A Balfour is abdominal.",
+      "Incorrect: A Bookwalter is a table-mounted abdominal system.",
+      "Correct: The Lone Star ring with elastic hook stays spreads the perineal or vaginal opening.",
+      "Incorrect: Finochietto is a rib spreader."
+    ],
+    "reference": "Fuller – Surgical Technology, colorectal surgery"
+  },
+  {
+    "id": "INT-Q-0842",
+    "category": "intraop",
+    "subtopic": "I.B.11",
+    "difficulty": 3,
+    "stem": "Why may a neurosurgeon use a table-mounted brain retractor system with flexible arms?",
+    "options": [
+      "To hold the patient’s head still with three sharp pins",
+      "To suction blood away from the brain while operating",
+      "To spread the skull bones apart after the craniotomy is cut",
+      "To hold steady, gentle retraction without a person holding it"
+    ],
+    "answer": 3,
+    "explanation": "Brain retraction: minimal pressure, steady, often table-mounted with flexible arms.",
+    "optionRationales": [
+      "Incorrect: Head pins are part of the Mayfield, not the retractor.",
+      "Incorrect: Suction is separate.",
+      "Incorrect: Skull bones aren’t spread.",
+      "Correct: Flexible-arm systems hold brain blades steadily with low pressure, freeing hands and avoiding movement."
+    ],
+    "reference": "Fuller – Surgical Technology, neurosurgery"
+  },
+  {
+    "id": "INT-Q-0843",
+    "category": "intraop",
+    "subtopic": "I.B.11",
+    "difficulty": 2,
+    "stem": "During a deep breast or thyroid case, the surgeon wants light at the bottom of the wound. What may be used?",
+    "options": [
+      "A wider Balfour retractor with deep blades",
+      "A lighted retractor with a fiber-optic cable",
+      "A Yankauer suction held at the wound edge",
+      "A brighter overhead light aimed at the wall"
+    ],
+    "answer": 1,
+    "explanation": "Lighted retractors improve visibility in deep, narrow fields; treat the cable like any light cable.",
+    "optionRationales": [
+      "Incorrect: A Balfour is for the abdomen.",
+      "Correct: A lighted retractor carries light into the depths of a narrow wound.",
+      "Incorrect: Suction doesn’t light the wound.",
+      "Incorrect: Aiming lights away doesn’t help."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0844",
+    "category": "intraop",
+    "subtopic": "I.B.11",
+    "difficulty": 2,
+    "stem": "What is an advantage of a ring-and-sleeve wound protector-retractor (e.g. Alexis)?",
+    "options": [
+      "It allows a scope to enter without any incision at all",
+      "It retracts the wound edges and protects them from contamination",
+      "It adds weight that holds the drapes down at the wound edges",
+      "It drains the wound after closure into a bulb on the skin surface"
+    ],
+    "answer": 1,
+    "explanation": "Wound protectors retract and protect wound edges; remove them before closure.",
+    "optionRationales": [
+      "Incorrect: An incision is still needed.",
+      "Correct: The plastic sleeve spreads the wound evenly and shields the edges from contamination and tumor spill.",
+      "Incorrect: It doesn’t hold drapes.",
+      "Incorrect: It isn’t a drain."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0845",
+    "category": "intraop",
+    "subtopic": "I.B.11",
+    "difficulty": 3,
+    "stem": "Which self-retaining retractor is commonly used to expose the hip joint during hip arthroplasty?",
+    "options": [
+      "Finochietto retractor",
+      "Heaney retractor",
+      "Charnley retractor",
+      "Lone Star retractor"
+    ],
+    "answer": 2,
+    "explanation": "Hip arthroplasty: Charnley retractor plus Hohmanns.",
+    "optionRationales": [
+      "Incorrect: Finochietto is a rib spreader.",
+      "Incorrect: A Heaney is vaginal and handheld.",
+      "Correct: The Charnley self-retaining retractor holds back muscles around the hip.",
+      "Incorrect: Lone Star is perineal."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-0846",
+    "category": "intraop",
+    "subtopic": "I.B.11",
+    "difficulty": 2,
+    "stem": "For an obese patient’s laparotomy, which Balfour blades should be ready?",
+    "options": [
+      "Deeper lateral blades",
+      "Shallower lateral blades",
+      "No blades, only the frame",
+      "Rake blades with prongs"
+    ],
+    "answer": 0,
+    "explanation": "Match retractor blade depth to the patient’s body habitus.",
+    "optionRationales": [
+      "Correct: A thick abdominal wall needs deeper blades to reach and hold the layers.",
+      "Incorrect: Shallow blades would slip out.",
+      "Incorrect: The frame alone can’t retract.",
+      "Incorrect: Balfour blades are smooth, not rakes."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0847",
+    "category": "intraop",
+    "subtopic": "I.B.11",
+    "difficulty": 2,
+    "stem": "A self-retaining retractor keeps slipping during the case. What should the scrub do?",
+    "options": [
+      "Tell the surgeon and check the locks as directed",
+      "Tighten it as far as possible to stop slipping",
+      "Hold it in place by hand without saying anything",
+      "Remove it and put it back on the Mayo stand"
+    ],
+    "answer": 0,
+    "explanation": "Report retractor problems to the surgeon; check locks and wing nuts.",
+    "optionRationales": [
+      "Correct: The surgeon decides on repositioning; loose wing nuts or ratchets may need tightening.",
+      "Incorrect: Over-tightening can injure tissue.",
+      "Incorrect: Silently holding it hides the problem.",
+      "Incorrect: Removing it loses exposure without direction."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0848",
+    "category": "intraop",
+    "subtopic": "I.B.12",
+    "difficulty": 2,
+    "stem": "While driving the laparoscope, why should the second scrub avoid touching tissue with the scope tip?",
+    "options": [
+      "It changes the insufflator’s preset pressure setting",
+      "It smears the lens and the hot tip can burn tissue",
+      "It turns off the camera’s automatic focus",
+      "It makes the image far too bright for the monitor"
+    ],
+    "answer": 1,
+    "explanation": "Keep the scope tip off tissue: clear view and no thermal injury.",
+    "optionRationales": [
+      "Incorrect: It doesn’t change the insufflator.",
+      "Correct: Contact smears the image, and the light-carrying tip can get hot enough to burn.",
+      "Incorrect: It doesn’t switch off focus.",
+      "Incorrect: Contact doesn’t brighten the image."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0849",
+    "category": "intraop",
+    "subtopic": "I.B.12",
+    "difficulty": 2,
+    "stem": "The surgeon asks the camera driver to “zoom in.” How is this usually done with a laparoscope?",
+    "options": [
+      "Move the scope closer to the target along its axis",
+      "Tilt the scope sideways toward the target area",
+      "Rotate the light post a half turn in a clockwise direction",
+      "Turn up the brightness on the light source"
+    ],
+    "answer": 0,
+    "explanation": "Camera driving: in/out for zoom, keep instruments centered and horizon level.",
+    "optionRationales": [
+      "Correct: Advancing the scope toward the target enlarges the view (if the camera has no optical zoom).",
+      "Incorrect: Tilting moves the view, not its size.",
+      "Incorrect: The light post changes the angled view direction.",
+      "Incorrect: Brightness doesn’t magnify."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0850",
+    "category": "intraop",
+    "subtopic": "I.B.12",
+    "difficulty": 2,
+    "stem": "During a robotic case, the bedside assistant is asked to pass a suture into the abdomen. How is this done?",
+    "options": [
+      "By handing it to the console surgeon directly",
+      "Through the camera port, after removing the camera",
+      "Through the assist port, under vision on the monitor",
+      "By dropping it into the incision from above"
+    ],
+    "answer": 2,
+    "explanation": "Robotic bedside assist: suction, clips, sutures through the assist port, under vision; track every needle.",
+    "optionRationales": [
+      "Incorrect: The console surgeon is unsterile and remote.",
+      "Incorrect: The camera port isn’t used for this.",
+      "Correct: The assistant passes needles and sutures through the assist port while watching on the screen.",
+      "Incorrect: There is no open incision to drop it into."
+    ],
+    "reference": "Fuller – Surgical Technology, robotic surgery"
+  },
+  {
+    "id": "INT-Q-0851",
+    "category": "intraop",
+    "subtopic": "I.B.12",
+    "difficulty": 1,
+    "stem": "The second scrub is holding a laparoscopic grasper to retract the gallbladder. What should they do?",
+    "options": [
+      "Keep the retraction steady unless told to move it",
+      "Move it often to give the surgeon a better view",
+      "Let go once the surgeon starts to dissect the tissue",
+      "Open the jaws now and then to rest the hand"
+    ],
+    "answer": 0,
+    "explanation": "Second scrub: steady, predictable retraction as directed.",
+    "optionRationales": [
+      "Correct: Steady retraction gives the surgeon a stable view and exposure.",
+      "Incorrect: Unasked movement disturbs the dissection.",
+      "Incorrect: Letting go loses exposure.",
+      "Incorrect: Opening the jaws drops the tissue."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0852",
+    "category": "intraop",
+    "subtopic": "I.B.12",
+    "difficulty": 2,
+    "stem": "During a knee procedure, the second scrub is asked to hold the leg. What is most important?",
+    "options": [
+      "Let the leg rest on the table edge so both hands are free",
+      "Hold the leg only by the drape so the gloved hands stay clean",
+      "Keep the leg in the position the surgeon sets, in the sterile area",
+      "Lift the leg above the shoulder line so the surgeon sees better"
+    ],
+    "answer": 2,
+    "explanation": "Limb holding: steady, in position, within the sterile field.",
+    "optionRationales": [
+      "Incorrect: The table edge isn’t a safe or sterile support.",
+      "Incorrect: Holding only the drape gives poor control.",
+      "Correct: The limb is held steadily where the surgeon wants it, without leaving the sterile field.",
+      "Incorrect: Above shoulder level is out of the sterile zone."
+    ],
+    "reference": "Fuller – Surgical Technology, orthopedic surgery"
+  },
+  {
+    "id": "INT-Q-0853",
+    "category": "intraop",
+    "subtopic": "I.B.12",
+    "difficulty": 3,
+    "stem": "There is a first scrub and a second scrub on a case. Who performs the counts with the circulator?",
+    "options": [
+      "Each scrub counts alone, and the totals are added",
+      "The scrub responsible for the field and its count sheet",
+      "The second scrub, since the first scrub is too busy",
+      "The surgeon, since both of the scrubs are working at once"
+    ],
+    "answer": 1,
+    "explanation": "Counts: the scrubbed person responsible for the field and the circulator, together.",
+    "optionRationales": [
+      "Incorrect: Counts are done together by two people, not separately.",
+      "Correct: One scrubbed person responsible for the field counts with the circulator so nothing is double counted or missed.",
+      "Incorrect: The second scrub isn’t automatically responsible.",
+      "Incorrect: The surgeon doesn’t do the count."
+    ],
+    "reference": "AORN Guidelines, prevention of retained surgical items"
+  },
+  {
+    "id": "INT-Q-0854",
+    "category": "intraop",
+    "subtopic": "I.B.12",
+    "difficulty": 2,
+    "stem": "Smoke from energy use fills the laparoscopic view. The surgeon asks the second scrub to vent it. What is done?",
+    "options": [
+      "Wipe the scope lens again with warm anti-fog solution",
+      "Briefly open a port stopcock connected to a smoke filter",
+      "Switch off the insufflator for the rest of the case",
+      "Pull out one of the ports so the smoke escapes fast"
+    ],
+    "answer": 1,
+    "explanation": "Clear laparoscopic smoke through a filtered port vent, not into the room.",
+    "optionRationales": [
+      "Incorrect: Anti-fog doesn’t clear smoke.",
+      "Correct: Briefly opening a port valve (ideally into a filter) lets the smoke out while the insufflator replaces the gas.",
+      "Incorrect: Turning off insufflation collapses the space.",
+      "Incorrect: Removing a port loses access."
+    ],
+    "reference": "AORN Guidelines, surgical smoke safety"
+  },
+  {
+    "id": "INT-Q-0855",
+    "category": "intraop",
+    "subtopic": "I.B.12",
+    "difficulty": 2,
+    "stem": "At a cesarean section, the surgeon asks the second scrub for fundal pressure as the baby is delivered. What is done?",
+    "options": [
+      "Push the bladder blade down toward the pubic bone",
+      "Lift the baby’s head out with a hand inside the uterus",
+      "Pull up on the skin edges using two rake retractors",
+      "Press down on the top of the uterus toward the incision"
+    ],
+    "answer": 3,
+    "explanation": "Fundal pressure: from above, on the uterine fundus, as the surgeon delivers the head.",
+    "optionRationales": [
+      "Incorrect: The bladder blade is removed for delivery.",
+      "Incorrect: The surgeon delivers the head.",
+      "Incorrect: Pulling skin doesn’t help deliver the baby.",
+      "Correct: Pressing on the fundus helps push the baby out through the uterine incision."
+    ],
+    "reference": "Fuller – Surgical Technology, obstetric surgery"
+  },
+  {
+    "id": "INT-Q-0856",
+    "category": "intraop",
+    "subtopic": "I.B.13",
+    "difficulty": 2,
+    "stem": "The surgeon asks for a “tie on a passer.” What is passed?",
+    "options": [
+      "A suture needle loaded onto a needle holder",
+      "A ligating clip applier loaded with a medium clip",
+      "A free length of tie laid across the open palm",
+      "A curved clamp holding the end of a tie in its tip"
+    ],
+    "answer": 3,
+    "explanation": "Tie on a passer (instrument tie): tie clamped in the tip of a curved clamp such as a tonsil or right-angle.",
+    "optionRationales": [
+      "Incorrect: A needle and holder is a suture ligature.",
+      "Incorrect: A clip applier is a different method.",
+      "Incorrect: A free tie is a hand tie, not a tie on a passer.",
+      "Correct: A tie on a passer is a ligature held in the tip of a clamp to pass around a deep vessel."
+    ],
+    "reference": "Fuller – Surgical Technology, passing instruments"
+  },
+  {
+    "id": "INT-Q-0857",
+    "category": "intraop",
+    "subtopic": "I.B.13",
+    "difficulty": 2,
+    "stem": "How is a free tie (hand tie) passed to the surgeon?",
+    "options": [
+      "Loaded onto a needle holder with the needle up",
+      "Dropped loosely into the surgeon’s open hand",
+      "Wrapped around the surgeon’s fingers twice",
+      "Held taut and laid firmly across the open palm"
+    ],
+    "answer": 3,
+    "explanation": "Hand ties: taut, across the palm, the length the surgeon prefers.",
+    "optionRationales": [
+      "Incorrect: A free tie has no needle.",
+      "Incorrect: A loose tie can fall or tangle.",
+      "Incorrect: Wrapping it slows the surgeon.",
+      "Correct: A taut tie placed firmly across the palm lets the surgeon feel and grip it at once."
+    ],
+    "reference": "Fuller – Surgical Technology, passing instruments"
+  },
+  {
+    "id": "INT-Q-0858",
+    "category": "intraop",
+    "subtopic": "I.B.13",
+    "difficulty": 1,
+    "stem": "How should a moist lap sponge be passed to the surgeon?",
+    "options": [
+      "Dry, folded small, and held by its radiopaque marker",
+      "Dropped straight into the open wound for the surgeon",
+      "Rolled tightly into a ball, still soaked with saline",
+      "Opened and wrung out, unless the surgeon wants it folded"
+    ],
+    "answer": 3,
+    "explanation": "Pass sponges the way the surgeon uses them; keep track of every sponge in the wound.",
+    "optionRationales": [
+      "Incorrect: Dry laps can damage tissue when packing.",
+      "Incorrect: Sponges are passed, not dropped into the wound.",
+      "Incorrect: Dripping wet laps soak the drapes.",
+      "Correct: A lap is usually wrung out, opened and placed in the surgeon’s hand as preferred."
+    ],
+    "reference": "Fuller – Surgical Technology, passing instruments"
+  },
+  {
+    "id": "INT-Q-0859",
+    "category": "intraop",
+    "subtopic": "I.B.13",
+    "difficulty": 1,
+    "stem": "How is a suction tip passed?",
+    "options": [
+      "Thrown across the field for speed when it’s needed",
+      "Without tubing, which is added once it’s placed",
+      "Handle first, with the tubing attached and secured",
+      "Tip first, so the surgeon can see where it points"
+    ],
+    "answer": 2,
+    "explanation": "Pass suction ready to use, handle first.",
+    "optionRationales": [
+      "Incorrect: Instruments are never thrown.",
+      "Incorrect: It should be connected and working when passed.",
+      "Correct: The handle goes into the surgeon’s hand, connected and ready to work.",
+      "Incorrect: Tip-first is awkward and unsafe."
+    ],
+    "reference": "Fuller – Surgical Technology, passing instruments"
+  },
+  {
+    "id": "INT-Q-0860",
+    "category": "intraop",
+    "subtopic": "I.B.13",
+    "difficulty": 2,
+    "stem": "For a forehand stitch, how should a curved needle be loaded and passed?",
+    "options": [
+      "Needle point down and toward the surgeon’s palm",
+      "Needle point up and toward the surgeon’s thumb",
+      "Needle point toward the scrub’s own fingers",
+      "Needle point pointed straight at the patient"
+    ],
+    "answer": 1,
+    "explanation": "Load the needle about one-third from the swage, point up toward the surgeon’s thumb for forehand.",
+    "optionRationales": [
+      "Incorrect: Pointing down makes forehand driving awkward.",
+      "Correct: With the point up and facing the thumb, the surgeon can drive it with a natural wrist turn.",
+      "Incorrect: Pointing it at the scrub risks a needlestick.",
+      "Incorrect: The orientation is set for the surgeon’s hand."
+    ],
+    "reference": "Fuller – Surgical Technology, passing instruments"
+  },
+  {
+    "id": "INT-Q-0861",
+    "category": "intraop",
+    "subtopic": "I.B.13",
+    "difficulty": 2,
+    "stem": "The scrub needs to pass an instrument to the assistant across the table. What must they avoid?",
+    "options": [
+      "Passing it over the sterile field at waist level",
+      "Saying the instrument’s name as they pass it",
+      "Passing it behind another team member’s back",
+      "Using a firm slap into the assistant’s palm"
+    ],
+    "answer": 2,
+    "explanation": "Pass across the field, never behind a team member’s back.",
+    "optionRationales": [
+      "Incorrect: Passing over the field at field level is acceptable.",
+      "Incorrect: Naming the instrument is good practice.",
+      "Correct: The back of the gown is unsterile, so instruments are never passed behind someone.",
+      "Incorrect: A firm pass is correct."
+    ],
+    "reference": "AORN Guidelines, sterile technique"
+  },
+  {
+    "id": "INT-Q-0862",
+    "category": "intraop",
+    "subtopic": "I.B.13",
+    "difficulty": 1,
+    "stem": "How should a heavy instrument, such as a mallet or large retractor, be passed?",
+    "options": [
+      "Slowly, by sliding it across the drapes to the surgeon",
+      "Firmly, with control, so the weight is felt before letting go",
+      "Quickly, by letting it drop into the surgeon’s open hand",
+      "Upside down, with its heavy working end facing upward"
+    ],
+    "answer": 1,
+    "explanation": "Heavy instruments: pass with control; confirm the grip before release.",
+    "optionRationales": [
+      "Incorrect: Sliding it across the drapes is uncontrolled.",
+      "Correct: Passing heavy items with control ensures the surgeon has a grip before the scrub lets go.",
+      "Incorrect: Dropping it can injure the hand or patient.",
+      "Incorrect: Orientation must be correct for use."
+    ],
+    "reference": "Fuller – Surgical Technology, passing instruments"
+  },
+  {
+    "id": "INT-Q-0863",
+    "category": "intraop",
+    "subtopic": "I.B.13",
+    "difficulty": 2,
+    "stem": "How should a laparoscopic instrument be passed to the surgeon?",
+    "options": [
+      "Tips closed, handle into the hand, ready to insert into the port",
+      "Without its insulation sleeve, to make it easier to insert in the port",
+      "Tips first, so the surgeon can line them up with the port",
+      "Tips open, so the surgeon can see that the jaws work properly"
+    ],
+    "answer": 0,
+    "explanation": "Laparoscopic instruments: inspected, tips closed, handle first.",
+    "optionRationales": [
+      "Correct: Closed tips pass safely through the port; the handle goes into the surgeon’s hand.",
+      "Incorrect: Insulation is part of the instrument and must be intact.",
+      "Incorrect: Handle first lets the surgeon grip and insert it.",
+      "Incorrect: Open tips can catch on the port valve or tissue."
+    ],
+    "reference": "Fuller – Surgical Technology, minimally invasive surgery"
+  },
+  {
+    "id": "INT-Q-0864",
+    "category": "intraop",
+    "subtopic": "I.B.13",
+    "difficulty": 1,
+    "stem": "The surgeon holds out a palm-up hand and makes a cutting motion with two fingers. What is being asked for?",
+    "options": [
+      "Scissors",
+      "A scalpel",
+      "A hemostat",
+      "A needle holder"
+    ],
+    "answer": 0,
+    "explanation": "Know common hand signals so instruments can be passed without words.",
+    "optionRationales": [
+      "Correct: A scissoring motion of the index and middle fingers is the signal for scissors.",
+      "Incorrect: A scalpel isn’t signalled by a two-finger scissoring motion.",
+      "Incorrect: A cutting motion of two fingers doesn’t signal a clamp.",
+      "Incorrect: A cutting motion of two fingers doesn’t signal a needle holder."
+    ],
+    "reference": "Fuller – Surgical Technology, passing instruments"
+  },
+  {
+    "id": "INT-Q-0865",
+    "category": "intraop",
+    "subtopic": "I.B.13",
+    "difficulty": 2,
+    "stem": "How should a clip applier be passed for ligating a vessel?",
+    "options": [
+      "Loaded and closed, so the clip can’t fall out on the way",
+      "Tip first, so the surgeon can clearly see which clip is loaded",
+      "Empty, so the surgeon can load whichever clip size they want",
+      "Loaded, with the clip seated in the jaws, handle into the hand"
+    ],
+    "answer": 3,
+    "explanation": "Clip appliers: load fully, check the clip is seated, pass ready to use; reload promptly.",
+    "optionRationales": [
+      "Incorrect: Closing it would crush the clip.",
+      "Incorrect: Handle first lets the surgeon use it immediately.",
+      "Incorrect: The scrub loads the clip; the surgeon shouldn’t have to.",
+      "Correct: The clip is fully seated and the applier passed ready to fire."
+    ],
+    "reference": "Fuller – Surgical Technology, passing instruments"
+  },
+  {
+    "id": "INT-Q-0866",
+    "category": "intraop",
+    "subtopic": "I.B.13",
+    "difficulty": 2,
+    "stem": "The surgeon is looking through the microscope and asks for micro scissors. How should they be passed?",
+    "options": [
+      "Held in front of the microscope so the surgeon can see them",
+      "Laid on the drape near the hand so the surgeon can pick them up when ready",
+      "Passed to the assistant first, who then hands them to the surgeon",
+      "Placed in the hand in the position for use, as the surgeon can’t look away"
+    ],
+    "answer": 3,
+    "explanation": "Microsurgery: place instruments in the hand oriented for use, gently, without bumping the scope.",
+    "optionRationales": [
+      "Incorrect: The surgeon is looking through the scope, not at the scrub.",
+      "Incorrect: Leaving it on the drape forces the surgeon to look away.",
+      "Incorrect: An extra handoff adds delay and risk.",
+      "Correct: The surgeon’s eyes stay on the eyepieces, so the instrument goes into the hand ready to use."
+    ],
+    "reference": "Fuller – Surgical Technology, ophthalmic and microsurgery"
+  },
+  {
+    "id": "INT-Q-0867",
+    "category": "intraop",
+    "subtopic": "I.B.13",
+    "difficulty": 1,
+    "stem": "Why are the instruments on the Mayo stand arranged in the order they will be used?",
+    "options": [
+      "So the tray can be returned in the same order",
+      "So the scrub can pass them quickly without searching",
+      "So the circulator can count them with greater ease",
+      "So they look neat when the surgeon arrives in the room"
+    ],
+    "answer": 1,
+    "explanation": "Set up the Mayo for the procedure, with the first instruments needed closest.",
+    "optionRationales": [
+      "Incorrect: Return order isn’t the purpose.",
+      "Correct: A setup that follows the case lets the scrub anticipate and pass quickly.",
+      "Incorrect: Counting isn’t the reason for the order.",
+      "Incorrect: Looks aren’t the purpose."
+    ],
+    "reference": "Fuller – Surgical Technology, passing instruments"
+  },
+  {
+    "id": "INT-Q-0868",
+    "category": "intraop",
+    "subtopic": "I.B.13",
+    "difficulty": 2,
+    "stem": "Blood is drying on instruments returned to the Mayo stand. What should the scrub wipe them with?",
+    "options": [
+      "A sponge soaked in normal saline",
+      "A dry towel rubbed hard on the jaws",
+      "A sponge moistened with sterile water",
+      "A sponge with povidone-iodine"
+    ],
+    "answer": 2,
+    "explanation": "Wipe instruments during the case with sterile water, not saline; keep them free of gross soil.",
+    "optionRationales": [
+      "Incorrect: Saline can corrode and pit stainless steel.",
+      "Incorrect: Rubbing dry doesn’t remove dried blood well and can damage tips.",
+      "Correct: Sterile water removes blood without the corrosion and pitting saline can cause.",
+      "Incorrect: Antiseptic isn’t used to clean instruments."
+    ],
+    "reference": "Fuller – Surgical Technology, surgical instrumentation"
+  },
+  {
+    "id": "INT-Q-0869",
+    "category": "intraop",
+    "subtopic": "I.B.13",
+    "difficulty": 1,
+    "stem": "When the surgeon is about to suture skin, what is usually passed along with the loaded needle holder?",
+    "options": [
+      "A Yankauer suction",
+      "A Deaver retractor",
+      "Tissue forceps",
+      "A Kerrison rongeur"
+    ],
+    "answer": 2,
+    "explanation": "Suturing set: needle holder plus suitable tissue forceps (e.g. Adson for skin).",
+    "optionRationales": [
+      "Incorrect: A Yankauer clears the throat.",
+      "Incorrect: A Deaver is a deep abdominal retractor.",
+      "Correct: The surgeon holds the tissue with forceps while placing the stitch.",
+      "Incorrect: A Kerrison removes bone."
+    ],
+    "reference": "Fuller – Surgical Technology, passing instruments"
+  },
+  {
+    "id": "INT-Q-0870",
+    "category": "intraop",
+    "subtopic": "I.B.13",
+    "difficulty": 1,
+    "stem": "During deep pelvic surgery, what kind of instruments should be passed?",
+    "options": [
+      "Only handheld retractors with no clamps",
+      "The shortest ones to keep good control",
+      "Ophthalmic instruments for fine work",
+      "Longer versions that reach the deep field"
+    ],
+    "answer": 3,
+    "explanation": "Match instrument length to the depth of the wound.",
+    "optionRationales": [
+      "Incorrect: Clamps are still needed.",
+      "Incorrect: Short instruments can’t reach.",
+      "Incorrect: Eye instruments are too small and short.",
+      "Correct: Longer instruments reach the depths without the hand blocking the view."
+    ],
+    "reference": "Fuller – Surgical Technology, passing instruments"
   }
 ]
