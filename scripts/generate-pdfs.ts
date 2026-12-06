@@ -13,6 +13,7 @@ import type { Question } from '../src/types.ts';
 import { unified } from 'unified';
 import remarkParse from 'remark-parse';
 import remarkGfm from 'remark-gfm';
+import SVGtoPDF from 'svg-to-pdfkit';
 
 const ROOT = join(import.meta.dirname, '..');
 // Test switches (never used in CI): --include-unreviewed uses all content; --mock-size N builds smaller mocks.
@@ -204,7 +205,7 @@ async function questionWorkbook(cat: CategoryConfig, qs: Question[], date: strin
 }
 
 // ---------- notes PDFs (markdown → PDF; CLAUDE.md §11 note 5 subset) ----------
-interface MdNode { type: string; value?: string; depth?: number; url?: string; ordered?: boolean; start?: number | null; children?: MdNode[]; align?: (string | null)[] }
+interface MdNode { type: string; value?: string; depth?: number; url?: string; alt?: string; ordered?: boolean; start?: number | null; children?: MdNode[]; align?: (string | null)[] }
 interface Seg { text: string; font: FontKey }
 
 function inlineSegs(nodes: MdNode[] = [], font: FontKey = 'regular'): Seg[] {
@@ -278,6 +279,8 @@ function renderBlocks(doc: Doc, nodes: MdNode[], color: string, indent = 0) {
         writeRich(doc, [{ text, font: 'bold' }], 12.5, M.left, WIDTH);
         doc.moveDown(0.3);
       }
+    } else if (n.type === 'paragraph' && n.children?.some((c) => c.type === 'image')) {
+      for (const img of n.children.filter((c) => c.type === 'image')) drawSvg(doc, img.url ?? '');
     } else if (n.type === 'paragraph') {
       const segs = inlineSegs(n.children);
       if (!plain(segs).replace(/[\s·|]/g, '')) continue; // e.g. a line of quiz-me links only
@@ -310,8 +313,44 @@ function renderBlocks(doc: Doc, nodes: MdNode[], color: string, indent = 0) {
       doc.strokeColor(RULE).lineWidth(0.5).moveTo(M.left, doc.y).lineTo(PAGE.w - M.right, doc.y).stroke();
       doc.moveDown(0.6);
     }
-    // html (the review marker comment), images and anything else are skipped
+    // html (the review marker comment) and anything else are skipped
   }
+}
+
+// ---------- notes diagrams (public/svg/*.svg, drawn as vectors at the text width) ----------
+const SVG_MATH_FAMILY = 'cst-math-fallback';
+const escapeXml = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+// Noto Sans runs ~7% wider than the browser system fonts the diagrams are laid out in, so text is scaled to still fit its box.
+const SVG_FONT_SCALE = 0.93;
+// Diagrams use more of the page than body text (narrower side margins) so their small text stays legible.
+const SVG_MARGIN = 30;
+/** Prepares an SVG for svg-to-pdfkit: drops <title>/<desc>, scales font sizes for Noto Sans, and wraps glyphs
+ *  Noto Sans lacks (→ ≥ ≠) in a math-font tspan. */
+function svgForPdf(svg: string): string {
+  return svg.replace(/font-size="([\d.]+)"/g, (_m, n: string) => `font-size="${(Number(n) * SVG_FONT_SCALE).toFixed(2)}"`)
+    .replace(/<title[\s\S]*?<\/title>|<desc[\s\S]*?<\/desc>/g, '').replace(/>([^<]+)</g, (_m, text: string) => {
+    const decoded = text.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+    const parts = runs(decoded);
+    if (!parts.some((r) => r.math)) return `>${text}<`;
+    return '>' + parts.map((r) => (r.math ? `<tspan font-family="${SVG_MATH_FAMILY}">${escapeXml(r.str)}</tspan>` : escapeXml(r.str))).join('') + '<';
+  });
+}
+function drawSvg(doc: Doc, url: string) {
+  if (!/^svg\/[\w-]+\.svg$/.test(url)) throw new Error(`notes image "${url}": only svg/<name>.svg diagrams from public/svg/ are supported`);
+  const svg = readFileSync(join(ROOT, 'public', url), 'utf8');
+  const vb = /viewBox="\s*[\d.-]+[\s,]+[\d.-]+[\s,]+([\d.]+)[\s,]+([\d.]+)\s*"/.exec(svg);
+  if (!vb) throw new Error(`${url}: missing viewBox`);
+  const w = PAGE.w - 2 * SVG_MARGIN, h = (w * Number(vb[2])) / Number(vb[1]);
+  ensureSpace(doc, h + 12);
+  doc.moveDown(0.3);
+  const y = doc.y;
+  SVGtoPDF(doc, svgForPdf(svg), SVG_MARGIN, y, {
+    width: w, height: h, assumePt: false,
+    fontCallback: (family: string, bold: boolean, italic: boolean) =>
+      family.includes(SVG_MATH_FAMILY) ? 'math' : bold ? 'bold' : italic ? 'italic' : 'regular',
+  });
+  doc.x = M.left; doc.y = y + h + 12;
+  doc.fillColor(INK);
 }
 
 async function notesPdf(cat: CategoryConfig, md: string, date: string): Promise<ManifestEntry> {
