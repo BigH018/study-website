@@ -5,6 +5,7 @@ The JSON in `src/data` is the source of truth; these only produce batch files.
 
 - `lib.mjs`: `author(category, { outDir, stateFile, initialKeys })` → `{ q, write }`. It balances keys A–D across batches using a running tally in `stateFile`, and prints key-longest % and difficulty per batch.
 - `intraop-b1.mjs` … `intraop-b9.mjs`: the nine Intraop question batches (all merged; kept for reference, e.g., to see the wording conventions).
+- `intraop-b10.mjs` … `intraop-b18.mjs`: the bank-doubling batches (roadmap step 9), 550 new Intraop questions (INT-Q-0551…1100), each ECO task doubled. Each file lists its tasks and counts in its header comment.
 - `intraop-cards.mjs`, `intraop-cloze-match.mjs`: Intraop flashcards, cloze and match/sort sets (one batch file per type; merge each with `merge-batch`).
 - `intraop-cases.mjs`: writes CASE-003 and CASE-004 straight to `src/data/cases/` (cases aren’t merged with `merge-batch`).
 - `lib.mjs` refuses to write a batch while any explanation is under 40 characters, and lists them all.
