@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 560" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title id="t">Surgical wound classification</title>
+  <desc id="d">Four wound classes with rising infection risk. Class I clean: no tract entered. Class II clean-contaminated: a tract entered under control. Class III contaminated: gross GI spillage, a major break in technique, a fresh traumatic wound, acute non-purulent inflammation, or infected urine or bile. Class IV dirty or infected: existing infection, pus, perforated viscus, or old trauma with dead tissue.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <text x="30" y="36" font-size="22" font-weight="700" fill="#0f172a">Wound classes: Clean → Controlled → Contaminated → Crud</text>
+
+  <g font-size="14.5" fill="#334155">
+    <!-- I Clean -->
+    <rect x="15" y="55" width="250" height="400" rx="16" fill="#f0fdf4" stroke="#86efac"/>
+    <circle cx="44" cy="86" r="16" fill="#15803d"/><text x="44" y="92" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">I</text>
+    <text x="70" y="92" font-size="18" font-weight="700" fill="#0f172a">Clean</text>
+    <text x="30" y="128">• No inflammation</text>
+    <text x="30" y="151">• Respiratory, GI, genital or</text>
+    <text x="43" y="172">urinary tract NOT entered</text>
+    <rect x="28" y="300" width="224" height="140" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="42" y="325" font-size="13" font-weight="700" letter-spacing="1" fill="#15803d">EXAMPLES</text>
+    <text x="42" y="350">Hernia repair (even</text>
+    <text x="42" y="371">with mesh)</text>
+    <text x="42" y="398">Thyroidectomy (even</text>
+    <text x="42" y="419">with a closed drain)</text>
+
+    <!-- II Clean-contaminated -->
+    <rect x="275" y="55" width="250" height="400" rx="16" fill="#fefce8" stroke="#fde047"/>
+    <circle cx="304" cy="86" r="16" fill="#a16207"/><text x="304" y="92" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">II</text>
+    <text x="330" y="83" font-size="18" font-weight="700" fill="#0f172a">Clean-</text>
+    <text x="330" y="104" font-size="18" font-weight="700" fill="#0f172a">contaminated</text>
+    <text x="290" y="140">• A tract entered under</text>
+    <text x="303" y="161">control</text>
+    <text x="290" y="184">• No unusual contamination</text>
+    <text x="290" y="207">• GU entered with sterile</text>
+    <text x="303" y="228">urine</text>
+    <rect x="288" y="300" width="224" height="140" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="302" y="325" font-size="13" font-weight="700" letter-spacing="1" fill="#a16207">EXAMPLES</text>
+    <text x="302" y="350">Elective</text>
+    <text x="302" y="371">cholecystectomy</text>
+    <text x="302" y="398">Vaginal hysterectomy</text>
+
+    <!-- III Contaminated -->
+    <rect x="535" y="55" width="250" height="400" rx="16" fill="#fff7ed" stroke="#fdba74"/>
+    <circle cx="564" cy="86" r="16" fill="#c2410c"/><text x="564" y="92" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">III</text>
+    <text x="590" y="92" font-size="18" font-weight="700" fill="#0f172a">Contaminated</text>
+    <text x="550" y="128">• Gross GI spillage</text>
+    <text x="550" y="151">• Major break in technique</text>
+    <text x="550" y="174">• FRESH traumatic wound</text>
+    <text x="550" y="197">• Acute non-purulent</text>
+    <text x="563" y="218">inflammation</text>
+    <text x="550" y="241">• GU or biliary tract with</text>
+    <text x="563" y="262">infected urine or bile</text>
+    <rect x="548" y="300" width="224" height="140" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="562" y="325" font-size="13" font-weight="700" letter-spacing="1" fill="#c2410c">EXAMPLES</text>
+    <text x="562" y="350">Bowel spill</text>
+    <text x="562" y="377">2-hour-old knife wound</text>
+    <text x="562" y="404">Inflamed (not perforated)</text>
+    <text x="562" y="425">appendix</text>
+
+    <!-- IV Dirty / infected -->
+    <rect x="795" y="55" width="250" height="400" rx="16" fill="#fef2f2" stroke="#fca5a5"/>
+    <circle cx="824" cy="86" r="16" fill="#b91c1c"/><text x="824" y="92" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">IV</text>
+    <text x="850" y="92" font-size="18" font-weight="700" fill="#0f172a">Dirty / infected</text>
+    <text x="810" y="128">• Existing infection</text>
+    <text x="810" y="151">• Pus</text>
+    <text x="810" y="174">• Perforated viscus</text>
+    <text x="810" y="197">• OLD trauma with dead</text>
+    <text x="823" y="218">tissue</text>
+    <rect x="808" y="300" width="224" height="140" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="822" y="325" font-size="13" font-weight="700" letter-spacing="1" fill="#b91c1c">EXAMPLE</text>
+    <text x="822" y="350">Perforated appendix</text>
+    <text x="822" y="371">with pus</text>
+  </g>
+
+  <!-- SSI risk arrow -->
+  <text x="30" y="480" font-size="15" font-weight="700" fill="#15803d">Lowest SSI risk</text>
+  <text x="1030" y="480" font-size="15" font-weight="700" fill="#b91c1c" text-anchor="end">Highest SSI risk</text>
+  <line x1="30" y1="497" x2="1030" y2="497" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="530" y="535" font-size="13.5" fill="#64748b" text-anchor="middle">Implants, closed drains and long operating times don't change the class.</text>
+</svg>

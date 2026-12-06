@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 500" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title id="t">Surgical suite traffic areas</title>
+  <desc id="d">Three nested areas. Unrestricted (street clothes): locker rooms and the front desk. Semi-restricted (scrubs and head cover): corridors and the clean and sterile supply storerooms. Restricted (scrubs, head cover and mask): operating rooms with open sterile supplies, kept at positive pressure with doors closed.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <text x="30" y="36" font-size="22" font-weight="700" fill="#0f172a">Traffic areas: the further in you go, the more you wear</text>
+
+  <!-- Zones (nested) -->
+  <rect x="15" y="55" width="1030" height="395" rx="18" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="32" y="80" font-size="13" font-weight="700" letter-spacing="1.5" fill="#475569">UNRESTRICTED</text>
+  <rect x="320" y="70" width="710" height="365" rx="16" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="337" y="95" font-size="13" font-weight="700" letter-spacing="1.5" fill="#b45309">SEMI-RESTRICTED</text>
+  <rect x="640" y="85" width="375" height="335" rx="14" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="657" y="110" font-size="13" font-weight="700" letter-spacing="1.5" fill="#b91c1c">RESTRICTED</text>
+
+  <g font-size="14.5" fill="#334155">
+    <!-- 1 Unrestricted -->
+    <rect x="30" y="125" width="265" height="200" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="57" cy="153" r="14" fill="#475569"/><text x="57" y="158" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+    <text x="80" y="159" font-size="17" font-weight="700" fill="#0f172a">Street clothes</text>
+    <text x="48" y="194" font-weight="600" fill="#0f172a">Where:</text>
+    <text x="48" y="218">• Locker rooms</text>
+    <text x="48" y="241">• Front desk</text>
+    <text x="48" y="276" font-style="italic" fill="#64748b">Change into scrubs here</text>
+    <text x="48" y="297" font-style="italic" fill="#64748b">before going further in</text>
+
+    <!-- 2 Semi-restricted -->
+    <rect x="335" y="140" width="280" height="200" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="362" cy="168" r="14" fill="#b45309"/><text x="362" y="173" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+    <text x="385" y="174" font-size="17" font-weight="700" fill="#0f172a">Scrubs + head cover</text>
+    <text x="353" y="209" font-weight="600" fill="#0f172a">Where:</text>
+    <text x="353" y="233">• Corridors</text>
+    <text x="353" y="256">• Clean supply storerooms</text>
+    <text x="353" y="279">• Sterile supply storerooms</text>
+
+    <!-- 3 Restricted -->
+    <rect x="655" y="125" width="345" height="130" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="682" cy="153" r="14" fill="#b91c1c"/><text x="682" y="158" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+    <text x="705" y="159" font-size="17" font-weight="700" fill="#0f172a">Scrubs + head cover + mask</text>
+    <text x="673" y="194" font-weight="600" fill="#0f172a">Where:</text>
+    <text x="673" y="218">• ORs where sterile supplies</text>
+    <text x="686" y="239">are open</text>
+
+    <!-- OR environment -->
+    <rect x="655" y="270" width="345" height="135" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="673" y="297" font-size="16" font-weight="700" fill="#0f172a">Inside the OR</text>
+    <text x="673" y="323">• Positive pressure; doors closed</text>
+    <text x="673" y="346">• 68–75 °F (20–24 °C)</text>
+    <text x="673" y="369">• Humidity 20–60%</text>
+    <text x="673" y="392">• ≥ 20 air exchanges an hour</text>
+  </g>
+
+  <!-- Flow arrows -->
+  <g stroke="#334155" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <line x1="297" y1="225" x2="329" y2="225"/>
+    <line x1="617" y1="190" x2="649" y2="190"/>
+  </g>
+  <text x="530" y="480" font-size="13.5" fill="#64748b" text-anchor="middle">Exception: a negative-pressure room keeps airborne infections (TB) in instead of pushing air out.</text>
+</svg>

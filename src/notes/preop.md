@@ -50,6 +50,8 @@
 
 ## 3. The OR environment and supplies
 
+![Surgical suite traffic areas: unrestricted (street clothes), semi-restricted (scrubs and head cover), restricted (scrubs, head cover and mask)](svg/traffic-areas.svg)
+
 | Setting | Standard |
 |---|---|
 | Temperature | **68–75 °F (20–24 °C)**; warmer for infants, burns, elderly |
@@ -143,6 +145,8 @@ The scrub **reduces** organisms; skin can never be sterile.
 
 ### Gown and gloves
 
+![The sterile field: the sterile parts of a gowned scrub and a draped back table, with the rules around the field](svg/sterile-field.svg)
+
 - Lift the gown by the **inside at the neckline**, step back and let it unfold.
 - **Closed gloving:** hands stay **inside the sleeves** until in the gloves.
 - **Sterile parts of a gown:** front from **chest to field level** and **sleeves from 2 in above the elbow to the cuff**. Back, neckline, axillae: **unsterile**.
@@ -191,6 +195,8 @@ The scrub **reduces** organisms; skin can never be sterile.
 - Straight after transfer: **safety strap on** and someone stays with the patient.
 
 ### Safety devices
+
+![Positioning: supine pressure points, arm boards, elbow pads and safety strap, plus what to protect in prone, lateral and lithotomy](svg/positioning.svg)
 
 - **Safety strap:** about **2 in above the knees**, over a blanket, snug but not tight.
 - **Arm boards:** **< 90°** (brachial plexus), **palms up**, **elbows padded** (ulnar nerve). Legs **uncrossed**.

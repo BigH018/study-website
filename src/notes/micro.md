@@ -138,6 +138,8 @@ Crystal violet → iodine → alcohol decolorizer → **safranin** counterstain.
 
 > **Mnemonic: Clean → Controlled → Contaminated → Crud** (Class I → IV)
 
+![Surgical wound classes I to IV, with definitions, examples and rising SSI risk](svg/wound-classes.svg)
+
 | Class | Name | Definition | Examples |
 |---|---|---|---|
 | I | Clean | No inflammation; respiratory, GI, genital or urinary tract **not entered** | Hernia repair (even with mesh), thyroidectomy (even with a **closed drain**) |

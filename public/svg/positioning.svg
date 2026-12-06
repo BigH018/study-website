@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 660" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title id="t">Positioning: pressure points and nerves</title>
+  <desc id="d">A supine patient seen from above with arm boards under 90 degrees, padded elbows and a safety strap above the knees. Supine pressure points: occiput, scapulae, elbows, sacrum and heels. Below, what to protect in the prone, lateral and lithotomy positions.</desc>
+
+  <text x="30" y="36" font-size="22" font-weight="700" fill="#0f172a">Positioning: protect pressure points and nerves</text>
+
+  <!-- Supine scene panel -->
+  <rect x="15" y="55" width="685" height="375" rx="18" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="32" y="80" font-size="13" font-weight="700" letter-spacing="1.5" fill="#475569">SUPINE, SEEN FROM ABOVE</text>
+
+  <!-- Table -->
+  <rect x="55" y="200" width="530" height="110" rx="10" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+  <!-- Arm boards -->
+  <polygon points="150.7,206.7 179.3,221.3 234.3,114.3 205.7,99.7" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+  <polygon points="150.7,303.3 179.3,288.7 234.3,395.7 205.7,410.3" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+
+  <!-- Patient -->
+  <g fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5">
+    <rect x="300" y="227" width="250" height="25" rx="12.5"/>
+    <rect x="300" y="258" width="250" height="25" rx="12.5"/>
+    <ellipse cx="557" cy="239.5" rx="9" ry="12"/>
+    <ellipse cx="557" cy="270.5" rx="9" ry="12"/>
+    <rect x="128" y="245" width="14" height="20"/>
+    <rect x="135" y="218" width="180" height="74" rx="24"/>
+    <ellipse cx="103" cy="255" rx="30" ry="25"/>
+  </g>
+  <g stroke-linecap="round">
+    <line x1="170" y1="222" x2="214" y2="126" stroke="#3b82f6" stroke-width="20"/>
+    <line x1="170" y1="222" x2="214" y2="126" stroke="#dbeafe" stroke-width="17"/>
+    <line x1="170" y1="288" x2="214" y2="384" stroke="#3b82f6" stroke-width="20"/>
+    <line x1="170" y1="288" x2="214" y2="384" stroke="#dbeafe" stroke-width="17"/>
+  </g>
+  <!-- Elbow pads -->
+  <ellipse cx="192" cy="174" rx="16" ry="12" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <ellipse cx="192" cy="336" rx="16" ry="12" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <!-- Safety strap -->
+  <rect x="420" y="204" width="16" height="102" rx="3" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+
+  <!-- Angle under 90 degrees -->
+  <line x1="165" y1="214" x2="165" y2="104" stroke="#334155" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="152" y="98" font-size="13" font-weight="700" fill="#334155">90°</text>
+
+  <!-- Pressure points (underneath the patient) -->
+  <g font-size="12" font-weight="700" text-anchor="middle">
+    <circle cx="86" cy="255" r="10" fill="#dc2626" stroke="#fff" stroke-width="2"/><text x="86" y="259.5" fill="#fff">1</text>
+    <circle cx="165" cy="236" r="10" fill="#dc2626" stroke="#fff" stroke-width="2"/><text x="165" y="240.5" fill="#fff">2</text>
+    <circle cx="165" cy="274" r="10" fill="#dc2626" stroke="#fff" stroke-width="2"/><text x="165" y="278.5" fill="#fff">2</text>
+    <circle cx="210" cy="174" r="10" fill="#dc2626" stroke="#fff" stroke-width="2"/><text x="210" y="178.5" fill="#fff">3</text>
+    <circle cx="210" cy="336" r="10" fill="#dc2626" stroke="#fff" stroke-width="2"/><text x="210" y="340.5" fill="#fff">3</text>
+    <circle cx="300" cy="255" r="10" fill="#dc2626" stroke="#fff" stroke-width="2"/><text x="300" y="259.5" fill="#fff">4</text>
+    <circle cx="545" cy="239.5" r="10" fill="#dc2626" stroke="#fff" stroke-width="2"/><text x="545" y="244" fill="#fff">5</text>
+    <circle cx="545" cy="270.5" r="10" fill="#dc2626" stroke="#fff" stroke-width="2"/><text x="545" y="275" fill="#fff">5</text>
+  </g>
+
+  <!-- Scene labels -->
+  <g stroke="#64748b" stroke-width="1.5">
+    <line x1="296" y1="146" x2="229" y2="186"/>
+    <line x1="296" y1="390" x2="212" y2="350"/>
+    <line x1="428" y1="308" x2="428" y2="318"/>
+  </g>
+  <g font-size="14.5" fill="#334155">
+    <text x="302" y="142" font-weight="700" fill="#0f172a">Arm board under 90°</text>
+    <text x="302" y="163">palms up (brachial plexus)</text>
+    <text x="302" y="390" font-weight="700" fill="#0f172a">Elbows padded</text>
+    <text x="302" y="411">(ulnar nerve)</text>
+    <text x="428" y="337" text-anchor="middle" font-weight="700" fill="#0f172a">Safety strap ~2 in above the knees</text>
+    <text x="428" y="358" text-anchor="middle">over a blanket, snug, not tight</text>
+    <text x="585" y="190" text-anchor="end" font-weight="700" fill="#0f172a">Legs uncrossed</text>
+  </g>
+
+  <!-- Pressure point key -->
+  <rect x="715" y="55" width="330" height="375" rx="18" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="732" y="80" font-size="13" font-weight="700" letter-spacing="1.5" fill="#b91c1c">SUPINE PRESSURE POINTS</text>
+  <g font-size="14.5" fill="#334155">
+    <text x="732" y="104" font-style="italic" fill="#64748b">Underneath the patient: pad them</text>
+    <g font-size="12" font-weight="700" text-anchor="middle">
+      <circle cx="745" cy="133" r="10" fill="#dc2626"/><text x="745" y="137.5" fill="#fff">1</text>
+      <circle cx="745" cy="166" r="10" fill="#dc2626"/><text x="745" y="170.5" fill="#fff">2</text>
+      <circle cx="745" cy="199" r="10" fill="#dc2626"/><text x="745" y="203.5" fill="#fff">3</text>
+      <circle cx="745" cy="232" r="10" fill="#dc2626"/><text x="745" y="236.5" fill="#fff">4</text>
+      <circle cx="745" cy="265" r="10" fill="#dc2626"/><text x="745" y="269.5" fill="#fff">5</text>
+    </g>
+    <text x="765" y="138">Occiput (back of the head)</text>
+    <text x="765" y="171">Scapulae</text>
+    <text x="765" y="204">Elbows</text>
+    <text x="765" y="237">Sacrum</text>
+    <text x="765" y="270" font-weight="700" fill="#0f172a">Heels</text>
+    <line x1="732" y1="293" x2="1028" y2="293" stroke="#fca5a5"/>
+    <text x="732" y="320">• Recheck everything after ANY</text>
+    <text x="745" y="341">change in table or patient position</text>
+    <text x="732" y="370">• Anesthesia: head, neck and airway;</text>
+    <text x="745" y="391">the whole team checks the position</text>
+  </g>
+
+  <!-- Other positions -->
+  <g font-size="14.5" fill="#334155">
+    <rect x="15" y="450" width="333" height="185" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="32" y="480" font-size="17" font-weight="700" fill="#0f172a">Prone (spine)</text>
+    <text x="32" y="510">• Chest rolls: clavicles → iliac crests</text>
+    <text x="32" y="535">• Eyes free of pressure (blindness)</text>
+    <text x="32" y="560">• Breasts and genitals free</text>
+    <text x="32" y="585">• Toes off the table</text>
+
+    <rect x="363" y="450" width="333" height="185" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="380" y="480" font-size="17" font-weight="700" fill="#0f172a">Lateral (kidney, chest, hip)</text>
+    <text x="380" y="510">• Named for the side DOWN</text>
+    <text x="380" y="535">• Axillary roll just below the</text>
+    <text x="393" y="556">down-side axilla</text>
+    <text x="380" y="581">• Lower leg flexed, upper straight</text>
+    <text x="380" y="606">• Pillow between the legs</text>
+
+    <rect x="711" y="450" width="334" height="185" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="728" y="480" font-size="17" font-weight="700" fill="#0f172a">Lithotomy (vaginal, perineal)</text>
+    <text x="728" y="510">• Pad the lateral knee: peroneal</text>
+    <text x="741" y="531">nerve (injury → foot drop)</text>
+    <text x="728" y="556">• Legs up and down slowly, together</text>
+    <text x="728" y="581">• Fingers clear of the table break</text>
+    <text x="728" y="606">• Long cases: compartment syndrome</text>
+  </g>
+</svg>
