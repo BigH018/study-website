@@ -73,6 +73,8 @@
 
 ### Electrosurgery safety
 
+![Monopolar vs bipolar electrosurgery: the current path, pad placement and safety rules](svg/electrosurgery.svg)
+
 - **Monopolar:** current goes through the patient to the **dispersive pad**: clean, dry skin over a **large muscle mass near the site**; avoid bone, scars, hair, metal implants. Recheck the pad after repositioning.
 - **Bipolar:** current only between the forceps tips, **no pad**, precise, used near nerves.
 - **Holster** the pencil when not in use. Clean **eschar** off the tip (it raises resistance). "Buzzing" a clamp: touch the forceps **first**, then activate.
@@ -270,6 +272,8 @@
 [Quiz me on sutures and needles](#/practice?cat=intraop&sub=I.B.14) · [Quiz me on preparing and cutting suture](#/practice?cat=intraop&sub=I.B.15) · [Quiz me on staplers](#/practice?cat=intraop&sub=I.B.16)
 
 ## 9. Incisions
+
+![Common incisions on the front of the trunk, numbered, with what each is used for](svg/abdominal-incisions.svg)
 
 | Incision | Used for |
 |---|---|

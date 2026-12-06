@@ -37,6 +37,8 @@ ORIF (open reduction, internal fixation) · TURP · CABG · I&D (incision and dr
 
 ## 2. Body organisation
 
+![The four abdominal quadrants with their organs, the three body planes, directional terms, retroperitoneal organs and the midline laparotomy layers](svg/body-regions.svg)
+
 - **Planes:** **sagittal** (right/left), **frontal/coronal** (front/back), **transverse** (top/bottom).
 - **Directions:** proximal/distal (closer/farther from origin), medial/lateral, anterior (ventral)/posterior (dorsal), superior/inferior.
 - **Quadrants:** **RUQ** liver, gallbladder · **LUQ** spleen, stomach · **RLQ** appendix, cecum · **LLQ** sigmoid colon.
@@ -51,6 +53,8 @@ ORIF (open reduction, internal fixation) · TURP · CABG · I&D (incision and dr
 ## 3. Heart and vessels
 
 ### Heart
+
+![Blood flow through the heart: right heart to the lungs, left heart to the body, with the valves and the conduction system](svg/heart-flow.svg)
 
 - **Flow:** RA → **tricuspid** → RV → **pulmonary valve** → lungs → **pulmonary veins** (oxygenated) → LA → **mitral** → LV → **aortic valve** → aorta.
 - **Wall:** endocardium → **myocardium** → epicardium, inside the pericardial sac.

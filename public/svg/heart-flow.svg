@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 670" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title id="t">Blood flow through the heart</title>
+  <desc id="d">A flow diagram in front view, so the patient's right heart is on the viewer's left. Deoxygenated blood from the body enters the right atrium through the venae cavae, passes the tricuspid valve into the right ventricle, then the pulmonary valve into the pulmonary artery to the lungs. Oxygenated blood returns through the pulmonary veins to the left atrium, passes the mitral valve into the left ventricle, then the aortic valve into the aorta to the body. Below: the conduction system runs SA node, AV node, bundle of His, bundle branches, Purkinje fibers. The wall is endocardium, myocardium, epicardium, inside the pericardial sac, and the coronary sinus drains into the right atrium.</desc>
+  <defs>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/>
+    </marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#dc2626"/>
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <text x="30" y="36" font-size="22" font-weight="700" fill="#0f172a">Blood flow through the heart</text>
+  <text x="30" y="60" font-size="13.5" fill="#64748b">Front view: the patient's right heart is on your left.</text>
+  <rect x="760" y="22" width="16" height="16" rx="4" fill="#bfdbfe" stroke="#2563eb"/>
+  <text x="784" y="35" font-size="14" fill="#334155">Deoxygenated</text>
+  <rect x="900" y="22" width="16" height="16" rx="4" fill="#fecaca" stroke="#dc2626"/>
+  <text x="924" y="35" font-size="14" fill="#334155">Oxygenated</text>
+
+  <!-- Lungs and body -->
+  <rect x="400" y="78" width="260" height="56" rx="14" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="530" y="112" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle">Lungs</text>
+  <rect x="400" y="470" width="260" height="56" rx="14" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="530" y="504" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle">Body</text>
+
+  <!-- Chambers -->
+  <text x="260" y="206" font-size="15" font-weight="700" fill="#1d4ed8" text-anchor="middle">RIGHT HEART</text>
+  <text x="800" y="206" font-size="15" font-weight="700" fill="#b91c1c" text-anchor="middle">LEFT HEART</text>
+  <rect x="140" y="218" width="240" height="72" rx="14" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="260" y="260" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Right atrium (RA)</text>
+  <rect x="140" y="340" width="240" height="72" rx="14" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="260" y="382" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Right ventricle (RV)</text>
+  <rect x="680" y="218" width="240" height="72" rx="14" fill="#fee2e2" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="800" y="260" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Left atrium (LA)</text>
+  <rect x="680" y="340" width="240" height="72" rx="14" fill="#fee2e2" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="800" y="382" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Left ventricle (LV)</text>
+
+  <!-- Flow -->
+  <g fill="none" stroke="#2563eb" stroke-width="4" stroke-linejoin="round" marker-end="url(#ab)">
+    <path d="M400 500 L90 500 L90 254 L134 254"/>
+    <path d="M260 290 L260 334"/>
+    <path d="M380 376 L450 376 L450 140"/>
+  </g>
+  <g fill="none" stroke="#dc2626" stroke-width="4" stroke-linejoin="round" marker-end="url(#ar)">
+    <path d="M640 134 L640 254 L674 254"/>
+    <path d="M800 290 L800 334"/>
+    <path d="M680 376 L600 376 L600 464"/>
+  </g>
+
+  <!-- Valves -->
+  <g font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="middle">
+    <rect x="190" y="302" width="140" height="24" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="260" y="319">Tricuspid valve</text>
+    <rect x="382" y="300" width="136" height="24" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="450" y="317">Pulmonary valve</text>
+    <rect x="740" y="302" width="120" height="24" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+    <text x="800" y="319">Mitral valve</text>
+    <rect x="544" y="398" width="112" height="24" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+    <text x="600" y="415">Aortic valve</text>
+  </g>
+
+  <!-- Vessel labels -->
+  <g font-size="14.5" font-weight="600">
+    <text x="102" y="470" fill="#1d4ed8">Venae cavae</text>
+    <text x="462" y="200" fill="#1d4ed8">Pulmonary artery</text>
+    <text x="652" y="168" fill="#b91c1c">Pulmonary veins</text>
+    <text x="652" y="187" fill="#b91c1c" font-weight="400">(oxygenated)</text>
+    <text x="612" y="452" fill="#b91c1c">Aorta</text>
+  </g>
+
+  <!-- Conduction -->
+  <text x="30" y="556" font-size="15" font-weight="700" fill="#0f172a">Conduction</text>
+  <g font-size="14" font-weight="600" fill="#0f172a" text-anchor="middle">
+    <rect x="30" y="566" width="120" height="32" rx="10" fill="#fef9c3" stroke="#ca8a04"/><text x="90" y="587">SA node</text>
+    <rect x="178" y="566" width="120" height="32" rx="10" fill="#fef9c3" stroke="#ca8a04"/><text x="238" y="587">AV node</text>
+    <rect x="326" y="566" width="150" height="32" rx="10" fill="#fef9c3" stroke="#ca8a04"/><text x="401" y="587">Bundle of His</text>
+    <rect x="504" y="566" width="160" height="32" rx="10" fill="#fef9c3" stroke="#ca8a04"/><text x="584" y="587">Bundle branches</text>
+    <rect x="692" y="566" width="160" height="32" rx="10" fill="#fef9c3" stroke="#ca8a04"/><text x="772" y="587">Purkinje fibers</text>
+  </g>
+  <g stroke="#475569" stroke-width="2.5" marker-end="url(#ag)">
+    <line x1="152" y1="582" x2="174" y2="582"/>
+    <line x1="300" y1="582" x2="322" y2="582"/>
+    <line x1="478" y1="582" x2="500" y2="582"/>
+    <line x1="666" y1="582" x2="688" y2="582"/>
+  </g>
+  <g font-size="14.5" fill="#334155">
+    <text x="30" y="632"><tspan font-weight="700">Wall:</tspan> endocardium → myocardium → epicardium, inside the pericardial sac</text>
+    <text x="30" y="655"><tspan font-weight="700">Coronary sinus:</tspan> drains into the right atrium</text>
+  </g>
+</svg>
