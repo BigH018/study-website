@@ -12,7 +12,7 @@
 
 ## At a glance
 
-- **All 8 exam categories are live:** 1,510 original exam-style questions covering every task in the official outline, plus 964 flashcards, 323 fill-in-the-blank items, 41 match/sort games, full study notes and 6 case walkthroughs.
+- **All 8 exam categories are live:** 2,060 original exam-style questions covering every task in the official outline, plus 964 flashcards, 323 fill-in-the-blank items, 41 match/sort games, full study notes and 6 case walkthroughs.
 - **Eleven ways to study**, each built on a proven learning technique: a daily plan, practice questions, spaced review, flashcards, Explain It, fill in the blank, match & sort, case walkthroughs, mock exams, study notes and printable PDF workbooks.
 - **Knows how ready you are:** a readiness score out of 150, shown against the 98 pass mark, plus per-category stats and a mock exam score chart.
 - **Plans each day for you** from the days left: due reviews, weakest areas, new questions, and mock exams at the right time.
@@ -53,7 +53,7 @@ The site follows the **8 content areas of the official outline**, weighted the w
 | # | Category | Scored items on the exam | Questions on the site |
 |---|---|---|---|
 | 1 | Preoperative Care | 19 | 200 |
-| 2 | Intraoperative Procedures | **68** | 550 |
+| 2 | Intraoperative Procedures | **68** | 1,100 |
 | 3 | Postoperative Procedures | 10 | 120 |
 | 4 | Administrative & Personnel | 7 | 100 |
 | 5 | Equipment, Sterilization & Maintenance | 16 | 180 |
@@ -68,14 +68,14 @@ Every category is **live** and has been through an independent accuracy review.
 | Category | Questions | Flashcards | Fill in the blank | Match / sort | Notes |
 |---|---|---|---|---|---|
 | Preoperative Care | 200 | 138 | 40 | 5 | Full |
-| Intraoperative Procedures | 550 | 190 | 40 | 6 | Full |
+| Intraoperative Procedures | 1,100 | 190 | 40 | 6 | Full |
 | Postoperative Procedures | 120 | 80 | 40 | 5 | Full |
 | Administrative & Personnel | 100 | 80 | 40 | 5 | Full |
 | Equipment, Sterilization & Maintenance | 180 | 120 | 40 | 5 | Full |
 | Anatomy & Physiology | 200 | 172 | 40 | 5 | Full |
 | Microbiology | 80 | 84 | 43 | 5 | Full |
 | Surgical Pharmacology | 80 | 100 | 40 | 5 | Full |
-| **Total** | **1,510** | **964** | **323** | **41** | **8** |
+| **Total** | **2,060** | **964** | **323** | **41** | **8** |
 
 **Case walkthroughs (6):** laparoscopic cholecystectomy, C-section, laparoscopic appendectomy, total knee arthroplasty, open inguinal hernia repair with mesh, total thyroidectomy.
 
