@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 650" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
   <title id="t">The instrument cycle</title>
-  <desc id="d">One-way flow of surgical instruments: point of use, transport, decontamination (soiled), prep and pack (clean), sterilize and sterile storage (sterile), then back to the OR.</desc>
+  <desc id="d">One-way flow of surgical instruments: point of use, transport, decontamination (soiled), prep and pack and sterilize (clean side, where the sterilizer is loaded), sterile storage (sterile), then back to the OR.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#334155"/>
@@ -11,10 +11,10 @@
 
   <!-- Zones -->
   <rect x="15" y="55" width="1030" height="225" rx="18" fill="#fef2f2" stroke="#fca5a5"/>
-  <text x="32" y="80" font-size="13" font-weight="700" letter-spacing="1.5" fill="#b91c1c">SOILED</text>
-  <rect x="715" y="345" width="330" height="255" rx="18" fill="#eff6ff" stroke="#93c5fd"/>
-  <text x="732" y="370" font-size="13" font-weight="700" letter-spacing="1.5" fill="#1d4ed8">CLEAN</text>
-  <rect x="15" y="345" width="685" height="255" rx="18" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="32" y="80" font-size="13" font-weight="700" letter-spacing="1.5" fill="#b91c1c">SOILED ITEMS</text>
+  <rect x="365" y="345" width="680" height="255" rx="18" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="382" y="370" font-size="13" font-weight="700" letter-spacing="1.5" fill="#1d4ed8">CLEAN</text>
+  <rect x="15" y="345" width="335" height="255" rx="18" fill="#f0fdf4" stroke="#86efac"/>
   <text x="32" y="370" font-size="13" font-weight="700" letter-spacing="1.5" fill="#15803d">STERILE</text>
 
   <g font-size="14.5" fill="#334155">
@@ -23,7 +23,7 @@
     <circle cx="57" cy="120" r="14" fill="#b91c1c"/><text x="57" y="125" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">1</text>
     <text x="80" y="126" font-size="17" font-weight="700" fill="#0f172a">Point of use (in the OR)</text>
     <text x="48" y="158">• Wipe with sterile water, never saline</text>
-    <text x="48" y="181">• Keep soil moist; flush lumens</text>
+    <text x="48" y="181">• Keep moist (water/enzyme); flush lumens</text>
     <text x="48" y="204">• Remove disposable sharps</text>
     <text x="48" y="227">• Open box locks; disassemble</text>
 
@@ -55,15 +55,15 @@
     <text x="748" y="497">• Ringed instruments open on a stringer</text>
     <text x="748" y="520">• Internal CI where steam reaches least</text>
     <text x="748" y="543">• Label on tape, never on the wrap</text>
-    <text x="748" y="566">• Set ≤ 25 lb</text>
+    <text x="748" y="566">• Wrap, pouch or container; set ≤ 25 lb</text>
 
     <!-- 5 Sterilize -->
     <rect x="380" y="385" width="300" height="200" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
-    <circle cx="407" cy="413" r="14" fill="#15803d"/><text x="407" y="418" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+    <circle cx="407" cy="413" r="14" fill="#1d4ed8"/><text x="407" y="418" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">5</text>
     <text x="430" y="419" font-size="17" font-weight="700" fill="#0f172a">Sterilize + monitor</text>
     <text x="398" y="451">• Physical: every cycle's printout</text>
-    <text x="398" y="474">• Chemical: Bowie-Dick daily, empty</text>
-    <text x="411" y="497">prevac chamber, before 1st load</text>
+    <text x="398" y="474">• Chemical: CI in every pack; Bowie-Dick</text>
+    <text x="411" y="497">daily, empty prevac, before 1st load</text>
     <text x="398" y="520">• Biological: weekly (ideally daily)</text>
     <text x="411" y="543">and in every implant load</text>
     <text x="398" y="566">• Load record → recalls possible</text>
