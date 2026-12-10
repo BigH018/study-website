@@ -372,22 +372,27 @@ async function notesPdf(cat: CategoryConfig, md: string, date: string): Promise<
 }
 const REVIEWED_NOTES = /^\s*<!--\s*reviewed:\s*\d{4}-\d{2}-\d{2}\s*-->/;
 
-// ---------- mock exam PDFs (3 disjoint sets in blueprint proportions, fixed seeds) ----------
-const MOCK_SEEDS = [1, 2, 3];
-/** Returns the 3 mock sets, or a list of shortfalls if some category lacks 3× its blueprint count. */
+// ---------- mock exam PDFs (disjoint sets in blueprint proportions, fixed seeds) ----------
+// As many mocks as the bank can fill with NO question shared between any two (limited by the category with the
+// fewest reviewed questions per blueprint slot; intraop at 1,100 / 68 → 16). Mock m is slice m of a fixed
+// per-category shuffle and is interleaved with seed m + 1, so existing mocks keep the same questions and order
+// when more are added (as long as the reviewed pool is unchanged).
+const MOCK_MIN = 3;
+/** Returns the mock sets, or a list of shortfalls if some category lacks MOCK_MIN × its blueprint count. */
 function mockSets(pool: Record<string, Question[]>, size: number): { sets: Question[][] } | { short: string[] } {
   const counts = blueprintCounts(size);
-  const short = CATEGORIES.filter((c) => (pool[c.id]?.length ?? 0) < counts[c.id] * 3).map((c) => `${c.short} ${pool[c.id]?.length ?? 0}/${counts[c.id] * 3}`);
+  const short = CATEGORIES.filter((c) => (pool[c.id]?.length ?? 0) < counts[c.id] * MOCK_MIN).map((c) => `${c.short} ${pool[c.id]?.length ?? 0}/${counts[c.id] * MOCK_MIN}`);
   if (short.length) return { short };
-  const sets: Question[][] = [[], [], []];
+  const n = Math.min(...CATEGORIES.filter((c) => counts[c.id] > 0).map((c) => Math.floor(pool[c.id].length / counts[c.id])));
+  const sets: Question[][] = Array.from({ length: n }, () => []);
   for (const c of CATEGORIES) {
     const drawn = shuffle([...pool[c.id]].sort((a, b) => a.id.localeCompare(b.id)), seededRng(97 + c.num));
-    MOCK_SEEDS.forEach((_, m) => sets[m].push(...drawn.slice(m * counts[c.id], (m + 1) * counts[c.id])));
+    sets.forEach((set, m) => set.push(...drawn.slice(m * counts[c.id], (m + 1) * counts[c.id])));
   }
-  return { sets: sets.map((s, m) => interleave(s, (q) => q.category, seededRng(MOCK_SEEDS[m]))) };
+  return { sets: sets.map((s, m) => interleave(s, (q) => q.category, seededRng(m + 1))) };
 }
 
-async function mockPdf(n: number, qs: Question[], date: string): Promise<ManifestEntry> {
+async function mockPdf(n: number, total: number, qs: Question[], date: string): Promise<ManifestEntry> {
   const file = `cst-mock-exam-${n}.pdf`;
   const title = `Mock exam ${n}`;
   const doc = newDoc(title);
@@ -395,7 +400,7 @@ async function mockPdf(n: number, qs: Question[], date: string): Promise<Manifes
   coverPage(doc, null, `Mock exam ${n}`, `${qs.length} questions in real exam proportions · about ${minutes} minutes at real pace`, [
     `Set a timer for about ${minutes} minutes (the real exam gives 4 hours for 175 questions, including 25 unscored). Answer every question before checking the key.`,
     `Pass mark on the real exam: 98 of 150 scored questions${qs.length !== 150 ? ` (about ${Math.ceil((98 / 150) * qs.length)} of ${qs.length} here)` : ''}.`,
-    'The three mock PDFs share no questions. Categories aren’t shown on the questions, as on the real exam; the answer key shows them.',
+    `This is mock ${n} of ${total}; no two mock PDFs share a question. Categories aren’t shown on the questions, as on the real exam; the answer key shows them.`,
     `Generated ${date}. Original questions written for CST exam practice; not affiliated with the NBSTSA.`,
   ]);
   doc.outline.addItem('Questions');
@@ -434,9 +439,9 @@ async function main() {
   }
   const pool = Object.fromEntries(CATEGORIES.map((c) => [c.id, reviewedQuestions(c)]));
   const mocks = mockSets(pool, MOCK_SIZE);
-  if ('short' in mocks) console.log(`- mock exams skipped: each category needs 3× its blueprint count of reviewed questions (have/need: ${mocks.short.join(', ')})`);
+  if ('short' in mocks) console.log(`- mock exams skipped: each category needs ${MOCK_MIN}× its blueprint count of reviewed questions (have/need: ${mocks.short.join(', ')})`);
   else for (const [i, set] of mocks.sets.entries()) {
-    const e = await mockPdf(i + 1, set, date);
+    const e = await mockPdf(i + 1, mocks.sets.length, set, date);
     manifest.push(e);
     console.log(`✓ ${e.file}: ${set.length} questions, ${e.pages} pages, ${(e.bytes / 1024).toFixed(0)} KB`);
   }

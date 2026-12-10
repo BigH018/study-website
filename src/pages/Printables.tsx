@@ -75,7 +75,10 @@ export default function Printables() {
           <Section title="Study notes" blurb="The high-yield notes for each category, with bookmarks for every section.">
             {byKind('notes').map((e) => <PdfCard key={e.file} e={e} label={CATEGORY_BY_ID[e.category!].name} />)}
           </Section>
-          <Section title="Mock exams" blurb="Three full 150-question exams in real exam proportions, with no question repeated across them.">
+          <Section
+            title="Mock exams"
+            blurb={`${byKind('mock').length || 'Several'} full 150-question exams in real exam proportions, with no question repeated across them. Start at mock 1 and work up.`}
+          >
             {byKind('mock').length ? (
               byKind('mock').map((e) => <PdfCard key={e.file} e={e} label={e.title} />)
             ) : (

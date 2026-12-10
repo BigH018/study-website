@@ -180,7 +180,7 @@ The notes include **original diagrams** for the topics that are easiest to learn
 PDF workbooks for writing on in GoodNotes with an Apple Pencil:
 - **Question workbooks** (one per category): A–D bubbles to circle and space to write, the answer key and every explanation at the back, and tap-through links from each question to its answer and back.
 - **Study-notes PDFs** (one per category) with bookmarks for every section, and the notes diagrams drawn as sharp vectors you can zoom into.
-- **Three full 150-question mock exams**, in exam proportions, with no question repeated between them.
+- **16 full 150-question mock exams**, in exam proportions, with no question repeated between any of them (2,400 different questions; the count grows automatically with the question bank).
 
 They're generated from the same reviewed content as the site, so a correction fixes both. On the iPad: open a PDF, tap Share, then "Open in GoodNotes".
 
