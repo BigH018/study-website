@@ -17,6 +17,7 @@ const Results = lazy(() => import('./pages/Results'))
 const Notes = lazy(() => import('./pages/Notes'))
 const Settings = lazy(() => import('./pages/Settings'))
 const Printables = lazy(() => import('./pages/Printables'))
+const RealMocks = lazy(() => import('./pages/RealMocks'))
 const TodayPlan = lazy(() => import('./pages/TodayPlan'))
 
 export default function App() {
@@ -41,6 +42,7 @@ export default function App() {
           <Route path="/notes/:cat" element={<Notes />} />
           <Route path="/settings" element={<Settings />} />
           <Route path="/printables" element={<Printables />} />
+          <Route path="/real-mocks" element={<RealMocks />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </Suspense>

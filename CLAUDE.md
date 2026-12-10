@@ -160,6 +160,7 @@ src/
                                      LEITNER_INTERVALS, PLAN constants, effectiveExamDate(), effectiveMockTimer()
   types.ts                        ✅ all TS types (§5)
   eco.ts                          ✅ ECO leaf codes + short labels per category; ecoLabel(), ecoCategory()
+  realMocks.ts                    ✅ “Real” Mocks data (§6.18): REAL_MOCKS entries (url, source, access, questions, answers, caution), REAL_MOCKS_CHECKED date
   modes.ts                        ✅ study-mode registry (path, title, method, blurb, icon): drives Home grid + nav
   data/                           ✅ S1 sample content, tagged "sample" (see §10 counts)
     questions/<cat>.json             Question[]  (3 per category)
@@ -237,6 +238,7 @@ src/
     Notes.tsx                        index + markdown render; "#/..." links become router buttons; tables scroll
     Settings.tsx                     appearance (Match device / Light / Dark), exam date, mock timer, daily new cap, sync card, export/import/reset, reports list + export
     Printables.tsx                   lists the PDFs from pdfs/manifest.json (workbooks, notes, mocks); links open in a new tab
+    RealMocks.tsx                    /real-mocks: “Real” Mocks, links to outside practice exams with cited sources (§6.18)
 ```
 
 ## 5. Data schemas
@@ -626,6 +628,12 @@ The friend annotates in GoodNotes on a 13" iPad Pro with an Apple Pencil. `npm r
 - **UI:** Settings card (sign in / signed in as, status, Sync now, Sign out; sign-out keeps local data). Top bar shows a cloud + status dot (text from `lg`) linking to Settings while signed in.
 - **Tests:** `npm test` (merge logic) and `npm run test:sync` (Playwright against the Auth + Firestore emulators, project `demo-cst-study`, real `firestore.rules`; emulator hooks exist only in builds with `VITE_FIREBASE_EMULATOR=1`). The real Google popup can't be automated: test it by hand (§12).
 
+### 6.18 “Real” Mocks (added 2026-12-10): `pages/RealMocks.tsx`, `src/realMocks.ts`, route `/real-mocks`
+- Harry asked for real (not generated) mocks found online, in their own section called "quote unquote real mocks", with sources cited. Sidebar "More" + the Home "More" list link to it.
+- **Links only, never copied.** Their questions belong to their publishers, and §7 rule 1 forbids reusing them (the NBSTSA's own sample questions included). Each card shows the publisher, access (Free / Free with account / Free via library / Paid), question count, format, answer feedback, a "Heads up" quality warning where needed, the **Source** URL where it was found, and an "Open on <site>" button (new tab, `noopener noreferrer`).
+- Groups: Official (NBSTSA: 5 sample Qs at the end of the ECO PDF; Practice Exam Hub $75, 150 Q, 3 h; PSI store CST Practice Exam), Free (PracticeQuiz 80 Q; OpenExamPrep 220+ claimed; Mometrix; Practice Test Geeks Test 2, ~175 Q, low quality), Account/trial (Pocket Prep 30 free; BoardVitals trial), Library (LearningExpress, 2 full-length exams, found via a college libguide).
+- Every entry was opened and checked on `REAL_MOCKS_CHECKED` (2026-12-10). Not listed, with the reason on the page: Quizlet/GoConqr (user-made, often copies of paid exams), StatPearls (403), Peterson's (couldn't check), Test Prep Review (= Mometrix). **To refresh:** re-open every URL (a web-fetch subagent per few URLs), update counts/prices, bump the date. E2E `real mocks` test checks every card has an https link and a Source.
+
 ## 7. Content rules (non-negotiable)
 
 1. **Original content only.** Never copy, paraphrase closely or "reword" items from commercial banks or prep products (Pocket Prep, BoardVitals, Mometrix, AST/Lange/Kaplan practice books, NBSTSA practice tests, Quizlet sets, etc.), including the 5 sample questions in the ECO PDF. Write from knowledge of standard surgical technology practice.
@@ -773,6 +781,8 @@ One ordered list. Work top to bottom: tick a step only when it is fully done, th
 
 13. [x] **More mock exams** (DONE 2026-12-10, session 8; Harry: "make more mock tests from the bank of questions"). The mock PDFs went from 3 to **16** (every one 150 Q in blueprint proportions, 2,400 different questions, none shared; the most the 3,020-question bank allows, limited by intraop). `generate-pdfs.ts` now computes the count from the bank, mocks 1–3 kept the same questions and order, and the Printables blurb shows the count. Checked: all 16 disjoint (PyMuPDF text extraction), Printables E2E (desktop + iPad), build, lint, unit tests. The in-app Mock Exam already draws a fresh set each time (prefers questions not in earlier mocks).
 
+14. [x] **“Real” Mocks** (DONE 2026-12-10, session 8; Harry: "find real, not generated mocks online… add them to its own category… cite the source"). New page `/real-mocks` (§6.18) listing 10 outside practice exams found and checked on the web, each with its source; links only, nothing copied. E2E test added; README section added.
+
 Running alongside: case walkthroughs at 6 (Harry, 2026-12-05: no more needed).
 
 ### Content counts (update after every batch)
@@ -794,6 +804,7 @@ The 24 Stage 1 sample questions (and the sample cards, cloze, match sets and cas
 Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` lists questions per ECO task). **Reviewed:** everything (all 3,020 questions, every card, cloze item, set, notes file and all 6 cases); all live (§6.15).
 
 ### Session log
+- **2026-12-10 (session 8, cont.):** Step 14: **“Real” Mocks** page. Web search + 4 web-fetch subagents verified ~20 candidate pages; the NBSTSA PDFs the fetcher couldn't decode were read locally with PyMuPDF (ECO: 5 sample Qs + key; the Self-Evaluation Tool is a self-rating checklist, no questions). Explained to Harry why outside questions are linked, not imported (copyright + §7).
 - **2026-12-10 (session 8):** Step 13: **16 mock exam PDFs** (was 3), count derived from the bank, earlier mocks unchanged. Gotcha: `python -I` ignores `PYTHONIOENCODING`, so call `sys.stdout.reconfigure(encoding='utf-8')` in the script instead.
 - **2026-12-06 (session 7):** **Roadmap step 10 (diagrams) done; the roadmap is complete.** Task 1: the `diagrams` branch rebased onto main, instrument cycle reviewed (6 minor fixes, sterilizer moved to the clean side), live. Task 2: 4 new diagrams, one reviewer subagent each; 2 major catches (palms up = ulnar nerve, not brachial plexus; table edges are unsterile), both my drawing errors, not the notes'. Task 3: diagrams in the notes PDFs. Task 4: README + this file. Scratchpad tools (recreate if needed): `svg-check.cjs` (renders SVGs in Chromium + WebKit, flags text overflowing its box; NOTO=1 SCALE=0.93 simulates the PDF fonts) and `notes-shots.cjs` (light/dark/iPad screenshots of a notes diagram from a URL); PDF pages rendered with PyMuPDF installed into the scratchpad (`pip install --target`). Gotcha: Python on Windows prints with cp1252, so set `PYTHONIOENCODING=utf-8` before printing → ≥.
 - **2026-12-06 (session 7, cont.):** Harry: "continue until you're finished" → **step 11: 4 more diagrams** (incisions, electrosurgery, body organization, heart flow), reviewed (113 pass / 10 minor fixes), live. Lesson: a side-view figure's facing direction must match a left-to-right caption; reviewers caught it from the coordinates in the brief.
@@ -865,7 +876,7 @@ Counts come from `npm run validate` (questions-only ECO coverage; `--verbose` li
 
 **Rebrand (session 4):** BigH Study Tool name, logo and dark mode are **LIVE** (pushed 2026-12-05, deploy green, checked on the live site). **Harry confirmed the real Google sign-in works on the PC and the iPad** (2026-12-05), so sync is fully verified.
 
-**Update 2026-12-10 (session 8):** step 13 done: 16 disjoint mock exam PDFs on the Printables page. Nothing else queued; ask Harry.
+**Update 2026-12-10 (session 8):** steps 13 and 14 done: 16 disjoint mock exam PDFs on the Printables page, and the “Real” Mocks page (links to outside practice exams, §6.18). Nothing else queued; ask Harry.
 
 **Update 2026-12-06 (session 7, end):** **the roadmap is complete.** Steps 10–12 are done: **18 reviewed diagrams** in the notes and the notes PDFs, live, at least one per category (Preop 3, Intraop 3, Anatomy 2, Equipment 2, Micro 2, Postop 2, Admin 2, Pharm 2). Remaining notes are tables and lists that read fine as text; more diagrams are optional. **Exact next step for Claude:** nothing is queued; ask Harry. Ideas: more diagrams (same routine: draw only facts in the reviewed notes, check fit with both fonts, one independent reviewer per diagram that is told the shapes' coordinates, apply + log, push); act on the friend's reports (Settings → Reports export); have Harry try the notes PDFs in GoodNotes. If more questions are ever wanted, the per-batch routine that worked in session 6: dump existing stems for the batch's codes (to avoid repeating facts), write the batch script, run `SHOW_LONGEST=1 node scripts/authoring/<b>.mjs content-batches`, check key-longest/shortest, `merge-batch --dry-run`, lengthen distractors, merge, commit; then slices of 40–60 in `content-batches/review-src/<cat>2-sN.json`, one reviewer subagent each (brief = CLAUDE.md + content-outline + slice, findings to `content-batches/review/<cat>2-rN.json`), `apply-review --category <cat>`, README tables, push, `gh run watch`. Everything else is live and done (no more case walkthroughs wanted). Reviewer notes worth a later look (passed, not fixed): PRE-Q-0139 gonadal shielding (AAPM 2019 moved away from routine shielding), near-duplicates EQP-Q-0002/0039 and ADM-Q-0025/0051, a few weak distractors (billing/appearance options) in Postop/Admin.
 

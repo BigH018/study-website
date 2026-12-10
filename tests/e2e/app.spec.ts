@@ -5,7 +5,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const PROD = 'http://localhost:4175/';
-const ROUTES = ['/', '/practice', '/review', '/plan', '/flashcards', '/explain', '/cases', '/cases/CASE-001', '/cloze', '/match', '/mock', '/results', '/notes', '/notes/micro', '/settings', '/printables'];
+const ROUTES = ['/', '/practice', '/review', '/plan', '/flashcards', '/explain', '/cases', '/cases/CASE-001', '/cloze', '/match', '/mock', '/results', '/notes', '/notes/micro', '/settings', '/printables', '/real-mocks'];
 
 const isTouch = (t: TestInfo) => t.project.name.startsWith('ipad');
 const isDesktop = (t: TestInfo) => t.project.name.startsWith('desktop');
@@ -285,6 +285,25 @@ test.describe('printables', () => {
     const res = await page.request.get(new URL(href!, page.url()).href);
     expect(res.status()).toBe(200);
     expect((await res.body()).subarray(0, 5).toString()).toBe('%PDF-');
+  });
+});
+
+test.describe('real mocks', () => {
+  test('lists outside practice exams with an external link and a cited source each', async ({ page }) => {
+    await page.goto('/#/real-mocks');
+    await expect(page.getByRole('heading', { name: '“Real” Mocks' })).toBeVisible();
+    const cards = page.locator('article');
+    await expect(cards.first()).toBeVisible();
+    const n = await cards.count();
+    expect(n).toBeGreaterThanOrEqual(8);
+    for (let i = 0; i < n; i++) {
+      const card = cards.nth(i);
+      const open = card.getByRole('link', { name: /^Open on / });
+      expect(await open.getAttribute('href')).toMatch(/^https:\/\//);
+      expect(await open.getAttribute('target')).toBe('_blank');
+      expect(await open.getAttribute('rel')).toContain('noopener');
+      await expect(card.getByText(/^Source:/)).toBeVisible();
+    }
   });
 });
 

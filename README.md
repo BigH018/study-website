@@ -184,6 +184,10 @@ PDF workbooks for writing on in GoodNotes with an Apple Pencil:
 
 They're generated from the same reviewed content as the site, so a correction fixes both. On the iPad: open a PDF, tap Share, then "Open in GoodNotes".
 
+### “Real” Mocks (practice exams from other websites)
+
+Every question on this site is original. For practice with questions written by other people, the **“Real” Mocks** page links to outside practice exams. For each one it shows where it was found, what it costs, how many questions it has, whether the answers are explained, and an honest warning about quality where needed. It includes the NBSTSA's 5 official sample questions, its paid full-length practice exam, free question sets (PracticeQuiz, OpenExamPrep, Mometrix, Practice Test Geeks), free trials (Pocket Prep, BoardVitals) and full-length exams that are free through many libraries (LearningExpress). They are links only: those questions belong to their publishers and are never copied here.
+
 ---
 
 ## How the scheduling works

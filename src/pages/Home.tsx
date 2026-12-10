@@ -216,6 +216,7 @@ function fmtStudy(sec: number): string {
 
 const MORE: { to: string; label: string; sub: string; icon: IconName }[] = [
   { to: '/results', label: 'Mock exam results', sub: 'Scores and wrong-answer review', icon: 'calendar' },
+  { to: '/real-mocks', label: '“Real” Mocks', sub: 'Practice exams from other websites', icon: 'external' },
   { to: '/printables', label: 'Printables', sub: 'PDF workbooks for GoodNotes', icon: 'printer' },
   { to: '/settings', label: 'Settings', sub: 'Exam date, timer, backup', icon: 'gear' },
 ];
